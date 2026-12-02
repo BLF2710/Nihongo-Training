@@ -144,7 +144,9 @@ Each phase is usable when it lands; phases 1–3 come first because the world ne
     that kind: run `npm run migrate` in `nihon-api` before deploying.
   - `/english/grammar/summary`: every grammar point of the level, one unit per tab; printing prints the whole level.
   - `/english/listening` and `/english/speaking` (`lib/englishSkillRounds.ts`): words, example sentences and
-    conversation exchanges of completed lessons, heard and said in British English. Speech is compared word by word
+    conversation exchanges of completed lessons, heard and said in British English. A topic track adds Readings:
+    listening plays a sentence of a reading and asks for the lesson word in its gap (sentences of up to 25 words);
+    speaking reads its sentences of 5–20 words aloud. Speech is compared word by word
     after writing out contractions and small numbers and making American spellings British
     (`lib/englishSpeechMatch.ts`); 80% of the words, in order, counts as said. A finished round counts toward the
     streak (practice scope `english-<level>` or the unit id).
@@ -198,6 +200,30 @@ Each phase is usable when it lands; phases 1–3 come first because the world ne
 4. Run the tests: `npm test` in `nihon-web` (`scripts/verify-english-course.mjs`) and in `nihon-api`
    (`scripts/test-english-course.cjs`).
 
+## Topic tracks (after C1)
+
+C1 covers the grammar, so after it the course continues as topic tracks: the vocabulary and reading of one field,
+studied in any order. Tracks are written for a general reader: the challenge is vocabulary and reading comprehension,
+not technical knowledge (the authoring notes are at the top of each track's blueprint, e.g. `it/blueprint.ts`). Tracks: IT & Technology (first), Business & Work, Academic & Science, Health, Travel & Society
+(`ENGLISH_TRACKS` in `shared/course/english/schema.ts`; the API keeps the same list in
+`nihon-api/src/learning/englishStages.ts`, checked by a test).
+
+- Content lives in `docs/curriculum/english/<track>/` (`it/blueprint.ts`, then `unit-<n>.ts`), imported like a level.
+  Ids carry the track: `english-it-unit-1-smartphones`. Units sort after C1's.
+- Unlocking (`previousUnitIdOf` in `nihon-api/src/data/imported-course.ts`): each track is its own chain; its first
+  unit waits on the levels' last unit (C1 Unit 6), so every track opens together once C1 is done.
+- A track lesson has a `reading` (220–520 words, 3–8 paragraphs, a kind such as article or documentation, and a
+  Vietnamese summary). In its paragraphs `[[term]]` or `[[shown text|term]]` marks a word of the lesson's vocabulary
+  (`shared/course/english/readingText.ts`); at least five different words must be marked. Content lessons teach at
+  least ten words. The grammar section is shown as "Language in use". A level's lessons may not have a reading.
+- On the site: the level picker shows the tracks under the levels on one screen (on a phone, a Levels / Topic
+  tracks switch), locked with "Finish C1 to open" until C1's last unit is completed (`areTopicTracksOpen`); a track lesson starts with its Reading
+  (marked words show their meaning beside the text), then its Useful words; its Practice step keeps the text beside the
+  comprehension questions (on a phone, a Read again button swaps one for the other). The study tools, review,
+  statistics and admin editor take a track like a level; the editor also edits the reading, which the API checks by
+  the importer's rules (`nihon-api/src/content/englishReading.ts`, kept equal by a test). Tracks have no mock exam.
+
 ## Not yet for English
 
-- Nothing from the plan's phases.
+- Topic track content: the IT track is complete (Units 1–4: Life Online, Staying Safe Online, Smart Technology, The
+  Tech World). Business & Work, Academic & Science and Health, Travel & Society follow, each from a blueprint first.

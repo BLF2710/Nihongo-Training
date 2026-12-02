@@ -3,6 +3,8 @@
 // shape is shared/course/english/schema.ts's EnglishLesson without its place in the course (id, unit, number).
 import { Checker, LIMITS } from "./lessonContent";
 import type { LessonContentResult as JapaneseResult } from "./lessonContent";
+import { ENGLISH_READING_KINDS, isEnglishReadingKind, readingProblems } from "./englishReading";
+import type { EnglishReading } from "./englishReading";
 
 /** Kept equal to shared/course/english/schema.ts's PARTS_OF_SPEECH (scripts/test-lesson-content.cjs checks it). */
 export const ENGLISH_PARTS_OF_SPEECH = [
@@ -19,6 +21,8 @@ type Question = { prompt: string; options: string[]; correct: string; explanatio
 export type EnglishLessonContent = {
   title: string; titleVi: string; objectives: string[]; vocabulary: EnglishWord[]; grammar: GrammarPoint[];
   examples: Bilingual[]; dialogue: ({ speaker: string } & Bilingual)[]; practice: Question[]; challenge: Question[];
+  /** A topic track lesson's text; a level's lessons have none. */
+  reading?: EnglishReading;
 };
 export type EnglishLessonContentResult = { ok: true; content: EnglishLessonContent } | Extract<JapaneseResult, { ok: false }>;
 
@@ -80,6 +84,19 @@ class EnglishChecker extends Checker {
     return question;
   }
 
+  /** A track lesson's reading: its kind, and a length and marks the importer would accept for these words. */
+  englishReading(value: unknown, path: string, vocabulary: readonly EnglishWord[]): EnglishReading {
+    const raw = this.record(value, path);
+    const kind = this.text(raw.kind, `${path}: kind`);
+    if (kind && !isEnglishReadingKind(kind)) this.fail(`${path}: kind`, `must be one of: ${ENGLISH_READING_KINDS.join(", ")}`);
+    const paragraphs = this.list(raw.paragraphs, `${path}: paragraph`, (item, itemPath) => this.text(item, itemPath, { max: LIMITS.longText }), { min: 1 });
+    for (const problem of readingProblems(paragraphs, vocabulary.map(word => word.word))) this.fail(path, problem);
+    return {
+      title: this.text(raw.title, `${path}: title`), kind: isEnglishReadingKind(kind) ? kind : ENGLISH_READING_KINDS[0], // only kept when valid: an error was recorded otherwise
+      paragraphs, summaryVi: this.text(raw.summaryVi, `${path}: Vietnamese summary`, { max: LIMITS.longText }),
+    };
+  }
+
   questions(value: unknown, path: string, min: number): Question[] {
     return this.list(value, path, (item, itemPath) => this.englishQuestion(item, itemPath), { min, max: LIMITS.questions });
   }
@@ -89,15 +106,18 @@ class EnglishChecker extends Checker {
 export function parseEnglishLessonContent(value: unknown): EnglishLessonContentResult {
   const check = new EnglishChecker();
   const raw = check.record(value, "lesson");
+  const vocabulary = check.list(raw.vocabulary, "word", (item, path) => check.word(item, path), { min: 1 });
+  const reading = raw.reading === undefined ? undefined : check.englishReading(raw.reading, "reading", vocabulary);
   const content: EnglishLessonContent = {
     title: check.text(raw.title, "title"), titleVi: check.text(raw.titleVi, "Vietnamese title"),
     objectives: check.list(raw.objectives, "objective", (item, path) => check.text(item, path), { min: 1 }),
-    vocabulary: check.list(raw.vocabulary, "word", (item, path) => check.word(item, path), { min: 1 }),
+    vocabulary,
     grammar: check.list(raw.grammar, "grammar point", (item, path) => check.grammar(item, path)),
     examples: check.list(raw.examples, "example", (item, path) => check.bilingual(item, path)),
     dialogue: check.list(raw.dialogue, "dialogue line", (item, path) => check.dialogueLine(item, path)),
     practice: check.questions(raw.practice, "practice", MIN_PRACTICE_QUESTIONS),
     challenge: check.questions(raw.challenge, "challenge", MIN_CHALLENGE_QUESTIONS),
+    ...(reading ? { reading } : {}),
   };
   return check.errors.length ? { ok: false, errors: check.errors } : { ok: true, content };
 }

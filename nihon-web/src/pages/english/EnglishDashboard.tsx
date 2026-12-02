@@ -7,7 +7,8 @@ import { fetchUnits } from "../../api/units";
 import type { CourseUnit } from "../../api/units";
 import Navbar from "../../components/Navbar";
 import { focusRing } from "../../components/englishStudy/EnglishStudyFrame";
-import { ENGLISH_COURSE_LEVELS, useEnglishCourseLevel } from "../../lib/courseLevel";
+import { ENGLISH_COURSE_LEVELS, ENGLISH_TRACK_INFO, useEnglishCourseLevel } from "../../lib/courseLevel";
+import { isEnglishTrack } from "../../../../shared/course/english/schema.ts";
 import { englishFocusUnit, englishNextStep, englishTodayPlan, englishUnitsOfLevel } from "../../lib/englishDashboard";
 import type { EnglishNextStep } from "../../lib/englishDashboard";
 
@@ -17,12 +18,13 @@ import type { EnglishNextStep } from "../../lib/englishDashboard";
 const MS_PER_DAY = 86_400_000;
 const LEVELS_PAGE = "/levels?next=/dashboard";
 const sheet = "min-w-0 rounded-2xl border border-gray-200 bg-white p-4 shadow-sm";
+const MOCK_EXAM_PAGE = "/english/mock-exam";
 const TOOLS = [
   { icon: "📖", title: "Lessons", href: "/lessons" }, { icon: "🧠", title: "Vocabulary", href: "/english/vocabulary" },
   { icon: "✍️", title: "Grammar", href: "/english/grammar" }, { icon: "🧾", title: "Grammar summary", href: "/english/grammar/summary" },
   { icon: "🗂️", title: "Flashcards", href: "/english/flashcards" }, { icon: "🔄", title: "Review", href: "/english/review" },
   { icon: "🎧", title: "Listening", href: "/english/listening" }, { icon: "🎤", title: "Speaking", href: "/english/speaking" },
-  { icon: "📝", title: "Unit tests", href: "/quizzes" }, { icon: "🎓", title: "Mock exam", href: "/english/mock-exam" },
+  { icon: "📝", title: "Unit tests", href: "/quizzes" }, { icon: "🎓", title: "Mock exam", href: MOCK_EXAM_PAGE },
   { icon: "📒", title: "Mistake notebook", href: "/mistakes" }, { icon: "🧩", title: "English Arcade", href: "/arcade" },
 ] as const;
 
@@ -44,13 +46,15 @@ const NEXT_COPY: Record<EnglishNextStep["kind"], { action: string }> = {
 function nextHeading(step: EnglishNextStep, level: string): { label: string; title: string; detail: string } {
   if (step.kind === "lesson") return { label: `Your next step · ${level} Unit ${step.unit.number}`, title: step.lesson.title, detail: `${step.unit.title}. Pick up with your next lesson.` };
   if (step.kind === "assessment") return { label: `${level} Unit ${step.unit.number}`, title: `Ready for the Unit ${step.unit.number} test`, detail: "Every lesson is done. Score 80% to complete the unit." };
-  if (step.kind === "level-complete") return { label: `${level} complete`, title: `You finished ${level}!`, detail: "Try the mock exam, or move on to the next level." };
+  if (step.kind === "level-complete") return { label: `${level} complete`, title: `You finished ${level}!`, detail: isEnglishTrack(level) ? "Choose another topic track to keep building your vocabulary." : "Try the mock exam, or move on to the next level." };
   return { label: "Your next step", title: "Choose a lesson", detail: "Browse the units to see what is open." };
 }
 
 export default function EnglishDashboard() {
   const level = useEnglishCourseLevel();
-  const levelInfo = ENGLISH_COURSE_LEVELS.find(item => item.id === level);
+  const levelInfo = [...ENGLISH_COURSE_LEVELS, ...ENGLISH_TRACK_INFO].find(item => item.id === level);
+  // A topic track has no mock exam: its units end with their unit tests.
+  const tools = isEnglishTrack(level) ? TOOLS.filter(tool => tool.href !== MOCK_EXAM_PAGE) : TOOLS;
   const [units, setUnits] = useState<CourseUnit[] | null>(null);
   const [profile, setProfile] = useState<Profile | null>(null);
   const [cardsDue, setCardsDue] = useState<number | null>(null);
@@ -128,7 +132,7 @@ export default function EnglishDashboard() {
 
     <section aria-labelledby="tools-heading" className={`mt-3 ${sheet} ${shownOnPhone("tools")}`}>
       <h2 id="tools-heading" className="sr-only font-black lg:not-sr-only">Study tools</h2>
-      <ul className="grid grid-cols-3 gap-2 lg:mt-2 sm:grid-cols-4 lg:grid-cols-6">{TOOLS.map(tool => <li key={tool.href}>
+      <ul className="grid grid-cols-3 gap-2 lg:mt-2 sm:grid-cols-4 lg:grid-cols-6">{tools.map(tool => <li key={tool.href}>
         <Link to={tool.href} className={`flex h-full flex-col items-center gap-1 rounded-xl border border-gray-200 p-1.5 text-center text-xs sm:p-2 font-bold hover:border-emerald-400 hover:bg-emerald-50/40 sm:flex-row sm:gap-2 sm:text-left sm:text-sm ${focusRing}`}>
           <span aria-hidden="true" className="text-lg">{tool.icon}</span><span className="min-w-0 sm:truncate">{tool.title}</span>
         </Link>

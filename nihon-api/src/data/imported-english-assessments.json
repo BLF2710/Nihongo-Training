@@ -4462,5 +4462,749 @@
         "explanation": "Full forms, impersonal."
       }
     ]
+  },
+  {
+    "id": "english-it-unit-1-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "screen-time",
+        "prompt": "Complete: I want to reduce my screen ___ before bed.",
+        "options": [
+          "mode",
+          "hours",
+          "span",
+          "time"
+        ],
+        "correctIndex": 3,
+        "explanation": "Screen time."
+      },
+      {
+        "id": "glued-to",
+        "prompt": "Complete: He was ___ to his phone all through dinner.",
+        "options": [
+          "glued",
+          "fixed",
+          "stuck",
+          "tied"
+        ],
+        "correctIndex": 0,
+        "explanation": "Be glued to = look at it all the time."
+      },
+      {
+        "id": "addictive",
+        "prompt": "Which word describes a game that is very hard to stop playing?",
+        "options": [
+          "addicted",
+          "attentive",
+          "addictive",
+          "distracted"
+        ],
+        "correctIndex": 2,
+        "explanation": "Addictive describes the thing; addicted describes the person."
+      },
+      {
+        "id": "attention-span",
+        "prompt": "Complete: Short videos may be shortening our attention ___.",
+        "options": [
+          "lengths",
+          "spans",
+          "modes",
+          "times"
+        ],
+        "correctIndex": 1,
+        "explanation": "Attention span."
+      },
+      {
+        "id": "go-viral",
+        "prompt": "Complete: The clip ___ viral and got two million views.",
+        "options": [
+          "got",
+          "went",
+          "turned",
+          "made"
+        ],
+        "correctIndex": 1,
+        "explanation": "Go viral."
+      },
+      {
+        "id": "sponsored",
+        "prompt": "A post that a company paid an influencer to make is…",
+        "options": [
+          "posted",
+          "sponsored",
+          "followed",
+          "curated"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sponsored = paid for by a company."
+      },
+      {
+        "id": "on-the-other-hand",
+        "prompt": "Complete: On the one hand, it's fun. ___, it wastes time.",
+        "options": [
+          "On the other hand",
+          "At the other hand",
+          "In the other hand",
+          "By the other hand"
+        ],
+        "correctIndex": 0,
+        "explanation": "On the one hand / on the other hand."
+      },
+      {
+        "id": "out-of-stock",
+        "prompt": "“Hết hàng” in English is…",
+        "options": [
+          "out of shop",
+          "out of stock",
+          "out of order",
+          "out of date"
+        ],
+        "correctIndex": 1,
+        "explanation": "Out of stock."
+      },
+      {
+        "id": "refund",
+        "prompt": "Complete: The shoes didn't fit, so I sent them back and got a ___.",
+        "options": [
+          "checkout",
+          "bargain",
+          "basket",
+          "refund"
+        ],
+        "correctIndex": 3,
+        "explanation": "A refund is money given back."
+      },
+      {
+        "id": "far-cheaper",
+        "prompt": "Complete: Buying online is ___ cheaper than in the shopping centre.",
+        "options": [
+          "too",
+          "far",
+          "very",
+          "so"
+        ],
+        "correctIndex": 1,
+        "explanation": "Far / much + comparative, not very."
+      },
+      {
+        "id": "binge-watch",
+        "prompt": "Complete: We ___ the whole series in one weekend.",
+        "options": [
+          "watched up",
+          "cliffhung",
+          "binge-watched",
+          "streamed off"
+        ],
+        "correctIndex": 2,
+        "explanation": "Binge-watch."
+      },
+      {
+        "id": "worth-watching",
+        "prompt": "Complete: The documentary is well worth ___.",
+        "options": [
+          "to watch",
+          "watching",
+          "watched",
+          "watch"
+        ],
+        "correctIndex": 1,
+        "explanation": "Worth + -ing."
+      },
+      {
+        "id": "fomo",
+        "prompt": "The worry that other people are having fun without you is…",
+        "options": [
+          "a spoiler",
+          "withdrawal",
+          "FOMO",
+          "burnout"
+        ],
+        "correctIndex": 2,
+        "explanation": "FOMO = fear of missing out."
+      },
+      {
+        "id": "switch-off",
+        "prompt": "Complete: I can never ___ off on holiday: I keep checking work emails.",
+        "options": [
+          "unplug",
+          "cut",
+          "turn up",
+          "switch"
+        ],
+        "correctIndex": 3,
+        "explanation": "Switch off = relax and stop thinking about work."
+      },
+      {
+        "id": "stopped-checking",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I've stopped check my phone in bed.",
+          "I've stopped to check my phone in bed.",
+          "I've stopped to checking my phone in bed.",
+          "I've stopped checking my phone in bed."
+        ],
+        "correctIndex": 3,
+        "explanation": "Stop + -ing = give up a habit."
+      }
+    ]
+  },
+  {
+    "id": "english-it-unit-2-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "strong-password",
+        "prompt": "Which is the strongest password?",
+        "options": [
+          "qwerty",
+          "teapot-river-orange",
+          "123456",
+          "password"
+        ],
+        "correctIndex": 1,
+        "explanation": "Length matters most: three random words are long and hard to guess."
+      },
+      {
+        "id": "locked-out",
+        "prompt": "Complete: I typed the wrong password too many times and got locked ___.",
+        "options": [
+          "away",
+          "out",
+          "off",
+          "in"
+        ],
+        "correctIndex": 1,
+        "explanation": "Be (or get) locked out."
+      },
+      {
+        "id": "verification-code",
+        "prompt": "Which should you never tell anyone, even your bank?",
+        "options": [
+          "your email address",
+          "your city",
+          "your verification code",
+          "your name"
+        ],
+        "correctIndex": 2,
+        "explanation": "A verification code proves it is you, so never share it."
+      },
+      {
+        "id": "youd-better",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "You'd better to change your password.",
+          "You'd better change your password.",
+          "You'd better changing your password.",
+          "You'd better changed your password."
+        ],
+        "correctIndex": 1,
+        "explanation": "Had better + verb without to."
+      },
+      {
+        "id": "phishing",
+        "prompt": "A fake email that looks like it is from your bank and asks for your card details is…",
+        "options": [
+          "a deepfake",
+          "a cookie",
+          "clickbait",
+          "phishing"
+        ],
+        "correctIndex": 3,
+        "explanation": "Phishing."
+      },
+      {
+        "id": "impersonate",
+        "prompt": "Complete: The caller ___ a police officer to frighten her.",
+        "options": [
+          "impressed",
+          "informed",
+          "impersonated",
+          "imported"
+        ],
+        "correctIndex": 2,
+        "explanation": "Impersonate = pretend to be someone else."
+      },
+      {
+        "id": "turned-out",
+        "prompt": "Complete: It ___ out that the prize was a scam.",
+        "options": [
+          "turned",
+          "found",
+          "came",
+          "went"
+        ],
+        "correctIndex": 0,
+        "explanation": "It turned out that…"
+      },
+      {
+        "id": "personal-data",
+        "prompt": "Your name, address, location and habits are all…",
+        "options": [
+          "targeted adverts",
+          "terms and conditions",
+          "personal data",
+          "privacy settings"
+        ],
+        "correctIndex": 2,
+        "explanation": "Personal data = information about you."
+      },
+      {
+        "id": "opt-out",
+        "prompt": "Complete: You can ___ out of sharing your data.",
+        "options": [
+          "pick",
+          "take",
+          "choose",
+          "opt"
+        ],
+        "correctIndex": 3,
+        "explanation": "Opt out."
+      },
+      {
+        "id": "rather",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I'd rather don't share my location.",
+          "I'd rather not share my location.",
+          "I'd rather not to share my location.",
+          "I'd rather not sharing my location."
+        ],
+        "correctIndex": 1,
+        "explanation": "Would rather (not) + verb without to."
+      },
+      {
+        "id": "clickbait",
+        "prompt": "A headline written to make you click, not to inform you, is…",
+        "options": [
+          "a rumour",
+          "bias",
+          "clickbait",
+          "a source"
+        ],
+        "correctIndex": 2,
+        "explanation": "Clickbait."
+      },
+      {
+        "id": "according-to",
+        "prompt": "Complete: ___ the BBC, the airport is closed.",
+        "options": [
+          "According",
+          "In my opinion",
+          "As for me",
+          "According to"
+        ],
+        "correctIndex": 3,
+        "explanation": "According to + source."
+      },
+      {
+        "id": "fact-check",
+        "prompt": "Complete: Always ___ a story before you share it.",
+        "options": [
+          "mislead",
+          "rumour",
+          "fact-check",
+          "fake"
+        ],
+        "correctIndex": 2,
+        "explanation": "Fact-check = check the facts are true."
+      },
+      {
+        "id": "bystander",
+        "prompt": "Someone who sees bullying happen but does not take part is a…",
+        "options": [
+          "screenshot",
+          "bystander",
+          "troll",
+          "victim"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bystander."
+      },
+      {
+        "id": "if-i-were-you",
+        "prompt": "Choose the correct advice.",
+        "options": [
+          "If I were you, I blocked him.",
+          "If I am you, I'd block him.",
+          "If I was you, I will block him.",
+          "If I were you, I'd block him."
+        ],
+        "correctIndex": 3,
+        "explanation": "If I were you, I'd + verb."
+      }
+    ]
+  },
+  {
+    "id": "english-it-unit-3-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "make-up",
+        "prompt": "Complete: Be careful: a chatbot can ___ up facts.",
+        "options": [
+          "put",
+          "take",
+          "make",
+          "do"
+        ],
+        "correctIndex": 2,
+        "explanation": "Make up = invent."
+      },
+      {
+        "id": "prompt",
+        "prompt": "The question or instruction you type to an AI tool is a…",
+        "options": [
+          "prompt",
+          "glitch",
+          "server",
+          "sensor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Prompt."
+      },
+      {
+        "id": "likely-to",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "AI is likely changing to many jobs.",
+          "AI likely to change many jobs.",
+          "AI is likely change many jobs.",
+          "AI is likely to change many jobs."
+        ],
+        "correctIndex": 3,
+        "explanation": "Be likely to + verb."
+      },
+      {
+        "id": "set-up",
+        "prompt": "Complete: It took an hour to ___ up the smart lights.",
+        "options": [
+          "turn",
+          "put",
+          "make",
+          "set"
+        ],
+        "correctIndex": 3,
+        "explanation": "Set up."
+      },
+      {
+        "id": "remotely",
+        "prompt": "Complete: I can switch on the heating ___ from work.",
+        "options": [
+          "remote",
+          "removed",
+          "remotely",
+          "remotest"
+        ],
+        "correctIndex": 2,
+        "explanation": "An adverb: remotely."
+      },
+      {
+        "id": "what-i-like",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "What I like it is the price.",
+          "That I like about it is the price.",
+          "What I like about it the price.",
+          "What I like about it is the price."
+        ],
+        "correctIndex": 3,
+        "explanation": "What I like about + noun + is…"
+      },
+      {
+        "id": "pedestrian",
+        "prompt": "A person walking across the road is a…",
+        "options": [
+          "pedestrian",
+          "sensor",
+          "passenger",
+          "driver"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pedestrian."
+      },
+      {
+        "id": "will-probably",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Driverless taxis will probably arrive soon.",
+          "Driverless taxis will to probably arrive soon.",
+          "Driverless taxis will arrive probably soon.",
+          "Driverless taxis probably will arrive soon."
+        ],
+        "correctIndex": 0,
+        "explanation": "In a positive sentence, probably goes after will."
+      },
+      {
+        "id": "collision",
+        "prompt": "Complete: Two cars were damaged in the ___.",
+        "options": [
+          "correction",
+          "collection",
+          "collision",
+          "connection"
+        ],
+        "correctIndex": 2,
+        "explanation": "A collision is an accident in which vehicles hit each other."
+      },
+      {
+        "id": "repetitive",
+        "prompt": "Work that involves doing the same thing again and again is…",
+        "options": [
+          "efficient",
+          "remote",
+          "repetitive",
+          "skilled"
+        ],
+        "correctIndex": 2,
+        "explanation": "Repetitive."
+      },
+      {
+        "id": "used-to",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I used to pack boxes, but now I fix robots.",
+          "I am used to pack boxes, but now I fix robots.",
+          "I used to packing boxes, but now I fix robots.",
+          "I use to packed boxes, but now I fix robots."
+        ],
+        "correctIndex": 0,
+        "explanation": "Used to + verb for a past habit."
+      },
+      {
+        "id": "work-alongside",
+        "prompt": "Complete: In the warehouse, people work ___ robots.",
+        "options": [
+          "abroad",
+          "along",
+          "alongside",
+          "aside"
+        ],
+        "correctIndex": 2,
+        "explanation": "Work alongside."
+      },
+      {
+        "id": "run-out-of",
+        "prompt": "Complete: My phone has run ___ of storage.",
+        "options": [
+          "over",
+          "down",
+          "out",
+          "off"
+        ],
+        "correctIndex": 2,
+        "explanation": "Run out of."
+      },
+      {
+        "id": "sync",
+        "prompt": "When the same files appear on your phone and laptop, the apps…",
+        "options": [
+          "replace them",
+          "sync them",
+          "brake them",
+          "train them"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sync = make the files the same on different devices."
+      },
+      {
+        "id": "as-soon-as",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "As soon you connect, your photos will upload.",
+          "As soon as you connected, your photos upload will.",
+          "As soon as you will connect, your photos will upload.",
+          "As soon as you connect, your photos will upload."
+        ],
+        "correctIndex": 3,
+        "explanation": "As soon as + present simple."
+      }
+    ]
+  },
+  {
+    "id": "english-it-unit-4-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "in-demand",
+        "prompt": "Complete: Cybersecurity experts are ___ demand everywhere.",
+        "options": [
+          "at",
+          "under",
+          "in",
+          "on"
+        ],
+        "correctIndex": 2,
+        "explanation": "In demand = wanted by many employers."
+      },
+      {
+        "id": "portfolio",
+        "prompt": "A collection of examples of your work that you show employers is a…",
+        "options": [
+          "bootcamp",
+          "degree",
+          "pitch",
+          "portfolio"
+        ],
+        "correctIndex": 3,
+        "explanation": "Portfolio."
+      },
+      {
+        "id": "essential-to",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "It's essential for keep learning.",
+          "It's essential keeping learning.",
+          "It's essential to keep learning.",
+          "It's essential keep learning."
+        ],
+        "correctIndex": 2,
+        "explanation": "It's essential to + verb."
+      },
+      {
+        "id": "raise-money",
+        "prompt": "Complete: The founders tried to ___ money from banks.",
+        "options": [
+          "raise",
+          "grow",
+          "lift",
+          "rise"
+        ],
+        "correctIndex": 0,
+        "explanation": "Raise money."
+      },
+      {
+        "id": "go-bust",
+        "prompt": "When a company fails and has no money left, it…",
+        "options": [
+          "scales up",
+          "launches",
+          "takes off",
+          "goes bust"
+        ],
+        "correctIndex": 3,
+        "explanation": "Go bust."
+      },
+      {
+        "id": "managed-to",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "They managed to launch the app.",
+          "They managed launching the app.",
+          "They managed for launching the app.",
+          "They managed launch the app."
+        ],
+        "correctIndex": 0,
+        "explanation": "Manage to + verb."
+      },
+      {
+        "id": "commute",
+        "prompt": "Complete: Working from home saves me a long ___.",
+        "options": [
+          "commute",
+          "commuter",
+          "community",
+          "colleague"
+        ],
+        "correctIndex": 0,
+        "explanation": "Commute (noun) = the journey to work."
+      },
+      {
+        "id": "would-you-mind",
+        "prompt": "Choose the polite request.",
+        "options": [
+          "Would you mind sharing your screen?",
+          "Would you mind share your screen?",
+          "Would you mind shared your screen?",
+          "Would you mind to share your screen?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Would you mind + -ing."
+      },
+      {
+        "id": "hybrid",
+        "prompt": "Working partly at home and partly in the office is…",
+        "options": [
+          "productive",
+          "hybrid",
+          "remote-only",
+          "isolated"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hybrid."
+      },
+      {
+        "id": "crash",
+        "prompt": "Complete: The app keeps ___ when I open the camera.",
+        "options": [
+          "crushing",
+          "clashing",
+          "cracking",
+          "crashing"
+        ],
+        "correctIndex": 3,
+        "explanation": "Crash = stop working suddenly."
+      },
+      {
+        "id": "only-problem",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "The only problem are the adverts is.",
+          "The only problem is the adverts.",
+          "The only problem it is the adverts.",
+          "Only problem is the adverts it."
+        ],
+        "correctIndex": 1,
+        "explanation": "The only problem is + noun."
+      },
+      {
+        "id": "frustrating",
+        "prompt": "Complete: Losing my progress was really ___.",
+        "options": [
+          "frustrate",
+          "frustrated",
+          "frustrating",
+          "frustration"
+        ],
+        "correctIndex": 2,
+        "explanation": "The thing is frustrating; the person feels frustrated."
+      },
+      {
+        "id": "dispose-of",
+        "prompt": "Complete: Never ___ of batteries in the normal bin.",
+        "options": [
+          "remove",
+          "throw",
+          "dispose",
+          "get rid"
+        ],
+        "correctIndex": 2,
+        "explanation": "Dispose of."
+      },
+      {
+        "id": "refurbished",
+        "prompt": "A phone that was repaired and cleaned so it can be sold again is…",
+        "options": [
+          "refurbished",
+          "upgraded",
+          "toxic",
+          "built to last"
+        ],
+        "correctIndex": 0,
+        "explanation": "Refurbished."
+      },
+      {
+        "id": "it-would-help-if",
+        "prompt": "Complete: It would help if more people ___ their phones.",
+        "options": [
+          "repair",
+          "repaired",
+          "will repair",
+          "repairing"
+        ],
+        "correctIndex": 1,
+        "explanation": "It would help if + past simple."
+      }
+    ]
   }
 ]

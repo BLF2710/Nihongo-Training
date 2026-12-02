@@ -1,13 +1,13 @@
 import { useCallback, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { ENGLISH_LEVELS } from '../../../../shared/course/english/schema.ts';
+import { ENGLISH_STAGES } from '../../../../shared/course/english/schema.ts';
 import type { EnglishLesson } from '../../../../shared/course/english/schema.ts';
 import type { LessonEditStatus } from '../../api/lessonEdits';
 import { ENGLISH_COURSE_FILE_LESSONS, ENGLISH_UNITS } from '../../data/englishCourse';
 import { editableEnglishLesson } from '../../data/englishLessonEdits';
 import type { EditableEnglishLesson } from '../../data/englishLessonEdits';
 import { button, card, input, useAdminData } from './adminData';
-import { BilingualList, DialogueList, EnglishWordList } from './englishLessonFields';
+import { BilingualList, DialogueList, EnglishWordList, ReadingFields } from './englishLessonFields';
 import EnglishLessonPreview from './EnglishLessonPreview';
 import { LessonCourseSwitch } from './LessonCourseSwitch';
 import { JsonField, QuestionList, Section, TextList } from './lessonEditorFields';
@@ -26,10 +26,13 @@ export default function AdminEnglishLessons() {
   return lessonId ? <EnglishLessonEditor key={lessonId} lessonId={lessonId} /> : <EnglishLessonList />;
 }
 
+// The levels, and the topic tracks that have lessons yet.
+const SHOWN_STAGES = ENGLISH_STAGES.filter(stage => ENGLISH_COURSE_FILE_LESSONS.some(lesson => lesson.level === stage));
+
 function EnglishLessonList() {
   const edits = useAdminData<{ edits: LessonEditStatus[] }>('/admin/lessons/edits');
   const [params, setParams] = useSearchParams();
-  const level = ENGLISH_LEVELS.find(item => item === params.get('level')) ?? 'all';
+  const level = SHOWN_STAGES.find(item => item === params.get('level')) ?? 'all';
   const [search, setSearch] = useState('');
   const status = useMemo(() => new Map((edits.data?.edits ?? []).map(edit => [edit.lessonId, edit])), [edits.data]);
   const units = useMemo(() => {
@@ -44,10 +47,10 @@ function EnglishLessonList() {
   return <section className={card} aria-labelledby="english-lessons-heading">
     <LessonCourseSwitch />
     <h2 id="english-lessons-heading" className="mt-3 text-xl font-black">English lesson editor</h2>
-    <p className="text-sm text-gray-600">Edit an English lesson's words, grammar, examples, conversation and questions. The same rules as the course files apply: IPA between slashes, every sentence in English and Vietnamese, three or four options a question. Changes are saved as a draft and reach learners when you publish them.</p>
+    <p className="text-sm text-gray-600">Edit an English lesson's reading (in a topic track), words, grammar, examples, conversation and questions. The same rules as the course files apply: IPA between slashes, every sentence in English and Vietnamese, three or four options a question. Changes are saved as a draft and reach learners when you publish them.</p>
     <div className="mt-4 flex flex-wrap items-end gap-4">
       <label className="block min-w-48 max-w-sm flex-1 text-sm font-semibold">Find a lesson<input className={input} type="search" value={search} onChange={event => setSearch(event.target.value)} placeholder="Title, unit or id" /></label>
-      <div role="group" aria-label="Level" className="flex rounded-xl bg-gray-100 p-1">{['all', ...ENGLISH_LEVELS].map(value =>
+      <div role="group" aria-label="Level" className="flex rounded-xl bg-gray-100 p-1">{['all', ...SHOWN_STAGES].map(value =>
         <button key={value} type="button" aria-pressed={level === value} onClick={() => chooseLevel(value)}
           className={`rounded-lg px-3 py-1.5 text-sm font-bold transition ${level === value ? 'bg-white text-gray-900 shadow-sm' : 'text-gray-600 hover:text-gray-900'}`}>{value === 'all' ? 'All' : value}</button>)}
       </div>
@@ -95,6 +98,7 @@ function EnglishLessonEditor({ lessonId }: { lessonId: string }) {
         </div>
       </Section>
       <Section title="Objectives"><TextList label="Objective" items={form.objectives} onChange={items => change('objectives', items)} /></Section>
+      {form.reading && <Section title="Reading"><ReadingFields reading={form.reading} onChange={reading => change('reading', reading)} /></Section>}
       <Section title="Vocabulary"><EnglishWordList label="Word" items={form.vocabulary} onChange={items => change('vocabulary', items)} /></Section>
       <Section title="Examples"><BilingualList label="Example" items={form.examples} onChange={items => change('examples', items)} /></Section>
       <Section title="Conversation"><DialogueList label="Line" items={form.dialogue} onChange={items => change('dialogue', items)} /></Section>

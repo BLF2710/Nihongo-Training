@@ -3,7 +3,8 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { americanSpellingsIn } from "../../scripts/english-course/britishSpelling.ts";
 import { buildEnglishCourse } from "../../scripts/english-course/build.ts";
-import { lessonErrors, questionErrors, unitErrors } from "../../scripts/english-course/validate.ts";
+import { lessonErrors, MIN_MARKED_TERMS, questionErrors, readingErrors, unitErrors } from "../../scripts/english-course/validate.ts";
+import { hasBrokenMark, plainReadingText, readingSegments, readingSentences } from "../../shared/course/english/readingText.ts";
 import { blueprint as a2Blueprint } from "../../docs/curriculum/english/a2/blueprint.ts";
 import { unit as a2Unit1 } from "../../docs/curriculum/english/a2/unit-1.ts";
 import { unit as a2Unit2 } from "../../docs/curriculum/english/a2/unit-2.ts";
@@ -137,4 +138,72 @@ test("a phone shows a conversation four lines at a time, each page labelled with
   assert.deepEqual(dialoguePagesOf(5).map(page => page.label), ["Lines 1–4", "Line 5"]);
   assert.equal(dialoguePagesOf(4).length, 1);
   assert.equal(dialoguePageOfLine(4), 1);
+});
+
+// Topic tracks (docs/ENGLISH.md): reading-led lessons after C1.
+const vocabularyOf = (...words) => words.map(word => ({ word }));
+const FILLER = "The team reviews each change carefully before it reaches the people who depend on the service every day.";
+/** A reading of `paragraphs` paragraphs, each about 60 words, marking `terms` (one per paragraph, the rest in the last). */
+const readingWith = (terms, paragraphs = 4) => ({
+  title: "Shipping Software Safely", kind: "article", summaryVi: "Bài viết nói về cách phát hành phần mềm an toàn.",
+  paragraphs: Array.from({ length: paragraphs }, (_, index) => `${[FILLER, FILLER, FILLER, FILLER].join(" ")} ${index === paragraphs - 1 ? terms.map(term => `[[${term}]]`).join(", ") : ""}`.trim()),
+});
+const TERMS = ["deploy", "release", "rollback", "pipeline", "staging"];
+
+test("a reading's marks are cut out of its text, with the word the sentence shows", () => {
+  assert.deepEqual(readingSegments("We [[deployed|deploy]] the [[release]]."), [{ text: "We " }, { text: "deployed", term: "deploy" }, { text: " the " }, { text: "release", term: "release" }, { text: "." }]);
+});
+
+test("a reading reads without its marks", () => {
+  assert.equal(plainReadingText("We [[deployed|deploy]] it."), "We deployed it.");
+});
+
+test("a paragraph is cut into sentences, keeping their marks and closing quotes", () => {
+  assert.deepEqual(readingSentences('We [[reach for]] it. Why? "Stop," she said. [[Habit-forming]] apps win!'),
+    ["We [[reach for]] it.", "Why?", '"Stop," she said.', "[[Habit-forming]] apps win!"]);
+});
+
+test("a sentence does not end inside a number or before a small letter", () => {
+  assert.deepEqual(readingSentences("It costs 2.5 pounds. it is cheap."), ["It costs 2.5 pounds. it is cheap."]);
+});
+
+test("an unclosed mark is reported as broken", () => {
+  assert.deepEqual([hasBrokenMark("We [[deploy it."), hasBrokenMark("We [[deploy]] it.")], [true, false]);
+});
+
+test("a reading of the right length marking enough of the lesson's words passes", () => {
+  assert.deepEqual(readingErrors(readingWith(TERMS), vocabularyOf(...TERMS), "r"), []);
+});
+
+test("a reading may not mark a word the lesson doesn't teach", () => {
+  assert.deepEqual(readingErrors(readingWith([...TERMS, "kubernetes"]), vocabularyOf(...TERMS), "r"), [`r marks "kubernetes", which is not in the lesson's vocabulary`]);
+});
+
+test("a reading must mark enough different words", () => {
+  assert.deepEqual(readingErrors(readingWith(TERMS.slice(0, 2)), vocabularyOf(...TERMS), "r"), [`r marks 2 vocabulary words (at least ${MIN_MARKED_TERMS})`]);
+});
+
+test("a reading too short to read for meaning is reported", () => {
+  assert.match(readingErrors(readingWith(TERMS, 1), vocabularyOf(...TERMS), "r").join(), /has 1 paragraphs .*words \(220–520\)/);
+});
+
+test("a level's lesson may not have a reading", () => {
+  const unit = { ...a2Unit1, lessons: a2Unit1.lessons.map((lesson, index) => index === 0 ? { ...lesson, reading: readingWith(TERMS) } : lesson) };
+  assert.ok(unitErrors(unit, a2Blueprint.units[0], "u").includes("u.lessons[0] has a reading, which only track lessons have"));
+});
+
+test("a track's lesson must have a reading", () => {
+  const unit = { ...a2Unit1, level: "IT" };
+  assert.ok(unitErrors(unit, a2Blueprint.units[0], "u").includes("u.lessons[0] has no reading (every track lesson has one)"));
+});
+
+test("a track's units come after C1's, with the track in their ids", () => {
+  const itBlueprint = { level: "IT", units: [a2Blueprint.units[0]] };
+  const { course } = buildEnglishCourse([a2Blueprint, itBlueprint], []);
+  const trackUnit = course.units.at(-1);
+  assert.deepEqual([trackUnit.id, trackUnit.level, trackUnit.sequence > 400], ["english-it-unit-1", "IT", true]);
+});
+
+test("a track's ids give its track as the level", () => {
+  assert.deepEqual([englishLevelOfId("english-it-unit-1-version-control"), studyLevelOfId("english-business-unit-2")], ["IT", "BUSINESS"]);
 });

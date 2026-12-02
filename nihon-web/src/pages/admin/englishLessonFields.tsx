@@ -1,5 +1,6 @@
-import { PARTS_OF_SPEECH } from '../../../../shared/course/english/schema.ts';
-import type { Bilingual, DialogueLine, EnglishWord } from '../../../../shared/course/english/schema.ts';
+import { PARTS_OF_SPEECH, READING_KINDS } from '../../../../shared/course/english/schema.ts';
+import type { Bilingual, DialogueLine, EnglishWord, Reading } from '../../../../shared/course/english/schema.ts';
+import { plainReadingText, readingSegments } from '../../../../shared/course/english/readingText.ts';
 import { input } from './adminData';
 import { RowControls } from './lessonEditorFields';
 import { replace, small } from './lessonEditorLists';
@@ -9,6 +10,7 @@ import { replace, small } from './lessonEditorLists';
 const field = input + ' mt-0 min-w-[8rem] flex-1';
 const BLANK_BILINGUAL: Bilingual = { english: '', vietnamese: '' };
 const BLANK_WORD: EnglishWord = { word: '', ipa: '', partOfSpeech: PARTS_OF_SPEECH[0], vietnamese: '', definition: '', example: BLANK_BILINGUAL };
+const isReadingKind = (value: string): value is Reading['kind'] => READING_KINDS.some(kind => kind === value);
 const isPartOfSpeech = (value: string): value is EnglishWord['partOfSpeech'] => PARTS_OF_SPEECH.some(part => part === value);
 
 type ListProps<T> = { label: string; items: readonly T[]; onChange: (items: T[]) => void };
@@ -67,5 +69,35 @@ export function DialogueList({ label, items, onChange }: ListProps<DialogueLine>
       <RowControls items={items} index={index} onChange={onChange} label={`${label} ${index + 1}`} />
     </div>)}
     <button type="button" className={small + ' justify-self-start'} onClick={() => onChange([...items, { speaker: '', ...BLANK_BILINGUAL }])}>+ Add {label.toLowerCase()}</button>
+  </div>;
+}
+
+/** How long a reading is and how many of the lesson's words it marks, so the editor sees the importer's limits
+ *  (220–520 words, at least five words marked) before saving. */
+const readingTally = (paragraphs: readonly string[]) => ({
+  words: paragraphs.map(plainReadingText).join(' ').split(/\s+/).filter(Boolean).length,
+  marked: new Set(paragraphs.flatMap(paragraph => readingSegments(paragraph).flatMap(segment => segment.term ? [segment.term.toLowerCase()] : []))).size,
+});
+
+/** A track lesson's reading: its title and kind, its paragraphs with the lesson's words marked, and its Vietnamese
+ *  summary. */
+export function ReadingFields({ reading, onChange }: { reading: Reading; onChange: (reading: Reading) => void }) {
+  const { paragraphs } = reading;
+  const { words, marked } = readingTally(paragraphs);
+  const changeParagraphs = (items: string[]) => onChange({ ...reading, paragraphs: items });
+  return <div className="grid gap-2">
+    <div className="flex flex-wrap items-center gap-2">
+      <TextBox label="Reading: Title" value={reading.title} onChange={value => onChange({ ...reading, title: value })} />
+      <select className={field} aria-label="Reading: Kind" value={reading.kind} onChange={event => { if (isReadingKind(event.target.value)) onChange({ ...reading, kind: event.target.value }); }}>
+        {READING_KINDS.map(kind => <option key={kind} value={kind}>{kind}</option>)}
+      </select>
+    </div>
+    <p className="text-sm text-gray-600">Mark a word of the lesson as <code>[[word]]</code>, or <code>[[words|word]]</code> when the sentence changes its form. {words} words · {marked} of the lesson's words marked.</p>
+    {paragraphs.map((paragraph, index) => <div key={index} className="flex items-start gap-2">
+      <textarea className={input + ' mt-0'} rows={4} aria-label={`Reading: Paragraph ${index + 1}`} value={paragraph} onChange={event => changeParagraphs(replace(paragraphs, index, event.target.value))} />
+      <RowControls items={paragraphs} index={index} onChange={changeParagraphs} label={`Paragraph ${index + 1}`} />
+    </div>)}
+    <button type="button" className={small + ' justify-self-start'} onClick={() => changeParagraphs([...paragraphs, ''])}>+ Add paragraph</button>
+    <label className="text-sm font-semibold">Vietnamese summary<textarea className={input + ' font-normal'} rows={3} lang="vi" value={reading.summaryVi} onChange={event => onChange({ ...reading, summaryVi: event.target.value })} /></label>
   </div>;
 }

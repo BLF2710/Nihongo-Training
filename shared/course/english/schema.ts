@@ -6,6 +6,15 @@
 /** CEFR levels, in course order: an A2 refresher, then B1 to C1. Ids carry them: `english-a2-unit-1-…`. */
 export const ENGLISH_LEVELS = ["A2", "B1", "B2", "C1"] as const;
 export type EnglishLevel = typeof ENGLISH_LEVELS[number];
+/** Topic tracks, which open once C1's units are done: C1 covers the grammar, so a track teaches the vocabulary and
+ *  reading of one field. They are studied in any order; ids carry them like levels: `english-it-unit-1-…`. */
+export const ENGLISH_TRACKS = ["IT", "BUSINESS", "ACADEMIC", "SOCIETY"] as const;
+export type EnglishTrack = typeof ENGLISH_TRACKS[number];
+/** Where a unit belongs: a level or a track. A unit's or lesson's `level` field holds it. */
+export const ENGLISH_STAGES = [...ENGLISH_LEVELS, ...ENGLISH_TRACKS] as const;
+export type EnglishStage = typeof ENGLISH_STAGES[number];
+export const isEnglishTrack = (stage: string): stage is EnglishTrack => ENGLISH_TRACKS.some(track => track === stage);
+export const isEnglishLevel = (stage: string): stage is EnglishLevel => ENGLISH_LEVELS.some(level => level === stage);
 
 export const PARTS_OF_SPEECH = [
   "noun", "verb", "adjective", "adverb", "preposition", "conjunction", "pronoun", "determiner",
@@ -33,17 +42,24 @@ export type DialogueLine = { speaker: string } & Bilingual;
 
 export type Question = { prompt: string; options: readonly string[]; correct: string; explanation: string };
 
+export const READING_KINDS = ["article", "email", "report", "documentation", "blog post", "interview", "guide", "case study"] as const;
+export type ReadingKind = typeof READING_KINDS[number];
+/** A track lesson's text. In its paragraphs, `[[term]]` or `[[shown text|term]]` marks a word of the lesson's
+ *  vocabulary (`term` is the vocabulary entry; `shown text` is how the sentence uses it, such as a plural). */
+export type Reading = { title: string; kind: ReadingKind; paragraphs: readonly string[]; summaryVi: string };
+
 /** What every page listing lessons needs; the lesson page also loads the body. */
 export type EnglishLessonSummary = {
-  id: string; slug: string; unitId: string; level: EnglishLevel; unitNumber: number; lessonNumber: number; isReview: boolean;
+  id: string; slug: string; unitId: string; level: EnglishStage; unitNumber: number; lessonNumber: number; isReview: boolean;
   title: string; titleVi: string;
   vocabulary: readonly EnglishWord[]; grammar: readonly GrammarPoint[]; examples: readonly Bilingual[]; dialogue: readonly DialogueLine[];
 };
-export type EnglishLessonBody = { objectives: readonly string[]; practice: readonly Question[]; challenge: readonly Question[] };
+/** `reading` is a track lesson's text (a level's lessons have none). */
+export type EnglishLessonBody = { objectives: readonly string[]; reading?: Reading; practice: readonly Question[]; challenge: readonly Question[] };
 export type EnglishLesson = EnglishLessonSummary & EnglishLessonBody;
 
 export type EnglishUnit = {
-  id: string; level: EnglishLevel; number: number; sequence: number; title: string; titleVi: string; description: string;
+  id: string; level: EnglishStage; number: number; sequence: number; title: string; titleVi: string; description: string;
   lessonIds: readonly string[]; assessmentId: string; published: boolean;
 };
 

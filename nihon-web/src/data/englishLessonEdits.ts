@@ -4,8 +4,8 @@ import type { EnglishLesson } from "../../../shared/course/english/schema.ts";
 // before the English course is loaded, and the course applies it as it loads (data/englishCourse.ts), so the English
 // course itself stays out of the start-up code.
 
-export const ENGLISH_EDITABLE_FIELDS = ["title", "titleVi", "objectives", "vocabulary", "grammar", "examples", "dialogue", "practice", "challenge"] as const;
-/** The part of an English lesson that can be edited in the admin area. */
+export const ENGLISH_EDITABLE_FIELDS = ["title", "titleVi", "objectives", "vocabulary", "grammar", "examples", "dialogue", "practice", "challenge", "reading"] as const;
+/** The part of an English lesson that can be edited in the admin area (`reading` only a track lesson has). */
 export type EditableEnglishLesson = Pick<EnglishLesson, typeof ENGLISH_EDITABLE_FIELDS[number]>;
 
 const published = new Map<string, EditableEnglishLesson>();
@@ -24,6 +24,6 @@ export const withPublishedEnglishEdit = (lesson: EnglishLesson): EnglishLesson =
 
 /** The editable part of a lesson, as it is in the course files. */
 export function editableEnglishLesson(lesson: EnglishLesson): EditableEnglishLesson {
-  const { title, titleVi, objectives, vocabulary, grammar, examples, dialogue, practice, challenge } = lesson;
-  return { title, titleVi, objectives, vocabulary, grammar, examples, dialogue, practice, challenge };
+  const { title, titleVi, objectives, vocabulary, grammar, examples, dialogue, practice, challenge, reading } = lesson;
+  return { title, titleVi, objectives, vocabulary, grammar, examples, dialogue, practice, challenge, ...(reading ? { reading } : {}) };
 }

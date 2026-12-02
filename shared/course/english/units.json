@@ -454,5 +454,81 @@
     ],
     "assessmentId": "english-c1-unit-6-assessment",
     "published": true
+  },
+  {
+    "id": "english-it-unit-1",
+    "level": "IT",
+    "number": 1,
+    "sequence": 401,
+    "title": "Life Online",
+    "titleVi": "Cuộc sống trên mạng",
+    "description": "Read about the technology of everyday life: smartphones, social media, online shopping, streaming and switching off.",
+    "lessonIds": [
+      "english-it-unit-1-smartphones",
+      "english-it-unit-1-social-media",
+      "english-it-unit-1-online-shopping",
+      "english-it-unit-1-streaming",
+      "english-it-unit-1-digital-detox",
+      "english-it-unit-1-review"
+    ],
+    "assessmentId": "english-it-unit-1-assessment",
+    "published": true
+  },
+  {
+    "id": "english-it-unit-2",
+    "level": "IT",
+    "number": 2,
+    "sequence": 402,
+    "title": "Staying Safe Online",
+    "titleVi": "An toàn trên mạng",
+    "description": "Read about protecting yourself online: passwords, scams, privacy, fake news and kindness behind the screen.",
+    "lessonIds": [
+      "english-it-unit-2-passwords",
+      "english-it-unit-2-scams",
+      "english-it-unit-2-privacy",
+      "english-it-unit-2-fake-news",
+      "english-it-unit-2-cyberbullying",
+      "english-it-unit-2-review"
+    ],
+    "assessmentId": "english-it-unit-2-assessment",
+    "published": true
+  },
+  {
+    "id": "english-it-unit-3",
+    "level": "IT",
+    "number": 3,
+    "sequence": 403,
+    "title": "Smart Technology",
+    "titleVi": "Công nghệ thông minh",
+    "description": "Read about the technology changing daily life: AI assistants, smart homes, self-driving cars, robots at work and the cloud.",
+    "lessonIds": [
+      "english-it-unit-3-ai-in-daily-life",
+      "english-it-unit-3-smart-homes",
+      "english-it-unit-3-self-driving-cars",
+      "english-it-unit-3-robots-at-work",
+      "english-it-unit-3-the-cloud",
+      "english-it-unit-3-review"
+    ],
+    "assessmentId": "english-it-unit-3-assessment",
+    "published": true
+  },
+  {
+    "id": "english-it-unit-4",
+    "level": "IT",
+    "number": 4,
+    "sequence": 404,
+    "title": "The Tech World",
+    "titleVi": "Thế giới công nghệ",
+    "description": "Read about the people and businesses behind technology: tech jobs, start-ups, remote work, app reviews and technology's cost to the planet.",
+    "lessonIds": [
+      "english-it-unit-4-tech-careers",
+      "english-it-unit-4-start-ups",
+      "english-it-unit-4-remote-work",
+      "english-it-unit-4-app-reviews",
+      "english-it-unit-4-e-waste",
+      "english-it-unit-4-review"
+    ],
+    "assessmentId": "english-it-unit-4-assessment",
+    "published": true
   }
 ]

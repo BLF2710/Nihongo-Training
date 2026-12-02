@@ -27,10 +27,11 @@ export function EnglishListeningCard({ exercise, isLast, onDone }: { exercise: E
   return <section className="rounded-2xl border border-gray-200 bg-white p-4 shadow-sm sm:p-6">
     <div className="flex flex-wrap items-center gap-3">
       <button className={`${button} border-emerald-300 text-emerald-800`} disabled={isPlaying} onClick={() => play()}>{isPlaying ? "Playing…" : "▶ Play"}</button>
-      <p className="text-sm text-gray-500">Listen as often as you like, then choose.</p>
+      <p className="hidden text-sm text-gray-500 sm:block">Listen as often as you like, then choose.</p>
     </div>
     {hasAudioFailed && <p role="alert" className="mt-3 rounded-xl bg-red-50 p-3 text-sm text-red-700">This browser could not play the audio.</p>}
-    <h2 className="mb-3 mt-4 text-lg font-bold">{exercise.question}</h2>
+    <h2 className={`mt-4 text-lg font-bold ${exercise.gapSentence ? "" : "mb-3"}`}>{exercise.question}</h2>
+    {exercise.gapSentence && <p lang="en-GB" className="mb-3 mt-1 text-sm text-gray-800 sm:text-base">{exercise.gapSentence}</p>}
     <div lang={choiceLanguage}><QuizChoices choices={[...exercise.choices]} selected={selected} disabled={selected !== null} onChoose={setSelected} /></div>
     {selected !== null && <div className="mt-4">
       <p role="status" className={`font-bold ${isCorrect ? "text-emerald-700" : "text-red-700"}`}>{isCorrect ? "Correct!" : <>Not quite. The answer is <span lang={choiceLanguage}>{exercise.answer}</span>.</>}</p>

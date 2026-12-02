@@ -5,6 +5,7 @@ import { recordActivity } from "../repositories/streak.repository";
 import { HttpError } from "../utils/http-error";
 import type { ActivitySource } from "../gamification/xpRules";
 import { rewardActivity } from "./gamification.service";
+import { ENGLISH_STAGE_PATTERN } from "../learning/englishStages";
 
 // An English review round is graded answer by answer on the server (english-review.service), and the browser reports
 // the finished round here, so it counts as a session like the others.
@@ -19,18 +20,18 @@ const LEVEL_KINDS: ReadonlySet<PracticeKind> = new Set(["mock-exam", "particles"
 const REWARD_SOURCE: Record<PracticeKind, ActivitySource | null> = { listening: "practice", speaking: "practice", reading: "practice", "mock-exam": null, particles: "game", errands: "game", battle: "game", review: "quiz" };
 const MAX_ANSWERED = 200;
 const SESSIONS_PER_HOUR = 60;
-// A Japanese unit, an English unit, or a whole English level (`english-a2`), which English practice may cover at once.
-const UNIT_SCOPE = /^(japanese-n[1-5]-unit-\d{1,2}|english-(a2|b1|b2|c1)(-unit-\d{1,2})?)$/;
+// The review here is the English one: its rounds cover an English unit, level or topic track.
+const ENGLISH_SCOPE = new RegExp(`^english-${ENGLISH_STAGE_PATTERN}(-unit-[0-9]{1,2})?$`);
+// A Japanese unit, or English practice's scope, which may be a whole English level or track (`english-a2`).
+const isUnitScope = (scope: string) => /^japanese-n[1-5]-unit-\d{1,2}$/.test(scope) || ENGLISH_SCOPE.test(scope);
 const LEVEL_SCOPE = /^N[1-5]$/;
-// The review here is the English one: its rounds cover an English unit or level.
-const ENGLISH_SCOPE = /^english-(a2|b1|b2|c1)(-unit-\d{1,2})?$/;
 
 const isKind = (value: unknown): value is PracticeKind => KINDS.some(kind => kind === value);
 /** Whether `scope` names what a session of `kind` covers: a course level, or a unit (or, for English, a level). */
 export function isPracticeScope(kind: PracticeKind, scope: unknown): boolean {
   if (typeof scope !== "string") return false;
   if (kind === "review") return ENGLISH_SCOPE.test(scope);
-  return LEVEL_KINDS.has(kind) ? LEVEL_SCOPE.test(scope) : UNIT_SCOPE.test(scope);
+  return LEVEL_KINDS.has(kind) ? LEVEL_SCOPE.test(scope) : isUnitScope(scope);
 }
 const whole = (value: unknown) => typeof value === "number" && Number.isInteger(value) ? value : NaN;
 

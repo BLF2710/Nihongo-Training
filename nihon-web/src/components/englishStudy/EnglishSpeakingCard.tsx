@@ -36,7 +36,8 @@ export function EnglishSpeakingCard({ exercise, isLast, canCheck, onDone }: { ex
     </div>}
     <p className="text-sm font-semibold text-emerald-700">{lead ? `Answer as ${exercise.speaker}` : "Say this aloud"}</p>
     <p lang="en-GB" className="mt-1 text-2xl font-black sm:text-3xl">{exercise.target}</p>
-    <p lang="vi" className="mt-1 text-gray-600">{exercise.vietnamese}</p>
+    {exercise.vietnamese && <p lang="vi" className="mt-1 text-gray-600">{exercise.vietnamese}</p>}
+    {exercise.source && <p className="mt-1 text-sm text-gray-500">From “<span lang="en-GB">{exercise.source}</span>”</p>}
     <div className="mt-4 flex flex-wrap gap-3">
       <button className={button} onClick={() => speakEnglish(exercise.target)}>🔊 Hear it</button>
       {canCheck && <button className={`${button} border-emerald-300 text-emerald-800`} disabled={isListening} onClick={listen}>{isListening ? "Listening…" : attempt ? "🎤 Try again" : "🎤 Start speaking"}</button>}

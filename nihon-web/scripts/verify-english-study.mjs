@@ -2,7 +2,7 @@
 // and the English mock exams' import rules (scripts/english-course/mockExam.ts). Run with --experimental-strip-types.
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { englishDeckItemIds, englishPracticeOfLevel, englishProgressByLevel, englishWordId, foldForSearch, searchWords, studyGrammarOf, studyWordsOf, unitsOfLevel } from "../src/lib/englishStudy.ts";
+import { areTopicTracksOpen, englishDeckItemIds, englishPracticeOfLevel, englishProgressByLevel, englishWordId, foldForSearch, searchWords, studyGrammarOf, studyWordsOf, unitsOfLevel } from "../src/lib/englishStudy.ts";
 import { matchEnglishSpeech, speechScore, speechWords } from "../src/lib/englishSpeechMatch.ts";
 import { buildEnglishListeningRound, buildEnglishSpeakingRound, ENGLISH_ROUND_SIZE, hasSkillMaterial, skillMaterialOf } from "../src/lib/englishSkillRounds.ts";
 import { editableEnglishLesson, ENGLISH_EDITABLE_FIELDS, withEnglishEdit } from "../src/data/englishLessonEdits.ts";
@@ -71,8 +71,10 @@ test("a lesson without an edit is left as it is", () => {
   assert.equal(withEnglishEdit(first, undefined), first);
 });
 
-test("the editable part of a lesson is exactly its editable fields", () => {
-  assert.deepEqual(Object.keys(editableEnglishLesson(first)).sort(), [...ENGLISH_EDITABLE_FIELDS].sort());
+test("the editable part of a lesson is exactly its editable fields, the reading only where it has one", () => {
+  const withReading = lesson("english-it-unit-1-read", { reading: { title: "T", kind: "article", paragraphs: ["P."], summaryVi: "S." } });
+  assert.deepEqual([Object.keys(editableEnglishLesson(withReading)).sort(), Object.keys(editableEnglishLesson(first)).sort()],
+    [[...ENGLISH_EDITABLE_FIELDS].sort(), ENGLISH_EDITABLE_FIELDS.filter(field => field !== "reading").sort()]);
 });
 
 const MOCK_EXAMS = [a2MockExam, b1MockExam, b2MockExam, c1MockExam];
@@ -157,6 +159,41 @@ test("a section without material is reported as empty", () => {
   assert.equal(hasSkillMaterial(skillMaterialOf([first]), "dialogue"), false);
 });
 
+// A topic track's reading feeds the Readings section.
+const reading = { title: "Phones", kind: "article", summaryVi: "Tóm tắt.", paragraphs: [
+  "Many of us [[reach for]] a phone before we get up in the morning. Then we [[scroll]] for a while.",
+  "Short. Apps are [[designed|design]] to keep us looking at the screen all day long.",
+] };
+const reader = lesson("english-it-unit-1-phones", { level: "IT", reading,
+  vocabulary: [word("reach for", "với lấy"), word("scroll", "cuộn"), word("design", "thiết kế")] });
+
+test("a reading gives each of its sentences, with the first lesson word cut out as a gap", () => {
+  const { readingLines } = skillMaterialOf([reader]);
+  assert.deepEqual(readingLines.map(line => line.gap?.shown ?? null), ["reach for", "scroll", null, "designed"]);
+  assert.deepEqual(readingLines[3].gap, { before: "Apps are ", shown: "designed", after: " to keep us looking at the screen all day long.", word: { english: "design", vietnamese: "thiết kế" } });
+});
+
+test("a reading's listening question plays the sentence and asks for the word in its gap", () => {
+  const exercises = buildEnglishListeningRound(skillMaterialOf([reader]), "reading");
+  assert.equal(exercises.length, 3);
+  assert.ok(exercises.every(exercise => exercise.choices.includes(exercise.answer) && exercise.gapSentence.includes("_____") && !exercise.gapSentence.includes(exercise.answer) && exercise.areChoicesEnglish));
+});
+
+test("a reading's sentence too long for a phone's screen is not asked as a gap", () => {
+  const long = { ...reading, paragraphs: [`We [[scroll]] ${"and scroll ".repeat(12)}all day.`, ...reading.paragraphs.slice(1)] };
+  const answers = buildEnglishListeningRound(skillMaterialOf([{ ...reader, reading: long }]), "reading").map(exercise => exercise.answer);
+  assert.deepEqual(answers.toSorted(), ["designed"]);
+});
+
+test("a reading's sentences are read aloud when they are neither too short nor too long", () => {
+  const targets = buildEnglishSpeakingRound(skillMaterialOf([reader]), "reading").map(exercise => exercise.target);
+  assert.deepEqual(targets.toSorted(), ["Apps are designed to keep us looking at the screen all day long.", "Many of us reach for a phone before we get up in the morning.", "Then we scroll for a while."]);
+});
+
+test("a level's lessons have no readings to practise", () => {
+  assert.deepEqual([hasSkillMaterial(skillMaterialOf([talking]), "reading"), hasSkillMaterial(skillMaterialOf([reader]), "reading")], [false, true]);
+});
+
 // The English study dashboard (lib/englishDashboard.ts).
 import { englishFocusUnit, englishNextStep, englishTodayPlan, englishUnitsOfLevel } from "../src/lib/englishDashboard.ts";
 
@@ -207,4 +244,18 @@ test("a level's practice lists listening, speaking and review in order, with acc
 
 test("a level with no practice lists none", () => {
   assert.deepEqual(englishPracticeOfLevel([{ kind: "listening", level: "B1", sessions: 1, answered: 5, correct: 5 }], "C1"), []);
+});
+
+const unitOf = (id, completed, allowed = true) => ({ id, completed, allowed });
+
+test("the topic tracks are locked until C1's last unit is completed", () => {
+  assert.equal(areTopicTracksOpen([unitOf("english-c1-unit-5", true), unitOf("english-c1-unit-6", false), unitOf("english-it-unit-1", false, false)]), false);
+});
+
+test("the topic tracks open once C1's last unit is completed", () => {
+  assert.equal(areTopicTracksOpen([unitOf("english-c1-unit-5", true), unitOf("english-c1-unit-6", true), unitOf("japanese-n5-unit-1", false)]), true);
+});
+
+test("a track unit the server already opens opens the tracks", () => {
+  assert.equal(areTopicTracksOpen([unitOf("english-c1-unit-6", false), unitOf("english-it-unit-1", false, true)]), true);
 });

@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from "react";
-import type { EnglishLevel } from "../../../shared/course/english/schema.ts";
+import { ENGLISH_STAGES } from "../../../shared/course/english/schema.ts";
+import type { EnglishLevel, EnglishTrack } from "../../../shared/course/english/schema.ts";
 
 // The course level a learner is currently browsing. It is a viewing preference kept in this browser, one per course
 // language: it filters what the Lessons and Kanji pages show and never changes saved progress. COURSE_LEVELS are the
@@ -19,10 +20,19 @@ export const ENGLISH_COURSE_LEVELS = [
   { id: "B2", title: "Speak Naturally", blurb: "Use phrasal verbs, collocations and the right register for work and study.", action: "Push to B2" },
   { id: "C1", title: "Master the Details", blurb: "Read and write demanding texts and express fine shades of meaning.", action: "Explore C1" },
 ] as const satisfies readonly { id: EnglishLevel; title: string; blurb: string; action: string }[];
-export type EnglishCourseLevel = typeof ENGLISH_COURSE_LEVELS[number]["id"];
+/** The English topic tracks, which open once C1's units are done; `badge` stands for the track where a level shows
+ *  its id. Chosen like a level: the pages then show the track. */
+export const ENGLISH_TRACK_INFO = [
+  { id: "IT", badge: "💻", title: "IT & Technology", blurb: "Read about the technology in everyday life: phones, the internet, online safety and AI.", action: "Study IT" },
+  { id: "BUSINESS", badge: "💼", title: "Business & Work", blurb: "Meetings, emails, negotiation and finance: the English of the workplace.", action: "Study business" },
+  { id: "ACADEMIC", badge: "🎓", title: "Academic & Science", blurb: "Lectures, research papers and academic reading, with the vocabulary of science.", action: "Study academic" },
+  { id: "SOCIETY", badge: "🌍", title: "Health, Travel & Society", blurb: "Health, travel, the environment and the news: English for the world around you.", action: "Study society" },
+] as const satisfies readonly { id: EnglishTrack; badge: string; title: string; blurb: string; action: string }[];
+/** What the English pages can show: a level or a topic track. */
+export type EnglishCourseLevel = typeof ENGLISH_COURSE_LEVELS[number]["id"] | typeof ENGLISH_TRACK_INFO[number]["id"];
 /** A level of either course. */
 export type StudyLevel = CourseLevel | EnglishCourseLevel;
-export type StudyLevelInfo = { id: StudyLevel; title: string; blurb: string; action: string };
+export type StudyLevelInfo = { id: StudyLevel; title: string; blurb: string; action: string; badge?: string };
 
 /** The course languages with levels. Any other language has no course yet. */
 export type CourseLanguage = "japanese" | "english";
@@ -77,7 +87,7 @@ export const unitLabel = (unit: { id: string; number: number }) => `${levelOfId(
 // ---- The English course: its own saved level, so switching course language keeps each choice.
 const ENGLISH_KEY = "course_level_english";
 const DEFAULT_ENGLISH_LEVEL: EnglishCourseLevel = "A2";
-export const isEnglishCourseLevel = (value: unknown): value is EnglishCourseLevel => ENGLISH_COURSE_LEVELS.some(level => level.id === value);
+export const isEnglishCourseLevel = (value: unknown): value is EnglishCourseLevel => ENGLISH_STAGES.some(stage => stage === value);
 
 export function getEnglishCourseLevel(): EnglishCourseLevel {
   try {
@@ -93,9 +103,11 @@ export function setEnglishCourseLevel(level: EnglishCourseLevel) {
 
 export const useEnglishCourseLevel = () => useSyncExternalStore(subscribe, getEnglishCourseLevel, () => DEFAULT_ENGLISH_LEVEL);
 
-/** English ids carry their level too: `english-a2-unit-1-introductions`. */
+const ENGLISH_STAGE_IN_ID = new RegExp(`^english-(${ENGLISH_STAGES.join("|").toLowerCase()})-unit-`);
+
+/** English ids carry their level or track too: `english-a2-unit-1-introductions`, `english-it-unit-1-…`. */
 export function englishLevelOfId(id: string): EnglishCourseLevel | null {
-  const level = /^english-(a2|b1|b2|c1)-unit-/.exec(id)?.[1].toUpperCase();
+  const level = ENGLISH_STAGE_IN_ID.exec(id)?.[1]?.toUpperCase();
   return isEnglishCourseLevel(level) ? level : null;
 }
 
@@ -104,6 +116,12 @@ export const studyLevelOfId = (id: string): StudyLevel | null => levelOfId(id) ?
 
 /** The levels of a course language, in order. */
 export const levelsOf = (language: CourseLanguage): readonly StudyLevelInfo[] => language === "english" ? ENGLISH_COURSE_LEVELS : COURSE_LEVELS;
+
+/** The topic tracks of a course language: the English course's after C1; the Japanese course has none. */
+export const tracksOf = (language: CourseLanguage): readonly StudyLevelInfo[] => language === "english" ? ENGLISH_TRACK_INFO : [];
+
+/** A level's or track's name as a page heading shows it: "C1", or a track's title. */
+export const englishStageName = (stage: EnglishCourseLevel) => ENGLISH_TRACK_INFO.find(track => track.id === stage)?.title ?? stage;
 
 /** The level being browsed in a course language. */
 export function useStudyLevel(language: CourseLanguage): StudyLevel {

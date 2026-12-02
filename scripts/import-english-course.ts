@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Imports the English course (docs/curriculum/english/<level>/blueprint.ts, unit-<n>.ts and mock-exam.ts) into the
+// Imports the English course (docs/curriculum/english/<level or track>/blueprint.ts, unit-<n>.ts and mock-exam.ts) into the
 // site's data:
 //
 //   node --experimental-strip-types scripts/import-english-course.ts [--dry-run]    (npm run course:import-english)
@@ -9,7 +9,7 @@
 import { existsSync, mkdirSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { ENGLISH_LEVELS } from "../shared/course/english/schema.ts";
+import { ENGLISH_STAGES } from "../shared/course/english/schema.ts";
 import { buildEnglishCourse } from "./english-course/build.ts";
 import { buildMockExam, mockExamErrors } from "./english-course/mockExam.ts";
 import type { MockExamSource } from "./english-course/mockExam.ts";
@@ -38,7 +38,7 @@ async function exportOf<T>(file: string, name: string): Promise<T> {
 }
 
 async function readSources(): Promise<{ blueprints: LevelBlueprint[]; units: UnitSource[]; mockExams: { file: string; exam: MockExamSource; level: string }[] }> {
-  const levels = ENGLISH_LEVELS.map(level => ({ level, folder: join(sourceRoot, level.toLowerCase()) })).filter(({ folder }) => existsSync(folder));
+  const levels = ENGLISH_STAGES.map(level => ({ level, folder: join(sourceRoot, level.toLowerCase()) })).filter(({ folder }) => existsSync(folder));
   const blueprints = await Promise.all(levels.map(({ folder }) => exportOf<LevelBlueprint>(join(folder, "blueprint.ts"), "blueprint")));
   const unitFiles = levels.flatMap(({ folder }) => readdirSync(folder).filter(name => UNIT_FILE.test(name)).map(name => join(folder, name)));
   const units = await Promise.all(unitFiles.map(file => exportOf<UnitSource>(file, "unit")));

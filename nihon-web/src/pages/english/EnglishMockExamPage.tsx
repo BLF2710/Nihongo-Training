@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import englishExams from "../../../../shared/course/english/mock-exams.json";
-import type { EnglishLevel, EnglishMockExam, EnglishMockGroup, EnglishMockQuestion } from "../../../../shared/course/english/schema.ts";
+import type { EnglishMockExam, EnglishMockGroup, EnglishMockQuestion } from "../../../../shared/course/english/schema.ts";
 import { apiErrorMessage } from "../../api/errors";
 import { fetchMockHistory, submitMockExam } from "../../api/mockExams";
 import type { MockHistory } from "../../api/mockExams";
@@ -12,11 +12,13 @@ import { useActivityTitle } from "../../context/ActivityContext";
 import { gradeMockExam, levelReached, questionsOf } from "../../data/mockExams";
 import type { MockResult } from "../../data/mockExams";
 import { englishLevelOfId, useEnglishCourseLevel } from "../../lib/courseLevel";
+import { isEnglishTrack } from "../../../../shared/course/english/schema.ts";
+import type { EnglishStage } from "../../../../shared/course/english/schema.ts";
 
 // An English level's mock exam (/english/mock-exam): vocabulary, grammar and reading, timed. One question is shown at
 // a time (with its passage beside it), so the exam fits one screen. The browser shows the result at once; the server
 // grades it again and saves it, with its mistakes, like the Japanese mock exams.
-const EXAMS = englishExams as unknown as Partial<Record<EnglishLevel, EnglishMockExam>>;   // written by the importer, which validates it
+const EXAMS = englishExams as unknown as Partial<Record<EnglishStage, EnglishMockExam>>;   // written by the importer, which validates it; the topic tracks have none
 const SECONDS_PER_MINUTE = 60, LAST_MINUTES = 5 * SECONDS_PER_MINUTE, TICK_MS = 1000;
 const primary = `rounded-xl bg-emerald-600 px-5 py-2.5 font-bold text-white hover:bg-emerald-700 disabled:opacity-50 ${focusRing}`;
 const secondary = `rounded-xl border border-gray-200 bg-white px-5 py-2.5 font-semibold hover:bg-gray-50 ${focusRing}`;
@@ -53,7 +55,7 @@ export default function EnglishMockExamPage() {
   }, []);
   const levelUnits = (units ?? []).filter(unit => englishLevelOfId(unit.id) === level && !unit.isPlaceholder);
   return <EnglishStudyFrame title="Mock exam" titleVi="Thi thử" level={level} intro="A timed practice test over every unit of the level. It is not an official exam.">
-    {!exam ? <EmptyNotice>The {level} mock exam is not available yet.</EmptyNotice> : <>
+    {!exam ? <EmptyNotice>{isEnglishTrack(level) ? "Topic tracks have no mock exam: each unit ends with its unit test." : `The ${level} mock exam is not available yet.`}</EmptyNotice> : <>
       {error && <p role="alert" className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">{error}</p>}
       {!units && !error && <p role="status" className="text-gray-500">Loading your units…</p>}
       {units && !levelReached(levelUnits) && <EmptyNotice>🔒 The mock exam opens when you reach the last unit of {level}. It covers every unit, so it's best taken at the end. <Link to="/lessons" className="font-bold text-emerald-700 underline">Go to lessons →</Link></EmptyNotice>}

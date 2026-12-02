@@ -1,12 +1,13 @@
 // Turns the English course's blueprints and unit sources into the site's data. Pure: the importer
 // (scripts/import-english-course.ts) reads the sources and writes the result.
-import { ENGLISH_LEVELS } from "../../shared/course/english/schema.ts";
-import type { EnglishAssessment, EnglishLesson, EnglishLevel, EnglishUnit, Question } from "../../shared/course/english/schema.ts";
+import { ENGLISH_STAGES } from "../../shared/course/english/schema.ts";
+import type { EnglishAssessment, EnglishLesson, EnglishStage, EnglishUnit, Question } from "../../shared/course/english/schema.ts";
 import { shuffledOptions } from "./optionOrder.ts";
 import type { LessonSource, LevelBlueprint, UnitSource } from "./source.ts";
 import { unitErrors } from "./validate.ts";
 
-/** Units are ordered across levels by sequence: a level's units come after every unit of the levels before it. */
+/** Units are ordered by sequence: a level's units come after every unit of the levels before it, and the topic
+ *  tracks after C1, each in its own span. */
 const UNITS_PER_LEVEL_SPAN = 100;
 const PASS_PERCENT = 80;
 const LESSON_KEY = /^[a-z0-9]+(-[a-z0-9]+)*$/;
@@ -14,10 +15,10 @@ const LESSON_KEY = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 export type EnglishCourse = { units: EnglishUnit[]; lessons: EnglishLesson[]; assessments: EnglishAssessment[] };
 export type BuildResult = { course: EnglishCourse; errors: string[] };
 
-export const unitIdOf = (level: EnglishLevel, number: number) => `english-${level.toLowerCase()}-unit-${number}`;
-export const lessonIdOf = (level: EnglishLevel, number: number, key: string) => `${unitIdOf(level, number)}-${key}`;
-const slugOf = (level: EnglishLevel, number: number, key: string) => `${level.toLowerCase()}-unit-${number}-${key}`;
-const assessmentIdOf = (level: EnglishLevel, number: number) => `${unitIdOf(level, number)}-assessment`;
+export const unitIdOf = (level: EnglishStage, number: number) => `english-${level.toLowerCase()}-unit-${number}`;
+export const lessonIdOf = (level: EnglishStage, number: number, key: string) => `${unitIdOf(level, number)}-${key}`;
+const slugOf = (level: EnglishStage, number: number, key: string) => `${level.toLowerCase()}-unit-${number}-${key}`;
+const assessmentIdOf = (level: EnglishStage, number: number) => `${unitIdOf(level, number)}-assessment`;
 
 function blueprintErrors(blueprint: LevelBlueprint): string[] {
   const numbers = blueprint.units.map(unit => unit.number);
@@ -64,7 +65,7 @@ export function buildEnglishCourse(blueprints: readonly LevelBlueprint[], source
   });
   const units = blueprints.flatMap(blueprint => blueprint.units.map((unit): EnglishUnit => ({
     id: unitIdOf(blueprint.level, unit.number), level: blueprint.level, number: unit.number,
-    sequence: ENGLISH_LEVELS.indexOf(blueprint.level) * UNITS_PER_LEVEL_SPAN + unit.number,
+    sequence: ENGLISH_STAGES.indexOf(blueprint.level) * UNITS_PER_LEVEL_SPAN + unit.number,
     title: unit.title, titleVi: unit.titleVi, description: unit.description,
     lessonIds: unit.lessons.map(lesson => lessonIdOf(blueprint.level, unit.number, lesson.key)),
     assessmentId: assessmentIdOf(blueprint.level, unit.number),

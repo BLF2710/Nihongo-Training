@@ -1,4 +1,5 @@
 import { pool } from "../config/db";
+import { ENGLISH_STAGE_PATTERN } from "../learning/englishStages";
 
 // A learner's weeks start on Monday in their own time zone.
 const zone = "COALESCE((SELECT time_zone FROM user_profiles WHERE user_id = $1), 'UTC')";
@@ -31,12 +32,13 @@ export async function summarizePracticeSessions(userId: number): Promise<{ kind:
 
 export type EnglishPracticeRow = { kind: string; level: string; sessions: number; answered: number; correct: number; lastPractisedAt: Date };
 
-/** The English course's practice sessions (listening, speaking, review rounds) per kind and level (A2–C1). */
+/** The English course's practice sessions (listening, speaking, review rounds) per kind and level (A2–C1) or topic
+ *  track (IT, …). The pattern is a constant, not input. */
 export async function summarizeEnglishPractice(userId: number): Promise<EnglishPracticeRow[]> {
   const result = await pool.query(
-    `SELECT kind, UPPER(SUBSTRING(scope FROM '^english-(a2|b1|b2|c1)')) AS level, COUNT(*)::int AS sessions,
+    `SELECT kind, UPPER(SUBSTRING(scope FROM '^english-${ENGLISH_STAGE_PATTERN}')) AS level, COUNT(*)::int AS sessions,
             SUM(answered)::int AS answered, SUM(correct)::int AS correct, MAX(created_at) AS last_practised_at
-       FROM practice_sessions WHERE user_id = $1 AND scope ~ '^english-(a2|b1|b2|c1)'
+       FROM practice_sessions WHERE user_id = $1 AND scope ~ '^english-${ENGLISH_STAGE_PATTERN}'
       GROUP BY kind, level ORDER BY level, kind`, [userId]);
   return result.rows.map(row => ({ kind: row.kind, level: row.level, sessions: row.sessions, answered: row.answered, correct: row.correct, lastPractisedAt: row.last_practised_at }));
 }

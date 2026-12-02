@@ -38,17 +38,20 @@ export function GrammarPointPanel({ point }: { point: GrammarPoint }) {
   </div>;
 }
 
-/** The lesson's grammar, one point at a time (a tab each), explained in English or, with the switch, Vietnamese. */
-export function GrammarStep({ points }: { points: readonly GrammarPoint[] }) {
+const GRAMMAR_HEADING: Bilingual = { english: "Grammar", vietnamese: "Ngữ pháp" };
+
+/** The lesson's grammar, one point at a time (a tab each), explained in English or, with the switch, Vietnamese. A
+ *  track lesson shows its points under its own heading ("Language in use"). */
+export function GrammarStep({ points, heading = GRAMMAR_HEADING }: { points: readonly GrammarPoint[]; heading?: Bilingual }) {
   const [shownIndex, setShownIndex] = useState(0);
   const tabsId = useId();
   const shown = points[shownIndex] ?? points[0];
   return <div>
     <div className="flex flex-wrap items-center justify-end gap-3 sm:justify-between">
-      <h2 className="sr-only text-xl font-black sm:not-sr-only sm:text-2xl">Grammar <span lang="vi" className="text-base font-semibold text-gray-500">· Ngữ pháp</span></h2>
+      <h2 className="sr-only text-xl font-black sm:not-sr-only sm:text-2xl">{heading.english} <span lang="vi" className="text-base font-semibold text-gray-500">· {heading.vietnamese}</span></h2>
       <ExplanationSwitch />
     </div>
-    <div role="tablist" aria-label="Grammar points" className="mt-2 flex flex-wrap gap-2 sm:mt-3">{points.map((point, index) =>
+    <div role="tablist" aria-label={`${heading.english} points`} className="mt-2 flex flex-wrap gap-2 sm:mt-3">{points.map((point, index) =>
       <button key={point.title} type="button" role="tab" id={`${tabsId}-tab-${index}`} aria-selected={index === shownIndex} aria-controls={`${tabsId}-panel`}
         onClick={() => setShownIndex(index)}
         className={`rounded-full border px-4 py-1.5 text-sm font-bold focus-visible:outline-2 focus-visible:outline-emerald-600 ${index === shownIndex ? "border-indigo-600 bg-indigo-600 text-white" : "border-gray-200 bg-white text-gray-700 hover:border-indigo-300"}`}>

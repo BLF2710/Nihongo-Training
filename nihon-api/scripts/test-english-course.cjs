@@ -75,3 +75,44 @@ test("the notebook's course is japanese, english, or both when not given; anythi
   assert.deepEqual([toMistakeCourse("english"), toMistakeCourse("japanese"), toMistakeCourse(undefined)], ["english", "japanese", null]);
   assert.throws(() => toMistakeCourse("french"), /Unknown course/);
 });
+
+// Topic tracks (docs/ENGLISH.md): after C1, each track is its own chain of units.
+const { ENGLISH_LEVEL_IDS, ENGLISH_TRACK_IDS, englishTrackOf } = require("../src/learning/englishStages");
+const { previousUnitIdOf } = require("../src/data/imported-course");
+
+test("the API's English levels and tracks are the course's", () => {
+  const schema = require("node:fs").readFileSync(require("node:path").join(__dirname, "../../shared/course/english/schema.ts"), "utf8");
+  const listOf = name => { const start = schema.indexOf(`${name} = [`); return [...schema.slice(start, schema.indexOf("]", start)).matchAll(/"([^"]+)"/g)].map(match => match[1].toLowerCase()); };
+  assert.deepEqual([[...ENGLISH_LEVEL_IDS], [...ENGLISH_TRACK_IDS]], [listOf("ENGLISH_LEVELS"), listOf("ENGLISH_TRACKS")]);
+});
+
+test("a track's id names its track, and a level's names none", () => {
+  assert.deepEqual(["english-it-unit-2-apis", "english-c1-unit-6", "japanese-n5-unit-1"].map(englishTrackOf), ["it", null, null]);
+});
+
+test("a track's level and unit are read from its ids", () => {
+  assert.deepEqual(["english-it-unit-2-apis", "english-business-unit-1"].map(courseLevelOf), ["IT", "BUSINESS"]);
+});
+
+const chain = ["english-c1-unit-5", "english-c1-unit-6", "english-it-unit-1", "english-it-unit-2", "english-business-unit-1"].map(id => ({ id }));
+
+test("a track's first unit waits on the levels' last unit", () => {
+  assert.equal(previousUnitIdOf(chain, 2), "english-c1-unit-6");
+});
+
+test("another track's first unit waits on C1 too, not on the track before it", () => {
+  assert.equal(previousUnitIdOf(chain, 4), "english-c1-unit-6");
+});
+
+test("a later unit of a track waits on the unit before it in the track", () => {
+  assert.equal(previousUnitIdOf(chain, 3), "english-it-unit-1");
+});
+
+test("a level's unit still waits on the unit before it", () => {
+  assert.equal(previousUnitIdOf(chain, 1), "english-c1-unit-5");
+});
+
+test("practice and review may be saved for a track or a track's unit", () => {
+  const { isPracticeScope } = require("../src/services/practice-activity.service");
+  assert.deepEqual(["english-it", "english-it-unit-2", "english-cooking"].flatMap(scope => [isPracticeScope("listening", scope), isPracticeScope("review", scope)]), [true, true, true, true, false, false]);
+});

@@ -13,15 +13,18 @@ import { useCompletedLessonIds } from "./useCompletedLessonIds";
 import { useEnglishStudyScope } from "./useEnglishStudyScope";
 
 // English listening and speaking (/english/listening, /english/speaking): rounds made from the words, example
-// sentences and conversations of the learner's completed lessons, for one unit or the whole level. A finished round
+// sentences, conversations and (in a topic track) readings of the learner's completed lessons, for one unit or the whole level. A finished round
 // counts toward the daily streak, like the Japanese practice.
 
 const COPY: Record<EnglishSkill, { title: string; titleVi: string; intro: string }> = {
-  listening: { title: "Listening", titleVi: "Nghe", intro: "Hear words, sentences and conversations from your lessons, then choose what you heard." },
-  speaking: { title: "Speaking", titleVi: "Nói", intro: "Say words, sentences and replies from your lessons aloud. Your speech is checked in British English." },
+  listening: { title: "Listening", titleVi: "Nghe", intro: "Hear words, sentences, conversations and readings from your lessons, then choose what you heard." },
+  speaking: { title: "Speaking", titleVi: "Nói", intro: "Say words, sentences, replies and lines of your readings aloud. Your speech is checked in British English." },
 };
 const SKILLS: readonly EnglishSkill[] = ["listening", "speaking"];
-const tab = (isChosen: boolean) => `rounded-xl border px-3 py-1.5 text-sm font-bold ${focusRing} ${isChosen ? "border-emerald-600 bg-emerald-600 text-white" : "border-gray-200 bg-white hover:border-emerald-300"}`;
+// Readings come only from topic track lessons, so a level shows no Readings button at all.
+const sectionsOf = (material: EnglishSkillMaterial) => ENGLISH_SKILL_SECTIONS.filter(({ key }) => key !== "reading" || hasSkillMaterial(material, key));
+// Small enough on a phone that all four sections fit on one row.
+const tab = (isChosen: boolean) => `rounded-xl border px-2 py-1.5 text-xs font-bold sm:px-3 sm:text-sm ${focusRing} ${isChosen ? "border-emerald-600 bg-emerald-600 text-white" : "border-gray-200 bg-white hover:border-emerald-300"}`;
 
 export default function EnglishSkillPage({ skill }: { skill: EnglishSkill }) {
   const { title, titleVi, intro } = COPY[skill];
@@ -41,7 +44,7 @@ export default function EnglishSkillPage({ skill }: { skill: EnglishSkill }) {
     {!completed && !error && <p role="status" className="text-gray-500">Loading your lessons…</p>}
     {completed && !hasSkillMaterial(material, "vocabulary") && <EmptyNotice>Complete a lesson {unitId === "all" ? `of ${level}` : "of this unit"} first: its words, sentences and conversations then appear here. <Link to="/lessons" className="font-bold text-emerald-700 underline">Go to lessons →</Link></EmptyNotice>}
     {hasSkillMaterial(material, "vocabulary") && <>
-      <div role="group" aria-label="What to practise" className="mb-3 flex flex-wrap gap-2">{ENGLISH_SKILL_SECTIONS.map(({ key, label }) =>
+      <div role="group" aria-label="What to practise" className="mb-3 flex flex-wrap gap-1.5 sm:gap-2">{sectionsOf(material).map(({ key, label }) =>
         <button key={key} type="button" aria-pressed={section === key} disabled={!hasSkillMaterial(material, key)} onClick={() => { setSection(key); setRound(value => value + 1); }} className={tab(section === key)}>{label}</button>)}
       </div>
       {!canHear && <p role="alert" className="mb-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">This browser can't read English aloud, so {skill === "listening" ? "listening practice won't work here" : "you can't hear the model pronunciation"}.</p>}

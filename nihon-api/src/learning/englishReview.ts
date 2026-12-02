@@ -1,6 +1,7 @@
 // The English review (/english/review): rounds of questions drawn from the learner's completed English lessons (their
 // practice and challenge questions, and "What does … mean?" for every word they teach), for one unit or a whole level,
 // graded here on the server. Pure: the service passes in the lessons and the randomness.
+import { ENGLISH_STAGE_PATTERN } from "./englishStages";
 
 /** What a review needs of an English lesson (shared/course/english/lessons.json, with any published edit applied). */
 export type ReviewLesson = {
@@ -15,8 +16,8 @@ export type PresentedReviewQuestion = { id: string; prompt: string; options: str
 /** A question with its answer, as it is graded. */
 export type ReviewQuestion = PresentedReviewQuestion & { correct: string; explanation: string };
 
-/** A unit (`english-a2-unit-3`) or a whole level (`english-a2`), the cumulative review. */
-const SCOPE = /^english-(a2|b1|b2|c1)(-unit-\d{1,2})?$/;
+/** A unit (`english-a2-unit-3`) or a whole level or track (`english-a2`, `english-it`), the cumulative review. */
+const SCOPE = new RegExp(`^english-${ENGLISH_STAGE_PATTERN}(-unit-[0-9]{1,2})?$`);
 export const QUESTIONS_PER_ROUND = 10;
 const WORD_OPTIONS = 4;
 /** `<lesson id>:practice-<n>`, `<lesson id>:challenge-<n>` or `<lesson id>:word-<n>`, counted from 1. */
