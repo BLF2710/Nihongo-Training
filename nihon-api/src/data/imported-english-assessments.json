@@ -5206,5 +5206,3725 @@
         "explanation": "It would help if + past simple."
       }
     ]
+  },
+  {
+    "id": "english-business-unit-1-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "vacancy",
+        "prompt": "A job that is available for someone to do is a…",
+        "options": [
+          "benefit",
+          "vacation",
+          "vacancy",
+          "salary"
+        ],
+        "correctIndex": 2,
+        "explanation": "Vacancy."
+      },
+      {
+        "id": "apply-for",
+        "prompt": "Complete: I'd like to apply ___ the position of receptionist.",
+        "options": [
+          "at",
+          "on",
+          "for",
+          "to"
+        ],
+        "correctIndex": 2,
+        "explanation": "Apply for a job."
+      },
+      {
+        "id": "an-advantage",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Experience abroad would be an advantage.",
+          "Experience abroad would be a advantage.",
+          "Experience abroad would advantage.",
+          "Experience abroad would be advantage."
+        ],
+        "correctIndex": 0,
+        "explanation": "Would be an advantage."
+      },
+      {
+        "id": "shortlist",
+        "prompt": "Complete: Six applicants were ___ for interview.",
+        "options": [
+          "listed short",
+          "short",
+          "shortened",
+          "shortlisted"
+        ],
+        "correctIndex": 3,
+        "explanation": "Shortlist."
+      },
+      {
+        "id": "tailor",
+        "prompt": "Complete: You should ___ your CV to each job.",
+        "options": [
+          "tailor",
+          "fit",
+          "suit",
+          "sew"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tailor = change something to suit a purpose."
+      },
+      {
+        "id": "increased-by",
+        "prompt": "Complete: I increased online sales ___ thirty per cent.",
+        "options": [
+          "of",
+          "for",
+          "with",
+          "by"
+        ],
+        "correctIndex": 3,
+        "explanation": "Increase by + number."
+      },
+      {
+        "id": "referee",
+        "prompt": "A former manager who describes your work to a new employer is your…",
+        "options": [
+          "recruiter",
+          "referee",
+          "candidate",
+          "interviewer"
+        ],
+        "correctIndex": 1,
+        "explanation": "Referee."
+      },
+      {
+        "id": "one-of-my-strengths",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "One of my strengths is patience.",
+          "One of my strength is patience.",
+          "One of my strengths are patience.",
+          "One my strengths is patience."
+        ],
+        "correctIndex": 0,
+        "explanation": "One of + plural noun + is."
+      },
+      {
+        "id": "turn-down",
+        "prompt": "Complete: He ___ down the offer because the pay was too low.",
+        "options": [
+          "turned",
+          "put",
+          "got",
+          "let"
+        ],
+        "correctIndex": 0,
+        "explanation": "Turn down = refuse."
+      },
+      {
+        "id": "follow-up",
+        "prompt": "Complete: Send an email to follow ___ after the interview.",
+        "options": [
+          "out",
+          "on",
+          "up",
+          "after"
+        ],
+        "correctIndex": 2,
+        "explanation": "Follow up."
+      },
+      {
+        "id": "probation",
+        "prompt": "The first months of a job, when your employer checks you are suitable, are your…",
+        "options": [
+          "notice",
+          "probation period",
+          "contract",
+          "induction"
+        ],
+        "correctIndex": 1,
+        "explanation": "Probation period."
+      },
+      {
+        "id": "dont-hesitate",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Don't hesitate to contact me.",
+          "Don't hesitate for contact me.",
+          "Don't hesitate contact me.",
+          "Don't hesitate contacting me."
+        ],
+        "correctIndex": 0,
+        "explanation": "Don't hesitate to + base verb."
+      },
+      {
+        "id": "settle-in",
+        "prompt": "Complete: How are you settling ___ at your new job?",
+        "options": [
+          "into",
+          "in",
+          "down",
+          "on"
+        ],
+        "correctIndex": 1,
+        "explanation": "Settle in."
+      },
+      {
+        "id": "first-name-terms",
+        "prompt": "Complete: We're all on first-name ___ with the director.",
+        "options": [
+          "terms",
+          "names",
+          "basis",
+          "levels"
+        ],
+        "correctIndex": 0,
+        "explanation": "On first-name terms."
+      },
+      {
+        "id": "whereas",
+        "prompt": "Complete: In Vietnam we tend to use titles, ___ here people use first names.",
+        "options": [
+          "so that",
+          "whereas",
+          "because",
+          "unless"
+        ],
+        "correctIndex": 1,
+        "explanation": "Whereas joins a contrast."
+      }
+    ]
+  },
+  {
+    "id": "english-business-unit-2-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "attachment",
+        "prompt": "A file sent together with an email is an…",
+        "options": [
+          "extension",
+          "agenda",
+          "attachment",
+          "inbox"
+        ],
+        "correctIndex": 2,
+        "explanation": "Attachment."
+      },
+      {
+        "id": "look-forward-to",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I'm look forward to meeting you.",
+          "I look forward to meet you.",
+          "I look forward meeting you.",
+          "I look forward to meeting you."
+        ],
+        "correctIndex": 3,
+        "explanation": "Look forward to + -ing."
+      },
+      {
+        "id": "copy-in",
+        "prompt": "Complete: Please ___ me in on your reply to the client.",
+        "options": [
+          "copy",
+          "send",
+          "put",
+          "add"
+        ],
+        "correctIndex": 0,
+        "explanation": "Copy someone in."
+      },
+      {
+        "id": "get-back-to",
+        "prompt": "Complete: I'll get back ___ you this afternoon.",
+        "options": [
+          "to",
+          "for",
+          "at",
+          "with"
+        ],
+        "correctIndex": 0,
+        "explanation": "Get back to someone."
+      },
+      {
+        "id": "minutes",
+        "prompt": "A written record of what was decided at a meeting is the…",
+        "options": [
+          "handout",
+          "agenda",
+          "minutes",
+          "draft"
+        ],
+        "correctIndex": 2,
+        "explanation": "Minutes."
+      },
+      {
+        "id": "sorry-to-interrupt",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Sorry for interrupt, but I have a question.",
+          "Sorry interrupt, but I have a question.",
+          "Sorry to interrupting, but I have a question.",
+          "Sorry to interrupt, but I have a question."
+        ],
+        "correctIndex": 3,
+        "explanation": "Sorry to + base verb."
+      },
+      {
+        "id": "run-over",
+        "prompt": "Complete: The meeting ran ___ by forty minutes.",
+        "options": [
+          "off",
+          "out",
+          "up",
+          "over"
+        ],
+        "correctIndex": 3,
+        "explanation": "Run over = last longer than planned."
+      },
+      {
+        "id": "put-through",
+        "prompt": "Complete: Hold on, I'll put you ___ to Mr Hall.",
+        "options": [
+          "over",
+          "on",
+          "through",
+          "across"
+        ],
+        "correctIndex": 2,
+        "explanation": "Put someone through."
+      },
+      {
+        "id": "this-is-speaking",
+        "prompt": "What do you say when you answer the phone at work?",
+        "options": [
+          "Good morning, Lan speaking.",
+          "Good morning, I am speaking Lan.",
+          "Good morning, here speaks Lan.",
+          "Good morning, it speaks Lan."
+        ],
+        "correctIndex": 0,
+        "explanation": "Name + speaking (or this is… speaking)."
+      },
+      {
+        "id": "break-up",
+        "prompt": "Complete: Sorry, you're breaking ___. Can you call me back?",
+        "options": [
+          "out",
+          "down",
+          "up",
+          "off"
+        ],
+        "correctIndex": 2,
+        "explanation": "Break up = the voice becomes unclear."
+      },
+      {
+        "id": "rehearse",
+        "prompt": "To practise a talk before giving it for real is to…",
+        "options": [
+          "deliver",
+          "wrap up",
+          "rehearse",
+          "outline"
+        ],
+        "correctIndex": 2,
+        "explanation": "Rehearse."
+      },
+      {
+        "id": "moving-on-to",
+        "prompt": "Complete: Moving on ___ the budget, let's look at this chart.",
+        "options": [
+          "with",
+          "to",
+          "for",
+          "at"
+        ],
+        "correctIndex": 1,
+        "explanation": "Moving on to + topic."
+      },
+      {
+        "id": "break-the-ice",
+        "prompt": "Complete: A question about the event is a good way to ___ the ice.",
+        "options": [
+          "open",
+          "cut",
+          "melt",
+          "break"
+        ],
+        "correctIndex": 3,
+        "explanation": "Break the ice."
+      },
+      {
+        "id": "keep-in-touch",
+        "prompt": "Complete: It was lovely to meet you. Let's ___ in touch.",
+        "options": [
+          "get",
+          "keep",
+          "hold",
+          "stay on"
+        ],
+        "correctIndex": 1,
+        "explanation": "Keep in touch."
+      },
+      {
+        "id": "word-of-mouth",
+        "prompt": "Complete: Many jobs are filled by word of ___, not by adverts.",
+        "options": [
+          "voice",
+          "talk",
+          "mouth",
+          "speech"
+        ],
+        "correctIndex": 2,
+        "explanation": "Word of mouth."
+      }
+    ]
+  },
+  {
+    "id": "english-business-unit-3-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "pull-your-weight",
+        "prompt": "Complete: He never helps. He doesn't pull his ___.",
+        "options": [
+          "share",
+          "power",
+          "load",
+          "weight"
+        ],
+        "correctIndex": 3,
+        "explanation": "Pull your weight."
+      },
+      {
+        "id": "how-about",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "How about meeting on Friday?",
+          "How about to meet on Friday?",
+          "How about we meeting on Friday?",
+          "How about meet on Friday?"
+        ],
+        "correctIndex": 0,
+        "explanation": "How about + -ing."
+      },
+      {
+        "id": "delegate",
+        "prompt": "To give part of your work to someone else is to…",
+        "options": [
+          "delegate",
+          "prioritise",
+          "contribute",
+          "collaborate"
+        ],
+        "correctIndex": 0,
+        "explanation": "Delegate."
+      },
+      {
+        "id": "same-page",
+        "prompt": "Complete: Let's check we're all on the same ___ before we start.",
+        "options": [
+          "side",
+          "page",
+          "level",
+          "line"
+        ],
+        "correctIndex": 1,
+        "explanation": "On the same page."
+      },
+      {
+        "id": "meet-a-deadline",
+        "prompt": "Complete: We worked late to ___ the deadline.",
+        "options": [
+          "catch",
+          "hit up",
+          "meet",
+          "do"
+        ],
+        "correctIndex": 2,
+        "explanation": "Meet a deadline."
+      },
+      {
+        "id": "ready-by",
+        "prompt": "Complete: The report should be ready ___ Thursday.",
+        "options": [
+          "since",
+          "for",
+          "until",
+          "by"
+        ],
+        "correctIndex": 3,
+        "explanation": "By = not later than."
+      },
+      {
+        "id": "push-back",
+        "prompt": "Complete: Could we push the meeting ___ to next week?",
+        "options": [
+          "back",
+          "up",
+          "out",
+          "down"
+        ],
+        "correctIndex": 0,
+        "explanation": "Push back = move later."
+      },
+      {
+        "id": "procrastinate",
+        "prompt": "To keep delaying something you should do is to…",
+        "options": [
+          "multitask",
+          "prioritise",
+          "postpone",
+          "procrastinate"
+        ],
+        "correctIndex": 3,
+        "explanation": "Procrastinate."
+      },
+      {
+        "id": "worth-ing",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "It might be worth to check the figures.",
+          "It might be worth check the figures.",
+          "It might be worth checking the figures.",
+          "It might worth checking the figures."
+        ],
+        "correctIndex": 2,
+        "explanation": "Worth + -ing."
+      },
+      {
+        "id": "constructive",
+        "prompt": "Feedback that is meant to help someone improve is…",
+        "options": [
+          "defensive",
+          "constructive",
+          "personal",
+          "destructive"
+        ],
+        "correctIndex": 1,
+        "explanation": "Constructive."
+      },
+      {
+        "id": "if-present",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "If you ordering today, we could offer a discount.",
+          "If you will order today, we could offer a discount.",
+          "If you would order today, we could offer a discount.",
+          "If you order today, we could offer a discount."
+        ],
+        "correctIndex": 3,
+        "explanation": "If + present simple."
+      },
+      {
+        "id": "meet-halfway",
+        "prompt": "Complete: If you can meet us ___ on price, we'll sign.",
+        "options": [
+          "half",
+          "in between",
+          "halfway",
+          "middle"
+        ],
+        "correctIndex": 2,
+        "explanation": "Meet someone halfway."
+      },
+      {
+        "id": "walk-away",
+        "prompt": "Complete: If their price is too high, we'll walk ___.",
+        "options": [
+          "off",
+          "out",
+          "back",
+          "away"
+        ],
+        "correctIndex": 3,
+        "explanation": "Walk away = leave without a deal."
+      },
+      {
+        "id": "clear-the-air",
+        "prompt": "Complete: They met for coffee to clear the ___.",
+        "options": [
+          "room",
+          "sky",
+          "table",
+          "air"
+        ],
+        "correctIndex": 3,
+        "explanation": "Clear the air."
+      },
+      {
+        "id": "i-dont-agree",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I see what you mean, but I'm not agreeing to.",
+          "I see what you mean, but I am not agree.",
+          "I see what you mean, but I don't agree.",
+          "I see what you mean, but I no agree."
+        ],
+        "correctIndex": 2,
+        "explanation": "Agree is a verb: don't agree."
+      }
+    ]
+  },
+  {
+    "id": "english-business-unit-4-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "aimed-at",
+        "prompt": "Complete: This app is aimed ___ small business owners.",
+        "options": [
+          "for",
+          "on",
+          "to",
+          "at"
+        ],
+        "correctIndex": 3,
+        "explanation": "Aimed at."
+      },
+      {
+        "id": "stand-out",
+        "prompt": "Complete: Bright packaging helps the product stand ___.",
+        "options": [
+          "over",
+          "by",
+          "up",
+          "out"
+        ],
+        "correctIndex": 3,
+        "explanation": "Stand out."
+      },
+      {
+        "id": "competitor",
+        "prompt": "A company that sells the same kind of product as yours is a…",
+        "options": [
+          "supplier",
+          "competitor",
+          "customer",
+          "partner"
+        ],
+        "correctIndex": 1,
+        "explanation": "Competitor."
+      },
+      {
+        "id": "apologise-for",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "We apologise about the delay.",
+          "We apologise the delay.",
+          "We apologise for the delay.",
+          "We apologise to the delay."
+        ],
+        "correctIndex": 2,
+        "explanation": "Apologise for something."
+      },
+      {
+        "id": "faulty",
+        "prompt": "A product that doesn't work correctly is…",
+        "options": [
+          "faulty",
+          "satisfied",
+          "loyal",
+          "transparent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Faulty."
+      },
+      {
+        "id": "extra-mile",
+        "prompt": "Complete: Our staff always go the extra ___ for customers.",
+        "options": [
+          "metre",
+          "step",
+          "mile",
+          "way"
+        ],
+        "correctIndex": 2,
+        "explanation": "Go the extra mile."
+      },
+      {
+        "id": "rose",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Revenue rose with ten per cent.",
+          "Revenue rose by ten per cent.",
+          "Revenue raised by ten per cent.",
+          "Revenue rised by ten per cent."
+        ],
+        "correctIndex": 1,
+        "explanation": "Rise – rose; increase by."
+      },
+      {
+        "id": "break-even",
+        "prompt": "To make neither a profit nor a loss is to…",
+        "options": [
+          "make a loss",
+          "break even",
+          "cut costs",
+          "overspend"
+        ],
+        "correctIndex": 1,
+        "explanation": "Break even."
+      },
+      {
+        "id": "invoice",
+        "prompt": "A document asking a customer to pay is an…",
+        "options": [
+          "budget",
+          "receipt",
+          "invoice",
+          "agenda"
+        ],
+        "correctIndex": 2,
+        "explanation": "Invoice."
+      },
+      {
+        "id": "in-my-experience",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "In my experiences, clients prefer email.",
+          "On my experience, clients prefer email.",
+          "By my experience, clients prefer email.",
+          "In my experience, clients prefer email."
+        ],
+        "correctIndex": 3,
+        "explanation": "In my experience (uncountable)."
+      },
+      {
+        "id": "save-face",
+        "prompt": "Complete: Don't criticise him in front of everyone. Let him save ___.",
+        "options": [
+          "pride",
+          "face",
+          "time",
+          "money"
+        ],
+        "correctIndex": 1,
+        "explanation": "Save face."
+      },
+      {
+        "id": "stereotype",
+        "prompt": "A fixed but often wrong idea about a group of people is a…",
+        "options": [
+          "formality",
+          "stereotype",
+          "time zone",
+          "gesture"
+        ],
+        "correctIndex": 1,
+        "explanation": "Stereotype."
+      },
+      {
+        "id": "due-to",
+        "prompt": "Complete: ___ high demand, delivery may take longer.",
+        "options": [
+          "Which means",
+          "As a result",
+          "Due to",
+          "Because"
+        ],
+        "correctIndex": 2,
+        "explanation": "Due to + noun phrase."
+      },
+      {
+        "id": "greenwashing",
+        "prompt": "Making a company look better for the environment than it really is is called…",
+        "options": [
+          "greenwashing",
+          "recycling",
+          "sustainability",
+          "transparency"
+        ],
+        "correctIndex": 0,
+        "explanation": "Greenwashing."
+      },
+      {
+        "id": "give-back",
+        "prompt": "Complete: The company gives ___ to the community by training young people.",
+        "options": [
+          "away",
+          "in",
+          "up",
+          "back"
+        ],
+        "correctIndex": 3,
+        "explanation": "Give back."
+      }
+    ]
+  },
+  {
+    "id": "english-academic-unit-1-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "enrol",
+        "prompt": "To officially join a university or course is to…",
+        "options": [
+          "attend",
+          "revise",
+          "adjust",
+          "enrol"
+        ],
+        "correctIndex": 3,
+        "explanation": "Enrol."
+      },
+      {
+        "id": "expected-to",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "You're expected do the reading.",
+          "You're expected doing the reading.",
+          "You're expected to do the reading.",
+          "You're expect to do the reading."
+        ],
+        "correctIndex": 2,
+        "explanation": "Be expected to + verb."
+      },
+      {
+        "id": "dont-have-to",
+        "prompt": "“You don't have to live in halls” means…",
+        "options": [
+          "living in halls is not allowed",
+          "you must live in halls",
+          "halls are full",
+          "living in halls is not necessary"
+        ],
+        "correctIndex": 3,
+        "explanation": "Don't have to = not necessary."
+      },
+      {
+        "id": "seminar",
+        "prompt": "A small class where students discuss a subject with a tutor is a…",
+        "options": [
+          "campus",
+          "lecture",
+          "module",
+          "seminar"
+        ],
+        "correctIndex": 3,
+        "explanation": "Seminar."
+      },
+      {
+        "id": "take-notes",
+        "prompt": "Complete: I ___ notes by hand in every lecture.",
+        "options": [
+          "make",
+          "do",
+          "write up",
+          "take"
+        ],
+        "correctIndex": 3,
+        "explanation": "Take notes."
+      },
+      {
+        "id": "in-other-words",
+        "prompt": "Complete: In other ___, the experiment failed.",
+        "options": [
+          "words",
+          "ways",
+          "word",
+          "terms"
+        ],
+        "correctIndex": 0,
+        "explanation": "In other words."
+      },
+      {
+        "id": "thesis-statement",
+        "prompt": "The sentence that states an essay's main argument is the…",
+        "options": [
+          "word limit",
+          "conclusion",
+          "thesis statement",
+          "topic sentence"
+        ],
+        "correctIndex": 2,
+        "explanation": "Thesis statement."
+      },
+      {
+        "id": "hedging",
+        "prompt": "Which sentence is best for academic writing?",
+        "options": [
+          "These results suggest that sleep may improve memory.",
+          "Everyone knows sleep improves memory.",
+          "These results prove that sleep improves memory.",
+          "Sleep definitely improves memory."
+        ],
+        "correctIndex": 0,
+        "explanation": "Hedge claims with suggest and may."
+      },
+      {
+        "id": "counterargument",
+        "prompt": "An argument against your own view is a…",
+        "options": [
+          "thesis",
+          "conclusion",
+          "topic sentence",
+          "counterargument"
+        ],
+        "correctIndex": 3,
+        "explanation": "Counterargument."
+      },
+      {
+        "id": "cram",
+        "prompt": "To study a lot in a very short time just before an exam is to…",
+        "options": [
+          "cram",
+          "redraft",
+          "memorise",
+          "revise"
+        ],
+        "correctIndex": 0,
+        "explanation": "Cram."
+      },
+      {
+        "id": "go-blank",
+        "prompt": "Complete: I was so nervous that my mind went ___.",
+        "options": [
+          "blank",
+          "off",
+          "white",
+          "empty"
+        ],
+        "correctIndex": 0,
+        "explanation": "Go blank."
+      },
+      {
+        "id": "had-better",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "You'd better will start revising now.",
+          "You'd better starting revising now.",
+          "You'd better to start revising now.",
+          "You'd better start revising now."
+        ],
+        "correctIndex": 3,
+        "explanation": "Had better + base verb."
+      },
+      {
+        "id": "adjust-to",
+        "prompt": "Complete: It took me months to adjust ___ the weather.",
+        "options": [
+          "with",
+          "to",
+          "for",
+          "at"
+        ],
+        "correctIndex": 1,
+        "explanation": "Adjust to."
+      },
+      {
+        "id": "advantage-of",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "One advantage for to study abroad is independence.",
+          "One advantage to studied abroad is independence.",
+          "One advantage of studying abroad is independence.",
+          "One advantage of study abroad is independence."
+        ],
+        "correctIndex": 2,
+        "explanation": "Advantage of + -ing."
+      },
+      {
+        "id": "broaden-horizons",
+        "prompt": "Complete: Living in another country really broadens your ___.",
+        "options": [
+          "views",
+          "horizons",
+          "minds",
+          "borders"
+        ],
+        "correctIndex": 1,
+        "explanation": "Broaden your horizons."
+      }
+    ]
+  },
+  {
+    "id": "english-academic-unit-2-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "hypothesis",
+        "prompt": "An idea that explains something and can be tested is a…",
+        "options": [
+          "hypothesis",
+          "phenomenon",
+          "theory",
+          "trend"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hypothesis."
+      },
+      {
+        "id": "draw-a-conclusion",
+        "prompt": "Complete: It's too early to ___ a conclusion.",
+        "options": [
+          "draw",
+          "pull",
+          "make out",
+          "do"
+        ],
+        "correctIndex": 0,
+        "explanation": "Draw a conclusion."
+      },
+      {
+        "id": "once-present",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Once you having the results, compare them.",
+          "Once you have the results, compare them.",
+          "Once you would have the results, compare them.",
+          "Once you will have the results, compare them."
+        ],
+        "correctIndex": 1,
+        "explanation": "Once + present simple."
+      },
+      {
+        "id": "control-group",
+        "prompt": "The group in a study that doesn't receive the treatment is the…",
+        "options": [
+          "variable",
+          "placebo",
+          "sample size",
+          "control group"
+        ],
+        "correctIndex": 3,
+        "explanation": "Control group."
+      },
+      {
+        "id": "passive-method",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "The participants was divided into two groups.",
+          "The participants divided into two groups by.",
+          "The participants were divided into two groups.",
+          "The participants were divide into two groups."
+        ],
+        "correctIndex": 2,
+        "explanation": "Were + past participle."
+      },
+      {
+        "id": "replicate",
+        "prompt": "To repeat an experiment and get the same results is to…",
+        "options": [
+          "reply",
+          "replicate",
+          "reject",
+          "retract"
+        ],
+        "correctIndex": 1,
+        "explanation": "Replicate."
+      },
+      {
+        "id": "carry-out",
+        "prompt": "Complete: The experiment was carried ___ in a laboratory.",
+        "options": [
+          "on",
+          "out",
+          "up",
+          "off"
+        ],
+        "correctIndex": 1,
+        "explanation": "Carry out."
+      },
+      {
+        "id": "associated-with",
+        "prompt": "Complete: Lack of sleep is associated ___ poor concentration.",
+        "options": [
+          "for",
+          "to",
+          "by",
+          "with"
+        ],
+        "correctIndex": 3,
+        "explanation": "Associated with."
+      },
+      {
+        "id": "correlation-causation",
+        "prompt": "Ice cream sales and drownings both rise in summer. This is an example of…",
+        "options": [
+          "causation",
+          "correlation without causation",
+          "a placebo effect",
+          "peer review"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hot weather explains both."
+      },
+      {
+        "id": "misleading",
+        "prompt": "A graph that gives the wrong impression without false numbers is…",
+        "options": [
+          "misleading",
+          "significant",
+          "reliable",
+          "credible"
+        ],
+        "correctIndex": 0,
+        "explanation": "Misleading."
+      },
+      {
+        "id": "peer-review",
+        "prompt": "The checking of research by other experts before it is published is…",
+        "options": [
+          "peer review",
+          "fact-checking",
+          "an abstract",
+          "a press release"
+        ],
+        "correctIndex": 0,
+        "explanation": "Peer review."
+      },
+      {
+        "id": "according-to",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Accordingly to the study, the effect was small.",
+          "According to the study, the effect was small.",
+          "According to the study said, the effect was small.",
+          "According the study, the effect was small."
+        ],
+        "correctIndex": 1,
+        "explanation": "According to + source, no said."
+      },
+      {
+        "id": "exaggerate",
+        "prompt": "To make something seem bigger or more important than it is is to…",
+        "options": [
+          "exaggerate",
+          "summarise",
+          "replicate",
+          "rule out"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exaggerate."
+      },
+      {
+        "id": "pinch-of-salt",
+        "prompt": "Complete: Take “miracle cure” stories with a pinch of ___.",
+        "options": [
+          "sugar",
+          "pepper",
+          "salt",
+          "doubt"
+        ],
+        "correctIndex": 2,
+        "explanation": "Take with a pinch of salt."
+      },
+      {
+        "id": "how-do-they-know",
+        "prompt": "Choose the correct question.",
+        "options": [
+          "How does they know that?",
+          "How they know that?",
+          "How do they know that?",
+          "How know they that?"
+        ],
+        "correctIndex": 2,
+        "explanation": "Question with do."
+      }
+    ]
+  },
+  {
+    "id": "english-academic-unit-3-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "primary-source",
+        "prompt": "Original material, such as a letter from the past or an experiment's data, is a…",
+        "options": [
+          "reference list",
+          "secondary source",
+          "primary source",
+          "bibliography"
+        ],
+        "correctIndex": 2,
+        "explanation": "Primary source."
+      },
+      {
+        "id": "skim",
+        "prompt": "To read quickly to get the main idea is to…",
+        "options": [
+          "cite",
+          "quote",
+          "skim",
+          "scan"
+        ],
+        "correctIndex": 2,
+        "explanation": "Skim."
+      },
+      {
+        "id": "based-on",
+        "prompt": "Complete: The report is based ___ interviews with teachers.",
+        "options": [
+          "on",
+          "at",
+          "in",
+          "from"
+        ],
+        "correctIndex": 0,
+        "explanation": "Based on."
+      },
+      {
+        "id": "assumption",
+        "prompt": "Something you believe is true without proof is an…",
+        "options": [
+          "evidence",
+          "abstract",
+          "assumption",
+          "argument"
+        ],
+        "correctIndex": 2,
+        "explanation": "Assumption."
+      },
+      {
+        "id": "jump-to-conclusions",
+        "prompt": "Complete: Don't jump to ___ from one example.",
+        "options": [
+          "conclusion",
+          "conclusions",
+          "the end",
+          "decisions"
+        ],
+        "correctIndex": 1,
+        "explanation": "Jump to conclusions."
+      },
+      {
+        "id": "evidence-uncountable",
+        "prompt": "Choose the correct question.",
+        "options": [
+          "What evidence is there for this?",
+          "What evidences are there for this?",
+          "What evidence are there for this?",
+          "What an evidence is there for this?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Evidence is uncountable."
+      },
+      {
+        "id": "subjective",
+        "prompt": "“This painting is beautiful” is…",
+        "options": [
+          "a primary source",
+          "a citation",
+          "objective",
+          "subjective"
+        ],
+        "correctIndex": 3,
+        "explanation": "Based on personal opinion."
+      },
+      {
+        "id": "paraphrase",
+        "prompt": "To express someone else's idea in your own words is to…",
+        "options": [
+          "paraphrase",
+          "plagiarise",
+          "quote",
+          "skim"
+        ],
+        "correctIndex": 0,
+        "explanation": "Paraphrase."
+      },
+      {
+        "id": "points-out",
+        "prompt": "Complete: As Nguyen (2021) points ___, cities are growing fast.",
+        "options": [
+          "out",
+          "at",
+          "up",
+          "over"
+        ],
+        "correctIndex": 0,
+        "explanation": "Point out."
+      },
+      {
+        "id": "plagiarism",
+        "prompt": "Copying a sentence from a website without citing it is…",
+        "options": [
+          "paraphrasing",
+          "a quotation",
+          "plagiarism",
+          "a citation"
+        ],
+        "correctIndex": 2,
+        "explanation": "Plagiarism."
+      },
+      {
+        "id": "leading-question",
+        "prompt": "“Don't you agree that the library is too small?” is a…",
+        "options": [
+          "closed question",
+          "random sample",
+          "open question",
+          "leading question"
+        ],
+        "correctIndex": 3,
+        "explanation": "It pushes towards an answer."
+      },
+      {
+        "id": "indirect-question",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Could you tell me how often you cook?",
+          "Could you tell me how often cook you?",
+          "Could you tell me how do you often cook?",
+          "Could you tell me how often do you cook?"
+        ],
+        "correctIndex": 0,
+        "explanation": "Indirect question: statement order."
+      },
+      {
+        "id": "anonymous",
+        "prompt": "A survey where people don't give their names is…",
+        "options": [
+          "reliable",
+          "anonymous",
+          "objective",
+          "original"
+        ],
+        "correctIndex": 1,
+        "explanation": "Anonymous."
+      },
+      {
+        "id": "further-research",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Further researches are needed.",
+          "Further research is needed.",
+          "Further research are needed.",
+          "A further research is needed."
+        ],
+        "correctIndex": 1,
+        "explanation": "Research is uncountable."
+      },
+      {
+        "id": "limitation",
+        "prompt": "Complete: One ___ of this study is that it used only one school.",
+        "options": [
+          "implication",
+          "limitation",
+          "limit",
+          "limited"
+        ],
+        "correctIndex": 1,
+        "explanation": "One limitation of…"
+      }
+    ]
+  },
+  {
+    "id": "english-academic-unit-4-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "conform",
+        "prompt": "To behave in the same way as most other people is to…",
+        "options": [
+          "evolve",
+          "conform",
+          "reflect",
+          "confirm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Conform."
+      },
+      {
+        "id": "more-likely-to",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "People are more likely to conform in large groups.",
+          "People are more likely conforming in large groups.",
+          "People are more likely conform in large groups.",
+          "People more likely to conform in large groups."
+        ],
+        "correctIndex": 0,
+        "explanation": "Be likely to + verb."
+      },
+      {
+        "id": "peer-pressure",
+        "prompt": "Complete: Many teenagers start smoking because of peer ___.",
+        "options": [
+          "press",
+          "power",
+          "push",
+          "pressure"
+        ],
+        "correctIndex": 3,
+        "explanation": "Peer pressure."
+      },
+      {
+        "id": "scarce",
+        "prompt": "Something not available in large amounts is…",
+        "options": [
+          "ancient",
+          "scarce",
+          "endangered",
+          "tonal"
+        ],
+        "correctIndex": 1,
+        "explanation": "Scarce."
+      },
+      {
+        "id": "the-the",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "The higher the price, the lower the demand.",
+          "The high the price, the low the demand.",
+          "Higher the price, lower the demand.",
+          "The higher the price, lower the demand."
+        ],
+        "correctIndex": 0,
+        "explanation": "The + comparative, the + comparative."
+      },
+      {
+        "id": "inflation",
+        "prompt": "A general rise in prices over time is…",
+        "options": [
+          "trade",
+          "inflation",
+          "supply",
+          "recession"
+        ],
+        "correctIndex": 1,
+        "explanation": "Inflation."
+      },
+      {
+        "id": "loanword",
+        "prompt": "“Ga” (railway station) in Vietnamese comes from French. It is a…",
+        "options": [
+          "loanword",
+          "keyword",
+          "dialect",
+          "slang word"
+        ],
+        "correctIndex": 0,
+        "explanation": "Loanword."
+      },
+      {
+        "id": "unlike",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Unlike English, Vietnamese is tonal.",
+          "Whereas English, Vietnamese is tonal.",
+          "Unlike English is, Vietnamese is tonal.",
+          "Unlike to English, Vietnamese is tonal."
+        ],
+        "correctIndex": 0,
+        "explanation": "Unlike + noun."
+      },
+      {
+        "id": "mother-tongue",
+        "prompt": "Complete: Her mother ___ is Khmer.",
+        "options": [
+          "mouth",
+          "speech",
+          "language",
+          "tongue"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mother tongue."
+      },
+      {
+        "id": "collapse",
+        "prompt": "Complete: The empire ___ after years of drought.",
+        "options": [
+          "collaborated",
+          "collapsed",
+          "collided",
+          "collected"
+        ],
+        "correctIndex": 1,
+        "explanation": "Collapse = suddenly fail."
+      },
+      {
+        "id": "by-the-time",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "By the time the army arrived, the city already declines.",
+          "By the time the army arrives, the city had declined.",
+          "By the time the army had arrived, the city declines.",
+          "By the time the army arrived, the city had already declined."
+        ],
+        "correctIndex": 3,
+        "explanation": "By the time + past simple, past perfect."
+      },
+      {
+        "id": "hindsight",
+        "prompt": "Complete: With ___, the warning signs were obvious.",
+        "options": [
+          "foresight",
+          "insight",
+          "hindsight",
+          "eyesight"
+        ],
+        "correctIndex": 2,
+        "explanation": "With hindsight."
+      },
+      {
+        "id": "dilemma",
+        "prompt": "A situation where you must choose between two difficult options is a…",
+        "options": [
+          "dilemma",
+          "legacy",
+          "virtue",
+          "principle"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dilemma."
+      },
+      {
+        "id": "second-conditional",
+        "prompt": "Choose the correct question.",
+        "options": [
+          "What will you do if you found a wallet?",
+          "What would you do if you will find a wallet?",
+          "What do you would do if you found a wallet?",
+          "What would you do if you found a wallet?"
+        ],
+        "correctIndex": 3,
+        "explanation": "Would + if + past."
+      },
+      {
+        "id": "reflect-on",
+        "prompt": "Complete: Take a moment to reflect ___ your choices.",
+        "options": [
+          "for",
+          "on",
+          "to",
+          "at"
+        ],
+        "correctIndex": 1,
+        "explanation": "Reflect on."
+      }
+    ]
+  },
+  {
+    "id": "english-life-unit-1-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "organ",
+        "prompt": "A part of the body with a particular job, like the liver, is an…",
+        "options": [
+          "tissue",
+          "cell",
+          "organ",
+          "muscle"
+        ],
+        "correctIndex": 2,
+        "explanation": "Organ."
+      },
+      {
+        "id": "once",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Once the food reaches the stomach, it is broken down.",
+          "Once the food will reach the stomach, it is broken down.",
+          "Once the food reached the stomach, it will broken down.",
+          "Once reach the stomach, the food is broken down."
+        ],
+        "correctIndex": 0,
+        "explanation": "Once + present simple."
+      },
+      {
+        "id": "digest",
+        "prompt": "Complete: It takes hours to ___ a large meal.",
+        "options": [
+          "dissolve",
+          "digest",
+          "divide",
+          "direct"
+        ],
+        "correctIndex": 1,
+        "explanation": "Digest."
+      },
+      {
+        "id": "artery",
+        "prompt": "A blood vessel that carries blood away from the heart is an…",
+        "options": [
+          "organ",
+          "artery",
+          "pulse",
+          "vein"
+        ],
+        "correctIndex": 1,
+        "explanation": "Artery."
+      },
+      {
+        "id": "rate",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "The heart beats about seventy times in minute.",
+          "The heart beats about seventy times a minute.",
+          "The heart beats about seventy times for minute.",
+          "The heart beats about seventy time a minute."
+        ],
+        "correctIndex": 1,
+        "explanation": "Times a minute."
+      },
+      {
+        "id": "stroke",
+        "prompt": "When blood cannot reach part of the brain, a person may have a…",
+        "options": [
+          "nap",
+          "pulse",
+          "fever",
+          "stroke"
+        ],
+        "correctIndex": 3,
+        "explanation": "Stroke."
+      },
+      {
+        "id": "antibody",
+        "prompt": "A substance the body makes to fight one particular germ is an…",
+        "options": [
+          "antibody",
+          "artery",
+          "allergy",
+          "antibiotic"
+        ],
+        "correctIndex": 0,
+        "explanation": "Antibody."
+      },
+      {
+        "id": "caused-by",
+        "prompt": "Complete: Flu is caused ___ a virus.",
+        "options": [
+          "with",
+          "from",
+          "by",
+          "of"
+        ],
+        "correctIndex": 2,
+        "explanation": "Caused by."
+      },
+      {
+        "id": "resistant",
+        "prompt": "Complete: Some bacteria are ___ to antibiotics.",
+        "options": [
+          "resistance",
+          "resisted",
+          "resistant",
+          "restful"
+        ],
+        "correctIndex": 2,
+        "explanation": "Resistant to."
+      },
+      {
+        "id": "body-clock",
+        "prompt": "The natural system that makes you sleepy at night is your body…",
+        "options": [
+          "clock",
+          "alarm",
+          "watch",
+          "time"
+        ],
+        "correctIndex": 0,
+        "explanation": "Body clock."
+      },
+      {
+        "id": "avoid",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Avoid of looking at screens before bed.",
+          "Avoid looking at screens before bed.",
+          "Avoid to look at screens before bed.",
+          "Avoid look at screens before bed."
+        ],
+        "correctIndex": 1,
+        "explanation": "Avoid + -ing."
+      },
+      {
+        "id": "drowsy",
+        "prompt": "Tired and almost asleep is…",
+        "options": [
+          "alert",
+          "hydrated",
+          "resistant",
+          "drowsy"
+        ],
+        "correctIndex": 3,
+        "explanation": "Drowsy."
+      },
+      {
+        "id": "protein",
+        "prompt": "The nutrient in fish, eggs and beans that builds muscle is…",
+        "options": [
+          "fibre",
+          "vitamin",
+          "carbohydrate",
+          "protein"
+        ],
+        "correctIndex": 3,
+        "explanation": "Protein."
+      },
+      {
+        "id": "too-many",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "He eats too many sugar.",
+          "He eats too lot calories.",
+          "He eats too much calories.",
+          "He eats too many calories."
+        ],
+        "correctIndex": 3,
+        "explanation": "Too many + countable."
+      },
+      {
+        "id": "balanced-diet",
+        "prompt": "A diet with the right amounts of all kinds of food is a ___ diet.",
+        "options": [
+          "balanced",
+          "balance",
+          "balancing",
+          "bounded"
+        ],
+        "correctIndex": 0,
+        "explanation": "Balanced diet."
+      }
+    ]
+  },
+  {
+    "id": "english-life-unit-2-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "neuron",
+        "prompt": "A cell that carries messages in the brain is a…",
+        "options": [
+          "nerve",
+          "cortex",
+          "muscle",
+          "neuron"
+        ],
+        "correctIndex": 3,
+        "explanation": "Neuron."
+      },
+      {
+        "id": "responsible-for",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "This area is responsible of plan.",
+          "This area responsible for planning.",
+          "This area is responsible to planning.",
+          "This area is responsible for planning."
+        ],
+        "correctIndex": 3,
+        "explanation": "Responsible for + -ing."
+      },
+      {
+        "id": "hemisphere",
+        "prompt": "One of the two halves of the brain is a…",
+        "options": [
+          "hemisphere",
+          "signal",
+          "spinal cord",
+          "cortex"
+        ],
+        "correctIndex": 0,
+        "explanation": "Hemisphere."
+      },
+      {
+        "id": "retrieve",
+        "prompt": "Complete: Sometimes the memory is there, but you can't ___ it.",
+        "options": [
+          "repeat",
+          "reserve",
+          "retrieve",
+          "receive"
+        ],
+        "correctIndex": 2,
+        "explanation": "Retrieve."
+      },
+      {
+        "id": "remember-ing",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I remember to meet her last year.",
+          "I remember meet her last year.",
+          "I remember meeting her last year.",
+          "I remember met her last year."
+        ],
+        "correctIndex": 2,
+        "explanation": "Remember + -ing for a past event."
+      },
+      {
+        "id": "tip-of-tongue",
+        "prompt": "Complete: Her name is on the tip of my ___.",
+        "options": [
+          "mind",
+          "teeth",
+          "lips",
+          "tongue"
+        ],
+        "correctIndex": 3,
+        "explanation": "On the tip of my tongue."
+      },
+      {
+        "id": "overwhelmed",
+        "prompt": "Feeling there is too much to deal with is feeling…",
+        "options": [
+          "vivid",
+          "automatic",
+          "resilient",
+          "overwhelmed"
+        ],
+        "correctIndex": 3,
+        "explanation": "Overwhelmed."
+      },
+      {
+        "id": "ed-ing",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I'm frustrate with this homework.",
+          "I'm frustrating with this homework.",
+          "I'm frustrated with this homework.",
+          "This homework is frustrated."
+        ],
+        "correctIndex": 2,
+        "explanation": "-ed for how you feel."
+      },
+      {
+        "id": "cope-with",
+        "prompt": "Complete: How do you cope ___ stress?",
+        "options": [
+          "for",
+          "at",
+          "with",
+          "about"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cope with."
+      },
+      {
+        "id": "plasticity",
+        "prompt": "The brain's ability to change and form new connections is its…",
+        "options": [
+          "consciousness",
+          "repetition",
+          "plasticity",
+          "potential"
+        ],
+        "correctIndex": 2,
+        "explanation": "Plasticity."
+      },
+      {
+        "id": "get-used-to",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I'm getting used to drive on the left.",
+          "I'm get used to driving on the left.",
+          "I'm getting used to driving on the left.",
+          "I'm getting use to driving on the left."
+        ],
+        "correctIndex": 2,
+        "explanation": "Get used to + -ing."
+      },
+      {
+        "id": "distraction",
+        "prompt": "Something that takes your attention away is a…",
+        "options": [
+          "connection",
+          "craving",
+          "distraction",
+          "reminder"
+        ],
+        "correctIndex": 2,
+        "explanation": "Distraction."
+      },
+      {
+        "id": "keep-ing",
+        "prompt": "Complete: I keep ___ my keys.",
+        "options": [
+          "losing",
+          "lose",
+          "lost",
+          "to lose"
+        ],
+        "correctIndex": 0,
+        "explanation": "Keep + -ing."
+      },
+      {
+        "id": "temptation",
+        "prompt": "A wish to do something you know you shouldn't is a…",
+        "options": [
+          "habit",
+          "temptation",
+          "relapse",
+          "cue"
+        ],
+        "correctIndex": 1,
+        "explanation": "Temptation."
+      },
+      {
+        "id": "break-habit",
+        "prompt": "Complete: I'm trying to ___ the habit of snacking at night.",
+        "options": [
+          "take",
+          "form",
+          "break",
+          "make"
+        ],
+        "correctIndex": 2,
+        "explanation": "Break a habit."
+      }
+    ]
+  },
+  {
+    "id": "english-life-unit-3-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "inherit",
+        "prompt": "To get a characteristic from your parents is to…",
+        "options": [
+          "invent",
+          "inhabit",
+          "infect",
+          "inherit"
+        ],
+        "correctIndex": 3,
+        "explanation": "Inherit."
+      },
+      {
+        "id": "recessive",
+        "prompt": "A gene that only shows if inherited from both parents is…",
+        "options": [
+          "dominant",
+          "genetic",
+          "hereditary",
+          "recessive"
+        ],
+        "correctIndex": 3,
+        "explanation": "Recessive."
+      },
+      {
+        "id": "chance-of",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "There's one on four chance of inheriting it.",
+          "There's a one in four chance to inheriting it.",
+          "There's a one in four chance for inherit it.",
+          "There's a one in four chance of inheriting it."
+        ],
+        "correctIndex": 3,
+        "explanation": "Chance of + -ing."
+      },
+      {
+        "id": "double-helix",
+        "prompt": "The shape of DNA is a double…",
+        "options": [
+          "helix",
+          "circle",
+          "ladder",
+          "spiral of"
+        ],
+        "correctIndex": 0,
+        "explanation": "Double helix."
+      },
+      {
+        "id": "passive",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "The structure of DNA discovered in 1953.",
+          "The structure of DNA was discover in 1953.",
+          "The structure of DNA was discovered in 1953.",
+          "The structure of DNA has discovered in 1953."
+        ],
+        "correctIndex": 2,
+        "explanation": "Past passive."
+      },
+      {
+        "id": "mutation",
+        "prompt": "A change in the genetic code is a…",
+        "options": [
+          "mutation",
+          "migration",
+          "generation",
+          "variation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mutation."
+      },
+      {
+        "id": "natural-selection",
+        "prompt": "Darwin's explanation of evolution was natural…",
+        "options": [
+          "selection",
+          "protection",
+          "election",
+          "collection"
+        ],
+        "correctIndex": 0,
+        "explanation": "Natural selection."
+      },
+      {
+        "id": "fittest",
+        "prompt": "In “survival of the fittest”, “fittest” means…",
+        "options": [
+          "fastest",
+          "strongest",
+          "best suited to the environment",
+          "healthiest"
+        ],
+        "correctIndex": 2,
+        "explanation": "Best suited."
+      },
+      {
+        "id": "predator",
+        "prompt": "An animal that hunts and eats other animals is a…",
+        "options": [
+          "predator",
+          "prey",
+          "primate",
+          "species"
+        ],
+        "correctIndex": 0,
+        "explanation": "Predator."
+      },
+      {
+        "id": "must-have",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "They must have built boats.",
+          "They must to have built boats.",
+          "They must have build boats.",
+          "They must built boats."
+        ],
+        "correctIndex": 0,
+        "explanation": "Must have + past participle."
+      },
+      {
+        "id": "hunter-gatherer",
+        "prompt": "A person who lives by hunting and collecting wild plants is a…",
+        "options": [
+          "settler",
+          "farmer",
+          "migrant worker",
+          "hunter-gatherer"
+        ],
+        "correctIndex": 3,
+        "explanation": "Hunter-gatherer."
+      },
+      {
+        "id": "descended-from",
+        "prompt": "Complete: All humans are descended ___ Africans.",
+        "options": [
+          "by",
+          "from",
+          "of",
+          "to"
+        ],
+        "correctIndex": 1,
+        "explanation": "Be descended from."
+      },
+      {
+        "id": "gm",
+        "prompt": "Food whose genes have been changed by scientists is genetically…",
+        "options": [
+          "moderated",
+          "moulded",
+          "modified",
+          "modernised"
+        ],
+        "correctIndex": 2,
+        "explanation": "Genetically modified."
+      },
+      {
+        "id": "on-the-one-hand",
+        "prompt": "Complete: ___ the one hand, gene editing could cure disease.",
+        "options": [
+          "In",
+          "At",
+          "From",
+          "On"
+        ],
+        "correctIndex": 3,
+        "explanation": "On the one hand."
+      },
+      {
+        "id": "regulate",
+        "prompt": "To control something with rules is to…",
+        "options": [
+          "regular",
+          "regulate",
+          "repeat",
+          "relate"
+        ],
+        "correctIndex": 1,
+        "explanation": "Regulate."
+      }
+    ]
+  },
+  {
+    "id": "english-life-unit-4-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "ecosystem",
+        "prompt": "All the living things in an area and how they affect each other form an…",
+        "options": [
+          "habitat",
+          "ecosystem",
+          "economy",
+          "organism"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ecosystem."
+      },
+      {
+        "id": "unless",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Unless we don't protect the forest, it will disappear.",
+          "Unless protect the forest, it will disappear.",
+          "Unless we will protect the forest, it disappears.",
+          "Unless we protect the forest, it will disappear."
+        ],
+        "correctIndex": 3,
+        "explanation": "Unless = if not."
+      },
+      {
+        "id": "keystone",
+        "prompt": "A species that many others depend on is a ___ species.",
+        "options": [
+          "keystone",
+          "cornerstone of",
+          "milestone",
+          "keyboard"
+        ],
+        "correctIndex": 0,
+        "explanation": "Keystone species."
+      },
+      {
+        "id": "hibernate",
+        "prompt": "To sleep through the winter is to…",
+        "options": [
+          "migrate",
+          "imitate",
+          "hibernate",
+          "cooperate"
+        ],
+        "correctIndex": 2,
+        "explanation": "Hibernate."
+      },
+      {
+        "id": "much-comparative",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Crows are very cleverer than pigeons.",
+          "Crows are much clever than pigeons.",
+          "Crows are much more cleverer than pigeons.",
+          "Crows are much cleverer than pigeons."
+        ],
+        "correctIndex": 3,
+        "explanation": "Much + comparative."
+      },
+      {
+        "id": "flock",
+        "prompt": "A group of birds is a…",
+        "options": [
+          "flock",
+          "herd",
+          "nest",
+          "colony"
+        ],
+        "correctIndex": 0,
+        "explanation": "Flock."
+      },
+      {
+        "id": "photosynthesis",
+        "prompt": "The process by which plants make food from sunlight is…",
+        "options": [
+          "fermentation",
+          "germination",
+          "photosynthesis",
+          "pollination"
+        ],
+        "correctIndex": 2,
+        "explanation": "Photosynthesis."
+      },
+      {
+        "id": "released-into",
+        "prompt": "Complete: Oxygen is released ___ the air.",
+        "options": [
+          "on",
+          "to",
+          "at",
+          "into"
+        ],
+        "correctIndex": 3,
+        "explanation": "Released into."
+      },
+      {
+        "id": "pollinate",
+        "prompt": "Bees carry pollen between flowers. They ___ them.",
+        "options": [
+          "germinate",
+          "pollute",
+          "pollinate",
+          "populate"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pollinate."
+      },
+      {
+        "id": "ferment",
+        "prompt": "Fish sauce and yoghurt are made by letting microbes ___ food.",
+        "options": [
+          "decompose",
+          "ferment",
+          "absorb",
+          "release"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ferment."
+      },
+      {
+        "id": "billion",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Life began about four billion years ago.",
+          "Life began about four billions years ago.",
+          "Life began about four billion of years ago.",
+          "Life began about four billions of years ago."
+        ],
+        "correctIndex": 0,
+        "explanation": "No s after an exact number."
+      },
+      {
+        "id": "beneficial",
+        "prompt": "Having a good effect is…",
+        "options": [
+          "threatened",
+          "harmful",
+          "beneficial",
+          "invisible"
+        ],
+        "correctIndex": 2,
+        "explanation": "Beneficial."
+      },
+      {
+        "id": "poaching",
+        "prompt": "Illegally hunting wild animals is…",
+        "options": [
+          "fishing",
+          "poaching",
+          "coaching",
+          "farming"
+        ],
+        "correctIndex": 1,
+        "explanation": "Poaching."
+      },
+      {
+        "id": "future-perfect",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "By 2050, many species will had disappeared.",
+          "By 2050, many species will have disappeared.",
+          "By 2050, many species will disappeared.",
+          "By 2050, many species have disappeared."
+        ],
+        "correctIndex": 1,
+        "explanation": "Will have + past participle."
+      },
+      {
+        "id": "coexist",
+        "prompt": "To live together peacefully is to…",
+        "options": [
+          "compete",
+          "conserve",
+          "consist",
+          "coexist"
+        ],
+        "correctIndex": 3,
+        "explanation": "Coexist."
+      }
+    ]
+  },
+  {
+    "id": "english-earth-unit-1-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "mantle",
+        "prompt": "The thick layer of hot rock between the crust and the core is the…",
+        "options": [
+          "core",
+          "surface",
+          "crust",
+          "mantle"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mantle."
+      },
+      {
+        "id": "lies",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "The mantle lays below the crust.",
+          "The mantle is laying below the crust.",
+          "The mantle lie below the crust.",
+          "The mantle lies below the crust."
+        ],
+        "correctIndex": 3,
+        "explanation": "Lie for position."
+      },
+      {
+        "id": "tectonic",
+        "prompt": "The huge pieces the Earth's surface is broken into are tectonic…",
+        "options": [
+          "cores",
+          "faults",
+          "layers",
+          "plates"
+        ],
+        "correctIndex": 3,
+        "explanation": "Tectonic plates."
+      },
+      {
+        "id": "epicentre",
+        "prompt": "The point on the surface above where an earthquake starts is the…",
+        "options": [
+          "magnitude",
+          "epicentre",
+          "fault",
+          "crater"
+        ],
+        "correctIndex": 1,
+        "explanation": "Epicentre."
+      },
+      {
+        "id": "past-continuous",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I was sleeping when the earthquake was strike.",
+          "I slept when the earthquake was striking.",
+          "I was sleeping when the earthquake struck.",
+          "I sleeping when the earthquake struck."
+        ],
+        "correctIndex": 2,
+        "explanation": "Past continuous + past simple."
+      },
+      {
+        "id": "tsunami",
+        "prompt": "A huge wave caused by an earthquake under the sea is a…",
+        "options": [
+          "tide",
+          "tremor",
+          "tsunami",
+          "current"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tsunami."
+      },
+      {
+        "id": "dormant",
+        "prompt": "A volcano that is not active now but could erupt again is…",
+        "options": [
+          "extinct of",
+          "fertile",
+          "molten",
+          "dormant"
+        ],
+        "correctIndex": 3,
+        "explanation": "Dormant."
+      },
+      {
+        "id": "which",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Vesuvius, who destroyed Pompeii, is still dangerous.",
+          "Vesuvius, where destroyed Pompeii, is still dangerous.",
+          "Vesuvius, which destroyed Pompeii, is still dangerous.",
+          "Vesuvius, that destroyed Pompeii, is still dangerous."
+        ],
+        "correctIndex": 2,
+        "explanation": "Which in non-defining clauses."
+      },
+      {
+        "id": "fertile",
+        "prompt": "Land that produces good crops is…",
+        "options": [
+          "dormant",
+          "fertile",
+          "marine",
+          "dense"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fertile."
+      },
+      {
+        "id": "trench",
+        "prompt": "A long, very deep valley in the ocean floor is a…",
+        "options": [
+          "tide",
+          "crater",
+          "reef",
+          "trench"
+        ],
+        "correctIndex": 3,
+        "explanation": "Trench."
+      },
+      {
+        "id": "one-of-the",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "It's one of the most deepest places on Earth.",
+          "It's one of the deepest place on Earth.",
+          "It's one of deepest places on Earth.",
+          "It's one of the deepest places on Earth."
+        ],
+        "correctIndex": 3,
+        "explanation": "One of the + superlative + plural."
+      },
+      {
+        "id": "tide",
+        "prompt": "The regular rise and fall of the sea is the…",
+        "options": [
+          "wave",
+          "tide",
+          "current",
+          "depth"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tide."
+      },
+      {
+        "id": "sedimentary",
+        "prompt": "Rock formed from layers of sand and mud pressed together is…",
+        "options": [
+          "crystal",
+          "volcanic",
+          "molten",
+          "sedimentary"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sedimentary."
+      },
+      {
+        "id": "date-back",
+        "prompt": "Complete: This fossil ___ back to the age of the dinosaurs.",
+        "options": [
+          "date",
+          "is dating",
+          "dated to",
+          "dates"
+        ],
+        "correctIndex": 3,
+        "explanation": "Date back to, present simple."
+      },
+      {
+        "id": "preserve",
+        "prompt": "To keep something in its original state is to…",
+        "options": [
+          "present",
+          "pressure",
+          "preserve",
+          "prevent"
+        ],
+        "correctIndex": 2,
+        "explanation": "Preserve."
+      }
+    ]
+  },
+  {
+    "id": "english-earth-unit-2-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "evaporate",
+        "prompt": "When water turns into a gas because of heat, it…",
+        "options": [
+          "freezes",
+          "condenses",
+          "evaporates",
+          "thaws"
+        ],
+        "correctIndex": 2,
+        "explanation": "Evaporate."
+      },
+      {
+        "id": "going-to",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Look at those clouds! It's raining to.",
+          "Look at those clouds! It go to rain.",
+          "Look at those clouds! It rains.",
+          "Look at those clouds! It's going to rain."
+        ],
+        "correctIndex": 3,
+        "explanation": "Be going to from evidence."
+      },
+      {
+        "id": "downpour",
+        "prompt": "A lot of rain in a short time is a…",
+        "options": [
+          "drought",
+          "downpour",
+          "drizzle",
+          "breeze"
+        ],
+        "correctIndex": 1,
+        "explanation": "Downpour."
+      },
+      {
+        "id": "landfall",
+        "prompt": "Complete: The typhoon made ___ near Hải Phòng.",
+        "options": [
+          "landmark",
+          "landing",
+          "landfall",
+          "landslide"
+        ],
+        "correctIndex": 2,
+        "explanation": "Make landfall."
+      },
+      {
+        "id": "such-that",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "It was such heavy rain that the river flooded.",
+          "It was such a heavy rain so the river flooded.",
+          "It was so heavy rain that the river flooded.",
+          "It was very heavy rain that the river flooded."
+        ],
+        "correctIndex": 0,
+        "explanation": "Such + noun phrase."
+      },
+      {
+        "id": "flash-flood",
+        "prompt": "A sudden, dangerous flood after heavy rain is a…",
+        "options": [
+          "heatwave",
+          "storm surge",
+          "tide",
+          "flash flood"
+        ],
+        "correctIndex": 3,
+        "explanation": "Flash flood."
+      },
+      {
+        "id": "greenhouse",
+        "prompt": "Gases that trap heat in the atmosphere are ___ gases.",
+        "options": [
+          "greenhouse",
+          "greenhouse's",
+          "glasshouse",
+          "warmhouse"
+        ],
+        "correctIndex": 0,
+        "explanation": "Greenhouse gases."
+      },
+      {
+        "id": "risen-by",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Temperatures have rised by 1.3 degrees.",
+          "Temperatures have risen with 1.3 degrees.",
+          "Temperatures have risen by 1.3 degrees.",
+          "Temperatures have risen of 1.3 degrees."
+        ],
+        "correctIndex": 2,
+        "explanation": "Risen by + amount."
+      },
+      {
+        "id": "fossil-fuel",
+        "prompt": "Coal, oil and gas are…",
+        "options": [
+          "emissions of",
+          "fossil fuels",
+          "greenhouse effects",
+          "ice sheets"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fossil fuels."
+      },
+      {
+        "id": "permafrost",
+        "prompt": "Ground that stays frozen all year is…",
+        "options": [
+          "sea ice",
+          "permafrost",
+          "ice core",
+          "glacier"
+        ],
+        "correctIndex": 1,
+        "explanation": "Permafrost."
+      },
+      {
+        "id": "used-to",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Mammoths used to live in Europe.",
+          "Mammoths were used to live in Europe.",
+          "Mammoths would live in Europe.",
+          "Mammoths use to live in Europe."
+        ],
+        "correctIndex": 0,
+        "explanation": "Used to for past states."
+      },
+      {
+        "id": "retreat",
+        "prompt": "Complete: As the climate warmed, the glaciers ___.",
+        "options": [
+          "repeated",
+          "retreated",
+          "retired",
+          "reacted"
+        ],
+        "correctIndex": 1,
+        "explanation": "Retreat."
+      },
+      {
+        "id": "meteorologist",
+        "prompt": "A scientist who forecasts the weather is a…",
+        "options": [
+          "astronomer",
+          "geologist",
+          "meteorologist",
+          "biologist"
+        ],
+        "correctIndex": 2,
+        "explanation": "Meteorologist."
+      },
+      {
+        "id": "probably-wont",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "It won't probably rain tomorrow.",
+          "It probably will not to rain tomorrow.",
+          "It probably won't rain tomorrow.",
+          "It not probably will rain tomorrow."
+        ],
+        "correctIndex": 2,
+        "explanation": "Probably before won't."
+      },
+      {
+        "id": "butterfly",
+        "prompt": "The idea that tiny changes can lead to large effects is the ___ effect.",
+        "options": [
+          "domino of",
+          "snowball of",
+          "greenhouse",
+          "butterfly"
+        ],
+        "correctIndex": 3,
+        "explanation": "Butterfly effect."
+      }
+    ]
+  },
+  {
+    "id": "english-earth-unit-3-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "intermittent",
+        "prompt": "Energy that stops and starts, like wind, is…",
+        "options": [
+          "intermittent",
+          "sustainable",
+          "efficient",
+          "renewable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Intermittent."
+      },
+      {
+        "id": "despite",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Despite it was expensive, they built the wind farm.",
+          "Although the cost, they built the wind farm.",
+          "Despite the cost, they built the wind farm.",
+          "Despite of the cost, they built the wind farm."
+        ],
+        "correctIndex": 2,
+        "explanation": "Despite + noun."
+      },
+      {
+        "id": "grid",
+        "prompt": "The network of cables that carries electricity across a country is the…",
+        "options": [
+          "circuit",
+          "grid",
+          "battery",
+          "socket"
+        ],
+        "correctIndex": 1,
+        "explanation": "Grid."
+      },
+      {
+        "id": "insulator",
+        "prompt": "A material like rubber that doesn't let electricity through is an…",
+        "options": [
+          "insulator",
+          "conductor",
+          "circuit",
+          "appliance"
+        ],
+        "correctIndex": 0,
+        "explanation": "Insulator."
+      },
+      {
+        "id": "zero-conditional",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "If you heat ice, it will melts.",
+          "If you heated ice, it melts.",
+          "If you will heat ice, it melts.",
+          "If you heat ice, it melts."
+        ],
+        "correctIndex": 3,
+        "explanation": "Zero conditional."
+      },
+      {
+        "id": "power-cut",
+        "prompt": "A period when the electricity supply stops is a power…",
+        "options": [
+          "fall",
+          "break",
+          "cut",
+          "drop"
+        ],
+        "correctIndex": 2,
+        "explanation": "Power cut."
+      },
+      {
+        "id": "brittle",
+        "prompt": "Hard but easily broken is…",
+        "options": [
+          "flexible",
+          "lightweight",
+          "brittle",
+          "durable"
+        ],
+        "correctIndex": 2,
+        "explanation": "Brittle."
+      },
+      {
+        "id": "enough",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "The bridge is too strong to carry trucks.",
+          "The bridge is enough strong to carry trucks.",
+          "The bridge is strong enough carry trucks.",
+          "The bridge is strong enough to carry trucks."
+        ],
+        "correctIndex": 3,
+        "explanation": "Adjective + enough + to."
+      },
+      {
+        "id": "biodegradable",
+        "prompt": "Material that bacteria can break down naturally is…",
+        "options": [
+          "biodegradable",
+          "transparent",
+          "waterproof",
+          "synthetic"
+        ],
+        "correctIndex": 0,
+        "explanation": "Biodegradable."
+      },
+      {
+        "id": "pitch",
+        "prompt": "How high or low a sound is, is its…",
+        "options": [
+          "echo",
+          "pitch",
+          "spectrum",
+          "decibel"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pitch."
+      },
+      {
+        "id": "times",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Light is million times faster than sound.",
+          "Light is a million times faster as sound.",
+          "Light is a million times faster than sound.",
+          "Light is a million time faster than sound."
+        ],
+        "correctIndex": 2,
+        "explanation": "A million times + comparative + than."
+      },
+      {
+        "id": "ultraviolet",
+        "prompt": "Invisible light that causes sunburn is ___ light.",
+        "options": [
+          "reflected",
+          "visible",
+          "ultraviolet",
+          "infrared"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ultraviolet."
+      },
+      {
+        "id": "inertia",
+        "prompt": "The tendency of an object to keep doing what it is doing is…",
+        "options": [
+          "gravity",
+          "momentum",
+          "inertia",
+          "friction"
+        ],
+        "correctIndex": 2,
+        "explanation": "Inertia."
+      },
+      {
+        "id": "called",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "This force calls gravity.",
+          "This force is called as gravity.",
+          "This force is called gravity.",
+          "This force is known gravity."
+        ],
+        "correctIndex": 2,
+        "explanation": "Called without as."
+      },
+      {
+        "id": "weight",
+        "prompt": "The force of gravity on an object is its…",
+        "options": [
+          "weight",
+          "momentum",
+          "mass",
+          "motion"
+        ],
+        "correctIndex": 0,
+        "explanation": "Weight."
+      }
+    ]
+  },
+  {
+    "id": "english-earth-unit-4-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "rotate",
+        "prompt": "The Earth turns once every twenty-four hours. It…",
+        "options": [
+          "expands",
+          "launches",
+          "rotates",
+          "orbits"
+        ],
+        "correctIndex": 2,
+        "explanation": "Rotate."
+      },
+      {
+        "id": "it-takes",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "It takes the Earth a year to orbit the Sun.",
+          "It takes the Earth a year for orbit the Sun.",
+          "The Earth takes a year orbiting of the Sun.",
+          "It needs the Earth a year to orbit the Sun."
+        ],
+        "correctIndex": 0,
+        "explanation": "It takes + time + to."
+      },
+      {
+        "id": "dwarf-planet",
+        "prompt": "Pluto is now called a ___ planet.",
+        "options": [
+          "dwarf",
+          "dwarfed",
+          "giant",
+          "rocky"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dwarf planet."
+      },
+      {
+        "id": "light-year",
+        "prompt": "The distance light travels in a year is a…",
+        "options": [
+          "light year",
+          "galaxy",
+          "light pollution",
+          "constellation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Light year."
+      },
+      {
+        "id": "until",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "The star shines until its fuel will run out.",
+          "The star shines until its fuel ran out will.",
+          "The star shine until its fuel runs out.",
+          "The star shines until its fuel runs out."
+        ],
+        "correctIndex": 3,
+        "explanation": "Until + present simple."
+      },
+      {
+        "id": "supernova",
+        "prompt": "The huge explosion of a large star is a…",
+        "options": [
+          "red giant",
+          "comet",
+          "supernova",
+          "black hole"
+        ],
+        "correctIndex": 2,
+        "explanation": "Supernova."
+      },
+      {
+        "id": "past-simple",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Humans landed on the Moon in 1969.",
+          "Humans have landed on the Moon in 1969.",
+          "Humans had land on the Moon in 1969.",
+          "Humans land on the Moon in 1969."
+        ],
+        "correctIndex": 0,
+        "explanation": "Past simple with a finished time."
+      },
+      {
+        "id": "reusable",
+        "prompt": "A rocket that can fly again is…",
+        "options": [
+          "weightless",
+          "rocky",
+          "reusable",
+          "observable"
+        ],
+        "correctIndex": 2,
+        "explanation": "Reusable."
+      },
+      {
+        "id": "probe",
+        "prompt": "A spacecraft without people sent to explore is a…",
+        "options": [
+          "crew",
+          "station",
+          "probe",
+          "rocket launcher"
+        ],
+        "correctIndex": 2,
+        "explanation": "Probe."
+      },
+      {
+        "id": "goldilocks",
+        "prompt": "The area around a star where water can be liquid is the ___ zone.",
+        "options": [
+          "habitable of",
+          "comfort",
+          "golden",
+          "Goldilocks"
+        ],
+        "correctIndex": 3,
+        "explanation": "Goldilocks zone."
+      },
+      {
+        "id": "may-well",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Life may well exist on Europa.",
+          "Life may well to exist on Europa.",
+          "Life may well exists on Europa.",
+          "Life well may to exist on Europa."
+        ],
+        "correctIndex": 0,
+        "explanation": "May well + base verb."
+      },
+      {
+        "id": "sceptical",
+        "prompt": "Having doubts that something is true is being…",
+        "options": [
+          "cosmic",
+          "habitable",
+          "infinite",
+          "sceptical"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sceptical."
+      },
+      {
+        "id": "expand",
+        "prompt": "Complete: The universe has been ___ since the Big Bang.",
+        "options": [
+          "expanding",
+          "exploding of",
+          "exploring",
+          "expecting"
+        ],
+        "correctIndex": 0,
+        "explanation": "Expand."
+      },
+      {
+        "id": "wasnt-until",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "It wasn't 1965 until that the glow was discovered.",
+          "It wasn't until 1965 when the glow was discovered.",
+          "It wasn't until 1965 that the glow was discovered.",
+          "It wasn't until 1965 which the glow was discovered."
+        ],
+        "correctIndex": 2,
+        "explanation": "It wasn't until… that…"
+      },
+      {
+        "id": "dark-matter",
+        "prompt": "Invisible matter that holds galaxies together is dark…",
+        "options": [
+          "matter",
+          "light",
+          "hole",
+          "energy"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dark matter."
+      }
+    ]
+  },
+  {
+    "id": "english-society-unit-1-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "appointment",
+        "prompt": "To see a GP, you need to make an…",
+        "options": [
+          "apartment",
+          "agreement",
+          "appointment",
+          "announcement"
+        ],
+        "correctIndex": 2,
+        "explanation": "Make an appointment."
+      },
+      {
+        "id": "symptoms-for",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I'm having a cough for a week.",
+          "I have a cough since one week.",
+          "I've had a cough for a week.",
+          "I've had a cough since a week."
+        ],
+        "correctIndex": 2,
+        "explanation": "Present perfect + for."
+      },
+      {
+        "id": "refer",
+        "prompt": "When a GP sends you to a specialist, they ___ you.",
+        "options": [
+          "reflect",
+          "return",
+          "prefer",
+          "refer"
+        ],
+        "correctIndex": 3,
+        "explanation": "Refer."
+      },
+      {
+        "id": "over-the-counter",
+        "prompt": "Medicine you can buy without a prescription is sold…",
+        "options": [
+          "on the counter",
+          "over the counter",
+          "under the counter",
+          "by the counter"
+        ],
+        "correctIndex": 1,
+        "explanation": "Over the counter."
+      },
+      {
+        "id": "twice-a-day",
+        "prompt": "Choose the correct instruction.",
+        "options": [
+          "Take one tablet double a day.",
+          "Take one tablet twice a day.",
+          "Take one tablet two times in a day.",
+          "Take one tablet twice in day."
+        ],
+        "correctIndex": 1,
+        "explanation": "Twice a day."
+      },
+      {
+        "id": "resistance",
+        "prompt": "When bacteria survive antibiotics, it is called antibiotic…",
+        "options": [
+          "reaction",
+          "resistance",
+          "residence",
+          "resilience"
+        ],
+        "correctIndex": 1,
+        "explanation": "Resistance."
+      },
+      {
+        "id": "stigma",
+        "prompt": "Feelings of shame or disapproval about something are…",
+        "options": [
+          "status",
+          "stimulus",
+          "stamina",
+          "stigma"
+        ],
+        "correctIndex": 3,
+        "explanation": "Stigma."
+      },
+      {
+        "id": "thought-about",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Have you thought to talking to someone?",
+          "Have you thought about to talk to someone?",
+          "Have you thought about talking to someone?",
+          "Have you thought about talk to someone?"
+        ],
+        "correctIndex": 2,
+        "explanation": "About + -ing."
+      },
+      {
+        "id": "burnout",
+        "prompt": "Extreme tiredness from working too hard for too long is…",
+        "options": [
+          "blackout",
+          "burnout",
+          "breakdown of",
+          "workout"
+        ],
+        "correctIndex": 1,
+        "explanation": "Burnout."
+      },
+      {
+        "id": "out-of-breath",
+        "prompt": "After running for the bus, I was out of…",
+        "options": [
+          "air of",
+          "breathe",
+          "breath",
+          "breathing"
+        ],
+        "correctIndex": 2,
+        "explanation": "Out of breath."
+      },
+      {
+        "id": "had-better",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "You'd better rest your knee.",
+          "You'd better resting your knee.",
+          "You'd better to rest your knee.",
+          "You better to rest your knee."
+        ],
+        "correctIndex": 0,
+        "explanation": "Had better + base verb."
+      },
+      {
+        "id": "posture",
+        "prompt": "The way you hold your body when you sit is your…",
+        "options": [
+          "posture",
+          "poster",
+          "position of",
+          "pasture"
+        ],
+        "correctIndex": 0,
+        "explanation": "Posture."
+      },
+      {
+        "id": "outbreak",
+        "prompt": "The sudden start of a disease in a place is an…",
+        "options": [
+          "outbreak",
+          "output",
+          "outlook",
+          "outcome"
+        ],
+        "correctIndex": 0,
+        "explanation": "Outbreak."
+      },
+      {
+        "id": "number-of",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "The number of death have fallen.",
+          "The number of deaths have fallen.",
+          "The number of deaths has fallen.",
+          "A number of deaths has fallen."
+        ],
+        "correctIndex": 2,
+        "explanation": "The number of + singular verb."
+      },
+      {
+        "id": "raise-awareness",
+        "prompt": "The campaign aims to ___ awareness of road safety.",
+        "options": [
+          "grow",
+          "raise",
+          "rise",
+          "arise"
+        ],
+        "correctIndex": 1,
+        "explanation": "Raise awareness."
+      }
+    ]
+  },
+  {
+    "id": "english-society-unit-2-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "itinerary",
+        "prompt": "A detailed plan of a journey is an…",
+        "options": [
+          "invoice",
+          "inventory",
+          "interview",
+          "itinerary"
+        ],
+        "correctIndex": 3,
+        "explanation": "Itinerary."
+      },
+      {
+        "id": "present-continuous",
+        "prompt": "Choose the correct sentence about a booked flight.",
+        "options": [
+          "We flying to Bangkok on Friday.",
+          "We are fly to Bangkok on Friday.",
+          "We fly will to Bangkok on Friday.",
+          "We're flying to Bangkok on Friday."
+        ],
+        "correctIndex": 3,
+        "explanation": "Present continuous for arrangements."
+      },
+      {
+        "id": "in-advance",
+        "prompt": "Book your tickets two months in…",
+        "options": [
+          "before",
+          "front",
+          "advance",
+          "advice"
+        ],
+        "correctIndex": 2,
+        "explanation": "In advance."
+      },
+      {
+        "id": "boarding-pass",
+        "prompt": "The card or code that lets you get on a plane is a…",
+        "options": [
+          "receipt",
+          "boarding pass",
+          "passport",
+          "visa"
+        ],
+        "correctIndex": 1,
+        "explanation": "Boarding pass."
+      },
+      {
+        "id": "indirect-question",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Could you tell me where is gate 5?",
+          "Could you tell me gate 5 where is?",
+          "Could you tell me where gate 5?",
+          "Could you tell me where gate 5 is?"
+        ],
+        "correctIndex": 3,
+        "explanation": "Indirect question word order."
+      },
+      {
+        "id": "customs",
+        "prompt": "The place where officials check what you bring into a country is…",
+        "options": [
+          "security",
+          "the gate",
+          "reception",
+          "customs"
+        ],
+        "correctIndex": 3,
+        "explanation": "Customs."
+      },
+      {
+        "id": "en-suite",
+        "prompt": "A room with its own private bathroom is…",
+        "options": [
+          "en suite",
+          "authentic",
+          "overbooked",
+          "off-peak"
+        ],
+        "correctIndex": 0,
+        "explanation": "En suite."
+      },
+      {
+        "id": "much-more",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "The hotel was much comfortabler than the hostel.",
+          "The hotel was much more comfortable than the hostel.",
+          "The hotel was more much comfortable than the hostel.",
+          "The hotel was very more comfortable than the hostel."
+        ],
+        "correctIndex": 1,
+        "explanation": "Much + comparative."
+      },
+      {
+        "id": "deposit",
+        "prompt": "Money you pay in advance to keep a booking is a…",
+        "options": [
+          "budget",
+          "deposit",
+          "refund",
+          "receipt"
+        ],
+        "correctIndex": 1,
+        "explanation": "Deposit."
+      },
+      {
+        "id": "overbooked",
+        "prompt": "A flight that has sold more seats than it has is…",
+        "options": [
+          "stranded",
+          "overbooked",
+          "delayed",
+          "cancelled"
+        ],
+        "correctIndex": 1,
+        "explanation": "Overbooked."
+      },
+      {
+        "id": "grateful-could",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I would be grateful you could refund the cost.",
+          "I would grateful if you could refund the cost.",
+          "I would be grateful if you could refund the cost.",
+          "I would be grateful if you can refund the cost."
+        ],
+        "correctIndex": 2,
+        "explanation": "Would be grateful if you could."
+      },
+      {
+        "id": "compensation",
+        "prompt": "Money paid to you because of a loss or a problem is…",
+        "options": [
+          "competition",
+          "compensation",
+          "complaint",
+          "cancellation"
+        ],
+        "correctIndex": 1,
+        "explanation": "Compensation."
+      },
+      {
+        "id": "carbon-footprint",
+        "prompt": "The amount of carbon dioxide your activities produce is your carbon…",
+        "options": [
+          "fingerprint",
+          "footprint",
+          "print",
+          "footstep"
+        ],
+        "correctIndex": 1,
+        "explanation": "Carbon footprint."
+      },
+      {
+        "id": "mustnt",
+        "prompt": "Choose the sentence that means it is forbidden.",
+        "options": [
+          "You mustn't touch the statues.",
+          "You aren't expected touching the statues.",
+          "You needn't touch the statues.",
+          "You don't have to touch the statues."
+        ],
+        "correctIndex": 0,
+        "explanation": "Mustn't = forbidden."
+      },
+      {
+        "id": "overtourism",
+        "prompt": "Too many tourists damaging a place is called…",
+        "options": [
+          "heritage",
+          "sightseeing",
+          "overtourism",
+          "ecotourism"
+        ],
+        "correctIndex": 2,
+        "explanation": "Overtourism."
+      }
+    ]
+  },
+  {
+    "id": "english-society-unit-3-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "exhaust",
+        "prompt": "The gases that come out of a vehicle's engine are exhaust…",
+        "options": [
+          "fumes",
+          "fames",
+          "fuels",
+          "fires"
+        ],
+        "correctIndex": 0,
+        "explanation": "Exhaust fumes."
+      },
+      {
+        "id": "due-to",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Schools closed due to the dirty air.",
+          "Schools closed as a result the dirty air.",
+          "Schools closed due the dirty air.",
+          "Schools closed due to the air was dirty."
+        ],
+        "correctIndex": 0,
+        "explanation": "Due to + noun."
+      },
+      {
+        "id": "contribute",
+        "prompt": "Traffic ___ to air pollution.",
+        "options": [
+          "contributes",
+          "attributes",
+          "distributes",
+          "constitutes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Contribute to."
+      },
+      {
+        "id": "landfill",
+        "prompt": "A place where rubbish is buried is a…",
+        "options": [
+          "landscape",
+          "landslide",
+          "landfill",
+          "landmark"
+        ],
+        "correctIndex": 2,
+        "explanation": "Landfill."
+      },
+      {
+        "id": "passive",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Plastic bags have been banned.",
+          "Plastic bags has been banned.",
+          "Plastic bags been banned.",
+          "Plastic bags have banned."
+        ],
+        "correctIndex": 0,
+        "explanation": "Plural subject + have been + past participle."
+      },
+      {
+        "id": "microplastics",
+        "prompt": "Tiny pieces of plastic in the environment are…",
+        "options": [
+          "microbes",
+          "microwaves",
+          "microplastics",
+          "microchips"
+        ],
+        "correctIndex": 2,
+        "explanation": "Microplastics."
+      },
+      {
+        "id": "fossil-fuels",
+        "prompt": "Coal, oil and gas are…",
+        "options": [
+          "pollutants only",
+          "fossil fuels",
+          "greenhouse gases",
+          "renewables"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fossil fuels."
+      },
+      {
+        "id": "its-time",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "It's time we stop making excuses.",
+          "It's time we will stop making excuses.",
+          "It's time to we stopped making excuses.",
+          "It's time we stopped making excuses."
+        ],
+        "correctIndex": 3,
+        "explanation": "It's time we + past simple."
+      },
+      {
+        "id": "petition",
+        "prompt": "A document signed by many people asking for a change is a…",
+        "options": [
+          "position",
+          "protest",
+          "petition",
+          "policy"
+        ],
+        "correctIndex": 2,
+        "explanation": "Petition."
+      },
+      {
+        "id": "commute",
+        "prompt": "To travel regularly between home and work is to…",
+        "options": [
+          "commute",
+          "compete",
+          "commit",
+          "compute"
+        ],
+        "correctIndex": 0,
+        "explanation": "Commute."
+      },
+      {
+        "id": "second-conditional",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "If more people took the bus, there would be fewer jams.",
+          "If more people took the bus, there will be fewer jams.",
+          "If more people would take the bus, there would be fewer jams.",
+          "If more people take the bus, there would be fewer jams."
+        ],
+        "correctIndex": 0,
+        "explanation": "If + past simple, would + verb."
+      },
+      {
+        "id": "pedestrian",
+        "prompt": "A person walking in the street is a…",
+        "options": [
+          "passenger",
+          "pedestrian",
+          "commuter",
+          "resident"
+        ],
+        "correctIndex": 1,
+        "explanation": "Pedestrian."
+      },
+      {
+        "id": "greenwashing",
+        "prompt": "Making a product seem greener than it really is is called…",
+        "options": [
+          "consumption",
+          "recycling",
+          "greenhouse",
+          "greenwashing"
+        ],
+        "correctIndex": 3,
+        "explanation": "Greenwashing."
+      },
+      {
+        "id": "fewer",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "We should buy little clothes.",
+          "We should buy less clothes.",
+          "We should buy much fewer clothe.",
+          "We should buy fewer clothes."
+        ],
+        "correctIndex": 3,
+        "explanation": "Fewer + countable noun."
+      },
+      {
+        "id": "impulse-buy",
+        "prompt": "Something you buy suddenly without planning is an…",
+        "options": [
+          "impact buy",
+          "instant buy",
+          "impulse buy",
+          "impulse sale"
+        ],
+        "correctIndex": 2,
+        "explanation": "Impulse buy."
+      }
+    ]
+  },
+  {
+    "id": "english-society-unit-4-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "breaking-news",
+        "prompt": "News about something happening right now is ___ news.",
+        "options": [
+          "braking",
+          "breaking",
+          "broken",
+          "breakable"
+        ],
+        "correctIndex": 1,
+        "explanation": "Breaking news."
+      },
+      {
+        "id": "told-said",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "She told me that the story was true.",
+          "She said to me that the story is true me.",
+          "She told that the story was true me.",
+          "She said me that the story was true."
+        ],
+        "correctIndex": 0,
+        "explanation": "Tell + person."
+      },
+      {
+        "id": "coverage",
+        "prompt": "The reporting of an event in the news is its…",
+        "options": [
+          "recovery",
+          "coverage",
+          "covering of",
+          "cover"
+        ],
+        "correctIndex": 1,
+        "explanation": "Coverage."
+      },
+      {
+        "id": "clickbait",
+        "prompt": "A headline made to attract clicks rather than inform is…",
+        "options": [
+          "a quote",
+          "clickbait",
+          "breaking news",
+          "a source"
+        ],
+        "correctIndex": 1,
+        "explanation": "Clickbait."
+      },
+      {
+        "id": "deny",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "He denied share the video.",
+          "He denied that sharing the video.",
+          "He denied sharing the video.",
+          "He denied to share the video."
+        ],
+        "correctIndex": 2,
+        "explanation": "Deny + -ing."
+      },
+      {
+        "id": "verify",
+        "prompt": "To prove that something is true is to…",
+        "options": [
+          "very",
+          "verge",
+          "verify",
+          "vary"
+        ],
+        "correctIndex": 2,
+        "explanation": "Verify."
+      },
+      {
+        "id": "screen-time",
+        "prompt": "The time you spend using a phone or computer is your…",
+        "options": [
+          "screen hours of",
+          "time screen",
+          "screen time",
+          "online time of"
+        ],
+        "correctIndex": 2,
+        "explanation": "Screen time."
+      },
+      {
+        "id": "agree",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I agree to you about.",
+          "I agree with you.",
+          "I'm agreeing you.",
+          "I am agree with you."
+        ],
+        "correctIndex": 1,
+        "explanation": "Agree is a verb."
+      },
+      {
+        "id": "cyberbullying",
+        "prompt": "Using the internet to hurt or frighten someone is…",
+        "options": [
+          "clickbait",
+          "a digital detox",
+          "cybersecurity",
+          "cyberbullying"
+        ],
+        "correctIndex": 3,
+        "explanation": "Cyberbullying."
+      },
+      {
+        "id": "used-to-ing",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "I'm used to live in the city now.",
+          "I'm use to living in the city now.",
+          "I used to living in the city now.",
+          "I'm used to living in the city now."
+        ],
+        "correctIndex": 3,
+        "explanation": "Be used to + -ing."
+      },
+      {
+        "id": "homesick",
+        "prompt": "Feeling sad because you are away from home is being…",
+        "options": [
+          "homely",
+          "homeless",
+          "hometown",
+          "homesick"
+        ],
+        "correctIndex": 3,
+        "explanation": "Homesick."
+      },
+      {
+        "id": "overcrowded",
+        "prompt": "A place with too many people is…",
+        "options": [
+          "overgrown",
+          "overbooked",
+          "overcrowded",
+          "overcome"
+        ],
+        "correctIndex": 2,
+        "explanation": "Overcrowded."
+      },
+      {
+        "id": "despite",
+        "prompt": "Choose the correct sentence.",
+        "options": [
+          "Despite being qualified, she didn't get the job.",
+          "Despite she was qualified, she didn't get the job.",
+          "Despite of being qualified, she didn't get the job.",
+          "Although being qualified of, she didn't get the job."
+        ],
+        "correctIndex": 0,
+        "explanation": "Despite + -ing."
+      },
+      {
+        "id": "pay-gap",
+        "prompt": "The difference in pay between men and women is the gender pay…",
+        "options": [
+          "gate",
+          "gain",
+          "gap",
+          "cap"
+        ],
+        "correctIndex": 2,
+        "explanation": "Pay gap."
+      },
+      {
+        "id": "accessible",
+        "prompt": "A building that wheelchair users can enter easily is…",
+        "options": [
+          "accessible",
+          "accurate",
+          "acceptable",
+          "affordable"
+        ],
+        "correctIndex": 0,
+        "explanation": "Accessible."
+      }
+    ]
   }
 ]

@@ -530,5 +530,385 @@
     ],
     "assessmentId": "english-it-unit-4-assessment",
     "published": true
+  },
+  {
+    "id": "english-business-unit-1",
+    "level": "BUSINESS",
+    "number": 1,
+    "sequence": 501,
+    "title": "Starting Out",
+    "titleVi": "Bước vào nghề",
+    "description": "Read about finding and starting a job: job adverts, CVs, interviews, your first day and how a workplace works.",
+    "lessonIds": [
+      "english-business-unit-1-job-hunting",
+      "english-business-unit-1-cvs",
+      "english-business-unit-1-interviews",
+      "english-business-unit-1-first-day",
+      "english-business-unit-1-workplace-culture",
+      "english-business-unit-1-review"
+    ],
+    "assessmentId": "english-business-unit-1-assessment",
+    "published": true
+  },
+  {
+    "id": "english-business-unit-2",
+    "level": "BUSINESS",
+    "number": 2,
+    "sequence": 502,
+    "title": "Communicating at Work",
+    "titleVi": "Giao tiếp nơi công sở",
+    "description": "Read about the everyday communication of work: emails, meetings, phone calls, presentations and meeting new contacts.",
+    "lessonIds": [
+      "english-business-unit-2-emails",
+      "english-business-unit-2-meetings",
+      "english-business-unit-2-phone-calls",
+      "english-business-unit-2-presentations",
+      "english-business-unit-2-networking",
+      "english-business-unit-2-review"
+    ],
+    "assessmentId": "english-business-unit-2-assessment",
+    "published": true
+  },
+  {
+    "id": "english-business-unit-3",
+    "level": "BUSINESS",
+    "number": 3,
+    "sequence": 503,
+    "title": "Working Together",
+    "titleVi": "Làm việc cùng nhau",
+    "description": "Read about working with other people: teamwork, deadlines, giving feedback, negotiating and handling disagreement.",
+    "lessonIds": [
+      "english-business-unit-3-teamwork",
+      "english-business-unit-3-time-management",
+      "english-business-unit-3-feedback",
+      "english-business-unit-3-negotiation",
+      "english-business-unit-3-conflict",
+      "english-business-unit-3-review"
+    ],
+    "assessmentId": "english-business-unit-3-assessment",
+    "published": true
+  },
+  {
+    "id": "english-business-unit-4",
+    "level": "BUSINESS",
+    "number": 4,
+    "sequence": 504,
+    "title": "The Business World",
+    "titleVi": "Thế giới kinh doanh",
+    "description": "Read about how businesses work: marketing, customer service, money, doing business across cultures and responsible business.",
+    "lessonIds": [
+      "english-business-unit-4-marketing",
+      "english-business-unit-4-customer-service",
+      "english-business-unit-4-money-matters",
+      "english-business-unit-4-working-across-cultures",
+      "english-business-unit-4-responsible-business",
+      "english-business-unit-4-review"
+    ],
+    "assessmentId": "english-business-unit-4-assessment",
+    "published": true
+  },
+  {
+    "id": "english-academic-unit-1",
+    "level": "ACADEMIC",
+    "number": 1,
+    "sequence": 601,
+    "title": "Student Life",
+    "titleVi": "Đời sống sinh viên",
+    "description": "Read about studying in English: starting university, lectures, essays, exams and studying abroad.",
+    "lessonIds": [
+      "english-academic-unit-1-starting-university",
+      "english-academic-unit-1-lectures",
+      "english-academic-unit-1-academic-writing",
+      "english-academic-unit-1-exams",
+      "english-academic-unit-1-studying-abroad",
+      "english-academic-unit-1-review"
+    ],
+    "assessmentId": "english-academic-unit-1-assessment",
+    "published": true
+  },
+  {
+    "id": "english-academic-unit-2",
+    "level": "ACADEMIC",
+    "number": 2,
+    "sequence": 602,
+    "title": "How Science Works",
+    "titleVi": "Khoa học vận hành thế nào",
+    "description": "Read about how researchers find things out: questions, experiments, data, checking each other's work and science in the news.",
+    "lessonIds": [
+      "english-academic-unit-2-scientific-method",
+      "english-academic-unit-2-experiments",
+      "english-academic-unit-2-data",
+      "english-academic-unit-2-peer-review",
+      "english-academic-unit-2-science-in-the-news",
+      "english-academic-unit-2-review"
+    ],
+    "assessmentId": "english-academic-unit-2-assessment",
+    "published": true
+  },
+  {
+    "id": "english-academic-unit-3",
+    "level": "ACADEMIC",
+    "number": 3,
+    "sequence": 603,
+    "title": "Research Skills",
+    "titleVi": "Kỹ năng nghiên cứu",
+    "description": "Read about doing research of your own: finding sources, thinking critically, using other people's words, surveys and sharing results.",
+    "lessonIds": [
+      "english-academic-unit-3-finding-sources",
+      "english-academic-unit-3-critical-thinking",
+      "english-academic-unit-3-citing-sources",
+      "english-academic-unit-3-surveys",
+      "english-academic-unit-3-sharing-research",
+      "english-academic-unit-3-review"
+    ],
+    "assessmentId": "english-academic-unit-3-assessment",
+    "published": true
+  },
+  {
+    "id": "english-academic-unit-4",
+    "level": "ACADEMIC",
+    "number": 4,
+    "sequence": 604,
+    "title": "Big Ideas",
+    "titleVi": "Những ý tưởng lớn",
+    "description": "Read about the big ideas of other subjects: psychology, economics, language, history and philosophy.",
+    "lessonIds": [
+      "english-academic-unit-4-psychology",
+      "english-academic-unit-4-economics",
+      "english-academic-unit-4-linguistics",
+      "english-academic-unit-4-history",
+      "english-academic-unit-4-philosophy",
+      "english-academic-unit-4-review"
+    ],
+    "assessmentId": "english-academic-unit-4-assessment",
+    "published": true
+  },
+  {
+    "id": "english-life-unit-1",
+    "level": "LIFE",
+    "number": 1,
+    "sequence": 701,
+    "title": "The Human Body",
+    "titleVi": "Cơ thể con người",
+    "description": "Read about how the body works: its systems, the heart, the immune system, sleep and food.",
+    "lessonIds": [
+      "english-life-unit-1-the-body",
+      "english-life-unit-1-the-heart",
+      "english-life-unit-1-immune-system",
+      "english-life-unit-1-sleep",
+      "english-life-unit-1-food-and-energy",
+      "english-life-unit-1-review"
+    ],
+    "assessmentId": "english-life-unit-1-assessment",
+    "published": true
+  },
+  {
+    "id": "english-life-unit-2",
+    "level": "LIFE",
+    "number": 2,
+    "sequence": 702,
+    "title": "The Mind",
+    "titleVi": "Trí óc",
+    "description": "Read about the brain and behaviour: how we think, remember, feel, learn and form habits.",
+    "lessonIds": [
+      "english-life-unit-2-the-brain",
+      "english-life-unit-2-memory",
+      "english-life-unit-2-emotions",
+      "english-life-unit-2-learning",
+      "english-life-unit-2-habits",
+      "english-life-unit-2-review"
+    ],
+    "assessmentId": "english-life-unit-2-assessment",
+    "published": true
+  },
+  {
+    "id": "english-life-unit-3",
+    "level": "LIFE",
+    "number": 3,
+    "sequence": 703,
+    "title": "Genes and Evolution",
+    "titleVi": "Gen và tiến hoá",
+    "description": "Read about how life is passed on and changes: genes, DNA, evolution, human origins and gene technology.",
+    "lessonIds": [
+      "english-life-unit-3-genetics",
+      "english-life-unit-3-dna",
+      "english-life-unit-3-evolution",
+      "english-life-unit-3-human-origins",
+      "english-life-unit-3-gene-technology",
+      "english-life-unit-3-review"
+    ],
+    "assessmentId": "english-life-unit-3-assessment",
+    "published": true
+  },
+  {
+    "id": "english-life-unit-4",
+    "level": "LIFE",
+    "number": 4,
+    "sequence": 704,
+    "title": "The Natural World",
+    "titleVi": "Thế giới tự nhiên",
+    "description": "Read about life around us: ecosystems, animal behaviour, plants, microbes and biodiversity.",
+    "lessonIds": [
+      "english-life-unit-4-ecosystems",
+      "english-life-unit-4-animal-behaviour",
+      "english-life-unit-4-plants",
+      "english-life-unit-4-microbes",
+      "english-life-unit-4-biodiversity",
+      "english-life-unit-4-review"
+    ],
+    "assessmentId": "english-life-unit-4-assessment",
+    "published": true
+  },
+  {
+    "id": "english-earth-unit-1",
+    "level": "EARTH",
+    "number": 1,
+    "sequence": 801,
+    "title": "Our Planet",
+    "titleVi": "Hành tinh của chúng ta",
+    "description": "Read about the Earth itself: what is inside it, earthquakes, volcanoes, the oceans and the story in its rocks.",
+    "lessonIds": [
+      "english-earth-unit-1-inside-the-earth",
+      "english-earth-unit-1-earthquakes",
+      "english-earth-unit-1-volcanoes",
+      "english-earth-unit-1-oceans",
+      "english-earth-unit-1-rocks-and-fossils",
+      "english-earth-unit-1-review"
+    ],
+    "assessmentId": "english-earth-unit-1-assessment",
+    "published": true
+  },
+  {
+    "id": "english-earth-unit-2",
+    "level": "EARTH",
+    "number": 2,
+    "sequence": 802,
+    "title": "Weather and Climate",
+    "titleVi": "Thời tiết và khí hậu",
+    "description": "Read about the air around us: weather, extreme weather, measuring climate, ice ages and forecasting.",
+    "lessonIds": [
+      "english-earth-unit-2-weather",
+      "english-earth-unit-2-extreme-weather",
+      "english-earth-unit-2-climate-science",
+      "english-earth-unit-2-ice-ages",
+      "english-earth-unit-2-forecasting",
+      "english-earth-unit-2-review"
+    ],
+    "assessmentId": "english-earth-unit-2-assessment",
+    "published": true
+  },
+  {
+    "id": "english-earth-unit-3",
+    "level": "EARTH",
+    "number": 3,
+    "sequence": 803,
+    "title": "Energy and Matter",
+    "titleVi": "Năng lượng và vật chất",
+    "description": "Read about the physics of everyday life: energy, electricity, materials, light and sound, and forces.",
+    "lessonIds": [
+      "english-earth-unit-3-energy",
+      "english-earth-unit-3-electricity",
+      "english-earth-unit-3-materials",
+      "english-earth-unit-3-light-and-sound",
+      "english-earth-unit-3-forces",
+      "english-earth-unit-3-review"
+    ],
+    "assessmentId": "english-earth-unit-3-assessment",
+    "published": true
+  },
+  {
+    "id": "english-earth-unit-4",
+    "level": "EARTH",
+    "number": 4,
+    "sequence": 804,
+    "title": "Space",
+    "titleVi": "Vũ trụ",
+    "description": "Read about what lies beyond the Earth: the solar system, stars, space exploration, life elsewhere and the universe.",
+    "lessonIds": [
+      "english-earth-unit-4-solar-system",
+      "english-earth-unit-4-stars",
+      "english-earth-unit-4-space-exploration",
+      "english-earth-unit-4-life-elsewhere",
+      "english-earth-unit-4-the-universe",
+      "english-earth-unit-4-review"
+    ],
+    "assessmentId": "english-earth-unit-4-assessment",
+    "published": true
+  },
+  {
+    "id": "english-society-unit-1",
+    "level": "SOCIETY",
+    "number": 1,
+    "sequence": 901,
+    "title": "Health and Wellbeing",
+    "titleVi": "Sức khoẻ và đời sống",
+    "description": "Read about looking after your health: seeing a doctor, medicines, mental health, staying active and public health.",
+    "lessonIds": [
+      "english-society-unit-1-at-the-doctor",
+      "english-society-unit-1-medicine",
+      "english-society-unit-1-mental-health",
+      "english-society-unit-1-staying-active",
+      "english-society-unit-1-public-health",
+      "english-society-unit-1-review"
+    ],
+    "assessmentId": "english-society-unit-1-assessment",
+    "published": true
+  },
+  {
+    "id": "english-society-unit-2",
+    "level": "SOCIETY",
+    "number": 2,
+    "sequence": 902,
+    "title": "Travel",
+    "titleVi": "Du lịch",
+    "description": "Read about travelling well: planning a trip, airports, places to stay, when things go wrong and responsible tourism.",
+    "lessonIds": [
+      "english-society-unit-2-planning-a-trip",
+      "english-society-unit-2-at-the-airport",
+      "english-society-unit-2-accommodation",
+      "english-society-unit-2-travel-problems",
+      "english-society-unit-2-responsible-tourism",
+      "english-society-unit-2-review"
+    ],
+    "assessmentId": "english-society-unit-2-assessment",
+    "published": true
+  },
+  {
+    "id": "english-society-unit-3",
+    "level": "SOCIETY",
+    "number": 3,
+    "sequence": 903,
+    "title": "The Environment in Action",
+    "titleVi": "Hành động vì môi trường",
+    "description": "Read about the environment as a cause: pollution, plastic, climate action, green cities and the choices we make as consumers.",
+    "lessonIds": [
+      "english-society-unit-3-air-pollution",
+      "english-society-unit-3-plastic",
+      "english-society-unit-3-climate-action",
+      "english-society-unit-3-green-cities",
+      "english-society-unit-3-consumer-choices",
+      "english-society-unit-3-review"
+    ],
+    "assessmentId": "english-society-unit-3-assessment",
+    "published": true
+  },
+  {
+    "id": "english-society-unit-4",
+    "level": "SOCIETY",
+    "number": 4,
+    "sequence": 904,
+    "title": "News and Society",
+    "titleVi": "Tin tức và xã hội",
+    "description": "Read about the news and the society it reports: how news works, misinformation, life online, cities and migration, and equality.",
+    "lessonIds": [
+      "english-society-unit-4-the-news",
+      "english-society-unit-4-misinformation",
+      "english-society-unit-4-life-online",
+      "english-society-unit-4-moving-to-the-city",
+      "english-society-unit-4-equality",
+      "english-society-unit-4-review"
+    ],
+    "assessmentId": "english-society-unit-4-assessment",
+    "published": true
   }
 ]

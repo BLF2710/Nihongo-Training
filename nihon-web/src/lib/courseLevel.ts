@@ -24,8 +24,10 @@ export const ENGLISH_COURSE_LEVELS = [
  *  its id. Chosen like a level: the pages then show the track. */
 export const ENGLISH_TRACK_INFO = [
   { id: "IT", badge: "💻", title: "IT & Technology", blurb: "Read about the technology in everyday life: phones, the internet, online safety and AI.", action: "Study IT" },
-  { id: "BUSINESS", badge: "💼", title: "Business & Work", blurb: "Meetings, emails, negotiation and finance: the English of the workplace.", action: "Study business" },
-  { id: "ACADEMIC", badge: "🎓", title: "Academic & Science", blurb: "Lectures, research papers and academic reading, with the vocabulary of science.", action: "Study academic" },
+  { id: "BUSINESS", badge: "💼", title: "Business & Work", blurb: "Job hunting, emails, meetings and teamwork: the English of everyday work.", action: "Study business" },
+  { id: "ACADEMIC", badge: "🎓", title: "Academic & Study", blurb: "Studying, research skills, how science works and big ideas: the English of learning.", action: "Study academic" },
+  { id: "LIFE", badge: "🧬", title: "Life Sciences", blurb: "The body, the mind, genes and the natural world: the science of living things.", action: "Explore life" },
+  { id: "EARTH", badge: "🪐", title: "Earth & Space", blurb: "Our planet, weather and climate, energy and the universe: the physical world.", action: "Explore Earth" },
   { id: "SOCIETY", badge: "🌍", title: "Health, Travel & Society", blurb: "Health, travel, the environment and the news: English for the world around you.", action: "Study society" },
 ] as const satisfies readonly { id: EnglishTrack; badge: string; title: string; blurb: string; action: string }[];
 /** What the English pages can show: a level or a topic track. */

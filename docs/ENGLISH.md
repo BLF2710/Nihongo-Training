@@ -204,7 +204,8 @@ Each phase is usable when it lands; phases 1–3 come first because the world ne
 
 C1 covers the grammar, so after it the course continues as topic tracks: the vocabulary and reading of one field,
 studied in any order. Tracks are written for a general reader: the challenge is vocabulary and reading comprehension,
-not technical knowledge (the authoring notes are at the top of each track's blueprint, e.g. `it/blueprint.ts`). Tracks: IT & Technology (first), Business & Work, Academic & Science, Health, Travel & Society
+not technical knowledge (the authoring notes are at the top of each track's blueprint, e.g. `it/blueprint.ts`). Tracks: IT & Technology (first), Business & Work, Academic & Study, Life Sciences,
+Earth & Space, Health, Travel & Society
 (`ENGLISH_TRACKS` in `shared/course/english/schema.ts`; the API keeps the same list in
 `nihon-api/src/learning/englishStages.ts`, checked by a test).
 
@@ -216,7 +217,8 @@ not technical knowledge (the authoring notes are at the top of each track's blue
   Vietnamese summary). In its paragraphs `[[term]]` or `[[shown text|term]]` marks a word of the lesson's vocabulary
   (`shared/course/english/readingText.ts`); at least five different words must be marked. Content lessons teach at
   least ten words. The grammar section is shown as "Language in use". A level's lessons may not have a reading.
-- On the site: the level picker shows the tracks under the levels on one screen (on a phone, a Levels / Topic
+- On the site: the level picker shows the tracks under the levels on one screen (on a desktop one row of six
+  cards without their blurbs; on a phone, a Levels / Topic
   tracks switch), locked with "Finish C1 to open" until C1's last unit is completed (`areTopicTracksOpen`); a track lesson starts with its Reading
   (marked words show their meaning beside the text), then its Useful words; its Practice step keeps the text beside the
   comprehension questions (on a phone, a Read again button swaps one for the other). The study tools, review,
@@ -226,4 +228,10 @@ not technical knowledge (the authoring notes are at the top of each track's blue
 ## Not yet for English
 
 - Topic track content: the IT track is complete (Units 1–4: Life Online, Staying Safe Online, Smart Technology, The
-  Tech World). Business & Work, Academic & Science and Health, Travel & Society follow, each from a blueprint first.
+  Tech World). Business & Work is complete (Units 1–4: Starting Out, Communicating at Work,
+  Working Together, The Business World);
+  Academic & Study is complete (Units 1–4: Student Life, How Science Works, Research Skills, Big Ideas);
+  Life Sciences is complete (Units 1–4: The Human Body, The Mind, Genes and Evolution, The Natural World);
+  Earth & Space is complete (Units 1–4: Our Planet, Weather and Climate, Energy and Matter, Space);
+  Health, Travel & Society is complete (Units 1–4: Health and Wellbeing, Travel, The Environment in Action,
+  News and Society). All six tracks are written: 48 units, 288 lessons.

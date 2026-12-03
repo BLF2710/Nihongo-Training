@@ -8,7 +8,7 @@ export const ENGLISH_LEVELS = ["A2", "B1", "B2", "C1"] as const;
 export type EnglishLevel = typeof ENGLISH_LEVELS[number];
 /** Topic tracks, which open once C1's units are done: C1 covers the grammar, so a track teaches the vocabulary and
  *  reading of one field. They are studied in any order; ids carry them like levels: `english-it-unit-1-…`. */
-export const ENGLISH_TRACKS = ["IT", "BUSINESS", "ACADEMIC", "SOCIETY"] as const;
+export const ENGLISH_TRACKS = ["IT", "BUSINESS", "ACADEMIC", "LIFE", "EARTH", "SOCIETY"] as const;
 export type EnglishTrack = typeof ENGLISH_TRACKS[number];
 /** Where a unit belongs: a level or a track. A unit's or lesson's `level` field holds it. */
 export const ENGLISH_STAGES = [...ENGLISH_LEVELS, ...ENGLISH_TRACKS] as const;

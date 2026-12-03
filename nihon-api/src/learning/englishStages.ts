@@ -3,7 +3,7 @@
 /** Kept equal to shared/course/english/schema.ts's ENGLISH_LEVELS and ENGLISH_TRACKS, in lower case as ids carry them
  *  (scripts/test-english-course.cjs checks it). */
 export const ENGLISH_LEVEL_IDS = ["a2", "b1", "b2", "c1"] as const;
-export const ENGLISH_TRACK_IDS = ["it", "business", "academic", "society"] as const;
+export const ENGLISH_TRACK_IDS = ["it", "business", "academic", "life", "earth", "society"] as const;
 
 /** The stage of an English id, for regular expressions (JavaScript and Postgres): `(a2|b1|…|society)`. */
 export const ENGLISH_STAGE_PATTERN = `(${[...ENGLISH_LEVEL_IDS, ...ENGLISH_TRACK_IDS].join("|")})`;

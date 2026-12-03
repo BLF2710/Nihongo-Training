@@ -24,8 +24,24 @@ test("English A2 Unit 1 is open from the start: it waits on no Japanese unit", (
   assert.deepEqual(getUnitAccess(first, FIRST_LEVEL, NO_UNITS_DONE), { allowed: true, reasons: [] });
 });
 
-test("each English unit after the first waits on the English unit before it", () => {
-  englishUnits.slice(1).forEach((unit, index) => assert.equal(unit.previousUnitId, englishUnits[index].id));
+// A level unit, or a track unit ("english-it-unit-2"), belongs to the chain of its level or track.
+const chainOf = unit => unit.id.split("-")[1];
+const LEVEL_CHAINS = new Set(["a2", "b1", "b2", "c1"]);
+const isTrackUnit = unit => !LEVEL_CHAINS.has(chainOf(unit));
+
+test("each English level unit after the first waits on the level unit before it", () => {
+  const levelUnits = englishUnits.filter(unit => !isTrackUnit(unit));
+  levelUnits.slice(1).forEach((unit, index) => assert.equal(unit.previousUnitId, levelUnits[index].id));
+});
+
+test("each topic track starts after the levels' last unit and then waits on its own unit before", () => {
+  const lastLevelUnit = englishUnits.filter(unit => !isTrackUnit(unit)).at(-1);
+  const tracks = new Set(englishUnits.filter(isTrackUnit).map(chainOf));
+  for (const track of tracks) {
+    const trackUnits = englishUnits.filter(unit => chainOf(unit) === track);
+    assert.equal(trackUnits[0].previousUnitId, lastLevelUnit.id, track);
+    trackUnits.slice(1).forEach((unit, index) => assert.equal(unit.previousUnitId, trackUnits[index].id));
+  }
 });
 
 test("an English unit's lessons open one after another", () => {

@@ -61,7 +61,7 @@ export default function LevelPickerPage() {
         </section>
         {tracks.length > 0 && <section aria-labelledby="tracks-heading" className={`lg:mt-3 ${shownOnPhone("tracks")}`}>
           <h2 id="tracks-heading" className="mb-2 rounded-xl bg-white/85 px-3 py-1.5 text-center text-base font-black">Topic tracks <span className="text-sm font-semibold text-gray-600">· after C1, in any order<span className="hidden sm:inline">. C1 covers the grammar; a track builds the vocabulary and reading of one field.</span></span></h2>
-          <ol className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4">{tracks.map(track => card(track, LOCK_NOTE[tracksAccess]))}</ol>
+          <ol className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-6 lg:[&_.card-blurb]:hidden">{tracks.map(track => card(track, LOCK_NOTE[tracksAccess]))}</ol>
         </section>}
       </IslandBoard>
       <p className="mt-3 text-center text-xs text-gray-500">{scale.note}</p>
@@ -81,7 +81,7 @@ function LevelCard({ level, isSelected, lockNote, onChoose }: LevelCardProps) {
       <span aria-hidden={level.badge ? true : undefined} className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-base font-black ${isSelected ? "bg-emerald-600 text-white shadow-md" : "bg-emerald-50 text-emerald-800"}`}>{level.badge ?? level.id}</span>
       <span className="block text-sm font-black leading-tight sm:text-base">{level.title}</span>
     </span>
-    <span className="mt-2 hidden text-sm leading-snug text-gray-600 sm:block">{level.blurb}</span>
+    <span className="card-blurb mt-2 hidden text-sm leading-snug text-gray-600 sm:block">{level.blurb}</span>
     <span className="mt-auto flex flex-wrap items-end justify-between gap-x-2 gap-y-1 pt-2">
       <span className="text-xs font-bold uppercase tracking-wider text-gray-400">{units ? `${units} ${units === 1 ? "unit" : "units"}` : "Coming soon"}</span>
       <span className={`text-sm font-black ${isLocked ? "text-gray-500" : "text-emerald-700"}`}>{lockNote ?? (isSelected ? "Current ✓" : `${level.action} →`)}</span>
