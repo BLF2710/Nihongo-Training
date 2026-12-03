@@ -6,13 +6,18 @@ import UnitAssessmentCard from "../components/UnitAssessmentCard";
 import { fetchUnits } from "../api/units";
 import type { CourseUnit } from "../api/units";
 import LevelSwitch from "../components/LevelSwitch";
-import { inLevel, useCourseLevel } from "../lib/courseLevel";
+import { isCourseLanguage, studyLevelOfId, useStudyLevel } from "../lib/courseLevel";
+import { useLanguage } from "../context/LanguageContext";
+import { ASSESSMENT_COURSES } from "../lib/unitAssessments";
 import { IslandBoard, SHEET } from "../components/theme/IslandBoard";
 
 export default function QuizzesPage() {
-  const level = useCourseLevel();
+  const { language: chosenLanguage } = useLanguage();
+  const language = isCourseLanguage(chosenLanguage) ? chosenLanguage : "japanese";
+  const course = ASSESSMENT_COURSES[language];
+  const level = useStudyLevel(language);
   const [allUnits, setUnits] = useState<CourseUnit[] | null>(null);
-  const units = allUnits?.filter(inLevel(level)) ?? null;
+  const units = allUnits?.filter(unit => studyLevelOfId(unit.id) === level) ?? null;
   const [error, setError] = useState("");
   useEffect(() => {
     const controller = new AbortController();
@@ -23,12 +28,12 @@ export default function QuizzesPage() {
 
     <div className="mt-6"><LevelSwitch level={level} /></div>
     <h1 className="mt-3 text-3xl font-black text-gray-900">Quizzes</h1>
-    <p className="mt-2 mb-8 text-gray-600">Check what you have learned across each Japanese unit.</p>
+    <p className="mt-2 mb-8 text-gray-600">{course.intro}</p>
     {error && <p role="alert" className="rounded-xl bg-red-50 p-4 text-red-700">{error}</p>}
     <IslandBoard island="fuji">
     {!units && !error && <p role="status" className="board-label">Loading assessments…</p>}
-    {units && !units.length && <div className={SHEET}><GuideNote character="kurama"><p className="text-gray-600">{level} has no unit assessments yet.</p></GuideNote></div>}
-    {units && units.length > 0 && <div className={SHEET}><GuideNote character="kurama" mood="happy"><p>Each unit ends with a trial in my dojo. Finish its lessons, then show me what you have learned.</p></GuideNote></div>}
+    {units && !units.length && <div className={SHEET}><GuideNote character={course.guide}><p className="text-gray-600">{course.emptyNote(level)}</p></GuideNote></div>}
+    {units && units.length > 0 && <div className={SHEET}><GuideNote character={course.guide} mood="happy"><p>{course.listNote}</p></GuideNote></div>}
     <div className="space-y-5">{units?.map(unit => <UnitAssessmentCard key={unit.id} unit={unit} />)}</div>
     </IslandBoard>
   </main></div>;

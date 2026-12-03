@@ -50,3 +50,17 @@ export function englishTodayPlan(step: EnglishNextStep, focus: DashboardUnit | u
       : { icon: "🎤", title: "Speaking", detail: `Unit ${focus.number}: say it aloud.`, href: `/english/speaking${unitQuery}` }) : null,
   ].filter(item => item !== null);
 }
+
+/** Where a unit or lesson stands for the learner: finished, the one to do next, open to visit, or not open yet. */
+export type StepStatus = "done" | "current" | "open" | "locked";
+
+/** The level's units as a path, with the unit of the next step marked as current. */
+export const englishUnitPath = <U extends DashboardUnit>(units: readonly U[], step: EnglishNextStep): { unit: U; status: StepStatus }[] =>
+  units.map(unit => ({ unit, status: unit.completed ? "done" : "unit" in step && step.unit.id === unit.id ? "current" : unit.allowed ? "open" : "locked" }));
+
+/** A unit's lessons (placeholders left out), with the first open, unfinished one marked as current. */
+export function englishLessonTrail(unit: DashboardUnit): { lesson: DashboardLesson; status: StepStatus }[] {
+  const lessons = unit.lessons.filter(lesson => !lesson.isPlaceholder);
+  const current = lessons.find(lesson => lesson.allowed && !lesson.completed);
+  return lessons.map(lesson => ({ lesson, status: lesson.completed ? "done" : lesson === current ? "current" : lesson.allowed ? "open" : "locked" }));
+}

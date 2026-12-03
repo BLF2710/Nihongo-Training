@@ -29,6 +29,7 @@ import XpToast from "./components/XpToast";
 import StudyTimeTracker from "./components/StudyTimeTracker";
 
 import { LanguageProvider } from "./context/LanguageProvider";
+import { LanguageStyle } from "./components/theme/LanguageStyle";
 import { KeptScenesProvider } from "./components/world3d/KeptScenesProvider";
 
 const QuizzesPage = lazy(() => import("./pages/QuizzesPage"));
@@ -96,6 +97,7 @@ function InviteRedirect() {
 function App() {
   return (
     <LanguageProvider>
+      <LanguageStyle />
       <KeptScenesProvider>
       <BrowserRouter>
         <StudyTimeTracker />

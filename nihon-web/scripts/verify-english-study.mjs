@@ -3,6 +3,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { areTopicTracksOpen, englishDeckItemIds, englishPracticeOfLevel, englishProgressByLevel, englishWordId, foldForSearch, searchWords, studyGrammarOf, studyWordsOf, unitsOfLevel } from "../src/lib/englishStudy.ts";
+import { languageStyleClass } from "../src/lib/languageStyle.ts";
+import { courseOfUnit, unitReviewHref } from "../src/lib/unitAssessments.ts";
 import { matchEnglishSpeech, speechScore, speechWords } from "../src/lib/englishSpeechMatch.ts";
 import { buildEnglishListeningRound, buildEnglishSpeakingRound, ENGLISH_ROUND_SIZE, hasSkillMaterial, skillMaterialOf } from "../src/lib/englishSkillRounds.ts";
 import { editableEnglishLesson, ENGLISH_EDITABLE_FIELDS, withEnglishEdit } from "../src/data/englishLessonEdits.ts";
@@ -195,7 +197,7 @@ test("a level's lessons have no readings to practise", () => {
 });
 
 // The English study dashboard (lib/englishDashboard.ts).
-import { englishFocusUnit, englishNextStep, englishTodayPlan, englishUnitsOfLevel } from "../src/lib/englishDashboard.ts";
+import { englishFocusUnit, englishLessonTrail, englishNextStep, englishTodayPlan, englishUnitPath, englishUnitsOfLevel } from "../src/lib/englishDashboard.ts";
 
 const dashLesson = (slug, completed = false, allowed = true) => ({ slug, title: `Lesson ${slug}`, allowed, completed });
 const dashUnit = (number, changes = {}) => ({
@@ -237,6 +239,21 @@ test("flashcards are left out of the plan when none are due", () => {
   assert.equal(englishTodayPlan({ kind: "nothing-open", href: "/lessons" }, undefined, 0, 0).length, 0);
 });
 
+test("the unit path marks finished units, the next step's unit, and units not open yet", () => {
+  const units = [dashUnit(1, { completed: true }), dashUnit(2), dashUnit(3, { allowed: false })];
+  assert.deepEqual(englishUnitPath(units, englishNextStep(units)).map(item => item.status), ["done", "current", "locked"]);
+});
+
+test("a finished level's path has no current unit", () => {
+  const units = [dashUnit(1, { completed: true }), dashUnit(2, { completed: true })];
+  assert.deepEqual(englishUnitPath(units, englishNextStep(units)).map(item => item.status), ["done", "done"]);
+});
+
+test("a unit's lesson trail marks the first open, unfinished lesson as current", () => {
+  const unit = dashUnit(1, { lessons: [dashLesson("a", true), dashLesson("b"), dashLesson("c"), dashLesson("d", false, false), { ...dashLesson("e"), isPlaceholder: true }] });
+  assert.deepEqual(englishLessonTrail(unit).map(item => item.status), ["done", "current", "open", "locked"]);
+});
+
 test("a level's practice lists listening, speaking and review in order, with accuracy", () => {
   const rows = [{ kind: "review", level: "A2", sessions: 2, answered: 20, correct: 15 }, { kind: "listening", level: "A2", sessions: 1, answered: 8, correct: 8 }, { kind: "speaking", level: "B1", sessions: 3, answered: 15, correct: 9 }];
   assert.deepEqual(englishPracticeOfLevel(rows, "A2"), [{ kind: "listening", sessions: 1, accuracyPercent: 100 }, { kind: "review", sessions: 2, accuracyPercent: 75 }]);
@@ -258,4 +275,16 @@ test("the topic tracks open once C1's last unit is completed", () => {
 
 test("a track unit the server already opens opens the tracks", () => {
   assert.equal(areTopicTracksOpen([unitOf("english-c1-unit-6", false), unitOf("english-it-unit-1", false, true)]), true);
+});
+
+test("English pages take the medieval look; Japanese keeps the island look", () => {
+  assert.deepEqual([languageStyleClass("english"), languageStyleClass("japanese")], ["medieval", undefined]);
+});
+
+test("a unit test belongs to its unit's course", () => {
+  assert.deepEqual([courseOfUnit("english-a2-unit-1"), courseOfUnit("japanese-n5-unit-4")], ["english", "japanese"]);
+});
+
+test("a failed unit test points to that unit's review in its own course", () => {
+  assert.deepEqual([unitReviewHref("english-a2-unit-1"), unitReviewHref("japanese-n5-unit-4")], ["/english/review?unit=english-a2-unit-1", "/review?unit=japanese-n5-unit-4"]);
 });
