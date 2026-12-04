@@ -5,6 +5,9 @@ import { test } from "node:test";
 import { areTopicTracksOpen, englishDeckItemIds, englishPracticeOfLevel, englishProgressByLevel, englishWordId, foldForSearch, searchWords, studyGrammarOf, studyWordsOf, unitsOfLevel } from "../src/lib/englishStudy.ts";
 import { languageStyleClass } from "../src/lib/languageStyle.ts";
 import { courseOfUnit, unitReviewHref } from "../src/lib/unitAssessments.ts";
+import { creditLineOf, originOf, readingPassagesOf } from "../src/lib/englishReading.ts";
+import { britishVoicesOf, castSpeakers, voiceKindOf } from "../src/lib/englishVoices.ts";
+import { checkEvidence, checkGap, checkOrder, checkTrueFalse, correctAnswerOf } from "../src/lib/englishReadingQuestions.ts";
 import { matchEnglishSpeech, speechScore, speechWords } from "../src/lib/englishSpeechMatch.ts";
 import { buildEnglishListeningRound, buildEnglishSpeakingRound, ENGLISH_ROUND_SIZE, hasSkillMaterial, skillMaterialOf } from "../src/lib/englishSkillRounds.ts";
 import { editableEnglishLesson, ENGLISH_EDITABLE_FIELDS, withEnglishEdit } from "../src/data/englishLessonEdits.ts";
@@ -287,4 +290,79 @@ test("a unit test belongs to its unit's course", () => {
 
 test("a failed unit test points to that unit's review in its own course", () => {
   assert.deepEqual([unitReviewHref("english-a2-unit-1"), unitReviewHref("japanese-n5-unit-4")], ["/english/review?unit=english-a2-unit-1", "/review?unit=japanese-n5-unit-4"]);
+});
+
+const sampleReading = { title: "T", kind: "article", paragraphs: ["x"], summaryVi: "v" };
+const practiceReading = (unitId, key, credit) => ({ ...sampleReading, id: `${unitId}-reading-${key}`, unitId, level: "A2", glossary: [], questions: [], ...(credit ? { credit } : {}) });
+const trackLesson = (unitId, key) => ({ id: `${unitId}-${key}`, slug: key, unitId, title: key, vocabulary: [], practice: [], reading: sampleReading });
+const CREDIT = { publisher: "GOV.UK", title: "Page", url: "https://www.gov.uk/page", licence: "OGL-3.0", isAdapted: true };
+
+test("every passage is open from the start, in unit order, whether or not any lesson is completed", () => {
+  const passages = readingPassagesOf({ practiceReadings: [practiceReading("u1", "a"), practiceReading("u2", "b")], lessons: [trackLesson("u1", "l1"), trackLesson("u2", "l2")] });
+  assert.deepEqual(passages.map(passage => passage.id), ["u1-reading-a", "u1-l1:reading", "u2-reading-b", "u2-l2:reading"]);
+});
+
+test("in each unit, real texts come first, then written ones, then lesson articles", () => {
+  const passages = readingPassagesOf({ practiceReadings: [practiceReading("u1", "written"), practiceReading("u1", "real", CREDIT)], lessons: [trackLesson("u1", "l1")] });
+  assert.deepEqual(passages.map(originOf), ["real", "written", "lesson"]);
+});
+
+test("an adapted GOV.UK text is credited with the Open Government Licence's own notice", () => {
+  assert.deepEqual(creditLineOf(CREDIT), { lead: "Adapted from", licenceName: "Open Government Licence v3.0", licenceUrl: "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", notice: "Contains public sector information licensed under the Open Government Licence v3.0." });
+});
+
+const readingText = ["The fire started in a bakery. It burned for days.", "Samuel Pepys wrote a diary! People still read it."];
+
+test("a gap answer is right whatever its case, spacing or closing full stop", () => {
+  const gap = { type: "gap", sentence: "He wrote a ___.", answers: ["diary"], explanation: "" };
+  assert.deepEqual([checkGap(gap, "  Diary. ").isCorrect, checkGap(gap, "book").isCorrect], [true, false]);
+});
+
+test("an order is right only with every step in the text's order", () => {
+  const order = { type: "order", prompt: "", steps: ["a", "b", "c"], shownOrder: ["c", "a", "b"], explanation: "" };
+  assert.deepEqual([checkOrder(order, ["a", "b", "c"]).isCorrect, checkOrder(order, ["a", "c", "b"]).isCorrect, checkOrder(order, ["a", "b"]).isCorrect], [true, false, false]);
+});
+
+test("an evidence answer is right when it picks the sentence, and gives that sentence's text", () => {
+  const evidence = { type: "evidence", prompt: "", paragraph: 2, sentence: 1, explanation: "" };
+  assert.deepEqual([checkEvidence(evidence, readingText, { paragraph: 2, sentence: 1 }), checkEvidence(evidence, readingText, { paragraph: 1, sentence: 2 }).isCorrect],
+    [{ isCorrect: true, given: "Samuel Pepys wrote a diary!" }, false]);
+});
+
+test("not given is a different answer from false", () => {
+  const statement = { type: "true-false", statement: "", answer: "not given", explanation: "" };
+  assert.deepEqual([checkTrueFalse(statement, "not given").isCorrect, checkTrueFalse(statement, "false").isCorrect], [true, false]);
+});
+
+test("the shown right answer of an evidence question is its sentence, and of an order its steps", () => {
+  const evidence = { type: "evidence", prompt: "", paragraph: 1, sentence: 2, explanation: "" };
+  const order = { type: "order", prompt: "", steps: ["a", "b"], shownOrder: ["b", "a"], explanation: "" };
+  assert.deepEqual([correctAnswerOf(evidence, readingText), correctAnswerOf(order, readingText)], ["It burned for days.", "a → b"]);
+});
+
+const british = name => ({ name, lang: "en-GB" });
+const couple = [{ name: "Tom", voice: "male" }, { name: "Lan", voice: "female" }];
+
+test("a voice called Female is not taken for a male one", () => {
+  assert.deepEqual([voiceKindOf("Google UK English Female"), voiceKindOf("Google UK English Male"), voiceKindOf("Microsoft Sonia Online (Natural)"), voiceKindOf("Robot")], ["female", "male", "female", null]);
+});
+
+test("only British voices are cast, neural ones first", () => {
+  const voices = [british("Microsoft Hazel"), { name: "Microsoft Aria Online (Natural)", lang: "en-US" }, british("Microsoft Ryan Online (Natural)")];
+  assert.deepEqual(britishVoicesOf(voices).map(voice => voice.name), ["Microsoft Ryan Online (Natural)", "Microsoft Hazel"]);
+});
+
+test("each speaker gets a voice of their own kind at its natural pitch", () => {
+  const cast = castSpeakers(couple, [british("Microsoft Sonia Online (Natural)"), british("Microsoft Ryan Online (Natural)")]);
+  assert.deepEqual(cast, { Tom: { voiceName: "Microsoft Ryan Online (Natural)", pitch: 1 }, Lan: { voiceName: "Microsoft Sonia Online (Natural)", pitch: 1 } });
+});
+
+test("two speakers sharing the only voice are told apart by pitch", () => {
+  const cast = castSpeakers(couple, [british("Microsoft Hazel")]);
+  assert.ok(cast.Tom.pitch < cast.Lan.pitch);
+});
+
+test("with no British voice, speakers still differ in pitch", () => {
+  const cast = castSpeakers(couple, [{ name: "Alex", lang: "en-US" }]);
+  assert.deepEqual([cast.Tom.voiceName, cast.Lan.voiceName, cast.Tom.pitch < cast.Lan.pitch], [null, null, true]);
 });

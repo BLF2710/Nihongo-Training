@@ -161,6 +161,7 @@ export default function Navbar({ back, island }: { back?: BackTarget; island?: I
               {link("/english/flashcards", "🗂️", "Flashcards", location.pathname === "/english/flashcards")}
               {link("/english/listening", "🎧", "Listening", location.pathname === "/english/listening")}
               {link("/english/speaking", "🎤", "Speaking", location.pathname === "/english/speaking")}
+              {link("/english/reading", "📄", "Reading", location.pathname === "/english/reading")}
               {link("/english/review", "🔄", "Review", location.pathname === "/english/review")}
               {link("/english/mock-exam", "📝", "Mock exam", location.pathname === "/english/mock-exam")}
               {link("/mistakes", "📒", "Mistake notebook", location.pathname === "/mistakes")}

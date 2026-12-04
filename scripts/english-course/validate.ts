@@ -31,7 +31,7 @@ function stringsIn(value: unknown, path: string): { path: string; text: string }
 }
 
 /** Text must be written in composed form (NFC), so answers compare equal however they were typed. */
-function textErrors(value: unknown, path: string): string[] {
+export function textErrors(value: unknown, path: string): string[] {
   return stringsIn(value, path).flatMap(({ path: at, text }) => [
     ...(isBlank(text) ? [`${at} is empty`] : []),
     ...(text !== text.normalize("NFC") ? [`${at} is not in composed (NFC) form`] : []),
@@ -63,7 +63,7 @@ function correctEnglishOf(lesson: LessonSource): string[] {
   ];
 }
 
-const wordCount = (text: string) => text.split(/\s+/).filter(Boolean).length;
+export const wordCount = (text: string) => text.split(/\s+/).filter(Boolean).length;
 
 /** A reading: its kind, its length, and marks that are well formed and name words of the lesson's vocabulary. */
 export function readingErrors(reading: Reading, vocabulary: readonly { word: string }[], path: string): string[] {

@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { recordPractice } from "../../api/activity";
 import { EmptyNotice, EnglishStudyFrame, focusRing, UnitChooser } from "../../components/englishStudy/EnglishStudyFrame";
 import { EnglishListeningCard } from "../../components/englishStudy/EnglishListeningCard";
 import { EnglishSpeakingCard } from "../../components/englishStudy/EnglishSpeakingCard";
+import { SkillSwitch } from "../../components/englishStudy/SkillSwitch";
 import { useActivityTitle } from "../../context/ActivityContext";
 import { buildEnglishListeningRound, buildEnglishSpeakingRound, ENGLISH_SKILL_SECTIONS, hasSkillMaterial, skillMaterialOf } from "../../lib/englishSkillRounds";
 import type { EnglishSkill, EnglishSkillMaterial, EnglishSkillSection } from "../../lib/englishSkillRounds";
@@ -20,7 +21,6 @@ const COPY: Record<EnglishSkill, { title: string; titleVi: string; intro: string
   listening: { title: "Listening", titleVi: "Nghe", intro: "Hear words, sentences, conversations and readings from your lessons, then choose what you heard." },
   speaking: { title: "Speaking", titleVi: "Nói", intro: "Say words, sentences, replies and lines of your readings aloud. Your speech is checked in British English." },
 };
-const SKILLS: readonly EnglishSkill[] = ["listening", "speaking"];
 // Readings come only from topic track lessons, so a level shows no Readings button at all.
 const sectionsOf = (material: EnglishSkillMaterial) => ENGLISH_SKILL_SECTIONS.filter(({ key }) => key !== "reading" || hasSkillMaterial(material, key));
 // Small enough on a phone that all four sections fit on one row.
@@ -39,7 +39,7 @@ export default function EnglishSkillPage({ skill }: { skill: EnglishSkill }) {
   const scope = unitId === "all" ? `english-${level.toLowerCase()}` : unitId;
 
   return <EnglishStudyFrame title={title} titleVi={titleVi} level={level} intro={intro}
-    controls={<div className="flex flex-wrap items-end gap-3"><SkillSwitch skill={skill} /><UnitChooser units={units} value={unitId} onChange={id => { chooseUnit(id); setRound(value => value + 1); }} /></div>}>
+    controls={<div className="flex flex-wrap items-end gap-3"><SkillSwitch current={`/english/${skill}`} /><UnitChooser units={units} value={unitId} onChange={id => { chooseUnit(id); setRound(value => value + 1); }} /></div>}>
     {error && <p role="alert" className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">{error}</p>}
     {!completed && !error && <p role="status" className="text-gray-500">Loading your lessons…</p>}
     {completed && !hasSkillMaterial(material, "vocabulary") && <EmptyNotice>Complete a lesson {unitId === "all" ? `of ${level}` : "of this unit"} first: its words, sentences and conversations then appear here. <Link to="/lessons" className="font-bold text-emerald-700 underline">Go to lessons →</Link></EmptyNotice>}
@@ -52,16 +52,6 @@ export default function EnglishSkillPage({ skill }: { skill: EnglishSkill }) {
       <SkillRound key={`${unitId}:${section}:${round}`} skill={skill} material={material} section={section} scope={scope} canCheck={canCheck} onAgain={() => setRound(value => value + 1)} />
     </>}
   </EnglishStudyFrame>;
-}
-
-/** Listening or speaking, keeping the unit; one island door (the bell tower) opens both. */
-function SkillSwitch({ skill }: { skill: EnglishSkill }) {
-  const [params] = useSearchParams();
-  const query = params.toString() ? `?${params.toString()}` : "";
-  return <nav aria-label="Skill" className="flex gap-1 rounded-xl bg-gray-100 p-1">{SKILLS.map(item =>
-    <Link key={item} to={`/english/${item}${query}`} aria-current={item === skill ? "page" : undefined}
-      className={`rounded-lg px-3 py-1.5 text-sm font-bold ${focusRing} ${item === skill ? "bg-white text-gray-900 shadow-sm" : "text-gray-600 hover:text-gray-900"}`}>{COPY[item].title}</Link>)}
-  </nav>;
 }
 
 type RoundProps = { skill: EnglishSkill; material: EnglishSkillMaterial; section: EnglishSkillSection; scope: string; canCheck: boolean; onAgain: () => void };

@@ -150,6 +150,20 @@ Each phase is usable when it lands; phases 1–3 come first because the world ne
     after writing out contractions and small numbers and making American spellings British
     (`lib/englishSpeechMatch.ts`); 80% of the words, in order, counts as said. A finished round counts toward the
     streak (practice scope `english-<level>` or the unit id).
+  - `/english/reading` (`lib/englishReading.ts`, `lib/englishReadingQuestions.ts`): every passage open from the
+    start (reading is practice, not a course step): per unit a real text and one written for the course, from
+    `docs/curriculum/english/<level>/readings.ts` (built into `shared/course/english/readings.json`), plus the
+    articles of track lessons. A real text is adapted from the source's facts and credited "Adapted from …" with its
+    licence (OGL for GOV.UK, CC BY-SA for Wikipedia); a classic (Project Gutenberg) is quoted exactly ("From …") and
+    may be split into parts. Questions are choice, true / false / not given, gap, order and "find the sentence".
+  - `/english/listen-and-answer` (`lib/englishVoices.ts`, `pages/english/useScriptPlayer.ts`): listening
+    comprehension. Conversations, phone messages, announcements and talks written for the course
+    (`docs/curriculum/english/<level>/listening.ts`, built into `shared/course/english/listening.json`) are read aloud
+    line by line in a browser voice per speaker, with the words hidden until every question is answered; then the
+    transcript and its marked words are shown. Questions are reading's, without "find the sentence". All scripts are
+    open from the start; a finished script is a `listening` practice session for its unit. Listening, Listen & answer
+    and Speaking link to each other. Why browser voices, and what could replace them:
+    [ENGLISH-LISTENING-AUDIO.md](ENGLISH-LISTENING-AUDIO.md).
   - `/english/mock-exam`: a timed end-of-level exam (vocabulary, grammar, reading), open once the level's units are
     open. Sources are `docs/curriculum/english/<level>/mock-exam.ts`, built into `shared/course/english/mock-exams.json`
     by the importer; the server grades it again and saves the result. **Migration `039_english_mock_exams.sql`** lets

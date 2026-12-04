@@ -69,11 +69,11 @@ export function englishProgressByLevel(units: readonly UnitProgress[], levels: r
 
 /** One row of the server's English practice summary: a kind's sessions in a level. */
 export type EnglishPracticeRow = { kind: string; level: string; sessions: number; answered: number; correct: number };
-export const ENGLISH_PRACTICE_KINDS = ["listening", "speaking", "review"] as const;
+export const ENGLISH_PRACTICE_KINDS = ["listening", "speaking", "reading", "review"] as const;
 export type EnglishPracticeKind = (typeof ENGLISH_PRACTICE_KINDS)[number];
 export type EnglishPracticeOfKind = { kind: EnglishPracticeKind; sessions: number; accuracyPercent: number };
 
-/** A level's listening, speaking and review rounds, in that order, leaving out the kinds not yet practised there. */
+/** A level's listening, speaking, reading and review rounds, in that order, leaving out the kinds not yet practised there. */
 export function englishPracticeOfLevel(rows: readonly EnglishPracticeRow[], level: EnglishStage): EnglishPracticeOfKind[] {
   return ENGLISH_PRACTICE_KINDS.flatMap(kind => {
     const row = rows.find(item => item.kind === kind && item.level === level);

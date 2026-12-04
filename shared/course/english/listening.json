@@ -1,0 +1,3555 @@
+[
+  {
+    "title": "Meeting a New Flatmate",
+    "kind": "conversation",
+    "setting": "You will hear Lan, a new student from Vietnam, meeting Tom, who lives in the same flat.",
+    "speakers": [
+      {
+        "name": "Tom",
+        "voice": "male"
+      },
+      {
+        "name": "Lan",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Tom",
+        "text": "Hi! You must be Lan. I'm Tom. Welcome to the [[flat]]!"
+      },
+      {
+        "speaker": "Lan",
+        "text": "Hi, Tom. Nice to meet you. Thanks for helping me with my bags."
+      },
+      {
+        "speaker": "Tom",
+        "text": "No problem. So, where are you from?"
+      },
+      {
+        "speaker": "Lan",
+        "text": "I'm from Hue, in the middle of Vietnam. It's a beautiful old city. Where are you from?"
+      },
+      {
+        "speaker": "Tom",
+        "text": "I'm from Bristol, but my family lives in Wales now. What are you studying?"
+      },
+      {
+        "speaker": "Lan",
+        "text": "Computer science. My classes start at nine every morning, so I get up quite early. What about you?"
+      },
+      {
+        "speaker": "Tom",
+        "text": "I study music. I usually [[practise]] the guitar in the evening, so I'm sorry if it's [[noisy]]!"
+      },
+      {
+        "speaker": "Lan",
+        "text": "Oh, that's fine. I love music. My brother plays the guitar too."
+      },
+      {
+        "speaker": "Tom",
+        "text": "Really? Great. Do you like cooking? We usually cook together on Sunday evenings."
+      },
+      {
+        "speaker": "Lan",
+        "text": "Yes, I do! I can make spring rolls. My mum taught me."
+      },
+      {
+        "speaker": "Tom",
+        "text": "Brilliant. Oh, and one more thing: the [[rubbish]] goes out on Thursday mornings."
+      },
+      {
+        "speaker": "Lan",
+        "text": "OK, Thursday. Thanks, Tom. I think I'm going to like it here."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "flat",
+        "ipa": "/flæt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "căn hộ",
+        "definition": "a set of rooms to live in, usually on one floor of a building"
+      },
+      {
+        "word": "practise",
+        "ipa": "/ˈpræktɪs/",
+        "partOfSpeech": "verb",
+        "vietnamese": "luyện tập",
+        "definition": "to do something again and again to get better at it"
+      },
+      {
+        "word": "noisy",
+        "ipa": "/ˈnɔɪzi/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "ồn ào",
+        "definition": "making a lot of loud sound"
+      },
+      {
+        "word": "rubbish",
+        "ipa": "/ˈrʌbɪʃ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "rác",
+        "definition": "things that you throw away because you don't want them"
+      }
+    ],
+    "summaryVi": "Lan, sinh viên mới đến từ Huế, gặp Tom, bạn cùng căn hộ. Hai người giới thiệu về quê, việc học và sở thích: Tom học âm nhạc và chơi guitar, Lan học khoa học máy tính. Tom nhắc rằng rác được mang ra ngoài vào sáng thứ Năm.",
+    "id": "english-a2-unit-1-listening-new-flatmate",
+    "unitId": "english-a2-unit-1",
+    "level": "A2",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Where is Lan from?",
+        "options": [
+          "Hanoi",
+          "Hue",
+          "Bristol"
+        ],
+        "correct": "Hue",
+        "explanation": "\"I'm from Hue, in the middle of Vietnam.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Tom's family lives in Bristol.",
+        "answer": "false",
+        "explanation": "Tom is from Bristol, but his family lives in Wales now."
+      },
+      {
+        "type": "true-false",
+        "statement": "Lan's classes start at nine.",
+        "answer": "true",
+        "explanation": "Her classes start at nine every morning."
+      },
+      {
+        "type": "gap",
+        "sentence": "Tom usually practises the ___ in the evening.",
+        "answers": [
+          "guitar"
+        ],
+        "explanation": "He studies music and practises the guitar in the evening."
+      },
+      {
+        "type": "true-false",
+        "statement": "Lan's brother studies music.",
+        "answer": "not given",
+        "explanation": "Her brother plays the guitar, but we don't hear what he studies."
+      },
+      {
+        "type": "choice",
+        "prompt": "When does the rubbish go out?",
+        "options": [
+          "every morning",
+          "on Sunday evenings",
+          "on Thursday mornings"
+        ],
+        "correct": "on Thursday mornings",
+        "explanation": "\"The rubbish goes out on Thursday mornings.\""
+      }
+    ]
+  },
+  {
+    "title": "How Was Your Weekend?",
+    "kind": "conversation",
+    "setting": "You will hear two colleagues, Sophie and Raj, talking on Monday morning about their weekends.",
+    "speakers": [
+      {
+        "name": "Raj",
+        "voice": "male"
+      },
+      {
+        "name": "Sophie",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Raj",
+        "text": "Morning, Sophie! Did you have a good weekend?"
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Yes, thanks, it was lovely. I went to Brighton with my sister on Saturday."
+      },
+      {
+        "speaker": "Raj",
+        "text": "Oh, nice! How did you get there?"
+      },
+      {
+        "speaker": "Sophie",
+        "text": "We took the train. It only took an hour from London. We walked along the [[pier]] and ate fish and chips on the beach."
+      },
+      {
+        "speaker": "Raj",
+        "text": "Was the weather good?"
+      },
+      {
+        "speaker": "Sophie",
+        "text": "It was sunny in the morning, but it rained in the afternoon, so we visited a museum. What about you? What did you do?"
+      },
+      {
+        "speaker": "Raj",
+        "text": "Well, on Saturday I stayed at home and [[painted|paint]] my kitchen. It took all day!"
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Wow. What colour did you choose?"
+      },
+      {
+        "speaker": "Raj",
+        "text": "Yellow. My wife wanted blue, but she agreed in the end. Then on Sunday we had lunch with my parents. My mum cooked a huge [[roast]]."
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Lovely. Did you watch the football in the evening?"
+      },
+      {
+        "speaker": "Raj",
+        "text": "No, I didn't. I was so tired that I [[fell asleep|fall asleep]] on the sofa at eight o'clock!"
+      },
+      {
+        "speaker": "Sophie",
+        "text": "Ha! It sounds like you need another weekend."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "pier",
+        "ipa": "/pɪə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "cầu tàu (đi dạo ra biển)",
+        "definition": "a long structure built from the beach out over the sea, where people walk"
+      },
+      {
+        "word": "paint",
+        "ipa": "/peɪnt/",
+        "partOfSpeech": "verb",
+        "vietnamese": "sơn",
+        "definition": "to cover a wall or object with coloured liquid"
+      },
+      {
+        "word": "roast",
+        "ipa": "/rəʊst/",
+        "partOfSpeech": "noun",
+        "vietnamese": "món thịt quay",
+        "definition": "meat cooked in an oven, often eaten for Sunday lunch in Britain"
+      },
+      {
+        "word": "fall asleep",
+        "ipa": "/ˌfɔːl əˈsliːp/",
+        "partOfSpeech": "phrase",
+        "vietnamese": "ngủ thiếp đi",
+        "definition": "to start sleeping"
+      }
+    ],
+    "summaryVi": "Sophie và Raj kể về cuối tuần: Sophie đi Brighton với chị gái bằng tàu, đi dạo trên cầu tàu và vào bảo tàng khi trời mưa. Raj ở nhà sơn bếp màu vàng, ăn trưa Chủ nhật với bố mẹ và ngủ quên trên ghế sofa.",
+    "id": "english-a2-unit-2-listening-weekend-news",
+    "unitId": "english-a2-unit-2",
+    "level": "A2",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Who did Sophie go to Brighton with?",
+        "options": [
+          "her parents",
+          "her sister",
+          "Raj"
+        ],
+        "correct": "her sister",
+        "explanation": "She went to Brighton with her sister on Saturday."
+      },
+      {
+        "type": "order",
+        "prompt": "Put Sophie's Saturday in order.",
+        "steps": [
+          "They took the train to Brighton.",
+          "They walked along the pier.",
+          "They visited a museum."
+        ],
+        "explanation": "The train, the morning by the sea, then the museum when it rained in the afternoon.",
+        "shownOrder": [
+          "They walked along the pier.",
+          "They visited a museum.",
+          "They took the train to Brighton."
+        ]
+      },
+      {
+        "type": "true-false",
+        "statement": "It rained all day in Brighton.",
+        "answer": "false",
+        "explanation": "It was sunny in the morning and rained in the afternoon."
+      },
+      {
+        "type": "gap",
+        "sentence": "Raj painted his kitchen ___.",
+        "answers": [
+          "yellow"
+        ],
+        "explanation": "His wife wanted blue, but she agreed to yellow in the end."
+      },
+      {
+        "type": "true-false",
+        "statement": "Raj's wife wanted a blue kitchen.",
+        "answer": "true",
+        "explanation": "\"My wife wanted blue.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Raj watched the football on Sunday evening.",
+        "answer": "false",
+        "explanation": "He fell asleep on the sofa at eight o'clock."
+      }
+    ]
+  },
+  {
+    "title": "Asking the Way in York",
+    "kind": "conversation",
+    "setting": "You will hear a visitor, Minh, asking for directions at the tourist information centre in York.",
+    "speakers": [
+      {
+        "name": "Minh",
+        "voice": "male"
+      },
+      {
+        "name": "Carol",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Minh",
+        "text": "Excuse me. Could you help me? I'm looking for the Railway Museum."
+      },
+      {
+        "speaker": "Carol",
+        "text": "Of course. It's not far. Are you walking?"
+      },
+      {
+        "speaker": "Minh",
+        "text": "Yes, I am."
+      },
+      {
+        "speaker": "Carol",
+        "text": "Right. Go out of this building and turn left. Walk along the street until you get to the [[crossroads]]."
+      },
+      {
+        "speaker": "Minh",
+        "text": "Turn left, then walk to the crossroads. OK."
+      },
+      {
+        "speaker": "Carol",
+        "text": "At the crossroads, turn right and go over the [[bridge]]. The river's quite pretty there."
+      },
+      {
+        "speaker": "Minh",
+        "text": "Over the bridge. And then?"
+      },
+      {
+        "speaker": "Carol",
+        "text": "Then take the second street on the left. The museum is at the end of that street, [[opposite]] a big hotel. You can't miss it."
+      },
+      {
+        "speaker": "Minh",
+        "text": "How long does it take?"
+      },
+      {
+        "speaker": "Carol",
+        "text": "About fifteen minutes. It's quicker than the bus, actually, because the [[traffic]] is terrible at this time of day."
+      },
+      {
+        "speaker": "Minh",
+        "text": "Great. Is it expensive to get in?"
+      },
+      {
+        "speaker": "Carol",
+        "text": "No, it's free! But it's busier at the weekend, so today's a good day to go."
+      },
+      {
+        "speaker": "Minh",
+        "text": "Thank you so much."
+      },
+      {
+        "speaker": "Carol",
+        "text": "You're welcome. Enjoy York!"
+      }
+    ],
+    "glossary": [
+      {
+        "word": "crossroads",
+        "ipa": "/ˈkrɒsrəʊdz/",
+        "partOfSpeech": "noun",
+        "vietnamese": "ngã tư",
+        "definition": "a place where two roads cross each other"
+      },
+      {
+        "word": "bridge",
+        "ipa": "/brɪdʒ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "cây cầu",
+        "definition": "a structure that carries a road over a river"
+      },
+      {
+        "word": "opposite",
+        "ipa": "/ˈɒpəzɪt/",
+        "partOfSpeech": "preposition",
+        "vietnamese": "đối diện",
+        "definition": "on the other side of the street from something"
+      },
+      {
+        "word": "traffic",
+        "ipa": "/ˈtræfɪk/",
+        "partOfSpeech": "noun",
+        "vietnamese": "giao thông, xe cộ",
+        "definition": "the cars, buses and lorries on a road"
+      }
+    ],
+    "summaryVi": "Minh hỏi đường đến Bảo tàng Đường sắt ở York. Nhân viên chỉ: rẽ trái, đi đến ngã tư, rẽ phải qua cầu, rồi rẽ vào phố thứ hai bên trái; bảo tàng đối diện một khách sạn lớn. Đi bộ mất khoảng 15 phút và vào cửa miễn phí.",
+    "id": "english-a2-unit-3-listening-asking-the-way",
+    "unitId": "english-a2-unit-3",
+    "level": "A2",
+    "questions": [
+      {
+        "type": "order",
+        "prompt": "Put the directions in order.",
+        "steps": [
+          "Turn left out of the building.",
+          "Turn right at the crossroads.",
+          "Go over the bridge.",
+          "Take the second street on the left."
+        ],
+        "explanation": "Left, along to the crossroads, right, over the bridge, then the second street on the left.",
+        "shownOrder": [
+          "Take the second street on the left.",
+          "Turn right at the crossroads.",
+          "Go over the bridge.",
+          "Turn left out of the building."
+        ]
+      },
+      {
+        "type": "choice",
+        "prompt": "Where is the museum?",
+        "options": [
+          "next to the river",
+          "behind the station",
+          "opposite a big hotel"
+        ],
+        "correct": "opposite a big hotel",
+        "explanation": "It's at the end of the street, opposite a big hotel."
+      },
+      {
+        "type": "true-false",
+        "statement": "Walking is quicker than taking the bus.",
+        "answer": "true",
+        "explanation": "The traffic is terrible at this time of day."
+      },
+      {
+        "type": "true-false",
+        "statement": "Minh has to pay to go into the museum.",
+        "answer": "false",
+        "explanation": "\"No, it's free!\""
+      },
+      {
+        "type": "gap",
+        "sentence": "It takes about ___ minutes to walk there.",
+        "answers": [
+          "fifteen"
+        ],
+        "explanation": "\"About fifteen minutes.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The museum is closed on Mondays.",
+        "answer": "not given",
+        "explanation": "Carol says it's busier at the weekend, but nothing about when it is closed."
+      }
+    ]
+  },
+  {
+    "title": "Ordering at a Café",
+    "kind": "conversation",
+    "setting": "You will hear Hoa ordering lunch from James, a waiter in a café.",
+    "speakers": [
+      {
+        "name": "James",
+        "voice": "male"
+      },
+      {
+        "name": "Hoa",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "James",
+        "text": "Hello! Are you ready to order?"
+      },
+      {
+        "speaker": "Hoa",
+        "text": "Yes, please. Could I have a cheese and tomato sandwich, please?"
+      },
+      {
+        "speaker": "James",
+        "text": "Of course. Would you like it on white or brown bread?"
+      },
+      {
+        "speaker": "Hoa",
+        "text": "Brown, please. And how much is the soup today?"
+      },
+      {
+        "speaker": "James",
+        "text": "It's four pounds fifty. It's carrot and [[ginger]]."
+      },
+      {
+        "speaker": "Hoa",
+        "text": "That sounds nice, but I'll just have the sandwich. Could I have some water too?"
+      },
+      {
+        "speaker": "James",
+        "text": "Still or [[sparkling]]?"
+      },
+      {
+        "speaker": "Hoa",
+        "text": "Still, please. Oh, and are there any cakes left?"
+      },
+      {
+        "speaker": "James",
+        "text": "We haven't got any chocolate cake, I'm afraid, but there's some lemon cake."
+      },
+      {
+        "speaker": "Hoa",
+        "text": "Perfect. A piece of lemon cake, then."
+      },
+      {
+        "speaker": "James",
+        "text": "Anything to drink with the cake? A tea or a coffee?"
+      },
+      {
+        "speaker": "Hoa",
+        "text": "A small coffee with a little milk, please. No sugar."
+      },
+      {
+        "speaker": "James",
+        "text": "Right. That's a sandwich, a water, a lemon cake and a small coffee. That's eleven pounds twenty [[altogether]]."
+      },
+      {
+        "speaker": "Hoa",
+        "text": "Can I pay by card?"
+      },
+      {
+        "speaker": "James",
+        "text": "Yes, of course. Just [[tap]] it here. Thanks! I'll bring it to your table."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "ginger",
+        "ipa": "/ˈdʒɪndʒə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "gừng",
+        "definition": "a root with a strong, hot taste, used in cooking"
+      },
+      {
+        "word": "sparkling",
+        "ipa": "/ˈspɑːklɪŋ/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "có ga",
+        "definition": "of water or a drink: with bubbles in it"
+      },
+      {
+        "word": "altogether",
+        "ipa": "/ˌɔːltəˈɡeðə/",
+        "partOfSpeech": "adverb",
+        "vietnamese": "tổng cộng",
+        "definition": "counting everything"
+      },
+      {
+        "word": "tap",
+        "ipa": "/tæp/",
+        "partOfSpeech": "verb",
+        "vietnamese": "chạm (thẻ)",
+        "definition": "to touch a card on a machine to pay"
+      }
+    ],
+    "summaryVi": "Hoa gọi món ở quán cà phê: bánh mì kẹp phô mai cà chua với bánh mì nâu, nước lọc không ga, bánh chanh (vì hết bánh sô-cô-la) và cà phê nhỏ có chút sữa, không đường. Tổng cộng 11,20 bảng, trả bằng thẻ.",
+    "id": "english-a2-unit-4-listening-at-the-cafe",
+    "unitId": "english-a2-unit-4",
+    "level": "A2",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What kind of bread does Hoa choose?",
+        "options": [
+          "She doesn't want bread.",
+          "brown",
+          "white"
+        ],
+        "correct": "brown",
+        "explanation": "\"Brown, please.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Hoa orders the soup.",
+        "answer": "false",
+        "explanation": "It sounds nice, but she just has the sandwich."
+      },
+      {
+        "type": "gap",
+        "sentence": "The café hasn't got any ___ cake.",
+        "answers": [
+          "chocolate"
+        ],
+        "explanation": "There's no chocolate cake, but there's some lemon cake."
+      },
+      {
+        "type": "choice",
+        "prompt": "How does Hoa want her coffee?",
+        "options": [
+          "with a little milk and no sugar",
+          "black, with sugar",
+          "with lots of milk"
+        ],
+        "correct": "with a little milk and no sugar",
+        "explanation": "\"A small coffee with a little milk, please. No sugar.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "Altogether, Hoa pays eleven pounds ___.",
+        "answers": [
+          "twenty"
+        ],
+        "explanation": "\"That's eleven pounds twenty altogether.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Hoa pays in cash.",
+        "answer": "false",
+        "explanation": "She pays by card."
+      }
+    ]
+  },
+  {
+    "title": "A Message About a Birthday Picnic",
+    "kind": "phone message",
+    "setting": "You will hear a phone message from Jack to his friend Thu.",
+    "speakers": [
+      {
+        "name": "Jack",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jack",
+        "text": "Hi, Thu, it's Jack. I'm just calling about my birthday next Saturday. I'm not having a big party this year. Instead, we're going to have a picnic in Victoria Park."
+      },
+      {
+        "speaker": "Jack",
+        "text": "We're meeting at the main [[gate]] at one o'clock. I'm bringing sandwiches and a cake, so you don't need to bring food. But could you bring something to drink? Maybe some juice?"
+      },
+      {
+        "speaker": "Jack",
+        "text": "If it rains, we're going to go to the [[bowling alley]] on King Street instead. I'll send everyone a message on Saturday morning to tell them the plan."
+      },
+      {
+        "speaker": "Jack",
+        "text": "Oh, and Mia's coming too. She's driving, so she can [[give you a lift|give someone a lift]] if you want. She lives near you."
+      },
+      {
+        "speaker": "Jack",
+        "text": "Anyway, call me back when you get this, or just send me a [[text]]. I hope you can come! Bye!"
+      }
+    ],
+    "glossary": [
+      {
+        "word": "gate",
+        "ipa": "/ɡeɪt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "cổng",
+        "definition": "a door in a fence or wall, for example into a park"
+      },
+      {
+        "word": "bowling alley",
+        "ipa": "/ˈbəʊlɪŋ æli/",
+        "partOfSpeech": "noun",
+        "vietnamese": "khu chơi bowling",
+        "definition": "a building where people play bowling"
+      },
+      {
+        "word": "give someone a lift",
+        "ipa": "/ɡɪv ə ˈlɪft/",
+        "partOfSpeech": "phrase",
+        "vietnamese": "cho ai đi nhờ xe",
+        "definition": "to take someone somewhere in your car"
+      },
+      {
+        "word": "text",
+        "ipa": "/tekst/",
+        "partOfSpeech": "noun",
+        "vietnamese": "tin nhắn",
+        "definition": "a short written message sent by phone"
+      }
+    ],
+    "summaryVi": "Jack để lại tin nhắn mời Thu đi dã ngoại sinh nhật ở công viên Victoria vào thứ Bảy, gặp ở cổng chính lúc 1 giờ. Thu chỉ cần mang đồ uống. Nếu trời mưa, cả nhóm sẽ đi chơi bowling; Mia có thể cho Thu đi nhờ xe.",
+    "id": "english-a2-unit-5-listening-birthday-message",
+    "unitId": "english-a2-unit-5",
+    "level": "A2",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Where will they meet?",
+        "options": [
+          "at Jack's house",
+          "at the main gate of the park",
+          "at the bowling alley"
+        ],
+        "correct": "at the main gate of the park",
+        "explanation": "They're meeting at the main gate at one o'clock."
+      },
+      {
+        "type": "true-false",
+        "statement": "Thu needs to bring food.",
+        "answer": "false",
+        "explanation": "Jack is bringing sandwiches and a cake; Thu could bring a drink."
+      },
+      {
+        "type": "gap",
+        "sentence": "If it rains, they're going to the ___ alley on King Street.",
+        "answers": [
+          "bowling"
+        ],
+        "explanation": "The bowling alley is the plan for bad weather."
+      },
+      {
+        "type": "true-false",
+        "statement": "Mia lives near Thu.",
+        "answer": "true",
+        "explanation": "\"She lives near you.\""
+      },
+      {
+        "type": "order",
+        "prompt": "Put Jack's message in order.",
+        "steps": [
+          "He says where they're meeting.",
+          "He asks Thu to bring a drink.",
+          "He explains the plan for bad weather.",
+          "He offers Thu a lift with Mia."
+        ],
+        "explanation": "The meeting place, what to bring, the plan if it rains, then the lift.",
+        "shownOrder": [
+          "He asks Thu to bring a drink.",
+          "He offers Thu a lift with Mia.",
+          "He says where they're meeting.",
+          "He explains the plan for bad weather."
+        ]
+      },
+      {
+        "type": "true-false",
+        "statement": "The picnic will finish at five o'clock.",
+        "answer": "not given",
+        "explanation": "Jack says when it starts, but not when it finishes."
+      }
+    ]
+  },
+  {
+    "title": "At the Doctor's",
+    "kind": "conversation",
+    "setting": "You will hear Daniel talking to his doctor, Dr Shah, about how he feels.",
+    "speakers": [
+      {
+        "name": "Dr Shah",
+        "voice": "female"
+      },
+      {
+        "name": "Daniel",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Dr Shah",
+        "text": "Good morning. Come in and sit down. What seems to be the problem?"
+      },
+      {
+        "speaker": "Daniel",
+        "text": "Morning, Doctor. I've got a really bad [[sore throat]], and I've had a headache for three days."
+      },
+      {
+        "speaker": "Dr Shah",
+        "text": "I see. Have you got a [[temperature]]?"
+      },
+      {
+        "speaker": "Daniel",
+        "text": "Yes, I think so. I felt very hot last night, and I couldn't sleep."
+      },
+      {
+        "speaker": "Dr Shah",
+        "text": "Let me have a look. Open your mouth, please. Yes, it's very red."
+      },
+      {
+        "speaker": "Daniel",
+        "text": "Is it serious?"
+      },
+      {
+        "speaker": "Dr Shah",
+        "text": "No, don't worry. It's a [[virus]], so [[antibiotics|antibiotic]] won't help. You should drink lots of water and rest. You can take some paracetamol for the headache."
+      },
+      {
+        "speaker": "Daniel",
+        "text": "Do I have to stay at home?"
+      },
+      {
+        "speaker": "Dr Shah",
+        "text": "Yes, you should stay at home for two or three days. You shouldn't go to work while you've got a temperature."
+      },
+      {
+        "speaker": "Daniel",
+        "text": "OK. I'll have to call my manager, then."
+      },
+      {
+        "speaker": "Dr Shah",
+        "text": "And if you don't feel better in a week, you should come back and see me."
+      },
+      {
+        "speaker": "Daniel",
+        "text": "Thank you, Doctor."
+      },
+      {
+        "speaker": "Dr Shah",
+        "text": "You're welcome. I hope you feel better soon."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sore throat",
+        "ipa": "/ˌsɔː ˈθrəʊt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "đau họng",
+        "definition": "a pain in your throat, often when you have a cold"
+      },
+      {
+        "word": "temperature",
+        "ipa": "/ˈtemprətʃə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sốt",
+        "definition": "a body heat that is higher than normal because you are ill"
+      },
+      {
+        "word": "virus",
+        "ipa": "/ˈvaɪrəs/",
+        "partOfSpeech": "noun",
+        "vietnamese": "vi-rút",
+        "definition": "a very small living thing that causes illnesses like colds"
+      },
+      {
+        "word": "antibiotic",
+        "ipa": "/ˌæntibaɪˈɒtɪk/",
+        "partOfSpeech": "noun",
+        "vietnamese": "thuốc kháng sinh",
+        "definition": "a medicine that kills bacteria, but not viruses"
+      }
+    ],
+    "summaryVi": "Daniel đi khám vì đau họng, đau đầu ba ngày và bị sốt. Bác sĩ Shah nói đó là vi-rút nên kháng sinh không có tác dụng: nên uống nhiều nước, nghỉ ngơi, ở nhà hai ba ngày, và quay lại nếu sau một tuần vẫn chưa khỏe.",
+    "id": "english-a2-unit-6-listening-at-the-doctors",
+    "unitId": "english-a2-unit-6",
+    "level": "A2",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "How long has Daniel had a headache?",
+        "options": [
+          "since last night",
+          "three days",
+          "a week"
+        ],
+        "correct": "three days",
+        "explanation": "\"I've had a headache for three days.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The doctor gives Daniel antibiotics.",
+        "answer": "false",
+        "explanation": "It's a virus, so antibiotics won't help."
+      },
+      {
+        "type": "gap",
+        "sentence": "The doctor says Daniel should drink lots of ___ and rest.",
+        "answers": [
+          "water"
+        ],
+        "explanation": "\"You should drink lots of water and rest.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The doctor says Daniel should stay at home for two or three days.",
+        "answer": "true",
+        "explanation": "He shouldn't go to work while he's got a temperature."
+      },
+      {
+        "type": "true-false",
+        "statement": "Daniel's manager is angry with him.",
+        "answer": "not given",
+        "explanation": "Daniel says he'll call his manager, but we don't hear how the manager feels."
+      },
+      {
+        "type": "choice",
+        "prompt": "When should Daniel come back to see the doctor?",
+        "options": [
+          "tomorrow morning",
+          "in two or three days",
+          "if he doesn't feel better in a week"
+        ],
+        "correct": "if he doesn't feel better in a week",
+        "explanation": "\"If you don't feel better in a week, you should come back.\""
+      }
+    ]
+  },
+  {
+    "title": "Learning to Swim at Forty",
+    "kind": "interview",
+    "setting": "You will hear a local radio presenter, Kate, interviewing Mai, who learnt to swim last year.",
+    "speakers": [
+      {
+        "name": "Kate",
+        "voice": "female"
+      },
+      {
+        "name": "Mai",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Kate",
+        "text": "My next guest has just done something a lot of adults are afraid to try. Mai, welcome to the programme."
+      },
+      {
+        "speaker": "Mai",
+        "text": "Thank you. I'm a bit nervous, actually. I've never been on the radio before!"
+      },
+      {
+        "speaker": "Kate",
+        "text": "You're doing fine. So, you learnt to swim at forty. Why so late?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "Well, I grew up in a small village in Vietnam, far from the sea, and nobody taught me. Then I moved here and I always made [[excuses|excuse]]. I was embarrassed, I suppose."
+      },
+      {
+        "speaker": "Kate",
+        "text": "What changed?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "Last summer my daughter asked me to come into the pool with her, and I couldn't. That was the moment I decided. I booked [[lessons for adults|adult lessons]] the next day."
+      },
+      {
+        "speaker": "Kate",
+        "text": "And how long have you been going?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "I've been going twice a week for ten months now. At first I only stayed in the shallow end, holding the side. My teacher, Paul, was very [[patient]]."
+      },
+      {
+        "speaker": "Kate",
+        "text": "Have you swum in the sea yet?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "Not yet! But I've already swum a whole length without stopping, and last month I swam two hundred metres for a [[charity]] event. We raised over a thousand pounds."
+      },
+      {
+        "speaker": "Kate",
+        "text": "That's brilliant. What would you say to listeners who can't swim?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "It's never too late. Everyone at the pool started somewhere. The hardest part is walking through the door."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "excuse",
+        "ipa": "/ɪkˈskjuːs/",
+        "partOfSpeech": "noun",
+        "vietnamese": "lời bào chữa",
+        "definition": "a reason you give for not doing something, often not the real one"
+      },
+      {
+        "word": "adult lessons",
+        "ipa": "/ˈædʌlt ˈlesnz/",
+        "partOfSpeech": "phrase",
+        "vietnamese": "lớp học cho người lớn",
+        "definition": "classes for grown-ups rather than children"
+      },
+      {
+        "word": "patient",
+        "ipa": "/ˈpeɪʃnt/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "kiên nhẫn",
+        "definition": "able to wait or help calmly without getting angry"
+      },
+      {
+        "word": "charity",
+        "ipa": "/ˈtʃærəti/",
+        "partOfSpeech": "noun",
+        "vietnamese": "tổ chức từ thiện",
+        "definition": "an organisation that collects money to help people in need"
+      }
+    ],
+    "summaryVi": "Mai kể trên đài phát thanh về việc học bơi ở tuổi 40. Lớn lên ở một làng xa biển, chị luôn ngại học, cho đến khi không thể xuống hồ bơi cùng con gái. Sau mười tháng học, chị đã bơi 200 mét gây quỹ từ thiện nhưng chưa bơi ở biển.",
+    "id": "english-b1-unit-1-listening-late-swimmer",
+    "unitId": "english-b1-unit-1",
+    "level": "B1",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why did Mai finally decide to learn?",
+        "options": [
+          "She couldn't join her daughter in the pool.",
+          "She wanted to swim in the sea.",
+          "Her doctor told her to."
+        ],
+        "correct": "She couldn't join her daughter in the pool.",
+        "explanation": "Her daughter asked her to come into the pool, and she couldn't."
+      },
+      {
+        "type": "true-false",
+        "statement": "Mai has been on the radio several times.",
+        "answer": "false",
+        "explanation": "\"I've never been on the radio before!\""
+      },
+      {
+        "type": "gap",
+        "sentence": "Mai has been going to lessons twice a week for ___ months.",
+        "answers": [
+          "ten"
+        ],
+        "explanation": "\"I've been going twice a week for ten months now.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Mai has already swum in the sea.",
+        "answer": "false",
+        "explanation": "\"Have you swum in the sea yet?\" \"Not yet!\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Paul also teaches children.",
+        "answer": "not given",
+        "explanation": "We only hear that Paul was very patient."
+      },
+      {
+        "type": "order",
+        "prompt": "Put Mai's story in order.",
+        "steps": [
+          "She moved to Britain.",
+          "Her daughter asked her into the pool.",
+          "She booked lessons.",
+          "She swam two hundred metres for charity."
+        ],
+        "explanation": "The move, the moment at the pool, the lessons, then the charity swim last month.",
+        "shownOrder": [
+          "She moved to Britain.",
+          "She swam two hundred metres for charity.",
+          "Her daughter asked her into the pool.",
+          "She booked lessons."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "A Job Interview at a Hotel",
+    "kind": "conversation",
+    "setting": "You will hear Mrs Clarke, a hotel manager, interviewing Duc for a job on the reception desk.",
+    "speakers": [
+      {
+        "name": "Mrs Clarke",
+        "voice": "female"
+      },
+      {
+        "name": "Duc",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mrs Clarke",
+        "text": "Thanks for coming in, Duc. Could you start by telling me a little about yourself?"
+      },
+      {
+        "speaker": "Duc",
+        "text": "Of course. I'm from Da Nang, and I came to the UK two years ago to study tourism. I finish my course in June."
+      },
+      {
+        "speaker": "Mrs Clarke",
+        "text": "And have you worked in a hotel before?"
+      },
+      {
+        "speaker": "Duc",
+        "text": "Yes. In Da Nang I used to work at my uncle's guest house during the holidays. I used to check guests in, answer the phone and book trips for them."
+      },
+      {
+        "speaker": "Mrs Clarke",
+        "text": "What did you enjoy most about it?"
+      },
+      {
+        "speaker": "Duc",
+        "text": "I really enjoy meeting people from different countries. And I like solving problems. Once a family arrived at midnight and their room wasn't ready, so I found them another hotel and arranged a taxi."
+      },
+      {
+        "speaker": "Mrs Clarke",
+        "text": "Good. This job involves working [[shifts|shift]], including some nights and weekends. Is that a problem?"
+      },
+      {
+        "speaker": "Duc",
+        "text": "Not at all. My classes are only on Tuesdays and Thursdays, so I'm [[flexible]]."
+      },
+      {
+        "speaker": "Mrs Clarke",
+        "text": "How are your languages?"
+      },
+      {
+        "speaker": "Duc",
+        "text": "Vietnamese is my first language, my English is good, and I'm learning Korean. I can have a basic conversation."
+      },
+      {
+        "speaker": "Mrs Clarke",
+        "text": "Interesting. Do you have any questions for me?"
+      },
+      {
+        "speaker": "Duc",
+        "text": "Yes. Is there any [[training]] at the start?"
+      },
+      {
+        "speaker": "Mrs Clarke",
+        "text": "There is. You'd spend your first week with an experienced receptionist. We'll let you know our decision by Friday."
+      },
+      {
+        "speaker": "Duc",
+        "text": "Thank you. I've really [[enjoyed|enjoy]] talking to you."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "shift",
+        "ipa": "/ʃɪft/",
+        "partOfSpeech": "noun",
+        "vietnamese": "ca làm việc",
+        "definition": "a set period of work, such as from 10 p.m. to 6 a.m."
+      },
+      {
+        "word": "flexible",
+        "ipa": "/ˈfleksəbl/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "linh hoạt",
+        "definition": "able to change your plans or hours easily"
+      },
+      {
+        "word": "training",
+        "ipa": "/ˈtreɪnɪŋ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sự đào tạo",
+        "definition": "the process of learning the skills for a job"
+      },
+      {
+        "word": "enjoy",
+        "ipa": "/ɪnˈdʒɔɪ/",
+        "partOfSpeech": "verb",
+        "vietnamese": "thích, tận hưởng",
+        "definition": "to get pleasure from something; followed by an -ing form"
+      }
+    ],
+    "summaryVi": "Duc, sinh viên du lịch từ Đà Nẵng, phỏng vấn làm lễ tân khách sạn. Anh từng làm ở nhà nghỉ của chú vào kỳ nghỉ, thích gặp gỡ người nước ngoài và giải quyết vấn đề. Anh có thể làm ca đêm và cuối tuần, nói tiếng Việt, tiếng Anh và chút tiếng Hàn. Khách sạn sẽ trả lời trước thứ Sáu.",
+    "id": "english-b1-unit-2-listening-hotel-interview",
+    "unitId": "english-b1-unit-2",
+    "level": "B1",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why did Duc come to the UK?",
+        "options": [
+          "to visit his uncle",
+          "to study tourism",
+          "to work in a hotel"
+        ],
+        "correct": "to study tourism",
+        "explanation": "He came two years ago to study tourism."
+      },
+      {
+        "type": "true-false",
+        "statement": "Duc used to work at his uncle's guest house all year round.",
+        "answer": "false",
+        "explanation": "He worked there during the holidays."
+      },
+      {
+        "type": "gap",
+        "sentence": "When a family's room wasn't ready, Duc arranged a ___ to another hotel.",
+        "answers": [
+          "taxi"
+        ],
+        "explanation": "He found them another hotel and arranged a taxi."
+      },
+      {
+        "type": "choice",
+        "prompt": "Why can Duc work most nights and weekends?",
+        "options": [
+          "He lives next to the hotel.",
+          "He has finished his course.",
+          "His classes are only on two days."
+        ],
+        "correct": "His classes are only on two days.",
+        "explanation": "His classes are only on Tuesdays and Thursdays."
+      },
+      {
+        "type": "true-false",
+        "statement": "Duc can speak some Korean.",
+        "answer": "true",
+        "explanation": "He's learning Korean and can have a basic conversation."
+      },
+      {
+        "type": "gap",
+        "sentence": "The hotel will tell Duc its decision by ___.",
+        "answers": [
+          "Friday"
+        ],
+        "explanation": "\"We'll let you know our decision by Friday.\""
+      }
+    ]
+  },
+  {
+    "title": "An Announcement at the Airport",
+    "kind": "announcement",
+    "setting": "You will hear an announcement at Manchester Airport about a flight to Hanoi.",
+    "speakers": [
+      {
+        "name": "Announcer",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Announcer",
+        "text": "Good afternoon, ladies and gentlemen. This is an announcement for passengers on flight VN 54 to Hanoi, which was due to depart at fourteen thirty."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "We're sorry to inform you that this flight has been delayed because of a technical problem with the aircraft. Engineers are working on it now, and the new departure time is expected to be seventeen fifteen."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "Please note that the flight will now leave from [[gate]] twenty-two, not gate nine. Gate twenty-two is in the north part of the terminal, about ten minutes' walk from the shops. The gate will open at sixteen thirty."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "Because of the delay, passengers on this flight can collect a [[voucher]] worth twelve pounds for food and drink. Please take your [[boarding pass]] to the airline desk opposite the information centre."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "If you have a [[connecting flight]] from Hanoi, please speak to a member of staff at the desk, who will check whether you need to be rebooked."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "We will make another announcement as soon as we have more information. Once again, we apologise for any inconvenience. Thank you."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "gate",
+        "ipa": "/ɡeɪt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "cửa ra máy bay",
+        "definition": "the place in an airport where you get on a plane"
+      },
+      {
+        "word": "voucher",
+        "ipa": "/ˈvaʊtʃə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "phiếu (đổi hàng)",
+        "definition": "a piece of paper you can use instead of money"
+      },
+      {
+        "word": "boarding pass",
+        "ipa": "/ˈbɔːdɪŋ pɑːs/",
+        "partOfSpeech": "noun",
+        "vietnamese": "thẻ lên máy bay",
+        "definition": "the card or ticket that lets you get on a plane"
+      },
+      {
+        "word": "connecting flight",
+        "ipa": "/kəˈnektɪŋ flaɪt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "chuyến bay nối chuyến",
+        "definition": "a second flight you take after the first one lands"
+      }
+    ],
+    "summaryVi": "Thông báo ở sân bay Manchester: chuyến bay VN 54 đi Hà Nội bị hoãn vì lỗi kỹ thuật, dự kiến cất cánh lúc 17:15 từ cửa 22 (mở lúc 16:30). Hành khách được nhận phiếu ăn uống 12 bảng khi mang thẻ lên máy bay đến quầy hãng; ai có chuyến nối chuyến cần gặp nhân viên.",
+    "id": "english-b1-unit-3-listening-airport-delay",
+    "unitId": "english-b1-unit-3",
+    "level": "B1",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why has the flight been delayed?",
+        "options": [
+          "a problem with the plane",
+          "bad weather",
+          "a strike by staff"
+        ],
+        "correct": "a problem with the plane",
+        "explanation": "It's delayed because of a technical problem with the aircraft."
+      },
+      {
+        "type": "choice",
+        "prompt": "Which gate will the flight leave from now?",
+        "options": [
+          "gate twenty-two",
+          "gate sixteen",
+          "gate nine"
+        ],
+        "correct": "gate twenty-two",
+        "explanation": "Gate twenty-two, not gate nine."
+      },
+      {
+        "type": "true-false",
+        "statement": "The new gate opens at seventeen fifteen.",
+        "answer": "false",
+        "explanation": "The gate opens at sixteen thirty; seventeen fifteen is the new departure time."
+      },
+      {
+        "type": "choice",
+        "prompt": "What do passengers need to get a food voucher?",
+        "options": [
+          "their boarding pass",
+          "their passport",
+          "a receipt"
+        ],
+        "correct": "their boarding pass",
+        "explanation": "They take their boarding pass to the airline desk."
+      },
+      {
+        "type": "true-false",
+        "statement": "Passengers with connecting flights will all be put on a later flight.",
+        "answer": "false",
+        "explanation": "Staff will check whether they need to be rebooked."
+      },
+      {
+        "type": "true-false",
+        "statement": "The airport has free wifi.",
+        "answer": "not given",
+        "explanation": "The announcement doesn't mention wifi."
+      }
+    ]
+  },
+  {
+    "title": "If the Weather's Good…",
+    "kind": "conversation",
+    "setting": "You will hear two friends, Ellie and Nam, planning the weekend and talking about what they would do with more money.",
+    "speakers": [
+      {
+        "name": "Ellie",
+        "voice": "female"
+      },
+      {
+        "name": "Nam",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Ellie",
+        "text": "So, are we still going to the Lake District on Saturday?"
+      },
+      {
+        "speaker": "Nam",
+        "text": "I hope so. If the weather's good, we'll walk up Catbells. It's not too hard, and the view over the lake is amazing."
+      },
+      {
+        "speaker": "Ellie",
+        "text": "And if it rains?"
+      },
+      {
+        "speaker": "Nam",
+        "text": "If it rains, we'll visit the pencil museum in Keswick instead. I know it sounds boring, but it's actually quite fun."
+      },
+      {
+        "speaker": "Ellie",
+        "text": "A pencil museum? OK, I'll believe you. We'll need to leave early, though, unless you want to sit in traffic for hours."
+      },
+      {
+        "speaker": "Nam",
+        "text": "As soon as I finish work on Friday, I'll fill the car with [[petrol]]. Then we can leave at seven."
+      },
+      {
+        "speaker": "Ellie",
+        "text": "Seven! You know I'm not a morning person. I wish I could just stay in bed at the weekend."
+      },
+      {
+        "speaker": "Nam",
+        "text": "You'll thank me when we find a parking space. Anyway, if I won the [[lottery]], I'd buy a little house up there, and we'd never have to drive."
+      },
+      {
+        "speaker": "Ellie",
+        "text": "If I won the lottery, I wouldn't buy a house. I'd travel round South America for a year."
+      },
+      {
+        "speaker": "Nam",
+        "text": "Really? You'd give up your job?"
+      },
+      {
+        "speaker": "Ellie",
+        "text": "Definitely. I wish I had more time to travel. Work takes up my whole life at the moment."
+      },
+      {
+        "speaker": "Nam",
+        "text": "Well, if I were you, I'd ask for a [[sabbatical]]. My sister took six months off and her company kept her job for her."
+      },
+      {
+        "speaker": "Ellie",
+        "text": "Hmm, that's not a bad idea. I'll think about it on the walk. In the rain, probably."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "petrol",
+        "ipa": "/ˈpetrəl/",
+        "partOfSpeech": "noun",
+        "vietnamese": "xăng",
+        "definition": "the fuel used in cars (British English)"
+      },
+      {
+        "word": "sabbatical",
+        "ipa": "/səˈbætɪkl/",
+        "partOfSpeech": "noun",
+        "vietnamese": "kỳ nghỉ dài (vẫn giữ việc)",
+        "definition": "a long period away from your job, after which you go back to it"
+      },
+      {
+        "word": "lottery",
+        "ipa": "/ˈlɒtəri/",
+        "partOfSpeech": "noun",
+        "vietnamese": "xổ số",
+        "definition": "a game where people buy tickets and a few win money by chance"
+      }
+    ],
+    "summaryVi": "Ellie và Nam lên kế hoạch đi Lake District: nếu trời đẹp sẽ leo núi Catbells, nếu mưa sẽ vào bảo tàng bút chì. Nam muốn đi lúc 7 giờ để tránh tắc đường. Họ nói về điều sẽ làm nếu trúng xổ số; Ellie ước có thêm thời gian du lịch và Nam khuyên cô xin nghỉ dài hạn.",
+    "id": "english-b1-unit-4-listening-weekend-plans",
+    "unitId": "english-b1-unit-4",
+    "level": "B1",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What will they do if it rains?",
+        "options": [
+          "stay at home",
+          "visit a museum",
+          "walk up Catbells anyway"
+        ],
+        "correct": "visit a museum",
+        "explanation": "They'll visit the pencil museum in Keswick."
+      },
+      {
+        "type": "gap",
+        "sentence": "Nam wants to leave at ___ o'clock.",
+        "answers": [
+          "seven"
+        ],
+        "explanation": "\"Then we can leave at seven.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Ellie likes getting up early.",
+        "answer": "false",
+        "explanation": "\"You know I'm not a morning person.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "What would Ellie do if she won the lottery?",
+        "options": [
+          "buy a new car",
+          "buy a house in the Lake District",
+          "travel round South America"
+        ],
+        "correct": "travel round South America",
+        "explanation": "She'd travel round South America for a year; the house is Nam's dream."
+      },
+      {
+        "type": "true-false",
+        "statement": "Nam's sister lost her job when she took six months off.",
+        "answer": "false",
+        "explanation": "Her company kept her job for her."
+      },
+      {
+        "type": "true-false",
+        "statement": "Ellie has already asked her manager for a sabbatical.",
+        "answer": "not given",
+        "explanation": "She only says she'll think about it."
+      }
+    ]
+  },
+  {
+    "title": "Local Radio News",
+    "kind": "talk",
+    "setting": "You will hear a news bulletin on a local radio station in York.",
+    "speakers": [
+      {
+        "name": "Newsreader",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Newsreader",
+        "text": "Good morning. It's eight o'clock, and here's the local news."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "A [[bridge]] over the River Ouse will be closed for three weeks from Monday. The bridge, which was built in 1890, is being repaired after cracks were found last month. Drivers have been told to use the ring road, and an extra bus service will be provided."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "A teenager from Acomb has been praised for saving her neighbour's life. Sixteen-year-old Amy Green said she had heard a loud noise next door and found the elderly man on the floor. She told reporters that she had learnt [[first aid]] at school and had known exactly what to do. The man is now recovering in hospital."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "The city's new library, which opened in March, has had more than fifty thousand visitors. The head librarian said she was delighted, and that the [[café]] was even more popular than the books."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "And finally, the weather. It will be cloudy this morning, with showers spreading from the west by lunchtime. It will be drier this evening, with a [[low]] of six degrees overnight."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "bridge",
+        "ipa": "/brɪdʒ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "cây cầu",
+        "definition": "a structure that carries a road over a river"
+      },
+      {
+        "word": "first aid",
+        "ipa": "/ˌfɜːst ˈeɪd/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sơ cứu",
+        "definition": "simple medical help given to someone before a doctor arrives"
+      },
+      {
+        "word": "café",
+        "ipa": "/ˈkæfeɪ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "quán cà phê",
+        "definition": "a small place that sells drinks and light meals"
+      },
+      {
+        "word": "low",
+        "ipa": "/ləʊ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "nhiệt độ thấp nhất",
+        "definition": "the lowest temperature in a period of time"
+      }
+    ],
+    "summaryVi": "Bản tin địa phương ở York: một cây cầu xây năm 1890 sẽ đóng cửa ba tuần để sửa vết nứt; một nữ sinh 16 tuổi cứu sống người hàng xóm nhờ kỹ năng sơ cứu học ở trường; thư viện mới đã đón hơn 50.000 lượt khách và quán cà phê rất đông; thời tiết nhiều mây, có mưa rào.",
+    "id": "english-b1-unit-5-listening-local-news",
+    "unitId": "english-b1-unit-5",
+    "level": "B1",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why is the bridge closing?",
+        "options": [
+          "Cracks were found in it.",
+          "There was a flood.",
+          "A new bridge is being built."
+        ],
+        "correct": "Cracks were found in it.",
+        "explanation": "It's being repaired after cracks were found last month."
+      },
+      {
+        "type": "gap",
+        "sentence": "The bridge will be closed for ___ weeks.",
+        "answers": [
+          "three"
+        ],
+        "explanation": "\"Closed for three weeks from Monday.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Amy learnt first aid at school.",
+        "answer": "true",
+        "explanation": "She said she had learnt first aid at school."
+      },
+      {
+        "type": "true-false",
+        "statement": "Amy's neighbour has gone home from hospital.",
+        "answer": "false",
+        "explanation": "He is now recovering in hospital."
+      },
+      {
+        "type": "choice",
+        "prompt": "According to the librarian, what is the most popular part of the library?",
+        "options": [
+          "the children's room",
+          "the café",
+          "the books"
+        ],
+        "correct": "the café",
+        "explanation": "The café was even more popular than the books."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the news stories in the order you heard them.",
+        "steps": [
+          "the bridge",
+          "the teenager who saved her neighbour",
+          "the new library",
+          "the weather"
+        ],
+        "explanation": "Bridge, Amy Green, the library, then the weather.",
+        "shownOrder": [
+          "the bridge",
+          "the weather",
+          "the new library",
+          "the teenager who saved her neighbour"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "A Residents' Meeting About the Park",
+    "kind": "conversation",
+    "setting": "You will hear three neighbours at a meeting about a plan to build a car park on part of their local park.",
+    "speakers": [
+      {
+        "name": "Helen",
+        "voice": "female"
+      },
+      {
+        "name": "Mr Patel",
+        "voice": "male"
+      },
+      {
+        "name": "Linh",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Helen",
+        "text": "Thanks for coming, everyone. As you know, the council wants to turn the north end of Elm Park into a car park. Let's hear some views. Mr Patel?"
+      },
+      {
+        "speaker": "Mr Patel",
+        "text": "Well, I think it's a good idea. There aren't enough parking spaces near the shops, and my customers often drive round for twenty minutes looking for one."
+      },
+      {
+        "speaker": "Linh",
+        "text": "I see your point, but that end of the park is where the children play. There's too much traffic round here already, and a car park would only bring more."
+      },
+      {
+        "speaker": "Mr Patel",
+        "text": "Although I agree about the traffic, the shops on our street are struggling. If people can't park, they'll just go to the [[retail park]] outside town."
+      },
+      {
+        "speaker": "Helen",
+        "text": "What about the trees? There are at least thirty old oak trees in that area."
+      },
+      {
+        "speaker": "Linh",
+        "text": "Exactly. They're home to birds and bats, and they help clean the air. Once they're gone, they're gone. We can't plant a new hundred-year-old tree."
+      },
+      {
+        "speaker": "Mr Patel",
+        "text": "That's true. However, maybe there's another way. The old [[garage|garage]] on Station Road has been empty for years. Couldn't the council build the car park there?"
+      },
+      {
+        "speaker": "Linh",
+        "text": "That's a much better idea. It must be cheaper than cutting down trees, too."
+      },
+      {
+        "speaker": "Helen",
+        "text": "Shall we put that to the council, then? I'll write a [[petition]], and we can collect signatures at the shops this weekend."
+      },
+      {
+        "speaker": "Mr Patel",
+        "text": "You can leave one on my counter. My customers will sign it."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "retail park",
+        "ipa": "/ˈriːteɪl pɑːk/",
+        "partOfSpeech": "noun",
+        "vietnamese": "khu mua sắm ngoại ô",
+        "definition": "a group of large shops outside a town, with a big car park"
+      },
+      {
+        "word": "garage",
+        "ipa": "/ˈɡærɑːʒ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "xưởng sửa xe",
+        "definition": "a place where cars are repaired"
+      },
+      {
+        "word": "petition",
+        "ipa": "/pəˈtɪʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "đơn kiến nghị",
+        "definition": "a document signed by many people asking someone in power to do something"
+      }
+    ],
+    "summaryVi": "Ba người hàng xóm họp về kế hoạch xây bãi đỗ xe trong công viên Elm. Ông Patel ủng hộ vì khách của ông khó tìm chỗ đỗ; Linh phản đối vì trẻ em chơi ở đó, giao thông sẽ tăng và 30 cây sồi cổ bị chặt. Cuối cùng họ đề xuất xây ở khu xưởng sửa xe bỏ hoang và Helen sẽ viết đơn kiến nghị.",
+    "id": "english-b1-unit-6-listening-park-meeting",
+    "unitId": "english-b1-unit-6",
+    "level": "B1",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why does Mr Patel first support the car park?",
+        "options": [
+          "He wants fewer trees.",
+          "He lives next to the park.",
+          "His customers can't find parking."
+        ],
+        "correct": "His customers can't find parking.",
+        "explanation": "His customers often drive round for twenty minutes looking for a space."
+      },
+      {
+        "type": "true-false",
+        "statement": "Linh worries that the car park will bring more traffic.",
+        "answer": "true",
+        "explanation": "\"A car park would only bring more.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "There are at least ___ old oak trees in that part of the park.",
+        "answers": [
+          "thirty"
+        ],
+        "explanation": "Helen says there are at least thirty old oak trees."
+      },
+      {
+        "type": "choice",
+        "prompt": "Where does Mr Patel suggest building the car park instead?",
+        "options": [
+          "on the site of an old garage",
+          "at the retail park",
+          "behind the shops"
+        ],
+        "correct": "on the site of an old garage",
+        "explanation": "The old garage on Station Road has been empty for years."
+      },
+      {
+        "type": "true-false",
+        "statement": "The council has already agreed to use the garage.",
+        "answer": "not given",
+        "explanation": "The neighbours only plan to suggest it to the council."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the meeting in order.",
+        "steps": [
+          "Mr Patel supports the car park.",
+          "Linh worries about the children and traffic.",
+          "Mr Patel suggests the old garage.",
+          "Helen offers to write a petition."
+        ],
+        "explanation": "Support, worries, a new idea, then a plan to tell the council.",
+        "shownOrder": [
+          "Linh worries about the children and traffic.",
+          "Helen offers to write a petition.",
+          "Mr Patel suggests the old garage.",
+          "Mr Patel supports the car park."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "The Flatmate Who Borrows Everything",
+    "kind": "conversation",
+    "setting": "You will hear two friends, Hannah and Quang, talking in a café about Hannah's new flatmate.",
+    "speakers": [
+      {
+        "name": "Hannah",
+        "voice": "female"
+      },
+      {
+        "name": "Quang",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Quang",
+        "text": "You look exhausted. Is everything all right?"
+      },
+      {
+        "speaker": "Hannah",
+        "text": "Not really. It's my new flatmate, Zoe. Don't get me wrong, she's lovely, really easy-going and good fun, but she's always borrowing my things without asking."
+      },
+      {
+        "speaker": "Quang",
+        "text": "What kind of things?"
+      },
+      {
+        "speaker": "Hannah",
+        "text": "Everything! My hairdryer, my laptop charger, my milk. Last week she wore my best jacket to a party and spilt red wine on it. She did apologise, and she paid for the dry cleaning, but still."
+      },
+      {
+        "speaker": "Quang",
+        "text": "Have you said anything to her?"
+      },
+      {
+        "speaker": "Hannah",
+        "text": "Not directly. I've dropped a few [[hints|hint]], like labelling my food, but she doesn't seem to notice. She looks as if she has no idea it bothers me."
+      },
+      {
+        "speaker": "Quang",
+        "text": "She probably doesn't. Some people just grow up in big families where everything's shared. My brother's exactly the same. I don't think it's selfish, it's just a habit."
+      },
+      {
+        "speaker": "Hannah",
+        "text": "Maybe. But I'm the kind of person who hates [[confrontation]]. I'd rather move out than have an argument."
+      },
+      {
+        "speaker": "Quang",
+        "text": "It doesn't have to be an argument. Pick a calm moment, make her a cup of tea, and explain how you feel. Say 'I' rather than 'you', so it doesn't sound like an [[accusation]]."
+      },
+      {
+        "speaker": "Hannah",
+        "text": "Like, 'I feel a bit uncomfortable when my things go missing'?"
+      },
+      {
+        "speaker": "Quang",
+        "text": "Exactly. And suggest a solution. Maybe there are things you're happy to share, and things you aren't."
+      },
+      {
+        "speaker": "Hannah",
+        "text": "That's actually really sensible. We get on so well otherwise. I'd hate to fall out over a hairdryer."
+      },
+      {
+        "speaker": "Quang",
+        "text": "Exactly. And if she gets [[defensive]], at least you'll know where you stand."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "hint",
+        "ipa": "/hɪnt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "lời ám chỉ",
+        "definition": "something you say or do to show what you mean without saying it directly"
+      },
+      {
+        "word": "confrontation",
+        "ipa": "/ˌkɒnfrʌnˈteɪʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sự đối đầu",
+        "definition": "an angry disagreement between people, face to face"
+      },
+      {
+        "word": "accusation",
+        "ipa": "/ˌækjuˈzeɪʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "lời buộc tội",
+        "definition": "a statement saying that someone has done something wrong"
+      },
+      {
+        "word": "defensive",
+        "ipa": "/dɪˈfensɪv/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "phòng thủ, dễ phật ý",
+        "definition": "reacting as if you are being criticised"
+      }
+    ],
+    "summaryVi": "Hannah kể với Quang về bạn cùng nhà mới, Zoe: dễ tính, vui vẻ nhưng hay mượn đồ không hỏi, còn làm bẩn áo khoác của Hannah. Hannah ngại đối đầu. Quang khuyên chọn lúc bình tĩnh, nói về cảm xúc bằng câu bắt đầu với \"tôi\" thay vì \"bạn\", và đề xuất cách giải quyết.",
+    "id": "english-b2-unit-1-listening-new-flatmate-trouble",
+    "unitId": "english-b2-unit-1",
+    "level": "B2",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "How does Hannah describe Zoe's character?",
+        "options": [
+          "quiet and shy",
+          "selfish and rude",
+          "easy-going and good fun"
+        ],
+        "correct": "easy-going and good fun",
+        "explanation": "\"She's lovely, really easy-going and good fun.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Zoe refused to pay for cleaning the jacket.",
+        "answer": "false",
+        "explanation": "She apologised and paid for the dry cleaning."
+      },
+      {
+        "type": "gap",
+        "sentence": "Hannah has tried ___ her food, but Zoe hasn't noticed.",
+        "answers": [
+          "labelling"
+        ],
+        "explanation": "She dropped hints, like labelling her food."
+      },
+      {
+        "type": "choice",
+        "prompt": "Why does Quang think Zoe borrows things?",
+        "options": [
+          "She can't afford her own things.",
+          "She wants to annoy Hannah.",
+          "It's a habit, perhaps from a big family."
+        ],
+        "correct": "It's a habit, perhaps from a big family.",
+        "explanation": "He doesn't think it's selfish; it's just a habit."
+      },
+      {
+        "type": "order",
+        "prompt": "Put Quang's advice in order.",
+        "steps": [
+          "Pick a calm moment.",
+          "Explain how you feel, using 'I'.",
+          "Suggest a solution."
+        ],
+        "explanation": "A calm moment, \"I\" sentences, then a solution about what to share.",
+        "shownOrder": [
+          "Explain how you feel, using 'I'.",
+          "Suggest a solution.",
+          "Pick a calm moment."
+        ]
+      },
+      {
+        "type": "true-false",
+        "statement": "Zoe has lived with other flatmates before.",
+        "answer": "not given",
+        "explanation": "We don't hear anything about where Zoe lived before."
+      }
+    ]
+  },
+  {
+    "title": "Shall We Get Started?",
+    "kind": "conversation",
+    "setting": "You will hear a team meeting at a company that makes a language-learning app. Sarah is chairing it.",
+    "speakers": [
+      {
+        "name": "Sarah",
+        "voice": "female"
+      },
+      {
+        "name": "Tuan",
+        "voice": "male"
+      },
+      {
+        "name": "Gemma",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Sarah",
+        "text": "Right, it's ten o'clock, so shall we get started? The main item today is the launch of the new version of the app. Tuan, where are we with the testing?"
+      },
+      {
+        "speaker": "Tuan",
+        "text": "We're nearly there. We've fixed most of the bugs, but there's still a problem with the speaking exercises on older phones. By this time next week, we'll have finished the fixes, hopefully."
+      },
+      {
+        "speaker": "Sarah",
+        "text": "Hopefully? We need to be sure. The launch is on the first of May."
+      },
+      {
+        "speaker": "Tuan",
+        "text": "I understand. To be honest, I'd feel more comfortable if we had two more weeks. If we launch with problems, we'll get bad reviews, and they're hard to recover from."
+      },
+      {
+        "speaker": "Gemma",
+        "text": "Can I come in here? The marketing campaign is already booked. The adverts start on the twenty-eighth of April. Moving the date would cost us quite a lot."
+      },
+      {
+        "speaker": "Sarah",
+        "text": "OK, so we have a [[conflict|conflict]] between quality and timing. What are our options?"
+      },
+      {
+        "speaker": "Tuan",
+        "text": "One option is to launch on time, but switch off speaking exercises on older phones for the first two weeks, until the fix is ready."
+      },
+      {
+        "speaker": "Gemma",
+        "text": "That could work. We just wouldn't mention speaking in the adverts for older models. Most of our users have newer phones anyway, about eighty per cent."
+      },
+      {
+        "speaker": "Sarah",
+        "text": "I like that. It's a reasonable [[compromise]]. Tuan, can you put together a short plan by Thursday, with exact dates for the fix?"
+      },
+      {
+        "speaker": "Tuan",
+        "text": "Sure, I'll have it on your desk by Thursday lunchtime."
+      },
+      {
+        "speaker": "Sarah",
+        "text": "Great. Gemma, could you check the wording of the adverts with the [[legal team]], just to be safe?"
+      },
+      {
+        "speaker": "Gemma",
+        "text": "Will do. I'm meeting them tomorrow anyway."
+      },
+      {
+        "speaker": "Sarah",
+        "text": "Perfect. Let's [[wrap up|wrap up]] there, then. Thanks, both of you."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "conflict",
+        "ipa": "/ˈkɒnflɪkt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sự mâu thuẫn",
+        "definition": "a situation where two needs or plans cannot both be met"
+      },
+      {
+        "word": "compromise",
+        "ipa": "/ˈkɒmprəmaɪz/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sự thỏa hiệp",
+        "definition": "an agreement where each side accepts less than it wanted"
+      },
+      {
+        "word": "legal team",
+        "ipa": "/ˈliːɡl tiːm/",
+        "partOfSpeech": "noun",
+        "vietnamese": "bộ phận pháp lý",
+        "definition": "the people in a company who deal with the law"
+      },
+      {
+        "word": "wrap up",
+        "ipa": "/ræp ˈʌp/",
+        "partOfSpeech": "phrasal verb",
+        "vietnamese": "kết thúc",
+        "definition": "to finish a meeting or a piece of work"
+      }
+    ],
+    "summaryVi": "Cuộc họp về việc ra mắt phiên bản mới của ứng dụng học ngôn ngữ. Tuấn muốn hoãn hai tuần vì bài luyện nói còn lỗi trên điện thoại cũ; Gemma không muốn vì chiến dịch quảng cáo đã đặt. Họ thỏa hiệp: ra mắt đúng hạn nhưng tạm tắt bài luyện nói trên máy cũ trong hai tuần. Tuấn sẽ nộp kế hoạch trước trưa thứ Năm.",
+    "id": "english-b2-unit-2-listening-launch-meeting",
+    "unitId": "english-b2-unit-2",
+    "level": "B2",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What problem does the app still have?",
+        "options": [
+          "The adverts are not ready.",
+          "Users can't log in.",
+          "Speaking exercises don't work well on older phones."
+        ],
+        "correct": "Speaking exercises don't work well on older phones.",
+        "explanation": "There's still a problem with the speaking exercises on older phones."
+      },
+      {
+        "type": "true-false",
+        "statement": "Tuan would prefer to delay the launch.",
+        "answer": "true",
+        "explanation": "He'd feel more comfortable with two more weeks."
+      },
+      {
+        "type": "choice",
+        "prompt": "Why doesn't Gemma want to move the launch date?",
+        "options": [
+          "Customers have already paid.",
+          "The marketing campaign is already booked.",
+          "Her team is going on holiday."
+        ],
+        "correct": "The marketing campaign is already booked.",
+        "explanation": "The adverts start on the twenty-eighth of April and moving would be expensive."
+      },
+      {
+        "type": "gap",
+        "sentence": "About ___ per cent of users have newer phones.",
+        "answers": [
+          "eighty"
+        ],
+        "explanation": "\"Most of our users have newer phones anyway, about eighty per cent.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The team decides to postpone the launch until June.",
+        "answer": "false",
+        "explanation": "They'll launch on time and switch off speaking on older phones for two weeks."
+      },
+      {
+        "type": "gap",
+        "sentence": "Tuan will give Sarah a plan by Thursday ___.",
+        "answers": [
+          "lunchtime"
+        ],
+        "explanation": "\"I'll have it on your desk by Thursday lunchtime.\""
+      }
+    ]
+  },
+  {
+    "title": "Why Do We Forget?",
+    "kind": "interview",
+    "setting": "You will hear part of a science podcast. The host, Ben, is talking to Dr Rachel Moore, who studies memory.",
+    "speakers": [
+      {
+        "name": "Ben",
+        "voice": "male"
+      },
+      {
+        "name": "Dr Moore",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Ben",
+        "text": "Welcome back to Curious Minds. Today, memory. Dr Moore, why do we forget things? It's believed that the brain is a bit like a hard drive. Is that true?"
+      },
+      {
+        "speaker": "Dr Moore",
+        "text": "It's a popular idea, but it's misleading. A hard drive stores a file and gives you back exactly the same file. Human memory doesn't work like that. Every time we remember something, we actually [[rebuild|rebuild]] it, and we can change it slightly in the process."
+      },
+      {
+        "speaker": "Ben",
+        "text": "So our memories aren't reliable?"
+      },
+      {
+        "speaker": "Dr Moore",
+        "text": "Not completely. That's why two people can remember the same event quite differently, and both be sure they're right."
+      },
+      {
+        "speaker": "Ben",
+        "text": "And forgetting? Is it a failure of the brain?"
+      },
+      {
+        "speaker": "Dr Moore",
+        "text": "Surprisingly, no. Forgetting is useful. If you remembered every detail of every day, it would be very hard to find the information you actually need. The brain filters things out, and it's thought that a lot of that filtering happens while we sleep."
+      },
+      {
+        "speaker": "Ben",
+        "text": "So sleep helps memory?"
+      },
+      {
+        "speaker": "Dr Moore",
+        "text": "Very much so. In one study, students who slept after learning a list of words remembered about twenty per cent more the next day than students who stayed awake."
+      },
+      {
+        "speaker": "Ben",
+        "text": "That's a lot. What else can listeners do to remember better?"
+      },
+      {
+        "speaker": "Dr Moore",
+        "text": "Two things. First, test yourself, rather than just reading your notes again. Trying to [[recall]] information makes the memory stronger. Second, [[space out|space out]] your learning. Ten minutes a day for a week works better than an hour the night before an exam."
+      },
+      {
+        "speaker": "Ben",
+        "text": "I wish someone had told me that at university! Dr Moore, thank you."
+      },
+      {
+        "speaker": "Dr Moore",
+        "text": "My pleasure."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "rebuild",
+        "ipa": "/ˌriːˈbɪld/",
+        "partOfSpeech": "verb",
+        "vietnamese": "dựng lại, tái tạo",
+        "definition": "to build something again after it has been damaged or taken apart"
+      },
+      {
+        "word": "recall",
+        "ipa": "/rɪˈkɔːl/",
+        "partOfSpeech": "verb",
+        "vietnamese": "nhớ lại",
+        "definition": "to bring a fact or event back into your mind"
+      },
+      {
+        "word": "space out",
+        "ipa": "/speɪs ˈaʊt/",
+        "partOfSpeech": "phrasal verb",
+        "vietnamese": "giãn cách, chia nhỏ",
+        "definition": "to arrange things so that there is time between them"
+      }
+    ],
+    "summaryVi": "Trong podcast khoa học, Tiến sĩ Moore giải thích rằng trí nhớ không giống ổ cứng: mỗi lần nhớ lại, ta tái tạo ký ức và có thể làm nó thay đổi. Quên là có ích, và giấc ngủ giúp lọc thông tin; sinh viên ngủ sau khi học nhớ được nhiều hơn khoảng 20%. Lời khuyên: tự kiểm tra thay vì đọc lại, và học rải đều mỗi ngày.",
+    "id": "english-b2-unit-3-listening-science-podcast",
+    "unitId": "english-b2-unit-3",
+    "level": "B2",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why does Dr Moore say the 'hard drive' idea is misleading?",
+        "options": [
+          "We rebuild memories each time we remember them.",
+          "Hard drives also forget things.",
+          "The brain can store more than a hard drive."
+        ],
+        "correct": "We rebuild memories each time we remember them.",
+        "explanation": "Memory doesn't give back the same file: we rebuild it and may change it."
+      },
+      {
+        "type": "true-false",
+        "statement": "Dr Moore thinks forgetting is a useful process.",
+        "answer": "true",
+        "explanation": "\"Surprisingly, no. Forgetting is useful.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "Students who slept after learning remembered about ___ per cent more words.",
+        "answers": [
+          "twenty"
+        ],
+        "explanation": "About twenty per cent more the next day."
+      },
+      {
+        "type": "choice",
+        "prompt": "Which way of studying does she recommend?",
+        "options": [
+          "reading your notes again several times",
+          "an hour the night before an exam",
+          "ten minutes a day for a week"
+        ],
+        "correct": "ten minutes a day for a week",
+        "explanation": "Spacing out learning works better than one long session."
+      },
+      {
+        "type": "true-false",
+        "statement": "Ben studied psychology at university.",
+        "answer": "not given",
+        "explanation": "He only wishes he had known this at university."
+      },
+      {
+        "type": "true-false",
+        "statement": "Dr Moore says testing yourself is less useful than rereading.",
+        "answer": "false",
+        "explanation": "She says test yourself rather than reading your notes again."
+      }
+    ]
+  },
+  {
+    "title": "I Should Have Listened",
+    "kind": "conversation",
+    "setting": "You will hear two colleagues, Mark and Ngoc, talking about Mark's knee injury.",
+    "speakers": [
+      {
+        "name": "Ngoc",
+        "voice": "female"
+      },
+      {
+        "name": "Mark",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Ngoc",
+        "text": "Mark! What happened? Why are you on [[crutches|crutch]]?"
+      },
+      {
+        "speaker": "Mark",
+        "text": "Oh, don't ask. I hurt my knee at the half marathon on Sunday."
+      },
+      {
+        "speaker": "Ngoc",
+        "text": "Oh no. Did you fall?"
+      },
+      {
+        "speaker": "Mark",
+        "text": "No, nothing so dramatic. It had been aching for about a month, actually, but I ignored it. My physio told me to rest for two weeks before the race, and I should have listened. Around mile ten it just gave way."
+      },
+      {
+        "speaker": "Ngoc",
+        "text": "Ouch. If you had rested, do you think you'd have been all right?"
+      },
+      {
+        "speaker": "Mark",
+        "text": "Probably. If I'd taken those two weeks off, I wouldn't be on crutches now. I just didn't want to waste all that training. I'd been running five times a week since January."
+      },
+      {
+        "speaker": "Ngoc",
+        "text": "Five times a week? That sounds like a lot."
+      },
+      {
+        "speaker": "Mark",
+        "text": "It was too much, honestly. I went from running twice a week to five times almost overnight. The physio says I increased the distance far too quickly, and my muscles weren't strong enough to [[support]] the knee."
+      },
+      {
+        "speaker": "Ngoc",
+        "text": "So how long will it take to recover?"
+      },
+      {
+        "speaker": "Mark",
+        "text": "Six weeks, if I do my exercises every day. No running at all, but I'm allowed to swim and cycle gently."
+      },
+      {
+        "speaker": "Ngoc",
+        "text": "Well, you'd better do exactly what she says this time."
+      },
+      {
+        "speaker": "Mark",
+        "text": "Believe me, I will. I've learnt my lesson. Next time I'll build up slowly and actually take [[rest days|rest day]]."
+      },
+      {
+        "speaker": "Ngoc",
+        "text": "And maybe [[warm up|warm up]] properly, too. You always skip it at the gym!"
+      },
+      {
+        "speaker": "Mark",
+        "text": "All right, all right. Point taken."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "crutch",
+        "ipa": "/krʌtʃ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "nạng",
+        "definition": "a stick that you put under your arm to help you walk when your leg is hurt"
+      },
+      {
+        "word": "support",
+        "ipa": "/səˈpɔːt/",
+        "partOfSpeech": "verb",
+        "vietnamese": "đỡ, nâng đỡ",
+        "definition": "to hold the weight of something so it doesn't fall or break"
+      },
+      {
+        "word": "rest day",
+        "ipa": "/ˈrest deɪ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "ngày nghỉ (tập luyện)",
+        "definition": "a day when you don't train, so your body can recover"
+      },
+      {
+        "word": "warm up",
+        "ipa": "/wɔːm ˈʌp/",
+        "partOfSpeech": "phrasal verb",
+        "vietnamese": "khởi động",
+        "definition": "to do gentle exercise to prepare your body before sport"
+      }
+    ],
+    "summaryVi": "Mark phải chống nạng vì đau đầu gối khi chạy bán marathon. Đầu gối đã đau cả tháng nhưng anh bỏ qua lời khuyên nghỉ hai tuần của chuyên gia vật lý trị liệu. Nguyên nhân là tăng cường độ chạy quá nhanh. Anh cần sáu tuần hồi phục, được bơi và đạp xe nhẹ, và hứa lần sau sẽ tập từ từ, có ngày nghỉ và khởi động kỹ.",
+    "id": "english-b2-unit-4-listening-running-injury",
+    "unitId": "english-b2-unit-4",
+    "level": "B2",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "How did Mark hurt his knee?",
+        "options": [
+          "It gave way during a race.",
+          "He was hit by a bike.",
+          "He fell over at the gym."
+        ],
+        "correct": "It gave way during a race.",
+        "explanation": "Around mile ten of the half marathon, it just gave way."
+      },
+      {
+        "type": "true-false",
+        "statement": "Mark's physio advised him not to run the race.",
+        "answer": "true",
+        "explanation": "She told him to rest for two weeks before the race."
+      },
+      {
+        "type": "choice",
+        "prompt": "According to the physio, what was the main mistake?",
+        "options": [
+          "He increased his running too quickly.",
+          "He didn't eat enough.",
+          "He wore the wrong shoes."
+        ],
+        "correct": "He increased his running too quickly.",
+        "explanation": "He went from twice a week to five times almost overnight."
+      },
+      {
+        "type": "gap",
+        "sentence": "Mark will need ___ weeks to recover.",
+        "answers": [
+          "six"
+        ],
+        "explanation": "\"Six weeks, if I do my exercises every day.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Mark isn't allowed to do any exercise while he recovers.",
+        "answer": "false",
+        "explanation": "He can swim and cycle gently, but not run."
+      },
+      {
+        "type": "true-false",
+        "statement": "Mark finished the half marathon.",
+        "answer": "not given",
+        "explanation": "We only hear that his knee gave way around mile ten."
+      }
+    ]
+  },
+  {
+    "title": "You'll Never Guess What Happened",
+    "kind": "conversation",
+    "setting": "You will hear Lucy telling her friend Khoa about something that happened to her last night.",
+    "speakers": [
+      {
+        "name": "Lucy",
+        "voice": "female"
+      },
+      {
+        "name": "Khoa",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Lucy",
+        "text": "Khoa, you'll never guess what happened to me last night."
+      },
+      {
+        "speaker": "Khoa",
+        "text": "Go on."
+      },
+      {
+        "speaker": "Lucy",
+        "text": "So, it had been raining all day, and I'd been at work till nine. By the time I got home, I was soaked and exhausted. I reached into my bag for my keys, and they weren't there."
+      },
+      {
+        "speaker": "Khoa",
+        "text": "Oh no. Where were they?"
+      },
+      {
+        "speaker": "Lucy",
+        "text": "On my desk at the office, as it turned out. And of course my flatmate, who usually works from home, was away in Edinburgh for the weekend."
+      },
+      {
+        "speaker": "Khoa",
+        "text": "Couldn't you call a [[locksmith]]?"
+      },
+      {
+        "speaker": "Lucy",
+        "text": "I did. He wanted a hundred and fifty pounds and said he couldn't come for two hours. So, standing there in the rain, I had a brilliant idea. The kitchen window at the back is sometimes left open."
+      },
+      {
+        "speaker": "Khoa",
+        "text": "Lucy, please tell me you didn't climb in."
+      },
+      {
+        "speaker": "Lucy",
+        "text": "I tried! I dragged the bin over, climbed onto it and got halfway through the window. Then I got completely stuck."
+      },
+      {
+        "speaker": "Khoa",
+        "text": "Stuck?"
+      },
+      {
+        "speaker": "Lucy",
+        "text": "Stuck. Half inside, half outside, legs [[waving|wave]] in the air. And then a torch shone in my face. It was my neighbour, Mr Davies, who'd seen someone climbing in and called the police."
+      },
+      {
+        "speaker": "Khoa",
+        "text": "No way! The police came?"
+      },
+      {
+        "speaker": "Lucy",
+        "text": "Two officers. Luckily, one of them recognised me from the coffee shop round the corner. They pulled me out, checked my driving licence matched the address, and then Mr Davies, feeling terribly guilty, let me sleep on his sofa."
+      },
+      {
+        "speaker": "Khoa",
+        "text": "That's hilarious. Well, not for you, obviously."
+      },
+      {
+        "speaker": "Lucy",
+        "text": "It's funny now. I've already had a [[spare|spare]] key cut and given it to Mr Davies. He's very [[keen|keen]] to help, after last night."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "locksmith",
+        "ipa": "/ˈlɒksmɪθ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "thợ khóa",
+        "definition": "a person whose job is to make and repair locks and open doors"
+      },
+      {
+        "word": "wave",
+        "ipa": "/weɪv/",
+        "partOfSpeech": "verb",
+        "vietnamese": "vẫy, khua",
+        "definition": "to move something from side to side in the air"
+      },
+      {
+        "word": "spare",
+        "ipa": "/speə/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "dự phòng",
+        "definition": "extra, kept in case you need it"
+      },
+      {
+        "word": "keen",
+        "ipa": "/kiːn/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "háo hức, nhiệt tình",
+        "definition": "wanting very much to do something"
+      }
+    ],
+    "summaryVi": "Lucy kể chuyện tối qua: về nhà dưới mưa thì phát hiện quên chìa khóa ở văn phòng, bạn cùng nhà lại đi Edinburgh. Thợ khóa đòi 150 bảng và phải chờ hai tiếng, nên cô trèo qua cửa sổ bếp và bị kẹt. Ông hàng xóm tưởng có trộm nên gọi cảnh sát. Cuối cùng cô ngủ nhờ sofa nhà ông và đã làm chìa dự phòng gửi ông giữ.",
+    "id": "english-b2-unit-5-listening-locked-out",
+    "unitId": "english-b2-unit-5",
+    "level": "B2",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Where were Lucy's keys?",
+        "options": [
+          "in her flatmate's bag",
+          "in the kitchen",
+          "on her desk at work"
+        ],
+        "correct": "on her desk at work",
+        "explanation": "They were on her desk at the office."
+      },
+      {
+        "type": "true-false",
+        "statement": "Lucy decided not to wait for the locksmith because of the price and the wait.",
+        "answer": "true",
+        "explanation": "He wanted £150 and couldn't come for two hours."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the events in order.",
+        "steps": [
+          "Lucy found her keys were missing.",
+          "She called a locksmith.",
+          "She got stuck in the window.",
+          "The police arrived.",
+          "She slept on her neighbour's sofa."
+        ],
+        "explanation": "No keys, the locksmith, the window, the police, then Mr Davies's sofa.",
+        "shownOrder": [
+          "Lucy found her keys were missing.",
+          "She called a locksmith.",
+          "The police arrived.",
+          "She slept on her neighbour's sofa.",
+          "She got stuck in the window."
+        ]
+      },
+      {
+        "type": "gap",
+        "sentence": "The police checked Lucy's driving ___ matched the address.",
+        "answers": [
+          "licence"
+        ],
+        "explanation": "They checked her driving licence matched the address."
+      },
+      {
+        "type": "true-false",
+        "statement": "Mr Davies called the police because he thought Lucy was a burglar.",
+        "answer": "true",
+        "explanation": "He'd seen someone climbing in and called the police."
+      },
+      {
+        "type": "true-false",
+        "statement": "Lucy's flatmate came back early from Edinburgh.",
+        "answer": "not given",
+        "explanation": "We only hear she was away for the weekend."
+      }
+    ]
+  },
+  {
+    "title": "Phone-in: A Four-Day Working Week?",
+    "kind": "interview",
+    "setting": "You will hear part of a radio phone-in. The presenter, Claire, asks listeners about a four-day working week.",
+    "speakers": [
+      {
+        "name": "Claire",
+        "voice": "female"
+      },
+      {
+        "name": "Robert",
+        "voice": "male"
+      },
+      {
+        "name": "Anh",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Claire",
+        "text": "Welcome back. Today's question: should we all move to a four-day working week, with no cut in pay? Our first caller is Robert, who runs a small design company. Robert, go ahead."
+      },
+      {
+        "speaker": "Robert",
+        "text": "Hi, Claire. Well, we actually tried it last year, for six months. I was very doubtful at first, I must admit. I suggested trying it mainly because two of my best designers were thinking of leaving."
+      },
+      {
+        "speaker": "Claire",
+        "text": "And what happened?"
+      },
+      {
+        "speaker": "Robert",
+        "text": "Honestly, it went better than I expected. People wasted less time. Meetings got shorter. What surprised me most was that sick days fell by about a third. We've kept it ever since."
+      },
+      {
+        "speaker": "Claire",
+        "text": "Fascinating. So no downsides at all?"
+      },
+      {
+        "speaker": "Robert",
+        "text": "A few. Clients sometimes want an answer on a Friday, so we take turns to answer the phone. It must have been hard for some clients to get used to, but most of them didn't mind."
+      },
+      {
+        "speaker": "Claire",
+        "text": "Thanks, Robert. Our next caller is Anh, who's a nurse. Anh, what do you think?"
+      },
+      {
+        "speaker": "Anh",
+        "text": "Hi. It seems that this idea works for offices, but what I'd like people to remember is that hospitals can't close on Fridays. Patients need care seven days a week."
+      },
+      {
+        "speaker": "Claire",
+        "text": "So it wouldn't work in your job?"
+      },
+      {
+        "speaker": "Anh",
+        "text": "Not in the same way. To give nurses a shorter week, you'd need to employ far more nurses, and we already have a [[shortage|shortage]]. I'm not against the idea, but it would be unfair if only office workers [[benefited|benefit]]."
+      },
+      {
+        "speaker": "Claire",
+        "text": "That's an important point. So, in conclusion, it may suit some workplaces better than others."
+      },
+      {
+        "speaker": "Anh",
+        "text": "Exactly. One size doesn't fit all. I'd suggest starting where it's easiest, and then looking at how to make it [[fair]] for everyone else."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "shortage",
+        "ipa": "/ˈʃɔːtɪdʒ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sự thiếu hụt",
+        "definition": "a situation where there is not enough of something"
+      },
+      {
+        "word": "benefit",
+        "ipa": "/ˈbenɪfɪt/",
+        "partOfSpeech": "verb",
+        "vietnamese": "được hưởng lợi",
+        "definition": "to get an advantage from something"
+      },
+      {
+        "word": "fair",
+        "ipa": "/feə/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "công bằng",
+        "definition": "treating people equally or reasonably"
+      }
+    ],
+    "summaryVi": "Chương trình gọi điện trên đài về tuần làm việc bốn ngày. Robert, chủ công ty thiết kế, ban đầu nghi ngờ nhưng sau sáu tháng thấy hiệu quả: ít lãng phí thời gian, họp ngắn hơn, nghỉ ốm giảm một phần ba. Anh, một y tá, cho rằng bệnh viện không thể đóng cửa thứ Sáu và đang thiếu y tá, nên cần cách làm công bằng cho mọi ngành.",
+    "id": "english-b2-unit-6-listening-four-day-week",
+    "unitId": "english-b2-unit-6",
+    "level": "B2",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why did Robert first suggest the four-day week?",
+        "options": [
+          "He wanted to save money.",
+          "His clients asked for it.",
+          "Two good designers were thinking of leaving."
+        ],
+        "correct": "Two good designers were thinking of leaving.",
+        "explanation": "He suggested it mainly because two of his best designers were thinking of leaving."
+      },
+      {
+        "type": "true-false",
+        "statement": "Robert was sure from the start that it would work.",
+        "answer": "false",
+        "explanation": "\"I was very doubtful at first.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "At Robert's company, sick days fell by about a ___.",
+        "answers": [
+          "third"
+        ],
+        "explanation": "Sick days fell by about a third."
+      },
+      {
+        "type": "choice",
+        "prompt": "How does Robert's company deal with clients on Fridays?",
+        "options": [
+          "The office is closed and clients wait.",
+          "They employ a receptionist for Fridays.",
+          "Staff take turns to answer the phone."
+        ],
+        "correct": "Staff take turns to answer the phone.",
+        "explanation": "\"We take turns to answer the phone.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Anh is completely against a four-day week.",
+        "answer": "false",
+        "explanation": "She's not against it, but thinks it must be fair for everyone."
+      },
+      {
+        "type": "true-false",
+        "statement": "Anh works at a hospital in London.",
+        "answer": "not given",
+        "explanation": "We only know she's a nurse."
+      }
+    ]
+  },
+  {
+    "title": "Not Exactly Ideal: British Understatement",
+    "kind": "talk",
+    "setting": "You will hear part of a university lecture on how British people use understatement.",
+    "speakers": [
+      {
+        "name": "Lecturer",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Lecturer",
+        "text": "Good afternoon. Today I want to look at something that confuses almost every learner of British English, and quite a few native speakers from other countries: [[understatement]]."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "Imagine your train has been cancelled, it's pouring with rain, and you've missed an important meeting. A British colleague might look at the departures board and say, 'Well, that's not exactly ideal.' What they mean, of course, is that it's a disaster."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "Understatement works by saying less than you mean, and trusting the listener to [[decode|decode]] it. 'Quite good' can mean anything from excellent to disappointing, depending on the tone. 'I'm sure it's my fault' often means the opposite. And, notoriously, 'With the greatest respect' tends to come just before a speaker shows no respect whatsoever."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "Why do people do this? Having said that it's confusing, I'd argue there are good reasons. It softens criticism, it avoids showing too much emotion in public, and it builds a kind of shared humour. If you understand the joke, you're part of the group."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "The problem, naturally, is when you're not part of the group. Research on international business meetings has found that non-native speakers frequently take British comments literally. A manager who says a proposal is 'interesting, with a few minor issues' may in fact be rejecting it completely, and the listener goes home thinking it was accepted."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "Never have I seen this more clearly than in a study of emails between British and Dutch engineers. The Dutch, who are famously direct, found the British emails vague, while the British found the Dutch rude. Neither side was right or wrong; they were simply following different [[conventions|convention]]."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "So what should a learner do? Listen to tone and context as much as to words. And when in doubt, it's perfectly acceptable to ask, politely, 'Sorry, just to [[clarify|clarify]], would you like me to change it?' Most British speakers will be rather relieved that you did."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "understatement",
+        "ipa": "/ˈʌndəsteɪtmənt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "lối nói giảm nhẹ",
+        "definition": "a way of describing something as less important or serious than it really is"
+      },
+      {
+        "word": "decode",
+        "ipa": "/ˌdiːˈkəʊd/",
+        "partOfSpeech": "verb",
+        "vietnamese": "giải mã",
+        "definition": "to work out the real meaning of something"
+      },
+      {
+        "word": "convention",
+        "ipa": "/kənˈvenʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "quy ước",
+        "definition": "a usual, accepted way of behaving in a group"
+      },
+      {
+        "word": "clarify",
+        "ipa": "/ˈklærəfaɪ/",
+        "partOfSpeech": "verb",
+        "vietnamese": "làm rõ",
+        "definition": "to make something easier to understand by explaining it"
+      }
+    ],
+    "summaryVi": "Bài giảng về lối nói giảm nhẹ của người Anh: nói ít hơn ý thật, như \"không hẳn là lý tưởng\" nghĩa là thảm họa. Nó giúp làm dịu lời chê, tránh bộc lộ cảm xúc và tạo sự hài hước chung, nhưng gây hiểu lầm với người nước ngoài, ví dụ giữa kỹ sư Anh và Hà Lan. Lời khuyên: chú ý giọng điệu, ngữ cảnh và hỏi lại lịch sự khi chưa rõ.",
+    "id": "english-c1-unit-1-listening-british-understatement",
+    "unitId": "english-c1-unit-1",
+    "level": "C1",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What does 'that's not exactly ideal' mean in the lecturer's example?",
+        "options": [
+          "It's quite good.",
+          "It's a disaster.",
+          "It's a small problem."
+        ],
+        "correct": "It's a disaster.",
+        "explanation": "\"What they mean, of course, is that it's a disaster.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "Which is NOT a reason the lecturer gives for understatement?",
+        "options": [
+          "It makes people sound more intelligent.",
+          "It builds shared humour.",
+          "It softens criticism."
+        ],
+        "correct": "It makes people sound more intelligent.",
+        "explanation": "He mentions softening criticism, hiding emotion and shared humour."
+      },
+      {
+        "type": "true-false",
+        "statement": "Non-native speakers often take British comments literally in business meetings.",
+        "answer": "true",
+        "explanation": "Research found they frequently take British comments literally."
+      },
+      {
+        "type": "true-false",
+        "statement": "The lecturer thinks the Dutch engineers were ruder than the British.",
+        "answer": "false",
+        "explanation": "\"Neither side was right or wrong.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "When in doubt, a learner can ask: 'Sorry, just to ___.'",
+        "answers": [
+          "clarify"
+        ],
+        "explanation": "\"Sorry, just to clarify, would you like me to change it?\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The study of emails took place over five years.",
+        "answer": "not given",
+        "explanation": "The lecturer doesn't say how long the study lasted."
+      }
+    ]
+  },
+  {
+    "title": "Meet Me Halfway",
+    "kind": "conversation",
+    "setting": "You will hear Tom, who owns three cafés, negotiating a new contract with Linh, a coffee supplier.",
+    "speakers": [
+      {
+        "name": "Tom",
+        "voice": "male"
+      },
+      {
+        "name": "Linh",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Linh",
+        "text": "Thanks for seeing me, Tom. As I mentioned in my email, our prices will need to go up by twelve per cent from next month."
+      },
+      {
+        "speaker": "Tom",
+        "text": "Yes, I read it. I have to be honest, Linh, twelve per cent is a lot. I hate being told about increases this late; I've already set my prices for the season."
+      },
+      {
+        "speaker": "Linh",
+        "text": "I understand, and I'm sorry about the timing. The rapid growth in coffee prices has caught everyone out. A poor harvest in Brazil has pushed up costs across the whole market, and we're paying our farmers in Vietnam more as well, which we think is the right thing to do."
+      },
+      {
+        "speaker": "Tom",
+        "text": "I don't disagree with that. My customers care about where their coffee comes from. But my [[margins|margin]] are already tight. If I pass twelve per cent on, I'll lose customers to the chain round the corner."
+      },
+      {
+        "speaker": "Linh",
+        "text": "What figure did you have in mind?"
+      },
+      {
+        "speaker": "Tom",
+        "text": "Could you meet me halfway? Six per cent, and I'll commit to a two-year contract instead of one."
+      },
+      {
+        "speaker": "Linh",
+        "text": "Two years is attractive, I'll admit. But six is below what it costs us. I could go to nine per cent if you sign for two years and increase your order to a hundred kilos a month."
+      },
+      {
+        "speaker": "Tom",
+        "text": "A hundred kilos is more than three cafés use. Unless... I've been thinking about selling bags of beans to customers to take home. If you supplied those in our own packaging, a hundred might be [[realistic]]."
+      },
+      {
+        "speaker": "Linh",
+        "text": "We can do packaging. There's a small set-up fee for the design, but I'd be willing to [[waive|waive]] it if we agree today."
+      },
+      {
+        "speaker": "Tom",
+        "text": "OK. Nine per cent, two years, a hundred kilos, including the retail bags, and no set-up fee. Can you put that in writing?"
+      },
+      {
+        "speaker": "Linh",
+        "text": "I'll send you a draft contract by Friday. If anything doesn't look right, we can go back to the drawing board, but I think this works for both of us."
+      },
+      {
+        "speaker": "Tom",
+        "text": "So do I. It's not the number I wanted, but it's a fair [[deal|deal]]."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "margin",
+        "ipa": "/ˈmɑːdʒɪn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "biên lợi nhuận",
+        "definition": "the difference between what something costs and what it is sold for"
+      },
+      {
+        "word": "realistic",
+        "ipa": "/ˌriːəˈlɪstɪk/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "thực tế, khả thi",
+        "definition": "possible to achieve"
+      },
+      {
+        "word": "waive",
+        "ipa": "/weɪv/",
+        "partOfSpeech": "verb",
+        "vietnamese": "miễn, bỏ qua",
+        "definition": "to say officially that someone does not have to pay something or follow a rule"
+      },
+      {
+        "word": "deal",
+        "ipa": "/diːl/",
+        "partOfSpeech": "noun",
+        "vietnamese": "thỏa thuận",
+        "definition": "an agreement, especially in business"
+      }
+    ],
+    "summaryVi": "Linh, nhà cung cấp cà phê, muốn tăng giá 12% vì mất mùa ở Brazil và trả nông dân Việt Nam nhiều hơn. Tom, chủ ba quán cà phê, đề nghị 6% với hợp đồng hai năm. Họ thỏa thuận 9%, hợp đồng hai năm, 100 kg mỗi tháng gồm cả túi cà phê bán lẻ mang thương hiệu của Tom, và được miễn phí thiết kế bao bì.",
+    "id": "english-c1-unit-2-listening-coffee-negotiation",
+    "unitId": "english-c1-unit-2",
+    "level": "C1",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Which reason does Linh give for the price increase?",
+        "options": [
+          "higher transport costs",
+          "a new factory",
+          "a poor harvest in Brazil"
+        ],
+        "correct": "a poor harvest in Brazil",
+        "explanation": "A poor harvest in Brazil has pushed up costs, and they pay their farmers more."
+      },
+      {
+        "type": "true-false",
+        "statement": "Tom objects to Linh paying farmers more.",
+        "answer": "false",
+        "explanation": "\"I don't disagree with that.\""
+      },
+      {
+        "type": "order",
+        "prompt": "Put the offers in the order they are made.",
+        "steps": [
+          "Linh asks for twelve per cent.",
+          "Tom offers six per cent for two years.",
+          "Linh offers nine per cent with a bigger order.",
+          "Linh offers to waive the set-up fee."
+        ],
+        "explanation": "Twelve, six, nine with a hundred kilos, then the fee is waived.",
+        "shownOrder": [
+          "Linh asks for twelve per cent.",
+          "Linh offers nine per cent with a bigger order.",
+          "Linh offers to waive the set-up fee.",
+          "Tom offers six per cent for two years."
+        ]
+      },
+      {
+        "type": "choice",
+        "prompt": "How does Tom plan to use a hundred kilos a month?",
+        "options": [
+          "by opening a fourth café",
+          "by selling bags of beans to customers",
+          "by supplying other cafés"
+        ],
+        "correct": "by selling bags of beans to customers",
+        "explanation": "He's been thinking about selling bags of beans to take home."
+      },
+      {
+        "type": "gap",
+        "sentence": "Linh will send a draft contract by ___.",
+        "answers": [
+          "Friday"
+        ],
+        "explanation": "\"I'll send you a draft contract by Friday.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Tom is completely happy with the final price.",
+        "answer": "false",
+        "explanation": "\"It's not the number I wanted, but it's a fair deal.\""
+      }
+    ]
+  },
+  {
+    "title": "Should AI Help Diagnose Patients?",
+    "kind": "interview",
+    "setting": "You will hear a panel discussion on a radio science programme. The presenter, Fiona, talks to a doctor and an ethicist.",
+    "speakers": [
+      {
+        "name": "Fiona",
+        "voice": "female"
+      },
+      {
+        "name": "Dr Okafor",
+        "voice": "male"
+      },
+      {
+        "name": "Professor Hart",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Fiona",
+        "text": "Artificial intelligence can now read some medical scans as accurately as specialists. Dr Okafor, you've been using one such system at your hospital. How has it gone?"
+      },
+      {
+        "speaker": "Dr Okafor",
+        "text": "Very well, on the whole. We use it to check chest X-rays. It flags anything [[suspicious]] for a radiologist to look at first. Last year it helped us cut waiting times for urgent results from five days to under two."
+      },
+      {
+        "speaker": "Fiona",
+        "text": "Professor Hart, you're an ethicist. Does that worry you?"
+      },
+      {
+        "speaker": "Professor Hart",
+        "text": "Not the system itself. What worries me is how we use it. It's vital that every patient be told when a machine has been involved in their diagnosis. People have a right to know, and at the moment that doesn't always happen."
+      },
+      {
+        "speaker": "Dr Okafor",
+        "text": "I'd agree with that, albeit with one caveat. We don't tell patients which brand of scanner we used, either. The final decision is always made by a human doctor."
+      },
+      {
+        "speaker": "Professor Hart",
+        "text": "But that's exactly the point. Studies show that when doctors work alongside a machine, they start to [[defer|defer]] to it. If the system says the scan is clear, a tired doctor at the end of a long shift may not look as carefully. The human is still there, but they're not really deciding."
+      },
+      {
+        "speaker": "Fiona",
+        "text": "Dr Okafor, is that something you've seen?"
+      },
+      {
+        "speaker": "Dr Okafor",
+        "text": "It's a fair concern. I was going to say no, but honestly, there have been moments. That's why we now [[audit|audit]] a random sample of the scans the system called clear, every month."
+      },
+      {
+        "speaker": "Professor Hart",
+        "text": "That's good practice. My other concern is [[bias]]. If a system was trained mostly on scans from one group of people, it may be less accurate for others. Hospitals need to know what data it learnt from."
+      },
+      {
+        "speaker": "Fiona",
+        "text": "So, finally, right or wrong? Should AI be part of diagnosis?"
+      },
+      {
+        "speaker": "Professor Hart",
+        "text": "Yes, but with honesty, checks and clear responsibility. The technology isn't the problem; careless use is."
+      },
+      {
+        "speaker": "Dr Okafor",
+        "text": "I'd say the same. Patients needn't have worried about robots replacing doctors. The real question is how well the two work together."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "suspicious",
+        "ipa": "/səˈspɪʃəs/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "đáng ngờ",
+        "definition": "making you think something may be wrong"
+      },
+      {
+        "word": "defer",
+        "ipa": "/dɪˈfɜː/",
+        "partOfSpeech": "verb",
+        "vietnamese": "nghe theo, phục tùng",
+        "definition": "to accept someone else's opinion or decision instead of your own"
+      },
+      {
+        "word": "audit",
+        "ipa": "/ˈɔːdɪt/",
+        "partOfSpeech": "verb",
+        "vietnamese": "kiểm tra, rà soát",
+        "definition": "to examine something carefully to check it is correct"
+      },
+      {
+        "word": "bias",
+        "ipa": "/ˈbaɪəs/",
+        "partOfSpeech": "noun",
+        "vietnamese": "thiên lệch",
+        "definition": "an unfair tendency to favour one group or result"
+      }
+    ],
+    "summaryVi": "Thảo luận về AI trong chẩn đoán y khoa. Bác sĩ Okafor cho biết hệ thống đọc X-quang ngực giúp giảm thời gian chờ kết quả khẩn từ năm ngày xuống dưới hai ngày. Giáo sư Hart lo ngại bệnh nhân không được thông báo, bác sĩ dễ phụ thuộc vào máy và dữ liệu huấn luyện có thể thiên lệch. Cả hai đồng ý AI hữu ích nếu dùng minh bạch và có kiểm tra.",
+    "id": "english-c1-unit-3-listening-ai-doctor-panel",
+    "unitId": "english-c1-unit-3",
+    "level": "C1",
+    "questions": [
+      {
+        "type": "gap",
+        "sentence": "The system cut waiting times for urgent results to under ___ days.",
+        "answers": [
+          "two"
+        ],
+        "explanation": "From five days to under two."
+      },
+      {
+        "type": "choice",
+        "prompt": "What is Professor Hart's first concern?",
+        "options": [
+          "The system is less accurate than doctors.",
+          "Patients aren't always told a machine was involved.",
+          "The system is too expensive."
+        ],
+        "correct": "Patients aren't always told a machine was involved.",
+        "explanation": "Every patient should be told when a machine has been involved."
+      },
+      {
+        "type": "choice",
+        "prompt": "What does Professor Hart say happens when doctors work alongside a machine?",
+        "options": [
+          "They start to rely on it too much.",
+          "They work more slowly.",
+          "They ignore its advice."
+        ],
+        "correct": "They start to rely on it too much.",
+        "explanation": "Doctors start to defer to it and may not look as carefully."
+      },
+      {
+        "type": "true-false",
+        "statement": "Dr Okafor's hospital now checks some scans the system called clear.",
+        "answer": "true",
+        "explanation": "They audit a random sample every month."
+      },
+      {
+        "type": "true-false",
+        "statement": "Professor Hart believes AI should not be used in diagnosis.",
+        "answer": "false",
+        "explanation": "\"Yes, but with honesty, checks and clear responsibility.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Dr Okafor's system was trained on scans from many countries.",
+        "answer": "not given",
+        "explanation": "Bias is raised as a general concern; we don't hear about his system's data."
+      }
+    ]
+  },
+  {
+    "title": "The Culture Corner: A Gripping Read?",
+    "kind": "conversation",
+    "setting": "You will hear two critics, Sam and Priya, reviewing a new novel on an arts podcast.",
+    "speakers": [
+      {
+        "name": "Sam",
+        "voice": "male"
+      },
+      {
+        "name": "Priya",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Sam",
+        "text": "Welcome to The Culture Corner. This week, the novel everyone's talking about: The Salt House, the debut by Grace Ellery, which has just been shortlisted for a major prize. Priya, you loved it, didn't you?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "I did. I read it in two sittings. It's a gripping read, but what struck me most was the writing itself. Ellery describes the Norfolk coast so vividly that you can almost taste the salt. Strange as it may seem, the landscape is really the main character."
+      },
+      {
+        "speaker": "Sam",
+        "text": "I'll be honest, I found it rather overrated. The first hundred pages are beautiful, I'll grant you that, but then the plot just [[meanders|meander]]. Nothing happens for long stretches."
+      },
+      {
+        "speaker": "Priya",
+        "text": "But I'd argue that's deliberate. It's a book about grief. The family are stuck, so the story is stuck with them. The slowness is the point."
+      },
+      {
+        "speaker": "Sam",
+        "text": "Maybe, but a deliberate choice can still be a tiring one. And the ending felt rushed. After three hundred pages of silence, everything is resolved in a single chapter."
+      },
+      {
+        "speaker": "Priya",
+        "text": "That's fair. The ending is the weakest part. I'd rather it had stayed open, actually."
+      },
+      {
+        "speaker": "Sam",
+        "text": "Where we do agree is the [[dialogue]]. The arguments between the two sisters are brilliant, so sharp and so real."
+      },
+      {
+        "speaker": "Priya",
+        "text": "Absolutely. And I think Ellery's humour is underestimated. People describe it as a sad book, but there are moments that made me laugh out loud."
+      },
+      {
+        "speaker": "Sam",
+        "text": "So, should our listeners buy it?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Without [[hesitation]]. Four stars from me."
+      },
+      {
+        "speaker": "Sam",
+        "text": "I'd say borrow it from the library first. If you enjoy slow, atmospheric writing, you'll love it. If you want a plot, you might give up by page one hundred and fifty. Three stars."
+      },
+      {
+        "speaker": "Priya",
+        "text": "Well, I hope people give it a chance. It's a remarkable first novel."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "meander",
+        "ipa": "/miˈændə/",
+        "partOfSpeech": "verb",
+        "vietnamese": "lan man, quanh co",
+        "definition": "of a story or talk: to continue slowly without a clear direction"
+      },
+      {
+        "word": "dialogue",
+        "ipa": "/ˈdaɪəlɒɡ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "lời thoại",
+        "definition": "the words that characters say to each other in a book, play or film"
+      },
+      {
+        "word": "hesitation",
+        "ipa": "/ˌhezɪˈteɪʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sự do dự",
+        "definition": "a pause before doing something because you are not sure"
+      }
+    ],
+    "summaryVi": "Hai nhà phê bình bàn về tiểu thuyết đầu tay The Salt House. Priya rất thích lối miêu tả bờ biển Norfolk và cho rằng nhịp chậm thể hiện nỗi đau mất mát của gia đình; Sam thấy cuốn sách bị đánh giá quá cao, cốt truyện lan man và kết thúc vội vàng. Cả hai khen lời thoại giữa hai chị em. Priya cho bốn sao, Sam ba sao.",
+    "id": "english-c1-unit-4-listening-arts-podcast",
+    "unitId": "english-c1-unit-4",
+    "level": "C1",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What impressed Priya most about the novel?",
+        "options": [
+          "its ending",
+          "its descriptions of the coast",
+          "its fast-moving plot"
+        ],
+        "correct": "its descriptions of the coast",
+        "explanation": "The writing itself: the Norfolk coast is described so vividly."
+      },
+      {
+        "type": "choice",
+        "prompt": "How does Priya explain the slow middle of the book?",
+        "options": [
+          "It was cut by the publisher.",
+          "It reflects a family stuck in grief.",
+          "The author ran out of ideas."
+        ],
+        "correct": "It reflects a family stuck in grief.",
+        "explanation": "\"The family are stuck, so the story is stuck with them.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Both critics agree the ending is weak.",
+        "answer": "true",
+        "explanation": "Sam finds it rushed; Priya agrees it's the weakest part."
+      },
+      {
+        "type": "gap",
+        "sentence": "Both critics praise the arguments between the two ___.",
+        "answers": [
+          "sisters"
+        ],
+        "explanation": "The arguments between the two sisters are brilliant."
+      },
+      {
+        "type": "true-false",
+        "statement": "Sam gives the book four stars.",
+        "answer": "false",
+        "explanation": "Priya gives four stars; Sam gives three."
+      },
+      {
+        "type": "true-false",
+        "statement": "Grace Ellery has written two previous novels.",
+        "answer": "not given",
+        "explanation": "It's her debut, but nothing is said about other writing."
+      }
+    ]
+  },
+  {
+    "title": "Bridging the Gap on the High Street",
+    "kind": "interview",
+    "setting": "You will hear a local journalist, Owen, interviewing Councillor Dao about the future of the town's high street.",
+    "speakers": [
+      {
+        "name": "Owen",
+        "voice": "male"
+      },
+      {
+        "name": "Councillor Dao",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Owen",
+        "text": "Councillor Dao, nearly one in five shops on our high street is now empty. Surely you'd agree that's a crisis?"
+      },
+      {
+        "speaker": "Councillor Dao",
+        "text": "It's certainly a serious problem, and I'm not going to pretend otherwise. But it isn't unique to us. The vast majority of towns in the UK have seen the same thing, mainly because so much shopping has moved online."
+      },
+      {
+        "speaker": "Owen",
+        "text": "Residents say the council has done nothing."
+      },
+      {
+        "speaker": "Councillor Dao",
+        "text": "I understand the frustration, but I'm not used to being told we've done nothing, because it simply isn't true. Were it not for the council's grants, at least six more shops would have closed during the last two years."
+      },
+      {
+        "speaker": "Owen",
+        "text": "Grants keep shops open for a while. But what's the long-term plan?"
+      },
+      {
+        "speaker": "Councillor Dao",
+        "text": "The honest answer is that the high street won't return to what it was. We need to stop thinking of it only as a place to shop, and start thinking of it as a place to meet, work and live. So we're [[converting|convert]] some empty units into flats, which brings people into the centre in the evenings."
+      },
+      {
+        "speaker": "Owen",
+        "text": "Some shop owners say more flats means less parking for their customers."
+      },
+      {
+        "speaker": "Councillor Dao",
+        "text": "That's a legitimate concern, and we're listening. But most visitors to the high street now walk or take the bus. We've also opened a shared [[workspace]] in the old bank, which has forty desks and is almost full. Those people buy lunch and coffee locally every day."
+      },
+      {
+        "speaker": "Owen",
+        "text": "And what about the older residents who feel left behind by all this change?"
+      },
+      {
+        "speaker": "Councillor Dao",
+        "text": "That's what we mean by bridging the gap. The library now runs free sessions where teenagers help older people with smartphones and online banking. It's been one of our most popular schemes, and it brings different generations together."
+      },
+      {
+        "speaker": "Owen",
+        "text": "Finally, will the high street look better in five years?"
+      },
+      {
+        "speaker": "Councillor Dao",
+        "text": "Different, certainly. Better, I believe so. But it depends on residents too. Every pound spent locally helps keep a business [[afloat]]."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "convert",
+        "ipa": "/kənˈvɜːt/",
+        "partOfSpeech": "verb",
+        "vietnamese": "chuyển đổi",
+        "definition": "to change something so it can be used for a different purpose"
+      },
+      {
+        "word": "workspace",
+        "ipa": "/ˈwɜːkspeɪs/",
+        "partOfSpeech": "noun",
+        "vietnamese": "không gian làm việc chung",
+        "definition": "a place where people can rent a desk to work"
+      },
+      {
+        "word": "afloat",
+        "ipa": "/əˈfləʊt/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "trụ vững (về tài chính)",
+        "definition": "having enough money to continue operating"
+      }
+    ],
+    "summaryVi": "Nhà báo Owen phỏng vấn ủy viên hội đồng Dao về khu phố mua sắm có gần 1/5 cửa hàng bỏ trống, chủ yếu do mua sắm trực tuyến. Bà cho biết trợ cấp đã cứu ít nhất sáu cửa hàng, và kế hoạch dài hạn là biến khu phố thành nơi gặp gỡ, làm việc và sinh sống: chuyển cửa hàng trống thành căn hộ, mở không gian làm việc chung trong ngân hàng cũ, và các buổi thanh thiếu niên giúp người lớn tuổi dùng điện thoại.",
+    "id": "english-c1-unit-5-listening-high-street",
+    "unitId": "english-c1-unit-5",
+    "level": "C1",
+    "questions": [
+      {
+        "type": "gap",
+        "sentence": "Nearly one in ___ shops on the high street is empty.",
+        "answers": [
+          "five"
+        ],
+        "explanation": "\"Nearly one in five shops on our high street is now empty.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "According to the councillor, what is the main cause of empty shops?",
+        "options": [
+          "shopping moving online",
+          "a lack of parking",
+          "high council taxes"
+        ],
+        "correct": "shopping moving online",
+        "explanation": "Mainly because so much shopping has moved online."
+      },
+      {
+        "type": "true-false",
+        "statement": "The councillor says the council's grants saved at least six shops.",
+        "answer": "true",
+        "explanation": "Without the grants, at least six more shops would have closed."
+      },
+      {
+        "type": "choice",
+        "prompt": "What has the old bank become?",
+        "options": [
+          "a library",
+          "a block of flats",
+          "a shared workspace"
+        ],
+        "correct": "a shared workspace",
+        "explanation": "A shared workspace with forty desks."
+      },
+      {
+        "type": "true-false",
+        "statement": "In the library sessions, older people teach teenagers traditional skills.",
+        "answer": "false",
+        "explanation": "Teenagers help older people with smartphones and online banking."
+      },
+      {
+        "type": "true-false",
+        "statement": "The council will reduce bus fares next year.",
+        "answer": "not given",
+        "explanation": "Buses are mentioned only as how visitors travel."
+      }
+    ]
+  },
+  {
+    "title": "A Graduation Speech",
+    "kind": "talk",
+    "setting": "You will hear part of a speech given by a former student at a university graduation ceremony.",
+    "speakers": [
+      {
+        "name": "Speaker",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Speaker",
+        "text": "Graduates, families, staff: thank you for inviting me. Fifteen years ago I sat exactly where you're sitting, utterly exhausted after my final exams, wondering whether anyone would ever give me a job."
+      },
+      {
+        "speaker": "Speaker",
+        "text": "I arrived here from Hanoi with two suitcases and an English that came mostly from textbooks. In my first seminar, a lecturer asked whether I'd 'had a chance to look at the reading'. I said, 'Yes, I had a chance,' and then I realised he wanted to know whether I'd actually read it. I hadn't. That was my introduction to British politeness."
+      },
+      {
+        "speaker": "Speaker",
+        "text": "I'd like to share three things I've learnt since then. In a nutshell: be curious, be kind, and don't be afraid of a [[detour]]."
+      },
+      {
+        "speaker": "Speaker",
+        "text": "Be curious, because the most useful things I know, I learnt by asking questions that felt embarrassing at the time. The person who asks is never the only one who didn't understand."
+      },
+      {
+        "speaker": "Speaker",
+        "text": "Be kind, because careers are long and the world is small. The student you helped with an essay today may be the person interviewing you in ten years. In my case, she was."
+      },
+      {
+        "speaker": "Speaker",
+        "text": "And don't be afraid of a detour. I studied engineering. I now run a company that designs hearing aids, which I'd never have imagined. My first job, in a call centre, taught me more about listening than any course I took. Nothing you learn is ever wasted; it just becomes useful later than you expect."
+      },
+      {
+        "speaker": "Speaker",
+        "text": "Some of you will leave today knowing exactly where you're going. Many of you won't, and that's perfectly fine. I didn't. What matters is that you keep going, and that you look back, now and then, and [[acknowledge|acknowledge]] the people who helped you get here."
+      },
+      {
+        "speaker": "Speaker",
+        "text": "So, before you throw your hats in the air, turn round, find your families, and thank them. Then go and do something [[remarkable]]. Congratulations, all of you."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "detour",
+        "ipa": "/ˈdiːtʊə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "đường vòng",
+        "definition": "a longer, different route than the one you planned"
+      },
+      {
+        "word": "acknowledge",
+        "ipa": "/əkˈnɒlɪdʒ/",
+        "partOfSpeech": "verb",
+        "vietnamese": "ghi nhận, công nhận",
+        "definition": "to show that you know about and value someone's help"
+      },
+      {
+        "word": "remarkable",
+        "ipa": "/rɪˈmɑːkəbl/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "đáng chú ý, phi thường",
+        "definition": "unusual or special in a way that makes people notice"
+      }
+    ],
+    "summaryVi": "Một cựu sinh viên từ Hà Nội phát biểu tại lễ tốt nghiệp. Bà kể lần đầu không hiểu lối nói lịch sự của người Anh, rồi đưa ra ba lời khuyên: hãy tò mò, hãy tử tế và đừng ngại đi đường vòng. Bà học kỹ thuật, từng làm ở tổng đài, và nay điều hành công ty thiết kế máy trợ thính. Bà khuyên tân cử nhân cảm ơn gia đình và làm điều gì đó phi thường.",
+    "id": "english-c1-unit-6-listening-graduation-speech",
+    "unitId": "english-c1-unit-6",
+    "level": "C1",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What did the lecturer really want to know in the speaker's first seminar?",
+        "options": [
+          "whether she had time to read",
+          "whether she liked the reading",
+          "whether she had read the reading"
+        ],
+        "correct": "whether she had read the reading",
+        "explanation": "He wanted to know whether she'd actually read it."
+      },
+      {
+        "type": "order",
+        "prompt": "Put her three pieces of advice in the order she gives them.",
+        "steps": [
+          "Be curious.",
+          "Be kind.",
+          "Don't be afraid of a detour."
+        ],
+        "explanation": "\"Be curious, be kind, and don't be afraid of a detour.\"",
+        "shownOrder": [
+          "Be curious.",
+          "Don't be afraid of a detour.",
+          "Be kind."
+        ]
+      },
+      {
+        "type": "true-false",
+        "statement": "The student she once helped later interviewed her for a job.",
+        "answer": "true",
+        "explanation": "\"In my case, she was.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "She now runs a company that designs hearing ___.",
+        "answers": [
+          "aids"
+        ],
+        "explanation": "\"I now run a company that designs hearing aids.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "What did her call centre job teach her?",
+        "options": [
+          "a lot about listening",
+          "how to sell things",
+          "that she disliked engineering"
+        ],
+        "correct": "a lot about listening",
+        "explanation": "It taught her more about listening than any course."
+      },
+      {
+        "type": "true-false",
+        "statement": "She knew exactly what career she wanted when she graduated.",
+        "answer": "false",
+        "explanation": "\"Many of you won't, and that's perfectly fine. I didn't.\""
+      }
+    ]
+  }
+]

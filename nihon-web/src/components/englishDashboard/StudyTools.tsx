@@ -16,8 +16,8 @@ const TOOL_GROUPS = [
   { title: "Practise", blurb: "Make it stick", tools: [
     { icon: "🗂️", title: "Flashcards", detail: "Spaced repetition", href: FLASHCARDS_PAGE },
     { icon: "🔄", title: "Review", detail: "Mixed questions", href: "/english/review" },
-    { icon: "🎧", title: "Listening", detail: "Hear and choose", href: "/english/listening" },
-    { icon: "🎤", title: "Speaking", detail: "Say it aloud", href: "/english/speaking" },
+    { icon: "🎧", title: "Listen & speak", detail: "Hear it, say it", href: "/english/listening" },
+    { icon: "📄", title: "Reading", detail: "Real texts too", href: "/english/reading" },
   ] },
   { title: "Test and play", blurb: "Check yourself, then have fun", tools: [
     { icon: "📝", title: "Unit tests", detail: "80% to pass", href: "/quizzes" },

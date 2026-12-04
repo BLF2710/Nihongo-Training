@@ -5,6 +5,16 @@ import { americanSpellingsIn } from "../../scripts/english-course/britishSpellin
 import { buildEnglishCourse } from "../../scripts/english-course/build.ts";
 import { lessonErrors, MIN_MARKED_TERMS, questionErrors, readingErrors, unitErrors } from "../../scripts/english-course/validate.ts";
 import { hasBrokenMark, plainReadingText, readingSegments, readingSentences } from "../../shared/course/english/readingText.ts";
+import { buildReadings, readingSourceErrors } from "../../scripts/english-course/readings.ts";
+import { readings as a2Readings } from "../../docs/curriculum/english/a2/readings.ts";
+import { buildListening, listeningSourceErrors } from "../../scripts/english-course/listening.ts";
+import { listening as a2Listening } from "../../docs/curriculum/english/a2/listening.ts";
+import { listening as b1Listening } from "../../docs/curriculum/english/b1/listening.ts";
+import { listening as b2Listening } from "../../docs/curriculum/english/b2/listening.ts";
+import { listening as c1Listening } from "../../docs/curriculum/english/c1/listening.ts";
+import { readings as b1Readings } from "../../docs/curriculum/english/b1/readings.ts";
+import { readings as b2Readings } from "../../docs/curriculum/english/b2/readings.ts";
+import { readings as c1Readings } from "../../docs/curriculum/english/c1/readings.ts";
 import { blueprint as a2Blueprint } from "../../docs/curriculum/english/a2/blueprint.ts";
 import { unit as a2Unit1 } from "../../docs/curriculum/english/a2/unit-1.ts";
 import { unit as a2Unit2 } from "../../docs/curriculum/english/a2/unit-2.ts";
@@ -163,6 +173,10 @@ test("a paragraph is cut into sentences, keeping their marks and closing quotes"
     ["We [[reach for]] it.", "Why?", '"Stop," she said.', "[[Habit-forming]] apps win!"]);
 });
 
+test("a sentence does not end after a title such as Mr. or Mrs.", () => {
+  assert.deepEqual(readingSentences('"My dear Mr. Bennet," said his lady. Mrs. Long told her.'), ['"My dear Mr. Bennet," said his lady.', "Mrs. Long told her."]);
+});
+
 test("a sentence does not end inside a number or before a small letter", () => {
   assert.deepEqual(readingSentences("It costs 2.5 pounds. it is cheap."), ["It costs 2.5 pounds. it is cheap."]);
 });
@@ -206,4 +220,121 @@ test("a track's units come after C1's, with the track in their ids", () => {
 
 test("a track's ids give its track as the level", () => {
   assert.deepEqual([englishLevelOfId("english-it-unit-1-version-control"), studyLevelOfId("english-business-unit-2")], ["IT", "BUSINESS"]);
+});
+
+const a2Units = () => buildEnglishCourse([a2Blueprint], [a2Unit1, a2Unit2, a2Unit3, a2Unit4, a2Unit5, a2Unit6]).course.units;
+const a2PassageWith = (changes) => ({ level: "A2", readings: [{ ...a2Readings.readings[0], ...changes }] });
+
+test("the A2 reading passages pass every rule, half of them real texts with a credit", () => {
+  assert.deepEqual(readingSourceErrors(a2Readings, a2Units(), "A2 readings"), []);
+  const built = buildReadings(a2Readings);
+  assert.equal(built.filter(reading => reading.credit).length * 2, built.length);
+});
+
+// Six live units per stage, as the importer checks against the built course.
+const liveUnitsOf = level => Array.from({ length: 6 }, (_, index) => ({ id: `english-${level.toLowerCase()}-unit-${index + 1}`, published: true }));
+
+test("the B1, B2 and C1 passages pass every rule, each unit with a real text and one written for the course", () => {
+  for (const stage of [b1Readings, b2Readings, c1Readings]) {
+    assert.deepEqual(readingSourceErrors(stage, liveUnitsOf(stage.level), `${stage.level} readings`), []);
+    const unitsWith = isReal => [...new Set(stage.readings.filter(reading => Boolean(reading.credit) === isReal).map(reading => reading.unit))];
+    assert.deepEqual([unitsWith(true), unitsWith(false)], [[1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5, 6]]);
+  }
+});
+
+const austenPart = () => c1Readings.readings.find(reading => reading.key === "pride-and-prejudice-1");
+
+test("a text quoted exactly may keep its author's many short paragraphs", () => {
+  assert.deepEqual(readingSourceErrors({ level: "C1", readings: [austenPart()] }, liveUnitsOf("C1"), "C1"), []);
+});
+
+test("an adapted text is still held to eight paragraphs", () => {
+  const adapted = { ...austenPart(), credit: { ...austenPart().credit, isAdapted: true } };
+  assert.match(readingSourceErrors({ level: "C1", readings: [adapted] }, liveUnitsOf("C1"), "C1").join(" | "), /18 paragraphs \(2–8\)/);
+});
+
+test("a passage of a unit that is not live is refused", () => {
+  const units = a2Units().map(unit => ({ ...unit, published: unit.number !== 1 }));
+  assert.match(readingSourceErrors(a2PassageWith({}), units, "A2").join(" | "), /not a live unit/);
+});
+
+test("a marked word missing from the glossary is refused", () => {
+  const paragraphs = [...a2Readings.readings[0].paragraphs, "It is a [[delicious]] meal."];
+  assert.match(readingSourceErrors(a2PassageWith({ paragraphs }), a2Units(), "A2").join(" | "), /"delicious" is marked but not in the glossary/);
+});
+
+test("a real text's credit needs an https address", () => {
+  const credit = { ...a2Readings.readings[0].credit, url: "http://example.org/page" };
+  assert.match(readingSourceErrors(a2PassageWith({ credit }), a2Units(), "A2").join(" | "), /credit.url must be an https address/);
+});
+
+test("a passage longer than its level allows is refused", () => {
+  const paragraphs = Array.from({ length: 6 }, () => a2Readings.readings[0].paragraphs[2]);
+  assert.match(readingSourceErrors(a2PassageWith({ paragraphs }), a2Units(), "A2").join(" | "), /words \(100–280 at A2\)/);
+});
+
+test("a passage that asks only one type of question is refused", () => {
+  const questions = a2Readings.readings[0].questions.filter(item => item.type === "true-false");
+  assert.match(readingSourceErrors(a2PassageWith({ questions }), a2Units(), "A2").join(" | "), /uses one question type/);
+});
+
+test("a gap answer that is not in the text is refused", () => {
+  const questions = [...a2Readings.readings[0].questions, { type: "gap", sentence: "The meal is ___.", answers: ["purple"], explanation: "" }];
+  assert.match(readingSourceErrors(a2PassageWith({ questions }), a2Units(), "A2").join(" | "), /the answer "purple" is not in the text/);
+});
+
+test("an evidence question must point to a sentence that exists", () => {
+  const questions = [...a2Readings.readings[0].questions, { type: "evidence", prompt: "Which?", paragraph: 9, sentence: 1, explanation: "" }];
+  assert.match(readingSourceErrors(a2PassageWith({ questions }), a2Units(), "A2").join(" | "), /paragraph 9 has no sentence 1/);
+});
+
+test("an order question never shows its steps already in order", () => {
+  const orders = buildReadings(a2Readings).flatMap(reading => reading.questions.filter(item => item.type === "order"));
+  assert.ok(orders.length > 0 && orders.every(item => item.shownOrder.join() !== item.steps.join() && [...item.shownOrder].sort().join() === [...item.steps].sort().join()));
+});
+
+test("built passages get ids from their unit and key", () => {
+  assert.equal(buildReadings(a2Readings)[0].id, "english-a2-unit-1-reading-full-english");
+});
+
+const listeningErrorsOf = changes => {
+  const script = { ...a2Listening.scripts[0], ...changes };
+  return listeningSourceErrors({ level: "A2", scripts: [script] }, liveUnitsOf("A2"), "A2 listening").join(" | ");
+};
+
+test("every level's listening scripts pass every rule, one for each unit", () => {
+  for (const stage of [a2Listening, b1Listening, b2Listening, c1Listening]) {
+    assert.deepEqual(listeningSourceErrors(stage, liveUnitsOf(stage.level), `${stage.level} listening`), []);
+    assert.deepEqual(stage.scripts.map(script => script.unit), [1, 2, 3, 4, 5, 6]);
+  }
+});
+
+test("a listening script with more speakers than a conversation can follow is refused", () => {
+  const speakers = ["A", "B", "C", "D", "E"].map(name => ({ name, voice: "female" }));
+  const lines = speakers.map(speaker => ({ speaker: speaker.name, text: a2Listening.scripts[0].lines[0].text }));
+  assert.match(listeningErrorsOf({ speakers, lines }), /has 5 speakers \(1–4\)/);
+});
+
+test("a listening line must be spoken by one of the script's speakers", () => {
+  const lines = [...a2Listening.scripts[0].lines, { speaker: "Nobody", text: "Hello there, everyone." }];
+  assert.match(listeningErrorsOf({ lines }), /"Nobody" speaks but is not one of the speakers/);
+});
+
+test("every speaker of a listening script must speak", () => {
+  const speakers = [...a2Listening.scripts[0].speakers, { name: "Grace", voice: "female" }];
+  assert.match(listeningErrorsOf({ speakers }), /Grace never speaks/);
+});
+
+test("a listening script too short for its level is refused", () => {
+  assert.match(listeningErrorsOf({ lines: a2Listening.scripts[0].lines.slice(0, 4) }), /has \d+ words \(100–260 at A2\)/);
+});
+
+test("a listening gap answer must be something the speakers say", () => {
+  const questions = [...a2Listening.scripts[0].questions, { type: "gap", sentence: "Lan likes ___.", answers: ["skiing"], explanation: "" }];
+  assert.match(listeningErrorsOf({ questions }), /skiing/);
+});
+
+test("built listening scripts carry their unit, level and an id made of both", () => {
+  const [first] = buildListening(a2Listening);
+  assert.deepEqual([first.id, first.unitId, first.level], ["english-a2-unit-1-listening-new-flatmate", "english-a2-unit-1", "A2"]);
 });

@@ -47,6 +47,8 @@ const EnglishGrammarPage = lazy(() => import("./pages/english/EnglishGrammarPage
 const EnglishFlashcardsPage = lazy(() => import("./pages/english/EnglishFlashcardsPage"));
 const EnglishReviewPage = lazy(() => import("./pages/english/EnglishReviewPage"));
 const EnglishSkillPage = lazy(() => import("./pages/english/EnglishSkillPage"));
+const EnglishReadingPage = lazy(() => import("./pages/english/EnglishReadingPage"));
+const EnglishListenAnswerPage = lazy(() => import("./pages/english/EnglishListenAnswerPage"));
 const EnglishGrammarSummaryPage = lazy(() => import("./pages/english/EnglishGrammarSummaryPage"));
 const EnglishMockExamPage = lazy(() => import("./pages/english/EnglishMockExamPage"));
 const LessonsPage = lazy(() => import("./pages/LessonsPage"));
@@ -162,7 +164,9 @@ function App() {
           <Route path="/english/grammar" element={signedInLazy("Loading grammar…", <EnglishGrammarPage />)} />
           <Route path="/english/flashcards" element={signedInLazy("Loading your flashcards…", <EnglishFlashcardsPage />)} />
           <Route path="/english/review" element={signedInLazy("Loading review…", <EnglishReviewPage />)} />
+          <Route path="/english/reading" element={signedInLazy("Loading reading…", <EnglishReadingPage />)} />
           <Route path="/english/listening" element={signedInLazy("Loading listening…", <EnglishSkillPage key="listening" skill="listening" />)} />
+          <Route path="/english/listen-and-answer" element={signedInLazy("Loading listening…", <EnglishListenAnswerPage />)} />
           <Route path="/english/speaking" element={signedInLazy("Loading speaking…", <EnglishSkillPage key="speaking" skill="speaking" />)} />
           <Route path="/english/grammar/summary" element={signedInLazy("Loading grammar summary…", <EnglishGrammarSummaryPage />)} />
           <Route path="/english/mock-exam" element={signedInLazy("Loading the mock exam…", <EnglishMockExamPage />)} />

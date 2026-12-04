@@ -14,7 +14,7 @@ import { focusRing } from "./EnglishStudyFrame";
 
 type MockBest = { level: EnglishLevel; bestPercent: number | null; hasPassed: boolean };
 type CourseProgress = { levels: EnglishLevelProgress[]; flashcards: SrsSummary | null; mockBests: MockBest[]; practice: EnglishPracticeRow[] | null };
-const PRACTICE_LABEL: Readonly<Record<EnglishPracticeKind, string>> = { listening: "🎧 Listening", speaking: "🗣️ Speaking", review: "🔁 Review" };
+const PRACTICE_LABEL: Readonly<Record<EnglishPracticeKind, string>> = { listening: "🎧 Listening", speaking: "🗣️ Speaking", reading: "📄 Reading", review: "🔁 Review" };
 
 /** Units decide the panel; flashcards, mock exams and practice only add to it, so their failures leave their part out. */
 async function loadCourseProgress(signal: AbortSignal): Promise<CourseProgress> {
@@ -59,10 +59,10 @@ export function EnglishCourseProgress() {
   </section>;
 }
 
-/** A level's listening, speaking and review rounds: how many, and how many answers were right. */
+/** A level's listening, speaking, reading and review rounds: how many, and how many answers were right. */
 function PracticeRounds({ level, rows }: { level: EnglishStage; rows: readonly EnglishPracticeRow[] }) {
   const kinds = englishPracticeOfLevel(rows, level);
-  if (!kinds.length) return <p className="mt-1 text-sm text-gray-500">No listening, speaking or review rounds yet.</p>;
+  if (!kinds.length) return <p className="mt-1 text-sm text-gray-500">No listening, speaking, reading or review rounds yet.</p>;
   return <ul aria-label={`${level} practice rounds`} className="mt-1 space-y-0.5 text-sm text-gray-600">{kinds.map(item =>
     <li key={item.kind}>{PRACTICE_LABEL[item.kind]}: <b>{item.sessions}</b> {item.sessions === 1 ? "round" : "rounds"} · {item.accuracyPercent}% right</li>)}</ul>;
 }
