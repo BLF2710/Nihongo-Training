@@ -178,6 +178,27 @@
         ],
         "correct": "Be kind to juniors",
         "explanation": "<ruby>後輩<rt>こうはい</rt></ruby>には<ruby>優<rt>やさ</rt></ruby>しくするべきだ."
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer joined the tennis club at university.",
+        "answer": "true",
+        "explanation": "<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入<rt>はい</rt></ruby>って、テニス<ruby>部<rt>ぶ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ることにしました。"
+      },
+      {
+        "type": "gap",
+        "sentence": "けがをしないように、<ruby>練習<rt>れんしゅう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>必<rt>かなら</rt></ruby>ず___をするようにしています。",
+        "answers": [
+          "ストレッチ"
+        ],
+        "explanation": "<ruby>必<rt>かなら</rt></ruby>ずストレッチをするようにしています: they always stretch."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows the writer nearly gave up?",
+        "explanation": "<ruby>何度<rt>なんど</rt></ruby>も<ruby>辞<rt>や</rt></ruby>めようと<ruby>思<rt>おも</rt></ruby>いました: they thought about quitting many times.",
+        "paragraph": 1,
+        "sentence": 4
       }
     ]
   },

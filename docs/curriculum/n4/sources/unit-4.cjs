@@ -390,6 +390,9 @@ const lessons = [
         ["According to Anna, when is Kyoto most beautiful?", "In autumn", ["In spring", "In summer", "In winter"], "京都{きょうと}なら、秋{あき}がいちばんきれいですよ。"],
         ["Why should Lee go to the temple early?", "There are few people then.", ["It closes early.", "The bus is cheaper.", "It might rain later."], "朝{あさ}早{はや}く行{い}けば、人{ひと}が少{すく}ないです。"],
         ["What does Anna ask Lee to do?", "Email her when he arrives in Kyoto", ["Buy a ticket early", "Visit her in Kyoto", "Take photos of the temple"], "京都{きょうと}についたら、メールしてくださいね。"],
+        { type: "true-false", statement: "Anna says you can't go inside the temple when it rains.", answer: "false", explanation: "雨{あめ}がふっても、おてらの中{なか}は見{み}られます: you can see inside even if it rains." },
+        { type: "gap", sentence: "駅{えき}からバスで___ぐらい行{い}くと、大{おお}きいおてらがあります。", answers: ["二十分{-}", "にじゅっぷん"], explanation: "バスで二十分{にじゅっぷん}ぐらい: about twenty minutes by bus." },
+        { type: "evidence", prompt: "Which sentence suggests a second place to visit?", find: "じんじゃ", explanation: "近{ちか}くのじんじゃにも行{い}ってみてください: try the shrine nearby too." },
       ],
     },
     practice: [

@@ -176,6 +176,30 @@
         ],
         "correct": "Phone the teacher",
         "explanation": "<ruby>明日<rt>あした</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby><ruby>先生<rt>せんせい</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>します。"
+      },
+      {
+        "type": "order",
+        "prompt": "Put what happened to Ken in order.",
+        "steps": [
+          "His throat started to hurt",
+          "He had a fever",
+          "He went to the hospital",
+          "He bought medicine"
+        ],
+        "explanation": "のどがいたかった → ねつもありました → <ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>きました → くすりを<ruby>買<rt>か</rt></ruby>いました."
+      },
+      {
+        "type": "true-false",
+        "statement": "Ken will definitely miss tomorrow's test.",
+        "answer": "false",
+        "explanation": "<ruby>休<rt>やす</rt></ruby>むかもしれません: he only might miss it."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows Ken isn't sure about the test?",
+        "explanation": "かもしれません means \"might\".",
+        "paragraph": 2,
+        "sentence": 6
       }
     ]
   },

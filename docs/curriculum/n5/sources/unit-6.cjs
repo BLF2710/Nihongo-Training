@@ -405,6 +405,9 @@ const lessons = [
         ["Who did the writer go to Osaka with?", "A friend", ["Family", "Nobody", "A teacher"], "ともだちと: with a friend."],
         ["What does the writer say about the food?", "It was cheap and tasty.", ["It was expensive but tasty.", "It was cheap but not tasty.", "It was not mentioned."], "やすかったです。そして、おいしかったです。"],
         ["What was not very good?", "The weather", ["The hotel room", "The food", "The trip"], "てんきは あまり よくなかったです。"],
+        { type: "true-false", statement: "The writer went to Osaka by train.", answer: "not given", explanation: "The post never says how they travelled." },
+        { type: "gap", sentence: "たべものは ___。", answers: ["やすかったです", "やすかった"], explanation: "たべものは やすかったです: the food was cheap." },
+        { type: "evidence", prompt: "Which sentence says something good about the hotel?", find: "へやは きれいでした", explanation: "ホテルは ふるかったですが、へやは きれいでした: old, but the room was clean." },
       ],
     },
     practice: [

@@ -390,6 +390,9 @@ const lessons = [
         ["What did the manager make the writer do on the first day?", "Practise setting out the bread", ["Make bread", "Count change", "Clean the shop"], "パンのならべ方{かた}を何{なん}度{ど}もれんしゅうさせました。"],
         ["Why was the writer scolded?", "She gave a customer the wrong change.", ["She was late.", "She dropped the bread.", "She was rude to a customer."], "おつりをまちがえて、店長{てんちょう}にしかられました。"],
         ["What will happen next month?", "She will be allowed to make bread.", ["She will quit.", "The shop will close.", "She will become manager."], "パンを作{つく}る仕事{しごと}もやらせてもらえるそうです。"],
+        { type: "order", prompt: "Put these in the order they happened.", steps: ["The manager made the writer practise", "The writer gave the wrong change", "A customer thanked the writer", "The writer will make bread"], explanation: "はじめの日{ひ} → 先週{せんしゅう} → きのう → 来月{らいげつ}." },
+        { type: "true-false", statement: "The bakery opened recently.", answer: "false", explanation: "五十年前{ごじゅうねんまえ}に作{つく}られた古{ふる}い店{みせ}: it was started fifty years ago." },
+        { type: "evidence", prompt: "Which sentence shows the shop is well known?", find: "よく知{し}られています", explanation: "町{まち}の人{ひと}たちによく知{し}られています: well known to the people of the town." },
       ],
     },
     practice: [

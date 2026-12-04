@@ -1,6 +1,7 @@
 // Expands compact lesson definitions into the full lesson and assessment JSON files that
 // scripts/import-course.mjs reads. It only arranges what the author wrote; kanji readings and stroke
 // counts are copied from shared/course/kanji-facts.json (dictionary data), never typed by hand.
+const sentenceSplit = require("./japaneseSentences.cjs");
 const fs = require("node:fs");
 const path = require("node:path");
 
@@ -70,6 +71,26 @@ function question([prompt, correct, wrong, explanation], index, shift) {
   return { prompt, options, correct, explanation };
 }
 
+/**
+ * A reading question: an array is multiple choice, as for practice; an object is another kind, written as the site
+ * stores it, except that an evidence question names a phrase (`find`) and is pointed at the one sentence holding it.
+ * The kinds (shared/course/readingQuestions.ts), with prompts and statements in English:
+ *   { type: "true-false", statement, answer: "true" | "false" | "not given", explanation }
+ *   { type: "gap", sentence: "Japanese with one ___", answers: ["かな", "漢字{-}"], explanation }  (each answer is in the text)
+ *   { type: "order", prompt, steps: [3–5 steps in the text's order], explanation }  (the site shuffles them)
+ *   { type: "evidence", prompt, find: "a phrase of exactly one sentence, as written in `text`", explanation }
+ */
+function readingQuestion(item, index, text) {
+  if (Array.isArray(item)) return question(item, index, 1);
+  if (item.type !== "evidence" || item.find === undefined) return item;
+  const { find, ...rest } = item;
+  const places = sentenceSplit.japaneseParagraphs(text).flatMap((paragraph, paragraphIndex) => sentenceSplit.japaneseSentences(paragraph)
+    .map((sentence, sentenceIndex) => ({ paragraph: paragraphIndex + 1, sentence: sentenceIndex + 1, text: sentence })))
+    .filter(place => place.text.includes(find));
+  if (places.length !== 1) throw new Error(`Evidence phrase "${find}" is in ${places.length} sentences of the passage; it must be in exactly one.`);
+  return { ...rest, paragraph: places[0].paragraph, sentence: places[0].sentence };
+}
+
 function kanjiEntry([char, meaning, words, mnemonic]) {
   const fact = facts[char];
   if (!fact) throw new Error(`No dictionary facts for ${char}. Run scripts/fetch-kanji-assets.mjs first.`);
@@ -83,7 +104,7 @@ function kanjiEntry([char, meaning, words, mnemonic]) {
 function lesson(level, unitNumber, number, def) {
   const unitId = `japanese-${level.toLowerCase()}-unit-${unitNumber}`;
   const reading = def.reading
-    ? { genre: def.reading.genre, text_jp: def.reading.text, en_translation: def.reading.en, questions: def.reading.questions.map((item, index) => question(item, index, 1)) }
+    ? { genre: def.reading.genre, text_jp: def.reading.text, en_translation: def.reading.en, questions: def.reading.questions.map((item, index) => readingQuestion(item, index, def.reading.text)) }
     : { genre: "", text_jp: "", en_translation: "", questions: [] };
   return {
     id: `${unitId}-${def.slug}`, slug: `${level.toLowerCase()}-unit-${unitNumber}-${def.slug}`,
@@ -143,6 +164,21 @@ function assessment(level, unitNumber, questions) {
   return done;
 }
 
+/**
+ * A listening script of a unit (docs/curriculum/<level>/listening.cjs), finished as the unit's review lesson is:
+ * questions built as reading questions are, furigana expanded, kanji the unit hasn't taught turned to kana, and checked.
+ * `lines` are [speaker, Japanese, English].
+ */
+function finishedListening(level, unitNumber, script) {
+  const reviewId = `japanese-${level.toLowerCase()}-unit-${unitNumber}-review`;
+  const lines = script.lines.map(([speaker, text, en]) => ({ speaker, text, en }));
+  const text = lines.map(line => line.text).join("\n");
+  const built = { ...script, lines, questions: script.questions.map((item, index) => readingQuestion(item, index, text)) };
+  const done = deepFurigana(kanaForUntaught(built, taughtKanji(level, reviewId)));
+  checkScript(level, reviewId, done);
+  return done;
+}
+
 /** Writes a unit's six lessons and its assessment to docs/curriculum/<level>/unit-<n>/. */
 function writeUnit(level, unitNumber, lessons, assessmentQuestions) {
   const folder = path.join(ROOT, "docs/curriculum", level.toLowerCase(), `unit-${unitNumber}`);
@@ -153,4 +189,4 @@ function writeUnit(level, unitNumber, lessons, assessmentQuestions) {
   console.log(`Wrote ${lessons.length} lessons and the assessment to ${path.relative(ROOT, folder)}`);
 }
 
-module.exports = { writeUnit };
+module.exports = { writeUnit, finishedListening };

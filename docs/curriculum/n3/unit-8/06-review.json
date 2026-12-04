@@ -177,6 +177,28 @@
         ],
         "correct": "Lively, despite the heavy rain",
         "explanation": "<ruby>大雨<rt>おおあめ</rt></ruby>にもかかわらず、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>しました."
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer earns more now than in Tokyo.",
+        "answer": "false",
+        "explanation": "<ruby>給料<rt>きゅうりょう</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>にいた<ruby>頃<rt>ころ</rt></ruby>より<ruby>低<rt>ひく</rt></ruby>くなりました: the pay is lower."
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>村<rt>むら</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は___<ruby>一方<rt>いっぽう</rt></ruby>です。",
+        "answers": [
+          "減⁠る",
+          "へる"
+        ],
+        "explanation": "<ruby>減<rt>へ</rt></ruby>る<ruby>一方<rt>いっぽう</rt></ruby>: keeps falling."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows the neighbours are generous?",
+        "explanation": "きんじょの<ruby>農家<rt>のうか</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が、やさいや<ruby>果物<rt>くだもの</rt></ruby>をよく<ruby>持<rt>も</rt></ruby>ってきてくれます。",
+        "paragraph": 1,
+        "sentence": 4
       }
     ]
   },

@@ -401,6 +401,9 @@ const lessons = [
         ["Why is the castle called 白鳥城{はくちょうじょう}?", "Because its walls are white", ["Because swans live there", "Because a king named it", "Because it is four hundred years old"], "壁{かべ}が白{しろ}いことから."],
         ["What problems grow as tourist numbers rise?", "Rubbish and traffic", ["Crime and noise", "Prices and rent", "Fires and floods"], "ごみや交通{こうつう}の問題{もんだい}."],
         ["What does the city ask visitors to do?", "Take their rubbish home", ["Visit only in spring", "Use the bus", "Stay away from the castle"], "ごみを持{も}ち帰{かえ}るようご協力{きょうりょく}ください."],
+        { type: "true-false", statement: "Tourists visit Yamakawa only in spring.", answer: "false", explanation: "一年{いちねん}を通{とお}して観光客{かんこうきゃく}が訪{おとず}れ: all year round." },
+        { type: "gap", sentence: "桜{さくら}の季節{きせつ}には、城{しろ}の前{まえ}の___が人{ひと}でいっぱいになる。", answers: ["公園{-}", "こうえん"], explanation: "城{しろ}の前{まえ}の公園{こうえん}: the park in front of the castle." },
+        { type: "evidence", prompt: "Which sentence shows the city is working with residents?", find: "市民", explanation: "市民{しみん}と共{とも}に解決{かいけつ}の方法{ほうほう}を考{かんが}えている。" },
       ],
     },
     practice: [

@@ -401,6 +401,9 @@ const lessons = [
         ["Why was the writer late?", "Heavy rain stopped the trains.", ["The writer overslept.", "There was a traffic accident.", "The meeting started early."], "大雨{おおあめ}のため、電車{でんしゃ}が止{と}まりました."],
         ["Who saved the meeting?", "Mai, a colleague", ["The department head", "The writer", "Nobody"], "マイさんが代{か}わりに説明{せつめい}してくれたおかげで."],
         ["What will the writer do from now on?", "Leave home earlier", ["Take a taxi", "Ask Mai to explain", "Stop taking the train"], "もっと早{はや}く家{いえ}を出{で}よう."],
+        { type: "order", prompt: "Put these in the order they happened.", steps: ["Heavy rain stopped the trains", "The writer was late for the meeting", "Mai explained the plan", "The writer decided to leave home earlier"], explanation: "大雨{おおあめ}で電車{でんしゃ}が止{と}まった → 会議{かいぎ}に遅{おく}れた → マイさんが説明{せつめい}した → もっと早{はや}く家{いえ}を出{で}よう." },
+        { type: "true-false", statement: "The department head was angry with the writer.", answer: "false", explanation: "部長{ぶちょう}は「しかたがない」と言{い}ってくれました: it couldn't be helped." },
+        { type: "evidence", prompt: "Which sentence shows the writer felt bad even though it wasn't their fault?", find: "責任{せきにん}を感{かん}じました", explanation: "わたしは責任{せきにん}を感{かん}じました: I felt responsible." },
       ],
     },
     practice: [

@@ -1,4 +1,5 @@
 // Validation and reshaping for generated course content. Pure functions: no file or network access.
+import sentences from "./japaneseSentences.cjs";
 
 export const LESSON_ID = /^japanese-n[1-5]-unit-\d+-[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const KEBAB = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -79,6 +80,45 @@ function checkQuestions(questions, label, [min, max], errors) {
   });
 }
 
+// A reading passage may ask any kind of reading question (shared/course/readingQuestions.ts); multiple choice is
+// written without a type, as all questions were before the other kinds existed.
+const TRUE_FALSE_ANSWERS = ["true", "false", "not given"];
+const ORDER_STEPS = [3, 5];
+const GAP = "___";
+
+/** Checks one reading question (stored form: a choice may leave out its type) against its passage's text; problems go to `errors`. */
+export function checkReadingQuestion(question, at, text, errors) {
+  if (question?.type === undefined || question.type === "choice") { checkQuestions([question], at, [1, 1], errors); return; }
+  if (!isText(question.explanation)) errors.push(`${at}: an explanation is required`);
+  const forms = [text.replace(RUBY, "$1"), text.replace(RUBY, "$2")].map(sentences.normalizeJapaneseAnswer);
+  switch (question.type) {
+    case "true-false":
+      if (!isText(question.statement) || !TRUE_FALSE_ANSWERS.includes(question.answer)) errors.push(`${at}: needs a statement and an answer of ${TRUE_FALSE_ANSWERS.join(", ")}`);
+      return;
+    case "gap":
+      if (!isText(question.sentence) || question.sentence.split(GAP).length !== 2) errors.push(`${at}: the sentence needs exactly one ${GAP}`);
+      if (!isStringArray(question.answers) || !question.answers.length) { errors.push(`${at}: needs at least one answer`); return; }
+      for (const answer of question.answers) if (!forms.some(form => form.includes(sentences.normalizeJapaneseAnswer(answer)))) errors.push(`${at}: the answer "${answer}" is not in the passage`);
+      return;
+    case "order":
+      if (!isText(question.prompt) || !isStringArray(question.steps) || question.steps.length < ORDER_STEPS[0] || question.steps.length > ORDER_STEPS[1]) errors.push(`${at}: needs a prompt and ${ORDER_STEPS.join("–")} steps`);
+      else if (new Set(question.steps).size !== question.steps.length) errors.push(`${at}: the steps must all be different`);
+      return;
+    case "evidence": {
+      const paragraph = sentences.japaneseParagraphs(text)[question.paragraph - 1];
+      if (!isText(question.prompt) || !paragraph || !sentences.japaneseSentences(paragraph)[question.sentence - 1]) errors.push(`${at}: needs a prompt and a sentence the passage has (paragraph ${question.paragraph}, sentence ${question.sentence})`);
+      return;
+    }
+    default: errors.push(`${at}: unknown question type "${question.type}"`);
+  }
+}
+
+function checkReadingQuestions(reading, errors) {
+  if (!Array.isArray(reading.questions)) { errors.push("reading question: must be a list"); return; }
+  if (reading.questions.length < 1 || reading.questions.length > 8) errors.push(`reading question: expected 1–8 questions, found ${reading.questions.length}`);
+  reading.questions.forEach((question, index) => checkReadingQuestion(question, `reading question ${index + 1}`, reading.text, errors));
+}
+
 /**
  * Checks one generated lesson against the course rules.
  * `context` supplies what the importer already knows: the unit, earlier lessons of that unit, and kanji taught elsewhere.
@@ -148,7 +188,7 @@ export function validateLesson(lesson, context) {
   const reading = readingOf(lesson);
   if (reading) {
     if (!isText(reading.genre) || !isText(reading.translation)) errors.push("reading needs a genre and an English translation");
-    checkQuestions(reading.questions, "reading question", [1, 8], errors);
+    checkReadingQuestions(reading, errors);
   }
   const texts = japaneseTexts(lesson);
   const malformed = texts.filter(text => /<\/?(ruby|rt)\b/.test(withoutRuby(text)));

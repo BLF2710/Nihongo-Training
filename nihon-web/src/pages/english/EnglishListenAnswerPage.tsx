@@ -1,23 +1,24 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import type { PracticeListening } from "../../../../shared/course/english/schema.ts";
-import { readingSegments } from "../../../../shared/course/english/readingText.ts";
+import { plainReadingText, readingSegments } from "../../../../shared/course/english/readingText.ts";
 import { recordPractice } from "../../api/activity";
 import { ChosenWordPanel, SummaryDetails } from "../../components/englishLesson/ReadingArticle";
-import { BackLineIcon, ForwardLineIcon, PauseIcon, PlayIcon } from "../../components/englishListening/PlayerIcons";
-import { ScriptTimeline } from "../../components/englishListening/ScriptTimeline";
-import { ReadingQuestionDeck } from "../../components/englishReading/ReadingQuestionDeck";
+import { CompactPlayer, ScriptPlayer } from "../../components/listening/ScriptPlayer";
+import { useBrowserVoices } from "../../components/listening/useBrowserVoices";
+import { useScriptPlayer } from "../../components/listening/useScriptPlayer";
+import type { ScriptSpeech } from "../../components/listening/useScriptPlayer";
+import { ReadingQuestionDeck } from "../../components/readingQuestions/ReadingQuestionDeck";
 import { ALL_UNITS, EmptyNotice, EnglishStudyFrame, focusRing, UnitChooser } from "../../components/englishStudy/EnglishStudyFrame";
 import { SkillSwitch } from "../../components/englishStudy/SkillSwitch";
 import { useActivityTitle } from "../../context/ActivityContext";
 import { ENGLISH_PRACTICE_LISTENING } from "../../data/englishListening";
 import { glossaryWordOf } from "../../lib/englishReading";
-import type { ReadingResult } from "../../lib/englishReadingQuestions";
+import type { ReadingResult } from "../../lib/readingQuestions";
 import { castSpeakers } from "../../lib/englishVoices";
-import type { VoiceOption } from "../../lib/englishVoices";
-import { LEARNER_RATE, SLOWER_RATE, supportsEnglishSpeech, watchEnglishVoices } from "../../services/englishSpeech";
+import { lineWeightsOf } from "../../lib/listeningTimeline";
+import { LEARNER_RATE, SLOWER_RATE, speakEnglishAs, stopEnglishSpeech, supportsEnglishSpeech } from "../../services/englishSpeech";
 import { useEnglishStudyScope } from "./useEnglishStudyScope";
-import { useScriptPlayer } from "./useScriptPlayer";
 
 // English listening comprehension (/english/listen-and-answer): conversations and messages written for the course, read
 // aloud line by line in a browser voice per speaker, with exam-style questions. The words stay hidden until every
@@ -26,8 +27,8 @@ import { useScriptPlayer } from "./useScriptPlayer";
 
 const SCRIPT_PARAM = "script";
 const primary = `rounded-xl bg-emerald-600 px-4 py-2 font-bold text-white hover:bg-emerald-700 disabled:opacity-50 ${focusRing}`;
-const skipButton = `flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 bg-white text-emerald-800 hover:border-emerald-400 disabled:opacity-40 ${focusRing}`;
-const playButton = "flex min-w-32 items-center justify-center gap-2";
+/** Lines are read without the glossary marks. */
+const ENGLISH_SPEECH: ScriptSpeech = { speakLine: (text, voice, onEnd, onError) => speakEnglishAs(plainReadingText(text), voice, onEnd, onError), stop: stopEnglishSpeech };
 
 export default function EnglishListenAnswerPage() {
   useActivityTitle("English listening");
@@ -85,8 +86,9 @@ function ScriptPractice({ script, onBack }: { script: PracticeListening; onBack:
   const voices = useBrowserVoices();
   const casting = useMemo(() => castSpeakers(script.speakers, voices), [script.speakers, voices]);
   const [isSlower, setIsSlower] = useState(false);
-  const player = useScriptPlayer({ lines: script.lines, casting, rate: isSlower ? SLOWER_RATE : LEARNER_RATE });
-  const speed = { isSlower, onSlower: setIsSlower };
+  const player = useScriptPlayer({ lines: script.lines, casting, rate: isSlower ? SLOWER_RATE : LEARNER_RATE, speech: ENGLISH_SPEECH });
+  const weights = useMemo(() => lineWeightsOf(script.lines), [script.lines]);
+  const playerProps = { script, weights, player, speed: { isSlower, onSlower: setIsSlower }, canSpeak: supportsEnglishSpeech(), textLang: "en-GB" };
   const tab = (key: PracticeView) => `whitespace-nowrap rounded-lg px-3 py-1.5 text-sm font-bold ${focusRing} ${view === key ? "bg-white shadow-sm" : "text-gray-600"}`;
 
   return <div>
@@ -101,8 +103,8 @@ function ScriptPractice({ script, onBack }: { script: PracticeListening; onBack:
       {/* Once answered, the player shrinks and the transcript takes the rest of the column. */}
       <div className={`flex-col gap-3 lg:max-h-[calc(100dvh-23.5rem)] ${view === "listen" ? "flex" : "hidden lg:flex"}`}>
         {isFinished
-          ? <CompactPlayer script={script} player={player} speed={speed} />
-          : <ScriptPlayer script={script} player={player} speed={speed} />}
+          ? <CompactPlayer {...playerProps} />
+          : <ScriptPlayer {...playerProps} />}
         {isFinished && <>
           <Transcript script={script} readingLine={player.isPlaying ? player.lineIndex : null} chosenTerm={chosenTerm} onChoose={setChosenTerm} />
           <div className="lg:hidden"><ChosenWordPanel word={chosenWord} /></div>
@@ -121,65 +123,6 @@ function ScriptPractice({ script, onBack }: { script: PracticeListening; onBack:
       </aside>
     </div>
   </div>;
-}
-
-/** The browser's voices, kept up to date: Chrome lists them only after the page has loaded. */
-function useBrowserVoices(): readonly VoiceOption[] {
-  const [voices, setVoices] = useState<readonly VoiceOption[]>([]);
-  useEffect(() => watchEnglishVoices(setVoices), []);
-  return voices;
-}
-
-type Player = ReturnType<typeof useScriptPlayer>;
-type Speed = { isSlower: boolean; onSlower: (isSlower: boolean) => void };
-type PlayerProps = { script: PracticeListening; player: Player; speed: Speed };
-
-/** Back a line, play or pause, forward a line, and the slower speed. */
-function PlayerControls({ player, speed }: Omit<PlayerProps, "script">) {
-  const { lineIndex, isPlaying, isAtEnd, play, pause, skip } = player;
-  const canSpeak = supportsEnglishSpeech();
-  return <div className="flex flex-wrap items-center gap-2">
-    <button type="button" onClick={() => skip(-1)} disabled={!canSpeak || lineIndex === 0} aria-label="Back a line" title="Back a line" className={skipButton}><BackLineIcon /></button>
-    {isPlaying
-      ? <button type="button" onClick={pause} className={`${primary} ${playButton}`}><PauseIcon /> Pause</button>
-      : <button type="button" onClick={play} disabled={!canSpeak} className={`${primary} ${playButton}`}><PlayIcon /> {isAtEnd ? "Play again" : "Play"}</button>}
-    <button type="button" onClick={() => skip(1)} disabled={!canSpeak || isAtEnd} aria-label="Forward a line" title="Forward a line" className={skipButton}><ForwardLineIcon /></button>
-    <label className="flex items-center gap-2 text-sm font-semibold text-gray-700">
-      <input type="checkbox" checked={speed.isSlower} onChange={event => speed.onSlower(event.target.checked)} className="h-4 w-4 accent-emerald-600" /> Slower
-    </label>
-  </div>;
-}
-
-/** Plays the script with the words hidden: who is speaking, how far through it is, and a slower speed. */
-function ScriptPlayer({ script, player, speed }: PlayerProps) {
-  const { lineIndex, isPlaying } = player;
-  const speaking = isPlaying ? script.lines[lineIndex]?.speaker : undefined;
-
-  return <section aria-labelledby="script-title" className="rounded-2xl border border-gray-200 bg-white p-3 sm:p-4">
-    <p className="text-xs font-bold uppercase text-emerald-700">🎧 {script.kind}</p>
-    <h2 id="script-title" lang="en-GB" className="text-lg font-black">{script.title}</h2>
-    <p lang="en-GB" className="mt-1 text-gray-700">{script.setting}</p>
-    <ul aria-label="Speakers" className="mt-2 flex flex-wrap gap-2">{script.speakers.map(speaker =>
-      <li key={speaker.name} className={`rounded-full border px-3 py-1 text-sm font-bold transition-colors ${speaking === speaker.name ? "border-emerald-600 bg-emerald-600 text-white" : "border-gray-200 bg-gray-50 text-gray-700"}`}>
-        {speaker.voice === "female" ? "👩" : "👨"} {speaker.name}{speaking === speaker.name && <span className="sr-only"> (speaking)</span>}
-      </li>)}
-    </ul>
-    <div className="mt-2"><ScriptTimeline lines={script.lines} lineIndex={lineIndex} isPlaying={isPlaying} onSeek={player.seek} /></div>
-    <div className="mt-1"><PlayerControls player={player} speed={speed} /></div>
-    <p className="mt-2 text-xs text-gray-500">Listen as many times as you like. The words appear once every question is answered.</p>
-  </section>;
-}
-
-/** The player once the questions are answered: the bar and one row of controls, so the transcript (which shows who
- *  speaks) has the room. */
-function CompactPlayer({ script, player, speed }: PlayerProps) {
-  return <section aria-labelledby="script-title" className="rounded-2xl border border-gray-200 bg-white px-3 py-2">
-    <ScriptTimeline lines={script.lines} lineIndex={player.lineIndex} isPlaying={player.isPlaying} onSeek={player.seek} />
-    <div className="flex flex-wrap items-center justify-between gap-2">
-      <h2 id="script-title" lang="en-GB" className="font-black">{script.title}</h2>
-      <PlayerControls player={player} speed={speed} />
-    </div>
-  </section>;
 }
 
 type TranscriptProps = { script: PracticeListening; readingLine: number | null; chosenTerm: string | null; onChoose: (term: string) => void };

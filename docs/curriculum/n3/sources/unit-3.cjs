@@ -401,6 +401,9 @@ const lessons = [
         ["What must first-years do every morning?", "Clean the courts at seven", ["Run ten kilometres", "Make breakfast for the seniors", "Stretch at six"], "一年生{いちねんせい}は毎朝{まいあさ}七時{しちじ}にコートを掃除{そうじ}することになっています."],
         ["What good came from not quitting?", "The writer's body got stronger.", ["The writer won a match.", "The writer became captain.", "The writer made many friends."], "続{つづ}けたおかげで、体{からだ}が強{つよ}くなりました."],
         ["What does the writer think seniors should do?", "Be kind to juniors", ["Make juniors run", "Clean the courts themselves", "Quit the club"], "後輩{こうはい}には優{やさ}しくするべきだ."],
+        { type: "true-false", statement: "The writer joined the tennis club at university.", answer: "true", explanation: "大学{だいがく}に入{はい}って、テニス部{ぶ}に入{はい}ることにしました。" },
+        { type: "gap", sentence: "けがをしないように、練習{れんしゅう}の前{まえ}に必{かなら}ず___をするようにしています。", answers: ["ストレッチ"], explanation: "必{かなら}ずストレッチをするようにしています: they always stretch." },
+        { type: "evidence", prompt: "Which sentence shows the writer nearly gave up?", find: "辞{や}めよう", explanation: "何度{なんど}も辞{や}めようと思{おも}いました: they thought about quitting many times." },
       ],
     },
     practice: [

@@ -177,6 +177,28 @@
         ],
         "correct": "They get used to it and enjoy it more.",
         "explanation": "<ruby>住<rt>す</rt></ruby>めば<ruby>住<rt>す</rt></ruby>むほど、せいかつになれて、<ruby>楽<rt>たの</rt></ruby>しくなる."
+      },
+      {
+        "type": "true-false",
+        "statement": "Students from hot countries said Japanese winters were too cold.",
+        "answer": "true",
+        "explanation": "<ruby>暑<rt>あつ</rt></ruby>い<ruby>国<rt>くに</rt></ruby>から<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>寒<rt>さむ</rt></ruby>すぎると<ruby>言<rt>い</rt></ruby>っていました。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>日本<rt>にほん</rt></ruby>は<ruby>物<rt>もの</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いと<ruby>答<rt>こた</rt></ruby>えた<ruby>人<rt>ひと</rt></ruby>が___<ruby>以上<rt>いじょう</rt></ruby>いました。",
+        "answers": [
+          "半分⁠",
+          "はんぶん"
+        ],
+        "explanation": "<ruby>半分<rt>はんぶん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>: more than half."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows how many students were asked?",
+        "explanation": "<ruby>留学生<rt>りゅうがくせい</rt></ruby><ruby>百人<rt>ひゃくにん</rt></ruby>に<ruby>聞<rt>き</rt></ruby>きました: a hundred students.",
+        "paragraph": 1,
+        "sentence": 1
       }
     ]
   },

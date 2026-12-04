@@ -177,6 +177,28 @@
         ],
         "correct": "Close the windows",
         "explanation": "<ruby>窓<rt>まど</rt></ruby>を<ruby>閉<rt>し</rt></ruby>めるのを<ruby>忘<rt>わす</rt></ruby>れないで."
+      },
+      {
+        "type": "true-false",
+        "statement": "You may make loud noise until midnight.",
+        "answer": "false",
+        "explanation": "<ruby>夜<rt>よる</rt></ruby><ruby>十一時<rt>じゅういちじ</rt></ruby><ruby>以降<rt>いこう</rt></ruby>は、<ruby>大<rt>おお</rt></ruby>きな<ruby>音<rt>おと</rt></ruby>を<ruby>出<rt>だ</rt></ruby>さないこと: not after 11 p.m."
+      },
+      {
+        "type": "gap",
+        "sentence": "ごみは<ruby>決<rt>き</rt></ruby>められた<ruby>日<rt>ひ</rt></ruby>の___に<ruby>捨<rt>す</rt></ruby>てること。",
+        "answers": [
+          "朝⁠",
+          "あさ"
+        ],
+        "explanation": "<ruby>決<rt>き</rt></ruby>められた<ruby>日<rt>ひ</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>: on the morning of the set day."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence tells you who to contact with a problem?",
+        "explanation": "かんりにんのたなかまでお<ruby>知<rt>し</rt></ruby>らせください。",
+        "paragraph": 6,
+        "sentence": 4
       }
     ]
   },

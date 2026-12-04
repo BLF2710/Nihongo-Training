@@ -389,6 +389,9 @@ const lessons = [
         ["What could the writer not do a year ago?", "Speak Japanese", ["Use the train", "Find a flat", "Sing"], "去年{きょねん}の今{いま}ごろは、日本語{にほんご}がぜんぜん話{はな}せませんでした。"],
         ["Why is the writer's flat easy to live in?", "It is near the station and quiet.", ["It is big and cheap.", "It is new and bright.", "It has a car park."], "駅{えき}に近{ちか}いし、しずかだし."],
         ["What does the writer want to do next year?", "Get a driving licence", ["Learn the guitar", "Move flats", "Go home"], "来年{らいねん}はめんきょをとりたいです。"],
+        { type: "true-false", statement: "The writer can drive now.", answer: "false", explanation: "まだ車{くるま}の運転{うんてん}はできません: they still can't drive." },
+        { type: "gap", sentence: "日本{にほん}の歌{うた}を___のが楽{たの}しみです。", answers: ["歌{-}う", "うたう"], explanation: "歌{うた}を歌{うた}うのが楽{たの}しみです: looking forward to singing." },
+        { type: "evidence", prompt: "Which sentence shows the writer has got used to Japanese food?", find: "なっとう", explanation: "なっとうも食{た}べられるようになりました: they can even eat natto now." },
       ],
     },
     practice: [

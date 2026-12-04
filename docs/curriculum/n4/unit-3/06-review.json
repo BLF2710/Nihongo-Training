@@ -177,6 +177,28 @@
         ],
         "correct": "Get a driving licence",
         "explanation": "<ruby>来年<rt>らいねん</rt></ruby>はめんきょをとりたいです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer can drive now.",
+        "answer": "false",
+        "explanation": "まだ<ruby>車<rt>くるま</rt></ruby>の<ruby>運転<rt>うんてん</rt></ruby>はできません: they still can't drive."
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>歌<rt>うた</rt></ruby>を___のが<ruby>楽<rt>たの</rt></ruby>しみです。",
+        "answers": [
+          "歌⁠う",
+          "うたう"
+        ],
+        "explanation": "<ruby>歌<rt>うた</rt></ruby>を<ruby>歌<rt>うた</rt></ruby>うのが<ruby>楽<rt>たの</rt></ruby>しみです: looking forward to singing."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows the writer has got used to Japanese food?",
+        "explanation": "なっとうも<ruby>食<rt>た</rt></ruby>べられるようになりました: they can even eat natto now.",
+        "paragraph": 1,
+        "sentence": 4
       }
     ]
   },

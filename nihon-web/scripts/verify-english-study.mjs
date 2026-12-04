@@ -8,7 +8,8 @@ import { courseOfUnit, unitReviewHref } from "../src/lib/unitAssessments.ts";
 import { creditLineOf, originOf, readingPassagesOf } from "../src/lib/englishReading.ts";
 import { britishVoicesOf, castSpeakers, voiceKindOf } from "../src/lib/englishVoices.ts";
 import { fractionBefore, lineAtFraction, lineWeightsOf } from "../src/lib/listeningTimeline.ts";
-import { checkEvidence, checkGap, checkOrder, checkTrueFalse, correctAnswerOf } from "../src/lib/englishReadingQuestions.ts";
+import { normalizeTypedAnswer, passageSentences } from "../../shared/course/english/readingText.ts";
+import { checkEvidence, checkGap, checkOrder, checkTrueFalse, correctAnswerOf } from "../src/lib/readingQuestions.ts";
 import { matchEnglishSpeech, speechScore, speechWords } from "../src/lib/englishSpeechMatch.ts";
 import { buildEnglishListeningRound, buildEnglishSpeakingRound, ENGLISH_ROUND_SIZE, hasSkillMaterial, skillMaterialOf } from "../src/lib/englishSkillRounds.ts";
 import { editableEnglishLesson, ENGLISH_EDITABLE_FIELDS, withEnglishEdit } from "../src/data/englishLessonEdits.ts";
@@ -312,11 +313,11 @@ test("an adapted GOV.UK text is credited with the Open Government Licence's own 
   assert.deepEqual(creditLineOf(CREDIT), { lead: "Adapted from", licenceName: "Open Government Licence v3.0", licenceUrl: "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", notice: "Contains public sector information licensed under the Open Government Licence v3.0." });
 });
 
-const readingText = ["The fire started in a bakery. It burned for days.", "Samuel Pepys wrote a diary! People still read it."];
+const readingText = passageSentences(["The fire started in a bakery. It burned for days.", "Samuel Pepys wrote a diary! People still read it."]);
 
 test("a gap answer is right whatever its case, spacing or closing full stop", () => {
   const gap = { type: "gap", sentence: "He wrote a ___.", answers: ["diary"], explanation: "" };
-  assert.deepEqual([checkGap(gap, "  Diary. ").isCorrect, checkGap(gap, "book").isCorrect], [true, false]);
+  assert.deepEqual([checkGap(gap, "  Diary. ", normalizeTypedAnswer).isCorrect, checkGap(gap, "book", normalizeTypedAnswer).isCorrect], [true, false]);
 });
 
 test("an order is right only with every step in the text's order", () => {

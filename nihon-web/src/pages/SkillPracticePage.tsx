@@ -57,6 +57,10 @@ export default function SkillPracticePage({ skill }: { skill: Skill }) {
     <div className="mt-6"><LevelSwitch level={level} /></div>
     <h1 className="mt-3 text-3xl font-black">{title}</h1>
     <p className="mt-2 text-gray-600">{intro}</p>
+    {skill === "listening" && <Link to="/listen-and-answer" className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-emerald-200 bg-white p-4 hover:border-emerald-400">
+      <span><span className="block font-bold text-gray-900">Listen & answer · conversations</span><span className="block text-sm text-gray-600">Hear a whole conversation or announcement from each unit, then answer exam-style questions on it.</span></span>
+      <span className="font-bold text-emerald-700">Open →</span>
+    </Link>}
     {skill === "speaking" && <Link to="/speaking/test" className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-emerald-200 bg-white p-4 hover:border-emerald-400">
       <span><span className="block font-bold text-gray-900">Speaking test · N3 and above</span><span className="block text-sm text-gray-600">Answer in your own words and get graded on task, grammar, vocabulary, pronunciation and fluency.</span></span>
       <span className="font-bold text-emerald-700">Open →</span>

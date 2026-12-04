@@ -1,18 +1,25 @@
-# English listening audio: browser voices now, and the alternatives
+# Listening audio: browser voices now, and the alternatives
 
-The Listen & answer page (`/english/listen-and-answer`) reads its scripts aloud with the **browser's own voices**
-(Web Speech API). This note records why, what that costs, and what could replace it later.
+The Listen & answer pages (`/english/listen-and-answer`, and the Japanese `/listen-and-answer`) read their scripts
+aloud with the **browser's own voices** (Web Speech API). This note records why, what that costs, and what could
+replace it later. It is written for English; the Japanese page works the same way (see the end of "What is built now").
 
 ## What is built now
 
 - Scripts are text: `docs/curriculum/english/<level>/listening.ts`, built by the importer into
   `shared/course/english/listening.json`. Each speaker is marked `female` or `male`.
-- `nihon-web/src/lib/englishVoices.ts` casts each speaker to one of the browser's British (`en-GB`) voices:
+- `nihon-web/src/lib/englishVoices.ts` (with the language-neutral `speakerCasting.ts`) casts each speaker to one of the browser's British (`en-GB`) voices:
   neural voices first (Edge's "Natural", Chrome's "Online"), a voice of the speaker's kind if the name tells
   (Sonia, Libby, Ryan, "Google UK English Female"…), and a different voice per speaker where there are enough. When two
   speakers must share one voice, or a voice is of the other kind, pitch separates them (female 1.15, male 0.85).
 - `services/englishSpeech.ts` (`speakEnglishAs`) reads each line with its speaker's voice, pitch and speed (0.9, or
-  0.75 with "Slower"); `pages/english/useScriptPlayer.ts` plays the lines one after another.
+  0.75 with "Slower"); `components/listening/useScriptPlayer.ts` plays the lines one after another, and the player,
+  progress bar and controls in `components/listening/` serve both courses.
+- **Japanese:** scripts are `docs/curriculum/<n5|n4|n3>/listening.cjs` (furigana shorthand), built by
+  `node scripts/import-japanese-listening.mjs` into `shared/course/japanese-listening.json`. `lib/japaneseVoices.ts`
+  casts `ja-JP` voices the same way (Nanami, Keita in Edge; Kyoko, Otoya on macOS; Chrome's "Google 日本語" doesn't say
+  its kind, so pitch separates speakers). Lines are spoken by their furigana reading (`speakJapaneseAs`), at 0.9 or
+  0.7 with "Slower". The same alternatives below apply, with a Japanese neural voice.
 
 ## What browser voices cost
 

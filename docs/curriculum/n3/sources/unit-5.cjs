@@ -401,6 +401,9 @@ const lessons = [
         ["What did the writer do at the festival?", "Danced with the townspeople as the students' representative", ["Sold food", "Set off fireworks", "Gave a speech"], "留学生{りゅうがくせい}の代表{だいひょう}として、町{まち}の人{ひと}たちとおどりました."],
         ["Where did the writer's yukata come from?", "She borrowed it from a friend.", ["She bought it at the festival.", "Her family sent it.", "The town gave it to her."], "友{とも}だちに浴衣{ゆかた}を借{か}りて."],
         ["What did the word 祭{まつ}り originally mean?", "Giving thanks to the gods", ["Dancing in summer", "Watching fireworks", "Meeting the townspeople"], "神{かみ}さまに感謝{かんしゃ}するという意味{いみ}."],
+        { type: "order", prompt: "Put these in the order they happened.", steps: ["The writer borrowed a yukata", "The writer danced with the townspeople", "Fireworks lit up the sky", "The writer read about festival history"], explanation: "浴衣{ゆかた}を借{か}りて → おどりました → 夜{よる}には花火{はなび} → 家{いえ}に帰{かえ}ってから調{しら}べました." },
+        { type: "true-false", statement: "This was the writer's first Japanese festival.", answer: "true", explanation: "初{はじ}めての日本{にほん}の祭{まつ}りでした。" },
+        { type: "evidence", prompt: "Which sentence shows the writer wants to go again?", find: "ぜひ", explanation: "来年{らいねん}も、ぜひ行{い}きたいです。" },
       ],
     },
     practice: [

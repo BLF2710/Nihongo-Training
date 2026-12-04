@@ -177,6 +177,30 @@
         ],
         "correct": "Leave home earlier",
         "explanation": "もっと<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>よう."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these in the order they happened.",
+        "steps": [
+          "Heavy rain stopped the trains",
+          "The writer was late for the meeting",
+          "Mai explained the plan",
+          "The writer decided to leave home earlier"
+        ],
+        "explanation": "<ruby>大雨<rt>おおあめ</rt></ruby>で<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まった → <ruby>会議<rt>かいぎ</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れた → マイさんが<ruby>説明<rt>せつめい</rt></ruby>した → もっと<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>よう."
+      },
+      {
+        "type": "true-false",
+        "statement": "The department head was angry with the writer.",
+        "answer": "false",
+        "explanation": "<ruby>部長<rt>ぶちょう</rt></ruby>は「しかたがない」と<ruby>言<rt>い</rt></ruby>ってくれました: it couldn't be helped."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows the writer felt bad even though it wasn't their fault?",
+        "explanation": "わたしは<ruby>責任<rt>せきにん</rt></ruby>をかんじました: I felt responsible.",
+        "paragraph": 1,
+        "sentence": 4
       }
     ]
   },

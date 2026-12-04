@@ -401,6 +401,9 @@ const lessons = [
         ["Where was the wallet?", "In the writer's bag", ["At the police station", "At home", "Someone had stolen it"], "財布{さいふ}はかばんの中{なか}にあった."],
         ["Who tends to forget things, according to the column?", "Busy people", ["Children", "Old people", "Police officers"], "忙{いそが}しい人{ひと}ほど、物{もの}を忘{わす}れがちだ."],
         ["What does the writer think they need?", "Time to sleep properly", ["A new bag", "A new wallet", "To go to the police"], "ゆっくり眠{ねむ}る時間{じかん}なのではないだろうか."],
+        { type: "order", prompt: "Put the wallet story in order.", steps: ["The writer couldn't find the wallet", "The writer thought it was stolen", "The writer was about to go to the police", "The wallet turned up in the bag"], explanation: "財布{さいふ}がなくて → 盗{ぬす}まれたに違{ちが}いない → 警察{けいさつ}に行{い}こうとした → かばんの中{なか}にあった." },
+        { type: "true-false", statement: "The writer bought a new bag.", answer: "not given", explanation: "The column only says a new bag is not what they need." },
+        { type: "evidence", prompt: "Which sentence says tiredness may affect your brain?", find: "おそれ", explanation: "疲{つか}れ気味{ぎみ}のときは、頭{あたま}がよく働{はたら}かないおそれもある。" },
       ],
     },
     practice: [

@@ -1,7 +1,8 @@
 import { useState } from "react";
-import type { ReadingQuestion } from "../../../../shared/course/english/schema.ts";
-import { correctAnswerOf, QUESTION_TYPE_LABELS } from "../../lib/englishReadingQuestions";
-import type { ReadingResult } from "../../lib/englishReadingQuestions";
+import type { ReadingQuestion } from "../../../../shared/course/readingQuestions.ts";
+import { useReadingLanguage } from "../../lib/readingLanguage";
+import { correctAnswerOf, QUESTION_TYPE_LABELS } from "../../lib/readingQuestions";
+import type { ReadingResult } from "../../lib/readingQuestions";
 import { ReadingQuestionView } from "./ReadingQuestionView";
 
 type DeckProps = {
@@ -12,6 +13,7 @@ type DeckProps = {
 /** A passage's questions one at a time, with a numbered button for each (marked right or wrong once answered), so
  *  the set fits on one screen. Each question is answered once; then its feedback and the right answer show. */
 export function ReadingQuestionDeck({ questions, paragraphs, results, onAnswer }: DeckProps) {
+  const { lang, Text, sentencesOf } = useReadingLanguage();
   const [shownIndex, setShownIndex] = useState(0);
   const shown = questions[shownIndex], result = results[shownIndex];
   const isLast = shownIndex === questions.length - 1;
@@ -30,7 +32,7 @@ export function ReadingQuestionDeck({ questions, paragraphs, results, onAnswer }
       <p className="mb-1 text-xs font-bold uppercase tracking-wide text-emerald-700">{shownIndex + 1}. {QUESTION_TYPE_LABELS[shown.type]}</p>
       <ReadingQuestionView key={shownIndex} question={shown} paragraphs={paragraphs} result={result} onAnswer={answer => onAnswer(shownIndex, answer)} />
       {result && <p role="status" className={`mt-2 rounded-xl p-2.5 text-sm ${result.isCorrect ? "bg-emerald-50 text-emerald-900" : "bg-red-50 text-red-900"}`}>
-        {result.isCorrect ? "✓ Correct! " : <>✗ Not quite. Answer: <strong lang="en-GB">{correctAnswerOf(shown, paragraphs)}</strong>. </>}{shown.explanation}
+        {result.isCorrect ? "✓ Correct! " : <>✗ Not quite. Answer: <strong lang={lang}><Text text={correctAnswerOf(shown, sentencesOf(paragraphs))} /></strong>. </>}<Text text={shown.explanation} />
       </p>}
     </article>}
     {!isLast && result && <button type="button" onClick={() => setShownIndex(shownIndex + 1)}

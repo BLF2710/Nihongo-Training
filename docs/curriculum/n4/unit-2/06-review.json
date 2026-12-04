@@ -176,6 +176,27 @@
         ],
         "correct": "Send thank-you cards",
         "explanation": "<ruby>来週<rt>らいしゅう</rt></ruby>、みんなにおれいのカードを<ruby>送<rt>おく</rt></ruby>ります。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Lee took photos at the party.",
+        "answer": "true",
+        "explanation": "リーさんがみんなの<ruby>写真<rt>しゃしん</rt></ruby>をとってくれました。"
+      },
+      {
+        "type": "gap",
+        "sentence": "わたしはみんなに___をあげました。",
+        "answers": [
+          "ケーキ"
+        ],
+        "explanation": "わたしはみんなにケーキをあげました: I gave everyone cake."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows who held the party?",
+        "explanation": "<ruby>友<rt>とも</rt></ruby>だちがレストランでパーティーをしてくれました: my friends threw it for me.",
+        "paragraph": 1,
+        "sentence": 4
       }
     ]
   },

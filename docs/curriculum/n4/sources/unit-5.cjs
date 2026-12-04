@@ -389,6 +389,9 @@ const lessons = [
         ["Where is the writer thinking of studying?", "In Canada", ["In Japan", "In England", "At a restaurant"], "カナダで一年{いちねん}りゅうがくしようと思{おも}っています。"],
         ["When does the writer work at the restaurant?", "From early evening until night", ["In the morning", "On Sundays", "All day on weekdays"], "夕方{ゆうがた}から夜{よる}までレストランで働{はたら}いています。"],
         ["What does the writer still need before going?", "A passport", ["A visa", "A job", "A flat in Canada"], "パスポートもとらなければなりません。"],
+        { type: "order", prompt: "Put the writer's plans in order.", steps: ["Save money from a part-time job", "Buy a plane ticket", "Study in Canada for a year"], explanation: "Now: ちょきんしています → next month: きっぷを買{か}う → next spring: カナダでりゅうがく." },
+        { type: "true-false", statement: "The writer works at the restaurant on Sundays.", answer: "false", explanation: "日曜日{にちようび}は休{やす}むつもりです: they intend to rest on Sundays." },
+        { type: "evidence", prompt: "Which sentence shows how the writer practises English?", find: "えいごで話", explanation: "ときどき友{とも}だちとえいごで話{はな}しています: they talk with friends in English." },
       ],
     },
     practice: [

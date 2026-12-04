@@ -407,6 +407,9 @@ const lessons = [
         ["Which floor sells hats?", "The second floor", ["The first floor", "The third floor", "It does not say"], "にかい：シャツ・ぼうしの うりば."],
         ["Where is the lift?", "To the right of the entrance", ["To the left of the entrance", "Next to the café", "On the third floor only"], "エレベーターは いりぐちの みぎに あります。"],
         ["How much are two shirts this week?", "2,000 yen", ["1,000 yen", "3,000 yen", "200 yen"], "One shirt is せんえん, so two are 2,000 yen."],
+        { type: "true-false", statement: "The stairs are to the right of the entrance.", answer: "false", explanation: "かいだんは いりぐちの ひだりです: the stairs are on the left; the lift is on the right." },
+        { type: "gap", sentence: "ほんやは ___に あります。", answers: ["さんがい"], explanation: "さんがい：ほんや・カフェ: the bookshop is on the third floor." },
+        { type: "evidence", prompt: "Which line tells you about this week's sale?", find: "シャツが やすいです", explanation: "こんしゅうは にかいの シャツが やすいです: this week the shirts are cheap." },
       ],
     },
     practice: [

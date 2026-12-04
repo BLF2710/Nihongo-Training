@@ -3,7 +3,10 @@
 // because the API builds only its own sources. scripts/test-lesson-content.cjs keeps both equal.
 
 /** Kept equal to shared/course/english/schema.ts's READING_KINDS. */
-export const ENGLISH_READING_KINDS = ["article", "email", "report", "documentation", "blog post", "interview", "guide", "case study"] as const;
+export const ENGLISH_READING_KINDS = [
+  "article", "email", "report", "documentation", "blog post", "interview", "guide", "case study",
+  "notice", "message", "encyclopedia entry", "health advice", "story",
+] as const;
 export type EnglishReadingKind = typeof ENGLISH_READING_KINDS[number];
 export type EnglishReading = { title: string; kind: EnglishReadingKind; paragraphs: string[]; summaryVi: string };
 

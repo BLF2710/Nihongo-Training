@@ -394,6 +394,9 @@ const lessons = [
         ["What did the writer do the day before the party?", "Cleaned the room and made the food", ["Bought a kimono", "Invited friends", "Chilled the drinks"], "きのうのうちに、部屋{へや}を掃除{そうじ}して、料理{りょうり}を作{つく}っておきました。"],
         ["Why didn't the writer wear a kimono?", "She doesn't have one.", ["It was too cold.", "It didn't suit her.", "She forgot it."], "持{も}っていません。"],
         ["What happened at the end of the party?", "The writer ate all the cake.", ["The writer lost weight.", "The plates broke.", "The friends left early."], "ケーキをぜんぶ食{た}べてしまって."],
+        { type: "order", prompt: "Put these in the order they happened.", steps: ["The writer cleaned and cooked", "The writer set out the plates", "Friends arrived in kimono", "The writer ate all the cake"], explanation: "きのう掃除{そうじ}して料理{りょうり}を作{つく}っておきました → 朝{あさ}お皿{さら}をならべて → 友{とも}だちは着物{きもの}を着{き}て来{き}ました → ケーキをぜんぶ食{た}べてしまいました." },
+        { type: "true-false", statement: "The writer owns a kimono.", answer: "false", explanation: "着{き}てみたかったですが、持{も}っていません: they don't have one." },
+        { type: "evidence", prompt: "Which sentence shows the writer's plan for next year?", find: "レンタル", explanation: "来年{らいねん}はレンタルしてみようと思{おも}います: next year they'll try renting one." },
       ],
     },
     practice: [

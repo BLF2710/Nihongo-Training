@@ -177,6 +177,30 @@
         ],
         "correct": "Move near the university",
         "explanation": "<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>大学<rt>だいがく</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くに<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>します."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these in the order they happened.",
+        "steps": [
+          "The writer often got lost",
+          "The writer made friends in class",
+          "Snow stopped the trains",
+          "The writer will move near the university"
+        ],
+        "explanation": "<ruby>来<rt>き</rt></ruby>たばかりのころ → <ruby>友<rt>とも</rt></ruby>だちができて<ruby>以来<rt>いらい</rt></ruby> → <ruby>先週<rt>せんしゅう</rt></ruby> → <ruby>来月<rt>らいげつ</rt></ruby>."
+      },
+      {
+        "type": "true-false",
+        "statement": "When the trains stopped, the friends went straight home.",
+        "answer": "false",
+        "explanation": "<ruby>近<rt>ちか</rt></ruby>くのカフェに<ruby>入<rt>はい</rt></ruby>って: they went into a café nearby."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows the plan changed suddenly?",
+        "explanation": "〜たとたんに: the moment they arrived, it started snowing.",
+        "paragraph": 1,
+        "sentence": 5
       }
     ]
   },

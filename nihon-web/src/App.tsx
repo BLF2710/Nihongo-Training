@@ -55,6 +55,7 @@ const LessonsPage = lazy(() => import("./pages/LessonsPage"));
 const UnitAssessmentPage = lazy(() => import("./pages/UnitAssessmentPage"));
 const UnitReviewPage = lazy(() => import("./pages/UnitReviewPage"));
 const ReadingPage = lazy(() => import("./pages/ReadingPage"));
+const JapaneseListenAnswerPage = lazy(() => import("./pages/JapaneseListenAnswerPage"));
 const LevelPickerPage = lazy(() => import("./pages/LevelPickerPage"));
 const GrammarSummaryPage = lazy(() => import("./pages/GrammarSummaryPage"));
 const MockExamPage = lazy(() => import("./pages/MockExamPage"));
@@ -139,6 +140,7 @@ function App() {
           <Route path="/srs/deck" element={signedInLazy("Loading your deck…", <SrsDeckPage />)} />
           <Route path="/mistakes" element={signedInLazy("Loading your mistakes…", <MistakesPage />)} />
           <Route path="/reading" element={signedInLazy("Loading reading…", <ReadingPage />)} />
+          <Route path="/listen-and-answer" element={signedInLazy("Loading listening…", <JapaneseListenAnswerPage />)} />
           <Route path="/listening" element={signedInLazy("Loading listening…", <SkillPracticePage key="listening" skill="listening" />)} />
           <Route path="/speaking/test" element={signedInLazy("Loading the speaking test…", <SpeakingTestPage />)} />
           <Route path="/speaking" element={signedInLazy("Loading speaking…", <SkillPracticePage key="speaking" skill="speaking" />)} />

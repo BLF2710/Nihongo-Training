@@ -176,6 +176,27 @@
         ],
         "correct": "The friend can drive.",
         "explanation": "ともだちは くるまを うんてんする ことが できますから。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer's friend lives in Hokkaido.",
+        "answer": "not given",
+        "explanation": "The message never says where the friend lives."
+      },
+      {
+        "type": "gap",
+        "sentence": "ほっかいどうは にほんの ___に あります。",
+        "answers": [
+          "きた"
+        ],
+        "explanation": "にほんの きたに あります: it is in the north of Japan."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows this is the writer's first trip to Hokkaido?",
+        "explanation": "いった ことが ありません: I have never been.",
+        "paragraph": 1,
+        "sentence": 3
       }
     ]
   },

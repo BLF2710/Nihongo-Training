@@ -1,9 +1,12 @@
+import { GAP, japaneseParagraphs, japaneseSentences, normalizeJapaneseAnswer, ORDER_STEPS, passageForms, READING_QUESTION_TYPES, TRUE_FALSE_ANSWERS } from "./japaneseReading";
+import type { ReadingQuestion, TrueFalseAnswer } from "./japaneseReading";
+
 // The part of a lesson an administrator can edit, and its validation. Furigana is written as in the course files
 // (<ruby>漢字<rt>かんじ</rt></ruby>); text is stored as entered and shown through the site's furigana renderer.
 
 export type Question = { prompt: string; options: string[]; correct: string; explanation: string };
 export type GrammarPoint = { title: string; pattern: string; explanation: string; examples: { japanese: string; romaji: string; meaning: string }[]; notes?: string[] };
-export type ReadingPassage = { genre: string; text: string; translation: string; questions: Question[] };
+export type ReadingPassage = { genre: string; text: string; translation: string; questions: ReadingQuestion[] };
 export type LessonContent = {
   title: string; titleJp?: string; objectives: string[];
   /** [word, romaji (may be empty), meaning] */
@@ -19,6 +22,8 @@ export type LessonContent = {
   challenge: Question[];
 };
 export type LessonContentResult = { ok: true; content: LessonContent } | { ok: false; errors: string[] };
+
+const READING_TRUE_FALSE: readonly TrueFalseAnswer[] = TRUE_FALSE_ANSWERS;
 
 export const LIMITS = { shortText: 300, longText: 3000, listItems: 40, questions: 20, minOptions: 2, maxOptions: 6 } as const;
 
@@ -85,8 +90,52 @@ export class Checker {
     return {
       genre: this.text(raw.genre, `${path}: genre`), text: this.text(raw.text, `${path}: text`, { max: LIMITS.longText }),
       translation: this.text(raw.translation, `${path}: translation`, { max: LIMITS.longText }),
-      questions: this.list(raw.questions, `${path}: questions`, (question, questionPath) => this.question(question, questionPath), { min: 1, max: LIMITS.questions }),
+      questions: this.list(raw.questions, `${path}: questions`, (question, questionPath) => this.readingQuestion(question, questionPath, String(raw.text ?? "")), { min: 1, max: LIMITS.questions }),
     };
+  }
+
+  /** A reading question of any kind; `text` is the passage, which a gap's answer and an evidence question must fit. */
+  readingQuestion(value: unknown, path: string, text: string): ReadingQuestion {
+    const raw = this.record(value, path);
+    if (raw.type === undefined || raw.type === "choice") {
+      const { prompt, options, correct, explanation } = this.question(raw, path);
+      return { ...(raw.type === "choice" ? { type: "choice" as const } : {}), prompt, options, correct, explanation };
+    }
+    const explanation = this.text(raw.explanation, `${path}: explanation`, { max: LIMITS.longText, optional: true });
+    switch (raw.type) {
+      case "true-false": {
+        const answer = READING_TRUE_FALSE.find(item => item === raw.answer);
+        if (!answer) this.fail(`${path}: answer`, `must be one of ${TRUE_FALSE_ANSWERS.join(", ")}`);
+        return { type: "true-false", statement: this.text(raw.statement, `${path}: statement`, { max: LIMITS.longText }), answer: answer ?? "true", explanation };
+      }
+      case "gap": return this.gapQuestion(raw, path, text, explanation);
+      case "order": {
+        const steps = this.list(raw.steps, `${path}: steps`, (step, stepPath) => this.text(step, stepPath), ORDER_STEPS);
+        if (new Set(steps).size !== steps.length) this.fail(`${path}: steps`, "must all be different");
+        return { type: "order", prompt: this.text(raw.prompt, `${path}: prompt`, { max: LIMITS.longText }), steps, explanation };
+      }
+      case "evidence": return this.evidenceQuestion(raw, path, text, explanation);
+      default:
+        this.fail(`${path}: type`, `must be one of ${READING_QUESTION_TYPES.join(", ")}`);
+        return { type: "true-false", statement: "", answer: "true", explanation };
+    }
+  }
+
+  private gapQuestion(raw: Record<string, unknown>, path: string, text: string, explanation: string): ReadingQuestion {
+    const sentence = this.text(raw.sentence, `${path}: sentence`, { max: LIMITS.longText });
+    if (sentence && sentence.split(GAP).length !== 2) this.fail(`${path}: sentence`, `must have one gap (${GAP})`);
+    const answers = this.list(raw.answers, `${path}: answers`, (answer, answerPath) => this.text(answer, answerPath), { min: 1, max: LIMITS.maxOptions });
+    const forms = passageForms(text);
+    for (const answer of answers) if (answer && !forms.some(form => form.includes(normalizeJapaneseAnswer(answer)))) this.fail(`${path}: answers`, `"${answer}" is not in the passage`);
+    return { type: "gap", sentence, answers, explanation };
+  }
+
+  private evidenceQuestion(raw: Record<string, unknown>, path: string, text: string, explanation: string): ReadingQuestion {
+    const prompt = this.text(raw.prompt, `${path}: prompt`, { max: LIMITS.longText });
+    const paragraph = Number(raw.paragraph), sentence = Number(raw.sentence);
+    const sentences = japaneseSentences(japaneseParagraphs(text)[paragraph - 1] ?? "");
+    if (!Number.isInteger(paragraph) || !Number.isInteger(sentence) || !sentences[sentence - 1]) this.fail(`${path}: sentence`, `the passage has no sentence ${raw.sentence} in paragraph ${raw.paragraph}`);
+    return { type: "evidence", prompt, paragraph, sentence, explanation };
   }
 }
 

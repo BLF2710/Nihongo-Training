@@ -391,6 +391,9 @@ const lessons = [
         ["What problem did the teacher point out in the essay?", "Some sentences were too long and hard to read.", ["It was too short.", "It had too many kanji.", "It was handed in late."], "文{ぶん}がながすぎて、読{よ}みにくいところがありました。"],
         ["What does Lin ask the teacher to do?", "Look at the rewritten essay", ["Write a new essay", "Come to Lin's house", "Call on Monday"], "ごらんいただけませんか。"],
         ["When does Lin want to visit?", "Next Monday at three", ["This Monday at ten", "Next Friday at three", "Tomorrow morning"], "来週{らいしゅう}の月曜日{げつようび}、三時{さんじ}に."],
+        { type: "true-false", statement: "Lin has already rewritten the essay.", answer: "true", explanation: "もう一度{いちど}書{か}きなおしました: Lin has rewritten it." },
+        { type: "gap", sentence: "___が止{と}まっていなければ、時間{じかん}どおりにまいります。", answers: ["地下鉄{-}", "ちかてつ"], explanation: "地下鉄{ちかてつ}が止{と}まっていなければ: unless the underground has stopped." },
+        { type: "evidence", prompt: "Which sentence thanks the teacher for reading the essay?", find: "ていねいに読", explanation: "作文{さくぶん}をていねいに読{よ}んでくださって、ありがとうございました。" },
       ],
     },
     practice: [

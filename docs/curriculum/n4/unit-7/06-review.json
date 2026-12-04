@@ -177,6 +177,28 @@
         ],
         "correct": "English games for children",
         "explanation": "<ruby>今年<rt>ことし</rt></ruby>は<ruby>特別<rt>とくべつ</rt></ruby>に、<ruby>子<rt>こ</rt></ruby>どものための<ruby>英語<rt>えいご</rt></ruby>のゲームもあります。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Entry to the festival costs money.",
+        "answer": "not given",
+        "explanation": "The notice says nothing about an entry fee."
+      },
+      {
+        "type": "gap",
+        "sentence": "ゆかたを<ruby>着<rt>き</rt></ruby>て<ruby>来<rt>く</rt></ruby>ると、___が<ruby>一<rt>ひと</rt></ruby>つただになります。",
+        "answers": [
+          "飲⁠み物⁠",
+          "のみもの"
+        ],
+        "explanation": "<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>が<ruby>一<rt>ひと</rt></ruby>つただ: one free drink."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows that visitors come from other places?",
+        "explanation": "まちの<ruby>外<rt>そと</rt></ruby>からも<ruby>人<rt>ひと</rt></ruby>がたくさん<ruby>集<rt>あつ</rt></ruby>まります: many people come from outside the town.",
+        "paragraph": 1,
+        "sentence": 3
       }
     ]
   },

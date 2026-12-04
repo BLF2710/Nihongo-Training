@@ -2,6 +2,8 @@
 // The course is for Vietnamese speakers improving their English: every word and grammar point carries both an English
 // and a Vietnamese explanation, and the grammar is shown in English first (docs/ENGLISH.md). British English
 // throughout. Type-only on the site; the importer (scripts/english-course) also uses the constants.
+import type { ListeningKind, ListeningLine, ListeningQuestion, ListeningSpeaker } from "../listening.ts";
+import type { ReadingQuestion } from "../readingQuestions.ts";
 
 /** CEFR levels, in course order: an A2 refresher, then B1 to C1. Ids carry them: `english-a2-unit-1-…`. */
 export const ENGLISH_LEVELS = ["A2", "B1", "B2", "C1"] as const;
@@ -69,22 +71,11 @@ export type ReadingCredit = { publisher: string; title: string; url: string; lic
 /** A word a reading explains: what the reading page shows when it is chosen. */
 export type GlossaryWord = Pick<EnglishWord, "word" | "ipa" | "partOfSpeech" | "vietnamese" | "definition">;
 
-export const TRUE_FALSE_ANSWERS = ["true", "false", "not given"] as const;
-export type TrueFalseAnswer = typeof TRUE_FALSE_ANSWERS[number];
-/** The kinds of reading question, as in Cambridge and IELTS reading papers. Paragraphs and sentences count from 1. */
-export const READING_QUESTION_TYPES = ["choice", "true-false", "gap", "order", "evidence"] as const;
-export type ReadingQuestion =
-  /** Multiple choice. */
-  | ({ type: "choice" } & Question)
-  /** Whether a statement agrees with the text, contradicts it, or is not in it. */
-  | { type: "true-false"; statement: string; answer: TrueFalseAnswer; explanation: string }
-  /** A sentence with one gap (`___`) to fill with words from the text; any of `answers` is right. */
-  | { type: "gap"; sentence: string; answers: readonly string[]; explanation: string }
-  /** Events or steps to put in the text's order: `steps` is that order, `shownOrder` how they are offered. */
-  | { type: "order"; prompt: string; steps: readonly string[]; shownOrder: readonly string[]; explanation: string }
-  /** The sentence of the text that shows something: its paragraph and its place in that paragraph. */
-  | { type: "evidence"; prompt: string; paragraph: number; sentence: number; explanation: string };
-export type ReadingQuestionType = ReadingQuestion["type"];
+// The question kinds are shared with the Japanese course (shared/course/readingQuestions.ts).
+export { READING_QUESTION_TYPES, TRUE_FALSE_ANSWERS } from "../readingQuestions.ts";
+export type { ReadingQuestion, ReadingQuestionType, TrueFalseAnswer } from "../readingQuestions.ts";
+export { LISTENING_KINDS, SPEAKER_VOICES } from "../listening.ts";
+export type { ListeningKind, ListeningLine, ListeningQuestion, ListeningSpeaker, SpeakerVoice } from "../listening.ts";
 
 /** A passage for reading practice (shared/course/english/readings.json), alongside the track lessons' readings: a real
  *  text with its `credit`, or, without one, a text written for the course. Its marks name words of its glossary. */
@@ -92,19 +83,9 @@ export type PracticeReading = Reading & {
   id: string; unitId: string; level: EnglishStage; glossary: readonly GlossaryWord[]; questions: readonly ReadingQuestion[]; credit?: ReadingCredit;
 };
 
-/** What a listening script is: a conversation, or one voice speaking (an announcement, a message, a talk). */
-export const LISTENING_KINDS = ["conversation", "announcement", "phone message", "talk", "interview"] as const;
-export type ListeningKind = typeof LISTENING_KINDS[number];
-/** Which kind of voice reads a speaker's lines, so two speakers of a conversation sound different. */
-export const SPEAKER_VOICES = ["female", "male"] as const;
-export type SpeakerVoice = typeof SPEAKER_VOICES[number];
-export type ListeningSpeaker = { name: string; voice: SpeakerVoice };
-/** One line of a script; its text may mark words of the glossary, which the transcript explains afterwards. */
-export type ListeningLine = { speaker: string; text: string };
-/** Listening questions are reading's, except "find the sentence": the learner hears the script, not reads it. */
-export type ListeningQuestion = Exclude<ReadingQuestion, { type: "evidence" }>;
 /** A script for listening practice (shared/course/english/listening.json), read aloud line by line in a voice per
- *  speaker. `setting` is what the learner is told before listening, as in an exam ("You will hear two friends…"). */
+ *  speaker. `setting` is what the learner is told before listening, as in an exam ("You will hear two friends…"). A line's text may mark words of the glossary, which the transcript
+ *  explains afterwards. */
 export type PracticeListening = {
   id: string; unitId: string; level: EnglishStage; title: string; kind: ListeningKind; setting: string;
   speakers: readonly ListeningSpeaker[]; lines: readonly ListeningLine[]; glossary: readonly GlossaryWord[];

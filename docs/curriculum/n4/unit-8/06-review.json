@@ -177,6 +177,30 @@
         ],
         "correct": "She will be allowed to make bread.",
         "explanation": "パンを<ruby>作<rt>つく</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>もやらせてもらえるそうです。"
+      },
+      {
+        "type": "order",
+        "prompt": "Put these in the order they happened.",
+        "steps": [
+          "The manager made the writer practise",
+          "The writer gave the wrong change",
+          "A customer thanked the writer",
+          "The writer will make bread"
+        ],
+        "explanation": "はじめの<ruby>日<rt>ひ</rt></ruby> → <ruby>先週<rt>せんしゅう</rt></ruby> → きのう → <ruby>来月<rt>らいげつ</rt></ruby>."
+      },
+      {
+        "type": "true-false",
+        "statement": "The bakery opened recently.",
+        "answer": "false",
+        "explanation": "<ruby>五十年前<rt>ごじゅうねんまえ</rt></ruby>に<ruby>作<rt>つく</rt></ruby>られた<ruby>古<rt>ふる</rt></ruby>い<ruby>店<rt>みせ</rt></ruby>: it was started fifty years ago."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows the shop is well known?",
+        "explanation": "<ruby>町<rt>まち</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちによく<ruby>知<rt>し</rt></ruby>られています: well known to the people of the town.",
+        "paragraph": 1,
+        "sentence": 2
       }
     ]
   },

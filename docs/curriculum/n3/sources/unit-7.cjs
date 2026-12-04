@@ -401,6 +401,9 @@ const lessons = [
         ["What must you do with plates?", "Wash them straight after using them", ["Put them in the cupboard", "Throw them away", "Leave them for the manager"], "使{つか}ったお皿{さら}はすぐに洗{あら}うこと."],
         ["When must the rent be paid?", "By the 25th of each month", ["On the 1st of each month", "At the end of each month", "Every week"], "毎月{まいつき}二十五日{にじゅうごにち}までに払{はら}って."],
         ["What should you do when you go out?", "Close the windows", ["Turn off the lights", "Tell the manager", "Take the rubbish out"], "窓{まど}を閉{し}めるのを忘{わす}れないで."],
+        { type: "true-false", statement: "You may make loud noise until midnight.", answer: "false", explanation: "夜{よる}十一時{じゅういちじ}以降{いこう}は、大{おお}きな音{おと}を出{だ}さないこと: not after 11 p.m." },
+        { type: "gap", sentence: "ごみは決{き}められた日{ひ}の___に捨{す}てること。", answers: ["朝{-}", "あさ"], explanation: "決{き}められた日{ひ}の朝{あさ}: on the morning of the set day." },
+        { type: "evidence", prompt: "Which sentence tells you who to contact with a problem?", find: "管理人", explanation: "管理人{かんりにん}の田中{たなか}までお知{し}らせください。" },
       ],
     },
     practice: [

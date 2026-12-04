@@ -6085,6 +6085,28 @@
           ],
           "correct": "The weather",
           "explanation": "てんきは あまり よくなかったです。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer went to Osaka by train.",
+          "answer": "not given",
+          "explanation": "The post never says how they travelled."
+        },
+        {
+          "type": "gap",
+          "sentence": "たべものは ___。",
+          "answers": [
+            "やすかったです",
+            "やすかった"
+          ],
+          "explanation": "たべものは やすかったです: the food was cheap."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence says something good about the hotel?",
+          "explanation": "ホテルは ふるかったですが、へやは きれいでした: old, but the room was clean.",
+          "paragraph": 1,
+          "sentence": 7
         }
       ]
     }
@@ -8140,6 +8162,27 @@
           ],
           "correct": "2,000 yen",
           "explanation": "One shirt is せんえん, so two are 2,000 yen."
+        },
+        {
+          "type": "true-false",
+          "statement": "The stairs are to the right of the entrance.",
+          "answer": "false",
+          "explanation": "かいだんは いりぐちの ひだりです: the stairs are on the left; the lift is on the right."
+        },
+        {
+          "type": "gap",
+          "sentence": "ほんやは ___に あります。",
+          "answers": [
+            "さんがい"
+          ],
+          "explanation": "さんがい：ほんや・カフェ: the bookshop is on the third floor."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which line tells you about this week's sale?",
+          "explanation": "こんしゅうは にかいの シャツが やすいです: this week the shirts are cheap.",
+          "paragraph": 6,
+          "sentence": 1
         }
       ]
     }
@@ -10139,6 +10182,27 @@
           ],
           "correct": "Show your bag",
           "explanation": "かばんは いりぐちで みせて ください。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The library is open on Mondays.",
+          "answer": "false",
+          "explanation": "げつようびは やすみです: it is closed on Mondays."
+        },
+        {
+          "type": "gap",
+          "sentence": "でんわは ___ はなして ください。",
+          "answers": [
+            "そとで"
+          ],
+          "explanation": "そとで はなして ください: please talk outside."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which line tells you when the library closes?",
+          "explanation": "ごぜん くじから ごご ろくじまで: it closes at 6 p.m.",
+          "paragraph": 2,
+          "sentence": 1
         }
       ]
     }
@@ -12217,6 +12281,27 @@
           ],
           "correct": "The friend can drive.",
           "explanation": "ともだちは くるまを うんてんする ことが できますから。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer's friend lives in Hokkaido.",
+          "answer": "not given",
+          "explanation": "The message never says where the friend lives."
+        },
+        {
+          "type": "gap",
+          "sentence": "ほっかいどうは にほんの ___に あります。",
+          "answers": [
+            "きた"
+          ],
+          "explanation": "にほんの きたに あります: it is in the north of Japan."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows this is the writer's first trip to Hokkaido?",
+          "explanation": "いった ことが ありません: I have never been.",
+          "paragraph": 1,
+          "sentence": 3
         }
       ]
     }
@@ -14225,6 +14310,30 @@
           ],
           "correct": "Phone the teacher",
           "explanation": "<ruby>明日<rt>あした</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby><ruby>先生<rt>せんせい</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>します。"
+        },
+        {
+          "type": "order",
+          "prompt": "Put what happened to Ken in order.",
+          "steps": [
+            "His throat started to hurt",
+            "He had a fever",
+            "He went to the hospital",
+            "He bought medicine"
+          ],
+          "explanation": "のどがいたかった → ねつもありました → <ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>きました → くすりを<ruby>買<rt>か</rt></ruby>いました."
+        },
+        {
+          "type": "true-false",
+          "statement": "Ken will definitely miss tomorrow's test.",
+          "answer": "false",
+          "explanation": "<ruby>休<rt>やす</rt></ruby>むかもしれません: he only might miss it."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows Ken isn't sure about the test?",
+          "explanation": "かもしれません means \"might\".",
+          "paragraph": 2,
+          "sentence": 6
         }
       ]
     }
@@ -16215,6 +16324,27 @@
           ],
           "correct": "Send thank-you cards",
           "explanation": "<ruby>来週<rt>らいしゅう</rt></ruby>、みんなにおれいのカードを<ruby>送<rt>おく</rt></ruby>ります。"
+        },
+        {
+          "type": "true-false",
+          "statement": "Lee took photos at the party.",
+          "answer": "true",
+          "explanation": "リーさんがみんなの<ruby>写真<rt>しゃしん</rt></ruby>をとってくれました。"
+        },
+        {
+          "type": "gap",
+          "sentence": "わたしはみんなに___をあげました。",
+          "answers": [
+            "ケーキ"
+          ],
+          "explanation": "わたしはみんなにケーキをあげました: I gave everyone cake."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows who held the party?",
+          "explanation": "<ruby>友<rt>とも</rt></ruby>だちがレストランでパーティーをしてくれました: my friends threw it for me.",
+          "paragraph": 1,
+          "sentence": 4
         }
       ]
     }
@@ -18196,6 +18326,28 @@
           ],
           "correct": "Get a driving licence",
           "explanation": "<ruby>来年<rt>らいねん</rt></ruby>はめんきょをとりたいです。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer can drive now.",
+          "answer": "false",
+          "explanation": "まだ<ruby>車<rt>くるま</rt></ruby>の<ruby>運転<rt>うんてん</rt></ruby>はできません: they still can't drive."
+        },
+        {
+          "type": "gap",
+          "sentence": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>歌<rt>うた</rt></ruby>を___のが<ruby>楽<rt>たの</rt></ruby>しみです。",
+          "answers": [
+            "歌⁠う",
+            "うたう"
+          ],
+          "explanation": "<ruby>歌<rt>うた</rt></ruby>を<ruby>歌<rt>うた</rt></ruby>うのが<ruby>楽<rt>たの</rt></ruby>しみです: looking forward to singing."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows the writer has got used to Japanese food?",
+          "explanation": "なっとうも<ruby>食<rt>た</rt></ruby>べられるようになりました: they can even eat natto now.",
+          "paragraph": 1,
+          "sentence": 4
         }
       ]
     }
@@ -20172,6 +20324,28 @@
           ],
           "correct": "Email her when he arrives in Kyoto",
           "explanation": "<ruby>京都<rt>きょうと</rt></ruby>についたら、メールしてくださいね。"
+        },
+        {
+          "type": "true-false",
+          "statement": "Anna says you can't go inside the temple when it rains.",
+          "answer": "false",
+          "explanation": "<ruby>雨<rt>あめ</rt></ruby>がふっても、おてらの<ruby>中<rt>なか</rt></ruby>は<ruby>見<rt>み</rt></ruby>られます: you can see inside even if it rains."
+        },
+        {
+          "type": "gap",
+          "sentence": "<ruby>駅<rt>えき</rt></ruby>からバスで___ぐらい<ruby>行<rt>い</rt></ruby>くと、<ruby>大<rt>おお</rt></ruby>きいおてらがあります。",
+          "answers": [
+            "二十分⁠",
+            "にじゅっぷん"
+          ],
+          "explanation": "バスで<ruby>二十分<rt>にじゅっぷん</rt></ruby>ぐらい: about twenty minutes by bus."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence suggests a second place to visit?",
+          "explanation": "<ruby>近<rt>ちか</rt></ruby>くのじんじゃにも<ruby>行<rt>い</rt></ruby>ってみてください: try the shrine nearby too.",
+          "paragraph": 1,
+          "sentence": 7
         }
       ]
     }
@@ -22147,6 +22321,29 @@
           ],
           "correct": "A passport",
           "explanation": "パスポートもとらなければなりません。"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the writer's plans in order.",
+          "steps": [
+            "Save money from a part-time job",
+            "Buy a plane ticket",
+            "Study in Canada for a year"
+          ],
+          "explanation": "Now: ちょきんしています → next month: きっぷを<ruby>買<rt>か</rt></ruby>う → next spring: カナダでりゅうがく."
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer works at the restaurant on Sundays.",
+          "answer": "false",
+          "explanation": "<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>休<rt>やす</rt></ruby>むつもりです: they intend to rest on Sundays."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows how the writer practises English?",
+          "explanation": "ときどき<ruby>友<rt>とも</rt></ruby>だちとえいごで<ruby>話<rt>はな</rt></ruby>しています: they talk with friends in English.",
+          "paragraph": 1,
+          "sentence": 4
         }
       ]
     }
@@ -24144,6 +24341,30 @@
           ],
           "correct": "The writer ate all the cake.",
           "explanation": "ケーキをぜんぶ<ruby>食<rt>た</rt></ruby>べてしまって."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these in the order they happened.",
+          "steps": [
+            "The writer cleaned and cooked",
+            "The writer set out the plates",
+            "Friends arrived in kimono",
+            "The writer ate all the cake"
+          ],
+          "explanation": "きのうそうじして<ruby>料理<rt>りょうり</rt></ruby>をつくっておきました → <ruby>朝<rt>あさ</rt></ruby>おさらをならべて → <ruby>友<rt>とも</rt></ruby>だちは<ruby>着物<rt>きもの</rt></ruby>を<ruby>着<rt>き</rt></ruby>て<ruby>来<rt>き</rt></ruby>ました → ケーキをぜんぶ<ruby>食<rt>た</rt></ruby>べてしまいました."
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer owns a kimono.",
+          "answer": "false",
+          "explanation": "<ruby>着<rt>き</rt></ruby>てみたかったですが、<ruby>持<rt>も</rt></ruby>っていません: they don't have one."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows the writer's plan for next year?",
+          "explanation": "<ruby>来年<rt>らいねん</rt></ruby>はレンタルしてみようと<ruby>思<rt>おも</rt></ruby>います: next year they'll try renting one.",
+          "paragraph": 1,
+          "sentence": 7
         }
       ]
     }
@@ -26124,6 +26345,28 @@
           ],
           "correct": "English games for children",
           "explanation": "<ruby>今年<rt>ことし</rt></ruby>は<ruby>特別<rt>とくべつ</rt></ruby>に、<ruby>子<rt>こ</rt></ruby>どものための<ruby>英語<rt>えいご</rt></ruby>のゲームもあります。"
+        },
+        {
+          "type": "true-false",
+          "statement": "Entry to the festival costs money.",
+          "answer": "not given",
+          "explanation": "The notice says nothing about an entry fee."
+        },
+        {
+          "type": "gap",
+          "sentence": "ゆかたを<ruby>着<rt>き</rt></ruby>て<ruby>来<rt>く</rt></ruby>ると、___が<ruby>一<rt>ひと</rt></ruby>つただになります。",
+          "answers": [
+            "飲⁠み物⁠",
+            "のみもの"
+          ],
+          "explanation": "<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>が<ruby>一<rt>ひと</rt></ruby>つただ: one free drink."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows that visitors come from other places?",
+          "explanation": "まちの<ruby>外<rt>そと</rt></ruby>からも<ruby>人<rt>ひと</rt></ruby>がたくさん<ruby>集<rt>あつ</rt></ruby>まります: many people come from outside the town.",
+          "paragraph": 1,
+          "sentence": 3
         }
       ]
     }
@@ -28083,6 +28326,30 @@
           ],
           "correct": "She will be allowed to make bread.",
           "explanation": "パンを<ruby>作<rt>つく</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>もやらせてもらえるそうです。"
+        },
+        {
+          "type": "order",
+          "prompt": "Put these in the order they happened.",
+          "steps": [
+            "The manager made the writer practise",
+            "The writer gave the wrong change",
+            "A customer thanked the writer",
+            "The writer will make bread"
+          ],
+          "explanation": "はじめの<ruby>日<rt>ひ</rt></ruby> → <ruby>先週<rt>せんしゅう</rt></ruby> → きのう → <ruby>来月<rt>らいげつ</rt></ruby>."
+        },
+        {
+          "type": "true-false",
+          "statement": "The bakery opened recently.",
+          "answer": "false",
+          "explanation": "<ruby>五十年前<rt>ごじゅうねんまえ</rt></ruby>に<ruby>作<rt>つく</rt></ruby>られた<ruby>古<rt>ふる</rt></ruby>い<ruby>店<rt>みせ</rt></ruby>: it was started fifty years ago."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows the shop is well known?",
+          "explanation": "<ruby>町<rt>まち</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちによく<ruby>知<rt>し</rt></ruby>られています: well known to the people of the town.",
+          "paragraph": 1,
+          "sentence": 2
         }
       ]
     }
@@ -30065,6 +30332,28 @@
           ],
           "correct": "Next Monday at three",
           "explanation": "<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>、<ruby>三時<rt>さんじ</rt></ruby>に."
+        },
+        {
+          "type": "true-false",
+          "statement": "Lin has already rewritten the essay.",
+          "answer": "true",
+          "explanation": "もう<ruby>一度<rt>いちど</rt></ruby><ruby>書<rt>か</rt></ruby>きなおしました: Lin has rewritten it."
+        },
+        {
+          "type": "gap",
+          "sentence": "___が<ruby>止<rt>と</rt></ruby>まっていなければ、<ruby>時間<rt>じかん</rt></ruby>どおりにまいります。",
+          "answers": [
+            "地下鉄⁠",
+            "ちかてつ"
+          ],
+          "explanation": "<ruby>地下鉄<rt>ちかてつ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まっていなければ: unless the underground has stopped."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence thanks the teacher for reading the essay?",
+          "explanation": "<ruby>作文<rt>さくぶん</rt></ruby>をていねいに<ruby>読<rt>よ</rt></ruby>んでくださって、ありがとうございました。",
+          "paragraph": 1,
+          "sentence": 4
         }
       ]
     }
@@ -32054,6 +32343,30 @@
           ],
           "correct": "Move near the university",
           "explanation": "<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>大学<rt>だいがく</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くに<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>します."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these in the order they happened.",
+          "steps": [
+            "The writer often got lost",
+            "The writer made friends in class",
+            "Snow stopped the trains",
+            "The writer will move near the university"
+          ],
+          "explanation": "<ruby>来<rt>き</rt></ruby>たばかりのころ → <ruby>友<rt>とも</rt></ruby>だちができて<ruby>以来<rt>いらい</rt></ruby> → <ruby>先週<rt>せんしゅう</rt></ruby> → <ruby>来月<rt>らいげつ</rt></ruby>."
+        },
+        {
+          "type": "true-false",
+          "statement": "When the trains stopped, the friends went straight home.",
+          "answer": "false",
+          "explanation": "<ruby>近<rt>ちか</rt></ruby>くのカフェに<ruby>入<rt>はい</rt></ruby>って: they went into a café nearby."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows the plan changed suddenly?",
+          "explanation": "〜たとたんに: the moment they arrived, it started snowing.",
+          "paragraph": 1,
+          "sentence": 5
         }
       ]
     }
@@ -34042,6 +34355,30 @@
           ],
           "correct": "Leave home earlier",
           "explanation": "もっと<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>よう."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these in the order they happened.",
+          "steps": [
+            "Heavy rain stopped the trains",
+            "The writer was late for the meeting",
+            "Mai explained the plan",
+            "The writer decided to leave home earlier"
+          ],
+          "explanation": "<ruby>大雨<rt>おおあめ</rt></ruby>で<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まった → <ruby>会議<rt>かいぎ</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れた → マイさんが<ruby>説明<rt>せつめい</rt></ruby>した → もっと<ruby>早<rt>はや</rt></ruby>く<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>よう."
+        },
+        {
+          "type": "true-false",
+          "statement": "The department head was angry with the writer.",
+          "answer": "false",
+          "explanation": "<ruby>部長<rt>ぶちょう</rt></ruby>は「しかたがない」と<ruby>言<rt>い</rt></ruby>ってくれました: it couldn't be helped."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows the writer felt bad even though it wasn't their fault?",
+          "explanation": "わたしは<ruby>責任<rt>せきにん</rt></ruby>をかんじました: I felt responsible.",
+          "paragraph": 1,
+          "sentence": 4
         }
       ]
     }
@@ -36027,6 +36364,27 @@
           ],
           "correct": "Be kind to juniors",
           "explanation": "<ruby>後輩<rt>こうはい</rt></ruby>には<ruby>優<rt>やさ</rt></ruby>しくするべきだ."
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer joined the tennis club at university.",
+          "answer": "true",
+          "explanation": "<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入<rt>はい</rt></ruby>って、テニス<ruby>部<rt>ぶ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ることにしました。"
+        },
+        {
+          "type": "gap",
+          "sentence": "けがをしないように、<ruby>練習<rt>れんしゅう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>必<rt>かなら</rt></ruby>ず___をするようにしています。",
+          "answers": [
+            "ストレッチ"
+          ],
+          "explanation": "<ruby>必<rt>かなら</rt></ruby>ずストレッチをするようにしています: they always stretch."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows the writer nearly gave up?",
+          "explanation": "<ruby>何度<rt>なんど</rt></ruby>も<ruby>辞<rt>や</rt></ruby>めようと<ruby>思<rt>おも</rt></ruby>いました: they thought about quitting many times.",
+          "paragraph": 1,
+          "sentence": 4
         }
       ]
     }
@@ -38015,6 +38373,28 @@
           ],
           "correct": "They get used to it and enjoy it more.",
           "explanation": "<ruby>住<rt>す</rt></ruby>めば<ruby>住<rt>す</rt></ruby>むほど、せいかつになれて、<ruby>楽<rt>たの</rt></ruby>しくなる."
+        },
+        {
+          "type": "true-false",
+          "statement": "Students from hot countries said Japanese winters were too cold.",
+          "answer": "true",
+          "explanation": "<ruby>暑<rt>あつ</rt></ruby>い<ruby>国<rt>くに</rt></ruby>から<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>寒<rt>さむ</rt></ruby>すぎると<ruby>言<rt>い</rt></ruby>っていました。"
+        },
+        {
+          "type": "gap",
+          "sentence": "<ruby>日本<rt>にほん</rt></ruby>は<ruby>物<rt>もの</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いと<ruby>答<rt>こた</rt></ruby>えた<ruby>人<rt>ひと</rt></ruby>が___<ruby>以上<rt>いじょう</rt></ruby>いました。",
+          "answers": [
+            "半分⁠",
+            "はんぶん"
+          ],
+          "explanation": "<ruby>半分<rt>はんぶん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>: more than half."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows how many students were asked?",
+          "explanation": "<ruby>留学生<rt>りゅうがくせい</rt></ruby><ruby>百人<rt>ひゃくにん</rt></ruby>に<ruby>聞<rt>き</rt></ruby>きました: a hundred students.",
+          "paragraph": 1,
+          "sentence": 1
         }
       ]
     }
@@ -40001,6 +40381,30 @@
           ],
           "correct": "Giving thanks to the gods",
           "explanation": "かみさまにかんしゃするという<ruby>意味<rt>いみ</rt></ruby>."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these in the order they happened.",
+          "steps": [
+            "The writer borrowed a yukata",
+            "The writer danced with the townspeople",
+            "Fireworks lit up the sky",
+            "The writer read about festival history"
+          ],
+          "explanation": "ゆかたを<ruby>借<rt>か</rt></ruby>りて → おどりました → <ruby>夜<rt>よる</rt></ruby>には<ruby>花火<rt>はなび</rt></ruby> → <ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ってから<ruby>調<rt>しら</rt></ruby>べました."
+        },
+        {
+          "type": "true-false",
+          "statement": "This was the writer's first Japanese festival.",
+          "answer": "true",
+          "explanation": "<ruby>初<rt>はじ</rt></ruby>めての<ruby>日本<rt>にほん</rt></ruby>の<ruby>祭<rt>まつ</rt></ruby>りでした。"
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows the writer wants to go again?",
+          "explanation": "<ruby>来年<rt>らいねん</rt></ruby>も、ぜひ<ruby>行<rt>い</rt></ruby>きたいです。",
+          "paragraph": 1,
+          "sentence": 9
         }
       ]
     }
@@ -41987,6 +42391,30 @@
           ],
           "correct": "Time to sleep properly",
           "explanation": "ゆっくり<ruby>眠<rt>ねむ</rt></ruby>る<ruby>時間<rt>じかん</rt></ruby>なのではないだろうか."
+        },
+        {
+          "type": "order",
+          "prompt": "Put the wallet story in order.",
+          "steps": [
+            "The writer couldn't find the wallet",
+            "The writer thought it was stolen",
+            "The writer was about to go to the police",
+            "The wallet turned up in the bag"
+          ],
+          "explanation": "さいふがなくて → <ruby>盗<rt>ぬす</rt></ruby>まれたに<ruby>違<rt>ちが</rt></ruby>いない → <ruby>警察<rt>けいさつ</rt></ruby>に<ruby>行<rt>い</rt></ruby>こうとした → かばんの<ruby>中<rt>なか</rt></ruby>にあった."
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer bought a new bag.",
+          "answer": "not given",
+          "explanation": "The column only says a new bag is not what they need."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence says tiredness may affect your brain?",
+          "explanation": "<ruby>疲<rt>つか</rt></ruby>れ<ruby>気味<rt>ぎみ</rt></ruby>のときは、<ruby>頭<rt>あたま</rt></ruby>がよく<ruby>働<rt>はたら</rt></ruby>かないおそれもある。",
+          "paragraph": 1,
+          "sentence": 7
         }
       ]
     }
@@ -43974,6 +44402,28 @@
           ],
           "correct": "Close the windows",
           "explanation": "<ruby>窓<rt>まど</rt></ruby>を<ruby>閉<rt>し</rt></ruby>めるのを<ruby>忘<rt>わす</rt></ruby>れないで."
+        },
+        {
+          "type": "true-false",
+          "statement": "You may make loud noise until midnight.",
+          "answer": "false",
+          "explanation": "<ruby>夜<rt>よる</rt></ruby><ruby>十一時<rt>じゅういちじ</rt></ruby><ruby>以降<rt>いこう</rt></ruby>は、<ruby>大<rt>おお</rt></ruby>きな<ruby>音<rt>おと</rt></ruby>を<ruby>出<rt>だ</rt></ruby>さないこと: not after 11 p.m."
+        },
+        {
+          "type": "gap",
+          "sentence": "ごみは<ruby>決<rt>き</rt></ruby>められた<ruby>日<rt>ひ</rt></ruby>の___に<ruby>捨<rt>す</rt></ruby>てること。",
+          "answers": [
+            "朝⁠",
+            "あさ"
+          ],
+          "explanation": "<ruby>決<rt>き</rt></ruby>められた<ruby>日<rt>ひ</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>: on the morning of the set day."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence tells you who to contact with a problem?",
+          "explanation": "かんりにんのたなかまでお<ruby>知<rt>し</rt></ruby>らせください。",
+          "paragraph": 6,
+          "sentence": 4
         }
       ]
     }
@@ -45959,6 +46409,28 @@
           ],
           "correct": "Lively, despite the heavy rain",
           "explanation": "<ruby>大雨<rt>おおあめ</rt></ruby>にもかかわらず、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>しました."
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer earns more now than in Tokyo.",
+          "answer": "false",
+          "explanation": "<ruby>給料<rt>きゅうりょう</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>にいた<ruby>頃<rt>ころ</rt></ruby>より<ruby>低<rt>ひく</rt></ruby>くなりました: the pay is lower."
+        },
+        {
+          "type": "gap",
+          "sentence": "<ruby>村<rt>むら</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は___<ruby>一方<rt>いっぽう</rt></ruby>です。",
+          "answers": [
+            "減⁠る",
+            "へる"
+          ],
+          "explanation": "<ruby>減<rt>へ</rt></ruby>る<ruby>一方<rt>いっぽう</rt></ruby>: keeps falling."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows the neighbours are generous?",
+          "explanation": "きんじょの<ruby>農家<rt>のうか</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が、やさいや<ruby>果物<rt>くだもの</rt></ruby>をよく<ruby>持<rt>も</rt></ruby>ってきてくれます。",
+          "paragraph": 1,
+          "sentence": 4
         }
       ]
     }
@@ -47943,6 +48415,28 @@
           ],
           "correct": "Take their rubbish home",
           "explanation": "ごみを<ruby>持<rt>も</rt></ruby>ち<ruby>帰<rt>かえ</rt></ruby>るようご<ruby>協力<rt>きょうりょく</rt></ruby>ください."
+        },
+        {
+          "type": "true-false",
+          "statement": "Tourists visit Yamakawa only in spring.",
+          "answer": "false",
+          "explanation": "<ruby>一年<rt>いちねん</rt></ruby>を<ruby>通<rt>とお</rt></ruby>して<ruby>観光客<rt>かんこうきゃく</rt></ruby>がおとずれ: all year round."
+        },
+        {
+          "type": "gap",
+          "sentence": "さくらの<ruby>季節<rt>きせつ</rt></ruby>には、<ruby>城<rt>しろ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>の___が<ruby>人<rt>ひと</rt></ruby>でいっぱいになる。",
+          "answers": [
+            "公園⁠",
+            "こうえん"
+          ],
+          "explanation": "<ruby>城<rt>しろ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>の<ruby>公園<rt>こうえん</rt></ruby>: the park in front of the castle."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows the city is working with residents?",
+          "explanation": "<ruby>市民<rt>しみん</rt></ruby>と<ruby>共<rt>とも</rt></ruby>に<ruby>解決<rt>かいけつ</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えている。",
+          "paragraph": 1,
+          "sentence": 5
         }
       ]
     }

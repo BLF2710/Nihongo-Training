@@ -395,6 +395,9 @@ const lessons = [
         ["What did the doctor say?", "It's probably a cold; rest about three days.", ["It's nothing; come back tomorrow.", "Go to a bigger hospital.", "Take the test, then rest."], "「かぜでしょう。三日{みっか}ぐらい休{やす}んでください」"],
         ["Where did Ken buy the medicine?", "At a shop in front of the hospital", ["At the hospital", "At a shop near the station", "He did not buy any"], "病院{びょういん}の前{まえ}にある店{みせ}でくすりを買{か}いました。"],
         ["What will Ken do tomorrow morning?", "Phone the teacher", ["Take the test", "Go back to the hospital", "Visit Anna"], "明日{あした}の朝{あさ}先生{せんせい}に電話{でんわ}します。"],
+        { type: "order", prompt: "Put what happened to Ken in order.", steps: ["His throat started to hurt", "He had a fever", "He went to the hospital", "He bought medicine"], explanation: "のどがいたかった → ねつもありました → 病院{びょういん}に行{い}きました → くすりを買{か}いました." },
+        { type: "true-false", statement: "Ken will definitely miss tomorrow's test.", answer: "false", explanation: "休{やす}むかもしれません: he only might miss it." },
+        { type: "evidence", prompt: "Which sentence shows Ken isn't sure about the test?", find: "かもしれません", explanation: "かもしれません means \"might\"." },
       ],
     },
     practice: [

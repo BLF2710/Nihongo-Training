@@ -1,7 +1,8 @@
 import { HttpError } from "../../utils/http-error";
 
-// Pronunciation assessment behind our own interface, so the speaking test can run with Azure, with a fake in
-// tests, or without any pronunciation service (the test then grades content only; see GRADING.md section 9).
+// Pronunciation assessment behind our own interface, so the speaking test (Japanese) and English speaking practice can
+// run with Azure, with a fake in tests, or without any pronunciation service (the Japanese test then grades content only,
+// GRADING.md section 9; English practice falls back to the browser's speech recognition).
 
 export type WordScore = { word: string; accuracy: number; errorType: string };
 export type PronunciationAssessment = {
@@ -33,8 +34,14 @@ const REQUEST_TIMEOUT_MS = 30_000;
 // Statuses meaning nothing usable was said; anything else that isn't Success is a service problem.
 const NO_SPEECH = new Set(["NoMatch", "InitialSilenceTimeout", "BabbleTimeout"]);
 
+/** The languages assessed: the Japanese course and the English course (British English). */
+export type AssessedLanguage = "ja-JP" | "en-GB";
+
 export class AzurePronunciationAssessor implements PronunciationAssessor {
-  constructor(private readonly endpoint: string, private readonly key: string, private readonly fetcher: typeof fetch = fetch) {}
+  constructor(
+    private readonly endpoint: string, private readonly key: string, private readonly fetcher: typeof fetch = fetch,
+    private readonly language: AssessedLanguage = "ja-JP",
+  ) {}
 
   async assessFreeAnswer(wav: Buffer): Promise<AssessmentOutcome> {
     const recognised = await this.request(wav, null);
@@ -65,7 +72,7 @@ export class AzurePronunciationAssessor implements PronunciationAssessor {
   }
 
   private async request(wav: Buffer, assessment: Record<string, string> | null): Promise<AzureResponse> {
-    const url = `${this.endpoint}?language=ja-JP&format=detailed`;
+    const url = `${this.endpoint}?language=${this.language}&format=detailed`;
     const headers: Record<string, string> = { "Ocp-Apim-Subscription-Key": this.key, "Content-Type": "audio/wav; codecs=audio/pcm; samplerate=16000", Accept: "application/json" };
     if (assessment) headers["Pronunciation-Assessment"] = Buffer.from(JSON.stringify(assessment), "utf8").toString("base64");
     let response: Response;
@@ -89,11 +96,12 @@ export class AzurePronunciationAssessor implements PronunciationAssessor {
 
 /**
  * Azure when AZURE_SPEECH_KEY and AZURE_SPEECH_ENDPOINT are set (the endpoint is the resource's short-audio
- * recognition URL, ending in /speech/recognition/conversation/cognitiveservices/v1); otherwise none.
+ * recognition URL, ending in /speech/recognition/conversation/cognitiveservices/v1); otherwise none. One Azure Speech
+ * resource serves both languages.
  */
-export function pronunciationAssessorFromEnv(env: NodeJS.ProcessEnv = process.env): PronunciationAssessor | null {
+export function pronunciationAssessorFromEnv(env: NodeJS.ProcessEnv = process.env, language: AssessedLanguage = "ja-JP"): PronunciationAssessor | null {
   const key = env.AZURE_SPEECH_KEY?.trim(), endpoint = env.AZURE_SPEECH_ENDPOINT?.trim();
   if (!key || !endpoint) return null;
   if (!/^https:\/\//.test(endpoint)) throw new Error("AZURE_SPEECH_ENDPOINT must be an https URL.");
-  return new AzurePronunciationAssessor(endpoint.replace(/\/+$/, ""), key);
+  return new AzurePronunciationAssessor(endpoint.replace(/\/+$/, ""), key, fetch, language);
 }

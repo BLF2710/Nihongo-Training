@@ -393,6 +393,9 @@ const lessons = [
         ["What must you NOT do inside the library?", "Eat", ["Study", "Read", "Sit"], "なかで たべては いけません。"],
         ["Where may you study?", "In the room on the second floor", ["Outside", "At the entrance", "It is not allowed"], "にかいの へやで べんきょうしても いいです。"],
         ["What should you do at the entrance?", "Show your bag", ["Leave your phone", "Write your name", "Wash your hands"], "かばんは いりぐちで みせて ください。"],
+        { type: "true-false", statement: "The library is open on Mondays.", answer: "false", explanation: "げつようびは やすみです: it is closed on Mondays." },
+        { type: "gap", sentence: "でんわは ___ はなして ください。", answers: ["そとで"], explanation: "そとで はなして ください: please talk outside." },
+        { type: "evidence", prompt: "Which line tells you when the library closes?", find: "ろくじまで", explanation: "ごぜん くじから ごご ろくじまで: it closes at 6 p.m." },
       ],
     },
     practice: [

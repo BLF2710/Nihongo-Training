@@ -401,6 +401,9 @@ const lessons = [
         ["What changed the writer's life in Japan?", "Making friends in Japanese class", ["Moving near the university", "Going to a hot spring", "Finding a café"], "授業{じゅぎょう}で友{とも}だちができて以来{いらい}."],
         ["Why didn't they reach the hot spring?", "It snowed and the trains stopped.", ["They got lost on the way.", "The hot spring was closed.", "They missed the train."], "雪{ゆき}が降{ふ}ってきて、電車{でんしゃ}が止{と}まってしまいました."],
         ["What will the writer do next month?", "Move near the university", ["Go back home", "Visit the hot spring again", "Start a new job"], "来月{らいげつ}、大学{だいがく}の近{ちか}くに引{ひ}っ越{こ}します."],
+        { type: "order", prompt: "Put these in the order they happened.", steps: ["The writer often got lost", "The writer made friends in class", "Snow stopped the trains", "The writer will move near the university"], explanation: "来{き}たばかりのころ → 友{とも}だちができて以来{いらい} → 先週{せんしゅう} → 来月{らいげつ}." },
+        { type: "true-false", statement: "When the trains stopped, the friends went straight home.", answer: "false", explanation: "近{ちか}くのカフェに入{はい}って: they went into a café nearby." },
+        { type: "evidence", prompt: "Which sentence shows the plan changed suddenly?", find: "とたんに", explanation: "〜たとたんに: the moment they arrived, it started snowing." },
       ],
     },
     practice: [

@@ -177,6 +177,30 @@
         ],
         "correct": "Time to sleep properly",
         "explanation": "ゆっくり<ruby>眠<rt>ねむ</rt></ruby>る<ruby>時間<rt>じかん</rt></ruby>なのではないだろうか."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the wallet story in order.",
+        "steps": [
+          "The writer couldn't find the wallet",
+          "The writer thought it was stolen",
+          "The writer was about to go to the police",
+          "The wallet turned up in the bag"
+        ],
+        "explanation": "さいふがなくて → <ruby>盗<rt>ぬす</rt></ruby>まれたに<ruby>違<rt>ちが</rt></ruby>いない → <ruby>警察<rt>けいさつ</rt></ruby>に<ruby>行<rt>い</rt></ruby>こうとした → かばんの<ruby>中<rt>なか</rt></ruby>にあった."
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer bought a new bag.",
+        "answer": "not given",
+        "explanation": "The column only says a new bag is not what they need."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence says tiredness may affect your brain?",
+        "explanation": "<ruby>疲<rt>つか</rt></ruby>れ<ruby>気味<rt>ぎみ</rt></ruby>のときは、<ruby>頭<rt>あたま</rt></ruby>がよく<ruby>働<rt>はたら</rt></ruby>かないおそれもある。",
+        "paragraph": 1,
+        "sentence": 7
       }
     ]
   },

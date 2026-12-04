@@ -391,6 +391,9 @@ const lessons = [
         ["How long has the festival been held?", "Over a hundred years", ["Fifteen years", "Since last year", "About eight years"], "百年{ひゃくねん}以上{いじょう}つづいている."],
         ["What does the forecast say about the day?", "It will be sunny.", ["It will rain.", "There will be a typhoon.", "It will be cold."], "当日{とうじつ}ははれるそうです。"],
         ["What is special this year?", "English games for children", ["Fireworks", "Free food for everyone", "A new park"], "今年{ことし}は特別{とくべつ}に、子{こ}どものための英語{えいご}のゲームもあります。"],
+        { type: "true-false", statement: "Entry to the festival costs money.", answer: "not given", explanation: "The notice says nothing about an entry fee." },
+        { type: "gap", sentence: "ゆかたを着{き}て来{く}ると、___が一{ひと}つただになります。", answers: ["飲{-}み物{-}", "のみもの"], explanation: "飲{の}み物{もの}が一{ひと}つただ: one free drink." },
+        { type: "evidence", prompt: "Which sentence shows that visitors come from other places?", find: "町{まち}の外{そと}", explanation: "町{まち}の外{そと}からも人{ひと}がたくさん集{あつ}まります: many people come from outside the town." },
       ],
     },
     practice: [

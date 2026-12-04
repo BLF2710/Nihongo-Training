@@ -2,13 +2,13 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { recordPractice } from "../../api/activity";
 import { ChosenWordPanel, ReadingArticle, SummaryDetails } from "../../components/englishLesson/ReadingArticle";
-import { ReadingQuestionDeck } from "../../components/englishReading/ReadingQuestionDeck";
+import { ReadingQuestionDeck } from "../../components/readingQuestions/ReadingQuestionDeck";
 import { ALL_UNITS, EmptyNotice, EnglishStudyFrame, focusRing, UnitChooser } from "../../components/englishStudy/EnglishStudyFrame";
 import { useActivityTitle } from "../../context/ActivityContext";
 import { ENGLISH_PRACTICE_READINGS } from "../../data/englishReadings";
 import { creditLineOf, glossaryWordOf, originOf, passageWordCount, readingPassagesOf } from "../../lib/englishReading";
 import type { PassageOrigin, ReadingPassage } from "../../lib/englishReading";
-import type { ReadingResult } from "../../lib/englishReadingQuestions";
+import type { ReadingResult } from "../../lib/readingQuestions";
 import { useEnglishStudyScope } from "./useEnglishStudyScope";
 
 // English reading practice (/english/reading): real texts adapted to the level (with their credit), texts written for

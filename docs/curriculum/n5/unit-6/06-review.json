@@ -176,6 +176,28 @@
         ],
         "correct": "The weather",
         "explanation": "てんきは あまり よくなかったです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer went to Osaka by train.",
+        "answer": "not given",
+        "explanation": "The post never says how they travelled."
+      },
+      {
+        "type": "gap",
+        "sentence": "たべものは ___。",
+        "answers": [
+          "やすかったです",
+          "やすかった"
+        ],
+        "explanation": "たべものは やすかったです: the food was cheap."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence says something good about the hotel?",
+        "explanation": "ホテルは ふるかったですが、へやは きれいでした: old, but the room was clean.",
+        "paragraph": 1,
+        "sentence": 7
       }
     ]
   },

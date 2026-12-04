@@ -395,6 +395,9 @@ const lessons = [
         ["What did the writer's mother do?", "She sent a letter.", ["She gave a bag.", "She threw a party.", "She took photos."], "母{はは}が手紙{てがみ}を送{おく}ってくれました。"],
         ["What did the writer get from her older sister?", "A bag", ["A letter", "A cake", "A card"], "姉{あね}にはきれいなかばんをもらいました。"],
         ["What will the writer do next week?", "Send thank-you cards", ["Have another party", "Visit her mother", "Buy a bag"], "来週{らいしゅう}、みんなにおれいのカードを送{おく}ります。"],
+        { type: "true-false", statement: "Lee took photos at the party.", answer: "true", explanation: "リーさんがみんなの写真{しゃしん}をとってくれました。" },
+        { type: "gap", sentence: "わたしはみんなに___をあげました。", answers: ["ケーキ"], explanation: "わたしはみんなにケーキをあげました: I gave everyone cake." },
+        { type: "evidence", prompt: "Which sentence shows who held the party?", find: "パーティーをしてくれました", explanation: "友{とも}だちがレストランでパーティーをしてくれました: my friends threw it for me." },
       ],
     },
     practice: [

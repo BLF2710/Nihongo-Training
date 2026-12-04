@@ -177,6 +177,30 @@
         ],
         "correct": "The writer ate all the cake.",
         "explanation": "ケーキをぜんぶ<ruby>食<rt>た</rt></ruby>べてしまって."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these in the order they happened.",
+        "steps": [
+          "The writer cleaned and cooked",
+          "The writer set out the plates",
+          "Friends arrived in kimono",
+          "The writer ate all the cake"
+        ],
+        "explanation": "きのうそうじして<ruby>料理<rt>りょうり</rt></ruby>をつくっておきました → <ruby>朝<rt>あさ</rt></ruby>おさらをならべて → <ruby>友<rt>とも</rt></ruby>だちは<ruby>着物<rt>きもの</rt></ruby>を<ruby>着<rt>き</rt></ruby>て<ruby>来<rt>き</rt></ruby>ました → ケーキをぜんぶ<ruby>食<rt>た</rt></ruby>べてしまいました."
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer owns a kimono.",
+        "answer": "false",
+        "explanation": "<ruby>着<rt>き</rt></ruby>てみたかったですが、<ruby>持<rt>も</rt></ruby>っていません: they don't have one."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows the writer's plan for next year?",
+        "explanation": "<ruby>来年<rt>らいねん</rt></ruby>はレンタルしてみようと<ruby>思<rt>おも</rt></ruby>います: next year they'll try renting one.",
+        "paragraph": 1,
+        "sentence": 7
       }
     ]
   },

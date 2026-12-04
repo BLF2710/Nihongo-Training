@@ -411,6 +411,9 @@ const lessons = [
         ["Has the writer been to Hokkaido before?", "No, never", ["Yes, once", "Yes, many times", "It does not say"], "いった ことが ありません。"],
         ["What does the writer want to do after seeing the park?", "Bathe in a hot spring", ["Climb a mountain", "Go fishing", "Drive a car"], "それから、おんせんに はいりたいです。"],
         ["Why are they going by car?", "The friend can drive.", ["The train is slow.", "The writer likes cars.", "The car is new."], "ともだちは くるまを うんてんする ことが できますから。"],
+        { type: "true-false", statement: "The writer's friend lives in Hokkaido.", answer: "not given", explanation: "The message never says where the friend lives." },
+        { type: "gap", sentence: "ほっかいどうは にほんの ___に あります。", answers: ["きた"], explanation: "にほんの きたに あります: it is in the north of Japan." },
+        { type: "evidence", prompt: "Which sentence shows this is the writer's first trip to Hokkaido?", find: "いった ことが ありません", explanation: "いった ことが ありません: I have never been." },
       ],
     },
     practice: [

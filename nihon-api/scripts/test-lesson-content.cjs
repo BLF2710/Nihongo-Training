@@ -147,3 +147,71 @@ test("a reading needs a known kind", () => {
   const content = trackSample(); content.reading.kind = "poem";
   assert.deepEqual(englishErrorsOf(content), [`reading: kind: must be one of: ${ENGLISH_READING_KINDS.join(", ")}`]);
 });
+
+// A Japanese review lesson's reading questions: the kinds of the English course, checked against the passage.
+const japaneseReading = require("../src/content/japaneseReading");
+const readingLesson = () => structuredClone(editable(lessons.find(lesson => lesson.reading && lesson.reading.text.includes("。"))));
+const withReadingQuestion = question => { const content = readingLesson(); content.reading.questions.push(question); return content; };
+const firstSentence = text => japaneseReading.japaneseSentences(japaneseReading.japaneseParagraphs(text)[0])[0];
+
+test("the API's reading question kinds are the course's", () => {
+  const source = require("node:fs").readFileSync(require("node:path").join(__dirname, "../../shared/course/readingQuestions.ts"), "utf8");
+  const listOf = name => [...source.slice(source.indexOf(`${name} = [`)).split("]")[0].matchAll(/"([^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual([[...japaneseReading.READING_QUESTION_TYPES], [...japaneseReading.TRUE_FALSE_ANSWERS]], [listOf("READING_QUESTION_TYPES"), listOf("TRUE_FALSE_ANSWERS")]);
+});
+
+test("the API splits passages into sentences with the site's own code", () => {
+  const fs = require("node:fs"), path = require("node:path");
+  // From the bracket constants to the end of japaneseSentences, comments left out.
+  const splitterOf = file => {
+    const source = fs.readFileSync(path.join(__dirname, file), "utf8");
+    const block = source.slice(source.indexOf("const OPENING"), source.indexOf("\n}\n", source.indexOf("function japaneseSentences")));
+    return block.split("\n").filter(line => !/^\s*(\/\/|\/\*\*|\*)/.test(line) && line.trim()).join("\n");
+  };
+  assert.equal(splitterOf("../src/content/japaneseReading.ts"), splitterOf("../../nihon-web/src/lib/japaneseReadingText.ts"));
+});
+
+test("a sentence does not end at a 。 inside quotation brackets", () => {
+  assert.deepEqual(japaneseReading.japaneseSentences("医者は「かぜでしょう。休んでください」と言いました。明日休みます。"),
+    ["医者は「かぜでしょう。休んでください」と言いました。", "明日休みます。"]);
+});
+
+test("a multiple-choice reading question keeps its old shape, with no type added", () => {
+  const content = readingLesson();
+  const result = parseLessonContent(content);
+  assert.equal(result.ok, true);
+  assert.deepEqual(result.content.reading.questions[0], content.reading.questions[0]);
+});
+
+test("a reading passage may ask true / false, gap, order and evidence questions", () => {
+  const content = readingLesson();
+  const word = content.reading.text.replace(/<[^>]+>/g, "").slice(0, 2);
+  content.reading.questions.push(
+    { type: "true-false", statement: "The writer is happy.", answer: "not given", explanation: "" },
+    { type: "gap", sentence: `___ is in the text.`, answers: [word], explanation: "" },
+    { type: "order", prompt: "Put in order.", steps: ["a", "b", "c"], explanation: "" },
+    { type: "evidence", prompt: "Which sentence?", paragraph: 1, sentence: 1, explanation: "" },
+  );
+  const result = parseLessonContent(content);
+  assert.equal(result.ok, true, result.ok ? "" : result.errors.join("; "));
+  assert.deepEqual(result.content.reading.questions.slice(-4).map(question => question.type), ["true-false", "gap", "order", "evidence"]);
+});
+
+/** Where withReadingQuestion() puts its question: after the lesson's own questions, counted from 1. */
+const addedQuestion = () => `reading: questions ${readingLesson().reading.questions.length + 1}`;
+
+test("a gap's answer must be in the passage, as written or as read", () => {
+  const errors = errorsOf(withReadingQuestion({ type: "gap", sentence: "___", answers: ["ぜったいにない言葉"], explanation: "" }));
+  assert.deepEqual(errors, [`${addedQuestion()}: answers: "ぜったいにない言葉" is not in the passage`]);
+});
+
+test("an evidence question must point at a sentence the passage has", () => {
+  const errors = errorsOf(withReadingQuestion({ type: "evidence", prompt: "Which?", paragraph: 1, sentence: 99, explanation: "" }));
+  assert.deepEqual(errors, [`${addedQuestion()}: sentence: the passage has no sentence 99 in paragraph 1`]);
+  assert.ok(firstSentence(readingLesson().reading.text));
+});
+
+test("an unknown reading question kind is refused", () => {
+  assert.deepEqual(errorsOf(withReadingQuestion({ type: "essay", prompt: "Write.", explanation: "" })),
+    [`${addedQuestion()}: type: must be one of choice, true-false, gap, order, evidence`]);
+});

@@ -1,14 +1,14 @@
-import { useMemo, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import type { KeyboardEvent, PointerEvent } from "react";
-import type { ListeningLine } from "../../../../shared/course/english/schema.ts";
-import { fractionBefore, lineAtFraction, lineWeightsOf } from "../../lib/listeningTimeline";
+import type { ListeningLine } from "../../../../shared/course/listening.ts";
+import { fractionBefore, lineAtFraction } from "../../lib/listeningTimeline";
 
-type TimelineProps = { lines: readonly ListeningLine[]; lineIndex: number; isPlaying: boolean; onSeek: (lineIndex: number) => void };
+/** `weights` is each line's share of the bar (lib/listeningTimeline.ts and its Japanese counterpart work them out). */
+type TimelineProps = { lines: readonly ListeningLine[]; weights: readonly number[]; lineIndex: number; isPlaying: boolean; onSeek: (lineIndex: number) => void };
 
 /** The script's progress bar: a segment per line, filled up to the line being read. Clicking or dragging along it
  *  moves to the line there; as a slider it also takes the arrow keys (a line at a time), Home and End. */
-export function ScriptTimeline({ lines, lineIndex, isPlaying, onSeek }: TimelineProps) {
-  const weights = useMemo(() => lineWeightsOf(lines), [lines]);
+export function ScriptTimeline({ lines, weights, lineIndex, isPlaying, onSeek }: TimelineProps) {
   const track = useRef<HTMLDivElement>(null);
   // While dragging, the bar shows where the drag is; the seek happens when it is let go.
   const [draggedLine, setDraggedLine] = useState<number | null>(null);

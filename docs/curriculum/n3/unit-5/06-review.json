@@ -177,6 +177,30 @@
         ],
         "correct": "Giving thanks to the gods",
         "explanation": "かみさまにかんしゃするという<ruby>意味<rt>いみ</rt></ruby>."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these in the order they happened.",
+        "steps": [
+          "The writer borrowed a yukata",
+          "The writer danced with the townspeople",
+          "Fireworks lit up the sky",
+          "The writer read about festival history"
+        ],
+        "explanation": "ゆかたを<ruby>借<rt>か</rt></ruby>りて → おどりました → <ruby>夜<rt>よる</rt></ruby>には<ruby>花火<rt>はなび</rt></ruby> → <ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ってから<ruby>調<rt>しら</rt></ruby>べました."
+      },
+      {
+        "type": "true-false",
+        "statement": "This was the writer's first Japanese festival.",
+        "answer": "true",
+        "explanation": "<ruby>初<rt>はじ</rt></ruby>めての<ruby>日本<rt>にほん</rt></ruby>の<ruby>祭<rt>まつ</rt></ruby>りでした。"
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows the writer wants to go again?",
+        "explanation": "<ruby>来年<rt>らいねん</rt></ruby>も、ぜひ<ruby>行<rt>い</rt></ruby>きたいです。",
+        "paragraph": 1,
+        "sentence": 9
       }
     ]
   },

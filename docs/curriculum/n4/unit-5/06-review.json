@@ -177,6 +177,29 @@
         ],
         "correct": "A passport",
         "explanation": "パスポートもとらなければなりません。"
+      },
+      {
+        "type": "order",
+        "prompt": "Put the writer's plans in order.",
+        "steps": [
+          "Save money from a part-time job",
+          "Buy a plane ticket",
+          "Study in Canada for a year"
+        ],
+        "explanation": "Now: ちょきんしています → next month: きっぷを<ruby>買<rt>か</rt></ruby>う → next spring: カナダでりゅうがく."
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer works at the restaurant on Sundays.",
+        "answer": "false",
+        "explanation": "<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>休<rt>やす</rt></ruby>むつもりです: they intend to rest on Sundays."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows how the writer practises English?",
+        "explanation": "ときどき<ruby>友<rt>とも</rt></ruby>だちとえいごで<ruby>話<rt>はな</rt></ruby>しています: they talk with friends in English.",
+        "paragraph": 1,
+        "sentence": 4
       }
     ]
   },

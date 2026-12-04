@@ -9,8 +9,9 @@ import { useActivityTitle } from "../../context/ActivityContext";
 import { buildEnglishListeningRound, buildEnglishSpeakingRound, ENGLISH_SKILL_SECTIONS, hasSkillMaterial, skillMaterialOf } from "../../lib/englishSkillRounds";
 import type { EnglishSkill, EnglishSkillMaterial, EnglishSkillSection } from "../../lib/englishSkillRounds";
 import { supportsEnglishSpeech } from "../../services/englishSpeech";
-import { supportsSpeechRecognition } from "../../services/japaneseSpeechRecognition";
 import { useCompletedLessonIds } from "./useCompletedLessonIds";
+import { useEnglishSpeechChecker } from "../../components/englishStudy/useEnglishSpeechChecker";
+import type { EnglishSpeechChecker } from "../../components/englishStudy/useEnglishSpeechChecker";
 import { useEnglishStudyScope } from "./useEnglishStudyScope";
 
 // English listening and speaking (/english/listening, /english/speaking): rounds made from the words, example
@@ -34,7 +35,7 @@ export default function EnglishSkillPage({ skill }: { skill: EnglishSkill }) {
   const material = useMemo(() => skillMaterialOf(completed ? lessons.filter(lesson => completed.has(lesson.id)) : []), [completed, lessons]);
   const [section, setSection] = useState<EnglishSkillSection>("vocabulary");
   const [round, setRound] = useState(0);
-  const canHear = supportsEnglishSpeech(), canCheck = supportsSpeechRecognition();
+  const canHear = supportsEnglishSpeech(), checker = useEnglishSpeechChecker();
   // What a finished round is saved as: the unit practised, or the whole level.
   const scope = unitId === "all" ? `english-${level.toLowerCase()}` : unitId;
 
@@ -48,16 +49,16 @@ export default function EnglishSkillPage({ skill }: { skill: EnglishSkill }) {
         <button key={key} type="button" aria-pressed={section === key} disabled={!hasSkillMaterial(material, key)} onClick={() => { setSection(key); setRound(value => value + 1); }} className={tab(section === key)}>{label}</button>)}
       </div>
       {!canHear && <p role="alert" className="mb-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">This browser can't read English aloud, so {skill === "listening" ? "listening practice won't work here" : "you can't hear the model pronunciation"}.</p>}
-      {skill === "speaking" && !canCheck && <p role="alert" className="mb-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">This browser can't recognise speech, so your speaking isn't checked here. Use Chrome or Edge with a microphone to have it checked.</p>}
-      <SkillRound key={`${unitId}:${section}:${round}`} skill={skill} material={material} section={section} scope={scope} canCheck={canCheck} onAgain={() => setRound(value => value + 1)} />
+      {skill === "speaking" && checker === "none" && <p role="alert" className="mb-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">This browser can't recognise speech, so your speaking isn't checked here. Use Chrome or Edge with a microphone to have it checked.</p>}
+      <SkillRound key={`${unitId}:${section}:${round}`} skill={skill} material={material} section={section} scope={scope} checker={checker} onAgain={() => setRound(value => value + 1)} />
     </>}
   </EnglishStudyFrame>;
 }
 
-type RoundProps = { skill: EnglishSkill; material: EnglishSkillMaterial; section: EnglishSkillSection; scope: string; canCheck: boolean; onAgain: () => void };
+type RoundProps = { skill: EnglishSkill; material: EnglishSkillMaterial; section: EnglishSkillSection; scope: string; checker: EnglishSpeechChecker; onAgain: () => void };
 
 /** One round: its exercises are drawn once, when it starts; a new round remounts it with a fresh draw. */
-function SkillRound({ skill, material, section, scope, canCheck, onAgain }: RoundProps) {
+function SkillRound({ skill, material, section, scope, checker, onAgain }: RoundProps) {
   const [listening] = useState(() => skill === "listening" ? buildEnglishListeningRound(material, section) : []);
   const [speaking] = useState(() => skill === "speaking" ? buildEnglishSpeakingRound(material, section) : []);
   const [results, setResults] = useState<boolean[]>([]);
@@ -83,6 +84,6 @@ function SkillRound({ skill, material, section, scope, canCheck, onAgain }: Roun
   return <>
     <p className="mb-2 flex justify-between text-sm font-semibold text-gray-600"><span>{index + 1} / {total}</span><span>{correct} correct</span></p>
     {listening[index] && <EnglishListeningCard key={listening[index].id} exercise={listening[index]} isLast={isLast} onDone={record} />}
-    {speaking[index] && <EnglishSpeakingCard key={speaking[index].id} exercise={speaking[index]} isLast={isLast} canCheck={canCheck} onDone={record} />}
+    {speaking[index] && <EnglishSpeakingCard key={speaking[index].id} exercise={speaking[index]} isLast={isLast} checker={checker} onDone={record} />}
   </>;
 }

@@ -22,6 +22,7 @@ import avatarRoutes from "./routes/avatar.routes";
 import quizRoutes from "./routes/quiz.routes";
 import reviewRoutes from "./routes/review.routes";
 import siteRoutes from "./routes/site.routes";
+import { createDefaultEnglishPronunciationRouter } from "./routes/english-pronunciation.routes";
 import { createDefaultSpeakingTestRouter, SPEAKING_BODY_LIMIT } from "./routes/speaking-test.routes";
 import srsRoutes from "./routes/srs.routes";
 import statisticsRoutes from "./routes/statistics.routes";
@@ -40,6 +41,7 @@ export function createApp() {
   app.use(cors({ origin: settings.corsOrigins, maxAge: 600 }));
   // Spoken answers carry a recording; every other route keeps the default body limit.
   app.use("/api/speaking-tests", express.json({ limit: SPEAKING_BODY_LIMIT }));
+  app.use("/api/english-pronunciation", express.json({ limit: SPEAKING_BODY_LIMIT }));
   app.use(express.json());
 
   // Admin and site routes stay reachable while an activity is disabled.
@@ -75,6 +77,7 @@ export function createApp() {
   app.use("/api", communicationRoutes);
   app.use("/api", friendRoutes);
   app.use("/api/speaking-tests", createDefaultSpeakingTestRouter());
+  app.use("/api/english-pronunciation", createDefaultEnglishPronunciationRouter());
 
   return app;
 }

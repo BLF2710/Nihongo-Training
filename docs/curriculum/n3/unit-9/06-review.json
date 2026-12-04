@@ -177,6 +177,28 @@
         ],
         "correct": "Take their rubbish home",
         "explanation": "ごみを<ruby>持<rt>も</rt></ruby>ち<ruby>帰<rt>かえ</rt></ruby>るようご<ruby>協力<rt>きょうりょく</rt></ruby>ください."
+      },
+      {
+        "type": "true-false",
+        "statement": "Tourists visit Yamakawa only in spring.",
+        "answer": "false",
+        "explanation": "<ruby>一年<rt>いちねん</rt></ruby>を<ruby>通<rt>とお</rt></ruby>して<ruby>観光客<rt>かんこうきゃく</rt></ruby>がおとずれ: all year round."
+      },
+      {
+        "type": "gap",
+        "sentence": "さくらの<ruby>季節<rt>きせつ</rt></ruby>には、<ruby>城<rt>しろ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>の___が<ruby>人<rt>ひと</rt></ruby>でいっぱいになる。",
+        "answers": [
+          "公園⁠",
+          "こうえん"
+        ],
+        "explanation": "<ruby>城<rt>しろ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>の<ruby>公園<rt>こうえん</rt></ruby>: the park in front of the castle."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows the city is working with residents?",
+        "explanation": "<ruby>市民<rt>しみん</rt></ruby>と<ruby>共<rt>とも</rt></ruby>に<ruby>解決<rt>かいけつ</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えている。",
+        "paragraph": 1,
+        "sentence": 5
       }
     ]
   },

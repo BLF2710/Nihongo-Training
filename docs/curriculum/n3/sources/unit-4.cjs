@@ -401,6 +401,9 @@ const lessons = [
         ["What was the most common difficulty?", "Prices", ["The weather", "Transport", "Making friends"], "一番{いちばん}多{おお}かった答{こた}えは「物{もの}の値段{ねだん}」."],
         ["What did many students like?", "Convenient transport and quiet, clean towns", ["Cheap food", "Hot summers", "Cold winters"], "交通{こうつう}が便利{べんり}なだけでなく、町{まち}が静{しず}かできれい."],
         ["What happens the longer students live in Japan?", "They get used to it and enjoy it more.", ["They want to go home.", "They spend more money.", "They stop studying."], "住{す}めば住{す}むほど、生活{せいかつ}に慣{な}れて、楽{たの}しくなる."],
+        { type: "true-false", statement: "Students from hot countries said Japanese winters were too cold.", answer: "true", explanation: "暑{あつ}い国{くに}から来{き}た人{ひと}は、日本{にほん}の冬{ふゆ}は寒{さむ}すぎると言{い}っていました。" },
+        { type: "gap", sentence: "日本{にほん}は物{もの}が高{たか}いと答{こた}えた人{ひと}が___以上{いじょう}いました。", answers: ["半分{-}", "はんぶん"], explanation: "半分{はんぶん}以上{いじょう}: more than half." },
+        { type: "evidence", prompt: "Which sentence shows how many students were asked?", find: "百人", explanation: "留学生{りゅうがくせい}百人{ひゃくにん}に聞{き}きました: a hundred students." },
       ],
     },
     practice: [

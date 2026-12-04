@@ -176,6 +176,27 @@
         ],
         "correct": "Show your bag",
         "explanation": "かばんは いりぐちで みせて ください。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The library is open on Mondays.",
+        "answer": "false",
+        "explanation": "げつようびは やすみです: it is closed on Mondays."
+      },
+      {
+        "type": "gap",
+        "sentence": "でんわは ___ はなして ください。",
+        "answers": [
+          "そとで"
+        ],
+        "explanation": "そとで はなして ください: please talk outside."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which line tells you when the library closes?",
+        "explanation": "ごぜん くじから ごご ろくじまで: it closes at 6 p.m.",
+        "paragraph": 2,
+        "sentence": 1
       }
     ]
   },

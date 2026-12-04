@@ -401,6 +401,9 @@ const lessons = [
         ["What is inconvenient about country life?", "There are few shops and you need a car.", ["It's too noisy.", "The rent is high.", "There are no farmers."], "店{みせ}が少{すく}なく、車{くるま}がないと不便{ふべん}です."],
         ["What did the writer get in exchange for lower pay?", "Cheaper rent and food", ["A bigger house", "More holidays", "A car"], "そのかわりに、家賃{やちん}や食費{しょくひ}はとても安{やす}くなりました."],
         ["What was the festival like?", "Lively, despite the heavy rain", ["Cancelled because of rain", "Quiet, with few people", "Only for young couples"], "大雨{おおあめ}にもかかわらず、たくさんの人{ひと}が参加{さんか}しました."],
+        { type: "true-false", statement: "The writer earns more now than in Tokyo.", answer: "false", explanation: "給料{きゅうりょう}は東京{とうきょう}にいた頃{ころ}より低{ひく}くなりました: the pay is lower." },
+        { type: "gap", sentence: "村{むら}の人口{じんこう}は___一方{いっぽう}です。", answers: ["減{-}る", "へる"], explanation: "減{へ}る一方{いっぽう}: keeps falling." },
+        { type: "evidence", prompt: "Which sentence shows the neighbours are generous?", find: "農家", explanation: "近所{きんじょ}の農家{のうか}の人{ひと}が、野菜{やさい}や果物{くだもの}をよく持{も}ってきてくれます。" },
       ],
     },
     practice: [
