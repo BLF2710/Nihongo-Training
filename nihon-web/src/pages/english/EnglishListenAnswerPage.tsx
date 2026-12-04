@@ -4,6 +4,8 @@ import type { PracticeListening } from "../../../../shared/course/english/schema
 import { readingSegments } from "../../../../shared/course/english/readingText.ts";
 import { recordPractice } from "../../api/activity";
 import { ChosenWordPanel, SummaryDetails } from "../../components/englishLesson/ReadingArticle";
+import { BackLineIcon, ForwardLineIcon, PauseIcon, PlayIcon } from "../../components/englishListening/PlayerIcons";
+import { ScriptTimeline } from "../../components/englishListening/ScriptTimeline";
 import { ReadingQuestionDeck } from "../../components/englishReading/ReadingQuestionDeck";
 import { ALL_UNITS, EmptyNotice, EnglishStudyFrame, focusRing, UnitChooser } from "../../components/englishStudy/EnglishStudyFrame";
 import { SkillSwitch } from "../../components/englishStudy/SkillSwitch";
@@ -24,7 +26,8 @@ import { useScriptPlayer } from "./useScriptPlayer";
 
 const SCRIPT_PARAM = "script";
 const primary = `rounded-xl bg-emerald-600 px-4 py-2 font-bold text-white hover:bg-emerald-700 disabled:opacity-50 ${focusRing}`;
-const secondary = `rounded-xl border border-gray-200 bg-white px-3 py-2 text-sm font-bold hover:border-emerald-400 ${focusRing}`;
+const skipButton = `flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 bg-white text-emerald-800 hover:border-emerald-400 disabled:opacity-40 ${focusRing}`;
+const playButton = "flex min-w-32 items-center justify-center gap-2";
 
 export default function EnglishListenAnswerPage() {
   useActivityTitle("English listening");
@@ -131,14 +134,16 @@ type Player = ReturnType<typeof useScriptPlayer>;
 type Speed = { isSlower: boolean; onSlower: (isSlower: boolean) => void };
 type PlayerProps = { script: PracticeListening; player: Player; speed: Speed };
 
-/** Play or pause, from the start, and the slower speed. */
+/** Back a line, play or pause, forward a line, and the slower speed. */
 function PlayerControls({ player, speed }: Omit<PlayerProps, "script">) {
-  const { lineIndex, isPlaying, hasHeardAll, play, restart, stop } = player;
+  const { lineIndex, isPlaying, isAtEnd, play, pause, skip } = player;
+  const canSpeak = supportsEnglishSpeech();
   return <div className="flex flex-wrap items-center gap-2">
+    <button type="button" onClick={() => skip(-1)} disabled={!canSpeak || lineIndex === 0} aria-label="Back a line" title="Back a line" className={skipButton}><BackLineIcon /></button>
     {isPlaying
-      ? <button type="button" onClick={stop} className={primary}>■ Pause</button>
-      : <button type="button" onClick={play} disabled={!supportsEnglishSpeech()} className={primary}>▶ {lineIndex > 0 ? "Carry on" : hasHeardAll ? "Play again" : "Play"}</button>}
-    <button type="button" onClick={restart} disabled={!supportsEnglishSpeech()} className={secondary}>↺ From the start</button>
+      ? <button type="button" onClick={pause} className={`${primary} ${playButton}`}><PauseIcon /> Pause</button>
+      : <button type="button" onClick={play} disabled={!canSpeak} className={`${primary} ${playButton}`}><PlayIcon /> {isAtEnd ? "Play again" : "Play"}</button>}
+    <button type="button" onClick={() => skip(1)} disabled={!canSpeak || isAtEnd} aria-label="Forward a line" title="Forward a line" className={skipButton}><ForwardLineIcon /></button>
     <label className="flex items-center gap-2 text-sm font-semibold text-gray-700">
       <input type="checkbox" checked={speed.isSlower} onChange={event => speed.onSlower(event.target.checked)} className="h-4 w-4 accent-emerald-600" /> Slower
     </label>
@@ -147,9 +152,8 @@ function PlayerControls({ player, speed }: Omit<PlayerProps, "script">) {
 
 /** Plays the script with the words hidden: who is speaking, how far through it is, and a slower speed. */
 function ScriptPlayer({ script, player, speed }: PlayerProps) {
-  const { lineIndex, isPlaying, hasHeardAll } = player;
+  const { lineIndex, isPlaying } = player;
   const speaking = isPlaying ? script.lines[lineIndex]?.speaker : undefined;
-  const lineNumber = isPlaying || lineIndex > 0 ? lineIndex + 1 : 0;
 
   return <section aria-labelledby="script-title" className="rounded-2xl border border-gray-200 bg-white p-3 sm:p-4">
     <p className="text-xs font-bold uppercase text-emerald-700">🎧 {script.kind}</p>
@@ -160,22 +164,21 @@ function ScriptPlayer({ script, player, speed }: PlayerProps) {
         {speaker.voice === "female" ? "👩" : "👨"} {speaker.name}{speaking === speaker.name && <span className="sr-only"> (speaking)</span>}
       </li>)}
     </ul>
-    <div className="mt-3"><PlayerControls player={player} speed={speed} /></div>
-    <div className="mt-3">
-      <p aria-live="polite" className="text-sm text-gray-600">{lineNumber ? `Line ${lineNumber} of ${script.lines.length}` : `${script.lines.length} lines`}{hasHeardAll && !isPlaying ? " · heard to the end" : ""}</p>
-      <div aria-hidden="true" className="mt-1 h-2 overflow-hidden rounded-full bg-gray-100">
-        <div className="h-full rounded-full bg-emerald-500 transition-all" style={{ width: `${(lineNumber / script.lines.length) * 100}%` }} />
-      </div>
-    </div>
+    <div className="mt-2"><ScriptTimeline lines={script.lines} lineIndex={lineIndex} isPlaying={isPlaying} onSeek={player.seek} /></div>
+    <div className="mt-1"><PlayerControls player={player} speed={speed} /></div>
     <p className="mt-2 text-xs text-gray-500">Listen as many times as you like. The words appear once every question is answered.</p>
   </section>;
 }
 
-/** The player once the questions are answered: one row, so the transcript (which shows who speaks) has the room. */
+/** The player once the questions are answered: the bar and one row of controls, so the transcript (which shows who
+ *  speaks) has the room. */
 function CompactPlayer({ script, player, speed }: PlayerProps) {
-  return <section aria-labelledby="script-title" className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-gray-200 bg-white p-2.5 sm:p-3">
-    <h2 id="script-title" lang="en-GB" className="font-black">{script.title}</h2>
-    <PlayerControls player={player} speed={speed} />
+  return <section aria-labelledby="script-title" className="rounded-2xl border border-gray-200 bg-white px-3 py-2">
+    <ScriptTimeline lines={script.lines} lineIndex={player.lineIndex} isPlaying={player.isPlaying} onSeek={player.seek} />
+    <div className="flex flex-wrap items-center justify-between gap-2">
+      <h2 id="script-title" lang="en-GB" className="font-black">{script.title}</h2>
+      <PlayerControls player={player} speed={speed} />
+    </div>
   </section>;
 }
 

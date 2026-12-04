@@ -7,6 +7,7 @@ import { languageStyleClass } from "../src/lib/languageStyle.ts";
 import { courseOfUnit, unitReviewHref } from "../src/lib/unitAssessments.ts";
 import { creditLineOf, originOf, readingPassagesOf } from "../src/lib/englishReading.ts";
 import { britishVoicesOf, castSpeakers, voiceKindOf } from "../src/lib/englishVoices.ts";
+import { fractionBefore, lineAtFraction, lineWeightsOf } from "../src/lib/listeningTimeline.ts";
 import { checkEvidence, checkGap, checkOrder, checkTrueFalse, correctAnswerOf } from "../src/lib/englishReadingQuestions.ts";
 import { matchEnglishSpeech, speechScore, speechWords } from "../src/lib/englishSpeechMatch.ts";
 import { buildEnglishListeningRound, buildEnglishSpeakingRound, ENGLISH_ROUND_SIZE, hasSkillMaterial, skillMaterialOf } from "../src/lib/englishSkillRounds.ts";
@@ -365,4 +366,18 @@ test("two speakers sharing the only voice are told apart by pitch", () => {
 test("with no British voice, speakers still differ in pitch", () => {
   const cast = castSpeakers(couple, [{ name: "Alex", lang: "en-US" }]);
   assert.deepEqual([cast.Tom.voiceName, cast.Lan.voiceName, cast.Tom.pitch < cast.Lan.pitch], [null, null, true]);
+});
+
+const timelineLines = [{ speaker: "A", text: "One two." }, { speaker: "B", text: "Three four five six [[seven]] eight." }];
+
+test("a longer line takes a bigger share of the listening bar, counted without its marks", () => {
+  assert.deepEqual(lineWeightsOf(timelineLines), [2, 6]);
+});
+
+test("a line starts on the bar after the lines before it", () => {
+  assert.deepEqual([fractionBefore([2, 6], 0), fractionBefore([2, 6], 1), fractionBefore([2, 6], 2)], [0, 0.25, 1]);
+});
+
+test("a point on the bar lands on the line whose segment holds it, and the ends stay on the bar", () => {
+  assert.deepEqual([0.1, 0.25, 0.9, -1, 2].map(fraction => lineAtFraction([2, 6], fraction)), [0, 1, 1, 0, 1]);
 });

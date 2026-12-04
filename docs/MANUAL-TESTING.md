@@ -17,8 +17,12 @@ Added 2026-12-04. 24 scripts (A2–C1, one per unit), read aloud with browser vo
       and C1 Unit 3 (the panel): each of the three should sound different (by voice or at least by pitch).
 - [ ] **One voice only.** Firefox, or a phone: the speakers should still be told apart by pitch, and nothing breaks.
 - [ ] **Playback.** Play reads the lines one after another without gaps or skipped lines; the speaker's name lights
-      up; "Line N of M" and the bar move; Pause, then "Carry on", resumes from the same line; "From the start"
-      restarts; leaving the page stops the voice.
+      up and the bar fills (the line being read pulses); Pause, then Play, resumes from the start of the same line;
+      leaving the page stops the voice.
+- [ ] **Progress bar.** Clicking or dragging along the bar jumps to that line, both while playing (keeps playing from
+      there) and while paused. ⏮ / ⏭ move back or forward one line. With the bar focused (Tab), ←/→ move a line
+      and Home/End go to the start or end. At the end, Play becomes "Play again". Try dragging on a phone too.
+      Seeking is by line, not by second: browser voices can't start in the middle of a sentence.
 - [ ] **Slower.** Tick "Slower" mid-script: the next line is noticeably slower but still natural.
 - [ ] **Long lines.** The announcement (B1 Unit 3) and the talks (C1 Units 1 and 6) have long lines: Chrome
       sometimes stops speaking after ~15 seconds of one utterance. Check every line is read to the end.
