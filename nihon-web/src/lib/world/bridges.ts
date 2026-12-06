@@ -8,6 +8,11 @@ import type { Rect, Terrain, TownMap } from "../errands/townMap.ts";
  *  along that way its arch rises from and comes down to (none if it isn't carried over open water). */
 export type BridgeSpan = { at: Rect; runsAlong: "x" | "y"; arch: { from: number; to: number } | null };
 
+/** How a place's bridges look: the Japanese gardens' vermilion drum bridge, or a plain timber one, as an English
+ *  farm's footbridge is. */
+export const BRIDGE_LOOKS = ["drum", "timber"] as const;
+export type BridgeLook = typeof BRIDGE_LOOKS[number];
+
 const NEIGHBOURS = [{ x: 1, y: 0 }, { x: -1, y: 0 }, { x: 0, y: 1 }, { x: 0, y: -1 }] as const;
 
 /** The bridge tiles joined (side by side) to `start`, marking them seen. */

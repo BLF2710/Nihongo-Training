@@ -75,7 +75,12 @@ const VillagePage = lazy(() => import("./pages/VillagePage"));
 const WildRoutePage = lazy(() => import("./pages/WildRoutePage"));
 const IslandScenePage = lazy(() => import("./pages/IslandScenePage"));
 const EnglishIslandPage = lazy(() => import("./pages/EnglishIslandPage"));
+const EnglishMapPage = lazy(() => import("./pages/english/EnglishMapPage"));
+const EnglishQuietPlacePage = lazy(() => import("./pages/english/EnglishQuietPlacePage"));
 const EnglishTownPage = lazy(() => import("./pages/english/EnglishTownPage"));
+const SailPage = lazy(() => import("./pages/SailPage"));
+const KatakanaIslandPage = lazy(() => import("./pages/katakana/KatakanaIslandPage"));
+const KatakanaLoanwordsPage = lazy(() => import("./pages/katakana/KatakanaLoanwordsPage"));
 const WardrobePage = lazy(() => import("./pages/WardrobePage"));
 const SrsDeckPage = lazy(() => import("./pages/SrsDeckPage"));
 const SpeakingTestPage = lazy(() => import("./pages/SpeakingTestPage"));
@@ -159,7 +164,14 @@ function App() {
           <Route path="/village" element={signedInLazy("Loading the village…", <VillagePage />)} />
           <Route path="/wilds/:routeId" element={signedInLazy("Loading the wild path…", <WildRoutePage />)} />
           <Route path="/islands/:islandId" element={signedInLazy("Loading the island…", <IslandScenePage />)} />
-          <Route path="/english/island" element={signedInLazy("Loading the island…", <EnglishIslandPage />)} />
+          <Route path="/sail/:to" element={signedInLazy("Setting sail…", <SailPage />)} />
+          <Route path="/katakana" element={signedInLazy("Loading the Katakana island…", <KatakanaIslandPage />)} />
+          <Route path="/katakana/loanwords" element={signedInLazy("Loading the loanword market…", <KatakanaLoanwordsPage />)} />
+          <Route path="/english/map" element={signedInLazy("Loading map…", <EnglishMapPage />)} />
+          <Route path="/english/abbey" element={signedInLazy("Loading the abbey…", <EnglishQuietPlacePage key="abbey" placeId="abbey" />)} />
+          <Route path="/english/farmstead" element={signedInLazy("Loading the farmstead…", <EnglishQuietPlacePage key="farmstead" placeId="farmstead" />)} />
+          <Route path="/english/harbour" element={signedInLazy("Loading the harbour…", <EnglishQuietPlacePage key="harbour" placeId="harbour" />)} />
+          <Route path="/english/island" element={signedInLazy("Loading the village…", <EnglishIslandPage />)} />
           <Route path="/english/castle" element={signedInLazy("Loading the castle…", <EnglishTownPage key="castle" placeId="castle" />)} />
           <Route path="/english/market-square" element={signedInLazy("Loading the market square…", <EnglishTownPage key="market-square" placeId="market-square" />)} />
           <Route path="/english/vocabulary" element={signedInLazy("Loading vocabulary…", <EnglishVocabularyPage />)} />

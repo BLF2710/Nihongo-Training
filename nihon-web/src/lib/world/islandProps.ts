@@ -10,7 +10,8 @@ export type ShrinePropKind =
   | "torii" | "stone-lantern" | "komainu" | "taiko" | "temizuya" | "ema-rack" | "hokora" | "bell-tower" | "gate"
   | "paper-lantern" | "paper-lantern-unlit" | "lantern-string" | "nobori" | "nobori-tea" | "nobori-dango" | "tea-bench" | "yatai" | "rickshaw"
   | "watchtower" | "yukimi-lantern" | "bush"
-  | "rock-large" | "rock-medium" | "rock-small" | "rock-flat" | "rock-cluster" | "moss-mound" | "bush-small";
+  | "rock-large" | "rock-medium" | "rock-small" | "rock-flat" | "rock-cluster" | "moss-mound" | "bush-small"
+  | "rowing-boat";
 
 /** A shrine piece on its ground, facing the way its front looks (south, towards the viewer, unless said). */
 export type IslandProp = { kind: ShrinePropKind; at: Rect; facing?: Direction };
@@ -20,7 +21,11 @@ const WALKED_THROUGH: ReadonlySet<ShrinePropKind> = new Set<ShrinePropKind>(["to
 /** Pieces hung from the island's own lanterns, with no posts of their own. */
 const HUNG_FROM_LANTERNS: ReadonlySet<ShrinePropKind> = new Set<ShrinePropKind>(["lantern-string"]);
 
+/** Pieces that float on the water (a boat moored at a pier) rather than standing on the land. */
+const AFLOAT: ReadonlySet<ShrinePropKind> = new Set<ShrinePropKind>(["rowing-boat"]);
+
 export const propModel = (kind: ShrinePropKind): string => `prop:${kind}`;
+export const isAfloat = (prop: IslandProp): boolean => AFLOAT.has(prop.kind);
 export const isWalkedThrough = (prop: IslandProp): boolean => WALKED_THROUGH.has(prop.kind);
 
 /** The ground a piece takes up, which nobody can walk on: all of it, a gate's two pillar tiles, or none. */

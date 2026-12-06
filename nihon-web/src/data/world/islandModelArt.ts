@@ -30,7 +30,7 @@ export const ANIMATIONS_URL = `${MODEL_FOLDER}/${modelSizes.animations}`;
 
 /** `scale` shrinks or grows one model from the common scale (the castle, so it fits on screen); `facing` turns it
  *  (it faces south unless said). */
-type Standing = { scale?: number; isWalkable?: boolean; isMirrored?: boolean; facing?: Direction };
+type Standing = { scale?: number; isWalkable?: boolean; isMirrored?: boolean; facing?: Direction; isAfloat?: boolean };
 
 const isTurnedSideways = (facing: Direction | undefined) => facing === "left" || facing === "right";
 

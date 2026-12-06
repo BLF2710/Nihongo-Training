@@ -6,13 +6,18 @@ import type { Rect, Terrain, TownMap } from "../errands/townMap.ts";
 import type { Door } from "../village/villageDoors.ts";
 import type { RoofColour } from "../errands/village.ts";
 import type { WintrySide } from "./wintrySide.ts";
+import type { Resident } from "./townLife.ts";
+import type { CreatureSpot } from "./creatures.ts";
+import type { BridgeLook } from "./bridges.ts";
 
 /** A model standing on the island. `at` is the ground it takes up (nobody walks there unless `isWalkable`); the model
  *  stands centred on it, drawn `scale` tiles to a model unit. `isMirrored` flips it east to west, so a row of the same
  *  house doesn't look stamped. A building made for the islands takes its `roof` colour and the Japanese `sign` over its
- *  door from the island's content. `facing` turns a model to face that way (it faces south, the viewer, unless said). */
+ *  door from the island's content. `facing` turns a model to face that way (it faces south, the viewer, unless said).
+ *  `isAfloat` sets a boat or a ship on the water, its hull a little under the surface, rather than on the land. */
 export type ModelPlacement = {
   model: string; at: Rect; scale: number; isWalkable?: boolean; isMirrored?: boolean; roof?: RoofColour; sign?: string; facing?: Direction;
+  isAfloat?: boolean;
 };
 
 /** A villager standing on a tile, facing one way. */
@@ -44,6 +49,11 @@ export type Island3D = {
   isAboard?: boolean;
   /** The side where winter begins, if the island has one (see lib/world/wintrySide). */
   wintry?: WintrySide;
+  /** The people going about their day on the island (see lib/world/townLife), and its small creatures. */
+  residents?: readonly Resident[];
+  creatures?: readonly CreatureSpot[];
+  /** How its bridges look; the drum bridge unless said. */
+  bridgeLook?: BridgeLook;
 };
 
 /** A lantern that can be lit while the scene stands (as the village's are, as the day's errands get done): how it

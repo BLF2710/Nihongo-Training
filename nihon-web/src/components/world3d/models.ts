@@ -9,15 +9,19 @@ import { ANIMATIONS_URL, PERSON_TILES_PER_UNIT, modelUrl } from "../../data/worl
 import { centreOf, facingAngle } from "../../lib/world/islandModels.ts";
 import type { ModelPlacement } from "../../lib/world/islandModels.ts";
 import type { Direction, Vector } from "../../lib/errands/movement.ts";
+import { ACTIVITIES } from "../../lib/world/townLife.ts";
 import { Turning } from "./walkers.ts";
-import type { IslandWalker, Motion } from "./walkers.ts";
+import { WATER_LEVEL } from "./water.ts";
+import type { Doing, IslandWalker } from "./walkers.ts";
 
 export interface ModelMaker {
   standModel(placement: ModelPlacement): Promise<THREE.Object3D>;
   makePerson(model: string): Promise<IslandWalker>;
 }
 
-const MOTIONS: readonly Motion[] = ["idle", "walk", "run"];
+/** Every clip a person can play: moving about, and the residents' jobs (named as they are in the animations file;
+ *  a job with no clip of its own is played as standing idle). */
+const CLIP_NAMES: readonly Doing[] = ["idle", "walk", "run", ...ACTIVITIES];
 /** How long one motion blends into the next, in seconds. */
 const BLEND_SECONDS = 0.2;
 
@@ -32,23 +36,39 @@ export function castsShadows(object: THREE.Object3D): void {
   });
 }
 
-/** Stands a model (drawn facing south, at the scale it should stand) centred on its ground, its base on the land,
- *  turned the way its placement faces. */
+/** How far a boat's or a ship's keel lies under the water, in tiles. */
+const KEEL_DEPTH = 0.08;
+
+/** Stands a model (drawn facing south, at the scale it should stand) centred on its ground, its base on the land (or,
+ *  afloat, its keel in the water), turned the way its placement faces. */
 export function standOnGround(model: THREE.Object3D, placement: ModelPlacement): THREE.Object3D {
   model.rotation.y = facingAngle(placement.facing ?? "down");
   model.updateMatrixWorld(true);
   const box = new THREE.Box3().setFromObject(model);
   const centre = centreOf(placement);
-  model.position.set(centre.x - (box.min.x + box.max.x) / 2, -box.min.y, centre.y - (box.min.z + box.max.z) / 2);
+  const base = placement.isAfloat ? WATER_LEVEL - KEEL_DEPTH : 0;
+  model.position.set(centre.x - (box.min.x + box.max.x) / 2, base - box.min.y, centre.y - (box.min.z + box.max.z) / 2);
   castsShadows(model);
   return model;
+}
+
+/** The shape of a prepared model that is one mesh (an animal), as one geometry with its vertex colours. */
+export async function loadModelShape(model: string): Promise<THREE.BufferGeometry> {
+  const url = modelUrl(model);
+  const gltf = await new GLTFLoader().loadAsync(url).catch((error: unknown) => { throw new ModelLoadError(url, error); });
+  const meshes: THREE.Mesh[] = [];
+  gltf.scene.traverse(part => { if (part instanceof THREE.Mesh) meshes.push(part); });
+  const [mesh] = meshes;
+  if (!mesh) throw new ModelLoadError(url, new Error("It holds no mesh."));
+  mesh.updateWorldMatrix(true, false);
+  return mesh.geometry.clone().applyMatrix4(mesh.matrixWorld);
 }
 
 /** Makes models and people from the prepared glTF files, loading each file once however often it stands. */
 export class GltfModelMaker implements ModelMaker {
   private readonly loader = new GLTFLoader();
   private readonly loaded = new Map<string, Promise<GLTF>>();
-  private motions: Promise<ReadonlyMap<Motion, THREE.AnimationClip>> | null = null;
+  private motions: Promise<ReadonlyMap<Doing, THREE.AnimationClip>> | null = null;
 
   async standModel(placement: ModelPlacement): Promise<THREE.Object3D> {
     const model = (await this.load(modelUrl(placement.model))).scene.clone();
@@ -69,9 +89,9 @@ export class GltfModelMaker implements ModelMaker {
     return loading;
   }
 
-  /** The idle, walk and run clips every person's skeleton shares. */
-  private loadMotions(): Promise<ReadonlyMap<Motion, THREE.AnimationClip>> {
-    this.motions ??= this.load(ANIMATIONS_URL).then(({ animations }) => new Map(MOTIONS.flatMap(motion => {
+  /** The clips every person's skeleton shares. */
+  private loadMotions(): Promise<ReadonlyMap<Doing, THREE.AnimationClip>> {
+    this.motions ??= this.load(ANIMATIONS_URL).then(({ animations }) => new Map(CLIP_NAMES.flatMap(motion => {
       const clip = animations.find(candidate => candidate.name === motion);
       return clip ? [[motion, clip] as const] : [];
     })));
@@ -83,11 +103,11 @@ export class GltfModelMaker implements ModelMaker {
 class GltfPerson implements IslandWalker {
   readonly root: THREE.Object3D;
   private readonly mixer: THREE.AnimationMixer;
-  private readonly actions = new Map<Motion, THREE.AnimationAction>();
+  private readonly actions = new Map<Doing, THREE.AnimationAction>();
   private readonly turning: Turning;
-  private motion: Motion | null = null;
+  private motion: Doing | null = null;
 
-  constructor(gltf: GLTF, motions: ReadonlyMap<Motion, THREE.AnimationClip>) {
+  constructor(gltf: GLTF, motions: ReadonlyMap<Doing, THREE.AnimationClip>) {
     // A skinned model has to be cloned with its skeleton, so each copy moves on its own.
     this.root = cloneSkinned(gltf.scene);
     this.root.scale.setScalar(PERSON_TILES_PER_UNIT);
@@ -98,7 +118,8 @@ class GltfPerson implements IslandWalker {
     this.play("idle");
   }
 
-  play(motion: Motion): void {
+  play(doing: Doing): void {
+    const motion = this.actions.has(doing) ? doing : "idle";
     if (motion === this.motion) return;
     const next = this.actions.get(motion);
     if (!next) return;

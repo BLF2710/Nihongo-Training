@@ -5,8 +5,11 @@ import * as THREE from "three";
 import type { Direction, Vector } from "../../../lib/errands/movement.ts";
 import { ACCESSORIES, HAIR_COLOURS, OUTFITS, SASHES, SKIN_TONES } from "../../../lib/travellerLook.ts";
 import type { TravellerLook } from "../../../lib/travellerLook.ts";
-import { Turning } from "../walkers.ts";
-import type { IslandWalker, Motion } from "../walkers.ts";
+import type { Activity } from "../../../lib/world/townLife.ts";
+import { Turning, isMotion } from "../walkers.ts";
+import type { Doing, IslandWalker, Motion } from "../walkers.ts";
+import { poseFor, restRig } from "./activityPoses.ts";
+import type { RestingRig } from "./activityPoses.ts";
 import { box, post } from "./shapes.ts";
 import type { Palette } from "./shapes.ts";
 
@@ -34,25 +37,30 @@ const blend = (from: Gait, to: Gait, amount: number): Gait => ({
   bob: THREE.MathUtils.lerp(from.bob, to.bob, amount),
 });
 
-/** A person built in code: their rig, swung by the gait of what they're doing. */
+/** A person built in code: their rig, swung by the gait of what they're doing, or posed for their job. */
 export class BuiltPerson implements IslandWalker {
   readonly root: THREE.Group;
   private readonly rig: Rig;
   private readonly turning: Turning;
-  private readonly bodyHeight: number;
+  private readonly resting: RestingRig;
   private wanted: Gait = GAITS.idle;
   private gait: Gait = GAITS.idle;
   private phase = 0;
+  private activity: Activity | null = null;
+  private activityTime = 0;
 
   constructor(rig: Rig) {
     this.rig = rig;
     this.root = rig.root;
-    this.bodyHeight = rig.body.position.y;
+    this.resting = { bodyHeight: rig.body.position.y, legHeight: rig.leftLeg.position.y };
     this.turning = new Turning(this.root);
   }
 
-  play(motion: Motion): void {
-    this.wanted = GAITS[motion];
+  play(doing: Doing): void {
+    const activity = isMotion(doing) ? null : doing;
+    if (activity !== this.activity) this.activityTime = 0;
+    this.activity = activity;
+    this.wanted = isMotion(doing) ? GAITS[doing] : GAITS.idle;
   }
 
   standAt(position: Vector, facing: Direction): void {
@@ -70,6 +78,8 @@ export class BuiltPerson implements IslandWalker {
     this.phase += seconds * this.gait.stepsPerSecond * Math.PI;
     const swing = Math.sin(this.phase);
     const { leftLeg, rightLeg, leftArm, rightArm, body, armSwing } = this.rig;
+    restRig(this.rig, this.resting);
+    if (armSwing === "forward") { leftArm.rotation.z = 0; rightArm.rotation.z = 0; }
     leftLeg.rotation.x = swing * this.gait.legSwing;
     rightLeg.rotation.x = -swing * this.gait.legSwing;
     if (armSwing === "forward") {
@@ -79,7 +89,11 @@ export class BuiltPerson implements IslandWalker {
       leftArm.rotation.z = -Math.abs(swing) * this.gait.armSwing;
       rightArm.rotation.z = Math.abs(swing) * this.gait.armSwing;
     }
-    body.position.y = this.bodyHeight + Math.abs(Math.cos(this.phase)) * this.gait.bob;
+    body.position.y = this.resting.bodyHeight + Math.abs(Math.cos(this.phase)) * this.gait.bob;
+    if (this.activity) {
+      this.activityTime += seconds;
+      poseFor(this.rig, this.activity, this.activityTime, this.resting);
+    }
   }
 }
 

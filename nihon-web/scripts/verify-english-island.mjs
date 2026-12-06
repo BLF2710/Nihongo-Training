@@ -7,6 +7,12 @@ import { hasModel, place } from "../src/data/world/islandModelArt.ts";
 import { ENGLISH_ISLAND } from "../src/data/world/englishIsland.ts";
 import { ENGLISH_COURTYARD } from "../src/data/world/englishCourtyard.ts";
 import { ENGLISH_MARKET_SQUARE } from "../src/data/world/englishMarketSquare.ts";
+import { ENGLISH_ABBEY } from "../src/data/world/englishAbbey.ts";
+import { ENGLISH_FARMSTEAD } from "../src/data/world/englishFarmstead.ts";
+import { ENGLISH_HARBOUR } from "../src/data/world/englishHarbour.ts";
+import { KATAKANA_ISLAND } from "../src/data/world/katakanaIsland.ts";
+import { canBuild } from "../src/components/world3d/japanese/japaneseModelMaker.ts";
+import { doorTile } from "../src/data/world/modelIsland.ts";
 import { blockedTilesWithOpenGates } from "../src/lib/errands/village.ts";
 import { isBlocked, terrainAt, tilesOf } from "../src/lib/errands/townMap.ts";
 import { fitsAt } from "../src/lib/errands/movement.ts";
@@ -62,7 +68,10 @@ test("the camera stands back far enough to show the screen's height in tiles", (
   assert.ok(Math.abs(shown - 768 / 64) < 1e-9);
 });
 
-const PLACES = [["English island", ENGLISH_ISLAND], ["castle courtyard", ENGLISH_COURTYARD], ["market square", ENGLISH_MARKET_SQUARE]];
+const PLACES = [["English island", ENGLISH_ISLAND], ["castle courtyard", ENGLISH_COURTYARD], ["market square", ENGLISH_MARKET_SQUARE], ["abbey", ENGLISH_ABBEY], ["farmstead", ENGLISH_FARMSTEAD], ["harbour", ENGLISH_HARBOUR], ["Katakana island", KATAKANA_ISLAND]];
+/** What can be drawn in a place: the prepared glTF models, and on the Katakana island (drawn by both makers) the
+ *  Japanese islands' own models too. */
+const isDrawable = (placeName, model) => hasModel(model) || (placeName === "Katakana island" && canBuild(model));
 
 /** Every tile the traveller can walk to from `start` in a place. */
 function reachableFrom({ layout }, { x: startX, y: startY }) {
@@ -85,8 +94,9 @@ for (const [name, place] of PLACES) {
   const lanterns = (scene.lanterns ?? []).flatMap(({ lit, unlit }) => [lit, unlit]);
 
   test(`every model and person in the ${name} has been prepared`, () => {
-    const names = [...scene.models, ...scene.backdrop, ...lanterns].map(({ model }) => model).concat(scene.people.map(({ model }) => model), scene.traveller);
-    assert.deepEqual(names.filter(model => !hasModel(model)), []);
+    const names = [...scene.models, ...scene.backdrop, ...lanterns].map(({ model }) => model)
+      .concat(scene.people.map(({ model }) => model), (scene.residents ?? []).map(({ model }) => model), scene.traveller);
+    assert.deepEqual(names.filter(model => !isDrawable(name, model)), []);
   });
 
   test(`no two models or people in the ${name} stand on the same ground`, () => {
@@ -101,12 +111,15 @@ for (const [name, place] of PLACES) {
     assert.deepEqual(clashes, []);
   });
 
-  test(`nothing in the ${name} stands in the water, on a bridge or off the map`, () => {
-    const wet = [...scene.models, ...lanterns].flatMap(({ model, at }) => tilesOf(at).filter(key => {
+  test(`nothing in the ${name} stands in the water (but its boats), on a bridge or off the map`, () => {
+    const isOffMap = (x, y) => x < 0 || y < 0 || x >= layout.map.width || y >= layout.map.height;
+    const misplaced = [...scene.models, ...lanterns].flatMap(({ model, at, isAfloat }) => tilesOf(at).filter(key => {
       const [x, y] = key.split(",").map(Number);
-      return x < 0 || y < 0 || x >= layout.map.width || y >= layout.map.height || ["water", "bridge", "pier"].includes(terrainAt(layout.map, x, y));
+      if (isOffMap(x, y)) return true;
+      const terrain = terrainAt(layout.map, x, y);
+      return isAfloat ? terrain !== "water" : ["water", "bridge", "pier"].includes(terrain);
     }).map(key => `${model} at ${key}`));
-    assert.deepEqual(wet, []);
+    assert.deepEqual(misplaced, []);
   });
 
   test(`every door in the ${name} can be walked to from where the traveller starts`, () => {
@@ -125,13 +138,12 @@ for (const [name, place] of PLACES) {
   });
 }
 
-test("the castle door opens the courtyard and the shore lane leads to the market square", () => {
-  const hrefs = ENGLISH_ISLAND.doors.map(({ href }) => href);
-  assert.ok(hrefs.includes("/english/castle") && hrefs.includes("/english/market-square"));
+test("the village's doors open the lessons and today's plan, and its lane leads back to the map", () => {
+  assert.deepEqual(ENGLISH_ISLAND.doors.map(({ href }) => href).sort(), ["/", "/dashboard", "/lessons"]);
 });
 
-test("the courtyard and the market square each have a way back to the island", () => {
-  assert.deepEqual([ENGLISH_COURTYARD, ENGLISH_MARKET_SQUARE].map(({ doors }) => doors.some(({ href }) => href === "/english/island")), [true, true]);
+test("the courtyard and the market square each have a way back to the map", () => {
+  assert.deepEqual([ENGLISH_COURTYARD, ENGLISH_MARKET_SQUARE].map(({ doors }) => doors.some(({ href }) => href === "/")), [true, true]);
 });
 
 test("choosing a level in the courtyard's great hall opens the study dashboard", () => {
@@ -160,10 +172,6 @@ test("the traveller as drawn stays where they stand once caught up", () => {
   assert.deepEqual(drawnTowards({ x: 3, y: 4 }, { x: 3, y: 4 }, 1 / 60), { x: 3, y: 4 });
 });
 
-test("the English island is the English learner's home, so none of its doors leads back to the home page", () => {
-  assert.deepEqual(ENGLISH_ISLAND.doors.filter(({ href }) => href === "/").map(door => door.id), []);
-});
-
 test("the courtyard can only be left through its gate: nothing south of the wall can be walked to", () => {
   const { layout } = ENGLISH_COURTYARD;
   const wallRow = 14;
@@ -177,4 +185,56 @@ test("the traveller can move from where they start in every place (their feet fi
     return !fitsAt(layout.start, (x, y) => isBlocked(layout.map, blocked, x, y));
   }).map(([name]) => name);
   assert.deepEqual(stuck, []);
+});
+
+test("the abbey's gate leads back to the map, and its doors open the reading and grammar pages", () => {
+  const hrefs = ENGLISH_ABBEY.doors.map(({ href }) => href);
+  assert.deepEqual(["/", "/english/reading", "/english/grammar", "/english/grammar/summary"].filter(href => !hrefs.includes(href)), []);
+});
+
+test("the harbour's road leads back to the map, and its doors open the listening pages", () => {
+  const hrefs = ENGLISH_HARBOUR.doors.map(({ href }) => href);
+  assert.deepEqual(["/", "/english/listening", "/english/listen-and-answer"].filter(href => !hrefs.includes(href)), []);
+});
+
+test("the harbour's ships and boats are afloat, wholly on the water", () => {
+  const boats = ENGLISH_HARBOUR.scene.models.filter(({ model }) => /^(ship|boat)_/.test(model));
+  assert.deepEqual(boats.filter(({ isAfloat }) => !isAfloat).map(({ model }) => model), []);
+});
+
+test("a building's door is in front of the middle of whichever side it faces", () => {
+  const at = { x: 4, y: 2, width: 3, height: 4 };
+  const doors = [undefined, "right", "left"].map(facing => doorTile({ model: "home_A", at, scale: 1, facing }));
+  assert.deepEqual(doors, [{ x: 5, y: 6 }, { x: 7, y: 4 }, { x: 3, y: 4 }]);
+});
+
+test("the farmstead's gate leads back to the map, and its doors open flashcards and review", () => {
+  const hrefs = ENGLISH_FARMSTEAD.doors.map(({ href }) => href);
+  assert.deepEqual(["/", "/english/flashcards", "/english/review"].filter(href => !hrefs.includes(href)), []);
+});
+
+test("the Katakana island's doors open the katakana school, its review and the loanword market, and its boats sail to either side", () => {
+  const hrefs = KATAKANA_ISLAND.doors.map(({ href }) => href);
+  const wanted = ["/learn/katakana", "/review/katakana", "/katakana/loanwords", "/sail/english?from=katakana&by=boat", "/sail/japanese?from=katakana&by=boat"];
+  assert.deepEqual(wanted.filter(href => !hrefs.includes(href)), []);
+});
+
+test("the Katakana island's boats are afloat, wholly on the water", () => {
+  const boats = KATAKANA_ISLAND.scene.models.filter(({ model }) => /^boat_/.test(model));
+  assert.deepEqual([boats.length, boats.filter(({ isAfloat }) => !isAfloat).length], [2, 0]);
+});
+
+test("a boat coming in to the harbour lands at the ferry, which can be walked from", () => {
+  const reachable = reachableFrom(ENGLISH_HARBOUR, ENGLISH_HARBOUR.layout.start);
+  const dock = { x: Math.floor(ENGLISH_HARBOUR.dock.x), y: Math.floor(ENGLISH_HARBOUR.dock.y) };
+  assert.ok(reachable.has(`${dock.x},${dock.y}`));
+  assert.ok(ENGLISH_HARBOUR.doors.some(({ id, tile }) => id === "ferry" && tile.x === dock.x && tile.y === dock.y));
+});
+
+test("a traveller coming in by boat can move from where they step off (their feet fit there, touching no one)", () => {
+  const docked = PLACES.filter(([, { dock }]) => dock).filter(([, { layout, dock }]) => {
+    const blocked = blockedTilesWithOpenGates(layout, []);
+    return !fitsAt(dock, (x, y) => isBlocked(layout.map, blocked, x, y));
+  }).map(([name]) => name);
+  assert.deepEqual(docked, []);
 });

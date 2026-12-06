@@ -1,12 +1,14 @@
 <!doctype html>
-<!-- Loaded by prepare-models.ts in headless Chrome: measures each model as three.js sees it, and gathers the people's
-     animation clips into one small file. -->
+<!-- Loaded by prepare-models.ts in headless Chrome: measures each model as three.js sees it, gathers the people's
+     animation clips into one small file, darkens part of a texture, and bakes the animals into small models. -->
 <meta charset="utf-8">
 <script type="importmap">{ "imports": { "three": "/three/build/three.module.js", "three/addons/": "/three/examples/jsm/" } }</script>
 <script type="module">
   import * as THREE from "three";
   import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
   import { GLTFExporter } from "three/addons/exporters/GLTFExporter.js";
+  import { OBJLoader } from "three/addons/loaders/OBJLoader.js";
+  import { MTLLoader } from "three/addons/loaders/MTLLoader.js";
 
   const loader = new GLTFLoader();
 
@@ -34,9 +36,67 @@
     skeleton.traverse(part => { if (part.isMesh) meshes.push(part); });
     for (const mesh of meshes) mesh.removeFromParent();
     const binary = await new GLTFExporter().parseAsync(skeleton, { binary: true, animations: gathered });
+    return base64Of(binary);
+  };
+
+  function base64Of(binary) {
     let text = "";
     for (const byte of new Uint8Array(binary)) text += String.fromCharCode(byte);
     return btoa(text);
+  }
+
+  /** An animal from an OBJ and its MTL as one mesh, each face painted its material's colour, standing on the ground
+   *  (its lowest point at 0) with its middle over the origin, at its own scale. Returns it as a binary glTF (base64) with its size. */
+  window.bakeAnimal = async (objUrl, mtlUrl) => {
+    const materials = await new MTLLoader().loadAsync(mtlUrl);
+    materials.preload();
+    const model = await new OBJLoader().setMaterials(materials).loadAsync(objUrl);
+    model.updateMatrixWorld(true);
+    const pieces = [];
+    model.traverse(part => {
+      if (!part.isMesh) return;
+      const geometry = part.geometry.index ? part.geometry.toNonIndexed() : part.geometry.clone();
+      geometry.applyMatrix4(part.matrixWorld);
+      const list = Array.isArray(part.material) ? part.material : [part.material];
+      const groups = geometry.groups.length ? geometry.groups : [{ start: 0, count: geometry.attributes.position.count, materialIndex: 0 }];
+      const colours = new Float32Array(geometry.attributes.position.count * 3);
+      for (const { start, count, materialIndex } of groups) {
+        // The MTL's colours were meant as they are, not as sRGB, which the loader took them for and darkened.
+        const { r, g, b } = list[materialIndex ?? 0].color.clone().convertLinearToSRGB();
+        for (let vertex = start; vertex < start + count; vertex += 1) colours.set([r, g, b], vertex * 3);
+      }
+      const plain = new THREE.BufferGeometry();
+      plain.setAttribute("position", geometry.attributes.position);
+      plain.setAttribute("normal", geometry.attributes.normal);
+      plain.setAttribute("color", new THREE.BufferAttribute(colours, 3));
+      pieces.push(plain);
+    });
+    const { mergeGeometries } = await import("three/addons/utils/BufferGeometryUtils.js");
+    const whole = mergeGeometries(pieces);
+    whole.computeBoundingBox();
+    const { min, max } = whole.boundingBox;
+    whole.translate(-(min.x + max.x) / 2, -min.y, -(min.z + max.z) / 2);
+    const mesh = new THREE.Mesh(whole, new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: 0.85 }));
+    const glb = base64Of(await new GLTFExporter().parseAsync(mesh, { binary: true }));
+    return { glb, width: max.x - min.x, depth: max.z - min.z, height: max.y - min.y };
+  };
+  /** The image at `url` with the pixels of `region` multiplied by `by`, as a base64 PNG. */
+  window.darkenTexture = async (url, region, by) => {
+    const image = await new Promise((resolve, reject) => {
+      const loaded = new Image();
+      loaded.onload = () => resolve(loaded);
+      loaded.onerror = () => reject(new Error(`Could not load ${url}`));
+      loaded.src = url;
+    });
+    const canvas = Object.assign(document.createElement("canvas"), { width: image.width, height: image.height });
+    const context = canvas.getContext("2d");
+    context.drawImage(image, 0, 0);
+    const pixels = context.getImageData(region.x, region.y, region.width, region.height);
+    for (let index = 0; index < pixels.data.length; index += 4) {
+      for (let channel = 0; channel < 3; channel += 1) pixels.data[index + channel] = Math.round(pixels.data[index + channel] * by);
+    }
+    context.putImageData(pixels, region.x, region.y);
+    return canvas.toDataURL("image/png").split(",")[1];
   };
   window.pageReady = true;
 </script>

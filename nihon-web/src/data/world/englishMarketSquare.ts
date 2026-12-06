@@ -1,19 +1,21 @@
-// The market square (/english/market-square), at the east end of the English isle's shore lane (docs/ENGLISH.md, phase
-// 4): the English learner's town square, as the village square is the Japanese learner's. Built from KayKit models (CC0,
-// Kay Lousberg; scripts/world-models). Content only. Round a cobbled square: the tavern (word games), the market stalls
-// (vocabulary) and two houses along the north, the scribe's tent (grammar) to the west, the stage (speaking) to the east
-// and the well in the middle. Four townsfolk give the day's news and errands (lib/englishTown), and the banners round
-// the square turn from blue to gold as the errands get done. The lane back to the island leaves to the west.
+// The market square (/english/market-square), the heart of the English map's market town (data/world/englishMap.ts;
+// docs/ENGLISH.md, phase 4): the English learner's town square, as the village square is the Japanese learner's. Built
+// from KayKit models (CC0, Kay Lousberg; scripts/world-models). Content only. Round a cobbled square: the tavern (word
+// games), the market stalls (vocabulary) and two houses along the north, a pedlar's tent to the west, the stage
+// (speaking) to the east and the well in the middle. Four townsfolk give the day's news and errands (lib/englishTown),
+// and the banners round the square turn from blue to gold as the errands get done. The lane back to the map leaves to
+// the west.
 import { parseTownMap } from "../../lib/errands/townMap.ts";
+import { countrysideAround } from "../../lib/world/countryside.ts";
 import type { Vector } from "../../lib/errands/movement.ts";
 import type { Door } from "../../lib/village/villageDoors.ts";
 import { groundTakenBy, tilesOfPeople } from "../../lib/world/islandModels.ts";
 import type { IslandPerson, ModelPlacement, SwitchedLantern } from "../../lib/world/islandModels.ts";
+import { countrysideScenery } from "./countrysideScenery.ts";
 import { place } from "./islandModelArt.ts";
 import { doorTile, townspersonStanding } from "./modelIsland.ts";
 import type { ModelIsland, TownsfolkPlace } from "./modelIsland.ts";
 
-const MOUNTAIN_SCALE = 4;
 const COPSE_SCALE = 0.8;
 const WIDTH = 32;
 
@@ -43,17 +45,11 @@ const TOWNSFOLK: readonly TownsfolkPlace[] = [
 ];
 const PEOPLE: readonly IslandPerson[] = TOWNSFOLK.map(townspersonStanding);
 
-const BACKDROP: readonly ModelPlacement[] = [
-  place("mountain_B_grass_trees", { x: -8, y: -26 }, { scale: MOUNTAIN_SCALE }), place("mountain_A_grass_trees", { x: 16, y: -28 }, { scale: MOUNTAIN_SCALE }),
-  place("hills_A_trees", { x: 36, y: -6 }, { scale: MOUNTAIN_SCALE * 0.7 }), place("hills_B_trees", { x: -16, y: 4 }, { scale: MOUNTAIN_SCALE * 0.6 }),
-];
-
 const DOORS: readonly Door[] = [
   { id: "tavern", label: "The tavern: word games", href: "/arcade", tile: doorTile(tavern) },
   { id: "market", label: "The market stalls: vocabulary", href: "/english/vocabulary", tile: doorTile(market) },
-  { id: "tent", label: "The scribe's tent: grammar", href: "/english/grammar", tile: doorTile(tent) },
   { id: "stage", label: "The stage: speaking", href: "/english/speaking", tile: doorTile(stage), action: "Perform" },
-  { id: "lane", label: "The lane: back to the island", href: "/english/island", tile: { x: 0, y: 12 }, action: "Leave" },
+  { id: "lane", label: "The lane: back to the map", href: "/", tile: { x: 0, y: 12 }, action: "Leave" },
 ];
 
 const grass = (length: number) => ".".repeat(length);
@@ -66,10 +62,12 @@ const MAP = parseTownMap([
   ...Array.from({ length: 4 }, () => square(".")),
   ...Array.from({ length: 4 }, () => grass(WIDTH)),
 ]);
+/** The countryside round the place, and its fields, trees and shrubs. */
+const COUNTRYSIDE = countrysideAround(MAP);
 
 export const ENGLISH_MARKET_SQUARE: ModelIsland = {
   name: "The Market Square", localName: "Quảng trường chợ", doors: DOORS, townsfolk: TOWNSFOLK,
-  scene: { map: MAP, models: MODELS, people: PEOPLE, backdrop: BACKDROP, traveller: "rogue", doors: DOORS, lanterns: BANNERS },
+  scene: { map: MAP, shore: COUNTRYSIDE, models: MODELS, people: PEOPLE, backdrop: countrysideScenery(MAP, COUNTRYSIDE), traveller: "rogue", doors: DOORS, lanterns: BANNERS },
   layout: {
     map: MAP, start: { x: 2, y: 12 }, buildings: [], gates: [], lanterns: [], villagers: [],
     obstacles: [...groundTakenBy(MODELS), ...BANNER_TILES.map(tile => ({ ...tile, width: 1, height: 1 })), ...tilesOfPeople(PEOPLE)],

@@ -570,3 +570,13 @@ test("a scene that fails to load isn't kept, so the next visit builds it again",
   keeper.claim("village", () => { isBuilt = true; return keptScene(); });
   assert.equal(isBuilt, true);
 });
+
+test("a traveller coming in by boat to an island can move from where they step off, and reach the boat back", () => {
+  const stuck = ISLAND_SCENES.filter(({ dock }) => dock).filter(({ layout, dock, doors }) => {
+    const blocked = blockedTilesWithOpenGates(layout, []);
+    const fits = fitsAt(dock, (x, y) => isBlocked(layout.map, blocked, x, y));
+    const boat = doors.find(({ href }) => href.includes("by=boat"));
+    return !fits || !boat || Math.hypot(boat.tile.x + 0.5 - dock.x, boat.tile.y + 0.5 - dock.y) > TALK_DISTANCE;
+  }).map(({ island }) => island);
+  assert.deepEqual(stuck, []);
+});

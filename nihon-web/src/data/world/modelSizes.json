@@ -91,6 +91,36 @@
       "depth": 1.155,
       "height": 1.645
     },
+    "home_A_red": {
+      "file": "home_A_red.gltf",
+      "width": 0.792,
+      "depth": 0.854,
+      "height": 0.93
+    },
+    "home_B_yellow": {
+      "file": "home_B_yellow.gltf",
+      "width": 0.875,
+      "depth": 1.099,
+      "height": 1.28
+    },
+    "home_A_green": {
+      "file": "home_A_green.gltf",
+      "width": 0.792,
+      "depth": 0.854,
+      "height": 0.93
+    },
+    "home_B_red": {
+      "file": "home_B_red.gltf",
+      "width": 0.875,
+      "depth": 1.099,
+      "height": 1.28
+    },
+    "lumbermill": {
+      "file": "lumbermill.gltf",
+      "width": 1.367,
+      "depth": 1.189,
+      "height": 1.708
+    },
     "fence_stone": {
       "file": "fence_stone.gltf",
       "width": 0.2,
@@ -205,6 +235,12 @@
       "depth": 1.792,
       "height": 1.84
     },
+    "tree_single_A_cut": {
+      "file": "tree_single_A_cut.gltf",
+      "width": 0.17,
+      "depth": 0.162,
+      "height": 0.33
+    },
     "barrel": {
       "file": "barrel.gltf",
       "width": 0.201,
@@ -289,6 +325,18 @@
       "depth": 0.358,
       "height": 0.28
     },
+    "crate_A_small": {
+      "file": "crate_A_small.gltf",
+      "width": 0.14,
+      "depth": 0.14,
+      "height": 0.14
+    },
+    "bucket_arrows": {
+      "file": "bucket_arrows.gltf",
+      "width": 0.14,
+      "depth": 0.142,
+      "height": 0.231
+    },
     "forest_tree_1_a": {
       "file": "forest_tree_1_a.gltf",
       "width": 3.181,
@@ -318,6 +366,24 @@
       "width": 0.339,
       "depth": 0.152,
       "height": 0.559
+    },
+    "forest_bush_1_a": {
+      "file": "forest_bush_1_a.gltf",
+      "width": 0.267,
+      "depth": 0.234,
+      "height": 0.227
+    },
+    "forest_bush_2_a": {
+      "file": "forest_bush_2_a.gltf",
+      "width": 0.528,
+      "depth": 0.528,
+      "height": 0.528
+    },
+    "forest_bush_4_a": {
+      "file": "forest_bush_4_a.gltf",
+      "width": 0.577,
+      "depth": 0.577,
+      "height": 0.434
     },
     "rogue": {
       "file": "rogue.glb",
@@ -354,6 +420,66 @@
       "width": 1.945,
       "depth": 1.099,
       "height": 2.173
+    },
+    "ship_large": {
+      "file": "ship_large.glb",
+      "width": 4.8,
+      "depth": 13.1,
+      "height": 9.964
+    },
+    "ship_medium": {
+      "file": "ship_medium.glb",
+      "width": 4.8,
+      "depth": 10.6,
+      "height": 9.964
+    },
+    "ship_small": {
+      "file": "ship_small.glb",
+      "width": 4.8,
+      "depth": 8.8,
+      "height": 9.964
+    },
+    "boat_row_large": {
+      "file": "boat_row_large.glb",
+      "width": 2.749,
+      "depth": 2.852,
+      "height": 0.848
+    },
+    "boat_row_small": {
+      "file": "boat_row_small.glb",
+      "width": 2.749,
+      "depth": 2.372,
+      "height": 0.848
+    },
+    "crate_bottles": {
+      "file": "crate_bottles.glb",
+      "width": 1.078,
+      "depth": 1.309,
+      "height": 1.057
+    },
+    "animal_sheep": {
+      "file": "animal_sheep.glb",
+      "width": 2.225,
+      "depth": 5.919,
+      "height": 4.365
+    },
+    "animal_cow": {
+      "file": "animal_cow.glb",
+      "width": 2.267,
+      "depth": 9.173,
+      "height": 5.148
+    },
+    "animal_pig": {
+      "file": "animal_pig.glb",
+      "width": 3.304,
+      "depth": 9.77,
+      "height": 4.575
+    },
+    "animal_horse": {
+      "file": "animal_horse.glb",
+      "width": 2.561,
+      "depth": 9.241,
+      "height": 6.906
     }
   }
 }

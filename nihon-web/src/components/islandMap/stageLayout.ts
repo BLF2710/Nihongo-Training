@@ -17,7 +17,7 @@ export function useElementSize(ref: RefObject<HTMLElement | null>): Size {
 }
 
 /** The largest stage of the layout's aspect that fits the space. */
-export function stageSize(space: Size, layout: MapLayout): Size {
+export function stageSize(space: Size, layout: Pick<MapLayout, "aspect">): Size {
   const width = Math.min(space.width, space.height * layout.aspect);
   return { width, height: width / layout.aspect };
 }

@@ -4,6 +4,7 @@
 import * as THREE from "three";
 import type { Rect, Terrain, TownMap } from "../../lib/errands/townMap.ts";
 import { bridgeSpans } from "../../lib/world/bridges.ts";
+import type { BridgeLook } from "../../lib/world/bridges.ts";
 import { steadyNoise } from "../../lib/world/islandModels.ts";
 import type { FarShore, Hill } from "../../lib/world/islandModels.ts";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
@@ -142,8 +143,8 @@ function tilesIn({ x, y, width, height }: Rect): { x: number; y: number }[] {
   return Array.from({ length: width * height }, (_, index) => ({ x: x + (index % width), y: y + Math.floor(index / width) }));
 }
 
-export function buildGround(map: TownMap, { shore, landColours = {}, wintry }: { shore?: FarShore; landColours?: LandColours; wintry?: WintrySide }): THREE.Group {
-  const bridges = buildBridges(bridgeSpans(map, shore?.decks ?? []));
+export function buildGround(map: TownMap, { shore, landColours = {}, wintry, bridgeLook = "drum" }: { shore?: FarShore; landColours?: LandColours; wintry?: WintrySide; bridgeLook?: BridgeLook }): THREE.Group {
+  const bridges = buildBridges(bridgeSpans(map, shore?.decks ?? []), bridgeLook);
   const ground = new THREE.Group().add(land(map, landColours), bridges, piers(map), groundDetails(map));
   const coverAt: ShoreCover = ({ x, y }) => wintry && liesUnderSnow(map, wintry.side, { x: Math.floor(x), y: Math.floor(y) }) ? wintry.snow : landColours.grass;
   if (!shore) return ground;

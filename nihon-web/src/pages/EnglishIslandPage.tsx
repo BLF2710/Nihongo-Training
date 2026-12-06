@@ -2,8 +2,8 @@ import Navbar from "../components/Navbar";
 import { EnglishPlaceWalk } from "../components/englishTown/EnglishPlaceWalk";
 import { ENGLISH_ISLAND as island } from "../data/world/englishIsland";
 
-/** The English learner's home, the English island on foot: walk up to a building to open its page, into the castle's
- *  courtyard, or along the shore lane to the market square. */
+/** The village on the English map, on foot: walk up to the church school or the bell tower to open its page, or along
+ *  the shore lane back to the map. (Its route and saved place keep the old island's names.) */
 export default function EnglishIslandPage() {
   return <div className="flex h-dvh flex-col bg-gray-50 text-gray-900"><Navbar />
     <main className="relative min-h-0 flex-1">

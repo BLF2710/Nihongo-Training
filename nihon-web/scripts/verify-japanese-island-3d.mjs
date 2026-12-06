@@ -16,7 +16,7 @@ import { TREE_BUILDERS } from "../src/components/world3d/japanese/trees.ts";
 import { FallingPetals } from "../src/components/world3d/fallingPetals.ts";
 import { PROP_BUILDERS } from "../src/components/world3d/japanese/props.ts";
 import { tamaRig } from "../src/components/world3d/japanese/people.ts";
-import { groundBlockedBy, propModel } from "../src/lib/world/islandProps.ts";
+import { groundBlockedBy, isAfloat, propModel } from "../src/lib/world/islandProps.ts";
 import { blockedTiles, tileKey } from "../src/lib/errands/townMap.ts";
 import { pondsOf } from "../src/lib/world/ponds.ts";
 import { bridgeSpans } from "../src/lib/world/bridges.ts";
@@ -33,6 +33,10 @@ import { HOME_BUILDING_ID, VILLAGE_DOORS, VILLAGE_PROPS, VILLAGE_SQUARE, village
 import { withHomeSign } from "../src/lib/village/homeSign.ts";
 import { WILD_ROUTES } from "../src/data/world/routes.ts";
 import { isBeyond, liesUnderSnow, snowfallShare } from "../src/lib/world/wintrySide.ts";
+import { mooredBoat } from "../src/components/world3d/rowingBoat.ts";
+import { standOnGround } from "../src/components/world3d/models.ts";
+import { WATER_LEVEL } from "../src/components/world3d/water.ts";
+import { islandArrivalFrom } from "../src/lib/world/islandScenes.ts";
 
 const FROM_HOME_ARRIVALS = WILD_ROUTES.filter(route => route.between[0] === "home").map(route => villageArrivalFrom(route.id));
 
@@ -239,7 +243,9 @@ test("no two pieces on an island stand on the same ground, nor on a building or 
     return scene.props.flatMap(({ kind, at }) => tilesOf(at).flatMap(key => {
       const [x, y] = key.split(",").map(Number);
       const terrain = scene.layout.map.terrain[y][x];
-      const clash = taken.get(key) ?? (["tree", "sakura", "bamboo", "maple", "pine", "water"].includes(terrain) ? terrain : null);
+      // A boat floats on the water; everything else stands on the land.
+      const isMisplaced = isAfloat({ kind, at }) ? terrain !== "water" : ["tree", "sakura", "bamboo", "maple", "pine", "water"].includes(terrain);
+      const clash = taken.get(key) ?? (isMisplaced ? terrain : null);
       taken.set(key, kind);
       return clash && kind !== "lantern-string" ? [`${scene.island} ${kind} at ${key} on ${clash}`] : [];
     }));
@@ -256,7 +262,7 @@ test("every shrine piece fits on its ground", () => {
   const grounds = {
     torii: { width: 4, depth: 1 }, gate: { width: 4, depth: 1 }, temizuya: { width: 2, depth: 1 }, "bell-tower": { width: 3, depth: 3 },
     watchtower: { width: 3, depth: 3 }, "tea-bench": { width: 2, depth: 2 }, yatai: { width: 2, depth: 2 }, rickshaw: { width: 1, depth: 2 }, "lantern-string": { width: 7, depth: 1 },
-    "rock-large": { width: 2, depth: 2 }, "moss-mound": { width: 2, depth: 1 },
+    "rock-large": { width: 2, depth: 2 }, "moss-mound": { width: 2, depth: 1 }, "rowing-boat": { width: 1, depth: 2 },
   };
   const overhanging = [...PROP_BUILDERS].flatMap(([kind, build]) => {
     const ground = grounds[kind] ?? { width: 1, depth: 1 };
@@ -679,4 +685,25 @@ test("thinning a snowfall lets only that share of its flakes fall", () => {
   const half = snow.mesh.count;
   snow.thinTo(2);
   assert.deepEqual([half, snow.mesh.count], [130, 260]);
+});
+
+test("the Kana island has a boat to the Katakana island, moored by its pier and reached from its path", () => {
+  const kana = ISLAND_SCENES.find(({ island }) => island === "kana");
+  const door = kana.doors.find(({ href }) => href === "/sail/katakana?from=japanese&by=boat");
+  const boat = kana.props.find(({ kind }) => kind === "rowing-boat");
+  assert.deepEqual([kana.layout.map.terrain[door.tile.y][door.tile.x], japaneseIsland3D(kana).models.find(({ model }) => model === propModel("rowing-boat")).isAfloat, Boolean(boat)], ["path", true, true]);
+});
+
+test("a boat coming in to the Kana island lands at its pier, and any other way in is as before", () => {
+  const kana = ISLAND_SCENES.find(({ island }) => island === "kana");
+  assert.deepEqual([islandArrivalFrom(kana, "boat"), islandArrivalFrom(kana, "somewhere")], [kana.dock, kana.layout.start]);
+});
+
+test("a moored boat's floor is above the water, so the sea doesn't show inside it", () => {
+  const placement = japaneseIsland3D(ISLAND_SCENES.find(({ island }) => island === "kana")).models.find(({ model }) => model === propModel("rowing-boat"));
+  const wood = new THREE.MeshBasicMaterial();
+  const boat = standOnGround(mooredBoat({ hull: wood, inside: wood, rim: wood, oar: wood }), placement);
+  boat.updateMatrixWorld(true);
+  const [, floor] = boat.children;
+  assert.ok(new THREE.Box3().setFromObject(floor).max.y > WATER_LEVEL);
 });

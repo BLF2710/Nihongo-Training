@@ -4,10 +4,12 @@
 import * as THREE from "three";
 import type { Direction, Vector } from "../../lib/errands/movement.ts";
 import { WATER_LEVEL } from "./water.ts";
-import { Turning } from "./walkers.ts";
-import type { IslandWalker, Motion } from "./walkers.ts";
+import { Turning, isMotion } from "./walkers.ts";
+import type { Doing, IslandWalker, Motion } from "./walkers.ts";
 
-const WOOD = { hull: "#9a6a43", inside: "#7a5234", rim: "#5e3d27", oar: "#c79a63" } as const;
+/** The boat's woods: its hull, its inside, its rim and seats, and its oars. */
+export const BOAT_WOOD = { hull: "#9a6a43", inside: "#7a5234", rim: "#5e3d27", oar: "#c79a63" } as const;
+const WOOD = BOAT_WOOD;
 /** The boat's size (in tiles): from stern to bow, across its middle, and how high its sides stand. */
 const HULL = { stern: -0.8, bow: 1, halfWidth: 0.46, sternHalfWidth: 0.34, depth: 0.36, wall: 0.06 } as const;
 /** How far its sides stand above the water. */
@@ -37,13 +39,19 @@ function outline(inset: number): THREE.Shape {
 const raised = (shape: THREE.Shape, height: number, bottom: number) =>
   new THREE.ExtrudeGeometry(shape, { depth: height, bevelEnabled: false, curveSegments: 4 }).rotateX(-Math.PI / 2).rotateY(Math.PI).translate(0, bottom, 0);
 
-function hull(materials: { hull: THREE.Material; inside: THREE.Material; rim: THREE.Material }): THREE.Group {
+export type BoatMaterials = { hull: THREE.Material; inside: THREE.Material; rim: THREE.Material; oar: THREE.Material };
+
+/** How deep the boat's floor lies over its keel: a thin one when it's rowed, and floorboards raised over the waterline
+ *  when it's moored (stood with its keel only a little under the water, so the sea mustn't show inside it). */
+const FLOOR = { rowed: 0.04, moored: 0.2 } as const;
+
+function hull(materials: Omit<BoatMaterials, "oar">, floor: number): THREE.Group {
   const walls = outline(0);
   walls.holes.push(outline(HULL.wall));
   const bottom = FREEBOARD - HULL.depth;
   const boat = new THREE.Group().add(
     new THREE.Mesh(raised(walls, HULL.depth, bottom), materials.hull),
-    new THREE.Mesh(raised(outline(HULL.wall), 0.04, bottom), materials.inside),
+    new THREE.Mesh(raised(outline(HULL.wall), floor, bottom), materials.inside),
   );
   // Two seats across, one for the rower and one at the stern.
   for (const z of [-0.02, -0.55]) {
@@ -61,6 +69,20 @@ function oar(material: THREE.Material, side: number): THREE.Group {
   pivot.position.set(side * (HULL.halfWidth - 0.02), FREEBOARD + 0.02, 0.02);
   return pivot;
 }
+
+/** How far towards the stern a shipped oar lies, so its blade stays inside where the bow narrows. */
+const SHIPPED_OAR_STERNWARD = 0.3;
+
+/** An oar shipped: drawn in from its rowlock and laid along the boat's inside, blade towards the bow. */
+function shippedOar(material: THREE.Material, side: number): THREE.Group {
+  const shipped = oar(material, side);
+  shipped.rotation.y = -side * Math.PI / 2;
+  shipped.position.set(side * HULL.halfWidth * 0.4, FREEBOARD - 0.05, -SHIPPED_OAR_STERNWARD);
+  return shipped;
+}
+
+/** The same boat moored and empty, its oars shipped, bow to the south (as a piece floating by a pier). */
+export const mooredBoat = (materials: BoatMaterials): THREE.Group => hull(materials, FLOOR.moored).add(shippedOar(materials.oar, -1), shippedOar(materials.oar, 1));
 
 export class RowingTraveller implements IslandWalker {
   readonly root = new THREE.Group();
@@ -82,7 +104,7 @@ export class RowingTraveller implements IslandWalker {
     };
     const oarMaterial = new THREE.MeshStandardMaterial({ color: WOOD.oar, roughness: 0.8, flatShading: true });
     this.oars = [-1, 1].map(side => ({ pivot: oar(oarMaterial, side), side }));
-    this.boat = hull(materials).add(rower.root, ...this.oars.map(({ pivot }) => pivot));
+    this.boat = hull(materials, FLOOR.rowed).add(rower.root, ...this.oars.map(({ pivot }) => pivot));
     rower.standAt({ x: 0, y: 0 }, "down");
     rower.faceAtOnce("down");
     rower.root.position.y = FREEBOARD - SEAT_DROP;
@@ -92,8 +114,8 @@ export class RowingTraveller implements IslandWalker {
     this.turning = new Turning(this.root);
   }
 
-  play(motion: Motion): void {
-    this.motion = motion;
+  play(doing: Doing): void {
+    this.motion = isMotion(doing) ? doing : "idle";
     // The rower sits still; the oars do the moving.
     this.rower.play("idle");
   }

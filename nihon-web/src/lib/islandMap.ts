@@ -3,6 +3,7 @@
 import { coastPointToward } from "./islandCoastline.ts";
 import type { CoastlineOptions } from "./islandCoastline.ts";
 import type { Point } from "./svgPath";
+import { sailRoute } from "./world/languageCrossing.ts";
 
 export type { Point };
 
@@ -88,6 +89,7 @@ export const ISLANDS: readonly Island[] = [
     { label: "Kana review", href: "/review/hiragana", description: "Characters you still find hard." },
     { label: "The meadow path (のはら)", href: "/wilds/home-kana?from=home", description: "Walk here from Home: wild kana in the grass, and Chun's challenge." },
     { label: "Kana Wilds", href: "/games/kana-wilds", description: "Your kana collection, and quick battles." },
+    { label: "The Katakana island (カタカナじま)", href: sailRoute("japanese", "katakana"), description: "Sail west to where both sides meet: the katakana school and the loanword market." },
   ] },
   { id: "fuji", isBridged: false, name: "Progress", mark: "進", tagline: "Your climb from N5 to N1.", destinations: [
     { label: "The ferry (わたしぶね)", href: "/wilds/practice-fuji?from=practice", description: "Row over from the Practice island's pier: wild kana from every path in the rough water, and Kurama's challenge on Fuji." },

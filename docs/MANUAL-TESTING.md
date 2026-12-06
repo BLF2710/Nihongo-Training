@@ -86,3 +86,163 @@ Added 2026-12-04. 24 scripts (A2–C1, one per unit), read aloud with browser vo
 - [ ] **Content.** Does each script sound like real speech at its level? Are any questions unfair by ear (too much
       detail to hold in memory, numbers said too fast)?
 - [ ] **Skill tabs.** Listening, Listen & answer and Speaking link to each other and keep the chosen unit.
+
+## Island life: Japanese islands (`/islands/*`) and the English village (`/english/island`)
+
+- [ ] **Performance.** On a low-end laptop and a phone, walk around each island for a minute: no stutter compared with
+      before. Watch the frame rate in DevTools' rendering panel if unsure. Far-away residents stop moving their
+      limbs (more than 24 tiles from the camera), and the birds, butterflies and other creatures share one mesh per kind.
+- [ ] **Reduced motion.** With "reduce motion" switched on in the OS, residents stand still at their first stop
+      and creatures don't move.
+- [ ] **Residents.** On each Japanese island (Kana, Practice, Games, Lessons, Review, Fuji), residents walk their
+      rounds and do their jobs (sweeping, reading, fishing, hammering and so on). Their tools sit in their hands, not
+      through their bodies. A walking resident stops and lets you by when you walk up in front of them.
+- [ ] **Creatures.** Sparrows and crows fly off when you walk close and come back later. Chickens scurry away.
+      Butterflies, dragonflies and the sleeping cat look natural, not glitchy.
+- [ ] **Talking.** Walk up to a resident with a "Talk E" label (for example the carpenter on the Games island, or the
+      smith in the English village), press E: a card with their words and meaning appears at the top left. E again or
+      walking away hides it. A screen reader announces "… is nearby. Press E to talk." Check the card doesn't cover
+      the island's name card on a phone.
+- [ ] **English village layout.** The village reads as a real place: castle hill (castle, gatehouse, towers, abbey,
+      archery range), fields and crafts (windmill, pasture, blacksmith, lumbermill), village (church, well, market,
+      tavern, cottages). Every door can be reached, and you can't walk through buildings, fences or standing residents.
+- [ ] **Clips.** The English residents' work animations (hammering, chopping, sawing, fishing, sweeping, waving,
+      cheering) play. A missing clip falls back to standing idle. `animations.glb` grew from about 150 KB to 640 KB,
+      so check the first load on a slow connection.
+
+## English map (`/` for English learners, also `/english/map`)
+
+- [ ] **Look.** The land reads as one country with the castle, abbey, village, market town, farmstead and harbour, at
+      every time of day (choose one with the Japanese map's bell tower) and in the dark theme. None is faded or says
+      "being built" any more.
+- [ ] **Fit one screen.** At 1366×768 and on a phone the whole land and every label shows without scrolling, and the
+      top bar's chips (title on the left; crossing slider and classic dashboard on the right) don't cover the land. There's no Katakana island on
+      the English map any more: it's in the strait between the two sides (below).
+- [ ] **Panel.** Clicking a place opens its panel (beside the map on a laptop, a sheet at the bottom on a phone).
+      Every place has "Walk in", and its page links match the doors inside it. Every page link works. Escape, × or clicking
+      the sea closes it and puts focus back on the place.
+- [ ] **Keyboard and screen reader.** Tab reaches every place in order; Enter opens the panel; the place names are
+      read out.
+- [ ] **Motion.** The windmill turns, the harbour's ship rocks, and beside the land (laptop and wider, not on phones)
+      ships sail across, boats bob and gulls glide; the beacon tower (a square stone tower drawn with depth, lit top and
+      shaded side, battlements and a fire on its roof, not a striped lighthouse) flickers, and glows at dusk and night. With "reduce motion" on
+      everything stays still. Check the frame rate stays smooth on a low-end laptop.
+
+## Crossing the sea: the English Isle, the Katakana island and the Japanese islands
+
+- [ ] **Slider.** Both maps and the Katakana island have a slider at the top with three stops, "🇬🇧 English · カ ·
+      日本語 🇯🇵" (EN · カ · 日本 on a phone), its knob under the stop you're at. A screen reader reads the stops as
+      "Sail to the Katakana island", "Sail to the Japanese islands and learn Japanese" and so on, and the one you're
+      at as "…: you are here" (it does nothing).
+- [ ] **Voyage.** Pressing a stop (click, tap, Enter or Space) slides the knob over, then the voyage page
+      (`/sail/<stop>?from=<stop>`) fills the screen for about two seconds: open sea, your boat under sail (facing east or
+      west, the way you're sailing) and "Sailing to …" at the bottom. Between the two sides the Katakana island drifts
+      past; sailing to it, it comes up ahead and stays; sailing from it, it falls behind.
+- [ ] **Arrival.** Sailing to a side switches the learning language (the top bar's language menu agrees) and opens
+      that side's map at `/`; sailing to the Katakana island keeps the language and opens `/katakana`. The place
+      reached slides in once; reloading doesn't replay it.
+- [ ] **Every way.** All six voyages work: English ↔ カ, カ ↔ 日本語, English ↔ 日本語, from the slider and from the
+      boats (the English harbour's ferry, the island's two piers, the Japanese map's Kana island panel, and the
+      Kana island's own boat: walk the south-west path past the review hall to the little pier, where a rowing boat
+      is moored across its end, with no sea showing inside it, and "Sail").
+- [ ] **Landing by boat.** A boat comes in at the dock, not the map: from the Katakana island's west pier you step
+      off at the English harbour's ferry (on the long pier, beside the ferryman), from its east pier at the Kana
+      island's pier. The learning language still switches. The slider still lands at the map.
+- [ ] **Time of day.** The voyage's sea is at the maps' time of day (night, dawn, dusk, or the time you chose on the
+      map), not always daytime.
+- [ ] **Bad address.** `/sail/france?from=english` or `/sail/english?from=english` goes straight to the map.
+- [ ] **Back.** The browser's Back button from a map you've sailed to doesn't land on the voyage page again.
+- [ ] **Reduce motion.** With "reduce motion" on, pressing a stop arrives straight away, with no voyage.
+- [ ] **Fit.** At 1366×768 and 390×844 the slider sits in the top bar without covering the islands or the land, in
+      every time of day and the dark theme.
+
+## The Katakana island (`/katakana`)
+
+- [ ] **Walk.** You arrive on the street before the market. The island is half English (KayKit cottages, a well,
+      barrels, red flags at the west pier) and half Japanese (the katakana school with its カタカナ sign and red roof,
+      the review hall with ふくしゅう, cherry trees, stone lanterns, a tea garden and a torii over the street at the
+      east pier); the market stands in the middle between two yatai stalls. Nothing pokes through anything else.
+- [ ] **Doors.** E at the school opens `/learn/katakana`, at the review hall `/review/katakana`, at the market
+      `/katakana/loanwords`; at the end of the west pier "Sail" goes to England, at the east pier to Japan.
+- [ ] **People.** The ferryman (west pier), the boatwoman (east pier), the stallholder and the student say their line
+      in Japanese with its English underneath; a pilgrim and a sailor walk the street.
+- [ ] **Coming back.** Back from the school or the market puts you where you were.
+- [ ] **Fit.** At 1366×768 and 390×844 the slider in the corner doesn't hide the doors' prompts; the touch pad works.
+
+## The loanword market (`/katakana/loanwords`)
+
+- [ ] **Browse.** Seven themes; each shows its words as cards with katakana, romaji, the English and the Vietnamese,
+      and where the word came from when that says something (コーヒー from Dutch koffie, サッカー from soccer). 🔊 says
+      the word in Japanese. "Made in Japan" explains マンション, サラリーマン, コンセント and the rest.
+- [ ] **Quiz.** Choose a theme or "Every word": ten questions (fewer on a small theme), taking turns between "What does
+      this word mean?" (katakana shown, with 🔊) and "Which word means this?" (English shown). Picking marks the right
+      answer green and a wrong pick red, says what the word is, and "Next" goes on; the end shows your score and "Play
+      again". Changing the theme starts a new round.
+- [ ] **Fit one screen.** At 1366×768 and 390×844 a theme's cards and a whole question fit without scrolling the page
+      (the theme chips scroll sideways on a phone).
+
+## English: the abbey (`/english/abbey`)
+
+- [ ] **Walk.** Walk in from the map's abbey. The church closes the north side of the square cloister walk, with the
+      library tower and the scriptorium facing each other across it (their doors on their sides) and the garth's
+      paths crossing at the well. Round it the graveyard, the orchard, the herb beds and the fishpond, and the low
+      dry-stone precinct wall (like the farm's, not a castle wall) with a gap for the path, which doesn't hide the traveller. You can't walk through buildings, trees,
+      the wall or the monks who stand still.
+- [ ] **Doors.** E at the library opens the grammar summary, at the church's door the grammar lessons, at the
+      scriptorium reading, and where the path leaves through the wall, at the bottom edge, the map.
+- [ ] **Monks.** The librarian, scribe, abbot and gardener each say their line in English with its Vietnamese when you
+      press E beside them; the sweeper walks the cloister and the fisher sits by the pond.
+- [ ] **Fit one screen.** At 1366×768 and on a phone the speech card doesn't cover the place's name card.
+
+## English: the farmstead (`/english/farmstead`)
+
+- [ ] **Walk.** Walk in from the map's farmstead: you arrive on the lane at the west edge. The farmhouse and the barn
+      stand round the gravel farmyard, the orchard behind, the walled sheep pasture (walk in by the gap) and the duck
+      pond to the south. Cross the brook by the plain wooden footbridge (no red railings; two tiles wide, so you walk
+      between its rails, not on them) to the windmill, its wheat
+      fields with a track between them, and the hay meadow.
+- [ ] **Doors.** E at the windmill opens flashcards, at the farmhouse review, and at the lane's end the map.
+- [ ] **People and animals.** The miller, farmer, shepherd and cook each say their line in English with its Vietnamese;
+      the woodcutter chops by the woodpile and the farmhand crosses the yard. Sheep and two black-and-white cows graze
+      in the pasture, two pink pigs root by the barn, a brown horse grazes in the hay meadow (all real models, sized
+      sensibly beside the people, lowering their heads now and then), chickens scatter about the yard, dragonflies
+      dart over the pond. The village's sheep and the Japanese islands' sheep are the same new model.
+- [ ] **Fit one screen.** At 1366×768 and on a phone the speech card doesn't cover the place's name card.
+
+## English: the harbour (`/english/harbour`)
+
+- [ ] **Walk.** Walk in from the map's harbour: you come down the road inland, past the harbour street and its houses,
+      to the quay. Three timber piers run out into the sea; two ships are moored broadside, their wood a dark brown
+      that matches the houses (not orange), and the rowing boats float with their insides showing, not full of water.
+      The ships' masts don't hide the traveller anywhere on the quay or the piers.
+- [ ] **Doors.** E at the Ship Inn opens listening, at the harbourmaster's lookout Listen & answer, at the road's end
+      the map, and beside the ferryman "Sail" crosses to the Katakana island.
+- [ ] **People.** The innkeeper, the harbourmaster and the ferryman (at the end of the long middle pier, by his boat)
+      each say their line in English with its Vietnamese; the docker walks the quay, a sailor the street, and a fisher
+      sits at the end of the east pier.
+- [ ] **Bridges.** The English village's bridge over its river is plain timber now, not red; the Japanese islands' bridges
+      are still red.
+- [ ] **Fit one screen.** At 1366×768 and on a phone the speech card doesn't cover the place's name card.
+
+## English: one home per page (the map's places)
+
+- [ ] **The village** (`/english/island`, named "The Village"): only the church school (lessons) and the bell tower
+      (today's plan, the dashboard) open pages; the castle's gatehouse, the chapel, the windmill, the forge, the
+      market, the tavern and the archery range are scenery now. The shore lane's east end says "Leave" and goes
+      back to the map.
+- [ ] **The castle courtyard's gate** and **the market square's lane** lead back to the map, not to the village. The
+      market square's tent no longer opens grammar (the abbey does).
+- [ ] **The English dashboard's** "Open the map" chip (🗺, "Map" on a phone) opens the map.
+
+## English: one landmass (the countryside round each place)
+
+- [ ] **No sea at the edges.** In the castle courtyard, the abbey, the village, the market square and the farmstead,
+      walk to every edge: beyond it are fields, low hills and scattered trees, never open sea. The village no
+      longer has a sea border.
+- [ ] **Roads and rivers carry on.** The lane or road you leave by runs on into the countryside (the farm lane west,
+      the village lane east, the harbour road south); the village's river and the farm's brook run on past the edge.
+- [ ] **The harbour** still looks out to open sea to the north, past its piers, with land to the east, west and south.
+- [ ] **Farmland.** Beyond each place: grain fields edged with low hedges (each with a gap for its gate), copses
+      and lone trees, and shrubs (no stones), none standing on another, on a road or blocking the way out; the
+      hills sit low in the distance.
+- [ ] **Performance.** The places still run smoothly on a laptop and a phone with the countryside drawn.

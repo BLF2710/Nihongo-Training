@@ -73,7 +73,7 @@ export default function EnglishDashboard() {
       </div>
       <nav aria-label="Course" className="flex w-full gap-2 sm:w-auto">
         <Link to={LEVELS_PAGE} className={`${chip} min-w-0 flex-1 sm:flex-none`}><span aria-hidden="true">{stage.badge}</span><span className="truncate">{stage.name}</span><span className="shrink-0 font-semibold text-emerald-700">· Change</span></Link>
-        <Link to="/english/island" className={`${chip} shrink-0`}><span aria-hidden="true">🏰</span><span className="sm:hidden">Island</span><span className="hidden sm:inline">Walk the island</span></Link>
+        <Link to="/" className={`${chip} shrink-0`}><span aria-hidden="true">🗺</span><span className="sm:hidden">Map</span><span className="hidden sm:inline">Open the map</span></Link>
       </nav>
     </header>
     {hasFailed && <p role="alert" className="mt-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">Your progress could not be loaded. The study tools below still work.</p>}

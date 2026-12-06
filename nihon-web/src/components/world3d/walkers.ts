@@ -3,12 +3,18 @@
 import type * as THREE from "three";
 import type { Direction, Vector } from "../../lib/errands/movement.ts";
 import { facingAngle, turnTowards } from "../../lib/world/islandModels.ts";
+import type { Activity } from "../../lib/world/townLife.ts";
 
 export type Motion = "idle" | "walk" | "run";
+/** Whatever a person is doing: moving about, or (an island's residents) a job such as sweeping or hammering. */
+export type Doing = Motion | Activity;
+
+const MOTIONS: ReadonlySet<Doing> = new Set<Doing>(["idle", "walk", "run"]);
+export const isMotion = (doing: Doing): doing is Motion => MOTIONS.has(doing);
 
 export interface IslandWalker {
   readonly root: THREE.Object3D;
-  play(motion: Motion): void;
+  play(doing: Doing): void;
   standAt(position: Vector, facing: Direction): void;
   /** Faces the way at once (a villager placed facing it, not turning to it). */
   faceAtOnce(facing: Direction): void;

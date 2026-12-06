@@ -14,7 +14,7 @@ import type { Island3D, IslandPerson, ModelPlacement, Weather } from "./islandMo
 import type { SceneTheme, Surroundings } from "./sceneTheme.ts";
 import { FLAT_DEPTH, WATER_GAP, farShoreAround, flatShoreTiles, mainlandBeside } from "./farShore.ts";
 import type { Mainland } from "./farShore.ts";
-import { isWalkedThrough, propModel } from "./islandProps.ts";
+import { isAfloat, isWalkedThrough, propModel } from "./islandProps.ts";
 import type { IslandProp, ShrinePropKind } from "./islandProps.ts";
 import { pondsOf } from "./ponds.ts";
 import { exitHref } from "./routes.ts";
@@ -141,9 +141,10 @@ const summitBehind = (map: TownMap): ModelPlacement => ({
   at: { x: map.width / 2 - MOUNTAIN.size / 2, y: -MOUNTAIN.distance - MOUNTAIN.size, width: MOUNTAIN.size, height: MOUNTAIN.size },
 });
 
-/** A piece stands as its model, turned the way it faces. A gate's ground is walked through. */
+/** A piece stands as its model, turned the way it faces (a boat floats). A gate's ground is walked through. */
 const propAt = ({ kind, at, facing }: IslandProp): ModelPlacement => ({
   model: propModel(kind), at, scale: BUILT_SCALE, isWalkable: isWalkedThrough({ kind, at }), facing,
+  ...(isAfloat({ kind, at }) && { isAfloat: true }),
 });
 
 /** The island's lanterns, each a lantern of its theme's kind on its tile. */

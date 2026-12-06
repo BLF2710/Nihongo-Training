@@ -15,6 +15,7 @@ import { CHALLENGERS } from "./challengers.ts";
 import { routeHref } from "../../lib/world/routes.ts";
 import type { RouteId } from "../../lib/world/routes.ts";
 import { groundBlockedBy } from "../../lib/world/islandProps.ts";
+import { boatRoute } from "../../lib/world/languageCrossing.ts";
 import type { IslandProp } from "../../lib/world/islandProps.ts";
 
 /** The island's bridge to its path: the tile at its end (the way back) and where the traveller arrives off the path,
@@ -40,15 +41,15 @@ type Onward = { route: RouteId; bridge: Bridge; label: string };
 
 /** `route` and `bridge`: the path the island is reached by, and its bridge (`backTo` names where that path leads back
  *  to; `backLabel`, said at the bridge, is "Back along <pathName> to <backTo>" unless given); `onward`, any path on from
- *  the island. `props`, the shrine pieces standing about it in 3D. */
+ *  the island; `boats`, the doors of any boats across the sea. `props`, the shrine pieces standing about it in 3D. */
 type IslandContent = Omit<IslandScene, "layout" | "doors" | "arrivals" | "surroundings" | "props"> & {
   surroundings?: Surroundings;
   rows: readonly string[]; stops: readonly Stop[]; challengerTile: Vector; lanterns?: readonly Vector[];
   route: RouteId; pathName: string; bridge: Bridge; backTo?: string; backLabel?: string; onward?: readonly Onward[];
-  props?: readonly IslandProp[];
+  boats?: readonly Door[]; props?: readonly IslandProp[];
 };
 
-function islandScene({ rows, stops, challengerTile, lanterns = [], route, pathName, bridge, backTo = "the village", backLabel, onward = [], surroundings = "water", props = [], ...scene }: IslandContent): IslandScene {
+function islandScene({ rows, stops, challengerTile, lanterns = [], route, pathName, bridge, backTo = "the village", backLabel, onward = [], boats = [], surroundings = "water", props = [], ...scene }: IslandContent): IslandScene {
   const backToPath: Door = { id: "path-back", label: backLabel ?? `Back along ${pathName} to ${backTo}`, href: routeHref(route, scene.island), tile: bridge.end, action: "Go" };
   const pathsOn = onward.map((path): Door => ({ id: `path-${path.route}`, label: path.label, href: routeHref(path.route, scene.island), tile: path.bridge.end, action: "Go" }));
   return {
@@ -60,16 +61,20 @@ function islandScene({ rows, stops, challengerTile, lanterns = [], route, pathNa
       villagers: [{ id: CHALLENGERS[scene.challenger].character, tile: challengerTile }],
       obstacles: [...props.flatMap(groundBlockedBy), ...lanterns.map(at => ({ ...at, width: 1, height: 1 }))],
     },
-    doors: [...stops.map(doorOf), backToPath, ...pathsOn],
+    doors: [...stops.map(doorOf), backToPath, ...pathsOn, ...boats],
     arrivals: [{ route, tile: bridge.arrival }, ...onward.map(path => ({ route: path.route, tile: path.bridge.arrival }))],
   };
 }
+
+/** Where the Kana island's path meets its pier, the boat to the Katakana island moored beside it. */
+const KANA_PIER_FOOT: Vector = { x: 8, y: 12 };
 
 const KANA = islandScene({
   island: "kana", name: "The Kana island", japaneseName: "かなのしま", challenger: "chun", route: "home-kana", pathName: "the meadow path",
   theme: "sakura", bridge: WEST_BRIDGE,
   // A temple garden: a building at each corner (the front two a row back from the road, so they don't hide whoever
-  // walks it), and Chun in the petal-strewn square under a ring of cherry trees, a great one at its head.
+  // walks it), and Chun in the petal-strewn square under a ring of cherry trees, a great one at its head. At the end
+  // of the south-west path a little pier, with a rowing boat to the Katakana island moored at its end.
   rows: [
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
     "~~~S....SSSSSSSSSSSSSS....S~~~",
@@ -84,9 +89,15 @@ const KANA = islandScene({
     "~S.S....=..SS.pp.SS..=....S.S~",
     "~S......=............=......S~",
     "~~~S.====............====.S~~~",
+    "~~~~~~~jj~~~~~~~~~~~~~~~~~~~~~",
     "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
   ],
   challengerTile: { x: 15, y: 8 },
+  // The boat lies broadside across the end of the pier.
+  props: [{ kind: "rowing-boat", at: { x: 7, y: 14, width: 2, height: 1 }, facing: "left" }],
+  // In the middle of the pier's foot: the traveller stands in a tile's middle, and its corner touches the review hall.
+  dock: { x: KANA_PIER_FOOT.x + 0.5, y: KANA_PIER_FOOT.y + 0.5 },
+  boats: [{ id: "boat-katakana", label: "The boat to the Katakana island (カタカナじま)", href: boatRoute("japanese", "katakana"), tile: KANA_PIER_FOOT, action: "Sail" }],
   stops: [
     { id: "hiragana", sign: "ひらがな", label: "Hiragana: flashcards, stroke order and writing", href: "/learn/hiragana", look: "kana-school", roof: "indigo", at: { x: 4, y: 1 }, size: HALL_SIZE },
     { id: "katakana", sign: "カタカナ", label: "Katakana: flashcards, stroke order and writing", href: "/learn/katakana", look: "kana-school", roof: "vermilion", at: { x: 22, y: 1 }, size: HALL_SIZE },

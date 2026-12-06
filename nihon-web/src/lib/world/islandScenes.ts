@@ -9,6 +9,7 @@ import type { ChallengerId } from "./challenges.ts";
 import type { Heading, RouteId } from "./routes.ts";
 import type { SceneTheme, Surroundings } from "./sceneTheme.ts";
 import type { IslandProp } from "./islandProps.ts";
+import { ARRIVED_BY_BOAT } from "./languageCrossing.ts";
 
 /** `layout.villagers` holds the challenger, standing where they can be walked up to; `doors` include the way back
  *  and any path on. `arrivals` says where the traveller appears coming off each path (by its bridge). `theme` is the
@@ -20,8 +21,14 @@ export type IslandScene = {
   props: readonly IslandProp[];
   /** The side facing the way up to Fuji, if the island has one: its far shore lies under snow and snow falls near it. */
   wintrySide?: Heading;
+  /** Where a boat from across the sea comes in, if one does (see lib/world/languageCrossing): where the traveller
+   *  stands, so the middle of a tile. */
+  dock?: Vector;
 };
 
-/** Where the traveller appears coming off the path `routeId`: by its bridge, or at the island's start for any other. */
-export const islandArrivalFrom = (scene: IslandScene, routeId: string): Vector =>
-  scene.arrivals.find(arrival => arrival.route === routeId)?.tile ?? scene.layout.start;
+/** Where the traveller appears coming off the path `routeId`: by its bridge, at its dock coming in by boat, or at the
+ *  island's start for any other. */
+export function islandArrivalFrom(scene: IslandScene, routeId: string): Vector {
+  if (routeId === ARRIVED_BY_BOAT && scene.dock) return scene.dock;
+  return scene.arrivals.find(arrival => arrival.route === routeId)?.tile ?? scene.layout.start;
+}

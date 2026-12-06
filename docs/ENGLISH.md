@@ -108,12 +108,21 @@ Each phase is usable when it lands; phases 1–3 come first because the world ne
   - **People:** the traveller is the KayKit Rogue, and other adventurers stand around the island as villagers, each
     blocking their tile. They share one set of animation clips (idle, walk, run, in `animations.glb`), played on
     each person's skeleton with three.js's `AnimationMixer`, and turn smoothly to face where they're going.
-  - **Models:** all CC0 by Kay Lousberg (kaylousberg.com), free versions; no credit is required.
+  - **Models:** all CC0, free versions; no credit is required. All by Kay Lousberg (kaylousberg.com) but the
+    harbour's ships and boats.
     - [KayKit Medieval Hexagon Pack](https://kaylousberg.itch.io/kaykit-medieval-hexagon): buildings, walls,
       fences, props, pointed trees.
     - [KayKit Forest Nature Pack](https://kaylousberg.itch.io/kaykit-forest): round trees, bushes, grass.
     - [KayKit Character Pack: Adventurers](https://kaylousberg.itch.io/kaykit-adventurers) and
       [KayKit Character Animations](https://kaylousberg.itch.io/kaykit-character-animations): the people.
+    - [Kenney Pirate Kit](https://kenney.nl/assets/pirate-kit) (kenney.nl): the harbour's ships, rowing boats and
+      bottle crates. Its models share one palette texture, written as `Textures/colormap.png` beside them with its
+      orange woods darkened (`TEXTURES` in the catalogue). Unpacked as it comes, in `.asset-sources/kenney-pirate-kit/`.
+    - [Quaternius Farm Animals Pack](https://opengameart.org/content/lowpoly-animated-farm-animal-pack) (CC0): the
+      sheep, cows, pigs and horse. Its OBJ files (no Blender needed) are baked by the pipeline into one small
+      vertex-coloured `animal_<kind>.glb` each, standing on the ground and facing south (`ANIMALS` in the catalogue,
+      `bakeAnimal` in `model-page.html`). The scenes draw each kind as one instanced mesh (`creatureFlock.ts`).
+      Unpacked in `.asset-sources/quaternius-farm-animals/extracted/`. Chickens and small birds are still built in code.
   - **Committed:** the prepared models in `nihon-web/public/world/models/` (glTF with their textures, about
     4.4 MB), with their measured sizes in `data/world/modelSizes.json`.
   - **Adding models:** unpack each pack's zip into `.asset-sources/<pack>/extracted/` (git-ignored). For example,
@@ -172,7 +181,7 @@ Each phase is usable when it lands; phases 1–3 come first because the world ne
     rounds per level with their accuracy (`GET /statistics/english-practice`), flashcards and best mock exam scores.
     The Japanese statistics' practice figures leave English sessions out.
   - `/dashboard` for English learners (`pages/english/EnglishDashboard.tsx`, `lib/englishDashboard.ts`): the study
-    desk for learners who would rather study than walk the island. It shows the next lesson or unit test of the
+    desk for learners who would rather study than walk the map's places. It shows the next lesson or unit test of the
     chosen level, today's plan (next step, flashcards when due, a review of the unit in progress, and listening or
     speaking on alternate days), progress figures and every study tool. On a phone, Today, Progress and Study tools
     are tabs. The great hall in the castle courtyard opens the level picker with `?next=/dashboard`, so choosing a
@@ -181,16 +190,40 @@ Each phase is usable when it lands; phases 1–3 come first because the world ne
     unit tests and A2–C1 mock exams (`GET /mistakes?course=english`; the course is read from the mistake's key, see
     `ENGLISH_MISTAKE_KEY` in `mistake.repository.ts`), in the English study frame, with no weak-characters tab.
     Japanese learners see only Japanese mistakes; without `course` the API lists both.
-  - Island doors: the bell tower (`tower_B`, standing in for a bell tower, since the packs have none) opens
-    listening and speaking, which link to each other.
-- **Scenes on foot** (`pages/english/EnglishTownPage.tsx`, walked with `components/englishTown/EnglishPlaceWalk`, as the
-  island is):
-  - `/english/castle`, the castle courtyard (`data/world/englishCourtyard.ts`), through the castle door: the great
-    hall (choose your level, then the dashboard), the barracks (unit tests), the tower (statistics) and the training
-    yard (mock exam), with Sir Edmund, the castle knight.
-  - `/english/market-square` (`data/world/englishMarketSquare.ts`), at the east end of the island's shore lane: the
-    tavern (games), the market stalls (vocabulary), the scribe's tent (grammar) and the stage (speaking), with Bran,
-    Kit, Morwen and Wren.
+- **The English map** (`/` for English learners, also `/english/map`; `pages/english/EnglishMapPage.tsx`, data in
+  `data/world/englishMap.ts`, art in `components/englishMap`): one Britain-like island drawn in the Japanese map's
+  oblique style, with ships and a medieval beacon tower. At the top a slider (`components/worldMap`, logic in
+  `lib/world/languageCrossing.ts`) has three stops, English · カ · 日本語: the voyage page (`/sail/:to?from=…`,
+  `pages/SailPage.tsx`) sails there, and reaching a side switches the learning language. カ is the Katakana island
+  (`/katakana`, `data/world/katakanaIsland.ts`), in the strait between the sides and shared by both kinds of learner:
+  a port half KayKit, half Japanese-built (drawn by `components/world3d/mixedModelMaker.ts`) with the katakana school,
+  its review hall and the loanword market (`/katakana/loanwords`: words in `data/katakana/loanwords.ts`, quiz in
+  `lib/katakana/loanwordQuiz.ts`). The harbour's ferry and the Japanese map's Kana island panel sail there too. Six places, each a panel with "Walk in" and its pages. Every English page has exactly one home; a place
+  walked in has doors to its own pages only and a way back to the map (`scripts/verify-english-map.mjs` checks both).
+
+  | Place | Walked in at | Its pages (and their doors) |
+  |---|---|---|
+  | The castle | `/english/castle` (`englishCourtyard.ts`) | level (great hall), unit tests (barracks), progress (tower), mock exam (training yard) |
+  | The abbey | `/english/abbey` (`englishAbbey.ts`) | grammar (chapter house), grammar summary (library), reading (scriptorium) |
+  | The village | `/english/island` (`englishIsland.ts`) | lessons (church school), dashboard (bell tower) |
+  | The market town | `/english/market-square` (`englishMarketSquare.ts`) | vocabulary (stalls), word games (tavern), speaking (stage) |
+  | The farmstead | `/english/farmstead` (`englishFarmstead.ts`) | flashcards (windmill), review (farmhouse) |
+  | The harbour | `/english/harbour` (`englishHarbour.ts`) | listening (Ship Inn), Listen & answer (harbourmaster's lookout) |
+
+  Each place has its own layout: the abbey a walled cloister, the farmstead a farm split by a brook, the harbour a
+  port seen from inland with its ships beyond the quay. Buildings can face east or west (their door is then on that
+  side, `doorTile`), ships and boats float (`isAfloat`), and English places' bridges are timber (`bridgeLook`).
+  The map is one landmass, so no place ends at the sea: each scene's far shore is the countryside round it
+  (`lib/world/countryside.ts`, `countrysideAround`): land beyond every land edge, water carrying on past watery edges
+  (so only the harbour opens onto the sea), the roads leaving the map carried on outwards, and low hills in the
+  distance; `data/world/countrysideScenery.ts` turns it into farmland: hedged grain fields, copses and lone trees,
+  and shrubs (KayKit Forest Nature Pack), clear of roads, hills, each other and the map's edge. The backdrop
+  is merged by material when it loads (`mergedByMaterial`), so its hundreds of models cost a few draw calls.
+- **Scenes on foot** (walked with `components/englishTown/EnglishPlaceWalk`, as the village is): the abbey, the
+  farmstead and the harbour on `pages/english/EnglishQuietPlacePage.tsx`; the courtyard and the market square on
+  `pages/english/EnglishTownPage.tsx`, with their townsfolk:
+  - the castle courtyard has Sir Edmund, the castle knight;
+  - the market square has Bran, Kit, Morwen and Wren.
   - The townsfolk (`lib/englishTown`) are the island's adventurers. Walk up and press E to hear their news from your
     English study, in English with Vietnamese: the next step (the knight), flashcards (Bran), listening and speaking
     (Wren), the daily goal and streak (Morwen), and messages and mistakes (Kit). A "!" marks news. They also give the

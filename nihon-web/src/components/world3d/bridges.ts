@@ -1,11 +1,16 @@
 // The islands' bridges drawn in 3D (our own design, after the drum bridges of Japanese gardens): a deck of planks,
 // flat where it's walked on the island and arching high over the open water beyond, edged with vermilion beams, with
 // vermilion railings along both sides whose end posts carry green onion-shaped caps, and stone footings where the arch
-// meets the water. Tiles are world units: x east, z south, y up, the land's top at y = 0.
+// meets the water. English places have plain timber ones instead: the same deck, dark oak beams and rails, no caps. Tiles are world units: x east, z south, y up, the land's top at y = 0.
 import * as THREE from "three";
-import type { BridgeSpan } from "../../lib/world/bridges.ts";
+import type { BridgeLook, BridgeSpan } from "../../lib/world/bridges.ts";
 
-const COLOUR = { planks: "#a57a4f", planksDark: "#916a43", vermilion: "#c8452f", cap: "#5d9b86", stone: "#8e8a82" } as const;
+const COLOUR = { planks: "#a57a4f", planksDark: "#916a43", stone: "#8e8a82" } as const;
+/** Each look's beams and railings, and the caps on its posts (none on a timber bridge). */
+const LOOKS: Readonly<Record<BridgeLook, { trim: string; cap: string | null }>> = {
+  drum: { trim: "#c8452f", cap: "#5d9b86" },
+  timber: { trim: "#6b4a2e", cap: null },
+};
 /** How high an arch rises for each tile it spans (and the most it ever rises). */
 const ARCH = { risePerTile: 0.22, highest: 1.0 } as const;
 const PLANK = { length: 0.22, gap: 0.025, depth: 0.08 } as const;
@@ -57,7 +62,7 @@ function planks(span: BridgeSpan, materials: readonly THREE.Material[]): THREE.M
   });
 }
 
-/** Along each side, a vermilion beam edging the deck, following the arch in short pieces. */
+/** Along each side, a beam edging the deck, following the arch in short pieces. */
 function edgeBeams(span: BridgeSpan, material: THREE.Material): THREE.Mesh[] {
   const { start, end, left, right } = extentOf(span);
   const pieces = Math.round((end - start) / PLANK.length);
@@ -78,8 +83,8 @@ function onionCap(material: THREE.Material, top: THREE.Vector3): THREE.Mesh[] {
 }
 
 /** The railings along both sides: posts, a top rail and a middle rail between each pair, following the arch, and
- *  onion caps on the posts at either end and where the arch begins and ends. */
-function railings(span: BridgeSpan, materials: { wood: THREE.Material; cap: THREE.Material }): THREE.Object3D[] {
+ *  stouter posts (onion-capped, if the look has caps) at either end and where the arch begins and ends. */
+function railings(span: BridgeSpan, materials: { wood: THREE.Material; cap: THREE.Material | null }): THREE.Object3D[] {
   const { start, end, left, right } = extentOf(span);
   const count = Math.max(1, Math.round((end - start) / RAILING.postSpacing));
   const posts = Array.from({ length: count + 1 }, (_, index) => start + (index * (end - start)) / count);
@@ -90,7 +95,7 @@ function railings(span: BridgeSpan, materials: { wood: THREE.Material; cap: THRE
       const isCapped = capped.has(along);
       const foot = pointOn(span, { along, across, up: 0 }), top = foot.clone().add(new THREE.Vector3(0, RAILING.postHeight, 0));
       parts.push(beam(materials.wood, foot, top, { width: RAILING.post * (isCapped ? 1.4 : 1), height: RAILING.post * (isCapped ? 1.4 : 1) }));
-      if (isCapped) parts.push(...onionCap(materials.cap, top));
+      if (isCapped && materials.cap) parts.push(...onionCap(materials.cap, top));
     }
     posts.slice(1).forEach((along, index) => {
       for (const up of [RAILING.topRail, RAILING.midRail]) {
@@ -117,17 +122,18 @@ function footings(span: BridgeSpan, material: THREE.Material): THREE.Mesh[] {
 }
 
 /** Each bridge, as its own group. */
-export function buildBridges(spans: readonly BridgeSpan[]): THREE.Group {
+export function buildBridges(spans: readonly BridgeSpan[], look: BridgeLook): THREE.Group {
   // A scene with no bridges (the ferry's) gets an empty group: adding nothing to one is a mistake to three.js.
   if (spans.length === 0) return new THREE.Group();
   const wood = [new THREE.MeshLambertMaterial({ color: COLOUR.planks }), new THREE.MeshLambertMaterial({ color: COLOUR.planksDark })];
-  const vermilion = new THREE.MeshLambertMaterial({ color: COLOUR.vermilion });
-  const cap = new THREE.MeshLambertMaterial({ color: COLOUR.cap });
+  const { trim: trimColour, cap: capColour } = LOOKS[look];
+  const trim = new THREE.MeshLambertMaterial({ color: trimColour });
+  const cap = capColour ? new THREE.MeshLambertMaterial({ color: capColour }) : null;
   const stone = new THREE.MeshLambertMaterial({ color: COLOUR.stone });
   return new THREE.Group().add(...spans.map(span => new THREE.Group().add(
     ...planks(span, wood),
-    ...edgeBeams(span, vermilion),
-    ...railings(span, { wood: vermilion, cap }),
+    ...edgeBeams(span, trim),
+    ...railings(span, { wood: trim, cap }),
     ...footings(span, stone),
   )));
 }

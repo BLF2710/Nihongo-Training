@@ -1,0 +1,40 @@
+/* The English map's small motions. Colours come from the island map's (IslandMap.css). */
+/* The four sails reach equally far each way from the hub, so the middle of their box is the hub. */
+.england-sails { transform-box: fill-box; transform-origin: center; animation: england-turn 9s linear infinite; }
+.england-ship { transform-box: fill-box; transform-origin: 50% 100%; animation: england-rock 4s ease-in-out infinite; }
+.england-place .england-landmark { transition: transform 200ms ease, filter 200ms ease; transform-origin: 50% 80%; }
+.england-place:hover .england-landmark, .england-place[aria-expanded="true"] .england-landmark { transform: translateY(-3%) scale(1.04); filter: brightness(1.06); }
+.england-place-soon .england-landmark { opacity: 0.6; filter: saturate(0.6); }
+
+/* Sea traffic beside the land: ships cross their side, fading in and out at its edges; boats bob, gulls glide. */
+.england-voyage { animation: england-voyage 80s linear infinite; }
+.england-voyage-west { animation-direction: reverse; }
+.england-bob { animation: england-rock 4.5s ease-in-out infinite; transform-origin: 50% 85%; }
+.england-glide { animation: england-glide 7s ease-in-out infinite; }
+.england-lamp-glow { opacity: 0; transition: opacity 600ms ease; }
+[data-time="night"] .england-lamp-glow, [data-time="dusk"] .england-lamp-glow { opacity: 0.55; }
+/* The beacon's fire flickers. */
+.england-beacon-flame { transform-box: fill-box; transform-origin: 50% 100%; animation: england-flicker 0.9s ease-in-out infinite alternate; }
+@keyframes england-flicker { 0% { transform: scale(1, 1); } 50% { transform: scale(0.92, 1.08); } 100% { transform: scale(1.05, 0.94); } }
+
+/* Ripples spread a little way out from the coast and fade; the foam at the waterline breathes. Kept small, as the land is big. */
+.england-ripple { transform-box: fill-box; transform-origin: center; opacity: 0; animation: england-ripple 6s ease-out infinite; }
+.england-foam { transform-box: fill-box; transform-origin: center; animation: england-foam 4s ease-in-out infinite; }
+@keyframes england-ripple { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(1.06); opacity: 0; } }
+@keyframes england-foam { 0%, 100% { transform: scale(1.004); opacity: 0.9; } 50% { transform: scale(1.012); opacity: 0.55; } }
+
+@keyframes england-voyage {
+  0% { transform: translateX(-30%); opacity: 0; }
+  8%, 88% { opacity: 1; }
+  100% { transform: translateX(100%); opacity: 0; }
+}
+@keyframes england-glide { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(10px, -6px); } }
+@keyframes england-turn { to { transform: rotate(360deg); } }
+@keyframes england-rock { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .england-sails, .england-ship, .england-bob, .england-glide, .england-foam, .england-beacon-flame { animation: none; }
+  .england-ripple { animation: none; opacity: 0; }
+  .england-voyage { animation: none; transform: translateX(30%); }
+  .england-place .england-landmark { transition: none; }
+}

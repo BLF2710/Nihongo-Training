@@ -14,8 +14,11 @@ import { RowingTraveller } from "./rowingBoat";
 import { cloudBanks } from "./clouds";
 import { mergedByMaterial } from "./mergeStatic";
 import { snowfallShare } from "../../lib/world/wintrySide";
+import { loadModelShape } from "./models";
 import type { ModelMaker } from "./models";
 import type { IslandWalker, Motion } from "./walkers";
+import { CreatureFlock } from "./creatureFlock";
+import { ResidentLife } from "../../lib/world/townLife";
 
 /** The camera looks down at the scenes' angle (their ground is tipped 50° back, so seen from 40° above), through a
  *  narrow lens, so things far off aren't much smaller than things near. */
@@ -36,6 +39,9 @@ const MAX_PIXEL_RATIO = 2;
 const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
 /** The longest step one frame may take, in seconds, so a tab coming back doesn't jump everyone along. */
 const MAX_FRAME_SECONDS = 0.1;
+/** Residents further than this from what the camera looks at (in tiles) are off screen: they go on with their day,
+ *  but their limbs aren't moved. */
+const ANIMATED_REACH = 24;
 
 type Lighting = { skyTop: string; skyHorizon: string; fog: [number, number]; sun: number; sunColour: string; sky: number; skyColour: string; groundColour: string };
 const DAY: Lighting = { skyTop: "#7fb6e3", skyHorizon: "#e6f1f2", fog: [45, 120], sun: 2.3, sunColour: "#fff6e6", sky: 1.5, skyColour: "#fff6e8", groundColour: "#7d8a6a" };
@@ -87,6 +93,8 @@ export class IslandRenderer {
   private readonly skyLight = new THREE.HemisphereLight();
   private readonly timer = new THREE.Timer();
   private readonly people: IslandWalker[] = [];
+  private readonly residents: { life: ResidentLife; person: IslandWalker }[] = [];
+  private readonly creatures: CreatureFlock | null;
   private traveller: IslandWalker | null = null;
   private state: TravellerState;
   /** Where the traveller is drawn: easing after where they are (see `drawnTowards`). */
@@ -131,8 +139,13 @@ export class IslandRenderer {
     this.grass = new TallGrass(island.map);
     this.roughWater = new RoughWater(island.map);
     this.scene.add(this.sun, this.sun.target, this.skyLight, this.water.mesh, this.koi.group, this.grass.mesh, this.roughWater.mesh,
-      mergedByMaterial(buildGround(island.map, { shore: island.shore, landColours: island.landColours, wintry: island.wintry })));
+      mergedByMaterial(buildGround(island.map, { shore: island.shore, landColours: island.landColours, wintry: island.wintry, bridgeLook: island.bridgeLook })));
     if (island.sea === "clouds") this.scene.add(cloudBanks(island.map));
+    this.creatures = island.creatures?.length ? new CreatureFlock(island.creatures, Math.random) : null;
+    if (this.creatures) {
+      this.creatures.update(0, start.position);
+      this.scene.add(this.creatures.group);
+    }
     // Petals (or leaves) fall where it's their season.
     if (island.weather && this.isMoving) {
       this.petals = new FallingPetals(Math.random, PETAL_LOOKS[island.weather]);
@@ -149,13 +162,23 @@ export class IslandRenderer {
   /** Loads and stands every model and person, then starts drawing (once it's on a page). */
   async load(): Promise<void> {
     const lanterns = this.island.lanterns ?? [];
-    const [standing, people, traveller, lit, unlit] = await Promise.all([
-      Promise.all([...this.island.models, ...this.island.backdrop].map(placement => this.maker.standModel(placement))),
+    const [, standing, backdrop, people, residents, traveller, lit, unlit] = await Promise.all([
+      this.creatures?.loadModels(loadModelShape),
+      Promise.all(this.island.models.map(placement => this.maker.standModel(placement))),
+      Promise.all(this.island.backdrop.map(placement => this.maker.standModel(placement))),
       Promise.all(this.island.people.map(async resident => {
         const person = await this.maker.makePerson(resident.model);
         person.standAt(personPosition(resident), resident.facing);
         person.faceAtOnce(resident.facing);
         return person;
+      })),
+      Promise.all((this.island.residents ?? []).map(async (resident, index) => {
+        const person = await this.maker.makePerson(resident.model);
+        // Each starts at a different stop and partway through it, so the island isn't seen setting off all at once.
+        const stop = index % resident.round.length;
+        const life = new ResidentLife(resident, { stop, seconds: Math.random() * resident.round[stop].seconds });
+        person.faceAtOnce(life.pose.facing);
+        return { life, person };
       })),
       this.maker.makePerson(this.island.traveller).then(person => this.island.isAboard ? new RowingTraveller(person) : person),
       Promise.all(lanterns.map(({ lit: placement }) => this.maker.standModel(placement))),
@@ -163,8 +186,12 @@ export class IslandRenderer {
     ]);
     // Left before it finished loading: nothing more to draw.
     if (this.isDisposed) return;
-    this.scene.add(...standing, ...people.map(person => person.root), traveller.root, ...lit, ...unlit);
+    // The backdrop never moves and can run to hundreds of models: merged, it costs a few draw calls.
+    if (backdrop.length) this.scene.add(mergedByMaterial(new THREE.Group().add(...backdrop)));
+    this.scene.add(...standing, ...people.map(person => person.root), ...residents.map(({ person }) => person.root), traveller.root, ...lit, ...unlit);
     this.people.push(...people);
+    this.residents.push(...residents);
+    this.moveResidents(0);
     this.lanterns.push(...lit.map((model, index) => ({ lit: model, unlit: unlit[index] })));
     this.setLitLanterns(this.litLanterns);
     traveller.faceAtOnce(this.state.facing);
@@ -273,6 +300,7 @@ export class IslandRenderer {
     const seconds = Math.min(this.timer.getDelta(), MAX_FRAME_SECONDS);
     this.moveTraveller(seconds);
     for (const person of this.people) person.update(seconds);
+    this.moveResidents(seconds);
     this.followWithCamera(seconds);
     this.petals?.update(seconds, this.focus);
     this.letSnowFall(seconds);
@@ -281,11 +309,23 @@ export class IslandRenderer {
       this.koi.update(seconds);
       this.grass.update(seconds);
       this.roughWater.update(seconds);
+      this.creatures?.update(seconds, this.drawn);
     }
     this.renderer.render(this.scene, this.camera);
     this.onFrame?.();
     this.frame = requestAnimationFrame(this.draw);
   };
+
+  /** Lets the residents go about their day; with less motion asked for, they stand at their first stop. */
+  private moveResidents(seconds: number): void {
+    for (const { life, person } of this.residents) {
+      const pose = this.isMoving ? life.update(seconds, this.drawn) : { ...life.pose, motion: "idle" as const };
+      person.play(pose.motion);
+      person.standAt(pose.position, pose.facing);
+      const isInView = Math.hypot(pose.position.x - this.focus.x, pose.position.y - this.focus.z) < ANIMATED_REACH;
+      if (isInView || seconds === 0) person.update(seconds);
+    }
+  }
 
   private moveTraveller(seconds: number): void {
     if (!this.traveller) return;

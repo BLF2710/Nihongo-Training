@@ -21,6 +21,8 @@ import { GAME_KINDS, islandGrowth, sessionsOf, spreadStage } from "../lib/island
 import type { GrowthFacts } from "../lib/islandGrowth";
 import "../components/islandMap/IslandMap.css";
 import { IslandLabel, Placed } from "../components/islandMap/MapStage";
+import { CrossingSlider } from "../components/worldMap/LanguageCrossing";
+import { useArrivalClass, useSetSail } from "../components/worldMap/useLanguageCrossing";
 import { islandLayer, MAP_LAYER, stageSize, useElementSize } from "../components/islandMap/stageLayout";
 import { COURSE_LEVELS, inLevel, levelOfId, useCourseLevel } from "../lib/courseLevel";
 import { useInboxSummary } from "../lib/inbox";
@@ -63,6 +65,8 @@ export default function IslandMapPage() {
   const homeIslets = useMemo(() => [homeIsletDirection(layout)], [layout]);
   const bridgeDirectionsById = useMemo(() => Object.fromEntries(ISLANDS.map(({ id }) => [id, bridgeDirections(layout, id)])) as Record<IslandId, Point[]>, [layout]);
   const isPortrait = space.width < space.height;
+  const { bound, sail } = useSetSail("japanese");
+  const arrivalClass = useArrivalClass("japanese");
 
   const progress = useMemo(() => units.status === "ready" ? courseProgress(units.value) : null, [units]);
   const nextStep = useMemo(() => units.status === "ready" ? nextCourseStep(units.value.filter(inLevel(level))) : null, [units, level]);
@@ -168,8 +172,9 @@ export default function IslandMapPage() {
     <main ref={seaRef} data-time={mapTime.timeOfDay} className="island-map island-sea relative min-h-0 flex-1 overflow-hidden">
       <Sea />
       <SkyCamera focus={focus} target={cameraTarget} stage={stage} space={space}><SceneryBelow /></SkyCamera>
-      <MapHud streak={homeStats?.streak ?? null} level={homeStats?.level ?? null} hasProgressError={units.status === "failed"} />
-      <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2" style={{ width: stage.width, height: stage.height }}>
+      <MapHud streak={homeStats?.streak ?? null} level={homeStats?.level ?? null} hasProgressError={units.status === "failed"}
+        crossingSlider={<CrossingSlider here="japanese" bound={bound} onSail={sail} />} />
+      <div className={`absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 ${arrivalClass}`} style={{ width: stage.width, height: stage.height }}>
         <div className="island-camera absolute inset-0" style={{ transform: camera }} onClick={event => { if (event.target === event.currentTarget) setSelectedId(null); }}>
           <MapScenery layout={layout} stage={stage} />
           {ISLANDS.map(island => <Placed key={island.id} layout={layout} place={layout.placements[island.id]} layer={MAP_LAYER.water}><IslandWater id={island.id} /></Placed>)}
@@ -210,15 +215,18 @@ export default function IslandMapPage() {
   </div>;
 }
 
-function MapHud({ streak, level, hasProgressError }: { streak: number | null; level: number | null; hasProgressError: boolean }) {
+type MapHudProps = { streak: number | null; level: number | null; hasProgressError: boolean; crossingSlider: ReactNode };
+
+function MapHud({ streak, level, hasProgressError, crossingSlider }: MapHudProps) {
   const chip = "rounded-xl border-2 border-[var(--ink)] bg-[var(--paper)] px-3 py-1.5 text-sm font-bold text-[var(--ink)] shadow-sm";
   return <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex flex-wrap items-start justify-between gap-2 p-3">
-    <div className="pointer-events-auto flex flex-wrap items-center gap-2">
+    <div className="pointer-events-auto mr-auto flex flex-wrap items-center gap-2">
       <h1 className={chip}><span aria-hidden="true" lang="ja" className="text-[var(--vermilion)]">島 </span>Island map</h1>
       {streak !== null && <p className={chip}><span aria-hidden="true">🔥 </span>{streak}<span className="sr-only"> day streak</span></p>}
       {level !== null && <p className={chip}>Lv {level}<span className="sr-only">, your level</span></p>}
       {hasProgressError && <p role="status" className={`${chip} font-normal`}>Progress could not be loaded, so every island is open.</p>}
     </div>
+    {crossingSlider}
     <Link to="/dashboard" className={`pointer-events-auto ${chip} hover:bg-white ${focus}`}>Classic dashboard</Link>
   </div>;
 }

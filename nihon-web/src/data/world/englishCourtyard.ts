@@ -4,9 +4,11 @@
 // dashboard) stands at the back, the barracks (unit tests) to the west, the catapult tower (your progress) to the
 // east, and the training yard's targets (the mock exam) in the south-east. Sir Edmund, the castle knight, keeps the yard.
 import { parseTownMap } from "../../lib/errands/townMap.ts";
+import { countrysideAround } from "../../lib/world/countryside.ts";
 import type { Door } from "../../lib/village/villageDoors.ts";
 import { groundTakenBy, tilesOfPeople } from "../../lib/world/islandModels.ts";
 import type { ModelPlacement } from "../../lib/world/islandModels.ts";
+import { countrysideScenery } from "./countrysideScenery.ts";
 import { place } from "./islandModelArt.ts";
 import { doorTile, townspersonStanding } from "./modelIsland.ts";
 import type { ModelIsland, TownsfolkPlace } from "./modelIsland.ts";
@@ -14,7 +16,6 @@ import type { ModelIsland, TownsfolkPlace } from "./modelIsland.ts";
 const KEEP_SCALE = 0.85;
 /** Lower than the walls, so the camera, looking in from the south, sees the traveller over it. */
 const GATEHOUSE_SCALE = 0.6;
-const MOUNTAIN_SCALE = 4;
 /** The pack's straight wall is two model units long: six tiles. */
 const WALL_LENGTH = 6;
 const WIDTH = 30;
@@ -40,17 +41,12 @@ const MODELS: readonly ModelPlacement[] = [
 const TOWNSFOLK: readonly TownsfolkPlace[] = [{ id: "knight", tile: { x: 13, y: 10 }, facing: "right" }];
 const PEOPLE = TOWNSFOLK.map(townspersonStanding);
 
-const BACKDROP: readonly ModelPlacement[] = [
-  place("mountain_A_grass_trees", { x: -4, y: -26 }, { scale: MOUNTAIN_SCALE }), place("mountain_C_grass", { x: 20, y: -24 }, { scale: MOUNTAIN_SCALE }),
-  place("hills_A_trees", { x: 34, y: -8 }, { scale: MOUNTAIN_SCALE * 0.7 }), place("hills_B_trees", { x: -16, y: -6 }, { scale: MOUNTAIN_SCALE * 0.7 }),
-];
-
 const DOORS: readonly Door[] = [
   { id: "great-hall", label: "The great hall: choose your level", href: "/levels?next=/dashboard", tile: doorTile(keep) },
   { id: "barracks", label: "The barracks: unit tests", href: "/quizzes", tile: doorTile(barracks) },
   { id: "tower", label: "The tower: your progress", href: "/statistics/english", tile: doorTile(tower) },
   { id: "training-yard", label: "The training yard: mock exam", href: "/english/mock-exam", tile: { x: 24, y: 12 }, action: "Train" },
-  { id: "gate", label: "The gate: back to the island", href: "/english/island", tile: { x: 14, y: 13 }, action: "Leave" },
+  { id: "gate", label: "The gate: back to the map", href: "/", tile: { x: 14, y: 13 }, action: "Leave" },
 ];
 
 const MAP = parseTownMap([
@@ -58,10 +54,12 @@ const MAP = parseTownMap([
   ...Array.from({ length: 6 }, () => `${",".repeat(15)}=${",".repeat(WIDTH - 16)}`),
   ...Array.from({ length: 3 }, () => ",".repeat(WIDTH)),
 ]);
+/** The countryside round the place, and its fields, trees and shrubs. */
+const COUNTRYSIDE = countrysideAround(MAP);
 
 export const ENGLISH_COURTYARD: ModelIsland = {
   name: "The Castle Courtyard", localName: "Sân lâu đài", doors: DOORS, townsfolk: TOWNSFOLK,
-  scene: { map: MAP, models: MODELS, people: PEOPLE, backdrop: BACKDROP, traveller: "rogue", doors: DOORS },
+  scene: { map: MAP, shore: COUNTRYSIDE, models: MODELS, people: PEOPLE, backdrop: countrysideScenery(MAP, COUNTRYSIDE), traveller: "rogue", doors: DOORS },
   layout: {
     // In the middle of a tile (positions are at the traveller's feet), clear of Sir Edmund and the gate.
     map: MAP, start: { x: 16.5, y: 11.5 }, buildings: [], gates: [], lanterns: [], villagers: [],

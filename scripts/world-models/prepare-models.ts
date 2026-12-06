@@ -1,11 +1,12 @@
 // Copies the English island's models (catalogue.ts) from the downloaded packs into nihon-web/public/world/models,
-// measures each one, and gathers the people's animation clips into one small file. Run from the repository root,
+// measures each one, gathers the people's animation clips into one small file, and writes the textures that are
+// changed on the way (catalogue.ts's TEXTURES), and bakes the animals (catalogue.ts's ANIMALS). Run from the repository root,
 // after unpacking the packs into .asset-sources/ (git-ignored; see docs/ENGLISH.md):
 //   node --experimental-strip-types scripts/world-models/prepare-models.ts
 // Set BROWSER_EXECUTABLE to use an installed Chrome instead of Playwright's own.
 import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, dirname, extname, join } from "node:path";
-import { CLIPS, MODELS } from "./catalogue.ts";
+import { ANIMALS, CLIPS, MODELS, TEXTURES } from "./catalogue.ts";
 import type { ModelSource } from "./catalogue.ts";
 import { ASSET_SOURCES, MEDIEVAL_TEXTURE, ModelPrepareError, ROOT, packUrl, round, withModelPage } from "./modelPage.ts";
 
@@ -47,6 +48,8 @@ function copyModel({ id, source }: ModelSource): string {
 
 type Measure = (url: string) => Promise<unknown>;
 type Gather = (clips: unknown) => Promise<unknown>;
+type Darken = (url: string, region: unknown, by: number) => Promise<unknown>;
+type Bake = (objUrl: string, mtlUrl: string) => Promise<unknown>;
 
 /** A measured size, checked. */
 function asSize(value: unknown, id: string): { width: number; depth: number; height: number } {
@@ -65,6 +68,21 @@ await withModelPage(async page => {
     const size = asSize(await page.evaluate(url => (window as unknown as { measureModel: Measure }).measureModel(url), packUrl(model.source)), model.id);
     manifest[model.id] = { file, width: round(size.width), depth: round(size.depth), height: round(size.height) };
     console.log(`${model.id}: ${file}`);
+  }
+  for (const { source, output, darken } of TEXTURES) {
+    const png = await page.evaluate(({ url, region, by }) => (window as unknown as { darkenTexture: Darken }).darkenTexture(url, region, by), { url: packUrl(source), ...darken });
+    if (typeof png !== "string") throw new ModelPrepareError(`The page could not darken ${source}.`);
+    mkdirSync(dirname(join(OUTPUT, output)), { recursive: true });
+    writeFileSync(join(OUTPUT, output), Buffer.from(png, "base64"));
+    console.log(`texture: ${output}`);
+  }
+  for (const { id, obj, mtl } of ANIMALS) {
+    const baked = await page.evaluate(({ objUrl, mtlUrl }) => (window as unknown as { bakeAnimal: Bake }).bakeAnimal(objUrl, mtlUrl), { objUrl: packUrl(obj), mtlUrl: packUrl(mtl) });
+    if (typeof baked !== "object" || baked === null || !("glb" in baked) || typeof baked.glb !== "string") throw new ModelPrepareError(`The page could not bake "${id}".`);
+    writeFileSync(join(OUTPUT, `${id}.glb`), Buffer.from(baked.glb, "base64"));
+    const size = asSize(baked, id);
+    manifest[id] = { file: `${id}.glb`, width: round(size.width), depth: round(size.depth), height: round(size.height) };
+    console.log(`${id}: ${id}.glb`);
   }
   const clips = Object.fromEntries(Object.entries(CLIPS).map(([name, { source, clip }]) => [name, { url: packUrl(source), clip }]));
   const animations = await page.evaluate(wanted => (window as unknown as { gatherClips: Gather }).gatherClips(wanted), clips);
