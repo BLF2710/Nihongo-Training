@@ -1,23 +1,14 @@
 import api from "./axios";
+import { notificationPageSchema, unreadCountSchema } from "./notificationSchemas";
+import { parseResponse } from "./responses";
 
-export type NotificationKind = "friend_request" | "friend_accepted" | "support_reply" | "achievement" | "nudge" | "cheer" | "challenge" | "level_up";
-export type AppNotification = {
-  id: number; kind: NotificationKind; createdAt: string; read: boolean;
-  actor: { username: string; displayName: string } | null;
-  data: {
-    conversationId?: number; subject?: string; achievementId?: string; title?: string;
-    /** Cheers: what the cheer was for, e.g. "completing 3 lessons". */
-    reason?: string;
-    /** Challenges. */
-    event?: "invited" | "accepted" | "declined" | "finished"; metric?: "xp" | "lessons"; days?: number;
-    outcome?: "won" | "lost" | "tied"; myScore?: number; theirScore?: number;
-    /** level_up: the level reached. */
-    level?: number;
-  };
-};
-export type NotificationPage = { notifications: AppNotification[]; hasMore: boolean; unread: number };
+export type { AppNotification, NotificationKind, NotificationPage } from "./notificationSchemas";
+
+const NOTIFICATIONS = "/notifications";
+const READ_NOTIFICATIONS = "/notifications/read";
 
 export const fetchNotifications = async (options: { before?: number; limit?: number } = {}, signal?: AbortSignal) =>
-  (await api.get<NotificationPage>("/notifications", { signal, params: options })).data;
+  parseResponse(notificationPageSchema, (await api.get<unknown>(NOTIFICATIONS, { signal, params: options })).data, NOTIFICATIONS);
 /** Marks the given notifications, or all of them, as read. */
-export const markNotificationsRead = async (ids?: number[]) => (await api.post<{ unread: number }>("/notifications/read", ids ? { ids } : {})).data;
+export const markNotificationsRead = async (ids?: number[]) =>
+  parseResponse(unreadCountSchema, (await api.post<unknown>(READ_NOTIFICATIONS, ids ? { ids } : {})).data, READ_NOTIFICATIONS);

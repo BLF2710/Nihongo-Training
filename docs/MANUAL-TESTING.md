@@ -294,5 +294,31 @@ Added 2026-12-04. 24 scripts (A2–C1, one per unit), read aloud with browser vo
       real database, where older rows exist.)
 - [ ] **A broken response shows a message.** With the API stopped mid-session, or returning errors, each of those pages
       shows its own "could not be loaded" message with a retry, never a blank page.
+- [ ] **Notifications (bell and page):** real notifications of each kind (friend request, accepted, support reply,
+      achievement, level up, nudge, cheer, challenge) still show and open the right page; a broken reply shows "Could
+      not load notifications." in the bell instead of the "rough water" page.
 - [ ] **A page that still crashes** shows "This page hit rough water" with "Try again" and "Back to the map", and the
       rest of the site keeps working once you navigate away.
+
+## Vietnamese interface (English dashboard, first area)
+
+- [ ] **Default stays English.** A fresh browser (or one that never chose) shows the English dashboard exactly as
+      before, with an EN / VI switch beside "Open the map".
+- [ ] **VI switches the dashboard's own words** (greeting, buttons, the next-step card, Today, the study tools, the
+      phone tabs); lesson titles, unit titles and the level name stay in English. Headings use the plain font, with the
+      Vietnamese marks drawn correctly. Fits 1366×768 and 390×844.
+- [ ] **The choice is kept** after a reload and applies in another open tab; EN switches back.
+- [ ] **The site menu follows the choice** on the English course: the top bar (Friends, Messages, Statistics, Logout,
+      the learning-language menu, the theme button's label), the side menu (with its own EN / VI switch under the
+      course name), the account box, the bell's panel and "← Back".
+- [ ] **Notifications in Vietnamese:** the Notifications page, the bell's list and the pop-up friend toasts (send a
+      friend request from another account) say each kind in Vietnamese with "5 phút trước"-style times; a week or older
+      shows a Vietnamese date. Names, support subjects and achievement titles stay as the server sends them. On the
+      Japanese course, or with EN, every notification reads as before, except a nudge, which now says "time to study
+      today!" (it used to say Japanese on both courses).
+- [ ] **The Japanese course stays English** everywhere, menu included, even with VI chosen; switching back to English
+      shows VI again.
+- [ ] **Only the dashboard, the menu and notifications change.** The other pages stay English for now.
+- [ ] **Screen reader:** the switch reads as "English" / "Tiếng Việt" (pressed or not), and the Vietnamese text is
+      read with a Vietnamese voice.
+- [ ] **Wording review by a native speaker:** `nihon-web/src/i18n/dashboard/vi.ts` `nihon-web/src/i18n/menu/vi.ts` and `nihon-web/src/i18n/notifications/vi.ts` are drafts.

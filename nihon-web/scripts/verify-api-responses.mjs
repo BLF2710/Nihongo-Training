@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { z } from "zod";
 import { InvalidResponseError, maybe, numeric, parseResponse } from "../src/api/responses.ts";
+import { notificationPageSchema } from "../src/api/notificationSchemas.ts";
 
 const unitSchema = z.object({ number: numeric, title: z.string(), assessmentId: maybe(z.string()), lessons: z.array(z.string()) });
 
@@ -27,4 +28,20 @@ test("a field left out or sent as null reads as not there", () => {
 test("an empty response is a typed error naming the endpoint and the missing fields, not a crash later on", () => {
   assert.throws(() => parseResponse(unitSchema, {}, "/units"), (error) =>
     error instanceof InvalidResponseError && error.endpoint === "/units" && error.issues.includes("lessons"));
+});
+
+const notification = { id: 1, kind: "level_up", createdAt: "2026-12-07T10:00:00Z", read: false, actor: null, data: { level: 3 } };
+
+test("reads a page of notifications as the server sends it", () => {
+  const page = parseResponse(notificationPageSchema, { notifications: [notification], hasMore: false, unread: 1 }, "/notifications");
+  assert.equal(page.notifications[0].data.level, 3);
+});
+
+test("a notification sent with no data reads as having none, not as broken", () => {
+  const page = parseResponse(notificationPageSchema, { notifications: [{ ...notification, data: null }], hasMore: false, unread: 0 }, "/notifications");
+  assert.deepEqual(page.notifications[0].data, {});
+});
+
+test("an empty notifications response is a typed error, so the bell shows a message instead of crashing", () => {
+  assert.throws(() => parseResponse(notificationPageSchema, {}, "/notifications"), InvalidResponseError);
 });

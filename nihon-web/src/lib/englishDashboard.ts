@@ -13,7 +13,14 @@ export type EnglishNextStep =
   | { kind: "level-complete"; href: string }
   | { kind: "nothing-open"; href: string };
 
-export type PlanItem = { icon: string; title: string; detail: string; href: string };
+/** One suggestion for today, as data: the page words it in the learner's interface language. */
+export type PlanItem = { icon: string; href: string } & (
+  | { kind: "lesson"; lessonTitle: string; unitNumber: number }
+  | { kind: "unit-test"; unitNumber: number }
+  | { kind: "flashcards"; cardsDue: number | null }
+  | { kind: "review" | "listening" | "speaking"; unitNumber: number }
+);
+export type PlanItemOf<Kind extends PlanItem["kind"]> = Extract<PlanItem, { kind: Kind }>;
 
 const LEVELS_PAGE = "/levels?next=/dashboard";
 
@@ -37,18 +44,19 @@ export const englishFocusUnit = <U extends DashboardUnit>(units: readonly U[]): 
 /** A short, balanced plan: the next step, flashcards, a review and a skill (listening and speaking take turns by day). */
 export function englishTodayPlan(step: EnglishNextStep, focus: DashboardUnit | undefined, cardsDue: number | null, day: number): PlanItem[] {
   const isListeningDay = day % 2 === 0;
-  const next: PlanItem | null = step.kind === "lesson" ? { icon: "📖", title: step.lesson.title, detail: `Unit ${step.unit.number} · your next lesson`, href: step.href }
-    : step.kind === "assessment" ? { icon: "📝", title: `Unit ${step.unit.number} test`, detail: "Every lesson is done: score 80% to complete the unit.", href: step.href }
+  const next: PlanItem | null = step.kind === "lesson" ? { kind: "lesson", icon: "📖", lessonTitle: step.lesson.title, unitNumber: step.unit.number, href: step.href }
+    : step.kind === "assessment" ? { kind: "unit-test", icon: "📝", unitNumber: step.unit.number, href: step.href }
     : null;
   const unitQuery = focus ? `?unit=${focus.id}` : "";
-  return [
+  const items: (PlanItem | null)[] = [
     next,
-    cardsDue === null || cardsDue > 0 ? { icon: "🗂️", title: "Flashcards", detail: cardsDue ? `${cardsDue} ${cardsDue === 1 ? "card" : "cards"} ready` : "Words from your lessons", href: "/english/flashcards" } : null,
-    focus ? { icon: "🔄", title: `Review Unit ${focus.number}`, detail: "Questions and words, ten at a time.", href: `/english/review${unitQuery}` } : null,
+    cardsDue === null || cardsDue > 0 ? { kind: "flashcards", icon: "🗂️", cardsDue, href: "/english/flashcards" } : null,
+    focus ? { kind: "review", icon: "🔄", unitNumber: focus.number, href: `/english/review${unitQuery}` } : null,
     focus ? (isListeningDay
-      ? { icon: "🎧", title: "Listening", detail: `Unit ${focus.number}: hear it and choose.`, href: `/english/listening${unitQuery}` }
-      : { icon: "🎤", title: "Speaking", detail: `Unit ${focus.number}: say it aloud.`, href: `/english/speaking${unitQuery}` }) : null,
-  ].filter(item => item !== null);
+      ? { kind: "listening", icon: "🎧", unitNumber: focus.number, href: `/english/listening${unitQuery}` }
+      : { kind: "speaking", icon: "🎤", unitNumber: focus.number, href: `/english/speaking${unitQuery}` }) : null,
+  ];
+  return items.filter(item => item !== null);
 }
 
 /** Where a unit or lesson stands for the learner: finished, the one to do next, open to visit, or not open yet. */

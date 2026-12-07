@@ -3,7 +3,6 @@ import { useSyncExternalStore } from "react";
 // Light, dark, or follow the device. The choice is a per-browser display preference; index.html applies it
 // before the first paint and this module keeps it in step afterwards.
 export type ThemePreference = "system" | "light" | "dark";
-export const THEME_LABELS: Record<ThemePreference, string> = { system: "System", light: "Light", dark: "Dark" };
 const KEY = "theme";
 const listeners = new Set<() => void>();
 const darkQuery = () => window.matchMedia("(prefers-color-scheme: dark)");

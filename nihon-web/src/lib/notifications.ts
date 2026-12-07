@@ -1,46 +1,44 @@
-import type { AppNotification } from "../api/notifications";
+import type { AppNotification } from "../api/notificationSchemas.ts";
+import { en } from "../i18n/notifications/en.ts";
 
-function describeChallenge(who: string, data: AppNotification["data"]): string {
-  const goal = data.metric === "lessons" ? "most lessons" : "most XP";
-  const unit = data.metric === "lessons" ? "lessons" : "XP";
-  switch (data.event) {
-    case "invited": return `${who} challenged you: ${goal} in ${data.days ?? 7} days.`;
-    case "accepted": return `${who} accepted your challenge. It has started!`;
-    case "declined": return `${who} declined your challenge.`;
-    case "finished": {
-      const score = `${data.myScore ?? 0} to ${data.theirScore ?? 0} ${unit}`;
-      if (data.outcome === "won") return `You won your challenge with ${who}, ${score}!`;
-      if (data.outcome === "lost") return `${who} won your challenge, ${score}.`;
-      return `Your challenge with ${who} ended in a tie, ${score}.`;
-    }
-    default: return `${who} sent you a challenge.`;
-  }
+// Where a notification leads and how long ago something happened, as data; the words are in the notification
+// catalogs (i18n/notifications), so each interface language says them its own way.
+
+const MINUTES_PER_HOUR = 60;
+const HOURS_PER_DAY = 24;
+/** Older than this, a time is shown as its date. */
+const DAYS_SHOWN_AS_AGO = 7;
+const MS_PER_MINUTE = 60_000;
+
+/** How long ago something happened, in the largest unit that fits; a week or more reads as the date. */
+export type Elapsed =
+  | { unit: "now" }
+  | { unit: "minutes" | "hours" | "days"; amount: number }
+  | { unit: "date"; date: Date };
+
+export function elapsedSince(iso: string, now = Date.now()): Elapsed {
+  const minutes = Math.round((now - new Date(iso).getTime()) / MS_PER_MINUTE);
+  if (minutes < 1) return { unit: "now" };
+  if (minutes < MINUTES_PER_HOUR) return { unit: "minutes", amount: minutes };
+  const hours = Math.round(minutes / MINUTES_PER_HOUR);
+  if (hours < HOURS_PER_DAY) return { unit: "hours", amount: hours };
+  const days = Math.round(hours / HOURS_PER_DAY);
+  return days < DAYS_SHOWN_AS_AGO ? { unit: "days", amount: days } : { unit: "date", date: new Date(iso) };
 }
 
-/** What a notification says and where it leads. */
-export function describeNotification(item: AppNotification): { icon: string; text: string; href: string } {
-  const who = item.actor ? `${item.actor.displayName} (@${item.actor.username})` : "A learner";
+/** "just now", "5 min ago", "3 h ago", "2 days ago", then the date: in English, for pages not yet translated. */
+export const timeAgo = (iso: string, now = Date.now()) => en.timeAgo(elapsedSince(iso, now));
+
+/** A notification's icon and the page it opens. */
+export function notificationLink(item: AppNotification): { icon: string; href: string } {
   switch (item.kind) {
-    case "friend_request": return { icon: "👋", text: `${who} sent you a friend request.`, href: "/friends" };
-    case "friend_accepted": return { icon: "🤝", text: `${who} accepted your friend request.`, href: item.actor ? `/u/${encodeURIComponent(item.actor.username)}` : "/friends" };
-    case "support_reply": return { icon: "🛟", text: `Support replied to “${item.data.subject || "your request"}”.`, href: item.data.conversationId ? `/support/${item.data.conversationId}` : "/support" };
-    case "achievement": return { icon: "🏆", text: `You earned an achievement: ${item.data.title || "a new achievement"}.`, href: "/achievements" };
-    case "level_up": return { icon: "⭐", text: `You reached level ${item.data.level ?? "up"}!`, href: "/achievements" };
-    case "nudge": return { icon: "👉", text: `${who} nudged you: time for some Japanese today!`, href: "/" };
-    case "cheer": return { icon: "🎉", text: `${who} cheered you on${item.data.reason ? ` for ${item.data.reason}` : ""}.`, href: "/friends" };
-    case "challenge": return { icon: "⚔️", text: describeChallenge(who, item.data), href: "/friends#challenges" };
-    default: return { icon: "🔔", text: "Something new happened.", href: "/" };
+    case "friend_request": return { icon: "👋", href: "/friends" };
+    case "friend_accepted": return { icon: "🤝", href: item.actor ? `/u/${encodeURIComponent(item.actor.username)}` : "/friends" };
+    case "support_reply": return { icon: "🛟", href: item.data.conversationId ? `/support/${item.data.conversationId}` : "/support" };
+    case "achievement": return { icon: "🏆", href: "/achievements" };
+    case "level_up": return { icon: "⭐", href: "/achievements" };
+    case "nudge": return { icon: "👉", href: "/" };
+    case "cheer": return { icon: "🎉", href: "/friends" };
+    case "challenge": return { icon: "⚔️", href: "/friends#challenges" };
   }
-}
-
-/** "just now", "5 min ago", "3 h ago", "2 days ago", then the date. */
-export function timeAgo(iso: string, now = Date.now()) {
-  const minutes = Math.round((now - new Date(iso).getTime()) / 60_000);
-  if (minutes < 1) return "just now";
-  if (minutes < 60) return `${minutes} min ago`;
-  const hours = Math.round(minutes / 60);
-  if (hours < 24) return `${hours} h ago`;
-  const days = Math.round(hours / 24);
-  if (days < 7) return `${days} ${days === 1 ? "day" : "days"} ago`;
-  return new Date(iso).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
 }
