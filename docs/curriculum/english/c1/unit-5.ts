@@ -33,7 +33,7 @@ export const unit: UnitSource = {
       pattern: "Had + subject + past participle (= If… had) · Were + subject + to / adjective (= If… were) · Should + subject + verb (= If… should)",
       explanation: {
         english: "In formal English, drop if and put the auxiliary first. Had I known = If I had known. Were it not for the campaigners = If it were not for them. Should you need help = If you need help (by any chance). The negative comes after the subject: Had they not acted, nothing would have changed.",
-        vietnamese: "Trong tiếng Anh trang trọng, bỏ if và đưa trợ động từ lên đầu. Had I known = If I had known. Were it not for the campaigners = If it were not for them. Should you need help = If you need help (nếu chẳng may). Phủ định đứng sau chủ ngữ: Had they not acted, nothing would have changed.",
+        vietnamese: "Trong tiếng Anh trang trọng, có thể bỏ if và đưa trợ động từ lên đầu (đảo ngữ câu điều kiện). Had I known = If I had known. Were it not for the campaigners = If it were not for them. Should you need help = If you need help (nếu chẳng may cần). Phủ định đứng sau chủ ngữ: Had they not acted, nothing would have changed.",
       },
       examples: [
         { english: "Had the law been passed earlier, many lives would have been saved.", vietnamese: "Nếu đạo luật được thông qua sớm hơn, nhiều sinh mạng đã được cứu." },
@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "But for + noun, … would (have) … · …; otherwise, … · provided / providing (that) + present simple",
       explanation: {
         english: "But for + noun means if it were not for or if it hadn't been for: But for the new legislation, workers would still earn less. Otherwise means if not and often follows a semicolon. Provided that is a strong only if, and like if it takes the present simple for the future: provided that the vote passes.",
-        vietnamese: "But for + danh từ nghĩa là nếu không có: But for the new legislation, workers would still earn less. Otherwise nghĩa là nếu không thì và thường đứng sau dấu chấm phẩy. Provided that là chỉ khi mang nghĩa mạnh, và giống if nó đi với hiện tại đơn cho tương lai: provided that the vote passes.",
+        vietnamese: "But for + danh từ nghĩa là nếu không có: But for the new legislation, workers would still earn less. Otherwise nghĩa là nếu không thì, và thường đứng sau dấu chấm phẩy. Provided that là “chỉ khi” với nghĩa mạnh, và giống if, dùng hiện tại đơn cho tương lai: provided that the vote passes.",
       },
       examples: [
         { english: "But for the campaigners, women might still not have the vote.", vietnamese: "Nếu không có các nhà vận động, phụ nữ có lẽ vẫn chưa có quyền bầu cử." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Provided that the law will pass, things will improve.", right: "Provided that the law passes, things will improve.",
-        why: { english: "Use the present simple after provided that.", vietnamese: "Dùng hiện tại đơn sau provided that." },
+        why: { english: "Use the present simple after provided that.", vietnamese: "Sau provided that, dùng thì hiện tại đơn." },
       },
     }],
     examples: [
@@ -108,7 +108,7 @@ export const unit: UnitSource = {
       pattern: "used to + base verb (a past habit, now finished) · be used to + noun / verb-ing (familiar, not strange)",
       explanation: {
         english: "Used to + base verb describes a past habit that has stopped: I used to live in a village. Be used to + noun or -ing means something is familiar and no longer strange: I'm used to living in a big city. In be used to, to is a preposition, so the verb takes -ing.",
-        vietnamese: "Used to + động từ nguyên mẫu mô tả thói quen trong quá khứ nay đã chấm dứt: I used to live in a village. Be used to + danh từ hoặc -ing nghĩa là điều gì đó đã quen thuộc, không còn lạ: I'm used to living in a big city. Trong be used to, to là giới từ, nên động từ ở dạng -ing.",
+        vietnamese: "Used to + động từ nguyên mẫu diễn tả thói quen trong quá khứ nay đã chấm dứt: I used to live in a village. Be used to + danh từ hoặc V-ing nghĩa là đã quen, không còn thấy lạ: I'm used to living in a big city. Trong be used to, to là giới từ, nên động từ ở dạng V-ing.",
       },
       examples: [
         { english: "My parents used to work on a farm.", vietnamese: "Bố mẹ tôi từng làm việc ở trang trại." },
@@ -116,14 +116,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I'm used to get up early.", right: "I'm used to getting up early.",
-        why: { english: "After be used to, use -ing.", vietnamese: "Sau be used to, dùng -ing." },
+        why: { english: "After be used to, use -ing.", vietnamese: "Sau be used to, dùng V-ing." },
       },
     }, {
       title: "Get used to",
       pattern: "get / become used to + noun / verb-ing (the process of adapting) · can't get used to",
       explanation: {
         english: "Get used to describes the process of something becoming familiar, and it works in any tense: I'm getting used to the noise. It took me a year to get used to driving on the left. You'll soon get used to it. Like be used to, it is followed by a noun or -ing.",
-        vietnamese: "Get used to mô tả quá trình điều gì đó trở nên quen thuộc, và dùng được ở mọi thì: I'm getting used to the noise. It took me a year to get used to driving on the left. You'll soon get used to it. Giống be used to, nó đi với danh từ hoặc -ing.",
+        vietnamese: "Get used to diễn tả quá trình dần quen với điều gì, và dùng được ở mọi thì: I'm getting used to the noise. It took me a year to get used to driving on the left. You'll soon get used to it. Giống be used to, theo sau là danh từ hoặc V-ing.",
       },
       examples: [
         { english: "Migrants often struggle to get used to the climate.", vietnamese: "Người di cư thường chật vật để quen với khí hậu." },
@@ -131,7 +131,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I'm getting used to speak English all day.", right: "I'm getting used to speaking English all day.",
-        why: { english: "Get used to takes -ing.", vietnamese: "Get used to đi với -ing." },
+        why: { english: "Get used to takes -ing.", vietnamese: "Get used to đi với V-ing." },
       },
     }],
     examples: [
@@ -183,7 +183,7 @@ export const unit: UnitSource = {
       pattern: "the vast majority of / a tiny minority of / a significant proportion of + the / possessive + noun · the majority of people (not the most of)",
       explanation: {
         english: "Use these to report survey results precisely: The vast majority of residents agreed. A tiny minority complained. With a plural noun, the verb is usually plural: The majority of young people are worried. Say most people or the majority of people, never the most of people.",
-        vietnamese: "Dùng các cụm này để báo cáo kết quả khảo sát chính xác: The vast majority of residents agreed. A tiny minority complained. Với danh từ số nhiều, động từ thường ở số nhiều: The majority of young people are worried. Hãy nói most people hoặc the majority of people, không bao giờ nói the most of people.",
+        vietnamese: "Dùng các cụm này để báo cáo kết quả khảo sát chính xác: The vast majority of residents agreed. A tiny minority complained. Với danh từ số nhiều, động từ thường ở số nhiều: The majority of young people are worried. Nói most people hoặc the majority of people, không bao giờ nói the most of people.",
       },
       examples: [
         { english: "A significant proportion of the population is over sixty.", vietnamese: "Một tỷ lệ đáng kể dân số trên sáu mươi tuổi." },
@@ -191,14 +191,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "The most of people agree with the reform.", right: "Most people agree with the reform.",
-        why: { english: "Say most people or the majority of people.", vietnamese: "Hãy nói most people hoặc the majority of people." },
+        why: { english: "Say most people or the majority of people.", vietnamese: "Nói most people hoặc the majority of people." },
       },
     }, {
       title: "Few vs a few, deal vs number",
       pattern: "a few / a little = some (positive) · few / little = almost none (negative) · a great deal of + uncountable · a large number of + plural",
       explanation: {
         english: "A few and a little are positive: A few people came, so it wasn't empty. Few and little are negative, close to hardly any: Few people came, so it was nearly empty. A great deal of goes with uncountable nouns (a great deal of money). With plural nouns use a large number of (a large number of problems).",
-        vietnamese: "A few và a little mang nghĩa tích cực: A few people came, so it wasn't empty. Few và little mang nghĩa tiêu cực, gần với hardly any: Few people came, so it was nearly empty. A great deal of đi với danh từ không đếm được (a great deal of money). Với danh từ số nhiều dùng a large number of (a large number of problems).",
+        vietnamese: "A few và a little mang nghĩa tích cực: A few people came, nên không vắng hẳn. Few và little mang nghĩa tiêu cực, gần như hardly any: Few people came, nên gần như trống. A great deal of đi với danh từ không đếm được (a great deal of money). Với danh từ số nhiều, dùng a large number of (a large number of problems).",
       },
       examples: [
         { english: "Few young people want to stay in the countryside.", vietnamese: "Rất ít người trẻ muốn ở lại nông thôn." },
@@ -258,7 +258,7 @@ export const unit: UnitSource = {
       pattern: "Isn't it time we…? · Who wouldn't want…? · Surely + statement? (= I expect you agree)",
       explanation: {
         english: "A rhetorical question makes the audience think the answer for themselves: Isn't it time we acted? Who among us wants dirtier air? Surely at the start of a statement asks for agreement: Surely nobody believes this is fair? Note that surely is not the same as certainly; it shows you expect agreement or are surprised.",
-        vietnamese: "Câu hỏi tu từ khiến người nghe tự nghĩ ra câu trả lời: Isn't it time we acted? Who among us wants dirtier air? Surely ở đầu câu khẳng định là để kêu gọi sự đồng tình: Surely nobody believes this is fair? Lưu ý surely không giống certainly; nó cho thấy bạn mong người nghe đồng ý hoặc bạn ngạc nhiên.",
+        vietnamese: "Câu hỏi tu từ khiến khán giả tự nghĩ ra câu trả lời: Isn't it time we acted? Who among us wants dirtier air? Surely ở đầu câu khẳng định là để tìm sự đồng tình: Surely nobody believes this is fair? Lưu ý surely không giống certainly; nó cho thấy bạn mong người nghe đồng ý hoặc bạn đang ngạc nhiên.",
       },
       examples: [
         { english: "Isn't it time we gave young people a real voice?", vietnamese: "Chẳng phải đã đến lúc cho người trẻ tiếng nói thực sự sao?" },
@@ -266,14 +266,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Surely I will come to your party tomorrow.", right: "I'll certainly come to your party tomorrow.",
-        why: { english: "For a simple promise, use certainly. Surely asks for agreement.", vietnamese: "Với lời hứa đơn giản, dùng certainly. Surely là để kêu gọi đồng tình." },
+        why: { english: "For a simple promise, use certainly. Surely asks for agreement.", vietnamese: "Với một lời hứa đơn giản, dùng certainly. Surely là để tìm sự đồng tình." },
       },
     }, {
       title: "The rule of three and direct appeals",
       pattern: "three parallel items (cleaner, safer and fairer) · Imagine… · Let's be honest / Let's face it… · We must… (call to action)",
       explanation: {
         english: "Lists of three sound complete and memorable: We want cities that are cleaner, safer and fairer. Keep the three items in the same form. Speak directly to the audience: Imagine a city with no traffic. Let's be honest: the plan has failed. End with a call to action using we: We must act, and we must act now.",
-        vietnamese: "Danh sách ba ý nghe trọn vẹn và dễ nhớ: We want cities that are cleaner, safer and fairer. Giữ ba ý ở cùng một dạng. Nói trực tiếp với người nghe: Imagine a city with no traffic. Let's be honest: the plan has failed. Kết thúc bằng lời kêu gọi hành động với we: We must act, and we must act now.",
+        vietnamese: "Liệt kê ba ý nghe trọn vẹn và dễ nhớ: We want cities that are cleaner, safer and fairer. Giữ ba ý ở cùng một dạng (cấu trúc song song). Nói trực tiếp với khán giả: Imagine a city with no traffic. Let's be honest: the plan has failed. Kết thúc bằng lời kêu gọi hành động với we: We must act, and we must act now.",
       },
       examples: [
         { english: "Imagine a country where every worker is paid fairly.", vietnamese: "Hãy tưởng tượng một đất nước nơi mọi người lao động đều được trả lương công bằng." },
@@ -333,7 +333,7 @@ export const unit: UnitSource = {
       pattern: "noun: inequality / poverty / discrimination · adjective: unequal / poor / discriminatory · verb: discriminate against",
       explanation: {
         english: "Choose the right word form. Nouns are subjects and objects: Inequality is rising. Adjectives describe: an unequal society. Verbs need a tense: Employers must not discriminate against older workers. Note the preposition: discriminate against someone, and discrimination against someone.",
-        vietnamese: "Hãy chọn đúng dạng từ. Danh từ làm chủ ngữ và tân ngữ: Inequality is rising. Tính từ để miêu tả: an unequal society. Động từ cần chia thì: Employers must not discriminate against older workers. Lưu ý giới từ: discriminate against someone, và discrimination against someone.",
+        vietnamese: "Chọn đúng từ loại. Danh từ làm chủ ngữ và tân ngữ: Inequality is rising. Tính từ để miêu tả: an unequal society. Động từ cần chia thì: Employers must not discriminate against older workers. Chú ý giới từ: discriminate against someone, và discrimination against someone.",
       },
       examples: [
         { english: "Poverty is the root of many social problems.", vietnamese: "Nghèo đói là gốc rễ của nhiều vấn đề xã hội." },
@@ -341,14 +341,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "The inequality is increase in our country.", right: "Inequality is increasing in our country.",
-        why: { english: "Use the verb form and no the before a general noun.", vietnamese: "Dùng đúng dạng động từ và không dùng the trước danh từ chung." },
+        why: { english: "Use the verb form and no the before a general noun.", vietnamese: "Dùng dạng động từ, và không dùng the trước danh từ mang nghĩa chung." },
       },
     }, {
       title: "Causes and solutions",
       pattern: "X stems from / is rooted in Y · tackle / address + problem · bridge the gap between A and B",
       explanation: {
         english: "To discuss causes, say a problem stems from or is rooted in something: Crime often stems from a lack of opportunities. To discuss solutions, use tackle or address + the problem: We need to tackle homelessness. Bridge the gap between A and B means reduce the difference.",
-        vietnamese: "Để bàn về nguyên nhân, nói vấn đề stems from hoặc is rooted in điều gì đó: Crime often stems from a lack of opportunities. Để bàn về giải pháp, dùng tackle hoặc address + vấn đề: We need to tackle homelessness. Bridge the gap between A and B nghĩa là thu hẹp khác biệt.",
+        vietnamese: "Để bàn về nguyên nhân, nói một vấn đề stems from hoặc is rooted in điều gì đó: Crime often stems from a lack of opportunities. Để bàn về giải pháp, dùng tackle hoặc address + vấn đề: We need to tackle homelessness. Bridge the gap between A and B nghĩa là thu hẹp khoảng cách.",
       },
       examples: [
         { english: "Much of the anger is rooted in unemployment.", vietnamese: "Phần lớn sự giận dữ bắt nguồn từ thất nghiệp." },
@@ -356,7 +356,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "The problem stems on poverty.", right: "The problem stems from poverty.",
-        why: { english: "The phrasal verb is stem from.", vietnamese: "Cụm động từ là stem from." },
+        why: { english: "The phrasal verb is stem from.", vietnamese: "Cụm động từ đúng là stem from." },
       },
     }],
     examples: [
@@ -405,7 +405,7 @@ export const unit: UnitSource = {
       pattern: "Had I known / Were it not for / Should you need · used to live / I'm used to living · most people / few vs a few · Surely…? / cleaner, safer and fairer · inequality is rising / stem from",
       explanation: {
         english: "Check these: when you invert a conditional, drop if and put not after the subject; used to + verb is a finished habit, but be and get used to take -ing; say most people, not the most of, and remember few means almost none; surely asks for agreement, and a list of three keeps the same form; use the right word form for social issues, and the right preposition in stem from and discriminate against.",
-        vietnamese: "Hãy kiểm tra: khi đảo ngữ câu điều kiện, bỏ if và đặt not sau chủ ngữ; used to + động từ là thói quen đã chấm dứt, còn be và get used to đi với -ing; nói most people, không nói the most of, và nhớ few nghĩa là gần như không có; surely là để kêu gọi đồng tình, và danh sách ba ý giữ cùng một dạng; dùng đúng dạng từ cho các vấn đề xã hội, và đúng giới từ trong stem from và discriminate against.",
+        vietnamese: "Hãy kiểm tra: khi đảo ngữ câu điều kiện, bỏ if và đặt not sau chủ ngữ; used to + động từ là thói quen đã chấm dứt, còn be used to và get used to đi với V-ing; nói most people, không nói the most of, và nhớ few nghĩa là gần như không có; surely là để tìm sự đồng tình, và liệt kê ba ý thì giữ cùng một dạng; dùng đúng từ loại khi nói về vấn đề xã hội, và đúng giới từ trong stem from và discriminate against.",
       },
       examples: [
         { english: "Had we tackled inequality sooner, fewer people would be struggling.", vietnamese: "Nếu chúng ta giải quyết bất bình đẳng sớm hơn, sẽ ít người chật vật hơn." },

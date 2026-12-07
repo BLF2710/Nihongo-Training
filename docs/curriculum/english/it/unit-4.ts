@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "You need (to) … · You don't need (to) … · It helps to + verb · It's essential to + verb",
       explanation: {
         english: "Use you need… or it's essential to… for things that are necessary, and you don't need… for things that are not. It helps to… describes something useful but not required. Using you in this way means people in general, not only the listener.",
-        vietnamese: "Dùng you need… hoặc it's essential to… cho những điều cần thiết, và you don't need… cho những điều không bắt buộc. It helps to… mô tả điều có ích nhưng không bắt buộc. Dùng you theo cách này nghĩa là mọi người nói chung, không chỉ người nghe.",
+        vietnamese: "Dùng you need… hoặc it's essential to… cho điều cần thiết, và you don't need… cho điều không cần. It helps to… mô tả điều có ích nhưng không bắt buộc. Dùng you theo cách này là để chỉ mọi người nói chung, không chỉ người nghe.",
       },
       examples: [
         { english: "You don't need a degree to become a tester.", vietnamese: "Bạn không cần bằng đại học để làm kiểm thử viên." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "It's essential have good English.", right: "It's essential to have good English.",
-        why: { english: "It's essential and it helps are followed by to + verb.", vietnamese: "Sau it's essential và it helps là to + động từ." },
+        why: { english: "It's essential and it helps are followed by to + verb.", vietnamese: "It's essential và it helps đi với to + động từ." },
       },
     }],
     examples: [
@@ -124,7 +124,7 @@ export const unit: UnitSource = {
       pattern: "managed to + verb · failed to + verb · ended up + -ing · At first …, but then …",
       explanation: {
         english: "Managed to… means you succeeded in doing something difficult, and failed to… means you tried but did not succeed. Ended up + -ing describes what finally happened, often not what you planned. At first…, but then… shows a turning point in the story.",
-        vietnamese: "Managed to… nghĩa là bạn đã làm được một việc khó, còn failed to… nghĩa là bạn đã cố nhưng không thành công. Ended up + -ing mô tả kết cục cuối cùng, thường không như dự định. At first…, but then… thể hiện bước ngoặt của câu chuyện.",
+        vietnamese: "Managed to… nghĩa là bạn đã làm được một việc khó, còn failed to… nghĩa là bạn đã cố nhưng không thành công. Ended up + V-ing mô tả kết cục cuối cùng, thường không như dự định. At first…, but then… cho thấy bước ngoặt trong câu chuyện.",
       },
       examples: [
         { english: "They managed to raise money from an investor.", vietnamese: "Họ đã gọi vốn được từ một nhà đầu tư." },
@@ -132,7 +132,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "They managed launching the app.", right: "They managed to launch the app.",
-        why: { english: "Manage and fail are followed by to + verb; end up is followed by -ing.", vietnamese: "Sau manage và fail là to + động từ; sau end up là động từ đuôi -ing." },
+        why: { english: "Manage and fail are followed by to + verb; end up is followed by -ing.", vietnamese: "Manage và fail đi với to + động từ; end up đi với V-ing." },
       },
     }],
     examples: [
@@ -200,7 +200,7 @@ export const unit: UnitSource = {
       pattern: "Could you + verb? · Would you mind + -ing? · Sorry, could you repeat that? · Can everyone see my screen?",
       explanation: {
         english: "Could you…? is a polite request. Would you mind + -ing? is even more polite; the answer not at all means yes, I'll do it. In online meetings, sorry, could you repeat that? and can everyone see my screen? are useful when sound or sharing goes wrong.",
-        vietnamese: "Could you…? là lời đề nghị lịch sự. Would you mind + -ing? còn lịch sự hơn; câu trả lời not at all nghĩa là đồng ý, tôi sẽ làm. Trong cuộc họp trực tuyến, sorry, could you repeat that? và can everyone see my screen? rất hữu ích khi âm thanh hoặc chia sẻ màn hình gặp trục trặc.",
+        vietnamese: "Could you…? là lời đề nghị lịch sự. Would you mind + V-ing? còn lịch sự hơn; câu trả lời not at all có nghĩa là đồng ý, tôi sẽ làm. Trong cuộc họp trực tuyến, sorry, could you repeat that? và can everyone see my screen? rất hữu ích khi âm thanh hoặc chia sẻ màn hình gặp trục trặc.",
       },
       examples: [
         { english: "Would you mind turning your camera on?", vietnamese: "Bạn có phiền bật camera lên không?" },
@@ -208,7 +208,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Would you mind to share your screen?", right: "Would you mind sharing your screen?",
-        why: { english: "Would you mind is followed by -ing, not to + verb.", vietnamese: "Sau would you mind là động từ đuôi -ing, không phải to + động từ." },
+        why: { english: "Would you mind is followed by -ing, not to + verb.", vietnamese: "Would you mind đi với V-ing, không đi với to + động từ." },
       },
     }],
     examples: [
@@ -275,7 +275,7 @@ export const unit: UnitSource = {
       pattern: "It's easy to + verb · The only problem is (that) … · Overall, … · I'd give it + number + stars",
       explanation: {
         english: "A good short review praises something specific (it's easy to…), names the main weakness (the only problem is…), and ends with a judgement (overall, …) and a score (I'd give it four stars). Overall comes at the start of the summary sentence, followed by a comma.",
-        vietnamese: "Một bài đánh giá ngắn tốt khen một điểm cụ thể (it's easy to…), nêu điểm yếu chính (the only problem is…), và kết thúc bằng nhận xét chung (overall, …) cùng số điểm (I'd give it four stars). Overall đứng đầu câu tổng kết, theo sau là dấu phẩy.",
+        vietnamese: "Một bài nhận xét ngắn tốt khen một điểm cụ thể (it's easy to…), nêu điểm yếu chính (the only problem is…), và kết thúc bằng đánh giá (overall, …) cùng điểm số (I'd give it four stars). Overall đứng đầu câu tóm tắt, có dấu phẩy theo sau.",
       },
       examples: [
         { english: "It's easy to find what you need.", vietnamese: "Rất dễ tìm thứ bạn cần." },
@@ -350,7 +350,7 @@ export const unit: UnitSource = {
       pattern: "One solution is to + verb · It would help if + past simple · Instead of + -ing, … · We should + verb",
       explanation: {
         english: "One solution is to… introduces an idea calmly. It would help if… is followed by the past simple, even though it talks about now or the future: it would help if people repaired their phones. Instead of + -ing contrasts the better choice with the usual one.",
-        vietnamese: "One solution is to… giới thiệu một ý tưởng một cách điềm tĩnh. It would help if… theo sau bởi thì quá khứ đơn, dù nói về hiện tại hoặc tương lai: it would help if people repaired their phones. Instead of + -ing đối lập lựa chọn tốt hơn với lựa chọn thông thường.",
+        vietnamese: "One solution is to… giới thiệu một ý tưởng một cách bình tĩnh. It would help if… đi với quá khứ đơn, dù nói về hiện tại hoặc tương lai: it would help if people repaired their phones. Instead of + V-ing đối chiếu lựa chọn tốt hơn với cách làm thông thường.",
       },
       examples: [
         { english: "One solution is to buy refurbished phones.", vietnamese: "Một giải pháp là mua điện thoại tân trang." },
@@ -358,7 +358,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Instead of buy a new phone, repair your old one.", right: "Instead of buying a new phone, repair your old one.",
-        why: { english: "After instead of, use the -ing form.", vietnamese: "Sau instead of, dùng dạng động từ đuôi -ing." },
+        why: { english: "After instead of, use the -ing form.", vietnamese: "Sau instead of, dùng dạng V-ing." },
       },
     }],
     examples: [
@@ -423,7 +423,7 @@ export const unit: UnitSource = {
       pattern: "You don't need … · managed to / ended up -ing · Would you mind -ing? · The only problem is … · One solution is to …",
       explanation: {
         english: "This unit's language in use: talk about requirements with you need, you don't need, it helps to and it's essential to; tell a success story with managed to, failed to and ended up -ing; make polite requests with could you and would you mind -ing; write a short review with it's easy to, the only problem is and overall; and suggest solutions with one solution is to, it would help if and instead of -ing.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: nói về yêu cầu với you need, you don't need, it helps to và it's essential to; kể câu chuyện thành công với managed to, failed to và ended up -ing; đề nghị lịch sự với could you và would you mind -ing; viết đánh giá ngắn với it's easy to, the only problem is và overall; gợi ý giải pháp với one solution is to, it would help if và instead of -ing.",
+        vietnamese: "Ngôn ngữ của bài này: nói về yêu cầu với you need, you don't need, it helps to và it's essential to; kể chuyện thành công với managed to, failed to và ended up V-ing; đề nghị lịch sự với could you và would you mind V-ing; viết nhận xét ngắn với it's easy to, the only problem is và overall; và đề xuất giải pháp với one solution is to, it would help if và instead of V-ing.",
       },
       examples: [
         { english: "You don't need a degree, but it helps to have a portfolio.", vietnamese: "Bạn không cần bằng đại học, nhưng có hồ sơ năng lực sẽ có ích." },

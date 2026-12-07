@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "Although + clause, … · Despite + noun / -ing, … · …, whereas + clause · … . However, …",
       explanation: {
         english: "Although is followed by a clause (subject + verb): although they are cheap to run, dams harm rivers. Despite is followed by a noun or -ing, never a clause: despite this, despite being cheap. Whereas compares two different facts in one sentence. However begins a new sentence and is followed by a comma.",
-        vietnamese: "Sau although là mệnh đề (chủ ngữ + động từ): although they are cheap to run, dams harm rivers. Sau despite là danh từ hoặc -ing, không bao giờ là mệnh đề: despite this, despite being cheap. Whereas so sánh hai sự thật khác nhau trong một câu. However mở đầu câu mới và theo sau là dấu phẩy.",
+        vietnamese: "Although đi với mệnh đề (chủ ngữ + động từ): although they are cheap to run, dams harm rivers. Despite đi với danh từ hoặc V-ing, không bao giờ đi với mệnh đề: despite this, despite being cheap. Whereas so sánh hai sự thật khác nhau trong cùng một câu. However mở đầu câu mới và có dấu phẩy theo sau.",
       },
       examples: [
         { english: "Despite the cost, the country is building more wind farms.", vietnamese: "Bất chấp chi phí, đất nước vẫn xây thêm trang trại gió." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Despite it is cheap, solar power is intermittent.", right: "Although it is cheap, solar power is intermittent.",
-        why: { english: "Despite can't be followed by a clause; use although.", vietnamese: "Sau despite không dùng mệnh đề; hãy dùng although." },
+        why: { english: "Despite can't be followed by a clause; use although.", vietnamese: "Despite không đi với mệnh đề; dùng although." },
       },
     }],
     examples: [
@@ -124,7 +124,7 @@ export const unit: UnitSource = {
       pattern: "If / When + present simple, … present simple",
       explanation: {
         english: "Use the zero conditional for things that are always true, like scientific facts and rules: if the circuit is complete, the bulb lights up. Both parts use the present simple. When can replace if with almost no change in meaning. Compare the first conditional (will), which is about one particular future situation.",
-        vietnamese: "Dùng câu điều kiện loại không cho những điều luôn đúng, như sự thật khoa học và quy tắc: if the circuit is complete, the bulb lights up. Cả hai vế đều dùng hiện tại đơn. Có thể thay if bằng when mà nghĩa gần như không đổi. So sánh với điều kiện loại một (will), nói về một tình huống cụ thể trong tương lai.",
+        vietnamese: "Dùng câu điều kiện loại 0 cho những điều luôn đúng, như sự thật khoa học và quy luật: if the circuit is complete, the bulb lights up. Cả hai vế đều dùng hiện tại đơn. When có thể thay cho if mà nghĩa gần như không đổi. So sánh với câu điều kiện loại 1 (will), nói về một tình huống cụ thể trong tương lai.",
       },
       examples: [
         { english: "If you heat water to 100 degrees, it boils.", vietnamese: "Nếu đun nước đến 100 độ, nước sôi." },
@@ -200,7 +200,7 @@ export const unit: UnitSource = {
       pattern: "made of (material you can see) · made from (material that has changed) · -proof / -resistant · strong / light enough to + verb · too + adjective + to",
       explanation: {
         english: "Use made of when you can still see the material (a table made of wood) and made from when it has changed (paper is made from wood). Adjectives ending in -proof or -resistant describe protection: waterproof, fireproof, heat-resistant. Enough comes after an adjective: strong enough to hold a car.",
-        vietnamese: "Dùng made of khi vẫn nhìn thấy vật liệu (a table made of wood) và made from khi vật liệu đã biến đổi (paper is made from wood). Tính từ có đuôi -proof hoặc -resistant mô tả khả năng chống chịu: waterproof, fireproof, heat-resistant. Enough đứng sau tính từ: strong enough to hold a car.",
+        vietnamese: "Dùng made of khi vẫn nhìn thấy chất liệu (a table made of wood) và made from khi chất liệu đã biến đổi (paper is made from wood). Tính từ có đuôi -proof hoặc -resistant mô tả khả năng chống chịu: waterproof, fireproof, heat-resistant. Enough đứng sau tính từ: strong enough to hold a car.",
       },
       examples: [
         { english: "This bag is made from recycled bottles.", vietnamese: "Chiếc túi này được làm từ chai tái chế." },
@@ -276,7 +276,7 @@ export const unit: UnitSource = {
       pattern: "X times + comparative + than · X times as + adjective + as · twice as… as · half as… as",
       explanation: {
         english: "To compare quantities precisely, use a number + times with a comparative (a million times faster than sound) or with as… as (ten times as loud as). Use twice and half, not two times or a half times, in most cases: twice as loud, half as fast.",
-        vietnamese: "Để so sánh chính xác, dùng số + times với so sánh hơn (a million times faster than sound) hoặc với as… as (ten times as loud as). Trong hầu hết trường hợp, dùng twice và half, không nói two times hay a half times: twice as loud, half as fast.",
+        vietnamese: "Để so sánh số lượng chính xác, dùng số + times với so sánh hơn (a million times faster than sound) hoặc với as… as (ten times as loud as). Trong hầu hết trường hợp, dùng twice và half, không dùng two times hay a half times: twice as loud, half as fast.",
       },
       examples: [
         { english: "Light travels almost a million times faster than sound.", vietnamese: "Ánh sáng đi nhanh hơn âm thanh gần một triệu lần." },
@@ -352,7 +352,7 @@ export const unit: UnitSource = {
       pattern: "X is known as / is called + name · X is measured in + unit · X refers to + noun · This is what we call…",
       explanation: {
         english: "Science writing often introduces a new term. Be known as and be called give the name: this force is known as gravity. Be measured in gives the unit: mass is measured in kilograms. Refer to explains what a word means: weight refers to the force of gravity. Don't add as after called.",
-        vietnamese: "Văn bản khoa học thường giới thiệu thuật ngữ mới. Be known as và be called cho biết tên: this force is known as gravity. Be measured in cho biết đơn vị: mass is measured in kilograms. Refer to giải thích nghĩa của từ: weight refers to the force of gravity. Không thêm as sau called.",
+        vietnamese: "Văn khoa học thường giới thiệu thuật ngữ mới. Be known as và be called nêu tên gọi: this force is known as gravity. Be measured in nêu đơn vị đo: mass is measured in kilograms. Refer to giải thích nghĩa của một từ: weight refers to the force of gravity. Không thêm as sau called.",
       },
       examples: [
         { english: "Force is measured in newtons.", vietnamese: "Lực được đo bằng đơn vị niu-tơn." },
@@ -426,7 +426,7 @@ export const unit: UnitSource = {
       pattern: "although / despite / whereas · If + present, … present · made of / made from, strong enough to · X times faster than · is known as / is measured in",
       explanation: {
         english: "This unit's language in use: contrast with although, despite and whereas; scientific facts with the zero conditional; properties with made of, made from, -proof and enough; precise comparisons with times and twice; and defining terms with be known as, be called and be measured in.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: đối lập với although, despite và whereas; sự thật khoa học với câu điều kiện loại không; tính chất với made of, made from, -proof và enough; so sánh chính xác với times và twice; định nghĩa thuật ngữ với be known as, be called và be measured in.",
+        vietnamese: "Ngôn ngữ của bài này: tương phản với although, despite và whereas; sự thật khoa học với câu điều kiện loại 0; tính chất với made of, made from, -proof và enough; so sánh chính xác với times và twice; và định nghĩa thuật ngữ với be known as, be called và be measured in.",
       },
       examples: [
         { english: "If the circuit is broken, the motor stops.", vietnamese: "Nếu mạch hở, động cơ dừng lại." },

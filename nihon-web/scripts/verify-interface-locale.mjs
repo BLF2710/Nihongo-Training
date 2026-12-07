@@ -10,6 +10,10 @@ import { vi as menuVi } from "../src/i18n/menu/vi.ts";
 import { en as lessonEn } from "../src/i18n/lesson/en.ts";
 import { vi as lessonVi } from "../src/i18n/lesson/vi.ts";
 import { dialoguePagesOf } from "../src/lib/dialoguePages.ts";
+import { en as studyEn } from "../src/i18n/study/en.ts";
+import { vi as studyVi } from "../src/i18n/study/vi.ts";
+import { formatInterval, intervalOf } from "../src/lib/srsIntervals.ts";
+import { recognitionErrorMessage } from "../src/services/japaneseSpeechRecognition.ts";
 
 // The interface language: the saved choice, plural forms, and the English dashboard's catalogs.
 
@@ -101,4 +105,53 @@ test("keeps a lesson's English title as it is in Vietnamese", () => {
 test("counts flashcards with the right English form", () => {
   assert.equal(en.today.describe({ ...PLAN[2], cardsDue: 1 }).detail, "1 card ready");
   assert.equal(en.today.describe({ ...PLAN[2], cardsDue: 3 }).detail, "3 cards ready");
+});
+
+// The English study tools: vocabulary, grammar, flashcards, review, reading, listening, speaking and the mock exam.
+
+test("the Vietnamese study catalog has every entry the English one has", () => {
+  assert.deepEqual(entriesOf(studyVi).sort(), entriesOf(studyEn).sort());
+});
+
+test("no study text is left empty", () => {
+  const empty = [studyEn, studyVi].flatMap(catalog => textsOf(catalog).filter(([, text]) => !text.trim()));
+  assert.deepEqual(empty, []);
+});
+
+test("keeps the English wording of what the Japanese pages share: the review wait, speech errors and the reading questions", () => {
+  assert.deepEqual([9 * 60_000, 5 * 3_600_000, 3 * 86_400_000, 60 * 86_400_000, 547 * 86_400_000].map(formatInterval), ["9 min", "5 h", "3 d", "2 mo", "1.5 y"]);
+  assert.equal(recognitionErrorMessage("no-speech"), "We did not hear anything. Try again and speak a little louder.");
+  assert.equal(recognitionErrorMessage("something-new"), "Speech recognition stopped unexpectedly. Please try again.");
+  assert.equal(studyEn.readingQuestions.questionLabel(2, studyEn.readingQuestions.types.gap, false), "Question 2: Complete the sentence, wrong");
+});
+
+test("words a review wait in the largest unit that fits it", () => {
+  assert.deepEqual([30_000, 90 * 60_000, 2 * 86_400_000].map(intervalOf), [
+    { unit: "minutes", amount: 1 }, { unit: "hours", amount: 2 }, { unit: "days", amount: 2 },
+  ]);
+  assert.equal(studyVi.flashcards.interval({ unit: "days", amount: 3 }), "3 ngày");
+});
+
+test("asks every kind of listening question in both languages, naming who answers", () => {
+  const questions = [{ kind: "word-meaning" }, { kind: "sentence-meaning" }, { kind: "reply", speaker: "Maya" }, { kind: "gap" }];
+  for (const catalog of [studyEn, studyVi]) assert.equal(new Set(questions.map(catalog.listeningCard.question)).size, questions.length);
+  assert.equal(studyEn.listeningCard.question({ kind: "reply", speaker: "Maya" }), "What does Maya answer?");
+  assert.match(studyVi.listeningCard.question({ kind: "reply", speaker: "Maya" }), /^Maya /);
+});
+
+test("words a speech error in Vietnamese, with a fallback for codes it doesn't know", () => {
+  assert.notEqual(studyVi.speakingCard.recognitionError("no-speech"), studyEn.speakingCard.recognitionError("no-speech"));
+  assert.notEqual(studyVi.speakingCard.recognitionError("something-new"), studyEn.speakingCard.recognitionError("something-new"));
+});
+
+test("counts study items with the right English form", () => {
+  assert.equal(studyEn.listenAnswer.size(1, 2, 1), "1 speaker · 2 lines · 1 question");
+  assert.equal(studyEn.flashcards.reviewed(1, 0), "You reviewed 1 card. Come back tomorrow for the next ones.");
+  assert.equal(studyEn.mockExam.best(80, true, 2), "Your best: 80% · target reached ✓ · 2 attempts");
+});
+
+test("says where an empty list would come from: the whole level or the unit", () => {
+  const level = { isWholeLevel: true, level: "B1" }, unit = { isWholeLevel: false, level: "B1" };
+  assert.match(studyEn.review.empty(level), /of B1/);
+  assert.match(studyVi.review.empty(unit), /Unit này/);
 });

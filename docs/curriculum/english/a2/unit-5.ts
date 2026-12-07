@@ -31,7 +31,7 @@ export const unit: UnitSource = {
       pattern: "I'm / he's / they're + going to + verb",
       explanation: {
         english: "Use be going to for things you have already decided to do: I'm going to learn to drive. Don't forget be: I'm going to, she's going to, they're going to. Questions: Are you going to …? What are you going to do? Negatives: I'm not going to …",
-        vietnamese: "Dùng be going to cho những việc bạn đã quyết định làm từ trước: I'm going to learn to drive. Đừng quên be: I'm going to, she's going to, they're going to. Câu hỏi: Are you going to …? What are you going to do? Phủ định: I'm not going to …",
+        vietnamese: "Be going to + động từ nguyên mẫu diễn tả dự định đã quyết định từ trước: I'm going to learn to drive. Đừng quên to be: I'm going to, she's going to, they're going to. Câu nghi vấn: Are you going to …? What are you going to do? Câu phủ định: I'm not going to …",
       },
       examples: [
         { english: "We're going to visit my grandparents at Tet.", vietnamese: "Tết này chúng tôi sẽ về thăm ông bà." },
@@ -39,14 +39,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I going to study abroad.", right: "I'm going to study abroad.",
-        why: { english: "Going to always needs am, is or are in front. Vietnamese “định” has no verb like be, so it is easy to drop.", vietnamese: "Going to luôn cần am, is hoặc are phía trước. Tiếng Việt “định” không có động từ như be, nên rất dễ bị bỏ sót." },
+        why: { english: "Going to always needs am, is or are in front. Vietnamese “định” has no verb like be, so it is easy to drop.", vietnamese: "Going to luôn cần am, is hoặc are phía trước. “Định” trong tiếng Việt không đi kèm động từ nào giống be, nên rất dễ bị bỏ sót." },
       },
     }, {
       title: "Going to for what you can see",
       pattern: "Look at the clouds. It's going to rain.",
       explanation: {
         english: "Also use going to when you can see that something is about to happen: Look at those black clouds. It's going to rain. Look out! That glass is going to fall.",
-        vietnamese: "Going to cũng dùng khi bạn nhìn thấy dấu hiệu một việc sắp xảy ra: Look at those black clouds. It's going to rain. Look out! That glass is going to fall.",
+        vietnamese: "Going to còn dùng để dự đoán điều sắp xảy ra dựa trên dấu hiệu nhìn thấy được: Look at those black clouds. It's going to rain. Look out! That glass is going to fall.",
       },
       examples: [
         { english: "Hurry up! We're going to miss the bus.", vietnamese: "Nhanh lên! Chúng ta sắp lỡ xe buýt rồi." },
@@ -102,7 +102,7 @@ export const unit: UnitSource = {
       pattern: "I'm meeting Lan on Friday · We're flying to Da Nang tomorrow",
       explanation: {
         english: "When you have arranged something with other people, and it is in your diary, use the present continuous with a future time: I'm seeing the doctor at ten. We're having lunch with my boss tomorrow. The time word shows that it is the future.",
-        vietnamese: "Khi bạn đã sắp xếp một việc với người khác và nó có trong lịch của bạn, dùng thì hiện tại tiếp diễn kèm thời gian tương lai: I'm seeing the doctor at ten. We're having lunch with my boss tomorrow. Từ chỉ thời gian cho biết đó là tương lai.",
+        vietnamese: "Thì hiện tại tiếp diễn kèm thời gian tương lai diễn tả kế hoạch đã sắp xếp với người khác, đã có trong lịch: I'm seeing the doctor at ten. We're having lunch with my boss tomorrow. Từ chỉ thời gian cho biết đó là tương lai.",
       },
       examples: [
         { english: "I'm meeting my colleagues at seven tonight.", vietnamese: "Bảy giờ tối nay tôi gặp các đồng nghiệp." },
@@ -110,14 +110,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Tomorrow I meet my boss at nine.", right: "Tomorrow I'm meeting my boss at nine.",
-        why: { english: "“Mai tôi gặp sếp” needs no change in Vietnamese, but English needs a future form. For a fixed arrangement, use am / is / are + -ing.", vietnamese: "“Mai tôi gặp sếp” trong tiếng Việt không cần đổi gì, nhưng tiếng Anh cần một dạng tương lai. Với lịch hẹn cố định, dùng am / is / are + -ing." },
+        why: { english: "“Mai tôi gặp sếp” needs no change in Vietnamese, but English needs a future form. For a fixed arrangement, use am / is / are + -ing.", vietnamese: "“Mai tôi gặp sếp” trong tiếng Việt không cần thay đổi gì, nhưng tiếng Anh cần một dạng tương lai. Với lịch hẹn đã sắp xếp, dùng am / is / are + V-ing." },
       },
     }, {
       title: "What are you doing on …?",
       pattern: "What are you doing on Saturday? · Are you doing anything tonight?",
       explanation: {
         english: "Ask about someone's arrangements with the present continuous. This is often the first step of an invitation: Are you doing anything on Friday? No? Would you like to come to the cinema?",
-        vietnamese: "Hỏi về lịch của ai đó bằng thì hiện tại tiếp diễn. Đây thường là bước đầu của một lời mời: Are you doing anything on Friday? No? Would you like to come to the cinema?",
+        vietnamese: "Hỏi về kế hoạch của ai đó bằng thì hiện tại tiếp diễn. Đây thường là bước đầu của một lời mời: Are you doing anything on Friday? No? Would you like to come to the cinema?",
       },
       examples: [
         { english: "What are you doing this evening? Nothing special.", vietnamese: "Tối nay bạn làm gì? Không có gì đặc biệt." },
@@ -173,7 +173,7 @@ export const unit: UnitSource = {
       pattern: "I'll + verb (decided now) · I'm going to + verb (decided before)",
       explanation: {
         english: "Use I'll when you decide at the moment you speak: The phone's ringing. I'll answer it. Use going to when you decided before: I'm going to visit my parents next week (I bought the ticket last month). Will is also for offers (I'll help you) and promises (I won't be late).",
-        vietnamese: "Dùng I'll khi bạn quyết định ngay lúc nói: The phone's ringing. I'll answer it. Dùng going to khi bạn đã quyết định từ trước: I'm going to visit my parents next week (tôi mua vé từ tháng trước). Will cũng dùng cho lời đề nghị giúp (I'll help you) và lời hứa (I won't be late).",
+        vietnamese: "Dùng will (I'll) cho quyết định đưa ra ngay lúc nói: The phone's ringing. I'll answer it. Dùng going to cho dự định đã có từ trước: I'm going to visit my parents next week (tôi đã mua vé từ tháng trước). Will còn dùng để đề nghị giúp (I'll help you) và hứa hẹn (I won't be late).",
       },
       examples: [
         { english: "You look tired. I'll make dinner tonight.", vietnamese: "Trông bạn mệt quá. Tối nay để tôi nấu cơm." },
@@ -181,14 +181,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I will visit my parents next week. I bought the ticket.", right: "I'm going to visit my parents next week. I bought the ticket.",
-        why: { english: "Vietnamese “sẽ” works for every future, but English will is for decisions made now. A plan you made before takes going to.", vietnamese: "“Sẽ” trong tiếng Việt dùng cho mọi tương lai, nhưng will trong tiếng Anh là cho quyết định ngay lúc nói. Kế hoạch đã định trước thì dùng going to." },
+        why: { english: "Vietnamese “sẽ” works for every future, but English will is for decisions made now. A plan you made before takes going to.", vietnamese: "“Sẽ” trong tiếng Việt dùng cho mọi trường hợp tương lai, nhưng will trong tiếng Anh dùng cho quyết định tức thời. Kế hoạch đã có từ trước thì dùng going to." },
       },
     }, {
       title: "Shall I …? Offers",
       pattern: "Shall I + verb? → Yes, please. / No, it's OK, thanks.",
       explanation: {
         english: "Shall I …? is a polite British way to offer help: Shall I carry your bag? Answer Yes, please or No, it's OK, thanks. I'll … also offers: I'll carry it for you.",
-        vietnamese: "Shall I …? là cách lịch sự của người Anh để đề nghị giúp đỡ: Shall I carry your bag? Trả lời Yes, please hoặc No, it's OK, thanks. I'll … cũng là lời đề nghị: I'll carry it for you.",
+        vietnamese: "Shall I + động từ nguyên mẫu? là cách đề nghị giúp đỡ lịch sự kiểu Anh: Shall I carry your bag? Trả lời Yes, please hoặc No, it's OK, thanks. I'll … cũng là lời đề nghị: I'll carry it for you.",
       },
       examples: [
         { english: "Shall I turn on the air conditioning? Yes, please.", vietnamese: "Để tôi bật điều hoà nhé? Vâng, cảm ơn." },
@@ -196,7 +196,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Can you lend me your pen? I'll borrow it back to you.", right: "Can you lend me your pen? I'll give it back to you.",
-        why: { english: "Vietnamese “mượn” and “cho mượn” are close, but in English you borrow from someone and lend to someone.", vietnamese: "“Mượn” và “cho mượn” trong tiếng Việt gần nhau, nhưng trong tiếng Anh bạn borrow từ ai đó và lend cho ai đó." },
+        why: { english: "Vietnamese “mượn” and “cho mượn” are close, but in English you borrow from someone and lend to someone.", vietnamese: "“Mượn” và “cho mượn” trong tiếng Việt gần giống nhau, nhưng tiếng Anh phân biệt: borrow from someone (mượn của ai) và lend to someone (cho ai mượn)." },
       },
     }],
     examples: [
@@ -248,7 +248,7 @@ export const unit: UnitSource = {
       pattern: "Would you like to + verb? · Do you fancy + verb-ing?",
       explanation: {
         english: "Would you like to + verb is polite and works with anyone: Would you like to come to dinner? With friends, British people often say Do you fancy + -ing: Do you fancy going to the cinema? Don't forget to after would you like.",
-        vietnamese: "Would you like to + động từ là cách lịch sự, dùng được với mọi người: Would you like to come to dinner? Với bạn bè, người Anh hay nói Do you fancy + -ing: Do you fancy going to the cinema? Đừng quên to sau would you like.",
+        vietnamese: "Would you like to + động từ nguyên mẫu là lời mời lịch sự, dùng được với mọi người: Would you like to come to dinner? Với bạn bè, người Anh hay nói Do you fancy + V-ing: Do you fancy going to the cinema? Đừng quên to sau would you like.",
       },
       examples: [
         { english: "Would you like to join us at the weekend?", vietnamese: "Cuối tuần này bạn có muốn đi cùng chúng tôi không?" },
@@ -263,7 +263,7 @@ export const unit: UnitSource = {
       pattern: "Yes: I'd love to. / That sounds great. · No: I'd love to, but … / I'm afraid I can't.",
       explanation: {
         english: "Accept warmly: I'd love to! That sounds great. Refuse politely: start with something kind, then give a reason. I'd love to, but I'm working. I'm afraid I can't. I'm visiting my parents. A plain “No” sounds rude in English.",
-        vietnamese: "Nhận lời một cách nhiệt tình: I'd love to! That sounds great. Từ chối lịch sự: bắt đầu bằng một câu dễ nghe rồi nêu lý do. I'd love to, but I'm working. I'm afraid I can't. I'm visiting my parents. Chỉ nói “No” nghe rất bất lịch sự trong tiếng Anh.",
+        vietnamese: "Nhận lời một cách nhiệt tình: I'd love to! That sounds great. Từ chối lịch sự: mở đầu bằng một câu thiện chí, rồi nêu lý do: I'd love to, but I'm working. I'm afraid I can't. I'm visiting my parents. Chỉ nói “No” nghe khá thô trong tiếng Anh.",
       },
       examples: [
         { english: "Thanks for the invitation. I'd love to come!", vietnamese: "Cảm ơn lời mời. Tôi rất muốn đến!" },
@@ -319,7 +319,7 @@ export const unit: UnitSource = {
       pattern: "Let's + verb · Shall we + verb? · Why don't we + verb? · How about + verb-ing?",
       explanation: {
         english: "Let's, Shall we and Why don't we are followed by the base verb: Let's go. Shall we go? Why don't we go? How about is followed by -ing or a noun: How about going to the park? How about Friday?",
-        vietnamese: "Let's, Shall we và Why don't we đi với động từ nguyên mẫu: Let's go. Shall we go? Why don't we go? How about đi với -ing hoặc danh từ: How about going to the park? How about Friday?",
+        vietnamese: "Sau Let's, Shall we và Why don't we là động từ nguyên mẫu: Let's go. Shall we go? Why don't we go? Sau How about là V-ing hoặc danh từ: How about going to the park? How about Friday?",
       },
       examples: [
         { english: "Let's meet up at the café by the lake.", vietnamese: "Mình gặp nhau ở quán cà phê bên hồ đi." },
@@ -327,14 +327,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Let's to go to the beach.", right: "Let's go to the beach.",
-        why: { english: "Let's is followed by the verb with no to. And with How about, use -ing: How about going …?", vietnamese: "Sau Let's là động từ không có to. Còn với How about, dùng -ing: How about going …?" },
+        why: { english: "Let's is followed by the verb with no to. And with How about, use -ing: How about going …?", vietnamese: "Sau Let's là động từ nguyên mẫu không có to. Còn với How about thì dùng V-ing: How about going …?" },
       },
     }, {
       title: "Agreeing and disagreeing",
       pattern: "Yes: Good idea. / Sounds good. · No: I'm not sure. How about …? / I'd rather …",
       explanation: {
         english: "To agree: Good idea! Sounds good. Why not? To disagree politely, don't just say No: say I'm not sure about that, then suggest something else. I'd rather + verb means you prefer another choice: I'd rather stay in.",
-        vietnamese: "Để đồng ý: Good idea! Sounds good. Why not? Để không đồng ý một cách lịch sự, đừng chỉ nói No: hãy nói I'm not sure about that, rồi đề xuất ý khác. I'd rather + động từ nghĩa là bạn thích lựa chọn khác hơn: I'd rather stay in.",
+        vietnamese: "Đồng ý: Good idea! Sounds good. Why not? Không đồng ý một cách lịch sự: đừng chỉ nói No, hãy nói I'm not sure about that rồi gợi ý cách khác. I'd rather + động từ nguyên mẫu nghĩa là bạn thích lựa chọn khác hơn: I'd rather stay in.",
       },
       examples: [
         { english: "Shall we go by bus? I'm not sure. How about walking?", vietnamese: "Mình đi xe buýt nhé? Mình không chắc lắm. Đi bộ thì sao?" },
@@ -387,7 +387,7 @@ export const unit: UnitSource = {
       pattern: "I'm going to … · I'm meeting … on Friday · I'll … · Would you like to …? · Let's …",
       explanation: {
         english: "Check these: be going to (with am, is or are) for plans decided before; the present continuous with a time for arrangements with other people; I'll for decisions made now, offers and promises; Would you like to + verb to invite; and Let's / Shall we + base verb, How about + -ing to suggest.",
-        vietnamese: "Hãy kiểm tra: be going to (có am, is hoặc are) cho kế hoạch đã định trước; hiện tại tiếp diễn kèm thời gian cho lịch hẹn với người khác; I'll cho quyết định ngay lúc nói, lời đề nghị và lời hứa; Would you like to + động từ để mời; và Let's / Shall we + động từ nguyên mẫu, How about + -ing để gợi ý.",
+        vietnamese: "Hãy kiểm tra: be going to (có am, is hoặc are) cho dự định có từ trước; thì hiện tại tiếp diễn kèm thời gian cho lịch hẹn với người khác; I'll cho quyết định tức thời, lời đề nghị và lời hứa; Would you like to + động từ để mời; Let's / Shall we + động từ nguyên mẫu và How about + V-ing để gợi ý.",
       },
       examples: [
         { english: "I'm going to learn to swim. I'm starting lessons on Monday.", vietnamese: "Tôi định học bơi. Thứ Hai tôi bắt đầu học." },

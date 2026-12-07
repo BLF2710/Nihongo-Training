@@ -49,7 +49,7 @@ export const unit: UnitSource = {
       pattern: "It takes + (object) + time + to + verb · How long does it take (X) to…? · X takes + time + to + verb",
       explanation: {
         english: "To say how much time something needs, use it takes + time + to + verb: it takes the Earth a year to orbit the Sun. The object (the Earth) can go after takes. Ask with how long does it take…? In the past, use took. The subject can also be the thing itself: light from the Sun takes eight minutes to reach us.",
-        vietnamese: "Để nói một việc cần bao nhiêu thời gian, dùng it takes + thời gian + to + động từ: it takes the Earth a year to orbit the Sun. Tân ngữ (the Earth) có thể đứng sau takes. Hỏi bằng how long does it take…? Ở quá khứ dùng took. Chủ ngữ cũng có thể là chính sự vật: light from the Sun takes eight minutes to reach us.",
+        vietnamese: "Để nói một việc cần bao nhiêu thời gian, dùng it takes + thời gian + to + động từ: it takes the Earth a year to orbit the Sun. Tân ngữ (the Earth) có thể đứng sau takes. Hỏi bằng how long does it take…? Ở quá khứ, dùng took. Chủ ngữ cũng có thể là chính sự vật đó: light from the Sun takes eight minutes to reach us.",
       },
       examples: [
         { english: "It takes Mars 687 days to orbit the Sun.", vietnamese: "Sao Hoả mất 687 ngày để quay quanh Mặt trời." },
@@ -125,7 +125,7 @@ export const unit: UnitSource = {
       pattern: "As + clause, … · until + clause · once + clause (= after) · when + clause · eventually / at that point",
       explanation: {
         english: "Life cycles are described as a sequence of stages. As shows two changes happening together: as gravity pulls the gas together, it becomes hotter. Until shows the end point of a process. Once means 'after' and stresses that one stage must finish first. Use the present simple for general cycles and will for the future of a particular star.",
-        vietnamese: "Vòng đời được mô tả như một chuỗi giai đoạn. As cho thấy hai thay đổi diễn ra cùng lúc: as gravity pulls the gas together, it becomes hotter. Until cho biết điểm kết thúc của quá trình. Once nghĩa là “sau khi” và nhấn mạnh rằng một giai đoạn phải kết thúc trước. Dùng hiện tại đơn cho chu kỳ chung và will cho tương lai của một ngôi sao cụ thể.",
+        vietnamese: "Vòng đời được mô tả như một chuỗi giai đoạn. As cho thấy hai sự thay đổi diễn ra cùng lúc: as gravity pulls the gas together, it becomes hotter. Until chỉ điểm kết thúc của một quá trình. Once nghĩa là “sau khi” và nhấn mạnh giai đoạn trước phải xong đã. Dùng hiện tại đơn cho chu kỳ chung và will cho tương lai của một ngôi sao cụ thể.",
       },
       examples: [
         { english: "The star shines until its fuel runs out.", vietnamese: "Ngôi sao phát sáng cho đến khi hết nhiên liệu." },
@@ -201,7 +201,7 @@ export const unit: UnitSource = {
       pattern: "past simple + finished time (in 1969, four years later) · present perfect for experience up to now (has visited, have lived) · since + point in time",
       explanation: {
         english: "Use the past simple for events at a finished time: Armstrong landed on the Moon in 1969. Use the present perfect for achievements up to now when the time isn't stated or isn't finished: every planet has been visited by a probe. Since with a point in time goes with the present perfect: since 2000, the station has been home to a crew.",
-        vietnamese: "Dùng quá khứ đơn cho sự kiện ở thời điểm đã kết thúc: Armstrong landed on the Moon in 1969. Dùng hiện tại hoàn thành cho thành tựu tính đến nay khi không nêu thời gian hoặc thời gian chưa kết thúc: every planet has been visited by a probe. Since + mốc thời gian đi với hiện tại hoàn thành: since 2000, the station has been home to a crew.",
+        vietnamese: "Dùng quá khứ đơn cho sự kiện ở thời điểm đã kết thúc: Armstrong landed on the Moon in 1969. Dùng hiện tại hoàn thành cho thành tựu tính đến nay khi không nêu thời gian hoặc thời gian chưa kết thúc: every planet has been visited by a probe. Since với một mốc thời gian đi với hiện tại hoàn thành: since 2000, the station has been home to a crew.",
       },
       examples: [
         { english: "More than six hundred people have been to space.", vietnamese: "Hơn sáu trăm người đã từng bay vào vũ trụ." },
@@ -277,7 +277,7 @@ export const unit: UnitSource = {
       pattern: "might / could + verb · may well + verb (quite likely) · It's possible that… · There's no evidence that… · I'd be surprised if + past",
       explanation: {
         english: "Scientists are careful not to claim more than the evidence shows. Might and could show possibility. May well means 'quite likely'. It's possible that and there's no evidence that are formal ways to express possibility and doubt. I'd be surprised if + past simple expresses a strong opinion politely.",
-        vietnamese: "Các nhà khoa học cẩn thận không khẳng định vượt quá bằng chứng. Might và could chỉ khả năng. May well nghĩa là “khá có khả năng”. It's possible that và there's no evidence that là cách trang trọng để diễn đạt khả năng và nghi ngờ. I'd be surprised if + quá khứ đơn diễn đạt một ý kiến mạnh một cách lịch sự.",
+        vietnamese: "Các nhà khoa học cẩn thận không khẳng định vượt quá bằng chứng. Might và could chỉ khả năng. May well nghĩa là “khá có khả năng”. It's possible that và there's no evidence that là cách trang trọng để nói về khả năng và sự nghi ngờ. I'd be surprised if + quá khứ đơn thể hiện quan điểm mạnh một cách lịch sự.",
       },
       examples: [
         { english: "There might be life under Europa's ice.", vietnamese: "Có thể có sự sống dưới lớp băng của Europa." },
@@ -285,7 +285,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Life may well to exist on Mars.", right: "Life may well exist on Mars.",
-        why: { english: "Modals are followed by the base verb, without to.", vietnamese: "Sau động từ khuyết thiếu là động từ nguyên mẫu, không có to." },
+        why: { english: "Modals are followed by the base verb, without to.", vietnamese: "Sau động từ khuyết thiếu là động từ nguyên mẫu không có to." },
       },
     }],
     examples: [
@@ -353,7 +353,7 @@ export const unit: UnitSource = {
       pattern: "Within + time, … had + past participle · It wasn't until + time + that… · By the time + past simple, … had… · From then on, …",
       explanation: {
         english: "Telling the history of the universe needs clear time expressions. Within means 'in less than'. It wasn't until… that… stresses that something happened surprisingly late: it wasn't until 380,000 years later that light travelled freely. By the time is followed by the past simple, with the past perfect or a past state in the main clause. From then on means 'after that time, continuously'.",
-        vietnamese: "Kể lịch sử vũ trụ cần các cụm từ chỉ thời gian rõ ràng. Within nghĩa là “trong vòng chưa đến”. It wasn't until… that… nhấn mạnh việc gì xảy ra muộn một cách bất ngờ: it wasn't until 380,000 years later that light travelled freely. Sau by the time là quá khứ đơn, mệnh đề chính dùng quá khứ hoàn thành hoặc trạng thái quá khứ. From then on nghĩa là “từ đó trở đi, liên tục”.",
+        vietnamese: "Kể lại lịch sử vũ trụ cần những cụm chỉ thời gian rõ ràng. Within nghĩa là “trong vòng chưa đến”. It wasn't until… that… nhấn mạnh việc gì đó xảy ra muộn một cách bất ngờ: it wasn't until 380,000 years later that light travelled freely. By the time đi với quá khứ đơn, còn mệnh đề chính dùng quá khứ hoàn thành hoặc một trạng thái trong quá khứ. From then on nghĩa là “từ đó trở đi, liên tục”.",
       },
       examples: [
         { english: "It wasn't until 1965 that the cosmic glow was discovered.", vietnamese: "Mãi đến năm 1965 bức xạ nền vũ trụ mới được phát hiện." },
@@ -426,7 +426,7 @@ export const unit: UnitSource = {
       pattern: "It takes X to… · until / once / as · landed in 1969 / have visited · might / may well · it wasn't until… that…",
       explanation: {
         english: "This unit's language in use: time with it takes; life cycles with as, until and once; achievements with the past simple and present perfect; speculation with might, could and may well; and sequencing the deep past with within, by the time and it wasn't until… that….",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: thời gian với it takes; vòng đời với as, until và once; thành tựu với quá khứ đơn và hiện tại hoàn thành; suy đoán với might, could và may well; trình tự quá khứ xa xưa với within, by the time và it wasn't until… that….",
+        vietnamese: "Ngôn ngữ của bài này: thời gian với it takes; vòng đời với as, until và once; thành tựu với quá khứ đơn và hiện tại hoàn thành; suy đoán với might, could và may well; và trình tự quá khứ xa xưa với within, by the time và it wasn't until… that….",
       },
       examples: [
         { english: "It takes light eight minutes to reach us from the Sun.", vietnamese: "Ánh sáng mất tám phút để đi từ Mặt trời đến ta." },

@@ -42,7 +42,7 @@ const present = ({ key, explanation, ...question }) => question;
       const request = route.request(), p = new URL(request.url()).pathname.replace('/api', ''), body = request.postDataJSON(), method = request.method();
       const json = (data, status = 200) => route.fulfill({ status, json: data });
       if (p === '/units') return json({ units: [unit(1, true), unit(2, false), unit(3, false)] });
-      if (p === '/profile/me') return json({ display_name: 'Kai', username: 'kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { progressPercent: 0, nextLevelXp: 100 } });
+      if (p === '/profile/me') return json({ display_name: 'Kai', username: 'kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 } });
       if (p === '/site') return json({ registration_enabled: true, announcement: '', disabled: [] });
       if (p === `/review/units/${U1}/questions`) return json({ questions: keyed.map(present) });
       if (p === `/review/units/${U1}/check`) { checks.push(body); const q = keyed.find(k => k.id === body.questionId); const correct = JSON.stringify(body.answer) === JSON.stringify(q.key); return json({ correct, solution: q.type === 'multiple_choice' ? q.options[q.key] : String(q.key), explanation: q.explanation }); }

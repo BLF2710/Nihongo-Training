@@ -39,7 +39,7 @@ const person = (username, displayName) => ({ username, displayName });
         { id: 1, kind: 'nudge', createdAt: now, read: false, actor: person('mika', 'Mika'), data: {} },
       ],
     };
-    const me = { username: 'kai', display_name: 'Kai', avatar: null, bio: '', learning_language: 'Japanese', native_language: null, learning_goal: null, daily_goal: 10, profile_visibility: 'private', friend_requests: 'everyone', xp: 120, level: 2, rank: 'Beginner', lessons_completed: 3, current_streak: 1, longest_streak: 2, achievements_count: 0, achievements: [], xpProgress: { nextLevelXp: 250, progressPercent: 20 } };
+    const me = { username: 'kai', display_name: 'Kai', avatar: null, bio: '', learning_language: 'Japanese', native_language: null, learning_goal: null, daily_goal: 10, profile_visibility: 'private', friend_requests: 'everyone', xp: 120, level: 2, rank: 'Beginner', lessons_completed: 3, current_streak: 1, longest_streak: 2, achievements_count: 0, achievements: [], xpProgress: { currentLevelXp: 100, nextLevelXp: 250, progressXp: 30, progressPercent: 20 } };
     const friends = [
       { ...person('ren', 'Ren'), since: now, progress: { level: 3, currentStreak: 6, activeToday: true, friendStreak: 5, studyingNow: true } },
       { ...person('mika', 'Mika'), since: now, progress: { level: 2, currentStreak: 0, activeToday: false, friendStreak: 0, studyingNow: false } },
@@ -148,7 +148,7 @@ const person = (username, displayName) => ({ username, displayName });
     await page.goto(base + '/notifications');
     await page.getByText('You won your challenge with Mika (@mika), 4 to 2 lessons!').waitFor();
     await page.getByText('Ren (@ren) cheered you on for completing 2 lessons.').waitFor();
-    await page.getByText('Mika (@mika) nudged you: time for some Japanese today!').waitFor();
+    await page.getByText('Mika (@mika) nudged you: time to study today!').waitFor();
 
     // ---- Phone width: no sideways scrolling
     await page.setViewportSize({ width: 375, height: 800 });

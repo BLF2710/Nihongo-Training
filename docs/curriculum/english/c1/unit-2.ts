@@ -33,7 +33,7 @@ export const unit: UnitSource = {
       pattern: "verb / preposition + being + past participle (hate being told) · verb + to be + past participle (expect to be promoted)",
       explanation: {
         english: "When a verb that takes -ing or to + verb needs a passive meaning, use being + past participle or to be + past participle. I hate being interrupted. She's afraid of being made redundant. He expects to be promoted. We want to be consulted. Without being or to be, the meaning becomes active and wrong.",
-        vietnamese: "Khi một động từ đi với -ing hoặc to + động từ cần mang nghĩa bị động, dùng being + quá khứ phân từ hoặc to be + quá khứ phân từ. I hate being interrupted. She's afraid of being made redundant. He expects to be promoted. We want to be consulted. Thiếu being hay to be, nghĩa thành chủ động và sai.",
+        vietnamese: "Khi động từ đi với V-ing hoặc to V cần mang nghĩa bị động, dùng being + quá khứ phân từ hoặc to be + quá khứ phân từ. I hate being interrupted. She's afraid of being made redundant. He expects to be promoted. We want to be consulted. Nếu thiếu being hay to be, câu mang nghĩa chủ động và bị sai.",
       },
       examples: [
         { english: "Nobody enjoys being criticised in public.", vietnamese: "Không ai thích bị phê bình trước mặt mọi người." },
@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "something + needs + verb-ing = something + needs to be + past participle",
       explanation: {
         english: "When a thing needs a job done to it, use needs + -ing or needs to be + past participle. Both have a passive meaning: The report needs checking. The report needs to be checked. Needs to check would mean the report must check something, which makes no sense.",
-        vietnamese: "Khi một vật cần được làm gì đó, dùng needs + -ing hoặc needs to be + quá khứ phân từ. Cả hai đều mang nghĩa bị động: The report needs checking. The report needs to be checked. Needs to check sẽ có nghĩa bản báo cáo phải tự kiểm tra gì đó, điều này vô nghĩa.",
+        vietnamese: "Khi một vật cần được làm gì, dùng needs + V-ing hoặc needs to be + quá khứ phân từ. Cả hai đều mang nghĩa bị động: The report needs checking. The report needs to be checked. Needs to check lại có nghĩa là bản báo cáo phải tự kiểm tra cái gì đó, điều này vô lý.",
       },
       examples: [
         { english: "The printer needs fixing again.", vietnamese: "Máy in lại cần sửa." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "The meeting room needs to clean.", right: "The meeting room needs cleaning. / The meeting room needs to be cleaned.",
-        why: { english: "The room is cleaned by someone, so use needs + -ing or needs to be + past participle.", vietnamese: "Căn phòng được người khác dọn, nên dùng needs + -ing hoặc needs to be + quá khứ phân từ." },
+        why: { english: "The room is cleaned by someone, so use needs + -ing or needs to be + past participle.", vietnamese: "Căn phòng được người khác dọn, nên dùng needs + V-ing hoặc needs to be + quá khứ phân từ." },
       },
     }],
     examples: [
@@ -108,7 +108,7 @@ export const unit: UnitSource = {
       pattern: "Prices rose rapidly → the rapid rise in prices · The company expanded → the company's expansion · (verb → noun, adverb → adjective)",
       explanation: {
         english: "Formal writing often turns actions into nouns, which packs more information into fewer words. The verb becomes a noun, the adverb becomes an adjective, and the subject becomes a possessive or an of phrase: Unemployment fell sharply → a sharp fall in unemployment. The government implemented the plan → the government's implementation of the plan.",
-        vietnamese: "Văn viết trang trọng thường biến hành động thành danh từ, giúp gói nhiều thông tin hơn trong ít chữ hơn. Động từ thành danh từ, trạng từ thành tính từ, và chủ ngữ thành sở hữu cách hoặc cụm of: Unemployment fell sharply → a sharp fall in unemployment. The government implemented the plan → the government's implementation of the plan.",
+        vietnamese: "Văn viết trang trọng thường chuyển hành động thành danh từ (danh từ hóa), giúp gói nhiều thông tin hơn vào ít chữ hơn. Động từ thành danh từ, trạng từ thành tính từ, và chủ ngữ thành sở hữu cách hoặc cụm of: Unemployment fell sharply → a sharp fall in unemployment. The government implemented the plan → the government's implementation of the plan.",
       },
       examples: [
         { english: "The rapid expansion of the city has caused traffic problems.", vietnamese: "Việc thành phố mở rộng nhanh chóng đã gây ra vấn đề giao thông." },
@@ -123,7 +123,7 @@ export const unit: UnitSource = {
       pattern: "increase / rise / fall / decline / reduction in · demand / need for · shortage / lack / cause of",
       explanation: {
         english: "Each noun has its usual preposition. Changes take in: a rise in prices, a reduction in costs. Demand and need take for: demand for housing. Shortage, lack and cause take of: a shortage of doctors. These are fixed, so learn the noun and preposition together.",
-        vietnamese: "Mỗi danh từ đi với giới từ quen thuộc của nó. Sự thay đổi đi với in: a rise in prices, a reduction in costs. Demand và need đi với for: demand for housing. Shortage, lack và cause đi với of: a shortage of doctors. Đây là các cụm cố định, nên hãy học danh từ kèm giới từ.",
+        vietnamese: "Mỗi danh từ có giới từ quen dùng. Danh từ chỉ sự thay đổi đi với in: a rise in prices, a reduction in costs. Demand và need đi với for: demand for housing. Shortage, lack và cause đi với of: a shortage of doctors. Các cụm này cố định, nên hãy học danh từ cùng giới từ.",
       },
       examples: [
         { english: "There has been a sharp decline in birth rates.", vietnamese: "Tỷ lệ sinh đã giảm mạnh." },
@@ -183,7 +183,7 @@ export const unit: UnitSource = {
       pattern: "provided (that) / providing / as long as / on condition that + present tense, we'll / we can …",
       explanation: {
         english: "Negotiators make offers that depend on a condition. Provided that, as long as and on condition that are stronger than if: they mean “only if”. Like if, they take a present tense for a future meaning, never will: Provided that you order 500 units, we can offer free delivery.",
-        vietnamese: "Người đàm phán đưa ra đề nghị kèm điều kiện. Provided that, as long as và on condition that mạnh hơn if: nghĩa là “chỉ khi”. Giống if, chúng đi với thì hiện tại để chỉ tương lai, không bao giờ dùng will: Provided that you order 500 units, we can offer free delivery.",
+        vietnamese: "Người đàm phán đưa ra đề nghị kèm điều kiện. Provided that, as long as và on condition that mạnh hơn if: chúng mang nghĩa “chỉ khi”. Giống if, chúng dùng thì hiện tại cho nghĩa tương lai, không bao giờ dùng will: Provided that you order 500 units, we can offer free delivery.",
       },
       examples: [
         { english: "We'll accept the price as long as you deliver by March.", vietnamese: "Chúng tôi sẽ chấp nhận giá này miễn là các anh giao hàng trước tháng Ba." },
@@ -198,7 +198,7 @@ export const unit: UnitSource = {
       pattern: "We'd be prepared / willing to + verb · Would you consider + verb-ing? · How would you feel about + verb-ing?",
       explanation: {
         english: "Would makes a proposal sound open rather than final, which helps keep the other side talking: We'd be prepared to lower the price. Consider and feel about take -ing: Would you consider extending the deadline? How would you feel about splitting the cost?",
-        vietnamese: "Would làm lời đề xuất nghe cởi mở thay vì dứt khoát, giúp phía bên kia tiếp tục trao đổi: We'd be prepared to lower the price. Consider và feel about đi với -ing: Would you consider extending the deadline? How would you feel about splitting the cost?",
+        vietnamese: "Would khiến lời đề nghị nghe còn để ngỏ chứ không phải quyết định cuối cùng, giúp phía bên kia tiếp tục trao đổi: We'd be prepared to lower the price. Consider và feel about đi với V-ing: Would you consider extending the deadline? How would you feel about splitting the cost?",
       },
       examples: [
         { english: "We'd be willing to pay a deposit.", vietnamese: "Chúng tôi sẵn sàng đặt cọc." },
@@ -206,7 +206,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Would you consider to lower the price?", right: "Would you consider lowering the price?",
-        why: { english: "Consider is followed by -ing.", vietnamese: "Consider đi với -ing." },
+        why: { english: "Consider is followed by -ing.", vietnamese: "Consider đi với V-ing." },
       },
     }],
     examples: [
@@ -258,7 +258,7 @@ export const unit: UnitSource = {
       pattern: "back to the drawing board (not table) · call it a day (not the day) · get the ball rolling (not the ball moving)",
       explanation: {
         english: "Idioms only work in their exact form. Changing a word, even to a synonym, makes them sound wrong or confusing: back to the drawing board, not the drawing table. You can usually change the verb tense or subject (We called it a day), but the main words and articles stay the same.",
-        vietnamese: "Thành ngữ chỉ có tác dụng khi dùng đúng nguyên dạng. Thay một từ, kể cả bằng từ đồng nghĩa, sẽ khiến chúng nghe sai hoặc khó hiểu: back to the drawing board, không phải the drawing table. Thường có thể đổi thì của động từ hoặc chủ ngữ (We called it a day), nhưng các từ chính và mạo từ giữ nguyên.",
+        vietnamese: "Thành ngữ chỉ đúng khi giữ nguyên dạng. Thay một từ, kể cả bằng từ đồng nghĩa, sẽ khiến nó nghe sai hoặc khó hiểu: back to the drawing board, không phải the drawing table. Thường vẫn có thể đổi thì hoặc chủ ngữ (We called it a day), nhưng các từ chính và mạo từ giữ nguyên.",
       },
       examples: [
         { english: "The prototype failed, so we went back to the drawing board.", vietnamese: "Mẫu thử thất bại, nên chúng tôi làm lại từ đầu." },
@@ -273,7 +273,7 @@ export const unit: UnitSource = {
       pattern: "on the same page · a ballpark figure · cut corners (plural) · idioms: meetings and informal emails, not formal reports",
       explanation: {
         english: "Small words matter: we're on the same page (not a same page), a ballpark figure, cut corners (always plural). Business idioms are informal to neutral. They're natural in meetings and emails to colleagues, but in a formal report write the plain meaning: an approximate figure instead of a ballpark figure.",
-        vietnamese: "Từ nhỏ cũng quan trọng: we're on the same page (không phải a same page), a ballpark figure, cut corners (luôn số nhiều). Thành ngữ kinh doanh mang tính thân mật đến trung tính. Chúng tự nhiên trong cuộc họp và email cho đồng nghiệp, nhưng trong báo cáo trang trọng hãy viết nghĩa thông thường: an approximate figure thay vì a ballpark figure.",
+        vietnamese: "Từ nhỏ cũng quan trọng: we're on the same page (không nói a same page), a ballpark figure, cut corners (luôn ở số nhiều). Thành ngữ trong kinh doanh mang tính thân mật đến trung tính. Chúng tự nhiên trong cuộc họp và email cho đồng nghiệp, nhưng trong báo cáo trang trọng hãy viết nghĩa thông thường: an approximate figure thay cho a ballpark figure.",
       },
       examples: [
         { english: "Before we start, are we all on the same page?", vietnamese: "Trước khi bắt đầu, tất cả chúng ta đã thống nhất chưa?" },
@@ -333,7 +333,7 @@ export const unit: UnitSource = {
       pattern: "This report aims to… · It was found that… · The data show / indicate that… · According to the survey, …",
       explanation: {
         english: "Reports avoid I and we so that the facts, not the writer, are the focus. Use This report aims to…, the passive (It was found that…, Respondents were asked…), or the data as subject (The data show…). In formal English data is often treated as plural: The data show, not The data shows.",
-        vietnamese: "Báo cáo tránh dùng I và we để trọng tâm là sự kiện chứ không phải người viết. Dùng This report aims to…, câu bị động (It was found that…, Respondents were asked…), hoặc lấy dữ liệu làm chủ ngữ (The data show…). Trong tiếng Anh trang trọng, data thường được coi là số nhiều: The data show, không phải The data shows.",
+        vietnamese: "Báo cáo tránh dùng I và we để trọng tâm là sự kiện chứ không phải người viết. Dùng This report aims to…, câu bị động (It was found that…, Respondents were asked…), hoặc lấy số liệu làm chủ ngữ (The data show…). Trong tiếng Anh trang trọng, data thường được coi là số nhiều: The data show, không phải The data shows.",
       },
       examples: [
         { english: "This report aims to evaluate the new training scheme.", vietnamese: "Báo cáo này nhằm đánh giá chương trình đào tạo mới." },
@@ -341,14 +341,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I found that we are losing customers.", right: "It was found that customer numbers have fallen.",
-        why: { english: "Reports use impersonal forms, not I or we.", vietnamese: "Báo cáo dùng cấu trúc khách quan, không dùng I hay we." },
+        why: { english: "Reports use impersonal forms, not I or we.", vietnamese: "Báo cáo dùng cách nói khách quan, không dùng I hay we." },
       },
     }, {
       title: "Recommendations",
       pattern: "It is recommended that… · We recommend / propose / suggest that + subject + (should) + base verb · We recommend + verb-ing",
       explanation: {
         english: "To make a recommendation, use recommend, propose or suggest with that + subject + base verb (or should + base verb): We recommend that the company reduce costs / should reduce costs. Or use -ing: We recommend reducing costs. Recommend does not take object + to.",
-        vietnamese: "Để đưa ra khuyến nghị, dùng recommend, propose hoặc suggest với that + chủ ngữ + động từ nguyên mẫu (hoặc should + động từ nguyên mẫu): We recommend that the company reduce costs / should reduce costs. Hoặc dùng -ing: We recommend reducing costs. Recommend không đi với tân ngữ + to.",
+        vietnamese: "Để đưa ra đề xuất, dùng recommend, propose hoặc suggest với that + chủ ngữ + động từ nguyên mẫu (hoặc should + động từ nguyên mẫu): We recommend that the company reduce costs / should reduce costs. Hoặc dùng V-ing: We recommend reducing costs. Recommend không đi với tân ngữ + to.",
       },
       examples: [
         { english: "It is recommended that staff receive further training.", vietnamese: "Khuyến nghị nhân viên được đào tạo thêm." },
@@ -356,7 +356,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "We recommend the company to open a new branch.", right: "We recommend that the company open a new branch.",
-        why: { english: "Recommend takes that + subject + base verb, or -ing, not object + to.", vietnamese: "Recommend đi với that + chủ ngữ + động từ nguyên mẫu, hoặc -ing, không đi với tân ngữ + to." },
+        why: { english: "Recommend takes that + subject + base verb, or -ing, not object + to.", vietnamese: "Recommend đi với that + chủ ngữ + động từ nguyên mẫu, hoặc V-ing, không đi với tân ngữ + to." },
       },
     }],
     examples: [
@@ -405,7 +405,7 @@ export const unit: UnitSource = {
       pattern: "hate being told / expect to be promoted · needs cleaning · a rapid rise in / demand for · as long as you pay / consider lowering · back to the drawing board · It was found that… / recommend that + base verb",
       explanation: {
         english: "Check these: passive meaning after verbs and prepositions needs being or to be + past participle, and needs + -ing is passive; in formal writing, turn verbs into nouns and adverbs into adjectives, with the right preposition (rise in, demand for, shortage of); conditions with as long as or provided take a present tense, and consider takes -ing; idioms keep their exact form and stay out of formal reports; reports are impersonal, and recommend takes that + base verb or -ing.",
-        vietnamese: "Hãy kiểm tra: nghĩa bị động sau động từ và giới từ cần being hoặc to be + quá khứ phân từ, và needs + -ing mang nghĩa bị động; trong văn trang trọng, chuyển động từ thành danh từ và trạng từ thành tính từ, với giới từ đúng (rise in, demand for, shortage of); điều kiện với as long as hay provided dùng thì hiện tại, và consider đi với -ing; thành ngữ giữ nguyên dạng và không dùng trong báo cáo trang trọng; báo cáo mang tính khách quan, và recommend đi với that + động từ nguyên mẫu hoặc -ing.",
+        vietnamese: "Hãy kiểm tra: nghĩa bị động sau động từ và giới từ cần being hoặc to be + quá khứ phân từ, và needs + V-ing mang nghĩa bị động; trong văn viết trang trọng, chuyển động từ thành danh từ và trạng từ thành tính từ, kèm đúng giới từ (rise in, demand for, shortage of); điều kiện với as long as hoặc provided dùng thì hiện tại, và consider đi với V-ing; thành ngữ giữ nguyên dạng và không dùng trong báo cáo trang trọng; báo cáo viết khách quan, và recommend đi với that + động từ nguyên mẫu hoặc V-ing.",
       },
       examples: [
         { english: "The findings show a sharp rise in demand for training.", vietnamese: "Kết quả cho thấy nhu cầu đào tạo tăng mạnh." },

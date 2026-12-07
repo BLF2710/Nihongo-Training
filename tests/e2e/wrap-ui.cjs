@@ -32,7 +32,7 @@ const kanjiIn = unit => new Set(catalog.lessonIntroductions.filter(i => i.lesson
       if (p === '/units') return json({ units: [1, 2, 3, 4, 5, 6, 7, 8, 9].map(unit) });
       if (p === '/site') return json({ registration_enabled: true, announcement: '', disabled: [] });
       if (p === '/kanji/progress') return json({ progress: catalog.kanji.map((k, i) => ({ kanjiId: k.id, correctCount: i % 3 === 0 ? 4 : 0, wrongCount: 0, total: i % 3 === 0 ? 4 : 0, accuracy: i % 3 === 0 ? 100 : 0, status: i % 3 === 0 ? 'mastered' : 'untested', lastPracticedAt: null })) });
-      if (p === '/profile/me') return json({ username: 'mika', display_name: 'Mika', level: 1, rank: 'Beginner', xp: 0, xpProgress: { progressPercent: 0, nextLevelXp: 100 }, current_streak: 0, achievements_count: 0 });
+      if (p === '/profile/me') return json({ username: 'mika', display_name: 'Mika', level: 1, rank: 'Beginner', xp: 0, xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 }, current_streak: 0, achievements_count: 0 });
       if (p === '/review/levels/N5/questions') return json({ questions: Array.from({ length: 40 }, (_, i) => ({ id: `bank:${i + 1}`, unitId: `japanese-n5-unit-${i % 9 + 1}`, type: 'multiple_choice', prompt: `Cumulative question ${i + 1}`, options: ['right', 'wrong', 'other', 'another'] })) });
       const check = p.match(/^\/review\/units\/([^/]+)\/check$/);
       if (check) { const body = request.postDataJSON(); checks.push({ unit: check[1], id: body.questionId }); return json({ correct: body.answer === 0, solution: 'right' }); }

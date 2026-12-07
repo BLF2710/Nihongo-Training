@@ -34,7 +34,7 @@ export const unit: UnitSource = {
       pattern: "past continuous = background · past simple = main events · past perfect (had + past participle) = earlier events",
       explanation: {
         english: "Good stories mix past tenses. The past continuous sets the scene: It was getting dark and we were walking home. The past simple tells the main events in order: Suddenly, a dog ran out. The past perfect goes back to something earlier: I realised I had left my phone at the café. Vietnamese “đã” covers all three, but English must choose.",
-        vietnamese: "Câu chuyện hay kết hợp nhiều thì quá khứ. Quá khứ tiếp diễn dựng bối cảnh: It was getting dark and we were walking home. Quá khứ đơn kể các sự kiện chính theo thứ tự: Suddenly, a dog ran out. Quá khứ hoàn thành quay lại việc xảy ra trước đó: I realised I had left my phone at the café. “Đã” trong tiếng Việt bao gồm cả ba, nhưng tiếng Anh phải chọn.",
+        vietnamese: "Một câu chuyện hay kết hợp nhiều thì quá khứ. Thì quá khứ tiếp diễn dựng bối cảnh: It was getting dark and we were walking home. Thì quá khứ đơn kể các sự việc chính theo thứ tự: Suddenly, a dog ran out. Thì quá khứ hoàn thành quay lại việc xảy ra trước đó: I realised I had left my phone at the café. “Đã” trong tiếng Việt dùng cho cả ba, nhưng tiếng Anh phải chọn đúng thì.",
       },
       examples: [
         { english: "While we were having dinner, there was a power cut.", vietnamese: "Khi chúng tôi đang ăn tối thì mất điện." },
@@ -42,14 +42,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "When I arrived, the film already started.", right: "When I arrived, the film had already started.",
-        why: { english: "The film started before you arrived, so use the past perfect.", vietnamese: "Bộ phim bắt đầu trước khi bạn đến, nên dùng quá khứ hoàn thành." },
+        why: { english: "The film started before you arrived, so use the past perfect.", vietnamese: "Phim bắt đầu trước khi bạn đến, nên dùng thì quá khứ hoàn thành." },
       },
     }, {
       title: "Past perfect continuous",
       pattern: "had been + verb-ing (a long action that continued up to a past moment)",
       explanation: {
         english: "Use had been + -ing for an activity that went on for some time before a moment in the past, often to explain a result: The roads were flooded because it had been raining all day. I was tired because I'd been driving for ten hours. It often goes with for and since.",
-        vietnamese: "Dùng had been + -ing cho một hoạt động kéo dài một thời gian trước một thời điểm trong quá khứ, thường để giải thích kết quả: The roads were flooded because it had been raining all day. I was tired because I'd been driving for ten hours. Thường đi với for và since.",
+        vietnamese: "Thì quá khứ hoàn thành tiếp diễn (had been + V-ing) diễn tả hoạt động kéo dài một thời gian trước một thời điểm trong quá khứ, thường để giải thích kết quả: The roads were flooded because it had been raining all day. I was tired because I'd been driving for ten hours. Thì này hay đi với for và since.",
       },
       examples: [
         { english: "We'd been waiting for two hours when the bus finally came.", vietnamese: "Chúng tôi đã đợi hai tiếng thì xe buýt mới đến." },
@@ -57,7 +57,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I was exhausted because I had been work all day.", right: "I was exhausted because I had been working all day.",
-        why: { english: "The past perfect continuous needs had been + -ing.", vietnamese: "Quá khứ hoàn thành tiếp diễn cần had been + -ing." },
+        why: { english: "The past perfect continuous needs had been + -ing.", vietnamese: "Thì quá khứ hoàn thành tiếp diễn cần had been + V-ing." },
       },
     }],
     examples: [
@@ -109,7 +109,7 @@ export const unit: UnitSource = {
       pattern: "while + subject + verb (while I was waiting) · during + noun (during the flight)",
       explanation: {
         english: "While and during both mean “trong khi / trong lúc”, but they take different things after them. While is a conjunction, so it takes a clause with a subject and verb: while we were eating. During is a preposition, so it takes a noun: during the meal, during the night.",
-        vietnamese: "While và during đều có nghĩa “trong khi / trong lúc”, nhưng đi với thành phần khác nhau. While là liên từ, nên đi với mệnh đề có chủ ngữ và động từ: while we were eating. During là giới từ, nên đi với danh từ: during the meal, during the night.",
+        vietnamese: "While và during đều nghĩa là “trong khi / trong lúc”, nhưng theo sau là những thứ khác nhau. While là liên từ, nên đi với mệnh đề có chủ ngữ và động từ: while we were eating. During là giới từ, nên đi với danh từ: during the meal, during the night.",
       },
       examples: [
         { english: "Someone stole my bag while I was sleeping.", vietnamese: "Có người lấy trộm túi của tôi khi tôi đang ngủ." },
@@ -124,7 +124,7 @@ export const unit: UnitSource = {
       pattern: "By the time + past simple, past perfect · As soon as / Once / The moment + past simple, past simple",
       explanation: {
         english: "By the time means that one thing was already complete when another happened, so the main clause usually takes the past perfect: By the time the police arrived, the thieves had escaped. As soon as, once and the moment show that one thing happened immediately after another: As soon as the bell rang, everyone ran out.",
-        vietnamese: "By the time nghĩa là một việc đã hoàn tất khi việc khác xảy ra, nên mệnh đề chính thường dùng quá khứ hoàn thành: By the time the police arrived, the thieves had escaped. As soon as, once và the moment cho thấy việc này xảy ra ngay sau việc kia: As soon as the bell rang, everyone ran out.",
+        vietnamese: "By the time nghĩa là một việc đã xong khi việc khác xảy ra, nên mệnh đề chính thường dùng thì quá khứ hoàn thành: By the time the police arrived, the thieves had escaped. As soon as, once và the moment cho thấy một việc xảy ra ngay sau việc kia: As soon as the bell rang, everyone ran out.",
       },
       examples: [
         { english: "By the time I found my ticket, the plane had taken off.", vietnamese: "Đến lúc tôi tìm được vé, máy bay đã cất cánh." },
@@ -132,7 +132,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "By the time the police came, the thief escaped.", right: "By the time the police came, the thief had escaped.",
-        why: { english: "The escape was complete before the police came, so use the past perfect.", vietnamese: "Việc trốn thoát đã xong trước khi cảnh sát đến, nên dùng quá khứ hoàn thành." },
+        why: { english: "The escape was complete before the police came, so use the past perfect.", vietnamese: "Việc tẩu thoát đã xong trước khi cảnh sát đến, nên dùng thì quá khứ hoàn thành." },
       },
     }],
     examples: [
@@ -184,7 +184,7 @@ export const unit: UnitSource = {
       pattern: "noun, who / which / where / whose + clause, … (never that)",
       explanation: {
         english: "A non-defining relative clause adds extra information about something already clear. Put it between commas: My uncle, who lives in Hue, is a chef. Hoi An, which is a UNESCO site, is very busy. You can't use that in these clauses, and you can't leave out who or which.",
-        vietnamese: "Mệnh đề quan hệ không xác định thêm thông tin phụ về một đối tượng đã rõ. Đặt nó giữa hai dấu phẩy: My uncle, who lives in Hue, is a chef. Hoi An, which is a UNESCO site, is very busy. Không được dùng that trong loại mệnh đề này, và không được lược bỏ who hay which.",
+        vietnamese: "Mệnh đề quan hệ không xác định bổ sung thông tin về người hoặc vật đã rõ. Đặt nó giữa hai dấu phẩy: My uncle, who lives in Hue, is a chef. Hoi An, which is a UNESCO site, is very busy. Không dùng that trong loại mệnh đề này, và không được lược bỏ who hay which.",
       },
       examples: [
         { english: "My grandmother, whose house is by the river, has twelve grandchildren.", vietnamese: "Bà tôi, có ngôi nhà bên sông, có mười hai đứa cháu." },
@@ -199,7 +199,7 @@ export const unit: UnitSource = {
       pattern: "sentence, which + verb (= and this …)",
       explanation: {
         english: "Which can refer back to everything in the first part of the sentence, not just one noun: He passed all his exams, which surprised everyone. It rained all week, which meant we stayed inside. Use which here, not what, and put a comma before it.",
-        vietnamese: "Which có thể thay cho toàn bộ ý ở phần đầu câu, không chỉ một danh từ: He passed all his exams, which surprised everyone. It rained all week, which meant we stayed inside. Dùng which ở đây, không dùng what, và đặt dấu phẩy trước nó.",
+        vietnamese: "Which có thể thay cho cả vế câu phía trước, không chỉ một danh từ: He passed all his exams, which surprised everyone. It rained all week, which meant we stayed inside. Ở đây dùng which, không dùng what, và đặt dấu phẩy trước nó.",
       },
       examples: [
         { english: "She inherited the family business, which was a big responsibility.", vietnamese: "Cô ấy thừa kế công việc kinh doanh của gia đình, đó là một trách nhiệm lớn." },
@@ -259,7 +259,7 @@ export const unit: UnitSource = {
       pattern: "Verb-ing …, subject + verb (both actions have the same subject)",
       explanation: {
         english: "An -ing clause can replace a clause with when, while, because or as, making a story more fluent: Walking home, I saw a fox (= While I was walking home…). Feeling tired, she went to bed early (= Because she felt tired…). The subject of the main clause must be the person doing the -ing action.",
-        vietnamese: "Mệnh đề -ing có thể thay cho mệnh đề với when, while, because hoặc as, giúp câu chuyện trôi chảy hơn: Walking home, I saw a fox (= While I was walking home…). Feeling tired, she went to bed early (= Because she felt tired…). Chủ ngữ của mệnh đề chính phải là người thực hiện hành động -ing.",
+        vietnamese: "Mệnh đề V-ing có thể thay cho mệnh đề với when, while, because hoặc as, giúp câu chuyện trôi chảy hơn: Walking home, I saw a fox (= While I was walking home…). Feeling tired, she went to bed early (= Because she felt tired…). Chủ ngữ của mệnh đề chính phải là người thực hiện hành động V-ing.",
       },
       examples: [
         { english: "Glancing at the clock, he realised he was late.", vietnamese: "Liếc nhìn đồng hồ, anh ấy nhận ra mình bị muộn." },
@@ -274,7 +274,7 @@ export const unit: UnitSource = {
       pattern: "Having + past participle …, subject + verb (the first action finished before the second)",
       explanation: {
         english: "Use Having + past participle to show that one action was completed before the next: Having finished dinner, we went for a walk (= After we had finished…). Having lived in London, she knows the city well. The negative is Not having + past participle.",
-        vietnamese: "Dùng Having + quá khứ phân từ để cho thấy một hành động đã hoàn tất trước hành động tiếp theo: Having finished dinner, we went for a walk (= After we had finished…). Having lived in London, she knows the city well. Dạng phủ định là Not having + quá khứ phân từ.",
+        vietnamese: "Dùng Having + quá khứ phân từ để cho thấy một hành động đã xong trước hành động tiếp theo: Having finished dinner, we went for a walk (= After we had finished…). Having lived in London, she knows the city well. Dạng phủ định là Not having + quá khứ phân từ.",
       },
       examples: [
         { english: "Having missed the last bus, we took a taxi.", vietnamese: "Lỡ chuyến xe buýt cuối, chúng tôi đi taxi." },
@@ -282,7 +282,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Finished my work, I went home.", right: "Having finished my work, I went home.",
-        why: { english: "For an earlier finished action, start with Having + past participle.", vietnamese: "Với hành động đã xong trước đó, bắt đầu bằng Having + quá khứ phân từ." },
+        why: { english: "For an earlier finished action, start with Having + past participle.", vietnamese: "Với hành động đã xong trước đó, mở đầu bằng Having + quá khứ phân từ." },
       },
     }],
     examples: [
@@ -334,7 +334,7 @@ export const unit: UnitSource = {
       pattern: "It turned out (that) + clause · subject + turned out + to be + noun / adjective",
       explanation: {
         english: "Turn out tells the listener about a surprise discovered later. Use It turned out that + clause, or subject + turned out to be: It turned out that the “stranger” was my cousin. The weather turned out to be perfect. Turn out is active, so never say It was turned out.",
-        vietnamese: "Turn out cho người nghe biết một điều bất ngờ được phát hiện sau đó. Dùng It turned out that + mệnh đề, hoặc chủ ngữ + turned out to be: It turned out that the “stranger” was my cousin. The weather turned out to be perfect. Turn out là chủ động, nên không bao giờ nói It was turned out.",
+        vietnamese: "Turn out cho người nghe biết một điều bất ngờ được phát hiện sau đó. Dùng It turned out that + mệnh đề, hoặc chủ ngữ + turned out to be: It turned out that the “stranger” was my cousin. The weather turned out to be perfect. Turn out ở dạng chủ động, nên không bao giờ nói It was turned out.",
       },
       examples: [
         { english: "It turned out that I'd been at the wrong station all along.", vietnamese: "Hoá ra tôi đã ở nhầm ga suốt từ đầu." },
@@ -406,7 +406,7 @@ export const unit: UnitSource = {
       pattern: "had already started · had been working · while + clause / during + noun · by the time … had · my uncle, who … · Walking home, I … · Having finished … · such a funny story",
       explanation: {
         english: "Check these: use the past continuous for background, the past simple for events and the past perfect for earlier events, with had been + -ing for long earlier actions; while takes a clause and during a noun, and by the time usually needs the past perfect; non-defining clauses use commas and never that, and which can refer to a whole sentence; an -ing clause must share the subject, and Having + past participle shows the earlier action; turn out is never passive, and such comes before a noun phrase.",
-        vietnamese: "Hãy kiểm tra: dùng quá khứ tiếp diễn cho bối cảnh, quá khứ đơn cho sự kiện và quá khứ hoàn thành cho sự kiện trước đó, với had been + -ing cho hành động kéo dài trước đó; while đi với mệnh đề còn during đi với danh từ, và by the time thường cần quá khứ hoàn thành; mệnh đề không xác định dùng dấu phẩy và không bao giờ dùng that, và which có thể thay cho cả câu; mệnh đề -ing phải chung chủ ngữ, và Having + quá khứ phân từ chỉ hành động trước; turn out không bao giờ ở bị động, và such đứng trước cụm danh từ.",
+        vietnamese: "Hãy kiểm tra: quá khứ tiếp diễn cho bối cảnh, quá khứ đơn cho sự việc, quá khứ hoàn thành cho việc xảy ra trước, và had been + V-ing cho hoạt động kéo dài trước đó; while đi với mệnh đề, during đi với danh từ, và by the time thường cần quá khứ hoàn thành; mệnh đề không xác định dùng dấu phẩy và không bao giờ dùng that, which có thể thay cho cả câu; mệnh đề V-ing phải cùng chủ ngữ, Having + quá khứ phân từ chỉ hành động xảy ra trước; turn out không có bị động, và such đứng trước cụm danh từ.",
       },
       examples: [
         { english: "By the time the power cut ended, we had been sitting in the dark for hours.", vietnamese: "Đến lúc có điện lại, chúng tôi đã ngồi trong bóng tối nhiều giờ." },

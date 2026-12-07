@@ -33,7 +33,7 @@ export const unit: UnitSource = {
       pattern: "make = create, produce, cause a result (a decision, progress, a profit, a mistake) · do = tasks, work, activities (research, business, overtime, homework)",
       explanation: {
         english: "Vietnamese “làm” is both make and do. As a rough guide, make is for creating something or causing a result: make a plan, make a mistake, make a profit. Do is for tasks, jobs and activities: do the shopping, do research, do your best. Many are fixed, so learn them as pairs.",
-        vietnamese: "“Làm” trong tiếng Việt vừa là make vừa là do. Đại khái, make dùng cho việc tạo ra cái gì hoặc gây ra kết quả: make a plan, make a mistake, make a profit. Do dùng cho nhiệm vụ, công việc và hoạt động: do the shopping, do research, do your best. Nhiều cụm là cố định, nên hãy học thành cặp.",
+        vietnamese: "“Làm” trong tiếng Việt có thể là make hoặc do. Nói chung, make dùng khi tạo ra cái gì hoặc gây ra kết quả: make a plan, make a mistake, make a profit. Do dùng cho nhiệm vụ, công việc, hoạt động: do the shopping, do research, do your best. Nhiều cụm là cố định, nên hãy học theo cặp (collocation).",
       },
       examples: [
         { english: "I made a few mistakes in the report.", vietnamese: "Tôi mắc vài lỗi trong bản báo cáo." },
@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "research, feedback, advice, information, equipment, work → no a / an, no -s · a piece of advice",
       explanation: {
         english: "Several common work nouns are uncountable in English, though they may be countable in Vietnamese: research, feedback, advice, information, equipment, work. Don't add -s or a / an. Use some, a lot of or a piece of: She gave me some advice. We need more information.",
-        vietnamese: "Nhiều danh từ thông dụng trong công việc là không đếm được trong tiếng Anh, dù trong tiếng Việt có thể đếm được: research, feedback, advice, information, equipment, work. Không thêm -s hay a / an. Dùng some, a lot of hoặc a piece of: She gave me some advice. We need more information.",
+        vietnamese: "Một số danh từ thông dụng trong công việc là danh từ không đếm được trong tiếng Anh, dù trong tiếng Việt có thể đếm được: research, feedback, advice, information, equipment, work. Không thêm -s hay a / an. Dùng some, a lot of hoặc a piece of: She gave me some advice. We need more information.",
       },
       examples: [
         { english: "Can I give you a piece of advice?", vietnamese: "Tôi cho bạn một lời khuyên nhé?" },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Thanks for all your feedbacks.", right: "Thanks for all your feedback.",
-        why: { english: "Feedback is uncountable, so it has no -s.", vietnamese: "Feedback không đếm được, nên không thêm -s." },
+        why: { english: "Feedback is uncountable, so it has no -s.", vietnamese: "Feedback là danh từ không đếm được, nên không có -s." },
       },
     }],
     examples: [
@@ -108,7 +108,7 @@ export const unit: UnitSource = {
       pattern: "informal → formal: ask → enquire · help → assist · get → receive · about → regarding · Hi → Dear · I'm → I am",
       explanation: {
         english: "Formal English uses longer, often Latin-based words, full forms instead of contractions, and fewer phrasal verbs: I am writing to enquire about… / I would be grateful if you could assist me. Informal English uses short words, contractions and phrasal verbs: Just wanted to ask about… Don't mix the two in one message.",
-        vietnamese: "Tiếng Anh trang trọng dùng từ dài hơn, thường gốc Latin, viết đầy đủ thay vì rút gọn, và ít cụm động từ: I am writing to enquire about… / I would be grateful if you could assist me. Tiếng Anh thân mật dùng từ ngắn, dạng rút gọn và cụm động từ: Just wanted to ask about… Đừng trộn hai kiểu trong cùng một tin nhắn.",
+        vietnamese: "Văn phong trang trọng dùng từ dài hơn, thường gốc Latin, dạng đầy đủ thay cho dạng rút gọn, và ít cụm động từ: I am writing to enquire about… / I would be grateful if you could assist me. Văn phong thân mật dùng từ ngắn, dạng rút gọn và cụm động từ: Just wanted to ask about… Không trộn hai văn phong trong một tin nhắn.",
       },
       examples: [
         { english: "Formal: I would be grateful if you could send me further details.", vietnamese: "Trang trọng: Tôi rất biết ơn nếu anh / chị có thể gửi thêm thông tin chi tiết." },
@@ -116,14 +116,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Hi Mr Brown, I wanna ask about the job.", right: "Dear Mr Brown, I would like to enquire about the position.",
-        why: { english: "A formal email needs formal words throughout: Dear, would like, enquire.", vietnamese: "Email trang trọng cần dùng từ trang trọng từ đầu đến cuối: Dear, would like, enquire." },
+        why: { english: "A formal email needs formal words throughout: Dear, would like, enquire.", vietnamese: "Email trang trọng cần từ ngữ trang trọng từ đầu đến cuối: Dear, would like, enquire." },
       },
     }, {
       title: "Polite indirect requests",
       pattern: "Could you tell me / Do you know / I was wondering + question word or if + subject + verb",
       explanation: {
         english: "Indirect questions are more polite than direct ones: Where is the office? → Could you tell me where the office is? After the opening phrase, use normal sentence order with no do, does or did. For yes / no questions, use if: I was wondering if you could help me.",
-        vietnamese: "Câu hỏi gián tiếp lịch sự hơn câu hỏi trực tiếp: Where is the office? → Could you tell me where the office is? Sau cụm mở đầu, dùng trật tự câu bình thường, không có do, does hay did. Với câu hỏi có / không, dùng if: I was wondering if you could help me.",
+        vietnamese: "Câu hỏi gián tiếp lịch sự hơn câu hỏi trực tiếp: Where is the office? → Could you tell me where the office is? Sau cụm mở đầu, giữ trật tự câu trần thuật và không dùng do, does, did. Với câu hỏi Yes / No, dùng if: I was wondering if you could help me.",
       },
       examples: [
         { english: "Do you know what time the meeting finishes?", vietnamese: "Bạn có biết mấy giờ cuộc họp kết thúc không?" },
@@ -131,7 +131,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Could you tell me when does the course start?", right: "Could you tell me when the course starts?",
-        why: { english: "Indirect questions use normal order, without does.", vietnamese: "Câu hỏi gián tiếp dùng trật tự bình thường, không có does." },
+        why: { english: "Indirect questions use normal order, without does.", vietnamese: "Câu hỏi gián tiếp giữ trật tự câu trần thuật, không có does." },
       },
     }],
     examples: [
@@ -183,7 +183,7 @@ export const unit: UnitSource = {
       pattern: "will be + verb-ing (in progress at a time in the future) · This time tomorrow / At 10 a.m. on Monday …",
       explanation: {
         english: "Use will be + -ing for an action that will be in progress at a particular moment in the future: This time next week I'll be lying on a beach. At 9 tomorrow, I'll be having my interview. It is also a polite way to ask about plans: Will you be using the meeting room this afternoon?",
-        vietnamese: "Dùng will be + -ing cho hành động đang diễn ra tại một thời điểm cụ thể trong tương lai: This time next week I'll be lying on a beach. At 9 tomorrow, I'll be having my interview. Đây cũng là cách lịch sự để hỏi về kế hoạch: Will you be using the meeting room this afternoon?",
+        vietnamese: "Thì tương lai tiếp diễn (will be + V-ing) diễn tả hành động sẽ đang diễn ra tại một thời điểm cụ thể trong tương lai: This time next week I'll be lying on a beach. At 9 tomorrow, I'll be having my interview. Đây cũng là cách hỏi lịch sự về kế hoạch: Will you be using the meeting room this afternoon?",
       },
       examples: [
         { english: "Don't call at two. I'll be presenting to the board.", vietnamese: "Đừng gọi lúc hai giờ. Lúc đó tôi đang thuyết trình trước ban giám đốc." },
@@ -191,14 +191,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "This time tomorrow I will fly to London.", right: "This time tomorrow I'll be flying to London.",
-        why: { english: "For an action in progress at a future moment, use will be + -ing.", vietnamese: "Với hành động đang diễn ra tại một thời điểm tương lai, dùng will be + -ing." },
+        why: { english: "For an action in progress at a future moment, use will be + -ing.", vietnamese: "Với hành động đang diễn ra tại một thời điểm trong tương lai, dùng will be + V-ing." },
       },
     }, {
       title: "Future perfect",
       pattern: "will have + past participle (finished before a time in the future) · by + time / by the time …",
       explanation: {
         english: "Use will have + past participle for something that will be complete before a point in the future, often with by: By 2030, I'll have finished my degree. By the time you arrive, we'll have eaten. With for, it shows how long by then: In June I'll have worked here for ten years.",
-        vietnamese: "Dùng will have + quá khứ phân từ cho việc sẽ hoàn thành trước một thời điểm trong tương lai, thường đi với by: By 2030, I'll have finished my degree. By the time you arrive, we'll have eaten. Với for, nó cho biết kéo dài bao lâu tính đến lúc đó: In June I'll have worked here for ten years.",
+        vietnamese: "Thì tương lai hoàn thành (will have + quá khứ phân từ) diễn tả việc sẽ hoàn tất trước một thời điểm trong tương lai, thường đi với by: By 2030, I'll have finished my degree. By the time you arrive, we'll have eaten. Đi với for, nó cho biết đến lúc đó đã kéo dài bao lâu: In June I'll have worked here for ten years.",
       },
       examples: [
         { english: "We'll have launched the product by the end of the year.", vietnamese: "Chúng tôi sẽ ra mắt sản phẩm trước cuối năm." },
@@ -258,7 +258,7 @@ export const unit: UnitSource = {
       pattern: "Why don't we + verb? · Shall we + verb? · Let's + verb · How about / What about + verb-ing?",
       explanation: {
         english: "Different phrases for suggestions take different verb forms. Why don't we, Shall we and Let's take the base verb: Why don't we take a break? Shall we start? Let's move on. How about and What about take -ing (or a noun): How about meeting on Friday? What about a video call?",
-        vietnamese: "Các cụm đưa ra gợi ý đi với dạng động từ khác nhau. Why don't we, Shall we và Let's đi với động từ nguyên mẫu: Why don't we take a break? Shall we start? Let's move on. How about và What about đi với -ing (hoặc danh từ): How about meeting on Friday? What about a video call?",
+        vietnamese: "Các cụm đưa ra gợi ý đi với dạng động từ khác nhau. Why don't we, Shall we và Let's + động từ nguyên mẫu: Why don't we take a break? Shall we start? Let's move on. How about và What about + V-ing (hoặc danh từ): How about meeting on Friday? What about a video call?",
       },
       examples: [
         { english: "Shall we go over the agenda first?", vietnamese: "Chúng ta xem qua chương trình họp trước nhé?" },
@@ -266,14 +266,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "How about postpone the meeting?", right: "How about postponing the meeting?",
-        why: { english: "How about is followed by -ing.", vietnamese: "Sau How about là dạng -ing." },
+        why: { english: "How about is followed by -ing.", vietnamese: "Sau How about là V-ing." },
       },
     }, {
       title: "Interrupting politely",
       pattern: "Sorry to interrupt, but… · Could I just come in here? · If I could just finish… · Going back to what you said…",
       explanation: {
         english: "In British meetings, people interrupt softly. Start with an apology or a request: Sorry to interrupt, but… / Could I just add something? To keep speaking when someone interrupts you, say: If I could just finish my point… To return to an earlier idea: Going back to what Lan said…",
-        vietnamese: "Trong các cuộc họp ở Anh, người ta ngắt lời một cách nhẹ nhàng. Bắt đầu bằng lời xin lỗi hoặc lời đề nghị: Sorry to interrupt, but… / Could I just add something? Để tiếp tục nói khi bị ngắt lời, nói: If I could just finish my point… Để quay lại ý trước: Going back to what Lan said…",
+        vietnamese: "Trong các cuộc họp ở Anh, người ta ngắt lời một cách nhẹ nhàng. Mở đầu bằng lời xin lỗi hoặc xin phép: Sorry to interrupt, but… / Could I just add something? Khi bị ngắt lời mà muốn nói tiếp: If I could just finish my point… Để quay lại ý trước: Going back to what Lan said…",
       },
       examples: [
         { english: "Sorry to interrupt, but we only have five minutes left.", vietnamese: "Xin lỗi đã ngắt lời, nhưng chúng ta chỉ còn năm phút." },
@@ -281,7 +281,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Stop! I want to say something.", right: "Sorry, could I just come in here?",
-        why: { english: "Direct orders sound rude in a meeting. Ask politely instead.", vietnamese: "Ra lệnh trực tiếp nghe rất bất lịch sự trong cuộc họp. Hãy hỏi một cách lịch sự." },
+        why: { english: "Direct orders sound rude in a meeting. Ask politely instead.", vietnamese: "Câu mệnh lệnh trực tiếp nghe bất lịch sự trong cuộc họp. Hãy hỏi một cách lịch sự." },
       },
     }],
     examples: [
@@ -333,7 +333,7 @@ export const unit: UnitSource = {
       pattern: "First of all, I'll talk about… · Moving on to… · Let's turn to… · As you can see… · To sum up / In conclusion…",
       explanation: {
         english: "Signposting phrases tell the audience where you are in the talk. Open with an outline: Today I'm going to talk about three things. Change sections with Moving on to… or Let's turn to… Close with To sum up… Remember: we talk about or speak about a topic, but we never say about it.",
-        vietnamese: "Các cụm dẫn dắt cho người nghe biết bạn đang ở phần nào của bài nói. Mở đầu bằng dàn ý: Today I'm going to talk about three things. Chuyển phần bằng Moving on to… hoặc Let's turn to… Kết thúc bằng To sum up… Hãy nhớ: ta nói talk about hoặc speak about một chủ đề, không bao giờ nói say about.",
+        vietnamese: "Các cụm định hướng (signposting) cho khán giả biết bạn đang ở phần nào của bài nói. Mở đầu bằng dàn ý: Today I'm going to talk about three things. Chuyển phần bằng Moving on to… hoặc Let's turn to… Kết thúc bằng To sum up… Lưu ý: ta nói talk about hoặc speak about một chủ đề, không bao giờ nói say about.",
       },
       examples: [
         { english: "Moving on to my second point, let's look at costs.", vietnamese: "Chuyển sang ý thứ hai, chúng ta hãy xem xét chi phí." },
@@ -341,14 +341,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Today I will say about our new product.", right: "Today I'm going to talk about our new product.",
-        why: { english: "Use talk about or speak about a topic. Say about is not used this way.", vietnamese: "Dùng talk about hoặc speak about cho một chủ đề. Say about không dùng như vậy." },
+        why: { english: "Use talk about or speak about a topic. Say about is not used this way.", vietnamese: "Dùng talk about hoặc speak about một chủ đề. Say about không dùng theo cách này." },
       },
     }, {
       title: "Describing trends",
       pattern: "rise / increase / fall / drop + adverb (sharply, slightly, steadily) · by (the change) · to (the new level) · a sharp rise in …",
       explanation: {
         english: "To describe numbers, use rise, increase, fall or drop with an adverb: Sales rose sharply. Use by for the size of the change and to for the final level: Profits fell by 10%, to £2 million. You can also use the noun with an adjective: There was a slight drop in prices.",
-        vietnamese: "Để mô tả số liệu, dùng rise, increase, fall hoặc drop với trạng từ: Sales rose sharply. Dùng by cho mức thay đổi và to cho mức cuối cùng: Profits fell by 10%, to £2 million. Cũng có thể dùng danh từ với tính từ: There was a slight drop in prices.",
+        vietnamese: "Để mô tả số liệu, dùng rise, increase, fall, drop kèm trạng từ: Sales rose sharply. Dùng by cho mức thay đổi và to cho mức cuối cùng: Profits fell by 10%, to £2 million. Cũng có thể dùng danh từ kèm tính từ: There was a slight drop in prices.",
       },
       examples: [
         { english: "The number of users increased steadily throughout the year.", vietnamese: "Số người dùng tăng đều suốt cả năm." },
@@ -356,7 +356,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Sales rose with 20% last year.", right: "Sales rose by 20% last year.",
-        why: { english: "For the size of a change, use by.", vietnamese: "Với mức độ thay đổi, dùng by." },
+        why: { english: "For the size of a change, use by.", vietnamese: "Với mức thay đổi, dùng by." },
       },
     }],
     examples: [
@@ -405,7 +405,7 @@ export const unit: UnitSource = {
       pattern: "make a mistake / do research · some feedback · Could you tell me where it is? · I'll be working / I'll have finished · How about meeting? · rose by 10%",
       explanation: {
         english: "Check these: make for results and creating, do for tasks; research, feedback and advice have no -s; keep a formal email formal, and use normal order in indirect questions; will be + -ing for an action in progress, will have + past participle for something done by a time; Why don't we / Shall we / Let's take the base verb, How about takes -ing; talk about a topic, and use by for the size of a change.",
-        vietnamese: "Hãy kiểm tra: make cho kết quả và việc tạo ra, do cho nhiệm vụ; research, feedback và advice không có -s; giữ email trang trọng từ đầu đến cuối, và dùng trật tự bình thường trong câu hỏi gián tiếp; will be + -ing cho hành động đang diễn ra, will have + quá khứ phân từ cho việc xong trước một thời điểm; Why don't we / Shall we / Let's đi với động từ nguyên mẫu, How about đi với -ing; talk about một chủ đề, và dùng by cho mức thay đổi.",
+        vietnamese: "Hãy kiểm tra: make cho kết quả và việc tạo ra, do cho nhiệm vụ; research, feedback, advice không có -s; email trang trọng phải giữ văn phong trang trọng, câu hỏi gián tiếp giữ trật tự trần thuật; will be + V-ing cho hành động đang diễn ra, will have + quá khứ phân từ cho việc xong trước một thời điểm; Why don't we / Shall we / Let's + động từ nguyên mẫu, How about + V-ing; talk about một chủ đề, và dùng by cho mức thay đổi.",
       },
       examples: [
         { english: "By the deadline, we'll have done all the research.", vietnamese: "Đến hạn chót, chúng ta sẽ hoàn thành toàn bộ phần nghiên cứu." },

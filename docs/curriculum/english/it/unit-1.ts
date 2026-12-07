@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "Many of us + verb · People tend to + verb · More and more people + verb · It's easy to + verb + without + -ing",
       explanation: {
         english: "To describe what people usually do, use many of us (which includes you), people tend to, or more and more people for something that is growing. It's easy to … without …-ing describes a habit that happens without our noticing. These phrases sound more natural and less absolute than all people or everyone.",
-        vietnamese: "Để mô tả điều mọi người thường làm, dùng many of us (bao gồm cả người nói), people tend to, hoặc more and more people cho điều đang tăng lên. It's easy to … without …-ing mô tả một thói quen xảy ra mà ta không để ý. Những cụm này nghe tự nhiên và ít tuyệt đối hơn all people hay everyone.",
+        vietnamese: "Để mô tả điều mọi người thường làm, dùng many of us (bao gồm cả bạn), people tend to, hoặc more and more people cho điều đang ngày càng tăng. It's easy to … without …-ing mô tả thói quen diễn ra mà ta không để ý. Những cụm này nghe tự nhiên và ít tuyệt đối hơn all people hay everyone.",
       },
       examples: [
         { english: "Many of us check our phones as soon as we wake up.", vietnamese: "Nhiều người trong chúng ta kiểm tra điện thoại ngay khi thức dậy." },
@@ -123,7 +123,7 @@ export const unit: UnitSource = {
       pattern: "On the one hand, … On the other hand, … · I'm not convinced (that) … · It seems to me that …",
       explanation: {
         english: "To show you have thought about both sides, introduce the first point with on the one hand and the opposite point with on the other hand. I'm not convinced that… is a polite way to doubt something, and it seems to me that… gives your view without sounding too certain.",
-        vietnamese: "Để cho thấy bạn đã cân nhắc cả hai mặt, mở đầu ý thứ nhất bằng on the one hand và ý ngược lại bằng on the other hand. I'm not convinced that… là cách lịch sự để bày tỏ nghi ngờ, còn it seems to me that… nêu quan điểm mà không quá khẳng định.",
+        vietnamese: "Để cho thấy bạn đã cân nhắc cả hai mặt, mở đầu ý thứ nhất bằng on the one hand và ý ngược lại bằng on the other hand. I'm not convinced that… là cách lịch sự để bày tỏ nghi ngờ, còn it seems to me that… nêu quan điểm mà không nghe quá chắc chắn.",
       },
       examples: [
         { english: "On the one hand, social media keeps us in touch. On the other hand, it can make us feel lonely.", vietnamese: "Một mặt, mạng xã hội giúp ta giữ liên lạc. Mặt khác, nó có thể khiến ta thấy cô đơn." },
@@ -131,7 +131,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "In the other hand, it wastes a lot of time.", right: "On the other hand, it wastes a lot of time.",
-        why: { english: "The phrase is on the one hand / on the other hand, with on.", vietnamese: "Cụm từ đúng là on the one hand / on the other hand, dùng giới từ on." },
+        why: { english: "The phrase is on the one hand / on the other hand, with on.", vietnamese: "Cụm đúng là on the one hand / on the other hand, có on." },
       },
     }],
     examples: [
@@ -198,7 +198,7 @@ export const unit: UnitSource = {
       pattern: "far / much + cheaper than · not as + adjective + as · the more …, the more …",
       explanation: {
         english: "Use far or much before a comparative to make the difference bigger: far cheaper than, much quicker than. Not as … as is a softer way to say less: it's not as convenient as… The more …, the more … shows that two things grow together: the faster it is, the more we buy.",
-        vietnamese: "Dùng far hoặc much trước dạng so sánh hơn để nhấn mạnh sự khác biệt: far cheaper than, much quicker than. Not as … as là cách nói nhẹ nhàng hơn của less: it's not as convenient as… The more …, the more … cho thấy hai điều cùng tăng: càng nhanh thì ta càng mua nhiều.",
+        vietnamese: "Dùng far hoặc much trước so sánh hơn để nhấn mạnh sự khác biệt: far cheaper than, much quicker than. Not as … as là cách nói nhẹ hơn cho “kém hơn”: it's not as convenient as… The more …, the more … cho thấy hai điều cùng tăng: the faster it is, the more we buy.",
       },
       examples: [
         { english: "Online shopping is far quicker than going into town.", vietnamese: "Mua sắm trực tuyến nhanh hơn nhiều so với đi vào thị trấn." },
@@ -206,7 +206,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "It's very cheaper online.", right: "It's much cheaper online.",
-        why: { english: "Use much or far, not very, before a comparative.", vietnamese: "Dùng much hoặc far, không dùng very, trước dạng so sánh hơn." },
+        why: { english: "Use much or far, not very, before a comparative.", vietnamese: "Trước so sánh hơn, dùng much hoặc far, không dùng very." },
       },
     }],
     examples: [
@@ -273,7 +273,7 @@ export const unit: UnitSource = {
       pattern: "If you like …, you'll love … · It's (well) worth watching · You should give it a try · I'd give it a miss",
       explanation: {
         english: "To recommend something, link it to what the other person already likes: if you like crime dramas, you'll love this. It's well worth watching (worth + -ing) is a strong recommendation. To advise against something politely, say I'd give it a miss, which means I wouldn't watch it.",
-        vietnamese: "Để gợi ý điều gì, hãy gắn nó với sở thích của người nghe: if you like crime dramas, you'll love this. It's well worth watching (worth + -ing) là lời gợi ý mạnh. Để khuyên không nên xem một cách lịch sự, nói I'd give it a miss, nghĩa là nếu là tôi thì tôi không xem.",
+        vietnamese: "Để giới thiệu một thứ, hãy liên hệ với điều người kia đã thích: if you like crime dramas, you'll love this. It's well worth watching (worth + V-ing) là lời giới thiệu mạnh. Để khuyên không nên xem một cách lịch sự, nói I'd give it a miss, nghĩa là tôi sẽ không xem.",
       },
       examples: [
         { english: "If you like history, you'll love this documentary.", vietnamese: "Nếu bạn thích lịch sử, bạn sẽ mê bộ phim tài liệu này." },
@@ -281,7 +281,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "It's worth to watch.", right: "It's worth watching.",
-        why: { english: "Worth is followed by the -ing form, not to + verb.", vietnamese: "Sau worth dùng dạng -ing, không dùng to + động từ." },
+        why: { english: "Worth is followed by the -ing form, not to + verb.", vietnamese: "Worth đi với V-ing, không đi với to + động từ." },
       },
     }],
     examples: [
@@ -348,7 +348,7 @@ export const unit: UnitSource = {
       pattern: "I've started + -ing · I'm trying to + verb · I've stopped + -ing · I no longer + verb",
       explanation: {
         english: "To describe a new habit, use I've started reading… (present perfect, because it began in the past and continues now). I'm trying to… shows an effort that isn't easy yet. For a habit you have given up, use I've stopped checking… or I no longer check… Be careful: stop + -ing means you don't do it any more; stop + to + verb means you pause in order to do something.",
-        vietnamese: "Để mô tả thói quen mới, dùng I've started reading… (hiện tại hoàn thành, vì bắt đầu trong quá khứ và vẫn tiếp diễn). I'm trying to… thể hiện nỗ lực còn chưa dễ dàng. Với thói quen đã bỏ, dùng I've stopped checking… hoặc I no longer check… Lưu ý: stop + -ing nghĩa là không làm nữa; stop + to + động từ nghĩa là dừng lại để làm việc gì đó.",
+        vietnamese: "Để mô tả thói quen mới, dùng I've started reading… (hiện tại hoàn thành, vì bắt đầu trong quá khứ và vẫn tiếp diễn). I'm trying to… cho thấy một nỗ lực chưa dễ dàng. Với thói quen đã bỏ, dùng I've stopped checking… hoặc I no longer check… Lưu ý: stop + V-ing nghĩa là không làm nữa; stop + to + động từ nghĩa là dừng lại để làm việc gì đó.",
       },
       examples: [
         { english: "I've started leaving my phone in the kitchen at night.", vietnamese: "Tôi đã bắt đầu để điện thoại trong bếp vào ban đêm." },
@@ -356,7 +356,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I've stopped to check my phone in bed.", right: "I've stopped checking my phone in bed.",
-        why: { english: "Stop + -ing means you have given up the habit; stop + to means you pause in order to do it.", vietnamese: "Stop + -ing nghĩa là đã bỏ thói quen; stop + to nghĩa là dừng lại để làm việc đó." },
+        why: { english: "Stop + -ing means you have given up the habit; stop + to means you pause in order to do it.", vietnamese: "Stop + V-ing nghĩa là đã bỏ thói quen; stop + to nghĩa là dừng lại để làm việc đó." },
       },
     }],
     examples: [
@@ -420,7 +420,7 @@ export const unit: UnitSource = {
       pattern: "Many of us tend to … · On the one hand … on the other hand … · far cheaper than · It's well worth watching · I've stopped -ing",
       explanation: {
         english: "This unit's language in use: describe habits and trends with many of us, tend to and more and more people; give a balanced opinion with on the one hand / on the other hand and I'm not convinced that; compare with far or much + comparative and not as … as; recommend with if you like…, you'll love… and it's worth + -ing; and describe changes with I've started -ing, I'm trying to and I've stopped -ing.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: mô tả thói quen và xu hướng bằng many of us, tend to và more and more people; nêu ý kiến cân bằng với on the one hand / on the other hand và I'm not convinced that; so sánh bằng far hoặc much + so sánh hơn và not as … as; gợi ý bằng if you like…, you'll love… và it's worth + -ing; mô tả thay đổi bằng I've started -ing, I'm trying to và I've stopped -ing.",
+        vietnamese: "Ngôn ngữ của bài này: mô tả thói quen và xu hướng với many of us, tend to và more and more people; đưa ra quan điểm cân bằng với on the one hand / on the other hand và I'm not convinced that; so sánh với far hoặc much + so sánh hơn và not as … as; giới thiệu với if you like…, you'll love… và it's worth + V-ing; và mô tả sự thay đổi với I've started V-ing, I'm trying to và I've stopped V-ing.",
       },
       examples: [
         { english: "Many of us tend to buy more when paying is easy.", vietnamese: "Nhiều người trong chúng ta có xu hướng mua nhiều hơn khi thanh toán dễ dàng." },

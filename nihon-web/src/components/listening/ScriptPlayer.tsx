@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import type { ListeningKind, ListeningLine, ListeningSpeaker } from "../../../../shared/course/listening.ts";
+import { useStudyMessages } from "../../i18n/study/catalogs";
 import { BackLineIcon, ForwardLineIcon, PauseIcon, PlayIcon } from "./PlayerIcons";
 import { ScriptTimeline } from "./ScriptTimeline";
 import type { useScriptPlayer } from "./useScriptPlayer";
@@ -25,36 +26,38 @@ type ControlsProps = Pick<PlayerProps, "player" | "speed" | "canSpeak">;
 
 /** Back a line, play or pause, forward a line, and the slower speed. */
 function PlayerControls({ player, speed, canSpeak }: ControlsProps) {
+  const { text: { player: text } } = useStudyMessages();
   const { lineIndex, isPlaying, isAtEnd, play, pause, skip } = player;
   return <div className="flex flex-wrap items-center gap-2">
-    <button type="button" onClick={() => skip(-1)} disabled={!canSpeak || lineIndex === 0} aria-label="Back a line" title="Back a line" className={skipButton}><BackLineIcon /></button>
+    <button type="button" onClick={() => skip(-1)} disabled={!canSpeak || lineIndex === 0} aria-label={text.backLine} title={text.backLine} className={skipButton}><BackLineIcon /></button>
     {isPlaying
-      ? <button type="button" onClick={pause} className={`${primary} ${playButton}`}><PauseIcon /> Pause</button>
-      : <button type="button" onClick={play} disabled={!canSpeak} className={`${primary} ${playButton}`}><PlayIcon /> {isAtEnd ? "Play again" : "Play"}</button>}
-    <button type="button" onClick={() => skip(1)} disabled={!canSpeak || isAtEnd} aria-label="Forward a line" title="Forward a line" className={skipButton}><ForwardLineIcon /></button>
+      ? <button type="button" onClick={pause} className={`${primary} ${playButton}`}><PauseIcon /> {text.pause}</button>
+      : <button type="button" onClick={play} disabled={!canSpeak} className={`${primary} ${playButton}`}><PlayIcon /> {isAtEnd ? text.playAgain : text.play}</button>}
+    <button type="button" onClick={() => skip(1)} disabled={!canSpeak || isAtEnd} aria-label={text.forwardLine} title={text.forwardLine} className={skipButton}><ForwardLineIcon /></button>
     <label className="flex items-center gap-2 text-sm font-semibold text-gray-700">
-      <input type="checkbox" checked={speed.isSlower} onChange={event => speed.onSlower(event.target.checked)} className="h-4 w-4 accent-emerald-600" /> Slower
+      <input type="checkbox" checked={speed.isSlower} onChange={event => speed.onSlower(event.target.checked)} className="h-4 w-4 accent-emerald-600" /> {text.slower}
     </label>
   </div>;
 }
 
 /** Plays the script with the words hidden: who is speaking, how far through it is, and a slower speed. */
 export function ScriptPlayer({ script, weights, player, speed, canSpeak, textLang, hint }: PlayerProps) {
+  const { text: { player: text } } = useStudyMessages();
   const { lineIndex, isPlaying } = player;
   const speaking = isPlaying ? script.lines[lineIndex]?.speaker : undefined;
 
   return <section aria-labelledby="script-title" className="rounded-2xl border border-gray-200 bg-white p-3 sm:p-4">
-    <p className="text-xs font-bold uppercase text-emerald-700">🎧 {script.kind}</p>
+    <p className="text-xs font-bold uppercase text-emerald-700">🎧 {text.kinds[script.kind]}</p>
     <h2 id="script-title" lang={textLang} className="text-lg font-black">{script.title}</h2>
     <p lang={textLang} className="mt-1 text-gray-700">{script.setting}</p>
-    <ul aria-label="Speakers" className="mt-2 flex flex-wrap gap-2">{script.speakers.map(speaker =>
+    <ul aria-label={text.speakers} className="mt-2 flex flex-wrap gap-2">{script.speakers.map(speaker =>
       <li key={speaker.name} className={`rounded-full border px-3 py-1 text-sm font-bold transition-colors ${speaking === speaker.name ? "border-emerald-600 bg-emerald-600 text-white" : "border-gray-200 bg-gray-50 text-gray-700"}`}>
-        {speaker.voice === "female" ? "👩" : "👨"} {speaker.name}{speaking === speaker.name && <span className="sr-only"> (speaking)</span>}
+        {speaker.voice === "female" ? "👩" : "👨"} {speaker.name}{speaking === speaker.name && <span className="sr-only"> {text.speaking}</span>}
       </li>)}
     </ul>
     <div className="mt-2"><ScriptTimeline lines={script.lines} weights={weights} lineIndex={lineIndex} isPlaying={isPlaying} onSeek={player.seek} /></div>
     <div className="mt-1"><PlayerControls player={player} speed={speed} canSpeak={canSpeak} /></div>
-    {hint ?? <p className="mt-2 text-xs text-gray-500">Listen as many times as you like. The words appear once every question is answered.</p>}
+    {hint ?? <p className="mt-2 text-xs text-gray-500">{text.hint}</p>}
   </section>;
 }
 

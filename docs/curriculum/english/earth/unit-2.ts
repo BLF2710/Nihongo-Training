@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "Look at…! It's going to + verb · There's going to be + noun",
       explanation: {
         english: "When you can see evidence now that something will happen, use be going to: look at those black clouds, it's going to rain. Use there's going to be with a noun: there's going to be a storm. Will is used more for predictions based on opinion or knowledge: I think it'll be sunny tomorrow.",
-        vietnamese: "Khi có bằng chứng ngay lúc này cho thấy điều gì sắp xảy ra, dùng be going to: look at those black clouds, it's going to rain. Dùng there's going to be với danh từ: there's going to be a storm. Will thường dùng cho dự đoán dựa trên ý kiến hay hiểu biết: I think it'll be sunny tomorrow.",
+        vietnamese: "Khi thấy dấu hiệu ở hiện tại cho thấy điều gì sắp xảy ra, dùng be going to: look at those black clouds, it's going to rain. Dùng there's going to be với danh từ: there's going to be a storm. Will thường dùng cho dự đoán dựa trên ý kiến hoặc hiểu biết: I think it'll be sunny tomorrow.",
       },
       examples: [
         { english: "The sky's getting dark. It's going to pour.", vietnamese: "Trời đang tối sầm. Sắp mưa to rồi." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Look at those clouds! It rains soon.", right: "Look at those clouds! It's going to rain soon.",
-        why: { english: "For a prediction from what you can see, use be going to.", vietnamese: "Với dự đoán dựa trên điều đang thấy, dùng be going to." },
+        why: { english: "For a prediction from what you can see, use be going to.", vietnamese: "Với dự đoán dựa trên điều bạn nhìn thấy, dùng be going to." },
       },
     }],
     examples: [
@@ -124,7 +124,7 @@ export const unit: UnitSource = {
       pattern: "so + adjective / adverb + that · such (a / an) + (adjective +) noun + that · so much / so many + noun + that",
       explanation: {
         english: "Use so… that and such… that to show a result. So comes before an adjective or adverb: it rose so high that people had to leave. Such comes before a noun phrase: such heavy rain that rivers flooded; with a singular countable noun, use such a: such a strong storm. That is often left out in speech.",
-        vietnamese: "Dùng so… that và such… that để chỉ kết quả. So đứng trước tính từ hoặc trạng từ: it rose so high that people had to leave. Such đứng trước cụm danh từ: such heavy rain that rivers flooded; với danh từ đếm được số ít, dùng such a: such a strong storm. Trong văn nói thường lược bỏ that.",
+        vietnamese: "Dùng so… that và such… that để chỉ kết quả. So đứng trước tính từ hoặc trạng từ: it rose so high that people had to leave. Such đứng trước cụm danh từ: such heavy rain that rivers flooded; với danh từ đếm được số ít, dùng such a: such a strong storm. Khi nói, that thường được lược bỏ.",
       },
       examples: [
         { english: "The wind was so strong that trees fell.", vietnamese: "Gió mạnh đến nỗi cây đổ." },
@@ -200,7 +200,7 @@ export const unit: UnitSource = {
       pattern: "rise / fall / increase / decrease + adverb (sharply, steadily, slightly) · a sharp / steady / slight + rise / fall · has risen by + amount · compared with",
       explanation: {
         english: "Reports describe change with verbs (temperatures rose sharply) or nouns (a sharp rise in temperatures). Adverbs show speed: sharply, rapidly, steadily, gradually, slightly. Use by for the amount of change (has risen by 1.3 degrees) and to for the final level (has risen to 427 parts per million). Use the present perfect for change up to now.",
-        vietnamese: "Báo cáo mô tả thay đổi bằng động từ (temperatures rose sharply) hoặc danh từ (a sharp rise in temperatures). Trạng từ cho biết tốc độ: sharply, rapidly, steadily, gradually, slightly. Dùng by cho mức thay đổi (has risen by 1.3 degrees) và to cho mức cuối cùng (has risen to 427 parts per million). Dùng hiện tại hoàn thành cho thay đổi tính đến nay.",
+        vietnamese: "Báo cáo mô tả sự thay đổi bằng động từ (temperatures rose sharply) hoặc danh từ (a sharp rise in temperatures). Trạng từ cho biết tốc độ: sharply, rapidly, steadily, gradually, slightly. Dùng by cho mức thay đổi (has risen by 1.3 degrees) và to cho mức cuối (has risen to 427 parts per million). Dùng hiện tại hoàn thành cho sự thay đổi tính đến nay.",
       },
       examples: [
         { english: "Sea ice has fallen steadily since 1980.", vietnamese: "Băng biển giảm đều đặn từ năm 1980." },
@@ -208,7 +208,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Temperatures have risen of 1.3 degrees.", right: "Temperatures have risen by 1.3 degrees.",
-        why: { english: "Use by for the amount of change.", vietnamese: "Dùng by cho mức độ thay đổi." },
+        why: { english: "Use by for the amount of change.", vietnamese: "Dùng by cho mức thay đổi." },
       },
     }],
     examples: [
@@ -275,7 +275,7 @@ export const unit: UnitSource = {
       pattern: "used to + verb (past states and habits) · would + verb (repeated past actions only) · didn't use to + verb",
       explanation: {
         english: "Used to describes past states and habits that are no longer true: mammoths used to live in Europe. Would can also describe repeated past actions, especially in stories: hunters would follow the herds. But would cannot be used for states: not mammoths would live in Europe. The negative is didn't use to (without d).",
-        vietnamese: "Used to mô tả trạng thái và thói quen trong quá khứ nay không còn: mammoths used to live in Europe. Would cũng mô tả hành động lặp lại trong quá khứ, nhất là khi kể chuyện: hunters would follow the herds. Nhưng would không dùng cho trạng thái: không nói mammoths would live in Europe. Dạng phủ định là didn't use to (không có d).",
+        vietnamese: "Used to mô tả trạng thái và thói quen trong quá khứ nay không còn đúng: mammoths used to live in Europe. Would cũng mô tả hành động lặp lại trong quá khứ, nhất là khi kể chuyện: hunters would follow the herds. Nhưng would không dùng cho trạng thái: không nói mammoths would live in Europe. Phủ định là didn't use to (không có d).",
       },
       examples: [
         { english: "Britain used to be joined to Europe.", vietnamese: "Nước Anh từng nối liền với châu Âu." },
@@ -351,7 +351,7 @@ export const unit: UnitSource = {
       pattern: "will definitely / certainly · will probably · is likely to · may / might / could · is unlikely to · probably won't · there's a X per cent chance of",
       explanation: {
         english: "Forecasters choose words carefully to show how certain they are. Note the word order: will probably, but probably won't. Is likely to and is unlikely to are common in formal forecasts. May, might and could show possibility. A chance of is followed by a noun or -ing: a seventy per cent chance of rain.",
-        vietnamese: "Người dự báo chọn từ cẩn thận để thể hiện mức độ chắc chắn. Chú ý trật tự từ: will probably, nhưng probably won't. Is likely to và is unlikely to phổ biến trong bản tin dự báo trang trọng. May, might và could chỉ khả năng. Sau a chance of là danh từ hoặc -ing: a seventy per cent chance of rain.",
+        vietnamese: "Người dự báo chọn từ cẩn thận để cho thấy họ chắc chắn đến đâu. Chú ý trật tự từ: will probably, nhưng probably won't. Is likely to và is unlikely to phổ biến trong các bản dự báo trang trọng. May, might và could chỉ khả năng. A chance of đi với danh từ hoặc V-ing: a seventy per cent chance of rain.",
       },
       examples: [
         { english: "It will probably be dry in the morning.", vietnamese: "Buổi sáng có lẽ trời khô ráo." },
@@ -359,7 +359,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "It won't probably rain tomorrow.", right: "It probably won't rain tomorrow.",
-        why: { english: "Probably comes after will but before won't.", vietnamese: "Probably đứng sau will nhưng trước won't." },
+        why: { english: "Probably comes after will but before won't.", vietnamese: "Probably đứng sau will nhưng đứng trước won't." },
       },
     }],
     examples: [
@@ -425,7 +425,7 @@ export const unit: UnitSource = {
       pattern: "It's going to rain · so… that / such… that · has risen by / sharply · used to / would · will probably / is unlikely to",
       explanation: {
         english: "This unit's language in use: predictions from evidence with be going to; results with so… that and such… that; trends with rise, fall and adverbs; the past with used to and would; and degrees of certainty with will probably, is likely to and a per cent chance of.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: dự đoán dựa trên bằng chứng với be going to; kết quả với so… that và such… that; xu hướng với rise, fall và trạng từ; quá khứ với used to và would; mức độ chắc chắn với will probably, is likely to và a per cent chance of.",
+        vietnamese: "Ngôn ngữ của bài này: dự đoán dựa trên dấu hiệu với be going to; kết quả với so… that và such… that; xu hướng với rise, fall và trạng từ; quá khứ với used to và would; và mức độ chắc chắn với will probably, is likely to và a per cent chance of.",
       },
       examples: [
         { english: "The ice used to reach this point in 1900.", vietnamese: "Năm 1900, băng từng kéo dài đến điểm này." },

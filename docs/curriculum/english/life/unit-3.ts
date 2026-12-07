@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "There's a one in four chance (that) + clause · a fifty per cent chance of + -ing · The odds are (that)… · It's (un)likely that…",
       explanation: {
         english: "Genetics is about probability. Use chance with a number: there's a one in four chance that the child will inherit it. Chance of is followed by -ing: a fifty per cent chance of passing it on. The odds are that means it is probable. Remember to say per cent, written as two words in British English.",
-        vietnamese: "Di truyền học là chuyện xác suất. Dùng chance với con số: there's a one in four chance that the child will inherit it. Sau chance of là -ing: a fifty per cent chance of passing it on. The odds are that nghĩa là có khả năng cao. Lưu ý per cent viết thành hai từ trong tiếng Anh Anh.",
+        vietnamese: "Di truyền học xoay quanh xác suất. Dùng chance với con số: there's a one in four chance that the child will inherit it. Chance of đi với V-ing: a fifty per cent chance of passing it on. The odds are that nghĩa là có khả năng cao. Nhớ nói per cent, viết thành hai từ trong tiếng Anh - Anh.",
       },
       examples: [
         { english: "There's a fifty per cent chance of having a girl.", vietnamese: "Khả năng sinh con gái là năm mươi phần trăm." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "There's a one in four chance to inherit the disease.", right: "There's a one in four chance of inheriting the disease.",
-        why: { english: "Chance of is followed by -ing.", vietnamese: "Sau chance of là -ing." },
+        why: { english: "Chance of is followed by -ing.", vietnamese: "Chance of đi với V-ing." },
       },
     }],
     examples: [
@@ -123,7 +123,7 @@ export const unit: UnitSource = {
       pattern: "is / are + past participle (facts) · was / were + past participle (discoveries) · has been + past participle (recent results)",
       explanation: {
         english: "Science writing often uses the passive because the process or result is more important than who did it: DNA is found in the nucleus. Use the past passive for historical discoveries (the structure was discovered in 1953) and the present perfect passive for recent results (the genome has been sequenced). Add by only when the person matters.",
-        vietnamese: "Văn bản khoa học hay dùng bị động vì quá trình hay kết quả quan trọng hơn người thực hiện: DNA is found in the nucleus. Dùng bị động quá khứ cho các khám phá lịch sử (the structure was discovered in 1953) và bị động hiện tại hoàn thành cho kết quả gần đây (the genome has been sequenced). Chỉ thêm by khi người thực hiện quan trọng.",
+        vietnamese: "Văn khoa học thường dùng câu bị động vì quá trình hoặc kết quả quan trọng hơn người thực hiện: DNA is found in the nucleus. Dùng bị động quá khứ cho các khám phá trong lịch sử (the structure was discovered in 1953) và bị động hiện tại hoàn thành cho kết quả gần đây (the genome has been sequenced). Chỉ thêm by khi người thực hiện là quan trọng.",
       },
       examples: [
         { english: "DNA is copied every time a cell divides.", vietnamese: "ADN được sao chép mỗi khi tế bào phân chia." },
@@ -199,7 +199,7 @@ export const unit: UnitSource = {
       pattern: "over time · gradually · eventually · over millions of years · within + period · come to + verb",
       explanation: {
         english: "Evolution happens slowly, so writers need expressions of time. Over time and gradually describe slow change. Eventually means 'in the end, after a long time'. Within fifty years means 'in less than fifty years'. Come to + verb describes a slow change of state: dark moths came to dominate the population.",
-        vietnamese: "Tiến hoá diễn ra chậm, nên người viết cần các cụm từ chỉ thời gian. Over time và gradually mô tả thay đổi chậm. Eventually nghĩa là “cuối cùng, sau một thời gian dài”. Within fifty years nghĩa là “trong vòng chưa đầy năm mươi năm”. Come to + động từ mô tả sự chuyển đổi trạng thái dần dần: dark moths came to dominate the population.",
+        vietnamese: "Tiến hóa diễn ra chậm, nên người viết cần các cụm chỉ thời gian. Over time và gradually mô tả sự thay đổi chậm. Eventually nghĩa là “cuối cùng, sau một thời gian dài”. Within fifty years nghĩa là “trong vòng chưa đến năm mươi năm”. Come to + động từ mô tả sự thay đổi trạng thái chậm: dark moths came to dominate the population.",
       },
       examples: [
         { english: "Over millions of years, their legs gradually disappeared.", vietnamese: "Qua hàng triệu năm, chân của chúng dần biến mất." },
@@ -207,7 +207,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Finally, after millions of years, birds evolved from dinosaurs gradually.", right: "Over millions of years, birds gradually evolved from dinosaurs.",
-        why: { english: "Use over + period for long, slow change; finally usually ends a list of steps.", vietnamese: "Dùng over + khoảng thời gian cho thay đổi chậm, dài; finally thường dùng để kết thúc một chuỗi bước." },
+        why: { english: "Use over + period for long, slow change; finally usually ends a list of steps.", vietnamese: "Dùng over + khoảng thời gian cho sự thay đổi chậm và lâu dài; finally thường dùng để kết thúc một chuỗi bước." },
       },
     }],
     examples: [
@@ -275,7 +275,7 @@ export const unit: UnitSource = {
       pattern: "must have + past participle (almost certain) · might / may / could have + past participle (possible) · can't have + past participle (almost impossible)",
       explanation: {
         english: "Scientists studying the distant past use evidence to draw conclusions. Must have shows a strong conclusion: they must have built boats. Might have, may have and could have show a possibility. Can't have shows that something is almost certainly not true. All are followed by have + past participle.",
-        vietnamese: "Các nhà khoa học nghiên cứu quá khứ xa xưa dùng bằng chứng để rút ra kết luận. Must have thể hiện kết luận chắc chắn: they must have built boats. Might have, may have và could have thể hiện khả năng. Can't have cho thấy điều gì gần như chắc chắn không đúng. Tất cả đều đi với have + quá khứ phân từ.",
+        vietnamese: "Các nhà khoa học nghiên cứu quá khứ xa xưa dựa vào bằng chứng để rút ra kết luận. Must have thể hiện kết luận chắc chắn: they must have built boats. Might have, may have và could have thể hiện khả năng. Can't have cho thấy điều gì đó gần như chắc chắn không đúng. Tất cả đều đi với have + quá khứ phân từ.",
       },
       examples: [
         { english: "They might have followed the coast.", vietnamese: "Có thể họ đã đi men theo bờ biển." },
@@ -350,7 +350,7 @@ export const unit: UnitSource = {
       pattern: "Supporters argue that… · Critics claim that… · On the one hand,… On the other hand,… · They point out that…",
       explanation: {
         english: "When writing about a controversial topic, report the views of each side fairly. Argue, claim and point out are followed by that + clause. Claim can suggest the writer is not sure the view is true. On the one hand… on the other hand… presents two sides; on the other hand can also be used alone to introduce a contrast.",
-        vietnamese: "Khi viết về chủ đề gây tranh cãi, hãy thuật lại quan điểm mỗi bên một cách công bằng. Argue, claim và point out đi với that + mệnh đề. Claim có thể ngụ ý người viết không chắc quan điểm đó đúng. On the one hand… on the other hand… trình bày hai mặt; on the other hand cũng có thể dùng riêng để dẫn vào sự đối lập.",
+        vietnamese: "Khi viết về chủ đề gây tranh cãi, hãy thuật lại quan điểm của mỗi bên một cách công bằng. Argue, claim và point out đi với that + mệnh đề. Claim có thể ngụ ý người viết không chắc quan điểm đó đúng. On the one hand… on the other hand… trình bày hai mặt; on the other hand cũng có thể dùng riêng để mở đầu một ý tương phản.",
       },
       examples: [
         { english: "Critics claim that GM crops harm wildlife.", vietnamese: "Những người phản đối cho rằng cây trồng biến đổi gen gây hại cho động vật hoang dã." },
@@ -358,7 +358,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "In one hand, it saves lives.", right: "On the one hand, it saves lives.",
-        why: { english: "The expression is on the one hand.", vietnamese: "Cụm từ đúng là on the one hand." },
+        why: { english: "The expression is on the one hand.", vietnamese: "Cụm đúng là on the one hand." },
       },
     }],
     examples: [
@@ -423,7 +423,7 @@ export const unit: UnitSource = {
       pattern: "a one in four chance of + -ing · was discovered / has been sequenced · over millions of years · must have / might have + past participle · Supporters argue… / Critics claim…",
       explanation: {
         english: "This unit's language in use: chance and probability; the passive in science; describing slow change with over time, gradually and eventually; speculating about the past with must have, might have and can't have; and presenting both sides of a debate.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: khả năng và xác suất; câu bị động trong khoa học; mô tả thay đổi chậm với over time, gradually và eventually; suy đoán về quá khứ với must have, might have và can't have; trình bày hai mặt của một cuộc tranh luận.",
+        vietnamese: "Ngôn ngữ của bài này: khả năng và xác suất; câu bị động trong khoa học; mô tả sự thay đổi chậm với over time, gradually và eventually; suy đoán về quá khứ với must have, might have và can't have; và trình bày hai mặt của một cuộc tranh luận.",
       },
       examples: [
         { english: "Our ancestors must have crossed the sea.", vietnamese: "Tổ tiên chúng ta hẳn đã vượt biển." },

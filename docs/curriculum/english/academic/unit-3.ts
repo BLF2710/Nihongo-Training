@@ -49,7 +49,7 @@ export const unit: UnitSource = {
       pattern: "It's based on + noun · It's out of date · It's aimed at + people · It's worth checking whether …",
       explanation: {
         english: "These phrases help you evaluate a source in a seminar or an essay. It's based on… says where its ideas come from: it's based on interviews with teachers. It's out of date means the information is too old. It's aimed at… says who it was written for. It's worth checking whether… suggests something to find out; worth is followed by -ing.",
-        vietnamese: "Những cụm này giúp bạn đánh giá nguồn tài liệu trong buổi thảo luận hay bài luận. It's based on… cho biết ý tưởng đến từ đâu: it's based on interviews with teachers. It's out of date nghĩa là thông tin đã quá cũ. It's aimed at… cho biết tài liệu viết cho ai. It's worth checking whether… gợi ý điều cần tìm hiểu; sau worth là -ing.",
+        vietnamese: "Các cụm này giúp bạn đánh giá một nguồn tài liệu trong buổi thảo luận hoặc bài luận. It's based on… nói ý tưởng của nó đến từ đâu: it's based on interviews with teachers. It's out of date nghĩa là thông tin đã quá cũ. It's aimed at… nói nó được viết cho ai. It's worth checking whether… gợi ý điều cần tìm hiểu; worth đi với V-ing.",
       },
       examples: [
         { english: "The book is based on fifty interviews.", vietnamese: "Cuốn sách dựa trên năm mươi cuộc phỏng vấn." },
@@ -57,7 +57,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "The report is based in a survey.", right: "The report is based on a survey.",
-        why: { english: "Based on (not based in) is used for the source of ideas or information.", vietnamese: "Dùng based on (không phải based in) để chỉ nguồn ý tưởng hay thông tin." },
+        why: { english: "Based on (not based in) is used for the source of ideas or information.", vietnamese: "Based on (không phải based in) dùng cho nguồn gốc của ý tưởng hoặc thông tin." },
       },
     }],
     examples: [
@@ -126,7 +126,7 @@ export const unit: UnitSource = {
       pattern: "That assumes that … · Does it necessarily follow that …? · What evidence is there for …? · I'm not sure that's always the case.",
       explanation: {
         english: "In seminars you are expected to challenge ideas, but politely and about the argument, not the person. That assumes that… points out a hidden assumption. Does it necessarily follow that…? questions the logic. What evidence is there for…? asks for support. I'm not sure that's always the case suggests an exception without saying 'you're wrong'.",
-        vietnamese: "Trong buổi thảo luận, bạn được mong đợi phản biện ý tưởng, nhưng lịch sự và nhắm vào lập luận chứ không vào người nói. That assumes that… chỉ ra giả định ngầm. Does it necessarily follow that…? đặt nghi vấn về tính logic. What evidence is there for…? yêu cầu bằng chứng. I'm not sure that's always the case gợi ý ngoại lệ mà không nói 'bạn sai rồi'.",
+        vietnamese: "Trong buổi thảo luận, bạn được mong đợi phản biện ý kiến, nhưng phải lịch sự và nhắm vào lập luận, không nhắm vào người nói. That assumes that… chỉ ra một giả định ngầm. Does it necessarily follow that…? đặt câu hỏi về tính logic. What evidence is there for…? yêu cầu dẫn chứng. I'm not sure that's always the case gợi ý một ngoại lệ mà không nói “bạn sai rồi”.",
       },
       examples: [
         { english: "That assumes that all students have a laptop.", vietnamese: "Điều đó giả định rằng mọi sinh viên đều có máy tính xách tay." },
@@ -134,7 +134,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "What evidences are there for this?", right: "What evidence is there for this?",
-        why: { english: "Evidence is uncountable, so use is and no -s.", vietnamese: "Evidence là danh từ không đếm được, nên dùng is và không thêm -s." },
+        why: { english: "Evidence is uncountable, so use is and no -s.", vietnamese: "Evidence là danh từ không đếm được, nên dùng is và không có -s." },
       },
     }],
     examples: [
@@ -202,7 +202,7 @@ export const unit: UnitSource = {
       pattern: "According to + name (year), … · As + name (year) points out, … · + name + argues / claims / notes that …",
       explanation: {
         english: "These phrases let you bring sources into your essay smoothly. According to Nguyen (2021), … reports an idea neutrally. As Smith (2019) points out, … shows that you agree with the writer. Smith argues that… presents a position you may go on to discuss. Use the present simple for what writers say in their texts: Smith argues, not Smith argued.",
-        vietnamese: "Những cụm này giúp đưa nguồn vào bài luận một cách tự nhiên. According to Nguyen (2021), … nêu ý tưởng một cách trung lập. As Smith (2019) points out, … cho thấy bạn đồng ý với tác giả. Smith argues that… trình bày một quan điểm mà sau đó bạn có thể bàn luận. Dùng thì hiện tại đơn cho những gì tác giả viết: Smith argues, không phải Smith argued.",
+        vietnamese: "Các cụm này giúp đưa nguồn tham khảo vào bài luận một cách trôi chảy. According to Nguyen (2021), … thuật lại ý một cách trung lập. As Smith (2019) points out, … cho thấy bạn đồng ý với tác giả. Smith argues that… trình bày một quan điểm mà bạn có thể bàn tiếp. Dùng hiện tại đơn cho điều tác giả viết trong tác phẩm: Smith argues, không phải Smith argued.",
       },
       examples: [
         { english: "As Tran (2020) points out, cities are growing faster than ever.", vietnamese: "Như Trần (2020) đã chỉ ra, các thành phố đang phát triển nhanh hơn bao giờ hết." },
@@ -210,7 +210,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "As Smith points, cities are growing.", right: "As Smith points out, cities are growing.",
-        why: { english: "The phrasal verb is point out.", vietnamese: "Cụm động từ là point out." },
+        why: { english: "The phrasal verb is point out.", vietnamese: "Cụm động từ đúng là point out." },
       },
     }],
     examples: [
@@ -278,7 +278,7 @@ export const unit: UnitSource = {
       pattern: "Could you tell me + wh-word / if + statement order? · Would you mind telling me …? · I was wondering whether / if …",
       explanation: {
         english: "In interviews and surveys, indirect questions sound gentler. After could you tell me… or would you mind telling me…, use statement word order: could you tell me how often you cook? (not how often do you cook). For yes/no questions, use if or whether: I was wondering whether you'd be willing to take part.",
-        vietnamese: "Trong phỏng vấn và khảo sát, câu hỏi gián tiếp nghe nhẹ nhàng hơn. Sau could you tell me… hoặc would you mind telling me…, dùng trật tự câu trần thuật: could you tell me how often you cook? (không phải how often do you cook). Với câu hỏi có/không, dùng if hoặc whether: I was wondering whether you'd be willing to take part.",
+        vietnamese: "Trong phỏng vấn và khảo sát, câu hỏi gián tiếp nghe nhẹ nhàng hơn. Sau could you tell me… hoặc would you mind telling me…, giữ trật tự câu trần thuật: could you tell me how often you cook? (không phải how often do you cook). Với câu hỏi Yes / No, dùng if hoặc whether: I was wondering whether you'd be willing to take part.",
       },
       examples: [
         { english: "Could you tell me what you usually eat for lunch?", vietnamese: "Bạn có thể cho tôi biết bạn thường ăn gì vào bữa trưa không?" },
@@ -286,7 +286,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Could you tell me how often do you cook?", right: "Could you tell me how often you cook?",
-        why: { english: "In an indirect question, use statement word order, without do.", vietnamese: "Trong câu hỏi gián tiếp, dùng trật tự câu trần thuật, không có do." },
+        why: { english: "In an indirect question, use statement word order, without do.", vietnamese: "Trong câu hỏi gián tiếp, giữ trật tự câu trần thuật, không dùng do." },
       },
     }],
     examples: [
@@ -355,7 +355,7 @@ export const unit: UnitSource = {
       pattern: "The results indicate / show that … · One limitation of this study is (that) … · Further research is needed to + verb",
       explanation: {
         english: "These are standard sentences at the end of a study. The results indicate that… is a careful way to report a finding; show is stronger. One limitation of this study is… admits a weakness honestly. Further research is needed to… says what should be studied next. Note that research is uncountable: further research, not further researches.",
-        vietnamese: "Đây là những câu chuẩn ở phần cuối một nghiên cứu. The results indicate that… là cách thận trọng để báo cáo kết quả; show mạnh hơn. One limitation of this study is… thừa nhận điểm yếu một cách trung thực. Further research is needed to… nói điều cần nghiên cứu tiếp. Lưu ý research là danh từ không đếm được: further research, không phải further researches.",
+        vietnamese: "Đây là những câu chuẩn ở phần cuối một nghiên cứu. The results indicate that… là cách thận trọng để báo cáo kết quả; show mạnh hơn. One limitation of this study is… thừa nhận điểm yếu một cách trung thực. Further research is needed to… nói điều cần nghiên cứu tiếp theo. Lưu ý research là danh từ không đếm được: further research, không phải further researches.",
       },
       examples: [
         { english: "The results indicate that sleep improves memory.", vietnamese: "Kết quả cho thấy giấc ngủ cải thiện trí nhớ." },
@@ -363,7 +363,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Further researches are needed.", right: "Further research is needed.",
-        why: { english: "Research is uncountable: no -s, and use is.", vietnamese: "Research không đếm được: không thêm -s và dùng is." },
+        why: { english: "Research is uncountable: no -s, and use is.", vietnamese: "Research là danh từ không đếm được: không có -s, và dùng is." },
       },
     }],
     examples: [
@@ -429,7 +429,7 @@ export const unit: UnitSource = {
       pattern: "It's based on … · That assumes that … · As X points out, … · Could you tell me how …? · One limitation of this study is …",
       explanation: {
         english: "This unit's language in use: judging a source with it's based on, it's out of date and it's aimed at; challenging an argument with that assumes that and does it necessarily follow that?; bringing in sources with according to, as X points out and X argues that; polite indirect questions with could you tell me… in statement order; and reporting results with the results indicate that, one limitation of this study is and further research is needed.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: đánh giá nguồn với it's based on, it's out of date và it's aimed at; phản biện lập luận với that assumes that và does it necessarily follow that?; đưa nguồn vào bài với according to, as X points out và X argues that; câu hỏi gián tiếp lịch sự với could you tell me… theo trật tự câu trần thuật; báo cáo kết quả với the results indicate that, one limitation of this study is và further research is needed.",
+        vietnamese: "Ngôn ngữ của bài này: đánh giá nguồn tài liệu với it's based on, it's out of date và it's aimed at; phản biện lập luận với that assumes that và does it necessarily follow that?; đưa nguồn tham khảo vào với according to, as X points out và X argues that; câu hỏi gián tiếp lịch sự với could you tell me… theo trật tự câu trần thuật; và báo cáo kết quả với the results indicate that, one limitation of this study is và further research is needed.",
       },
       examples: [
         { english: "As Patel (2023) points out, AI tools are now widely used.", vietnamese: "Như Patel (2023) đã chỉ ra, công cụ AI hiện được dùng rộng rãi." },

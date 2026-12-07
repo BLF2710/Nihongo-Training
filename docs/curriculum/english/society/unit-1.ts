@@ -49,7 +49,7 @@ export const unit: UnitSource = {
       pattern: "I've got + a / a sore… · I've had + symptom + for / since… · It hurts when… · I feel + adjective · My… is / are…",
       explanation: {
         english: "To describe a problem, use I've got: I've got a headache, I've got a sore throat. To say how long, use the present perfect with for (a period) or since (a starting point): I've had this cough for a week. It hurts when + present simple describes when the pain comes. Feel goes with an adjective: I feel dizzy, I feel sick.",
-        vietnamese: "Để mô tả vấn đề, dùng I've got: I've got a headache, I've got a sore throat. Để nói đã bao lâu, dùng hiện tại hoàn thành với for (khoảng thời gian) hoặc since (mốc bắt đầu): I've had this cough for a week. It hurts when + hiện tại đơn cho biết khi nào thì đau. Feel đi với tính từ: I feel dizzy, I feel sick.",
+        vietnamese: "Để mô tả vấn đề sức khỏe, dùng I've got: I've got a headache, I've got a sore throat. Để nói đã bao lâu, dùng thì hiện tại hoàn thành với for (khoảng thời gian) hoặc since (mốc bắt đầu): I've had this cough for a week. It hurts when + hiện tại đơn mô tả lúc nào thì đau. Feel đi với tính từ: I feel dizzy, I feel sick.",
       },
       examples: [
         { english: "I've had a temperature since Tuesday.", vietnamese: "Tôi bị sốt từ thứ Ba." },
@@ -125,7 +125,7 @@ export const unit: UnitSource = {
       pattern: "Take + amount + frequency (twice a day, every 4–6 hours) · Do not + verb · Do not exceed… · Avoid + -ing · Keep out of the reach of children",
       explanation: {
         english: "Medicine labels and pharmacists' advice use short imperatives: take one tablet twice a day. Do not is used instead of don't for warnings: do not exceed the stated dose (exceed = take more than). Frequency follows a clear pattern: once a day, twice a day, three times a day, every four hours. Avoid is followed by -ing: avoid drinking alcohol.",
-        vietnamese: "Nhãn thuốc và lời khuyên của dược sĩ dùng câu mệnh lệnh ngắn: take one tablet twice a day. Do not được dùng thay cho don't trong cảnh báo: do not exceed the stated dose (exceed = vượt quá). Tần suất theo mẫu rõ ràng: once a day, twice a day, three times a day, every four hours. Sau avoid là -ing: avoid drinking alcohol.",
+        vietnamese: "Nhãn thuốc và lời dặn của dược sĩ dùng câu mệnh lệnh ngắn: take one tablet twice a day. Dùng Do not thay cho don't trong lời cảnh báo: do not exceed the stated dose (exceed = dùng quá liều). Tần suất theo một mẫu rõ ràng: once a day, twice a day, three times a day, every four hours. Avoid đi với V-ing: avoid drinking alcohol.",
       },
       examples: [
         { english: "Take one tablet three times a day with food.", vietnamese: "Uống một viên ba lần mỗi ngày cùng thức ăn." },
@@ -133,7 +133,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Take one tablet two times in a day.", right: "Take one tablet twice a day.",
-        why: { english: "Say once / twice a day, three times a day, without in.", vietnamese: "Nói once / twice a day, three times a day, không dùng in." },
+        why: { english: "Say once / twice a day, three times a day, without in.", vietnamese: "Nói once / twice a day, three times a day, không có in." },
       },
     }],
     examples: [
@@ -201,7 +201,7 @@ export const unit: UnitSource = {
       pattern: "Have you thought about + -ing? · It might help to + verb · Would it help if I…? · I'm here if you want to talk. · You don't have to… on your own.",
       explanation: {
         english: "When someone is struggling, direct advice (you must see a doctor) can feel like pressure. Softer forms leave the choice to them: Have you thought about + -ing? and It might help to + verb suggest without insisting. Would it help if I + past simple offers practical help. I'm here if you want to talk shows support without asking questions.",
-        vietnamese: "Khi ai đó đang gặp khó khăn, lời khuyên trực tiếp (you must see a doctor) có thể tạo áp lực. Những cách nói nhẹ nhàng hơn để họ tự quyết: Have you thought about + -ing? và It might help to + động từ gợi ý mà không ép buộc. Would it help if I + quá khứ đơn đề nghị giúp đỡ thực tế. I'm here if you want to talk thể hiện sự ủng hộ mà không hỏi dồn.",
+        vietnamese: "Khi ai đó đang gặp khó khăn, lời khuyên trực tiếp (you must see a doctor) có thể khiến họ thấy áp lực. Những cách nói nhẹ nhàng hơn để họ tự quyết định: Have you thought about + V-ing? và It might help to + động từ gợi ý mà không ép buộc. Would it help if I + quá khứ đơn đề nghị giúp đỡ thiết thực. I'm here if you want to talk cho thấy sự ủng hộ mà không cần hỏi han.",
       },
       examples: [
         { english: "Have you thought about talking to a counsellor?", vietnamese: "Bạn đã nghĩ đến việc nói chuyện với chuyên viên tư vấn chưa?" },
@@ -209,7 +209,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Have you thought about talk to someone?", right: "Have you thought about talking to someone?",
-        why: { english: "After about, use the -ing form.", vietnamese: "Sau about, dùng dạng -ing." },
+        why: { english: "After about, use the -ing form.", vietnamese: "Sau about, dùng dạng V-ing." },
       },
     }],
     examples: [
@@ -277,7 +277,7 @@ export const unit: UnitSource = {
       pattern: "You should + verb · You ought to + verb (= should, a little more formal) · It's worth + -ing · You'd better + verb (strong: or there will be a problem)",
       explanation: {
         english: "Should and ought to give normal advice and mean almost the same. It's worth + -ing says something is useful enough to do: it's worth setting an alarm. You'd better (= you had better) is strong and suggests a bad result if you don't: you'd better see a doctor about that pain. Use it carefully; it can sound like a warning.",
-        vietnamese: "Should và ought to dùng cho lời khuyên thông thường và gần như cùng nghĩa. It's worth + -ing nói rằng việc gì đó đáng làm: it's worth setting an alarm. You'd better (= you had better) mạnh hơn và ngụ ý sẽ có hậu quả nếu không làm: you'd better see a doctor about that pain. Hãy dùng cẩn thận vì nó có thể nghe như lời cảnh báo.",
+        vietnamese: "Should và ought to đưa ra lời khuyên thông thường và gần như cùng nghĩa. It's worth + V-ing nói việc gì đó đáng làm: it's worth setting an alarm. You'd better (= you had better) mạnh và ngụ ý sẽ có hậu quả xấu nếu không làm: you'd better see a doctor about that pain. Hãy dùng cẩn thận; nó có thể nghe như lời cảnh báo.",
       },
       examples: [
         { english: "You ought to stretch before running.", vietnamese: "Bạn nên giãn cơ trước khi chạy." },
@@ -285,7 +285,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "You'd better to rest your knee.", right: "You'd better rest your knee.",
-        why: { english: "You'd better is followed by the base verb, without to.", vietnamese: "Sau you'd better là động từ nguyên mẫu, không có to." },
+        why: { english: "You'd better is followed by the base verb, without to.", vietnamese: "You'd better đi với động từ nguyên mẫu không có to." },
       },
     }],
     examples: [
@@ -353,7 +353,7 @@ export const unit: UnitSource = {
       pattern: "X rose / fell / increased / decreased + by (the amount of change) · X rose / fell + to (the new level) · X doubled / halved · the number of + plural noun · the rate of + noun",
       explanation: {
         english: "By shows the size of the change; to shows the final figure: life expectancy rose by ten years; it rose to seventy-four. Doubled and halved need no preposition. Use the number of with a plural countable noun (the number of deaths) and the rate of for a proportion (the rate of vaccination). Adverbs show speed and size: sharply, steadily, slightly.",
-        vietnamese: "By cho biết mức thay đổi; to cho biết con số cuối cùng: life expectancy rose by ten years; it rose to seventy-four. Doubled và halved không cần giới từ. Dùng the number of với danh từ đếm được số nhiều (the number of deaths) và the rate of cho tỷ lệ (the rate of vaccination). Trạng từ cho thấy tốc độ và mức độ: sharply, steadily, slightly.",
+        vietnamese: "By cho biết mức thay đổi; to cho biết con số cuối cùng: life expectancy rose by ten years; it rose to seventy-four. Doubled và halved không cần giới từ. Dùng the number of với danh từ đếm được số nhiều (the number of deaths) và the rate of cho tỷ lệ (the rate of vaccination). Trạng từ cho biết tốc độ và mức độ: sharply, steadily, slightly.",
       },
       examples: [
         { english: "Helmet use rose from 30 to 90 per cent.", vietnamese: "Tỷ lệ đội mũ bảo hiểm tăng từ 30 lên 90 phần trăm." },
@@ -361,7 +361,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "The number of deaths have fallen.", right: "The number of deaths has fallen.",
-        why: { english: "The subject is the number, which is singular.", vietnamese: "Chủ ngữ là the number, số ít." },
+        why: { english: "The subject is the number, which is singular.", vietnamese: "Chủ ngữ là the number, ở số ít." },
       },
     }],
     examples: [
@@ -425,7 +425,7 @@ export const unit: UnitSource = {
       pattern: "I've had… for… · Take… twice a day · Have you thought about + -ing? · should / ought to / it's worth + -ing · rose by / fell to",
       explanation: {
         english: "This unit's language in use: describing symptoms with I've got and I've had… for; instructions on a medicine label; offering support with have you thought about…?; advice with should, ought to, it's worth and you'd better; and reporting statistics with rose by, fell to and the number of.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: mô tả triệu chứng với I've got và I've had… for; hướng dẫn trên nhãn thuốc; đề nghị hỗ trợ với have you thought about…?; khuyên với should, ought to, it's worth và you'd better; báo cáo số liệu với rose by, fell to và the number of.",
+        vietnamese: "Ngôn ngữ của bài này: mô tả triệu chứng với I've got và I've had… for; hướng dẫn trên nhãn thuốc; động viên với have you thought about…?; lời khuyên với should, ought to, it's worth và you'd better; và báo cáo số liệu với rose by, fell to và the number of.",
       },
       examples: [
         { english: "I've had this cough since Monday.", vietnamese: "Tôi bị ho từ thứ Hai." },

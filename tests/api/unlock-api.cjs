@@ -35,11 +35,13 @@ const eq = (actual, expected, message) => assert.equal(JSON.stringify(actual), J
     await client.query("UPDATE users SET role='admin' WHERE username='admin_u1'");
     const ids = Object.fromEntries((await client.query('SELECT id, username FROM users')).rows.map(r => [r.username.split('_')[0], r.id]));
     const units = async as => (await call('GET', '/units', { as })).data.units;
+    // Each course (Japanese, English) starts with its first unit open; ids begin with the course name.
+    const courseStarts = list => list.map((u, i) => i === 0 || u.id.split('-')[0] !== list[i - 1].id.split('-')[0]);
     const state = async () => JSON.stringify((await client.query('SELECT (SELECT COUNT(*) FROM lesson_progress) AS lessons, (SELECT COALESCE(SUM(xp),0) FROM user_gamification) AS xp, (SELECT COUNT(*) FROM xp_events) AS events, (SELECT COUNT(*) FROM user_assessment_progress) AS assessments')).rows[0]);
 
     // Before: normal progression.
     let before = await units('learner'); const total = before.length; assert.ok(total >= 4);
-    eq(before.map(u => u.allowed), [true, ...Array(total - 1).fill(false)]); eq(before[0].lessons.map(l => l.allowed), [true, false, false, false, false, false]);
+    eq(before.map(u => u.allowed), courseStarts(before)); eq(before[0].lessons.map(l => l.allowed), [true, false, false, false, false, false]);
     const lockedLesson = before[total - 1].lessons[2].id;
     assert.equal((await call('GET', `/lessons/${lockedLesson}/access`, { as: 'learner' })).status, 403);
     assert.equal((await call('GET', '/admin/users', { as: 'admin' })).data.users.find(u => u.id === ids.learner).all_lessons_unlocked, false);
@@ -60,7 +62,7 @@ const eq = (actual, expected, message) => assert.equal(JSON.stringify(actual), J
     assert.equal((await call('GET', `/lessons/${lockedLesson}/access`, { as: 'learner' })).status, 200);
     assert.equal((await call('GET', `/units/${open[total - 1].id}/assessment`, { as: 'learner' })).status, 403, 'the assessment still needs the unit lessons');
     assert.equal((await call('GET', `/review/units/${open[total - 1].id}/questions`, { as: 'learner' })).status, 200);
-    eq((await units('other')).map(u => u.allowed), [true, ...Array(total - 1).fill(false)], 'other accounts are unaffected');
+    eq((await units('other')).map(u => u.allowed), courseStarts(before), 'other accounts are unaffected');
     assert.equal((await call('GET', '/admin/users', { as: 'admin' })).data.users.find(u => u.id === ids.learner).all_lessons_unlocked, true);
     // A lesson opened this way can be completed and earns XP normally.
     const done = await call('POST', `/lessons/${lockedLesson}/complete`, { as: 'learner', body: { challengeScore: 100 } }); eq([done.status, done.data.completion.awarded], [200, true]);
@@ -70,7 +72,7 @@ const eq = (actual, expected, message) => assert.equal(JSON.stringify(actual), J
 
     // Relock: normal rules return, earned progress stays.
     eq((await put(ids.learner, { unlocked: false })).data, { id: ids.learner, all_lessons_unlocked: false });
-    const after = await units('learner'); eq(after.map(u => u.allowed), [true, ...Array(total - 1).fill(false)]);
+    const after = await units('learner'); eq(after.map(u => u.allowed), courseStarts(after));
     assert.equal(after[total - 1].completedLessons, 1); assert.equal((await call('GET', `/lessons/${lockedLesson}/access`, { as: 'learner' })).status, 403);
     console.log(`PASS: admin-only and validated; unlock opens all ${total} units and every lesson for that account only; no progress or XP written; assessments still require the lessons; opened lessons complete normally; relock restores the rules and keeps earned progress. Rolled back.`);
   } finally { await queue.catch(() => {}); await client.query('ROLLBACK').catch(() => {}); client.release(); await new Promise(r => server ? server.close(r) : r()); await pool.end(); }

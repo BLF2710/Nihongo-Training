@@ -31,7 +31,7 @@ export const unit: UnitSource = {
       pattern: "Have you ever + past participle? · I've + past participle (once / twice / three times) · I've never + past participle",
       explanation: {
         english: "To talk about experiences in your life, with no time given, use the present perfect: have / has + past participle. Ask with ever and answer with never, once, twice or three times. As soon as you say when, change to the past simple: I've been to Japan. I went there in 2022.",
-        vietnamese: "Để nói về trải nghiệm trong đời mà không nêu thời gian, dùng thì hiện tại hoàn thành: have / has + quá khứ phân từ. Hỏi bằng ever và trả lời bằng never, once, twice hoặc three times. Khi đã nói rõ lúc nào thì chuyển sang quá khứ đơn: I've been to Japan. I went there in 2022.",
+        vietnamese: "Thì hiện tại hoàn thành (have / has + quá khứ phân từ) dùng để nói về trải nghiệm trong đời mà không nêu thời gian cụ thể. Hỏi bằng ever, trả lời bằng never, once, twice, three times. Ngay khi nói rõ thời gian, phải chuyển sang thì quá khứ đơn: I've been to Japan. I went there in 2022.",
       },
       examples: [
         { english: "Have you ever ridden a horse? No, never.", vietnamese: "Bạn đã bao giờ cưỡi ngựa chưa? Chưa bao giờ." },
@@ -39,14 +39,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Did you ever go to England?", right: "Have you ever been to England?",
-        why: { english: "Vietnamese uses “đã bao giờ” for any past time, but for experiences in your life (no time given), English uses the present perfect.", vietnamese: "Tiếng Việt dùng “đã bao giờ” cho mọi thời điểm trong quá khứ, nhưng với trải nghiệm trong đời (không nêu thời gian), tiếng Anh dùng thì hiện tại hoàn thành." },
+        why: { english: "Vietnamese uses “đã bao giờ” for any past time, but for experiences in your life (no time given), English uses the present perfect.", vietnamese: "Tiếng Việt dùng “đã bao giờ” cho mọi thời điểm trong quá khứ, nhưng khi nói về trải nghiệm trong đời (không nêu thời gian), tiếng Anh dùng thì hiện tại hoàn thành." },
       },
     }, {
       title: "Been to or gone to?",
       pattern: "She's been to Da Nang (and come back) · She's gone to Da Nang (she's there now)",
       explanation: {
         english: "Been to means you went somewhere and came back: it is an experience. Gone to means someone went and is still there or on the way. So you can say I've been to London, but not I've gone to London when you are talking to someone at home.",
-        vietnamese: "Been to nghĩa là đã đến một nơi và đã quay về: đó là một trải nghiệm. Gone to nghĩa là ai đó đã đi và hiện vẫn đang ở đó hoặc đang trên đường. Vì vậy có thể nói I've been to London, nhưng không nói I've gone to London khi bạn đang ở nhà nói chuyện với người khác.",
+        vietnamese: "Been to nghĩa là đã đến một nơi và đã quay về: đó là trải nghiệm. Gone to nghĩa là ai đó đã đi và vẫn còn ở đó hoặc đang trên đường. Vì vậy khi đang ở nhà, bạn nói I've been to London, không nói I've gone to London.",
       },
       examples: [
         { english: "Where's Minh? He's gone to the bank. He'll be back soon.", vietnamese: "Minh đâu rồi? Anh ấy ra ngân hàng rồi. Lát nữa anh ấy về." },
@@ -106,7 +106,7 @@ export const unit: UnitSource = {
       pattern: "have / has + just / already + past participle",
       explanation: {
         english: "Just means a very short time ago; already means before now, often earlier than someone expected. Both go between have and the past participle: I've just eaten. She's already left. Don't put them after the verb.",
-        vietnamese: "Just nghĩa là vừa mới; already nghĩa là đã… rồi, thường sớm hơn người khác nghĩ. Cả hai đứng giữa have và quá khứ phân từ: I've just eaten. She's already left. Đừng đặt chúng sau động từ.",
+        vietnamese: "Just nghĩa là vừa mới; already nghĩa là đã rồi, thường sớm hơn người khác nghĩ. Cả hai đứng giữa have và quá khứ phân từ: I've just eaten. She's already left. Không đặt chúng sau động từ.",
       },
       examples: [
         { english: "I've just got home. Can I call you back?", vietnamese: "Tôi vừa về đến nhà. Lát tôi gọi lại cho bạn nhé?" },
@@ -114,14 +114,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I already have finished the report.", right: "I've already finished the report.",
-        why: { english: "Already goes after have, not before it.", vietnamese: "Already đứng sau have, không đứng trước." },
+        why: { english: "Already goes after have, not before it.", vietnamese: "Already đứng sau have, không đứng trước have." },
       },
     }, {
       title: "Not … yet and still haven't",
       pattern: "Have you … yet? · I haven't … yet · I still haven't …",
       explanation: {
         english: "Vietnamese “chưa” is often haven't … yet in English, with yet at the end: I haven't eaten yet. In questions, yet means “…chưa?”: Have you eaten yet? Still haven't is stronger: it shows you expected it to happen before now.",
-        vietnamese: "“Chưa” trong tiếng Việt thường là haven't … yet trong tiếng Anh, yet đứng cuối câu: I haven't eaten yet. Trong câu hỏi, yet nghĩa là “…chưa?”: Have you eaten yet? Still haven't mạnh hơn: cho thấy bạn đã mong việc đó xảy ra từ trước.",
+        vietnamese: "“Chưa” trong tiếng Việt thường tương ứng với haven't … yet, với yet đứng cuối câu: I haven't eaten yet. Trong câu hỏi, yet nghĩa là “…chưa?”: Have you eaten yet? Still haven't mạnh hơn: cho thấy lẽ ra việc đó phải xảy ra rồi.",
       },
       examples: [
         { english: "Has the parcel arrived yet? No, not yet.", vietnamese: "Bưu kiện đến chưa? Chưa, vẫn chưa." },
@@ -129,7 +129,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I didn't finish yet.", right: "I haven't finished yet.",
-        why: { english: "“Chưa xong” is about now, not a finished past time, so English uses the present perfect.", vietnamese: "“Chưa xong” nói về hiện tại, không phải một thời điểm đã kết thúc, nên tiếng Anh dùng thì hiện tại hoàn thành." },
+        why: { english: "“Chưa xong” is about now, not a finished past time, so English uses the present perfect.", vietnamese: "“Chưa xong” nói về hiện tại, không phải một thời điểm đã kết thúc trong quá khứ, nên tiếng Anh dùng thì hiện tại hoàn thành." },
       },
     }],
     examples: [
@@ -181,7 +181,7 @@ export const unit: UnitSource = {
       pattern: "past simple + finished time: yesterday, in 2020, last year, two years ago, when I was a child",
       explanation: {
         english: "If you say or ask when something happened, and that time is finished, use the past simple, not the present perfect. Questions with When…? and What time…? also take the past simple: When did you graduate?",
-        vietnamese: "Nếu bạn nói hoặc hỏi việc gì xảy ra khi nào, và thời điểm đó đã kết thúc, hãy dùng quá khứ đơn, không dùng hiện tại hoàn thành. Câu hỏi với When…? và What time…? cũng dùng quá khứ đơn: When did you graduate?",
+        vietnamese: "Khi nói hoặc hỏi việc xảy ra lúc nào, và thời điểm đó đã kết thúc (yesterday, in 2020, last year, two years ago, when I was a child), dùng thì quá khứ đơn, không dùng hiện tại hoàn thành. Câu hỏi với When…? và What time…? cũng dùng quá khứ đơn: When did you graduate?",
       },
       examples: [
         { english: "I got my first job when I was twenty-two.", vietnamese: "Tôi có công việc đầu tiên năm hai mươi hai tuổi." },
@@ -189,14 +189,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I have graduated in 2020.", right: "I graduated in 2020.",
-        why: { english: "In 2020 is a finished time, so English needs the past simple, even though Vietnamese says “đã tốt nghiệp”.", vietnamese: "In 2020 là thời điểm đã kết thúc, nên tiếng Anh phải dùng quá khứ đơn, dù tiếng Việt nói “đã tốt nghiệp”." },
+        why: { english: "In 2020 is a finished time, so English needs the past simple, even though Vietnamese says “đã tốt nghiệp”.", vietnamese: "In 2020 là thời điểm đã kết thúc, nên tiếng Anh cần thì quá khứ đơn, dù tiếng Việt nói “đã tốt nghiệp”." },
       },
     }, {
       title: "News, then details",
       pattern: "Present perfect for the news · past simple for the details (when, where, how)",
       explanation: {
         english: "When you give news, start with the present perfect, because it matters now: I've changed jobs! Then switch to the past simple for the details: I started in March. The company called me after the interview. Unfinished times (today, this week, lately) also take the present perfect.",
-        vietnamese: "Khi báo tin, hãy bắt đầu bằng hiện tại hoàn thành, vì tin đó quan trọng ở hiện tại: I've changed jobs! Rồi chuyển sang quá khứ đơn cho các chi tiết: I started in March. The company called me after the interview. Các khoảng thời gian chưa kết thúc (today, this week, lately) cũng dùng hiện tại hoàn thành.",
+        vietnamese: "Khi báo tin, mở đầu bằng thì hiện tại hoàn thành vì tin đó có liên quan đến hiện tại: I've changed jobs! Sau đó chuyển sang quá khứ đơn để kể chi tiết: I started in March. The company called me after the interview. Khoảng thời gian chưa kết thúc (today, this week, lately) cũng dùng hiện tại hoàn thành.",
       },
       examples: [
         { english: "I've lost my wallet! I think I left it on the bus.", vietnamese: "Tôi mất ví rồi! Chắc tôi để quên trên xe buýt." },
@@ -204,7 +204,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Have you watched the match last night?", right: "Did you watch the match last night?",
-        why: { english: "Last night is finished, so use the past simple in the question too.", vietnamese: "Last night đã kết thúc, nên câu hỏi cũng dùng quá khứ đơn." },
+        why: { english: "Last night is finished, so use the past simple in the question too.", vietnamese: "Last night là thời điểm đã kết thúc, nên câu hỏi cũng dùng thì quá khứ đơn." },
       },
     }],
     examples: [
@@ -256,7 +256,7 @@ export const unit: UnitSource = {
       pattern: "have / has been + -ing + for (a length of time) / since (a starting point)",
       explanation: {
         english: "For an activity that started in the past and is still going on now, use the present perfect continuous: I've been learning English for six years. Use for with a length of time and since with the start. Ask How long have you been …ing? Verbs like know, like and have (own) don't usually take -ing: I've known her since school.",
-        vietnamese: "Với một hoạt động bắt đầu trong quá khứ và vẫn đang tiếp diễn, dùng thì hiện tại hoàn thành tiếp diễn: I've been learning English for six years. Dùng for với khoảng thời gian và since với mốc bắt đầu. Hỏi How long have you been …ing? Các động từ như know, like và have (sở hữu) thường không thêm -ing: I've known her since school.",
+        vietnamese: "Thì hiện tại hoàn thành tiếp diễn (have / has been + V-ing) diễn tả hoạt động bắt đầu trong quá khứ và vẫn đang tiếp tục: I've been learning English for six years. For + khoảng thời gian, since + mốc thời gian. Hỏi: How long have you been …ing? Các động từ chỉ trạng thái như know, like, have (sở hữu) thường không dùng dạng tiếp diễn: I've known her since school.",
       },
       examples: [
         { english: "How long have you been working here? Since 2022.", vietnamese: "Bạn làm ở đây bao lâu rồi? Từ năm 2022." },
@@ -264,14 +264,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I am learning English for five years.", right: "I've been learning English for five years.",
-        why: { english: "Vietnamese says “Tôi học tiếng Anh được năm năm rồi” with no tense, but English needs have been + -ing for something from the past until now.", vietnamese: "Tiếng Việt nói “Tôi học tiếng Anh được năm năm rồi” không cần thì, nhưng tiếng Anh cần have been + -ing cho việc kéo dài từ quá khứ đến giờ." },
+        why: { english: "Vietnamese says “Tôi học tiếng Anh được năm năm rồi” with no tense, but English needs have been + -ing for something from the past until now.", vietnamese: "Tiếng Việt nói “Tôi học tiếng Anh được năm năm rồi” mà không cần chia thì, nhưng tiếng Anh cần have been + V-ing cho việc kéo dài từ quá khứ đến hiện tại." },
       },
     }, {
       title: "How long or how many?",
       pattern: "How long: have been + -ing · How many / how much: have + past participle",
       explanation: {
         english: "The continuous shows how long an activity has lasted: I've been writing emails all morning. The simple shows a result you can count: I've written twelve emails. With a number of things finished, use the simple, not the continuous.",
-        vietnamese: "Dạng tiếp diễn cho biết hoạt động kéo dài bao lâu: I've been writing emails all morning. Dạng đơn cho biết kết quả đếm được: I've written twelve emails. Khi có số lượng việc đã xong, dùng dạng đơn, không dùng tiếp diễn.",
+        vietnamese: "Thì hoàn thành tiếp diễn nhấn mạnh hoạt động đã kéo dài bao lâu: I've been writing emails all morning. Thì hoàn thành đơn nhấn mạnh kết quả đếm được: I've written twelve emails. Khi nói số lượng việc đã xong, dùng thì hoàn thành đơn, không dùng tiếp diễn.",
       },
       examples: [
         { english: "She's been reading that book for weeks. She's read two hundred pages.", vietnamese: "Cô ấy đọc cuốn sách đó mấy tuần nay. Cô ấy đã đọc được hai trăm trang." },
@@ -279,7 +279,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I've been drinking three cups of coffee today.", right: "I've drunk three cups of coffee today.",
-        why: { english: "Three cups is a number of finished things: use the present perfect simple.", vietnamese: "Ba cốc là số lượng việc đã xong: dùng hiện tại hoàn thành đơn." },
+        why: { english: "Three cups is a number of finished things: use the present perfect simple.", vietnamese: "Ba cốc là số lượng việc đã hoàn thành: dùng thì hiện tại hoàn thành đơn." },
       },
     }],
     examples: [
@@ -331,7 +331,7 @@ export const unit: UnitSource = {
       pattern: "manage to + base verb · succeed in + -ing",
       explanation: {
         english: "Both mean you did something difficult. Manage is followed by to + base verb: I managed to pass. Succeed is followed by in + -ing: I succeeded in passing. Manage to is more common in speaking.",
-        vietnamese: "Cả hai đều nghĩa là bạn đã làm được việc khó. Manage đi với to + động từ nguyên mẫu: I managed to pass. Succeed đi với in + V-ing: I succeeded in passing. Manage to phổ biến hơn trong văn nói.",
+        vietnamese: "Cả hai đều có nghĩa là làm được một việc khó. Manage đi với to + động từ nguyên mẫu: I managed to pass. Succeed đi với in + V-ing: I succeeded in passing. Manage to phổ biến hơn trong văn nói.",
       },
       examples: [
         { english: "We managed to get the last two tickets.", vietnamese: "Chúng tôi mua được hai vé cuối cùng." },
@@ -339,14 +339,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I succeeded to find a job.", right: "I succeeded in finding a job.",
-        why: { english: "Succeed takes in + -ing, not to. Manage takes to: I managed to find a job.", vietnamese: "Succeed đi với in + V-ing, không đi với to. Manage mới đi với to: I managed to find a job." },
+        why: { english: "Succeed takes in + -ing, not to. Manage takes to: I managed to find a job.", vietnamese: "Succeed đi với in + V-ing, không đi với to. Manage thì đi với to: I managed to find a job." },
       },
     }, {
       title: "The best thing I've ever done",
       pattern: "the + superlative + noun + I've ever + past participle",
       explanation: {
         english: "To say something is the most special of all your experiences, use a superlative with the present perfect and ever: It's the best film I've ever seen. It was the hardest exam I've ever taken. Don't use the past simple with ever here.",
-        vietnamese: "Để nói điều gì đó đặc biệt nhất trong mọi trải nghiệm của bạn, dùng so sánh nhất với hiện tại hoàn thành và ever: It's the best film I've ever seen. It was the hardest exam I've ever taken. Không dùng quá khứ đơn với ever trong trường hợp này.",
+        vietnamese: "Để nói điều gì đặc biệt nhất trong mọi trải nghiệm của mình, dùng so sánh nhất với thì hiện tại hoàn thành và ever: It's the best film I've ever seen. It was the hardest exam I've ever taken. Không dùng quá khứ đơn với ever trong cấu trúc này.",
       },
       examples: [
         { english: "Climbing that mountain is the hardest thing I've ever done.", vietnamese: "Leo ngọn núi đó là việc khó nhất tôi từng làm." },
@@ -354,7 +354,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "It's the most beautiful place I ever saw.", right: "It's the most beautiful place I've ever seen.",
-        why: { english: "Ever with a superlative covers your whole life until now: use the present perfect.", vietnamese: "Ever với so sánh nhất bao trùm cả cuộc đời bạn đến giờ: dùng hiện tại hoàn thành." },
+        why: { english: "Ever with a superlative covers your whole life until now: use the present perfect.", vietnamese: "Ever đi với so sánh nhất bao trùm cả cuộc đời cho đến nay: dùng thì hiện tại hoàn thành." },
       },
     }],
     examples: [
@@ -403,7 +403,7 @@ export const unit: UnitSource = {
       pattern: "Have you ever…? · been ≠ gone · haven't … yet · finished time → past simple · have been + -ing for / since",
       explanation: {
         english: "Check these: experiences with no time take the present perfect (Have you ever been…?); been to means you came back, gone to means you are still there; “chưa” is haven't … yet; a finished time (yesterday, in 2020, ago) needs the past simple; something from the past until now takes have been + -ing with for or since, but a number of finished things takes the simple.",
-        vietnamese: "Hãy kiểm tra: trải nghiệm không nêu thời gian dùng hiện tại hoàn thành (Have you ever been…?); been to là đã quay về, gone to là vẫn còn ở đó; “chưa” là haven't … yet; thời điểm đã kết thúc (yesterday, in 2020, ago) cần quá khứ đơn; việc kéo dài từ quá khứ đến giờ dùng have been + -ing với for hoặc since, nhưng số lượng việc đã xong thì dùng dạng đơn.",
+        vietnamese: "Hãy kiểm tra: trải nghiệm không nêu thời gian dùng thì hiện tại hoàn thành (Have you ever been…?); been to là đã quay về, gone to là vẫn còn ở đó; “chưa” là haven't … yet; thời điểm đã kết thúc (yesterday, in 2020, ago) cần thì quá khứ đơn; việc kéo dài từ quá khứ đến nay dùng have been + V-ing với for hoặc since, còn số lượng việc đã xong thì dùng thì hoàn thành đơn.",
       },
       examples: [
         { english: "I've been to Korea, but I haven't been to Japan yet.", vietnamese: "Tôi đã đến Hàn Quốc, nhưng chưa đến Nhật." },

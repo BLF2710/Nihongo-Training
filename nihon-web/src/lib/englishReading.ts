@@ -37,11 +37,11 @@ export function readingPassagesOf({ practiceReadings, lessons }: ReadingPassages
 
 export const passageWordCount = (passage: Reading) => passage.paragraphs.map(plainReadingText).join(" ").split(/\s+/).filter(Boolean).length;
 
-/** How a real text is credited: "Adapted from" or "From", the licence (linked where it has a page) and the notice the
- *  licence asks for. */
+/** How a real text is credited: whether it was adapted, the licence (linked where it has a page) and the notice the
+ *  licence asks for. The licence's name and notice stay in English, as the licence words them. */
 export function creditLineOf(credit: ReadingCredit) {
   const licence = READING_LICENCES[credit.licence];
-  return { lead: credit.isAdapted ? "Adapted from" : "From", licenceName: licence.name, licenceUrl: licence.url, notice: licence.notice };
+  return { isAdapted: credit.isAdapted, licenceName: licence.name, licenceUrl: licence.url, notice: licence.notice };
 }
 
 /** The glossary entry of a marked term, matched without regard to case. */

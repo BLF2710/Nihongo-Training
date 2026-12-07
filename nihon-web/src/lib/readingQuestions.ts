@@ -11,9 +11,6 @@ export type SentencePlace = { paragraph: number; sentence: number };
 /** A sentence of the passage with its text, as the learner chooses among them. */
 export type PassageSentence = SentencePlace & { text: string };
 
-export const QUESTION_TYPE_LABELS: Readonly<Record<ReadingQuestionType, string>> = {
-  choice: "Choose the answer", "true-false": "True, false or not given?", gap: "Complete the sentence", order: "Put in order", evidence: "Find the sentence",
-};
 export const TRUE_FALSE_LABELS: Readonly<Record<TrueFalseAnswer, string>> = { true: "True", false: "False", "not given": "Not given" };
 
 export const checkChoice = (question: QuestionOf<"choice">, option: string): ReadingResult => ({ isCorrect: option === question.correct, given: option });

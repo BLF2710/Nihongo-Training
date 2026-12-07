@@ -2,6 +2,7 @@
 //   node levels-ui.cjs <baseUrl> <shotsDir>
 const assert = require('node:assert/strict');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
+const { profileFixture } = require('./fixtures.cjs');
 const [base, shots] = process.argv.slice(2);
 (async () => {
   const browser = await chromium.launch({ headless: true, executablePath: process.env.BROWSER_EXECUTABLE });
@@ -14,7 +15,7 @@ const [base, shots] = process.argv.slice(2);
       const json = data => route.fulfill({ json: data });
       if (p === '/units') return json({ units });
       if (p === '/site') return json({ registration_enabled: true, announcement: '', disabled: [] });
-      if (p === '/profile/me') return json({ username: 'mika', display_name: 'Mika', level: 1, rank: 'Beginner', xp: 0, xpProgress: { progressPercent: 0, nextLevelXp: 100 }, current_streak: 0, achievements_count: 0 });
+      if (p === '/profile/me') return json(profileFixture());
       if (p.startsWith('/lessons/') && p.endsWith('/access')) return json({ allowed: true, reasons: [] });
       return json({}); });
     const page = await context.newPage(); const errors = []; page.on('pageerror', e => errors.push(e.message));
@@ -41,9 +42,11 @@ const [base, shots] = process.argv.slice(2);
     await page.getByText('Unit 1 vocabulary').waitFor(); await page.getByText('思おもう', { exact: true }).first().waitFor();
     await page.screenshot({ path: shots + '/n4-vocabulary.png' });
     await page.goto(base + '/grammar'); await heading('Grammar').waitFor(); await badge('N4').waitFor(); assert.equal((await optionTexts()).length, 9);
-    await page.goto(base + '/reading'); await heading('Reading').waitFor(); await badge('N4').waitFor();
-    const reading = await optionTexts(); assert.equal(reading.length, 2); assert.match(reading[1], /🔒/);
-    await page.locator('main ul li a').first().click(); await page.getByText('アナさんへ').first().waitFor();
+    await page.goto(base + '/reading'); await heading('Reading どっかい').waitFor(); await badge('N4').waitFor();
+    // Reading lists the level's passages (one per review lesson) and opens one beside its questions.
+    const passages = page.getByRole('list', { name: 'Reading passages' }).getByRole('button');
+    await passages.first().waitFor(); assert.ok((await passages.allInnerTexts()).every(text => /^unit \d+/i.test(text)));
+    await passages.first().click(); await page.getByRole('button', { name: '← All passages' }).waitFor(); await page.locator('#passage-title').waitFor();
     for (const skill of ['listening', 'speaking']) {
       await page.goto(`${base}/${skill}`); await badge('N4').waitFor(); const options = await optionTexts();
       assert.equal(options.length, 2, skill); assert.match(options[0], /^Unit 1: N4 title 1/);

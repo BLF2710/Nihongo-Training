@@ -64,7 +64,7 @@ function fixture() {
         if (result !== undefined) return Array.isArray(result) ? json(result[1], result[0]) : json(JSON.parse(JSON.stringify(result)));
         if (p === '/units') return json({ units });
         if (p === '/site') return json({ registration_enabled: true, announcement: '', disabled: [] });
-        if (p === '/profile/me') return json({ username: 'mika', display_name: 'Mika', level: 2, rank: 'Explorer', xp: 140, xpProgress: { progressPercent: 40, nextLevelXp: 300 }, current_streak: 4, achievements_count: 3, achievements: [] });
+        if (p === '/profile/me') return json({ username: 'mika', display_name: 'Mika', bio: '', avatar: null, learning_language: 'japanese', learning_goal: null, daily_goal: 10, profile_visibility: 'private', lessons_completed: 3, level: 2, rank: 'Explorer', xp: 140, xpProgress: { currentLevelXp: 100, nextLevelXp: 300, progressXp: 80, progressPercent: 40 }, current_streak: 4, achievements_count: 3, achievements: [] });
         if (p === '/kanji/progress') return json({ progress: [{ kanjiId: 'kanji-65e5', status: 'mastered', correctCount: 4, wrongCount: 0, total: 4, accuracy: 100, lastPracticedAt: null }] });
         return json({}); });
     };

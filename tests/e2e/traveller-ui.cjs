@@ -69,7 +69,8 @@ const VERMILION = '#c4472f';
     assert.deepEqual(sent, [{ outfit: 'vermilion', sash: 'gold', skin: 'deep', hair: 'brown', hat: 'hachimaki', accessory: 'lantern', cheeks: 'rosy' }]);
     await page.goto(base + '/islands/kana');
     await page.getByRole('heading', { name: 'The Kana island (かなのしま)' }).waitFor({ state: 'attached' });
-    await page.locator(`.village-person svg path[fill="${VERMILION}"]`).first().waitFor({ state: 'attached' });
+    // The island is drawn in 3D; its scene names the look the traveller was built with.
+    await page.locator(`[data-scene^="island:kana:"][data-scene*='"outfit":"vermilion"'][data-scene*='"accessory":"lantern"']`).waitFor({ state: 'attached' });
     await page.screenshot({ path: path.join(shots, 'traveller-on-kana-island.png') });
     await page.goto(base + '/traveller');
     assert.ok(await choice(page, 'Carrying', 'Lantern').isChecked(), 'the saved look on the next visit');

@@ -31,7 +31,7 @@ export const unit: UnitSource = {
       pattern: "work → worked · stop → stopped · study → studied",
       explanation: {
         english: "The past simple is for finished actions at a finished time. Add -ed to regular verbs; it is the same for every person (I, she, they worked). Say the ending clearly: /t/ after sounds like p, k, s, sh, ch (walked), /ɪd/ after t and d (visited, needed), and /d/ after other sounds (stayed, cleaned).",
-        vietnamese: "Thì quá khứ đơn dùng cho hành động đã xong, ở thời điểm đã qua. Thêm -ed vào động từ có quy tắc; mọi ngôi đều giống nhau (I, she, they worked). Hãy phát âm rõ đuôi: /t/ sau các âm như p, k, s, sh, ch (walked), /ɪd/ sau t và d (visited, needed), và /d/ sau các âm khác (stayed, cleaned).",
+        vietnamese: "Thì quá khứ đơn diễn tả hành động đã xảy ra và kết thúc tại một thời điểm xác định trong quá khứ. Động từ có quy tắc thêm -ed, và giữ nguyên dạng với mọi chủ ngữ (I, she, they worked). Cách phát âm đuôi -ed: /t/ sau các âm /p/, /k/, /s/, /ʃ/, /tʃ/ (walked); /ɪd/ sau /t/ và /d/ (visited, needed); /d/ sau các âm còn lại (stayed, cleaned).",
       },
       examples: [
         { english: "Last Saturday I cleaned the flat and cooked dinner.", vietnamese: "Thứ Bảy tuần trước tôi dọn nhà và nấu bữa tối." },
@@ -39,14 +39,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Yesterday I watch a film.", right: "Yesterday I watched a film.",
-        why: { english: "In Vietnamese, “hôm qua” is enough to show the past. In English the verb must change too: watched.", vietnamese: "Trong tiếng Việt, chỉ cần “hôm qua” là đủ để chỉ quá khứ. Trong tiếng Anh, động từ cũng phải đổi: watched." },
+        why: { english: "In Vietnamese, “hôm qua” is enough to show the past. In English the verb must change too: watched.", vietnamese: "Tiếng Việt chỉ cần “hôm qua” là đủ để chỉ quá khứ. Tiếng Anh thì động từ cũng phải chia ở thì quá khứ: watched." },
       },
     }, {
       title: "Did you…? I didn't…",
       pattern: "Did + subject + verb? · subject + didn't + verb",
       explanation: {
         english: "Questions and negatives in the past simple use did and didn't, and then the verb goes back to its base form, with no -ed: Did you relax? I didn't go out. Short answers: Yes, I did. / No, I didn't.",
-        vietnamese: "Câu hỏi và câu phủ định ở quá khứ đơn dùng did và didn't, và khi đó động từ trở về dạng nguyên mẫu, không có -ed: Did you relax? I didn't go out. Trả lời ngắn: Yes, I did. / No, I didn't.",
+        vietnamese: "Câu phủ định và nghi vấn ở thì quá khứ đơn mượn trợ động từ did / didn't, khi đó động từ chính trở về dạng nguyên mẫu, không thêm -ed: Did you relax? I didn't go out. Câu trả lời ngắn: Yes, I did. / No, I didn't.",
       },
       examples: [
         { english: "Did you chat with Huong yesterday? Yes, I did.", vietnamese: "Hôm qua bạn có nói chuyện với Hương không? Có." },
@@ -54,7 +54,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Did you visited your parents?", right: "Did you visit your parents?",
-        why: { english: "Did already shows the past, so the verb after it has no -ed.", vietnamese: "Did đã cho biết là quá khứ, nên động từ phía sau không thêm -ed." },
+        why: { english: "Did already shows the past, so the verb after it has no -ed.", vietnamese: "Did đã mang nghĩa quá khứ, nên động từ đứng sau nó ở dạng nguyên mẫu, không thêm -ed." },
       },
     }],
     examples: [
@@ -105,7 +105,7 @@ export const unit: UnitSource = {
       pattern: "go → went · have → had · see → saw · buy → bought",
       explanation: {
         english: "Many common verbs do not add -ed; they have their own past form, which you need to learn: go – went, have – had, see – saw, buy – bought, eat – ate, take – took, make – made, get – got, come – came, say – said. Like regular verbs, the form is the same for every person.",
-        vietnamese: "Nhiều động từ thông dụng không thêm -ed mà có dạng quá khứ riêng, cần học thuộc: go – went, have – had, see – saw, buy – bought, eat – ate, take – took, make – made, get – got, come – came, say – said. Giống động từ có quy tắc, mọi ngôi đều dùng cùng một dạng.",
+        vietnamese: "Nhiều động từ thông dụng là động từ bất quy tắc: không thêm -ed mà có dạng quá khứ riêng, cần học thuộc: go – went, have – had, see – saw, buy – bought, eat – ate, take – took, make – made, get – got, come – came, say – said. Cũng như động từ có quy tắc, dạng quá khứ giống nhau với mọi chủ ngữ.",
       },
       examples: [
         { english: "I went to Hoi An and ate cao lầu every day.", vietnamese: "Tôi đi Hội An và ngày nào cũng ăn cao lầu." },
@@ -113,14 +113,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I buyed a souvenir.", right: "I bought a souvenir.",
-        why: { english: "Buy is irregular. Adding -ed to an irregular verb is a very common mistake; learn the past form with the verb.", vietnamese: "Buy là động từ bất quy tắc. Thêm -ed vào động từ bất quy tắc là lỗi rất phổ biến; hãy học dạng quá khứ cùng với động từ." },
+        why: { english: "Buy is irregular. Adding -ed to an irregular verb is a very common mistake; learn the past form with the verb.", vietnamese: "Buy là động từ bất quy tắc. Thêm -ed vào động từ bất quy tắc là lỗi rất phổ biến; hãy học dạng quá khứ cùng lúc với động từ." },
       },
     }, {
       title: "Didn't go, not didn't went",
       pattern: "I didn't buy … · Did you see …?",
       explanation: {
         english: "With didn't and did, every verb goes back to its base form, irregular verbs too: I didn't see him (not didn't saw). Did you go? (not Did you went?).",
-        vietnamese: "Sau didn't và did, mọi động từ đều trở về nguyên mẫu, kể cả động từ bất quy tắc: I didn't see him (không phải didn't saw). Did you go? (không phải Did you went?).",
+        vietnamese: "Sau did và didn't, mọi động từ đều trở về dạng nguyên mẫu, kể cả động từ bất quy tắc: I didn't see him (không nói didn't saw). Did you go? (không nói Did you went?).",
       },
       examples: [
         { english: "We didn't take the bus. We took a taxi.", vietnamese: "Chúng tôi không đi xe buýt. Chúng tôi đi taxi." },
@@ -128,7 +128,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I didn't saw the message.", right: "I didn't see the message.",
-        why: { english: "The past is already in didn't, so the verb stays in its base form.", vietnamese: "Didn't đã mang nghĩa quá khứ, nên động từ giữ nguyên mẫu." },
+        why: { english: "The past is already in didn't, so the verb stays in its base form.", vietnamese: "Didn't đã mang nghĩa quá khứ, nên động từ giữ dạng nguyên mẫu." },
       },
     }],
     examples: [
@@ -180,7 +180,7 @@ export const unit: UnitSource = {
       pattern: "length of time + ago: two days ago · a long time ago",
       explanation: {
         english: "Ago comes after the length of time and counts back from now: ten minutes ago, three years ago. Use it with the past simple. Don't say “before three years” or “three years before”.",
-        vietnamese: "Ago đứng sau khoảng thời gian và tính ngược từ bây giờ: ten minutes ago, three years ago. Dùng với thì quá khứ đơn. Đừng nói “before three years” hay “three years before”.",
+        vietnamese: "Ago đứng sau khoảng thời gian và tính ngược từ hiện tại: ten minutes ago, three years ago. Ago dùng với thì quá khứ đơn. Không nói “before three years” hay “three years before”.",
       },
       examples: [
         { english: "My sister graduated two years ago.", vietnamese: "Chị tôi tốt nghiệp cách đây hai năm." },
@@ -195,7 +195,7 @@ export const unit: UnitSource = {
       pattern: "last week · yesterday morning · in 2019 · on Monday",
       explanation: {
         english: "No preposition and no the before last and yesterday: last week, last summer, yesterday afternoon. Use in for years, months and seasons (in 2019, in May), and on for days and dates (on Monday, on 2nd September). But: last night, not yesterday night.",
-        vietnamese: "Không dùng giới từ và không dùng the trước last và yesterday: last week, last summer, yesterday afternoon. Dùng in cho năm, tháng và mùa (in 2019, in May), on cho thứ và ngày (on Monday, on 2nd September). Lưu ý: nói last night, không nói yesterday night.",
+        vietnamese: "Trước last và yesterday không dùng giới từ và không dùng the: last week, last summer, yesterday afternoon. Dùng in với năm, tháng, mùa (in 2019, in May), on với thứ và ngày tháng (on Monday, on 2nd September). Lưu ý: nói last night, không nói yesterday night.",
       },
       examples: [
         { english: "We moved house last summer.", vietnamese: "Mùa hè năm ngoái chúng tôi chuyển nhà." },
@@ -203,7 +203,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I saw her in last week.", right: "I saw her last week.",
-        why: { english: "Last already says when, so no in, on or the comes before it.", vietnamese: "Last đã cho biết thời điểm, nên không cần in, on hay the phía trước." },
+        why: { english: "Last already says when, so no in, on or the comes before it.", vietnamese: "Bản thân last đã chỉ thời gian, nên trước nó không dùng in, on hay the." },
       },
     }],
     examples: [
@@ -255,7 +255,7 @@ export const unit: UnitSource = {
       pattern: "I / he / she / it was working · you / we / they were working",
       explanation: {
         english: "The past continuous describes an action in progress at a moment in the past: At eight o'clock I was having dinner. Use was with I, he, she and it, and were with you, we and they. Questions: What were you doing? Negatives: I wasn't sleeping.",
-        vietnamese: "Thì quá khứ tiếp diễn diễn tả một hành động đang diễn ra tại một thời điểm trong quá khứ: At eight o'clock I was having dinner. Dùng was với I, he, she, it và were với you, we, they. Câu hỏi: What were you doing? Phủ định: I wasn't sleeping.",
+        vietnamese: "Thì quá khứ tiếp diễn (was / were + V-ing) diễn tả hành động đang diễn ra tại một thời điểm trong quá khứ: At eight o'clock I was having dinner. Dùng was với I, he, she, it và were với you, we, they. Câu nghi vấn: What were you doing? Câu phủ định: I wasn't sleeping.",
       },
       examples: [
         { english: "What were you doing at ten last night? I was watching football.", vietnamese: "Mười giờ tối qua bạn đang làm gì? Tôi đang xem bóng đá." },
@@ -263,14 +263,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "At nine I watched TV, so I didn't hear the phone.", right: "At nine I was watching TV, so I didn't hear the phone.",
-        why: { english: "Vietnamese uses “đang” for both present and past. In the past, đang becomes was / were + -ing.", vietnamese: "Tiếng Việt dùng “đang” cho cả hiện tại và quá khứ. Ở quá khứ, “đang” chuyển thành was / were + -ing." },
+        why: { english: "Vietnamese uses “đang” for both present and past. In the past, đang becomes was / were + -ing.", vietnamese: "Tiếng Việt dùng “đang” cho cả hiện tại và quá khứ. Khi nói về quá khứ, “đang” trong tiếng Anh là was / were + V-ing." },
       },
     }, {
       title: "When and while",
       pattern: "I was cooking when the phone rang · While I was cooking, the phone rang",
       explanation: {
         english: "Use the past continuous for the longer background action and the past simple for the short action that interrupts it. When usually comes before the short action, and while before the longer one.",
-        vietnamese: "Dùng quá khứ tiếp diễn cho hành động dài làm nền, và quá khứ đơn cho hành động ngắn xen vào. When thường đứng trước hành động ngắn, còn while đứng trước hành động dài.",
+        vietnamese: "Thì quá khứ tiếp diễn diễn tả hành động dài làm nền, thì quá khứ đơn diễn tả hành động ngắn xen vào. When thường đứng trước hành động ngắn, còn while đứng trước hành động dài.",
       },
       examples: [
         { english: "We were waiting for a taxi when it started to pour.", vietnamese: "Chúng tôi đang đợi taxi thì trời bắt đầu mưa như trút." },
@@ -326,7 +326,7 @@ export const unit: UnitSource = {
       pattern: "First of all … Then … After that … In the end …",
       explanation: {
         english: "Sequence words help a listener follow your story. Start with first of all or first, continue with then and after that, and finish with in the end or finally. Then needs no comma; after that and in the end usually have one at the start of a sentence.",
-        vietnamese: "Các từ chỉ trình tự giúp người nghe theo dõi câu chuyện. Bắt đầu bằng first of all hoặc first, tiếp theo dùng then và after that, kết thúc bằng in the end hoặc finally. Sau then không cần dấu phẩy; after that và in the end thường có dấu phẩy khi đứng đầu câu.",
+        vietnamese: "Các từ nối chỉ trình tự giúp người nghe theo dõi câu chuyện. Mở đầu bằng first of all hoặc first, tiếp theo dùng then và after that, kết thúc bằng in the end hoặc finally. Sau then không cần dấu phẩy; after that và in the end ở đầu câu thường có dấu phẩy theo sau.",
       },
       examples: [
         { english: "First, we had breakfast. Then we got on the boat.", vietnamese: "Đầu tiên, chúng tôi ăn sáng. Rồi chúng tôi lên thuyền." },
@@ -337,7 +337,7 @@ export const unit: UnitSource = {
       pattern: "background: was / were + -ing · events: past simple",
       explanation: {
         english: "A good story sets the scene with the past continuous (The sun was shining. People were sitting outside.) and moves forward with the past simple (Suddenly a man ran in and shouted). Luckily and unfortunately show how you feel about what happened.",
-        vietnamese: "Một câu chuyện hay dùng quá khứ tiếp diễn để tả bối cảnh (The sun was shining. People were sitting outside.) và dùng quá khứ đơn để kể các sự việc tiếp nối (Suddenly a man ran in and shouted). Luckily và unfortunately thể hiện cảm xúc của bạn về điều đã xảy ra.",
+        vietnamese: "Một câu chuyện hay dùng thì quá khứ tiếp diễn để tả khung cảnh (The sun was shining. People were sitting outside.) và thì quá khứ đơn để kể các sự việc nối tiếp (Suddenly a man ran in and shouted). Luckily (may mắn thay) và unfortunately (không may là) thể hiện cảm xúc của người kể về sự việc.",
       },
       examples: [
         { english: "It was raining and everyone was rushing home.", vietnamese: "Trời đang mưa và ai cũng vội vã về nhà." },
@@ -394,7 +394,7 @@ export const unit: UnitSource = {
       pattern: "watched · didn't go · three years ago · last week · was cooking when … rang",
       explanation: {
         english: "When you talk about the past, check these: the verb changes (-ed or its irregular form); after did and didn't the verb is in its base form; ago comes after the time; no in, on or the before last and yesterday; and was / were + -ing for the longer background action.",
-        vietnamese: "Khi nói về quá khứ, hãy kiểm tra: động từ phải đổi (-ed hoặc dạng bất quy tắc); sau did và didn't động từ ở dạng nguyên mẫu; ago đứng sau khoảng thời gian; không dùng in, on hay the trước last và yesterday; và dùng was / were + -ing cho hành động nền kéo dài.",
+        vietnamese: "Khi nói về quá khứ, hãy kiểm tra: động từ đã chia quá khứ chưa (-ed hoặc dạng bất quy tắc); sau did và didn't động từ ở dạng nguyên mẫu; ago đứng sau khoảng thời gian; không dùng in, on, the trước last và yesterday; và was / were + V-ing cho hành động dài làm nền.",
       },
       examples: [
         { english: "Two weeks ago I went to Hoi An. I didn't take my camera.", vietnamese: "Cách đây hai tuần tôi đi Hội An. Tôi không mang máy ảnh." },

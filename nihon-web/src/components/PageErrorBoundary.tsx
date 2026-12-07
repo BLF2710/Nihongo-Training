@@ -8,17 +8,24 @@ const button = "rounded-xl px-5 py-3 font-bold focus-visible:outline-2 focus-vis
  *  whole site blank. Going to another address starts afresh. */
 export function PageErrorBoundary({ children }: { children: ReactNode }) {
   const { pathname } = useLocation();
-  return <Boundary key={pathname}>{children}</Boundary>;
+  return <Boundary resetKey={pathname}>{children}</Boundary>;
 }
 
+type BoundaryProps = { children: ReactNode; resetKey: string };
 type BoundaryState = { hasFailed: boolean };
 
 // React only catches rendering errors in a class component's error lifecycle; there is no hook for it.
-class Boundary extends Component<{ children: ReactNode }, BoundaryState> {
+class Boundary extends Component<BoundaryProps, BoundaryState> {
   state: BoundaryState = { hasFailed: false };
 
   static getDerivedStateFromError(): BoundaryState {
     return { hasFailed: true };
+  }
+
+  // Only the failure is cleared on a new address. Remounting the pages instead (a key) would also throw away the
+  // state of pages that step through addresses, such as the kana character pages' chosen study mode.
+  componentDidUpdate(previous: BoundaryProps) {
+    if (this.state.hasFailed && previous.resetKey !== this.props.resetKey) this.setState({ hasFailed: false });
   }
 
   componentDidCatch(error: Error, info: ErrorInfo) {

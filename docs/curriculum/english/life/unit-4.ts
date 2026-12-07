@@ -47,7 +47,7 @@ export const unit: UnitSource = {
       pattern: "If + present simple, … will + verb · Unless + present simple (= if … not) · as long as + present simple",
       explanation: {
         english: "Ecologists often predict what will happen if something changes. Use the first conditional: if one species declines, others will be affected. Unless means 'if… not': unless otters keep their numbers down, urchins destroy the kelp. As long as means 'only if'. Don't use will in the if, unless or as long as part.",
-        vietnamese: "Các nhà sinh thái học thường dự đoán điều sẽ xảy ra nếu có gì thay đổi. Dùng câu điều kiện loại một: if one species declines, others will be affected. Unless nghĩa là “nếu… không”: unless otters keep their numbers down, urchins destroy the kelp. As long as nghĩa là “miễn là”. Không dùng will trong vế if, unless hay as long as.",
+        vietnamese: "Các nhà sinh thái học thường dự đoán điều gì sẽ xảy ra nếu có thay đổi. Dùng câu điều kiện loại 1: if one species declines, others will be affected. Unless nghĩa là “nếu… không”: unless otters keep their numbers down, urchins destroy the kelp. As long as nghĩa là “chỉ cần”. Không dùng will trong vế if, unless hoặc as long as.",
       },
       examples: [
         { english: "If we lose the bees, many crops will fail.", vietnamese: "Nếu mất loài ong, nhiều vụ mùa sẽ thất bại." },
@@ -55,7 +55,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Unless we don't protect the forest, it will disappear.", right: "Unless we protect the forest, it will disappear.",
-        why: { english: "Unless already means if not, so don't add a negative.", vietnamese: "Unless đã có nghĩa là if not, nên không thêm phủ định." },
+        why: { english: "Unless already means if not, so don't add a negative.", vietnamese: "Unless đã mang nghĩa if not, nên không thêm từ phủ định." },
       },
     }],
     examples: [
@@ -123,7 +123,7 @@ export const unit: UnitSource = {
       pattern: "as + adjective / adverb + as · not as + adjective + as · much / far + comparative · the + superlative + of all",
       explanation: {
         english: "Use as… as to say two things are equal: crows can solve puzzles as well as a young child. Not as… as shows that one is less. To make a comparative stronger, add much or far: far more widespread, much smaller. The superlative can be followed by of all or in + place.",
-        vietnamese: "Dùng as… as để nói hai thứ ngang nhau: crows can solve puzzles as well as a young child. Not as… as cho thấy một bên kém hơn. Để nhấn mạnh so sánh hơn, thêm much hoặc far: far more widespread, much smaller. Sau so sánh nhất có thể dùng of all hoặc in + nơi chốn.",
+        vietnamese: "Dùng as… as để nói hai thứ ngang nhau: crows can solve puzzles as well as a young child. Not as… as cho thấy một bên kém hơn. Để nhấn mạnh so sánh hơn, thêm much hoặc far: far more widespread, much smaller. Sau so sánh nhất có thể là of all hoặc in + nơi chốn.",
       },
       examples: [
         { english: "A dog's sense of smell is far better than ours.", vietnamese: "Khứu giác của chó tốt hơn của ta rất nhiều." },
@@ -131,7 +131,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Crows are very cleverer than pigeons.", right: "Crows are much cleverer than pigeons.",
-        why: { english: "Use much or far, not very, before a comparative.", vietnamese: "Dùng much hoặc far, không dùng very, trước so sánh hơn." },
+        why: { english: "Use much or far, not very, before a comparative.", vietnamese: "Trước so sánh hơn, dùng much hoặc far, không dùng very." },
       },
     }],
     examples: [
@@ -198,7 +198,7 @@ export const unit: UnitSource = {
       pattern: "is / are + past participle (+ by…) · is taken in · is converted into · is released into",
       explanation: {
         english: "When describing a natural process, the important thing is what happens to the substance, so the passive is used: water is absorbed by the roots. Note the prepositions: something is converted into something else, released into the air, taken in from the air. Mix active and passive to keep the text natural.",
-        vietnamese: "Khi mô tả một quá trình tự nhiên, điều quan trọng là chuyện gì xảy ra với chất đó, nên dùng bị động: water is absorbed by the roots. Chú ý giới từ: một thứ is converted into thứ khác, released into the air, taken in from the air. Kết hợp chủ động và bị động để văn bản tự nhiên.",
+        vietnamese: "Khi mô tả một quá trình tự nhiên, điều quan trọng là chuyện gì xảy ra với chất đó, nên dùng câu bị động: water is absorbed by the roots. Chú ý giới từ: converted into thứ khác, released into không khí, taken in from không khí. Kết hợp chủ động và bị động để văn bản tự nhiên.",
       },
       examples: [
         { english: "Carbon dioxide is taken in through the leaves.", vietnamese: "Khí các-bô-níc được hấp thụ qua lá." },
@@ -206,7 +206,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Oxygen is released to the air.", right: "Oxygen is released into the air.",
-        why: { english: "Use release into for gases going into the air or water.", vietnamese: "Dùng release into cho khí đi vào không khí hoặc nước." },
+        why: { english: "Use release into for gases going into the air or water.", vietnamese: "Dùng release into cho khí thoát vào không khí hoặc nước." },
       },
     }],
     examples: [
@@ -274,7 +274,7 @@ export const unit: UnitSource = {
       pattern: "tens of / hundreds of / billions of + plural noun · a / one billion (no s) · roughly / around + number · X outnumber Y · a fraction of",
       explanation: {
         english: "When a number word is used without an exact figure, add s and of: billions of microbes, tens of trillions. When there is an exact number, there is no s: three billion years, a hundred thousand people. Roughly and around show that a number is approximate. Outnumber is a verb: microbes outnumber us.",
-        vietnamese: "Khi từ chỉ số lượng dùng không kèm con số cụ thể, thêm s và of: billions of microbes, tens of trillions. Khi có con số cụ thể, không thêm s: three billion years, a hundred thousand people. Roughly và around cho biết con số là ước lượng. Outnumber là động từ: microbes outnumber us.",
+        vietnamese: "Khi từ chỉ số lượng không đi với con số cụ thể, thêm s và of: billions of microbes, tens of trillions. Khi có con số cụ thể, không thêm s: three billion years, a hundred thousand people. Roughly và around cho thấy con số là ước lượng. Outnumber là động từ: microbes outnumber us.",
       },
       examples: [
         { english: "Millions of people use antibiotics every day.", vietnamese: "Hàng triệu người dùng kháng sinh mỗi ngày." },
@@ -282,7 +282,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Three billions years ago, there were only microbes.", right: "Three billion years ago, there were only microbes.",
-        why: { english: "After an exact number, billion has no s.", vietnamese: "Sau một con số cụ thể, billion không thêm s." },
+        why: { english: "After an exact number, billion has no s.", vietnamese: "Sau con số cụ thể, billion không có s." },
       },
     }],
     examples: [
@@ -350,7 +350,7 @@ export const unit: UnitSource = {
       pattern: "will + verb · is likely to / is expected to + verb · by + future time, … will have + past participle",
       explanation: {
         english: "Reports make predictions with different levels of certainty. Will is the most certain. Is likely to and is expected to are more cautious and common in formal writing. To describe something completed before a future time, use the future perfect: by 2050, many species will have disappeared.",
-        vietnamese: "Các báo cáo đưa ra dự đoán với mức độ chắc chắn khác nhau. Will chắc chắn nhất. Is likely to và is expected to thận trọng hơn và phổ biến trong văn viết trang trọng. Để mô tả điều sẽ hoàn thành trước một thời điểm tương lai, dùng tương lai hoàn thành: by 2050, many species will have disappeared.",
+        vietnamese: "Báo cáo đưa ra dự đoán với các mức độ chắc chắn khác nhau. Will là chắc chắn nhất. Is likely to và is expected to thận trọng hơn và phổ biến trong văn viết trang trọng. Để mô tả việc sẽ hoàn tất trước một thời điểm trong tương lai, dùng thì tương lai hoàn thành: by 2050, many species will have disappeared.",
       },
       examples: [
         { english: "The forest is expected to recover within twenty years.", vietnamese: "Khu rừng dự kiến sẽ phục hồi trong vòng hai mươi năm." },
@@ -358,7 +358,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "By 2050, many species will disappear already.", right: "By 2050, many species will have disappeared.",
-        why: { english: "Use will have + past participle for something finished before a future time.", vietnamese: "Dùng will have + quá khứ phân từ cho điều hoàn thành trước một thời điểm tương lai." },
+        why: { english: "Use will have + past participle for something finished before a future time.", vietnamese: "Dùng will have + quá khứ phân từ cho việc sẽ xong trước một thời điểm trong tương lai." },
       },
     }],
     examples: [
@@ -422,7 +422,7 @@ export const unit: UnitSource = {
       pattern: "If + present, … will… / unless · much / far + comparative · is absorbed / is released into · billions of / roughly · is likely to / will have + past participle",
       explanation: {
         english: "This unit's language in use: consequences with the first conditional and unless; comparing with as… as and much / far; the passive to describe a natural process; numbers and scale with tens of, billions of and roughly; and predictions with will, is likely to and the future perfect.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: hệ quả với câu điều kiện loại một và unless; so sánh với as… as và much / far; bị động để mô tả quá trình tự nhiên; số lượng và quy mô với tens of, billions of và roughly; dự đoán với will, is likely to và tương lai hoàn thành.",
+        vietnamese: "Ngôn ngữ của bài này: hệ quả với câu điều kiện loại 1 và unless; so sánh với as… as và much / far; câu bị động để mô tả quá trình tự nhiên; số lượng và quy mô với tens of, billions of và roughly; và dự đoán với will, is likely to và thì tương lai hoàn thành.",
       },
       examples: [
         { english: "If the forest disappears, many species will die out.", vietnamese: "Nếu rừng biến mất, nhiều loài sẽ tuyệt diệt." },

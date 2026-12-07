@@ -12,6 +12,7 @@ import { ReadingQuestionDeck } from "../../components/readingQuestions/ReadingQu
 import { ALL_UNITS, EmptyNotice, EnglishStudyFrame, focusRing, UnitChooser } from "../../components/englishStudy/EnglishStudyFrame";
 import { SkillSwitch } from "../../components/englishStudy/SkillSwitch";
 import { useActivityTitle } from "../../context/ActivityContext";
+import { useStudyMessages } from "../../i18n/study/catalogs";
 import { ENGLISH_PRACTICE_LISTENING } from "../../data/englishListening";
 import { glossaryWordOf } from "../../lib/englishReading";
 import type { ReadingResult } from "../../lib/readingQuestions";
@@ -33,6 +34,7 @@ const ENGLISH_SPEECH: ScriptSpeech = { speakLine: (text, voice, onEnd, onError) 
 export default function EnglishListenAnswerPage() {
   useActivityTitle("English listening");
   const { level, units, unitId, chooseUnit } = useEnglishStudyScope();
+  const { text: { listenAnswer: text } } = useStudyMessages();
   const [params, setParams] = useSearchParams();
   const scripts = useMemo(() => ENGLISH_PRACTICE_LISTENING.filter(script => unitId === ALL_UNITS ? units.some(unit => unit.id === script.unitId) : script.unitId === unitId), [units, unitId]);
   const shown = scripts.find(script => script.id === params.get(SCRIPT_PARAM));
@@ -43,10 +45,10 @@ export default function EnglishListenAnswerPage() {
   });
 
   return <EnglishStudyFrame title="Listen & answer" titleVi="Nghe hiểu" level={level}
-    intro="Hear a conversation or a message, then answer questions on it, as in an exam. The words show once you've answered."
+    intro={text.intro}
     controls={<div className="flex flex-wrap items-end gap-3"><SkillSwitch current="/english/listen-and-answer" /><UnitChooser units={units} value={unitId} onChange={chooseUnit} /></div>}>
-    {!supportsEnglishSpeech() && <p role="alert" className="mb-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">This browser can't read English aloud, so listening practice won't work here. Try Chrome or Edge.</p>}
-    {!scripts.length && <EmptyNotice>There are no listening scripts {unitId === ALL_UNITS ? "at this level" : "in this unit"} yet.</EmptyNotice>}
+    {!supportsEnglishSpeech() && <p role="alert" className="mb-3 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">{text.cannotSpeak}</p>}
+    {!scripts.length && <EmptyNotice>{text.empty({ isWholeLevel: unitId === ALL_UNITS, level })}</EmptyNotice>}
     {scripts.length > 0 && (shown
       ? <ScriptPractice key={shown.id} script={shown} onBack={() => open(null)} />
       : <ScriptList scripts={scripts} onOpen={open} />)}
@@ -54,12 +56,13 @@ export default function EnglishListenAnswerPage() {
 }
 
 function ScriptList({ scripts, onOpen }: { scripts: readonly PracticeListening[]; onOpen: (id: string) => void }) {
-  return <ul aria-label="Listening scripts" className="grid max-h-[calc(100dvh-17rem)] gap-2 overflow-y-auto sm:grid-cols-2 lg:grid-cols-3">{scripts.map(script =>
+  const { text: { listenAnswer: text, player } } = useStudyMessages();
+  return <ul aria-label={text.list} className="grid max-h-[calc(100dvh-17rem)] gap-2 overflow-y-auto sm:grid-cols-2 lg:grid-cols-3">{scripts.map(script =>
     <li key={script.id}><button type="button" onClick={() => onOpen(script.id)}
       className={`flex h-full w-full flex-col items-start gap-1 rounded-2xl border border-gray-200 bg-white p-3 text-left hover:border-emerald-400 ${focusRing}`}>
-      <span className="text-xs font-bold uppercase text-emerald-700">🎧 {script.kind}</span>
+      <span className="text-xs font-bold uppercase text-emerald-700">🎧 {player.kinds[script.kind]}</span>
       <span lang="en-GB" className="font-black">{script.title}</span>
-      <span className="text-xs text-gray-500">{script.speakers.length === 1 ? "1 speaker" : `${script.speakers.length} speakers`} · {script.lines.length} lines · {script.questions.length} questions</span>
+      <span className="text-xs text-gray-500">{text.size(script.speakers.length, script.lines.length, script.questions.length)}</span>
     </button></li>)}
   </ul>;
 }
@@ -68,6 +71,7 @@ type PracticeView = "listen" | "questions";
 
 /** One script: the player (then the transcript) beside the questions; on a phone, one at a time. */
 function ScriptPractice({ script, onBack }: { script: PracticeListening; onBack: () => void }) {
+  const { text: { listenAnswer: text } } = useStudyMessages();
   const [results, setResults] = useState<Record<number, ReadingResult>>({});
   const [view, setView] = useState<PracticeView>("listen");
   const [chosenTerm, setChosenTerm] = useState<string | null>(null);
@@ -93,10 +97,10 @@ function ScriptPractice({ script, onBack }: { script: PracticeListening; onBack:
 
   return <div>
     <div className="mb-2 flex items-center justify-between gap-2">
-      <button type="button" onClick={onBack} className={`rounded-xl border border-gray-200 bg-white px-3 py-1.5 text-sm font-bold hover:border-emerald-400 ${focusRing}`}>← All scripts</button>
-      <div role="tablist" aria-label="Listen or answer" className="flex gap-1 rounded-xl bg-gray-100 p-1 lg:hidden">
-        <button type="button" role="tab" aria-selected={view === "listen"} onClick={() => setView("listen")} className={tab("listen")}>Listen</button>
-        <button type="button" role="tab" aria-selected={view === "questions"} onClick={() => setView("questions")} className={tab("questions")}>Questions {answered}/{total}</button>
+      <button type="button" onClick={onBack} className={`rounded-xl border border-gray-200 bg-white px-3 py-1.5 text-sm font-bold hover:border-emerald-400 ${focusRing}`}>{text.allScripts}</button>
+      <div role="tablist" aria-label={text.views} className="flex gap-1 rounded-xl bg-gray-100 p-1 lg:hidden">
+        <button type="button" role="tab" aria-selected={view === "listen"} onClick={() => setView("listen")} className={tab("listen")}>{text.listen}</button>
+        <button type="button" role="tab" aria-selected={view === "questions"} onClick={() => setView("questions")} className={tab("questions")}>{text.questionsTab(answered, total)}</button>
       </div>
     </div>
     <div className="grid gap-3 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:gap-5">
@@ -112,11 +116,11 @@ function ScriptPractice({ script, onBack }: { script: PracticeListening; onBack:
       </div>
       <aside className={`flex-col gap-3 max-h-[calc(100dvh-26rem)] sm:max-h-[calc(100dvh-20rem)] lg:max-h-[calc(100dvh-23.5rem)] ${view === "questions" ? "flex" : "hidden lg:flex"}`}>
         {isFinished && <div className="hidden lg:block"><ChosenWordPanel word={chosenWord} /></div>}
-        <section aria-label="Questions" className="min-h-0 overflow-y-auto rounded-2xl border border-gray-200 bg-white p-3">
+        <section aria-label={text.questions} className="min-h-0 overflow-y-auto rounded-2xl border border-gray-200 bg-white p-3">
           <ReadingQuestionDeck questions={script.questions} paragraphs={lineTexts} results={results} onAnswer={answer} />
           {isFinished && <p role="status" className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl bg-emerald-50 p-3 text-sm">
-            <span>You got <strong className="text-emerald-800">{correct} / {total}</strong>. Read the words to check what you heard.</span>
-            <button type="button" onClick={onBack} className={primary}>Listen to another →</button>
+            <span>{text.youGot} <strong className="text-emerald-800">{correct} / {total}</strong>. {text.finishedNote}</span>
+            <button type="button" onClick={onBack} className={primary}>{text.another}</button>
           </p>}
         </section>
         {isFinished && <SummaryDetails summaryVi={script.summaryVi} />}
@@ -130,8 +134,9 @@ type TranscriptProps = { script: PracticeListening; readingLine: number | null; 
 /** The words of the script, shown after the questions, with the line being read aloud highlighted; a marked word is a
  *  button that chooses it. */
 function Transcript({ script, readingLine, chosenTerm, onChoose }: TranscriptProps) {
-  return <section aria-label="Transcript" className="max-h-[calc(100dvh-44rem)] min-h-0 overflow-y-auto rounded-2xl border border-gray-200 bg-white p-3 sm:p-4 lg:max-h-none lg:flex-1">
-      <h3 className="text-xs font-bold uppercase text-emerald-700">Transcript</h3>
+  const { text: { listenAnswer: text } } = useStudyMessages();
+  return <section aria-label={text.transcript} className="max-h-[calc(100dvh-44rem)] min-h-0 overflow-y-auto rounded-2xl border border-gray-200 bg-white p-3 sm:p-4 lg:max-h-none lg:flex-1">
+      <h3 className="text-xs font-bold uppercase text-emerald-700">{text.transcript}</h3>
       <dl className="mt-1 space-y-1.5">{script.lines.map((line, index) => <div key={index} aria-current={readingLine === index ? "true" : undefined} className={`grid grid-cols-[4.5rem_1fr] gap-2 rounded-lg px-1 sm:grid-cols-[5.5rem_1fr] ${readingLine === index ? "bg-emerald-50" : ""}`}>
         <dt className="font-bold text-gray-700">{line.speaker}</dt>
         <dd lang="en-GB" className="leading-relaxed text-gray-800">{readingSegments(line.text).map((segment, at) => segment.term

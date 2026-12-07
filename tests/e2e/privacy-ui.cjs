@@ -9,7 +9,7 @@ const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base6
 const routeApi = context => context.route('http://localhost:5000/api/**', route => {
   const p = new URL(route.request().url()).pathname.replace('/api', '');
   if (p === '/site') return route.fulfill({ json: { registration_enabled: true, announcement: '', disabled: [] } });
-  if (p === '/profile/me') return route.fulfill({ json: { username: 'kai', display_name: 'Kai', avatar: null, bio: '', learning_language: 'Japanese', native_language: null, learning_goal: null, daily_goal: 10, profile_visibility: 'private', friend_requests: 'everyone', xp: 0, level: 1, rank: 'Beginner', lessons_completed: 0, current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { nextLevelXp: 100, progressPercent: 0 } } });
+  if (p === '/profile/me') return route.fulfill({ json: { username: 'kai', display_name: 'Kai', avatar: null, bio: '', learning_language: 'Japanese', native_language: null, learning_goal: null, daily_goal: 10, profile_visibility: 'private', friend_requests: 'everyone', xp: 0, level: 1, rank: 'Beginner', lessons_completed: 0, current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 } } });
   if (p === '/profile/me/social') return route.fulfill({ json: { suggestMe: false, shareActivity: true, showStudyingNow: false } });
   return route.fulfill({ json: {} });
 });

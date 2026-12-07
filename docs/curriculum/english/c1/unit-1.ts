@@ -33,7 +33,7 @@ export const unit: UnitSource = {
       pattern: "Never / Rarely / Seldom / Little / Under no circumstances + auxiliary + subject + verb",
       explanation: {
         english: "In formal or dramatic English, a negative or restrictive word can move to the front of the sentence. When it does, the auxiliary comes before the subject, as in a question: I have never seen… → Never have I seen… He rarely complains → Rarely does he complain. If there is no auxiliary, add do, does or did.",
-        vietnamese: "Trong tiếng Anh trang trọng hoặc giàu kịch tính, từ phủ định hay hạn chế có thể đưa lên đầu câu. Khi đó, trợ động từ đứng trước chủ ngữ, giống câu hỏi: I have never seen… → Never have I seen… He rarely complains → Rarely does he complain. Nếu không có trợ động từ, thêm do, does hoặc did.",
+        vietnamese: "Trong tiếng Anh trang trọng hoặc khi muốn tạo kịch tính, một từ phủ định hoặc giới hạn có thể chuyển lên đầu câu. Khi đó trợ động từ đứng trước chủ ngữ như trong câu hỏi (đảo ngữ): I have never seen… → Never have I seen… He rarely complains → Rarely does he complain. Nếu câu không có trợ động từ, thêm do, does hoặc did.",
       },
       examples: [
         { english: "Little did we realise how dangerous the climb would be.", vietnamese: "Chúng tôi chẳng hề nhận ra cuộc leo núi sẽ nguy hiểm đến mức nào." },
@@ -41,14 +41,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Never I have seen such a beautiful sunset.", right: "Never have I seen such a beautiful sunset.",
-        why: { english: "After a fronted negative adverb, put the auxiliary before the subject.", vietnamese: "Sau trạng từ phủ định đặt đầu câu, đưa trợ động từ lên trước chủ ngữ." },
+        why: { english: "After a fronted negative adverb, put the auxiliary before the subject.", vietnamese: "Sau trạng từ phủ định đứng đầu câu, đặt trợ động từ trước chủ ngữ." },
       },
     }, {
       title: "No sooner, hardly, not only",
       pattern: "No sooner + had + subject + past participle + than … · Hardly / Scarcely + had … when … · Not only + auxiliary + subject …, but (also) …",
       explanation: {
         english: "These pairs show that one event followed another immediately: No sooner had we arrived than it started to rain. Hardly had we arrived when it started to rain. Note the partner word: no sooner goes with than, hardly and scarcely go with when. Not only also inverts: Not only did he win, but he also broke the record.",
-        vietnamese: "Các cặp này cho thấy một sự việc xảy ra ngay sau sự việc khác: No sooner had we arrived than it started to rain. Hardly had we arrived when it started to rain. Lưu ý từ đi kèm: no sooner đi với than, còn hardly và scarcely đi với when. Not only cũng đảo ngữ: Not only did he win, but he also broke the record.",
+        vietnamese: "Các cặp này cho thấy một sự việc xảy ra ngay sau sự việc kia: No sooner had we arrived than it started to rain. Hardly had we arrived when it started to rain. Chú ý từ đi kèm: no sooner đi với than, hardly và scarcely đi với when. Not only cũng đảo ngữ: Not only did he win, but he also broke the record.",
       },
       examples: [
         { english: "Scarcely had the plane landed when the passengers stood up.", vietnamese: "Máy bay vừa hạ cánh thì hành khách đứng dậy." },
@@ -108,7 +108,7 @@ export const unit: UnitSource = {
       pattern: "positive ↔ negative: slim / skinny · thrifty / stingy · assertive / pushy · inquisitive / nosy · confident / arrogant",
       explanation: {
         english: "Many words share a basic meaning but carry a different feeling. Slim and skinny both mean thin, but slim is a compliment and skinny usually isn't. A dictionary translation often gives the same Vietnamese word for both, so check the example sentences and choose by the impression you want to give.",
-        vietnamese: "Nhiều từ có cùng nghĩa cơ bản nhưng mang sắc thái khác nhau. Slim và skinny đều nghĩa là gầy, nhưng slim là lời khen còn skinny thường thì không. Bản dịch trong từ điển hay cho cùng một từ tiếng Việt, nên hãy xem câu ví dụ và chọn theo ấn tượng bạn muốn tạo ra.",
+        vietnamese: "Nhiều từ có cùng nghĩa cơ bản nhưng mang sắc thái khác nhau. Slim và skinny đều nghĩa là gầy, nhưng slim là lời khen còn skinny thường không phải. Từ điển thường dịch cả hai bằng cùng một từ tiếng Việt, nên hãy xem câu ví dụ và chọn theo ấn tượng bạn muốn tạo ra.",
       },
       examples: [
         { english: "She's very assertive, which makes her a good manager.", vietnamese: "Cô ấy rất quyết đoán, nên là một quản lý giỏi." },
@@ -116,14 +116,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "You look so skinny in that dress. Lovely!", right: "You look so slim in that dress. Lovely!",
-        why: { english: "For a compliment, choose the positive word slim. Skinny can sound rude.", vietnamese: "Để khen, chọn từ tích cực slim. Skinny có thể nghe bất lịch sự." },
+        why: { english: "For a compliment, choose the positive word slim. Skinny can sound rude.", vietnamese: "Để khen, chọn từ mang nghĩa tích cực slim. Skinny có thể nghe thô lỗ." },
       },
     }, {
       title: "A bit, rather and very",
       pattern: "a bit / a little / rather + negative adjective (a bit pushy) · very / really + positive adjective (very kind)",
       explanation: {
         english: "In British English, a bit, a little and rather usually soften negative qualities: He's a bit stingy. It's rather expensive. With positive adjectives, use very or really instead. Saying “a bit kind” sounds strange, because a bit suggests a problem.",
-        vietnamese: "Trong tiếng Anh-Anh, a bit, a little và rather thường làm nhẹ đi tính chất tiêu cực: He's a bit stingy. It's rather expensive. Với tính từ tích cực, dùng very hoặc really. Nói “a bit kind” nghe rất lạ, vì a bit ngụ ý có vấn đề.",
+        vietnamese: "Trong tiếng Anh - Anh, a bit, a little và rather thường làm nhẹ những phẩm chất tiêu cực: He's a bit stingy. It's rather expensive. Với tính từ tích cực, dùng very hoặc really. Nói “a bit kind” nghe lạ, vì a bit ngụ ý có vấn đề.",
       },
       examples: [
         { english: "The new manager is a bit pushy, to be honest.", vietnamese: "Thật lòng mà nói, quản lý mới hơi ép người." },
@@ -183,7 +183,7 @@ export const unit: UnitSource = {
       pattern: "heavy rain / traffic / smoker · strong wind / coffee / accent · high price / temperature · deep sleep",
       explanation: {
         english: "Collocations are word partners that native speakers expect. You can't always translate them: Vietnamese “mưa to” is heavy rain, not big or strong rain; “cà phê đặc” is strong coffee, not thick coffee. Learn the noun with its usual adjective, and notice which ones don't go together.",
-        vietnamese: "Collocation là những cặp từ người bản ngữ quen dùng. Không phải lúc nào cũng dịch thẳng được: “mưa to” là heavy rain, không phải big hay strong rain; “cà phê đặc” là strong coffee, không phải thick coffee. Hãy học danh từ kèm tính từ hay đi với nó, và để ý những cặp không đi với nhau.",
+        vietnamese: "Collocation là những cặp từ người bản ngữ quen dùng với nhau. Không phải lúc nào cũng dịch từng chữ được: “mưa to” là heavy rain, không phải big hay strong rain; “cà phê đặc” là strong coffee, không phải thick coffee. Hãy học danh từ cùng tính từ thường đi với nó, và để ý những cặp không đi với nhau.",
       },
       examples: [
         { english: "He has a strong Scottish accent.", vietnamese: "Anh ấy nói giọng Scotland rất nặng." },
@@ -198,7 +198,7 @@ export const unit: UnitSource = {
       pattern: "bitterly disappointed · highly unlikely / successful · deeply concerned / moved · fully aware · utterly ridiculous",
       explanation: {
         english: "Instead of always using very, advanced speakers choose the adverb that naturally goes with each adjective: bitterly disappointed, highly unlikely, deeply moved, fully aware, seriously ill. Choosing the wrong adverb (strongly disappointed) sounds translated.",
-        vietnamese: "Thay vì luôn dùng very, người nói trình độ cao chọn trạng từ tự nhiên đi với từng tính từ: bitterly disappointed, highly unlikely, deeply moved, fully aware, seriously ill. Chọn sai trạng từ (strongly disappointed) nghe như bản dịch.",
+        vietnamese: "Thay vì lúc nào cũng dùng very, người học trình độ cao chọn trạng từ thường đi tự nhiên với từng tính từ: bitterly disappointed, highly unlikely, deeply moved, fully aware, seriously ill. Chọn sai trạng từ (strongly disappointed) nghe như dịch từng chữ.",
       },
       examples: [
         { english: "We were deeply moved by her speech.", vietnamese: "Chúng tôi vô cùng xúc động trước bài phát biểu của cô ấy." },
@@ -258,7 +258,7 @@ export const unit: UnitSource = {
       pattern: "as far as I'm concerned (= my opinion) · as far as I know (= my information, which may be incomplete)",
       explanation: {
         english: "These two look similar but do different jobs. As far as I'm concerned introduces your personal opinion: As far as I'm concerned, the new law is unfair. As far as I know introduces a fact you believe but aren't sure of: As far as I know, the train leaves at six. Using the wrong one confuses your listener.",
-        vietnamese: "Hai cụm này trông giống nhau nhưng có chức năng khác nhau. As far as I'm concerned dẫn vào ý kiến cá nhân: As far as I'm concerned, the new law is unfair. As far as I know dẫn vào một thông tin bạn tin nhưng không chắc: As far as I know, the train leaves at six. Dùng nhầm sẽ khiến người nghe bối rối.",
+        vietnamese: "Hai cụm này trông giống nhau nhưng có chức năng khác nhau. As far as I'm concerned mở đầu ý kiến cá nhân: As far as I'm concerned, the new law is unfair. As far as I know mở đầu một thông tin bạn tin là đúng nhưng không chắc: As far as I know, the train leaves at six. Dùng nhầm sẽ khiến người nghe bối rối.",
       },
       examples: [
         { english: "As far as I'm concerned, family comes first.", vietnamese: "Theo quan điểm của tôi, gia đình là trên hết." },
@@ -273,7 +273,7 @@ export const unit: UnitSource = {
       pattern: "Having said that, / Mind you, / Admittedly, (contrast) · Come to think of it, (a new thought) · As I was saying, / Anyway, (back to the topic)",
       explanation: {
         english: "Discourse markers show how your next sentence connects. Having said that and mind you add a contrast to what you just said; admittedly accepts a point against you. Come to think of it introduces something you've just remembered. As I was saying brings the conversation back after an interruption. Use the full fixed forms.",
-        vietnamese: "Từ dẫn dắt cho thấy câu tiếp theo liên kết thế nào. Having said that và mind you thêm ý trái ngược với điều vừa nói; admittedly thừa nhận một ý bất lợi cho mình. Come to think of it dẫn vào điều bạn vừa nhớ ra. As I was saying đưa câu chuyện trở lại sau khi bị ngắt. Hãy dùng đúng dạng cố định đầy đủ.",
+        vietnamese: "Từ nối trong hội thoại cho thấy câu tiếp theo liên kết thế nào. Having said that và mind you thêm ý tương phản với điều vừa nói; admittedly thừa nhận một ý bất lợi cho mình. Come to think of it mở đầu điều bạn vừa nhớ ra. As I was saying đưa cuộc trò chuyện trở lại sau khi bị ngắt. Hãy dùng đúng dạng cố định đầy đủ.",
       },
       examples: [
         { english: "Admittedly, the rent is high. Having said that, the location is perfect.", vietnamese: "Phải thừa nhận tiền thuê cao. Dù vậy, vị trí thì hoàn hảo." },
@@ -333,7 +333,7 @@ export const unit: UnitSource = {
       pattern: "not exactly / not very / not quite / not particularly + positive adjective · a little / slightly / somewhat + negative adjective",
       explanation: {
         english: "British English often criticises by understatement: instead of a negative word, use not + a positive word. It's bad → It's not very good. It was expensive → It wasn't exactly cheap. Or soften a negative word: a little late, slightly disappointing. Opening phrases like To be honest or I'm afraid prepare the listener.",
-        vietnamese: "Tiếng Anh-Anh thường phê bình bằng cách nói giảm: thay vì dùng từ tiêu cực, dùng not + từ tích cực. It's bad → It's not very good. It was expensive → It wasn't exactly cheap. Hoặc làm nhẹ từ tiêu cực: a little late, slightly disappointing. Các cụm mở đầu như To be honest hay I'm afraid giúp người nghe chuẩn bị tinh thần.",
+        vietnamese: "Tiếng Anh - Anh thường phê bình bằng cách nói giảm: thay vì dùng từ tiêu cực, dùng not + từ tích cực. It's bad → It's not very good. It was expensive → It wasn't exactly cheap. Hoặc làm nhẹ từ tiêu cực: a little late, slightly disappointing. Các cụm mở đầu như To be honest hay I'm afraid giúp người nghe chuẩn bị tinh thần.",
       },
       examples: [
         { english: "The presentation wasn't quite as clear as it could have been.", vietnamese: "Bài thuyết trình chưa thật sự rõ ràng như lẽ ra có thể." },
@@ -341,14 +341,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Your report is bad. Write it again.", right: "Your report isn't quite there yet. Could you have another look at it?",
-        why: { english: "Direct criticism sounds rude in English. Use not quite + positive and a request.", vietnamese: "Phê bình trực tiếp nghe rất thô lỗ trong tiếng Anh. Dùng not quite + từ tích cực và một lời đề nghị." },
+        why: { english: "Direct criticism sounds rude in English. Use not quite + positive and a request.", vietnamese: "Phê bình trực tiếp nghe bất lịch sự trong tiếng Anh. Hãy dùng not quite + từ tích cực và một lời đề nghị." },
       },
     }, {
       title: "Distancing requests",
       pattern: "I was wondering if you could… · I was hoping you might… · Would it be possible to…? · I don't suppose you could…?",
       explanation: {
         english: "Past forms and modals create distance, which sounds more polite: I want you to send it today → I was hoping you could send it today. Can you help? → I was wondering if you could help. These don't refer to the past; the past tense simply makes the request softer.",
-        vietnamese: "Dạng quá khứ và động từ khuyết thiếu tạo khoảng cách, nghe lịch sự hơn: I want you to send it today → I was hoping you could send it today. Can you help? → I was wondering if you could help. Chúng không nói về quá khứ; thì quá khứ chỉ làm lời đề nghị nhẹ nhàng hơn.",
+        vietnamese: "Dạng quá khứ và động từ khuyết thiếu tạo khoảng cách, nghe lịch sự hơn: I want you to send it today → I was hoping you could send it today. Can you help? → I was wondering if you could help. Những câu này không nói về quá khứ; thì quá khứ chỉ làm lời đề nghị nhẹ nhàng hơn.",
       },
       examples: [
         { english: "Would it be possible to move the meeting to Thursday?", vietnamese: "Liệu có thể dời cuộc họp sang thứ Năm được không?" },
@@ -405,7 +405,7 @@ export const unit: UnitSource = {
       pattern: "Never have I… · No sooner… than / Hardly… when · slim not skinny (praise) · heavy rain / bitterly disappointed · as far as I know (fact) · not exactly cheap / I was wondering if…",
       explanation: {
         english: "Check these: after a fronted negative adverb, invert the auxiliary and subject, and match no sooner with than and hardly with when; choose words by connotation, and use a bit with negative words only; learn the natural partner words (heavy rain, highly unlikely); use as far as I'm concerned for opinions and as far as I know for facts; soften criticism with not + a positive word, and requests with past forms.",
-        vietnamese: "Hãy kiểm tra: sau trạng từ phủ định đặt đầu câu, đảo trợ động từ và chủ ngữ, và ghép no sooner với than, hardly với when; chọn từ theo sắc thái, và chỉ dùng a bit với từ tiêu cực; học các cặp từ tự nhiên (heavy rain, highly unlikely); dùng as far as I'm concerned cho ý kiến và as far as I know cho thông tin; làm nhẹ lời phê bình bằng not + từ tích cực, và lời đề nghị bằng dạng quá khứ.",
+        vietnamese: "Hãy kiểm tra: sau trạng từ phủ định đứng đầu câu, đảo trợ động từ lên trước chủ ngữ, no sooner đi với than, hardly đi với when; chọn từ theo sắc thái, và chỉ dùng a bit với từ tiêu cực; học các cặp từ tự nhiên (heavy rain, highly unlikely); as far as I'm concerned cho ý kiến, as far as I know cho thông tin; làm nhẹ lời phê bình bằng not + từ tích cực, và làm nhẹ lời đề nghị bằng dạng quá khứ.",
       },
       examples: [
         { english: "Seldom have I heard such a tactful answer.", vietnamese: "Ít khi tôi nghe một câu trả lời tế nhị đến vậy." },

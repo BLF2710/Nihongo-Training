@@ -15,7 +15,7 @@ const [base, shots] = process.argv.slice(2);
         if (p === '/site') return route.fulfill({ json: { registration_enabled: true, announcement: '', disabled: [] } });
         if (p === '/units') return route.fulfill({ json: { units: [] } });
         if (p === '/inbox') return route.fulfill({ json: { direct: 0, support: 0, total: 0, friendRequests: 0, notifications: 0 } });
-        if (p === '/profile/me') return route.fulfill({ json: { username: 'mika', display_name: 'Mika', level: 1, rank: 'Beginner', xp: 0, xpProgress: { progressPercent: 0, nextLevelXp: 100 }, current_streak: 0, achievements_count: 0 } });
+        if (p === '/profile/me') return route.fulfill({ json: { username: 'mika', display_name: 'Mika', level: 1, rank: 'Beginner', xp: 0, xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 }, current_streak: 0, achievements_count: 0 } });
         return route.fulfill({ json: {} });
       });
       const page = await context.newPage(); const errors = []; page.on('pageerror', e => errors.push(e.message));
@@ -55,8 +55,9 @@ const [base, shots] = process.argv.slice(2);
     await page.getByRole('button', { name: 'Learning language: English. Change' }).waitFor();
     await page.getByRole('button', { name: 'Toggle navigation sidebar' }).click(); await aside.getByText('🇬🇧 English').waitFor();
     const english = await sidebarLabels(page);
-    assert.ok(english.some(text => text.endsWith('English Arcade')));
-    for (const label of ['Lessons', 'Kanji', 'Quizzes', 'Hiragana Speed Quiz', 'Daily review']) assert.ok(!english.some(text => text.endsWith(label)), label + ' hidden for English');
+    // Lessons stays: /lessons shows the chosen course's lessons. The Japanese-only tools are hidden.
+    for (const label of ['Lessons', 'Grammar', 'Reading', 'English Arcade']) assert.ok(english.some(text => text.endsWith(label)), label);
+    for (const label of ['Kanji', 'Quizzes', 'Hiragana Speed Quiz', 'Daily review']) assert.ok(!english.some(text => text.endsWith(label)), label + ' hidden for English');
     assert.equal(await aside.getByText('Soon').count(), 0);
     assert.deepEqual(errors, []); await context.close();
 

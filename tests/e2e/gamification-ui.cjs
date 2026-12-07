@@ -45,7 +45,7 @@ const PROFILE = {
       if (p === '/site') return json({ registration_enabled: true, announcement: '', disabled: [] });
       if (p === '/profile/me') return json(PROFILE);
       if (p === '/profile/me/gamification') { if (failSummary) { failSummary = false; return json({ message: 'Server error' }, 500); } return json(GAMIFICATION); }
-      if (p === '/notifications') return json({ notifications: [{ id: 1, kind: 'level_up', createdAt: new Date().toISOString(), read: false, data: { level: 5 }, actor: null }], unread: 1 });
+      if (p === '/notifications') return json({ notifications: [{ id: 1, kind: 'level_up', createdAt: new Date().toISOString(), read: false, data: { level: 5 }, actor: null }], hasMore: false, unread: 1 });
       if (p === '/notifications/unread') return json({ unread: 1 });
       return json({});
     });

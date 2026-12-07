@@ -3,6 +3,7 @@
 //   node learning-ui.cjs <baseUrl> <shotsDir>
 const assert = require('node:assert/strict');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
+const { profileFixture, srsSummaryFixture } = require('./fixtures.cjs');
 const [base, shots] = process.argv.slice(2);
 const HELLO = 'japanese-n5-unit-1-hello';
 const MIN = 60_000, DAY = 24 * 60 * MIN;
@@ -24,9 +25,9 @@ const NEW_INTERVALS = { again: 10 * MIN, hard: DAY, good: DAY, easy: 3 * DAY };
         const request = route.request(), url = new URL(request.url()), p = url.pathname.replace('/api', ''), method = request.method(), json = (data, status = 200) => route.fulfill({ status, json: data });
         if (p === '/site') return json({ registration_enabled: true, announcement: '', disabled: [] });
         if (p === '/units') return json({ units: [{ id: 'japanese-n5-unit-1', number: 1, title: 'Greetings', description: '', requiredLevel: 1, allowed: true, reasons: [], completedLessons: 1, totalLessons: 6, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 10, passPercent: 80, lessons: [lesson(HELLO, true), lesson('japanese-n5-unit-1-introductions', false)] }] });
-        if (p === '/profile/me') return json({ username: 'mika', display_name: 'Mika', level: 1, rank: 'Beginner', xp: 0, xpProgress: { progressPercent: 0, nextLevelXp: 100 }, current_streak: 2, longest_streak: 2, active_today: true, achievements_count: 0, daily_goal: 10 });
+        if (p === '/profile/me') return json(profileFixture({ current_streak: 2, longest_streak: 2, active_today: true }));
         if (p === '/srs/cards') { state.enrolments.push(request.postDataJSON().items); return json({ added: request.postDataJSON().items.length, ignored: 0 }); }
-        if (p === '/srs/summary') return json({ total: 30, newCards: 20, dueNow: 1, dueToday: 1, learned: 10, mature: 2, reviewedToday: 0, newToday: 2, dueTotal: 3 });
+        if (p === '/srs/summary') return json(srsSummaryFixture({ total: 30, newCards: 20, dueNow: 1, dueToday: 1, learned: 10, mature: 2, reviewedToday: 0, newToday: 2, dueTotal: 3 }));
         if (p === '/srs/queue') return json({ newLimit: 5, cards: [
           { itemType: 'vocabulary', itemId: HELLO + ':こんにちは', isNew: false, repetitions: 2, lapses: 1, intervals: { again: 10 * MIN, hard: 4 * DAY, good: 8 * DAY, easy: 10 * DAY } },
           { itemType: 'vocabulary', itemId: HELLO + ':no-longer-in-the-course', isNew: true, repetitions: 0, lapses: 0, intervals: NEW_INTERVALS },
@@ -62,8 +63,8 @@ const NEW_INTERVALS = { again: 10 * MIN, hard: DAY, good: DAY, easy: 3 * DAY };
           lessons: { completed: 7, weeks: Array.from({ length: 8 }, (_, i) => ({ week: `2026-09-${String(7 + i * 3).padStart(2, '0')}`, lessons: i % 3, averageScore: null })) },
           assessments: [{ unitId: 'japanese-n5-unit-1', level: 'N5', number: 1, title: 'Greetings & Introductions', bestScore: 90, isPassed: true }],
           kanji: { total: 137, mastered: 5, learning: 7, untested: 125 },
-          srs: { total: 30, newCards: 20, dueNow: 1, dueToday: 1, learned: 10, mature: 2, reviewedToday: 0, newToday: 2, dueTotal: 3, days: [{ day: '2026-10-26', reviews: 8, remembered: 6 }] },
-          mistakes: { open: 3, resolved: 4, bySource: { lesson: 1, review: 1, assessment: 1, mock_exam: 0 } },
+          srs: { ...srsSummaryFixture({ total: 30, newCards: 20, dueNow: 1, dueToday: 1, learned: 10, mature: 2, reviewedToday: 0, newToday: 2, dueTotal: 3 }), days: [{ day: '2026-10-26', reviews: 8, remembered: 6 }] },
+          mistakes: { open: 3, resolved: 4, bySource: { lesson: 1, review: 1, assessment: 1, mock_exam: 0, kana: 0, kanji: 0 } },
           mockExams: [{ id: 1, level: 'N5', correct: 30, total: 36, percent: 83, passed: true, timedOut: false, sections: [], createdAt: '2026-10-20T10:00:00Z' }],
           practice: [{ kind: 'listening', sessions: 3, answered: 30, correct: 24 }], speaking: [] });
         if (p === '/statistics') return json({ totalCorrect: 0, totalWrong: 0, totalAnswers: 0, accuracy: 0, hiragana: { totalCorrect: 0, totalWrong: 0, totalAnswers: 0, accuracy: 0, characters: [] }, katakana: { totalCorrect: 0, totalWrong: 0, totalAnswers: 0, accuracy: 0, characters: [] }, english: null });
@@ -138,7 +139,7 @@ const NEW_INTERVALS = { again: 10 * MIN, hard: DAY, good: DAY, easy: 3 * DAY };
     await page.getByRole('button', { name: 'Practise 2 questions →' }).click();
     const practice = page.locator('section[aria-label="Practice question"]');
     for (let i = 0; i < 2; i++) {
-      const prompt = await practice.locator('p[lang="ja"]').first().innerText();
+      const prompt = await practice.locator('[lang="ja"]').first().innerText();
       const right = prompt.includes('evening') ? 'こんばんは' : 'こんにちは';
       await practice.getByRole('button', { name: right, exact: true }).click();
       await practice.getByRole('status').waitFor();

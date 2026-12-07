@@ -39,7 +39,7 @@ const iso = minutesAgo => new Date(Date.now() - minutesAgo * 60_000).toISOString
       if (p === '/site') return json({ registration_enabled: true, announcement: '', disabled: [] });
       if (p === '/auth/login') return json({ token, user: { id: 1, username: 'kai', email: 'kai@example.com', role: 'learner' } });
       if (p === '/inbox') return json({ direct: 0, support: 0, total: 0, friendRequests: 0, notifications: state.notes.filter(n => !n.read).length });
-      if (p === '/profile/me') return json({ username: 'kai', display_name: 'Kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { progressPercent: 0, nextLevelXp: 100 } });
+      if (p === '/profile/me') return json({ username: 'kai', display_name: 'Kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 } });
       if (p === '/units') return json({ units: [] });
       if (p === '/friends') return json({ friends: [], incoming: [], outgoing: [] });
       if (p === '/friends/leaderboard') return json(board);

@@ -33,7 +33,7 @@ export const unit: UnitSource = {
       pattern: "have + object + past participle (someone else does it for you) · I repaired it (I did it myself)",
       explanation: {
         english: "When you pay or ask someone else to do a job, use have + the object + the past participle: I had my phone repaired. We're having the kitchen painted. Compare: I repaired my phone means you did it yourself. Vietnamese “đi sửa điện thoại” doesn't say who does the work, but English does. The tense goes on have.",
-        vietnamese: "Khi bạn trả tiền hoặc nhờ người khác làm việc gì, dùng have + tân ngữ + quá khứ phân từ: I had my phone repaired. We're having the kitchen painted. So sánh: I repaired my phone nghĩa là bạn tự sửa. “Đi sửa điện thoại” trong tiếng Việt không nói ai làm, nhưng tiếng Anh thì có. Thì được chia ở động từ have.",
+        vietnamese: "Khi trả tiền hoặc nhờ người khác làm một việc, dùng have + tân ngữ + quá khứ phân từ: I had my phone repaired. We're having the kitchen painted. So sánh: I repaired my phone nghĩa là bạn tự sửa. Tiếng Việt “đi sửa điện thoại” không nói ai làm, nhưng tiếng Anh thì có. Thì của câu được chia ở have.",
       },
       examples: [
         { english: "I'm having my hair cut this afternoon.", vietnamese: "Chiều nay tôi đi cắt tóc." },
@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "get + object + past participle (informal) · have / get + object + past participle (something bad happened to you)",
       explanation: {
         english: "In everyday speech, get works like have: I need to get my screen replaced. The same pattern describes bad things other people did to you: I had my bag stolen on the bus. She had her account hacked. The subject didn't want it or do it; it just happened to them.",
-        vietnamese: "Trong văn nói hằng ngày, get dùng giống have: I need to get my screen replaced. Cấu trúc này cũng dùng để kể điều xấu người khác gây ra cho bạn: I had my bag stolen on the bus. She had her account hacked. Chủ ngữ không muốn và không làm việc đó; nó chỉ xảy ra với họ.",
+        vietnamese: "Trong văn nói hằng ngày, get dùng giống have: I need to get my screen replaced. Cấu trúc này cũng diễn tả điều không hay người khác gây ra cho bạn: I had my bag stolen on the bus. She had her account hacked. Chủ ngữ không muốn và không làm việc đó; nó chỉ xảy ra với họ.",
       },
       examples: [
         { english: "Where can I get my laptop fixed?", vietnamese: "Tôi có thể sửa máy tính xách tay ở đâu?" },
@@ -108,7 +108,7 @@ export const unit: UnitSource = {
       pattern: "It is said / believed / thought / estimated / known + that + clause",
       explanation: {
         english: "To report a general belief without saying who holds it, use It + passive reporting verb + that: It is believed that the temple is 1,000 years old. It was thought that the Earth was flat. This is common in science writing and the news. Vietnamese “người ta nói rằng” is It is said that, not People are said that.",
-        vietnamese: "Để thuật lại một niềm tin chung mà không nói ai tin, dùng It + động từ tường thuật ở bị động + that: It is believed that the temple is 1,000 years old. It was thought that the Earth was flat. Cách này phổ biến trong văn khoa học và tin tức. “Người ta nói rằng” là It is said that, không phải People are said that.",
+        vietnamese: "Để thuật lại một niềm tin chung mà không nói ai nghĩ vậy, dùng It + động từ tường thuật ở dạng bị động + that: It is believed that the temple is 1,000 years old. It was thought that the Earth was flat. Cấu trúc này phổ biến trong văn khoa học và tin tức. “Người ta nói rằng” trong tiếng Việt là It is said that, không phải People are said that.",
       },
       examples: [
         { english: "It is estimated that the city has 8 million motorbikes.", vietnamese: "Ước tính thành phố có 8 triệu xe máy." },
@@ -116,14 +116,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "People are said that coffee helps you think.", right: "It is said that coffee helps you think.",
-        why: { english: "Use It is said that. People are said that is not English.", vietnamese: "Dùng It is said that. People are said that không đúng ngữ pháp." },
+        why: { english: "Use It is said that. People are said that is not English.", vietnamese: "Dùng It is said that. People are said that không đúng tiếng Anh." },
       },
     }, {
       title: "He is believed to…",
       pattern: "subject + is said / believed / thought + to + verb (now) · + to have + past participle (earlier)",
       explanation: {
         english: "You can also start with the person or thing: The temple is believed to be 1,000 years old. For something that happened earlier than the believing, use to have + past participle: The ship is thought to have sunk in 1890. The singer is said to have left the band.",
-        vietnamese: "Bạn cũng có thể bắt đầu bằng người hoặc vật: The temple is believed to be 1,000 years old. Với việc xảy ra trước thời điểm tin, dùng to have + quá khứ phân từ: The ship is thought to have sunk in 1890. The singer is said to have left the band.",
+        vietnamese: "Cũng có thể bắt đầu bằng người hoặc vật được nói đến: The temple is believed to be 1,000 years old. Với việc xảy ra trước thời điểm người ta tin, dùng to have + quá khứ phân từ: The ship is thought to have sunk in 1890. The singer is said to have left the band.",
       },
       examples: [
         { english: "The animal is thought to be extinct.", vietnamese: "Loài vật này được cho là đã tuyệt chủng." },
@@ -131,7 +131,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "The ship is believed to sink in 1912.", right: "The ship is believed to have sunk in 1912.",
-        why: { english: "For an earlier event, use to have + past participle.", vietnamese: "Với sự việc xảy ra trước, dùng to have + quá khứ phân từ." },
+        why: { english: "For an earlier event, use to have + past participle.", vietnamese: "Với việc xảy ra trước đó, dùng to have + quá khứ phân từ." },
       },
     }],
     examples: [
@@ -183,7 +183,7 @@ export const unit: UnitSource = {
       pattern: "verb: back up, log in, set up (two words) · noun / adjective: a backup, your login, the setup (one word)",
       explanation: {
         english: "Many tech words exist as a phrasal verb and as a noun. The verb is two words: I back up my files every week. The noun or adjective is usually one word: Do you have a backup? Enter your login details. The setup was easy. If it comes after to, will, can or I, it's the verb, so write two words.",
-        vietnamese: "Nhiều từ công nghệ vừa là cụm động từ vừa là danh từ. Động từ viết thành hai từ: I back up my files every week. Danh từ hoặc tính từ thường viết liền: Do you have a backup? Enter your login details. The setup was easy. Nếu từ đứng sau to, will, can hoặc I thì đó là động từ, nên viết hai từ.",
+        vietnamese: "Nhiều từ về công nghệ vừa là cụm động từ vừa là danh từ. Động từ viết thành hai từ: I back up my files every week. Danh từ hoặc tính từ thường viết liền một từ: Do you have a backup? Enter your login details. The setup was easy. Nếu đứng sau to, will, can hoặc I, đó là động từ, nên viết thành hai từ.",
       },
       examples: [
         { english: "Keep a backup on an external drive.", vietnamese: "Hãy giữ một bản sao lưu trên ổ cứng ngoài." },
@@ -191,14 +191,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I need to backup my files.", right: "I need to back up my files.",
-        why: { english: "After to, you need the verb, which is two words.", vietnamese: "Sau to cần động từ, mà động từ thì viết thành hai từ." },
+        why: { english: "After to, you need the verb, which is two words.", vietnamese: "Sau to cần động từ, viết thành hai từ." },
       },
     }, {
       title: "Remember, forget, stop",
       pattern: "remember / forget + to + verb (a job to do) · remember / forget + -ing (a memory) · stop + -ing (quit) / stop + to + verb (pause to do)",
       explanation: {
         english: "Some verbs change meaning with to or -ing. Remember to back up = don't forget this job. I remember backing it up = I have a memory of doing it. Don't forget to log out. I'll never forget seeing my first computer. Stop using your phone = quit. He stopped to answer his phone = he paused in order to answer.",
-        vietnamese: "Một số động từ đổi nghĩa khi đi với to hoặc -ing. Remember to back up = đừng quên việc này. I remember backing it up = tôi nhớ là đã làm việc đó. Don't forget to log out. I'll never forget seeing my first computer. Stop using your phone = thôi dùng. He stopped to answer his phone = anh ấy dừng lại để nghe máy.",
+        vietnamese: "Một số động từ đổi nghĩa khi đi với to V hoặc V-ing. Remember to back up = đừng quên làm việc này. I remember backing it up = tôi nhớ là đã làm việc đó. Don't forget to log out. I'll never forget seeing my first computer. Stop using your phone = thôi không dùng nữa. He stopped to answer his phone = anh ấy dừng lại để nghe điện thoại.",
       },
       examples: [
         { english: "Remember to plug in your laptop tonight.", vietnamese: "Nhớ cắm sạc máy tính tối nay nhé." },
@@ -206,7 +206,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Remember backing up your work before you leave.", right: "Remember to back up your work before you leave.",
-        why: { english: "For a job you must do, use remember to + verb.", vietnamese: "Với việc cần làm, dùng remember to + động từ." },
+        why: { english: "For a job you must do, use remember to + verb.", vietnamese: "Với việc phải làm, dùng remember to + động từ." },
       },
     }],
     examples: [
@@ -258,7 +258,7 @@ export const unit: UnitSource = {
       pattern: "verb → noun: -tion (invent → invention) · -ment (develop → development) · -y (discover → discovery) · adjective → noun: -ity (able → ability) · -ness (kind → kindness) · -cy (accurate → accuracy)",
       explanation: {
         english: "Suffixes change a word's class. To make nouns from verbs, add -tion / -sion, -ment or sometimes -y: solve → solution, improve → improvement, discover → discovery. From adjectives, add -ity, -ness or -cy: possible → possibility, aware → awareness, accurate → accuracy. After a, the or an adjective, you need the noun.",
-        vietnamese: "Hậu tố thay đổi từ loại. Để tạo danh từ từ động từ, thêm -tion / -sion, -ment hoặc đôi khi -y: solve → solution, improve → improvement, discover → discovery. Từ tính từ, thêm -ity, -ness hoặc -cy: possible → possibility, aware → awareness, accurate → accuracy. Sau a, the hoặc một tính từ thì cần danh từ.",
+        vietnamese: "Hậu tố làm thay đổi từ loại. Để tạo danh từ từ động từ, thêm -tion / -sion, -ment hoặc đôi khi -y: solve → solution, improve → improvement, discover → discovery. Từ tính từ, thêm -ity, -ness hoặc -cy: possible → possibility, aware → awareness, accurate → accuracy. Sau a, the hoặc một tính từ, cần dùng danh từ.",
       },
       examples: [
         { english: "Electricity was one of the greatest inventions.", vietnamese: "Điện là một trong những phát minh vĩ đại nhất." },
@@ -273,7 +273,7 @@ export const unit: UnitSource = {
       pattern: "-ful (with: useful) · -less (without: useless) · -ive (effective) · -al (natural) · -ic (scientific)",
       explanation: {
         english: "To make adjectives, add -ful (having it) or -less (without it): useful / useless, careful / careless. Others take -ive, -al or -ic: effect → effective, nature → natural, science → scientific. Before a noun, or after be, you need the adjective, not the noun.",
-        vietnamese: "Để tạo tính từ, thêm -ful (có) hoặc -less (không có): useful / useless, careful / careless. Một số khác thêm -ive, -al hoặc -ic: effect → effective, nature → natural, science → scientific. Trước danh từ, hoặc sau be, cần tính từ chứ không phải danh từ.",
+        vietnamese: "Để tạo tính từ, thêm -ful (có) hoặc -less (không có): useful / useless, careful / careless. Các từ khác dùng -ive, -al hoặc -ic: effect → effective, nature → natural, science → scientific. Trước danh từ, hoặc sau be, cần dùng tính từ, không dùng danh từ.",
       },
       examples: [
         { english: "The old charger is useless now.", vietnamese: "Bộ sạc cũ giờ vô dụng rồi." },
@@ -333,7 +333,7 @@ export const unit: UnitSource = {
       pattern: "Furthermore, / Moreover, / What's more, / In addition, + sentence · In addition to / As well as + noun or -ing",
       explanation: {
         english: "To add another point, start a new sentence with Furthermore, Moreover or In addition (formal), or What's more (less formal), followed by a comma. In addition to and as well as are prepositions, so they take a noun or -ing: In addition to saving time, it saves money.",
-        vietnamese: "Để thêm một ý, bắt đầu câu mới bằng Furthermore, Moreover hoặc In addition (trang trọng), hay What's more (ít trang trọng hơn), kèm dấu phẩy. In addition to và as well as là giới từ, nên đi với danh từ hoặc -ing: In addition to saving time, it saves money.",
+        vietnamese: "Để thêm một ý, mở đầu câu mới bằng Furthermore, Moreover hoặc In addition (trang trọng), hoặc What's more (ít trang trọng hơn), kèm dấu phẩy. In addition to và as well as là giới từ, nên đi với danh từ hoặc V-ing: In addition to saving time, it saves money.",
       },
       examples: [
         { english: "Electric bikes are quiet. Furthermore, they don't pollute.", vietnamese: "Xe đạp điện êm. Hơn nữa, chúng không gây ô nhiễm." },
@@ -341,14 +341,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "In addition to save time, online banking is safe.", right: "In addition to saving time, online banking is safe.",
-        why: { english: "To is a preposition here, so use -ing.", vietnamese: "To ở đây là giới từ, nên dùng -ing." },
+        why: { english: "To is a preposition here, so use -ing.", vietnamese: "Ở đây to là giới từ, nên dùng V-ing." },
       },
     }, {
       title: "Results and causes",
       pattern: "result: As a result, / Therefore, / Consequently, + sentence · cause: because + clause · due to / because of + noun",
       explanation: {
         english: "To give a result, use As a result, Therefore or Consequently at the start of a sentence. To give a cause, use because with a full clause, but due to or because of with a noun: because it was raining / due to the rain. Don't put a subject and verb after due to.",
-        vietnamese: "Để nêu kết quả, dùng As a result, Therefore hoặc Consequently ở đầu câu. Để nêu nguyên nhân, dùng because với cả mệnh đề, nhưng due to hoặc because of với danh từ: because it was raining / due to the rain. Đừng đặt chủ ngữ và động từ sau due to.",
+        vietnamese: "Để nêu kết quả, dùng As a result, Therefore hoặc Consequently ở đầu câu. Để nêu nguyên nhân, dùng because với một mệnh đề đầy đủ, nhưng due to hoặc because of với danh từ: because it was raining / due to the rain. Không đặt chủ ngữ và động từ sau due to.",
       },
       examples: [
         { english: "People shop online more. Therefore, many shops have closed.", vietnamese: "Người ta mua sắm trực tuyến nhiều hơn. Do đó, nhiều cửa hàng đã đóng cửa." },
@@ -405,7 +405,7 @@ export const unit: UnitSource = {
       pattern: "I had my phone repaired · It is said that… / is believed to have… · back up (verb) / a backup (noun) · remember to do · a discovery / successful · due to + noun",
       explanation: {
         english: "Check these: have + object + past participle when someone else does it, or when something bad happens to you; It is said that + clause, or subject + is believed to be / to have + past participle; phrasal verbs are two words, nouns one; remember to do a job, remember doing a memory; use the right word class after a or be; in addition to and due to take a noun or -ing, because takes a clause.",
-        vietnamese: "Hãy kiểm tra: have + tân ngữ + quá khứ phân từ khi người khác làm giúp, hoặc khi điều xấu xảy ra với bạn; It is said that + mệnh đề, hoặc chủ ngữ + is believed to be / to have + quá khứ phân từ; cụm động từ viết hai từ, danh từ viết liền; remember to làm một việc, remember -ing là một kỷ niệm; dùng đúng từ loại sau a hoặc be; in addition to và due to đi với danh từ hoặc -ing, because đi với mệnh đề.",
+        vietnamese: "Hãy kiểm tra: have + tân ngữ + quá khứ phân từ khi người khác làm giúp, hoặc khi điều không hay xảy ra với bạn; It is said that + mệnh đề, hoặc chủ ngữ + is believed to be / to have + quá khứ phân từ; cụm động từ viết hai từ, danh từ viết liền; remember to làm một việc, remember V-ing là nhớ lại; dùng đúng từ loại sau a hoặc be; in addition to và due to đi với danh từ hoặc V-ing, because đi với mệnh đề.",
       },
       examples: [
         { english: "I had the data backed up before the upgrade.", vietnamese: "Tôi đã cho sao lưu dữ liệu trước khi nâng cấp." },

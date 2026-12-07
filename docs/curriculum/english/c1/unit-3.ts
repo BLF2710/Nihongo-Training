@@ -33,7 +33,7 @@ export const unit: UnitSource = {
       pattern: "was / were going to + base verb (a plan in the past, often one that didn't happen)",
       explanation: {
         english: "To talk about a past plan, use was or were going to + base verb. Often the plan changed, so a but clause follows: I was going to call you, but my phone died. We were going to launch in May, but the prototype failed. Will cannot look back like this.",
-        vietnamese: "Để nói về một kế hoạch trong quá khứ, dùng was hoặc were going to + động từ nguyên mẫu. Thường kế hoạch đó đã thay đổi, nên theo sau là mệnh đề but: I was going to call you, but my phone died. We were going to launch in May, but the prototype failed. Will không dùng để nhìn lại quá khứ như vậy.",
+        vietnamese: "Để nói về một kế hoạch trong quá khứ, dùng was hoặc were going to + động từ nguyên mẫu. Kế hoạch thường đã thay đổi, nên theo sau hay có mệnh đề với but: I was going to call you, but my phone died. We were going to launch in May, but the prototype failed. Will không thể dùng để nhìn lại quá khứ như vậy.",
       },
       examples: [
         { english: "She was going to study medicine, but she chose physics.", vietnamese: "Cô ấy định học y, nhưng lại chọn vật lý." },
@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "past verb + that + subject + would + verb · was about to / was on the verge of + -ing (very soon after)",
       explanation: {
         english: "After a past verb like knew, thought or said, use would for what was in the future at that time: I knew she would succeed. For something that was just going to happen, use was about to + verb, or was on the verge of + -ing / noun: We were on the verge of giving up when the data came in.",
-        vietnamese: "Sau động từ quá khứ như knew, thought hoặc said, dùng would cho điều là tương lai tại thời điểm đó: I knew she would succeed. Với điều sắp xảy ra ngay, dùng was about to + động từ, hoặc was on the verge of + -ing / danh từ: We were on the verge of giving up when the data came in.",
+        vietnamese: "Sau động từ quá khứ như knew, thought hoặc said, dùng would cho điều nằm trong tương lai tính từ lúc đó (tương lai trong quá khứ): I knew she would succeed. Với điều sắp xảy ra ngay, dùng was about to + động từ, hoặc was on the verge of + V-ing / danh từ: We were on the verge of giving up when the data came in.",
       },
       examples: [
         { english: "Nobody foresaw that the discovery would change medicine.", vietnamese: "Không ai lường trước được phát hiện đó sẽ thay đổi y học." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I knew that she will win the prize.", right: "I knew that she would win the prize.",
-        why: { english: "After a past verb, will becomes would.", vietnamese: "Sau động từ quá khứ, will đổi thành would." },
+        why: { english: "After a past verb, will becomes would.", vietnamese: "Sau động từ quá khứ, will chuyển thành would." },
       },
     }],
     examples: [
@@ -108,7 +108,7 @@ export const unit: UnitSource = {
       pattern: "vital / essential / important / imperative + that + subject + base verb · insist / demand / recommend / require / urge + that + subject + base verb",
       explanation: {
         english: "After words of necessity and demand, formal English uses the base verb for every subject, with no -s and no past form: It's vital that she be told. The committee insisted that he resign. The negative is not + base verb: We recommend that it not be used. British English also often uses should: It's vital that she should be told.",
-        vietnamese: "Sau các từ chỉ sự cần thiết và yêu cầu, tiếng Anh trang trọng dùng động từ nguyên mẫu cho mọi chủ ngữ, không thêm -s và không chia quá khứ: It's vital that she be told. The committee insisted that he resign. Phủ định là not + động từ nguyên mẫu: We recommend that it not be used. Tiếng Anh-Anh cũng hay dùng should: It's vital that she should be told.",
+        vietnamese: "Sau các từ chỉ sự cần thiết và yêu cầu, tiếng Anh trang trọng dùng động từ nguyên mẫu cho mọi chủ ngữ (thể giả định), không thêm -s và không chia quá khứ: It's vital that she be told. The committee insisted that he resign. Phủ định là not + động từ nguyên mẫu: We recommend that it not be used. Tiếng Anh - Anh cũng hay dùng should: It's vital that she should be told.",
       },
       examples: [
         { english: "The ethics board demanded that the trial be stopped.", vietnamese: "Hội đồng đạo đức yêu cầu dừng thử nghiệm." },
@@ -123,7 +123,7 @@ export const unit: UnitSource = {
       pattern: "It's (high / about) time + subject + past simple · would rather + subject + past simple (present meaning)",
       explanation: {
         english: "It's time and it's high time are followed by the past simple with a present meaning, showing that something should already be happening: It's high time we invested in clean energy. Would rather + another person also takes the past simple: I'd rather you didn't smoke here. With no new subject, would rather takes the base verb: I'd rather stay.",
-        vietnamese: "It's time và it's high time đi với quá khứ đơn nhưng mang nghĩa hiện tại, cho thấy lẽ ra việc đó phải diễn ra rồi: It's high time we invested in clean energy. Would rather + một người khác cũng đi với quá khứ đơn: I'd rather you didn't smoke here. Nếu không có chủ ngữ mới, would rather đi với động từ nguyên mẫu: I'd rather stay.",
+        vietnamese: "It's time và it's high time đi với quá khứ đơn nhưng mang nghĩa hiện tại, cho thấy điều đó lẽ ra phải đang diễn ra rồi: It's high time we invested in clean energy. Would rather + một người khác cũng đi với quá khứ đơn: I'd rather you didn't smoke here. Khi không có chủ ngữ mới, would rather đi với động từ nguyên mẫu: I'd rather stay.",
       },
       examples: [
         { english: "It's about time the government regulated this industry.", vietnamese: "Đã đến lúc chính phủ phải quản lý ngành này." },
@@ -131,7 +131,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "It's high time we start taking this seriously.", right: "It's high time we started taking this seriously.",
-        why: { english: "It's high time is followed by the past simple.", vietnamese: "It's high time đi với quá khứ đơn." },
+        why: { english: "It's high time is followed by the past simple.", vietnamese: "It's high time đi với thì quá khứ đơn." },
       },
     }],
     examples: [
@@ -183,7 +183,7 @@ export const unit: UnitSource = {
       pattern: "be opposed to / object to / be in favour of / be against + noun or verb-ing",
       explanation: {
         english: "In these phrases, to and of are prepositions, so a verb after them takes -ing: Many people are opposed to cloning animals. I object to being used as a guinea pig. She's in favour of regulating AI. Don't use the base verb after opposed to or object to.",
-        vietnamese: "Trong các cụm này, to và of là giới từ, nên động từ đứng sau phải ở dạng -ing: Many people are opposed to cloning animals. I object to being used as a guinea pig. She's in favour of regulating AI. Đừng dùng động từ nguyên mẫu sau opposed to hay object to.",
+        vietnamese: "Trong các cụm này, to và of là giới từ, nên động từ theo sau ở dạng V-ing: Many people are opposed to cloning animals. I object to being used as a guinea pig. She's in favour of regulating AI. Không dùng động từ nguyên mẫu sau opposed to hay object to.",
       },
       examples: [
         { english: "Most of the public are in favour of banning human cloning.", vietnamese: "Phần lớn công chúng ủng hộ việc cấm nhân bản vô tính người." },
@@ -191,14 +191,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Many people are opposed to clone animals.", right: "Many people are opposed to cloning animals.",
-        why: { english: "To is a preposition here, so use -ing.", vietnamese: "To ở đây là giới từ, nên dùng -ing." },
+        why: { english: "To is a preposition here, so use -ing.", vietnamese: "Ở đây to là giới từ, nên dùng V-ing." },
       },
     }, {
       title: "Framing the debate",
       pattern: "The question is whether… · It is debatable whether… · There is no consensus on whether…",
       explanation: {
         english: "To present an ethical question without taking sides, use whether: The question is whether the benefits justify the risks. It is debatable whether animal testing is necessary. Don't add that before whether.",
-        vietnamese: "Để nêu một câu hỏi đạo đức mà không đứng về phía nào, dùng whether: The question is whether the benefits justify the risks. It is debatable whether animal testing is necessary. Đừng thêm that trước whether.",
+        vietnamese: "Để nêu một vấn đề đạo đức mà không đứng về phía nào, dùng whether: The question is whether the benefits justify the risks. It is debatable whether animal testing is necessary. Không thêm that trước whether.",
       },
       examples: [
         { english: "The real question is whether we should edit human genes at all.", vietnamese: "Câu hỏi thực sự là liệu chúng ta có nên chỉnh sửa gen người hay không." },
@@ -258,7 +258,7 @@ export const unit: UnitSource = {
       pattern: "needn't have + past participle (you did it, but it wasn't necessary) · didn't need to + verb (it wasn't necessary; usually you didn't do it)",
       explanation: {
         english: "Both say something wasn't necessary in the past, but they tell different stories. You needn't have worried means you did worry, and it was a waste. I didn't need to wait means waiting wasn't necessary, and usually I didn't wait. Needn't have has no to.",
-        vietnamese: "Cả hai đều nói điều gì đó không cần thiết trong quá khứ, nhưng kể những câu chuyện khác nhau. You needn't have worried nghĩa là bạn đã lo, và điều đó là thừa. I didn't need to wait nghĩa là không cần đợi, và thường thì tôi đã không đợi. Needn't have không có to.",
+        vietnamese: "Cả hai đều nói một việc trong quá khứ là không cần thiết, nhưng ý nghĩa khác nhau. You needn't have worried nghĩa là bạn đã lo lắng, và điều đó là thừa. I didn't need to wait nghĩa là không cần chờ, và thường là tôi đã không chờ. Needn't have không có to.",
       },
       examples: [
         { english: "I needn't have brought so much food. Nobody was hungry.", vietnamese: "Lẽ ra tôi không cần mang nhiều đồ ăn thế. Chẳng ai đói cả." },
@@ -273,7 +273,7 @@ export const unit: UnitSource = {
       pattern: "be bound to + verb (= certain to) · There's no point (in) + verb-ing (= it's useless)",
       explanation: {
         english: "Be bound to says something is certain to happen: The results are bound to cause debate. There's no point in + -ing says an action is useless: There's no point in worrying about it now. In can be left out, but the verb is always -ing.",
-        vietnamese: "Be bound to nói điều gì đó chắc chắn sẽ xảy ra: The results are bound to cause debate. There's no point in + -ing nói một hành động là vô ích: There's no point in worrying about it now. Có thể bỏ in, nhưng động từ luôn ở dạng -ing.",
+        vietnamese: "Be bound to nói điều gì chắc chắn sẽ xảy ra: The results are bound to cause debate. There's no point in + V-ing nói một việc là vô ích: There's no point in worrying about it now. Có thể bỏ in, nhưng động từ luôn ở dạng V-ing.",
       },
       examples: [
         { english: "If you don't double-check, you're bound to make a mistake.", vietnamese: "Nếu bạn không kiểm tra lại, bạn chắc chắn sẽ mắc lỗi." },
@@ -281,7 +281,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "There's no point to complain now.", right: "There's no point (in) complaining now.",
-        why: { english: "No point is followed by (in) + -ing.", vietnamese: "No point đi với (in) + -ing." },
+        why: { english: "No point is followed by (in) + -ing.", vietnamese: "No point đi với (in) + V-ing." },
       },
     }],
     examples: [
@@ -333,7 +333,7 @@ export const unit: UnitSource = {
       pattern: "clause, albeit + adjective / adverb / noun phrase (no subject + verb after albeit)",
       explanation: {
         english: "Albeit means although, but it is followed by a short phrase, not a full clause: The results were positive, albeit limited. The economy grew, albeit slowly. It was a success, albeit a small one. For a full clause, use although instead.",
-        vietnamese: "Albeit nghĩa là although, nhưng theo sau là một cụm ngắn, không phải mệnh đề đầy đủ: The results were positive, albeit limited. The economy grew, albeit slowly. It was a success, albeit a small one. Với mệnh đề đầy đủ, hãy dùng although.",
+        vietnamese: "Albeit nghĩa là although, nhưng theo sau là một cụm ngắn, không phải mệnh đề đầy đủ: The results were positive, albeit limited. The economy grew, albeit slowly. It was a success, albeit a small one. Với mệnh đề đầy đủ, dùng although.",
       },
       examples: [
         { english: "The vaccine was effective, albeit only for a few months.", vietnamese: "Vắc-xin có hiệu quả, dù chỉ trong vài tháng." },
@@ -341,14 +341,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "The experiment worked, albeit it was very slow.", right: "The experiment worked, albeit very slowly.",
-        why: { english: "Albeit takes a phrase, not subject + verb. Use although for a clause.", vietnamese: "Albeit đi với một cụm, không đi với chủ ngữ + động từ. Với mệnh đề, dùng although." },
+        why: { english: "Albeit takes a phrase, not subject + verb. Use although for a clause.", vietnamese: "Albeit đi với cụm từ, không đi với chủ ngữ + động từ. Với mệnh đề, dùng although." },
       },
     }, {
       title: "Despite the fact that, nonetheless, granted",
       pattern: "Despite / In spite of the fact that + clause, … · Sentence. Nonetheless / Even so, … · Granted, …, but …",
       explanation: {
         english: "Despite and in spite of take a noun, but add the fact that to use a full clause: Despite the fact that the trial was small, the results were clear. Nonetheless and even so begin a new sentence. Granted concedes a point before a but clause. Don't add but after a despite clause: one linking word is enough.",
-        vietnamese: "Despite và in spite of đi với danh từ, nhưng thêm the fact that để dùng mệnh đề đầy đủ: Despite the fact that the trial was small, the results were clear. Nonetheless và even so đứng đầu câu mới. Granted thừa nhận một ý trước mệnh đề but. Đừng thêm but sau mệnh đề despite: một từ nối là đủ.",
+        vietnamese: "Despite và in spite of đi với danh từ, nhưng thêm the fact that để dùng mệnh đề đầy đủ: Despite the fact that the trial was small, the results were clear. Nonetheless và even so mở đầu câu mới. Granted thừa nhận một ý trước mệnh đề với but. Không thêm but sau mệnh đề despite: một từ nối là đủ.",
       },
       examples: [
         { english: "Granted, the study has limits, but its conclusions are sound.", vietnamese: "Đành rằng nghiên cứu có những giới hạn, nhưng kết luận của nó vững chắc." },
@@ -405,7 +405,7 @@ export const unit: UnitSource = {
       pattern: "was going to (a changed plan) / knew she would · vital that she be · It's high time we went · opposed to cloning / The question is whether · needn't have worried / didn't need to · albeit slowly / despite the fact that",
       explanation: {
         english: "Check these: use was going to for a past plan and would after a past verb; after vital, essential, insist and recommend that, use the base verb for every subject, and the past simple after it's high time and would rather + subject; opposed to and object to take -ing, and whether stands alone; needn't have + past participle means you did it unnecessarily, didn't need to usually means you didn't; albeit takes a phrase, and despite the fact that takes a clause without but.",
-        vietnamese: "Hãy kiểm tra: dùng was going to cho kế hoạch trong quá khứ và would sau động từ quá khứ; sau vital, essential, insist và recommend that, dùng động từ nguyên mẫu cho mọi chủ ngữ, và quá khứ đơn sau it's high time và would rather + chủ ngữ; opposed to và object to đi với -ing, và whether đứng một mình; needn't have + quá khứ phân từ nghĩa là đã làm một cách không cần thiết, didn't need to thường nghĩa là đã không làm; albeit đi với một cụm, và despite the fact that đi với mệnh đề không có but.",
+        vietnamese: "Hãy kiểm tra: dùng was going to cho kế hoạch trong quá khứ và would sau động từ quá khứ; sau vital, essential, insist và recommend that, dùng động từ nguyên mẫu cho mọi chủ ngữ, và quá khứ đơn sau it's high time và would rather + chủ ngữ; opposed to và object to đi với V-ing, whether đứng một mình; needn't have + quá khứ phân từ là đã làm một việc không cần thiết, didn't need to thường là đã không làm; albeit đi với cụm từ, despite the fact that đi với mệnh đề và không có but.",
       },
       examples: [
         { english: "It was vital that the breakthrough be confirmed, albeit quietly at first.", vietnamese: "Điều sống còn là bước đột phá phải được xác nhận, dù ban đầu chỉ âm thầm." },

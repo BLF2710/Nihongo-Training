@@ -10,9 +10,7 @@ import { sample, shuffle } from "./random.ts";
 
 export type EnglishSkill = "listening" | "speaking";
 export type EnglishSkillSection = "vocabulary" | "sentences" | "dialogue" | "reading";
-export const ENGLISH_SKILL_SECTIONS: readonly { key: EnglishSkillSection; label: string }[] = [
-  { key: "vocabulary", label: "Words" }, { key: "sentences", label: "Sentences" }, { key: "dialogue", label: "Conversations" }, { key: "reading", label: "Readings" },
-];
+export const ENGLISH_SKILL_SECTIONS: readonly EnglishSkillSection[] = ["vocabulary", "sentences", "dialogue", "reading"];
 export const ENGLISH_ROUND_SIZE = 10;
 const CHOICES = 4;
 /** A reading's sentence short enough to say in one go, and long enough to be worth saying. */
@@ -33,7 +31,9 @@ export type EnglishSkillMaterial = { words: readonly Item[]; sentences: readonly
 
 /** Hear `audio` (one line after another), then pick `answer` from `choices`. `reveal` is shown once answered; a
  *  `gapSentence` (a reading's sentence with a gap) is shown under the question. */
-export type EnglishListeningExercise = { id: string; audio: readonly string[]; question: string; gapSentence?: string; choices: readonly string[]; answer: string; areChoicesEnglish: boolean; reveal: readonly Bilingual[] };
+/** What a listening exercise asks; the page words it in the interface language. */
+export type EnglishListeningQuestion = { kind: "word-meaning" } | { kind: "sentence-meaning" } | { kind: "reply"; speaker: string } | { kind: "gap" };
+export type EnglishListeningExercise = { id: string; audio: readonly string[]; question: EnglishListeningQuestion; gapSentence?: string; choices: readonly string[]; answer: string; areChoicesEnglish: boolean; reveal: readonly Bilingual[] };
 /** Say `target`; in a conversation `lead` is the other speaker's line, and `speaker` is who answers. A reading's
  *  sentence has no translation, only its `source`. */
 export type EnglishSpeakingExercise = { id: string; target: string; vietnamese?: string; source?: string; lead?: DialogueLine; speaker?: string };
@@ -80,7 +80,7 @@ function choicesFor(answer: string, pool: readonly string[], random: () => numbe
   return shuffle([answer, ...sample([...new Set(pool)].filter(option => option !== answer), CHOICES - 1, random)], random);
 }
 
-function meaningExercises(items: readonly Item[], question: string, random: () => number): EnglishListeningExercise[] {
+function meaningExercises(items: readonly Item[], question: EnglishListeningQuestion, random: () => number): EnglishListeningExercise[] {
   const meanings = items.map(item => item.vietnamese);
   return sample(items, ENGLISH_ROUND_SIZE, random).map(item => ({
     id: item.id, audio: [item.english], question, areChoicesEnglish: false,
@@ -89,12 +89,12 @@ function meaningExercises(items: readonly Item[], question: string, random: () =
 }
 
 export function buildEnglishListeningRound(material: EnglishSkillMaterial, section: EnglishSkillSection, random: () => number = Math.random): EnglishListeningExercise[] {
-  if (section === "vocabulary") return meaningExercises(material.words, "What does this mean?", random);
-  if (section === "sentences") return meaningExercises(material.sentences, "What does this sentence mean?", random);
+  if (section === "vocabulary") return meaningExercises(material.words, { kind: "word-meaning" }, random);
+  if (section === "sentences") return meaningExercises(material.sentences, { kind: "sentence-meaning" }, random);
   if (section === "reading") return readingGapExercises(material, random);
   const replies = material.exchanges.map(exchange => exchange.reply.english);
   return sample(material.exchanges, ENGLISH_ROUND_SIZE, random).map(({ id, lead, reply }) => ({
-    id, audio: [lead.english, reply.english], question: `What does ${reply.speaker} answer?`, areChoicesEnglish: true,
+    id, audio: [lead.english, reply.english], question: { kind: "reply", speaker: reply.speaker }, areChoicesEnglish: true,
     choices: choicesFor(reply.english, replies, random), answer: reply.english,
     reveal: [lead, reply].map(line => ({ english: `${line.speaker}: ${line.english}`, vietnamese: line.vietnamese })),
   }));
@@ -104,7 +104,7 @@ function readingGapExercises(material: EnglishSkillMaterial, random: () => numbe
   const lines = gapsOf(material);
   const shownWords = lines.map(line => line.gap.shown);
   return sample(lines, ENGLISH_ROUND_SIZE, random).map(({ id, text, gap }) => ({
-    id, audio: [text], question: "Which words fill the gap?", gapSentence: `${gap.before}${GAP}${gap.after}`, areChoicesEnglish: true,
+    id, audio: [text], question: { kind: "gap" }, gapSentence: `${gap.before}${GAP}${gap.after}`, areChoicesEnglish: true,
     choices: choicesFor(gap.shown, shownWords, random), answer: gap.shown, reveal: [gap.word],
   }));
 }

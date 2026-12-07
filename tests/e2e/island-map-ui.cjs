@@ -4,6 +4,7 @@
 //   node island-map-ui.cjs <baseUrl> <shotsDir>
 const assert = require("node:assert/strict");
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
+const { statisticsFixture, statisticsOverviewFixture } = require("./fixtures.cjs");
 const [base, shots] = process.argv.slice(2);
 
 const lesson = (slug, completed) => ({ id: slug, slug, title: `Lesson ${slug}`, description: "", isPlaceholder: false, allowed: true, reasons: [], completed });
@@ -35,8 +36,8 @@ const friends = { friends: [friend("Yui", { level: 4, currentStreak: 3, activeTo
         if (p === "/profile/me") return json(profile);
         if (p === "/srs/summary") return json({ total: 20, newCards: 0, dueNow: 7, dueToday: 7, learned: 0, mature: 0, reviewedToday: 0, dueSoon: 0, suspended: 0, newToday: 0, dueTotal: 7 });
         if (p === "/friends") return json(friends);
-        if (p === "/statistics/overview") return json({ practice: [{ kind: "particles", sessions: 1 }], srs: { mature: 0, learned: 0 }, kanji: { mastered: 0 } });
-        if (p === "/statistics") return json({ hiragana: { characters: [] }, katakana: { characters: [] } });
+        if (p === "/statistics/overview") return json(statisticsOverviewFixture({ practice: [{ kind: "particles", sessions: 1, answered: 10, correct: 8 }] }));
+        if (p === "/statistics") return json(statisticsFixture());
         if (p === "/inbox") return json({ direct: 0, support: 0, total: 0, friendRequests: 0, notifications: 0 });
         return json({});
       });

@@ -310,7 +310,7 @@ test("in each unit, real texts come first, then written ones, then lesson articl
 });
 
 test("an adapted GOV.UK text is credited with the Open Government Licence's own notice", () => {
-  assert.deepEqual(creditLineOf(CREDIT), { lead: "Adapted from", licenceName: "Open Government Licence v3.0", licenceUrl: "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", notice: "Contains public sector information licensed under the Open Government Licence v3.0." });
+  assert.deepEqual(creditLineOf(CREDIT), { isAdapted: true, licenceName: "Open Government Licence v3.0", licenceUrl: "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", notice: "Contains public sector information licensed under the Open Government Licence v3.0." });
 });
 
 const readingText = passageSentences(["The fire started in a bakery. It burned for days.", "Samuel Pepys wrote a diary! People still read it."]);

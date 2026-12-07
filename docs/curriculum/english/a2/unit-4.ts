@@ -31,7 +31,7 @@ export const unit: UnitSource = {
       pattern: "an apple · two apples · some rice · some bread (not a bread, breads)",
       explanation: {
         english: "Countable nouns can be one or many: an egg, three eggs. Uncountable nouns are things we see as a mass, like rice, bread, water, meat, milk and money: they have no plural and no a or an. Use some with both plural and uncountable nouns: some eggs, some milk.",
-        vietnamese: "Danh từ đếm được có thể là một hoặc nhiều: an egg, three eggs. Danh từ không đếm được là những thứ ta xem như một khối, như rice, bread, water, meat, milk và money: chúng không có số nhiều và không dùng a hay an. Dùng some với cả danh từ số nhiều và danh từ không đếm được: some eggs, some milk.",
+        vietnamese: "Danh từ đếm được có dạng số ít và số nhiều: an egg, three eggs. Danh từ không đếm được chỉ những thứ ta coi là một khối, như rice, bread, water, meat, milk, money: chúng không có dạng số nhiều và không đi với a / an. Some dùng được với cả danh từ số nhiều lẫn danh từ không đếm được: some eggs, some milk.",
       },
       examples: [
         { english: "I had an egg and some bread for breakfast.", vietnamese: "Bữa sáng tôi ăn một quả trứng và ít bánh mì." },
@@ -39,14 +39,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I bought two breads.", right: "I bought two loaves of bread.",
-        why: { english: "Vietnamese counts “hai ổ bánh mì” with a counting word, and English does the same: bread is uncountable, so count the loaves.", vietnamese: "Tiếng Việt đếm “hai ổ bánh mì” với từ chỉ đơn vị, tiếng Anh cũng vậy: bread không đếm được, nên đếm loaves (ổ)." },
+        why: { english: "Vietnamese counts “hai ổ bánh mì” with a counting word, and English does the same: bread is uncountable, so count the loaves.", vietnamese: "Tiếng Việt đếm “hai ổ bánh mì” bằng một từ chỉ đơn vị, và tiếng Anh cũng vậy: bread là danh từ không đếm được, nên phải đếm theo ổ (loaf)." },
       },
     }, {
       title: "Counting uncountable things",
       pattern: "a bottle of water · a loaf of bread · a piece of cake · a cup of tea · a kilo of rice",
       explanation: {
         english: "To count something uncountable, count its container or a piece of it: a bottle of water, two cups of coffee, a piece of cheese, a kilo of rice. The counting word takes the plural: two bottles of water (not two waters, except when ordering drinks in a café).",
-        vietnamese: "Để đếm thứ không đếm được, hãy đếm vật chứa hoặc một phần của nó: a bottle of water, two cups of coffee, a piece of cheese, a kilo of rice. Từ chỉ đơn vị mới chia số nhiều: two bottles of water (không nói two waters, trừ khi gọi đồ uống ở quán).",
+        vietnamese: "Muốn đếm danh từ không đếm được, ta đếm vật chứa hoặc đơn vị của nó: a bottle of water, two cups of coffee, a piece of cheese, a kilo of rice. Từ chỉ đơn vị mới chia số nhiều: two bottles of water (không nói two waters, trừ khi gọi đồ uống trong quán).",
       },
       examples: [
         { english: "Could I have a cup of tea and a piece of cake?", vietnamese: "Cho tôi một tách trà và một miếng bánh được không?" },
@@ -101,7 +101,7 @@ export const unit: UnitSource = {
       pattern: "How many + plural noun? · How much + uncountable noun?",
       explanation: {
         english: "Ask How many with plural countable nouns (How many apples?) and How much with uncountable nouns (How much water?). How much? on its own also asks about a price: How much is this? How much are these shoes?",
-        vietnamese: "Hỏi How many với danh từ đếm được số nhiều (How many apples?) và How much với danh từ không đếm được (How much water?). How much? đứng một mình cũng dùng để hỏi giá: How much is this? How much are these shoes?",
+        vietnamese: "How many dùng với danh từ đếm được số nhiều (How many apples?), How much dùng với danh từ không đếm được (How much water?). How much? đứng một mình còn dùng để hỏi giá: How much is this? How much are these shoes?",
       },
       examples: [
         { english: "How many people are coming to dinner?", vietnamese: "Có bao nhiêu người đến ăn tối?" },
@@ -109,14 +109,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "How many money have you got?", right: "How much money have you got?",
-        why: { english: "Money is uncountable in English (you count the pounds or dong, not the money), so use how much.", vietnamese: "Money không đếm được trong tiếng Anh (ta đếm bảng Anh hoặc đồng, không đếm money), nên dùng how much." },
+        why: { english: "Money is uncountable in English (you count the pounds or dong, not the money), so use how much.", vietnamese: "Trong tiếng Anh, money là danh từ không đếm được (ta đếm số bảng hay số đồng, không đếm “tiền”), nên dùng how much." },
       },
     }, {
       title: "A lot of, a few, a little",
       pattern: "a lot of + both · a few / not many + countable · a little / not much + uncountable",
       explanation: {
         english: "A lot of works with both kinds of noun. For small amounts, use a few with countable nouns (a few eggs) and a little with uncountable ones (a little milk). In negatives and questions, use many and much: There aren't many tomatoes. There isn't much time.",
-        vietnamese: "A lot of dùng được với cả hai loại danh từ. Với số lượng nhỏ, dùng a few với danh từ đếm được (a few eggs) và a little với danh từ không đếm được (a little milk). Trong câu phủ định và câu hỏi, dùng many và much: There aren't many tomatoes. There isn't much time.",
+        vietnamese: "A lot of dùng được với cả hai loại danh từ. Để nói số lượng ít, dùng a few với danh từ đếm được (a few eggs) và a little với danh từ không đếm được (a little milk). Trong câu phủ định và nghi vấn, dùng many và much: There aren't many tomatoes. There isn't much time.",
       },
       examples: [
         { english: "There are a lot of mangoes, but there isn't much rice.", vietnamese: "Có nhiều xoài, nhưng không còn nhiều gạo." },
@@ -172,7 +172,7 @@ export const unit: UnitSource = {
       pattern: "I'd like + noun · Could I have + noun? · Can I get + noun?",
       explanation: {
         english: "I'd like is short for I would like. It is softer than I want, which can sound rude to a waiter. Could I have …? is also polite. Always add please, and say thank you or thanks when it comes.",
-        vietnamese: "I'd like là dạng rút gọn của I would like. Câu này nhẹ nhàng hơn I want, vốn có thể nghe bất lịch sự với người phục vụ. Could I have …? cũng lịch sự. Luôn thêm please, và nói thank you hoặc thanks khi được mang đồ ra.",
+        vietnamese: "I'd like là dạng rút gọn của I would like, nhẹ nhàng hơn I want (nói với người phục vụ, I want có thể nghe thiếu lịch sự). Could I have …? cũng là cách nói lịch sự. Luôn thêm please, và nói thank you hoặc thanks khi nhận đồ.",
       },
       examples: [
         { english: "I'd like the chicken soup and a glass of orange juice, please.", vietnamese: "Cho tôi món súp gà và một ly nước cam." },
@@ -180,14 +180,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Give me a coffee.", right: "Could I have a coffee, please?",
-        why: { english: "“Cho tôi một cà phê” is polite in Vietnamese, but “Give me…” sounds like an order in English. Use I'd like or Could I have, and please.", vietnamese: "“Cho tôi một cà phê” là lịch sự trong tiếng Việt, nhưng “Give me…” nghe như ra lệnh trong tiếng Anh. Hãy dùng I'd like hoặc Could I have, kèm please." },
+        why: { english: "“Cho tôi một cà phê” is polite in Vietnamese, but “Give me…” sounds like an order in English. Use I'd like or Could I have, and please.", vietnamese: "“Cho tôi một cà phê” là lịch sự trong tiếng Việt, nhưng “Give me…” trong tiếng Anh nghe như ra lệnh. Hãy dùng I'd like hoặc Could I have, kèm please." },
       },
     }, {
       title: "Would you like …?",
       pattern: "Would you like + noun? · Would you like to + verb? → Yes, please. / No, thank you.",
       explanation: {
         english: "Waiters and hosts offer things with Would you like …? Answer Yes, please or No, thank you (not Yes, I would like). Would you like is an offer; Do you like asks about what you enjoy in general.",
-        vietnamese: "Người phục vụ và chủ nhà mời bằng Would you like …? Trả lời Yes, please hoặc No, thank you (không nói Yes, I would like). Would you like là lời mời; Do you like hỏi về sở thích nói chung.",
+        vietnamese: "Người phục vụ hoặc chủ nhà mời bằng Would you like …? Trả lời Yes, please hoặc No, thank you (không nói Yes, I would like). Would you like là lời mời; còn Do you like hỏi về sở thích nói chung.",
       },
       examples: [
         { english: "Would you like some dessert? No, thank you. I'm full.", vietnamese: "Bạn có muốn ăn tráng miệng không? Không, cảm ơn. Tôi no rồi." },
@@ -243,7 +243,7 @@ export const unit: UnitSource = {
       pattern: "How much is this shirt? · How much are these jeans? · It's £20. / They're £20.",
       explanation: {
         english: "Ask How much is with one thing and How much are with plural things (including jeans, trousers and shoes, which are always plural). Answer with It's or They're. Say prices like this: £4.50 is four pounds fifty.",
-        vietnamese: "Hỏi How much is với một món và How much are với nhiều món (kể cả jeans, trousers và shoes, vốn luôn ở dạng số nhiều). Trả lời bằng It's hoặc They're. Đọc giá như sau: £4.50 là four pounds fifty.",
+        vietnamese: "Hỏi giá một món dùng How much is, nhiều món dùng How much are (kể cả jeans, trousers, shoes vì chúng luôn ở dạng số nhiều). Trả lời bằng It's hoặc They're. Cách đọc giá: £4.50 đọc là four pounds fifty.",
       },
       examples: [
         { english: "How much are these trainers? They're forty-five pounds.", vietnamese: "Đôi giày thể thao này bao nhiêu tiền? Bốn mươi lăm bảng." },
@@ -254,7 +254,7 @@ export const unit: UnitSource = {
       pattern: "too + adjective · not + adjective + enough",
       explanation: {
         english: "Too means more than you want, so it is a problem: It's too expensive (I can't buy it). Not … enough means less than you need: It isn't big enough. Enough comes after the adjective. Use very, not too, when there is no problem: It's very nice.",
-        vietnamese: "Too nghĩa là nhiều hơn mức bạn muốn, nên đó là vấn đề: It's too expensive (tôi không mua được). Not … enough nghĩa là ít hơn mức cần: It isn't big enough. Enough đứng sau tính từ. Dùng very, không dùng too, khi không có vấn đề gì: It's very nice.",
+        vietnamese: "Too + tính từ nghĩa là quá mức mong muốn, tức là có vấn đề: It's too expensive (tôi không mua được). Not + tính từ + enough nghĩa là chưa đủ: It isn't big enough. Enough đứng sau tính từ. Khi không có vấn đề gì, dùng very chứ không dùng too: It's very nice.",
       },
       examples: [
         { english: "This shirt is too small. Have you got a bigger size?", vietnamese: "Cái áo này chật quá. Có cỡ to hơn không?" },
@@ -262,7 +262,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "This dress is too beautiful! I'll buy it.", right: "This dress is very beautiful! I'll buy it.",
-        why: { english: "Vietnamese “quá” can be praise (đẹp quá!), but English too always means a problem. Use very or really to praise.", vietnamese: "“Quá” trong tiếng Việt có thể là lời khen (đẹp quá!), nhưng too trong tiếng Anh luôn chỉ một vấn đề. Dùng very hoặc really để khen." },
+        why: { english: "Vietnamese “quá” can be praise (đẹp quá!), but English too always means a problem. Use very or really to praise.", vietnamese: "Trong tiếng Việt, “quá” có thể là lời khen (đẹp quá!), nhưng too trong tiếng Anh luôn chỉ vấn đề. Muốn khen thì dùng very hoặc really." },
       },
     }],
     examples: [
@@ -314,7 +314,7 @@ export const unit: UnitSource = {
       pattern: "Chop the onions. · Don't add too much salt.",
       explanation: {
         english: "Recipes use the imperative, the base form of the verb with no subject: Boil the water. Fry the eggs. For something not to do, use Don't + verb: Don't stir it. Recipes often leave out the in short notes, but say it when you speak.",
-        vietnamese: "Công thức nấu ăn dùng câu mệnh lệnh, tức động từ nguyên mẫu không có chủ ngữ: Boil the water. Fry the eggs. Để nói điều không nên làm, dùng Don't + động từ: Don't stir it. Công thức viết tắt thường bỏ the, nhưng khi nói thì hãy dùng the.",
+        vietnamese: "Công thức nấu ăn dùng câu mệnh lệnh: động từ nguyên mẫu đứng đầu, không có chủ ngữ: Boil the water. Fry the eggs. Muốn nói đừng làm gì, dùng Don't + động từ: Don't stir it. Ghi chú ngắn trong công thức thường bỏ the, nhưng khi nói thì vẫn dùng the.",
       },
       examples: [
         { english: "Chop the garlic and fry it in a little oil.", vietnamese: "Băm tỏi rồi phi với một ít dầu." },
@@ -325,7 +325,7 @@ export const unit: UnitSource = {
       pattern: "First, … · Next, … · Then … · Finally, …",
       explanation: {
         english: "Number the steps with first, next, then and finally. Put a comma after first, next and finally at the start of a sentence. Until says when to stop: Fry it until it's golden. For can say how long: Boil it for ten minutes.",
-        vietnamese: "Đánh dấu các bước bằng first, next, then và finally. Đặt dấu phẩy sau first, next và finally khi chúng đứng đầu câu. Until cho biết khi nào dừng: Fry it until it's golden. For cho biết thời gian bao lâu: Boil it for ten minutes.",
+        vietnamese: "Đánh số các bước bằng first, next, then, finally. Đặt dấu phẩy sau first, next, finally khi chúng đứng đầu câu. Until cho biết khi nào dừng: Fry it until it's golden. For cho biết làm trong bao lâu: Boil it for ten minutes.",
       },
       examples: [
         { english: "First, boil the water. Next, add the noodles.", vietnamese: "Đầu tiên, đun sôi nước. Tiếp theo, cho mì vào." },
@@ -333,7 +333,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Fry the onions during five minutes.", right: "Fry the onions for five minutes.",
-        why: { english: "Use for with a length of time (for five minutes). During goes before a noun for an event: during the meal.", vietnamese: "Dùng for với khoảng thời gian (for five minutes). During đứng trước danh từ chỉ sự việc: during the meal." },
+        why: { english: "Use for with a length of time (for five minutes). During goes before a noun for an event: during the meal.", vietnamese: "Dùng for trước một khoảng thời gian (for five minutes). During đứng trước danh từ chỉ sự kiện: during the meal." },
       },
     }],
     examples: [
@@ -382,7 +382,7 @@ export const unit: UnitSource = {
       pattern: "some bread · how much money · Could I have …? · too small / not big enough · Boil it for …",
       explanation: {
         english: "Check these: uncountable nouns (bread, rice, money) have no a and no plural; how much with uncountable nouns and how many with plurals; order with I'd like or Could I have …, please; too means a problem and enough comes after the adjective; and instructions start with the base verb.",
-        vietnamese: "Hãy kiểm tra: danh từ không đếm được (bread, rice, money) không có a và không có số nhiều; how much với danh từ không đếm được và how many với số nhiều; gọi món bằng I'd like hoặc Could I have …, please; too chỉ vấn đề và enough đứng sau tính từ; câu hướng dẫn bắt đầu bằng động từ nguyên mẫu.",
+        vietnamese: "Hãy kiểm tra: danh từ không đếm được (bread, rice, money) không có a và không có số nhiều; how much với danh từ không đếm được, how many với danh từ số nhiều; gọi món bằng I'd like hoặc Could I have …, please; too chỉ vấn đề và enough đứng sau tính từ; câu hướng dẫn bắt đầu bằng động từ nguyên mẫu.",
       },
       examples: [
         { english: "How many eggs and how much flour do we need?", vietnamese: "Chúng ta cần bao nhiêu trứng và bao nhiêu bột?" },

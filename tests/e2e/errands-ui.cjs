@@ -28,6 +28,9 @@ const NEXT_TO = { pon: { x: 13.5, y: 14.6 }, tama: { x: 4.5, y: 15.6 }, hato: { 
     const page = await context.newPage();
     const errors = []; page.on('pageerror', error => errors.push(error.message));
     const save = () => page.evaluate(key => JSON.parse(localStorage.getItem(key)), SAVE_KEY);
+    // The village's first frames can take a moment to paint (headless Chrome rasterises in software), and the walk
+    // moves once per animation frame, so a key held before then does nothing. Wait for two frames first.
+    const sceneDrawn = target => target.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
     const dialog = page.getByRole('dialog', { name: /^Talking with/ });
     const errand = page.getByRole('region', { name: 'Errand' });
     const bag = page.getByRole('region', { name: 'Bag' });
@@ -53,6 +56,7 @@ const NEXT_TO = { pon: { x: 13.5, y: 14.6 }, tama: { x: 4.5, y: 15.6 }, hato: { 
     await errand.getByText('Errand 1 of 3').waitFor();
     await errand.getByText('Talk to Pon at the festival stall (まつり).').waitFor();
     await bag.getByText('Empty').waitFor();
+    await sceneDrawn(page);
 
     // ---- walking: up the path, and west into the house, which stops the traveller
     await page.keyboard.down('ArrowUp'); await page.waitForTimeout(500); await page.keyboard.up('ArrowUp');
@@ -189,6 +193,7 @@ const NEXT_TO = { pon: { x: 13.5, y: 14.6 }, tama: { x: 4.5, y: 15.6 }, hato: { 
     await mobile.goto(base + '/games/errands');
     await mobile.getByRole('button', { name: 'Enter the village →' }).click();
     const up = mobile.getByRole('button', { name: 'Walk up' });
+    await up.waitFor(); await sceneDrawn(mobile);
     const box = await up.boundingBox();
     await mobile.mouse.move(box.x + box.width / 2, box.y + box.height / 2); await mobile.mouse.down(); await mobile.waitForTimeout(500); await mobile.mouse.up();
     await mobile.waitForTimeout(1000);

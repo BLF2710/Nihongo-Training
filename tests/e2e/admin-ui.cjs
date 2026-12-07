@@ -41,7 +41,7 @@ const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base6
       if (path === '/admin/content') return json({ items: content });
       if (path.startsWith('/admin/content/')) { const item = content.find(c => c.key === decodeURIComponent(path.slice('/admin/content/'.length))); item.enabled = body.enabled; site = { ...site, disabled: content.filter(c => !c.enabled).map(({ key, title, paths }) => ({ key, title, paths })) }; return json({ key: item.key, enabled: item.enabled }); }
       if (path === '/units') return json({ units: [] });
-      if (path === '/profile/me') return json({ display_name: 'Kai', username: 'kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { progressPercent: 0, nextLevelXp: 100 } });
+      if (path === '/profile/me') return json({ display_name: 'Kai', username: 'kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 } });
       if (path === '/kanji/progress') return json({ progress: [] });
       return json({});
     });

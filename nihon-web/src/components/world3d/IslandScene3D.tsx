@@ -111,8 +111,11 @@ export function IslandScene3D({ sceneKey, island, maker, litLanterns = 0, positi
 
   if (loadState === "failed") return <DoorList doors={island.doors}>{children}</DoorList>;
 
-  // Pinned things start hidden, until the first frame puts them in place.
-  return <div className="relative size-full overflow-hidden bg-sky-200 dark:bg-slate-900">
+  // Pinned things start hidden, until the first frame puts them in place. The scene is drawn on a canvas, so which
+  // scene it is (its key, the traveller's look included), where the traveller stands (in tiles) and who is marked are
+  // also written on it for browser tests and debugging to read.
+  return <div className="relative size-full overflow-hidden bg-sky-200 dark:bg-slate-900" data-scene={sceneKey}
+    data-traveller-x={position.x.toFixed(2)} data-traveller-y={position.y.toFixed(2)} data-markers={markers.map(marker => marker.id).join(" ")}>
     <div ref={hostRef} className="absolute inset-0" />
     {loadState === "loading" && <p role="status" className="absolute inset-0 grid place-items-center text-sm font-semibold text-gray-700 dark:text-gray-200">Loading the island…</p>}
     {loadState === "ready" && markers.map(marker => <span key={marker.id} ref={pin(marker.id)} aria-hidden="true" style={{ visibility: "hidden" }}

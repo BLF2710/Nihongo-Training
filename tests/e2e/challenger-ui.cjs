@@ -13,6 +13,7 @@
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
+const { statisticsFixture, statisticsOverviewFixture } = require('./fixtures.cjs');
 const [base, shots] = process.argv.slice(2);
 const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base64url')}.x`;
 const MAX_TURNS = 80;
@@ -45,8 +46,8 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
         if (p === '/profile/me') return json(profile);
         if (p === '/srs/summary') return json({ total: 0, newCards: 0, dueNow: 0, dueToday: 0, learned: 0, mature: 0, reviewedToday: 0, dueSoon: 0, suspended: 0, newToday: 0, dueTotal: 0 });
         if (p === '/friends') return json({ friends: [], incoming: [], outgoing: [] });
-        if (p === '/statistics/overview') return json({ practice: [], srs: { mature: 0, learned: 0 }, kanji: { mastered: 0 } });
-        if (p === '/statistics') return json({ hiragana: { characters: [] }, katakana: { characters: [] } });
+        if (p === '/statistics/overview') return json(statisticsOverviewFixture());
+        if (p === '/statistics') return json(statisticsFixture());
         if (p === '/inbox') return json({ direct: 0, support: 0, total: 0, friendRequests: 0, notifications: 0 });
         if (p === '/kana-wilds/collection') return json(respond());
         const win = p.match(/^\/kana-wilds\/challengers\/(\w+)\/wins$/);
@@ -78,11 +79,8 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     };
     const arena = (page, name = 'Chun') => page.getByRole('region', { name: 'Challenge against ' + name });
     const MIXED_UP = new Set('ぬめねれわるろさちきはほけいりこにうらしつそんたなまもあおくへすむ');
-    /** The traveller's feet, in tiles (`tilesAcross`: the map's width; an island's is 30, a path's 36). */
-    const travellerAt = (page, tilesAcross = 30) => page.evaluate(across => {
-      const world = document.querySelector('.village-world'), me = document.querySelector('div.village-person'), tile = world.offsetWidth / across;
-      return { x: (parseFloat(me.style.left) + me.offsetWidth / 2) / tile, y: (parseFloat(me.style.top) + me.offsetHeight) / tile };
-    }, tilesAcross);
+    /** The traveller's feet, in tiles, as the 3D scene writes them on its element (data-traveller-x / -y). */
+    const travellerAt = page => page.locator('[data-traveller-x]').first().evaluate(scene => ({ x: Number(scene.dataset.travellerX), y: Number(scene.dataset.travellerY) }));
     /** Holds a key until `isDone` (checked often) or the time runs out. */
     const holdUntil = async (page, key, isDone, ms = 12000) => {
       await page.keyboard.down(key);
@@ -92,7 +90,9 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     };
     const walkToChun = async page => {
       await page.getByRole('heading', { name: 'The Kana island (かなのしま)' }).waitFor({ state: 'attached' });
-      await page.getByRole('button', { name: /^Chun/ }).waitFor({ state: 'attached' });
+      // Chun stands in the 3D scene (no element of their own); keys only move the traveller once it draws frames.
+      await page.locator('[data-scene^="island:kana:"]').waitFor({ state: 'attached' });
+      await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
       const nearChun = page.getByText('Chun is here. Press E to challenge them.');
       assert.ok(await holdUntil(page, 'ArrowRight', async () => Boolean(await nearChun.count())), 'walked up to Chun');
     };
@@ -165,7 +165,7 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     await page.getByText('The riverside path: the grass is quiet. Beat Chun to bring the さ and た rows here.').waitFor();
     await page.getByText(/^Walk: WASD or arrow keys/).waitFor(); // the path takes keys once the collection is in
     // The riverside path runs west from the village: from its east end across the grass band (columns 9–10).
-    assert.ok(await holdUntil(page, 'ArrowLeft', async () => (await travellerAt(page, 36)).x <= 8), 'walked across the riverside grass');
+    assert.ok(await holdUntil(page, 'ArrowLeft', async () => (await travellerAt(page)).x <= 8), 'walked across the riverside grass');
     assert.equal(await page.getByRole('region', { name: 'Battle against a wild kana' }).count(), 0, 'quiet grass starts no battle');
     await page.screenshot({ path: path.join(shots, 'riverside-quiet.png') });
     await page.goto(base + '/wilds/home-games');
@@ -214,7 +214,9 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     await page.screenshot({ path: path.join(shots, 'challenge-won.png') });
     await page.getByRole('button', { name: 'Back to the Kana island' }).click();
     await page.getByRole('heading', { name: 'The Kana island (かなのしま)' }).waitFor({ state: 'attached' });
-    await page.getByRole('button', { name: 'Chun', exact: true }).waitFor({ state: 'attached' });
+    // Beaten, Chun no longer has the scene's "something for you" mark.
+    await page.locator('[data-scene^="island:kana:"]').waitFor({ state: 'attached' });
+    assert.ok(!/chun/.test(await page.locator('[data-markers]').first().getAttribute('data-markers')), 'Chun unmarked once beaten');
 
     // ---- with Chun beaten, the riverside grass holds wild kana
     await page.goto(base + '/wilds/home-practice');
@@ -224,7 +226,7 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     for (const [island, heading, challenger] of [['practice', 'The Practice island (れんしゅうのしま)', 'Tama'], ['games', 'The Games island (あそびのしま)', 'Pon']]) {
       await page.goto(base + '/islands/' + island);
       await page.getByRole('heading', { name: heading }).waitFor({ state: 'attached' });
-      await page.getByRole('button', { name: `${challenger} (has something for you)` }).waitFor({ state: 'attached' });
+      await page.locator(`[data-markers~="${challenger.toLowerCase()}"]`).waitFor({ state: 'attached' });
       assert.ok(await fitsScreen(page), `the ${island} island fits one screen`);
       await page.screenshot({ path: path.join(shots, `island-${island}.png`) });
     }

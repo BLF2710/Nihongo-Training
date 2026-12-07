@@ -325,10 +325,31 @@ Added 2026-12-04. 24 scripts (A2–C1, one per unit), read aloud with browser vo
       that levels you up). Lesson content (titles, words, sentences, questions, grammar explanations) is unchanged, and
       the grammar's own English / Tiếng Việt switch still works on its own. Fits 1366×768 and 390×844.
 - [ ] **With EN, lessons look exactly as before**, including "LEVEL UP! Level 2 → Level 3" on the Japanese lessons.
-- [ ] **Shared pieces on other English pages** (the word card on Vocabulary, a grammar point on Grammar, the reading
-      word panel, review questions) now follow the choice too; the rest of those pages is still English.
-- [ ] **Only the dashboard, the menu, notifications and lessons change.** The other pages stay English for now.
+- [ ] **English study pages in Vietnamese:** Vocabulary (search, "Hiện 12/40 từ"), Grammar, Grammar summary (print it
+      too), Flashcards (the four grades "Quên / Khó / Nhớ / Dễ" with "sau 3 ngày · phím 3", hiding a card, the finished
+      card), Review (a whole round to the score), Reading (list labels and kinds, a passage's tabs, every question type,
+      the credit line), Listening and Speaking (the section buttons, a whole round, a wrong answer, the browser's speech
+      check and, with Azure, the scores), Listen & answer (the player's buttons, the transcript) and the Mock exam
+      (start page, the submit question, results, an unanswered question, a failed save). The title shows "Từ vựng
+      Vocabulary"; course content (words, titles, passages, explanations, licence notices) stays English. Fits 1366×768
+      and 390×844.
+- [ ] **With EN, the study pages read as before**, apart from "1 word or phrase" / "1 grammar point" now taking the
+      singular.
+- [ ] **The Japanese pages that share parts stay English:** the Japanese reading and Listen & answer pages (questions,
+      the player, its slider read by a screen reader), the Japanese flashcards and deck ("in 3 d", "Due in 5 h") and the
+      Japanese speaking pages' microphone messages.
+- [ ] **Still English with VI** (not converted yet): the Mistake notebook page's own text (its title does flip), the
+      server's "no speech" message in Azure scoring, and the microphone messages from the recorder.
+- [ ] **Only the dashboard, the menu, notifications, lessons and the study pages change.** Other pages stay English
+      for now.
 - [ ] **Screen reader:** the switch reads as "English" / "Tiếng Việt" (pressed or not), and the Vietnamese text is
       read with a Vietnamese voice.
+- [ ] **Grammar in Vietnamese follows the interface:** with VI and the grammar switch never touched, Grammar, the
+      grammar summary and the lessons' grammar steps show the Vietnamese explanation and the Vietnamese "why" of each
+      common mistake. Choosing English on the grammar switch keeps English after that, whatever the interface. Spot-check
+      a few points per level and track (A2–C1, IT, business, academic, life, earth, society): the Vietnamese uses
+      textbook terms (thì hiện tại hoàn thành, quá khứ phân từ, V-ing, mệnh đề quan hệ…), the English examples stay
+      inline, and the quotes are curly “ ”.
 - [ ] **Wording review by a native speaker:** the `vi.ts` files in `nihon-web/src/i18n/`
-      (dashboard, menu, notifications, lesson) are drafts.
+      (dashboard, menu, notifications, lesson, study) and the Vietnamese grammar explanations and mistake notes in
+      `docs/curriculum/english/*/unit-*.ts` are drafts.

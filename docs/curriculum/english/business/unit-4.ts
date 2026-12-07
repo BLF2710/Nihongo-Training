@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "It's aimed at + people · It appeals to + people · What makes it different is (that) … · It's ideal for + people / -ing",
       explanation: {
         english: "Use it's aimed at… to say who a product is for and it appeals to… to say who likes it. What makes it different is… introduces the product's special feature and is followed by a noun or a that-clause. It's ideal for… recommends it for a group or a purpose.",
-        vietnamese: "Dùng it's aimed at… để nói sản phẩm dành cho ai và it appeals to… để nói ai thích nó. What makes it different is… giới thiệu điểm đặc biệt của sản phẩm, theo sau là danh từ hoặc mệnh đề that. It's ideal for… giới thiệu sản phẩm cho một nhóm người hoặc mục đích.",
+        vietnamese: "Dùng it's aimed at… để nói sản phẩm dành cho ai và it appeals to… để nói ai thích nó. What makes it different is… giới thiệu điểm đặc biệt của sản phẩm, theo sau là danh từ hoặc mệnh đề that. It's ideal for… giới thiệu nó cho một nhóm người hoặc một mục đích.",
       },
       examples: [
         { english: "The app is aimed at small business owners.", vietnamese: "Ứng dụng này dành cho chủ doanh nghiệp nhỏ." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "This tea is aimed to students.", right: "This tea is aimed at students.",
-        why: { english: "Use aimed at + people.", vietnamese: "Dùng aimed at + đối tượng." },
+        why: { english: "Use aimed at + people.", vietnamese: "Dùng aimed at + người." },
       },
     }],
     examples: [
@@ -124,7 +124,7 @@ export const unit: UnitSource = {
       pattern: "I'm sorry to hear (that) … · I completely understand … · What I can do is + verb · Would you prefer + noun / to + verb?",
       explanation: {
         english: "A good complaint reply shows understanding before solutions. I'm sorry to hear that… and I completely understand… show you have listened. What I can do is… moves to action and sounds positive even when options are limited. Would you prefer…? gives the customer a choice, which calms most situations.",
-        vietnamese: "Một phản hồi khiếu nại tốt thể hiện sự thấu hiểu trước khi đưa ra giải pháp. I'm sorry to hear that… và I completely understand… cho thấy bạn đã lắng nghe. What I can do is… chuyển sang hành động và nghe tích cực ngay cả khi lựa chọn có hạn. Would you prefer…? cho khách hàng quyền chọn, điều giúp xoa dịu hầu hết các tình huống.",
+        vietnamese: "Một phản hồi khiếu nại tốt thể hiện sự thấu hiểu trước khi đưa giải pháp. I'm sorry to hear that… và I completely understand… cho thấy bạn đã lắng nghe. What I can do is… chuyển sang hành động và nghe tích cực ngay cả khi lựa chọn có hạn. Would you prefer…? cho khách hàng quyền lựa chọn, điều giúp xoa dịu hầu hết các tình huống.",
       },
       examples: [
         { english: "I'm sorry to hear that your order was late.", vietnamese: "Tôi rất tiếc khi biết đơn hàng của bạn bị trễ." },
@@ -132,7 +132,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "We apologise the delay.", right: "We apologise for the delay.",
-        why: { english: "Apologise for something (and apologise to someone).", vietnamese: "Apologise for + sự việc (và apologise to + người)." },
+        why: { english: "Apologise for something (and apologise to someone).", vietnamese: "Apologise for điều gì đó (và apologise to ai đó)." },
       },
     }],
     examples: [
@@ -201,7 +201,7 @@ export const unit: UnitSource = {
       pattern: "rise / fall / increase / decrease + sharply / slightly · remain steady · increase by + amount · increase to / from … to + figure",
       explanation: {
         english: "Reports describe numbers with verbs of change and adverbs of size: rose sharply (a lot), fell slightly (a little), remained steady (no change). By gives the size of the change: rose by ten per cent. To gives the new figure: rose to £50,000. From… to… gives both figures. Rise and fall are irregular: rose, risen; fell, fallen.",
-        vietnamese: "Báo cáo mô tả số liệu bằng động từ chỉ sự thay đổi và trạng từ chỉ mức độ: rose sharply (nhiều), fell slightly (ít), remained steady (không đổi). By cho biết mức thay đổi: rose by ten per cent. To cho biết con số mới: rose to £50,000. From… to… cho cả hai con số. Rise và fall là động từ bất quy tắc: rose, risen; fell, fallen.",
+        vietnamese: "Báo cáo mô tả số liệu bằng động từ chỉ sự thay đổi và trạng từ chỉ mức độ: rose sharply (nhiều), fell slightly (ít), remained steady (không đổi). By cho biết mức thay đổi: rose by ten per cent. To cho biết con số mới: rose to £50,000. From… to… cho biết cả hai con số. Rise và fall là động từ bất quy tắc: rose, risen; fell, fallen.",
       },
       examples: [
         { english: "Profits fell slightly in the second quarter.", vietnamese: "Lợi nhuận giảm nhẹ trong quý hai." },
@@ -277,7 +277,7 @@ export const unit: UnitSource = {
       pattern: "Generally speaking, … · On the whole, … · In my experience, … · It varies from + place / person + to + place / person",
       explanation: {
         english: "When you talk about cultures, avoid sentences like 'All Germans are…'. Generally speaking… and on the whole… show that you mean most, not all. In my experience… limits a claim to what you have seen yourself. It varies from… to… shows that there is no single answer.",
-        vietnamese: "Khi nói về văn hoá, tránh những câu như “Tất cả người Đức đều…”. Generally speaking… và on the whole… cho thấy bạn nói về phần lớn chứ không phải tất cả. In my experience… giới hạn nhận định trong những gì bạn tự thấy. It varies from… to… cho thấy không có một câu trả lời duy nhất.",
+        vietnamese: "Khi nói về các nền văn hóa, tránh những câu như “All Germans are…”. Generally speaking… và on the whole… cho thấy bạn nói về đa số chứ không phải tất cả. In my experience… giới hạn nhận định trong những gì bạn tự thấy. It varies from… to… cho thấy không có câu trả lời duy nhất.",
       },
       examples: [
         { english: "Generally speaking, meetings here start on time.", vietnamese: "Nhìn chung, các cuộc họp ở đây bắt đầu đúng giờ." },
@@ -285,7 +285,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "In my experiences, clients prefer email.", right: "In my experience, clients prefer email.",
-        why: { english: "In this phrase, experience is uncountable, so it has no -s.", vietnamese: "Trong cụm này experience là danh từ không đếm được nên không có -s." },
+        why: { english: "In this phrase, experience is uncountable, so it has no -s.", vietnamese: "Trong cụm này, experience là danh từ không đếm được, nên không có -s." },
       },
     }],
     examples: [
@@ -353,7 +353,7 @@ export const unit: UnitSource = {
       pattern: "As a result, … · Due to + noun · …, which means that … · in order to + verb",
       explanation: {
         english: "Business writing links reasons and results clearly. Due to is followed by a noun: due to rising costs. As a result starts a new sentence about a result. Which means that… adds a result to a sentence. In order to + verb gives a purpose: in order to cut waste.",
-        vietnamese: "Văn bản kinh doanh nối nguyên nhân và kết quả một cách rõ ràng. Sau due to là danh từ: due to rising costs. As a result mở đầu một câu mới nói về kết quả. Which means that… thêm kết quả vào câu. In order to + động từ nêu mục đích: in order to cut waste.",
+        vietnamese: "Văn viết kinh doanh liên kết lý do và kết quả rõ ràng. Due to đi với danh từ: due to rising costs. As a result mở đầu câu mới nói về kết quả. Which means that… thêm kết quả vào câu. In order to + động từ nêu mục đích: in order to cut waste.",
       },
       examples: [
         { english: "Due to high demand, delivery may take longer.", vietnamese: "Do nhu cầu cao, việc giao hàng có thể lâu hơn." },
@@ -361,7 +361,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Due to prices rose, we changed suppliers.", right: "Due to rising prices, we changed suppliers.",
-        why: { english: "Due to is followed by a noun phrase, not a full clause. Use because before a clause.", vietnamese: "Sau due to là cụm danh từ, không phải mệnh đề. Dùng because trước mệnh đề." },
+        why: { english: "Due to is followed by a noun phrase, not a full clause. Use because before a clause.", vietnamese: "Due to đi với cụm danh từ, không đi với mệnh đề đầy đủ. Trước mệnh đề, dùng because." },
       },
     }],
     examples: [
@@ -426,7 +426,7 @@ export const unit: UnitSource = {
       pattern: "It's aimed at … · What I can do is … · Sales rose sharply · Generally speaking, … · Due to …, as a result …",
       explanation: {
         english: "This unit's language in use: describing a product with it's aimed at, it appeals to and what makes it different is; handling complaints with I'm sorry to hear that, what I can do is and would you prefer; describing figures with rose sharply, fell slightly, by and to; generalising carefully with generally speaking, on the whole and in my experience; and linking causes and results with due to, as a result, which means that and in order to.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: mô tả sản phẩm với it's aimed at, it appeals to và what makes it different is; xử lý khiếu nại với I'm sorry to hear that, what I can do is và would you prefer; mô tả số liệu với rose sharply, fell slightly, by và to; khái quát thận trọng với generally speaking, on the whole và in my experience; nối nguyên nhân và kết quả với due to, as a result, which means that và in order to.",
+        vietnamese: "Ngôn ngữ của bài này: mô tả sản phẩm với it's aimed at, it appeals to và what makes it different is; xử lý khiếu nại với I'm sorry to hear that, what I can do is và would you prefer; mô tả số liệu với rose sharply, fell slightly, by và to; khái quát thận trọng với generally speaking, on the whole và in my experience; và liên kết nguyên nhân với kết quả bằng due to, as a result, which means that và in order to.",
       },
       examples: [
         { english: "Due to strong demand, profits rose sharply.", vietnamese: "Do nhu cầu mạnh, lợi nhuận tăng vọt." },

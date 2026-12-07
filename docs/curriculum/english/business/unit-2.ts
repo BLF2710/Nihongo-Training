@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "I'm writing to + verb · Please find attached + noun · Could you let me know + if / when / whether …? · I look forward to + -ing / noun",
       explanation: {
         english: "Work emails use a small set of polite phrases. I'm writing to… states your purpose. Please find attached… introduces a file. Could you let me know…? asks for information politely. I look forward to… ends the email; after it, use -ing or a noun, because to is a preposition here.",
-        vietnamese: "Email công việc dùng một số cụm từ lịch sự quen thuộc. I'm writing to… nêu mục đích. Please find attached… giới thiệu tệp đính kèm. Could you let me know…? hỏi thông tin một cách lịch sự. I look forward to… kết thúc email; sau cụm này dùng -ing hoặc danh từ, vì to ở đây là giới từ.",
+        vietnamese: "Email công việc dùng một nhóm nhỏ các cụm lịch sự. I'm writing to… nêu mục đích. Please find attached… giới thiệu tệp đính kèm. Could you let me know…? hỏi thông tin một cách lịch sự. I look forward to… dùng để kết thúc email; sau nó là V-ing hoặc danh từ, vì to ở đây là giới từ.",
       },
       examples: [
         { english: "Please find attached the agenda for Monday.", vietnamese: "Xin gửi kèm chương trình họp cho thứ Hai." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I look forward to hear from you.", right: "I look forward to hearing from you.",
-        why: { english: "To is a preposition in look forward to, so use the -ing form.", vietnamese: "Trong look forward to, to là giới từ nên dùng dạng -ing." },
+        why: { english: "To is a preposition in look forward to, so use the -ing form.", vietnamese: "Trong look forward to, to là giới từ, nên dùng dạng V-ing." },
       },
     }],
     examples: [
@@ -124,7 +124,7 @@ export const unit: UnitSource = {
       pattern: "Sorry to interrupt, but … · Can I just come in here? · As I see it, … · Let's get back to + noun",
       explanation: {
         english: "In an English-speaking meeting, people are expected to speak up, but politely. Sorry to interrupt, but… and can I just come in here? let you join the discussion. As I see it… gives your opinion. Let's get back to… brings a discussion back to the agenda without blaming anyone.",
-        vietnamese: "Trong cuộc họp tiếng Anh, mọi người được mong đợi lên tiếng nhưng phải lịch sự. Sorry to interrupt, but… và can I just come in here? giúp bạn tham gia thảo luận. As I see it… nêu ý kiến của bạn. Let's get back to… kéo cuộc thảo luận về chương trình họp mà không trách ai.",
+        vietnamese: "Trong cuộc họp ở môi trường nói tiếng Anh, mọi người được mong đợi lên tiếng, nhưng phải lịch sự. Sorry to interrupt, but… và can I just come in here? giúp bạn tham gia thảo luận. As I see it… nêu ý kiến của bạn. Let's get back to… đưa cuộc thảo luận trở lại chương trình mà không trách ai.",
       },
       examples: [
         { english: "Sorry to interrupt, but I think we're running out of time.", vietnamese: "Xin lỗi đã ngắt lời, nhưng tôi nghĩ chúng ta sắp hết giờ." },
@@ -200,7 +200,7 @@ export const unit: UnitSource = {
       pattern: "Could I speak to …, please? · This is … speaking. · I'm afraid he's / she's not available. · Could you repeat / spell that, please?",
       explanation: {
         english: "Work calls use fixed, polite phrases. Could I speak to… asks for someone. On the phone, say this is… speaking, not I am…. I'm afraid… gives bad news politely: I'm afraid she's in a meeting. Could you repeat that? and could you spell that? are always acceptable; asking is better than guessing.",
-        vietnamese: "Cuộc gọi công việc dùng những mẫu câu cố định và lịch sự. Could I speak to… để xin gặp ai đó. Khi nghe máy, nói this is… speaking, không nói I am…. I'm afraid… báo tin không vui một cách lịch sự: I'm afraid she's in a meeting. Could you repeat that? và could you spell that? luôn được chấp nhận; hỏi lại tốt hơn đoán.",
+        vietnamese: "Cuộc gọi công việc dùng các cụm cố định, lịch sự. Could I speak to… dùng để xin gặp ai đó. Khi gọi điện, nói this is… speaking, không nói I am…. I'm afraid… báo tin không vui một cách lịch sự: I'm afraid she's in a meeting. Could you repeat that? và could you spell that? lúc nào cũng dùng được; hỏi lại tốt hơn đoán.",
       },
       examples: [
         { english: "Good morning. This is Lan speaking.", vietnamese: "Chào buổi sáng. Tôi là Lan đây." },
@@ -208,7 +208,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Hello, I am Lan from Lakeside Hotels.", right: "Hello, this is Lan from Lakeside Hotels.",
-        why: { english: "On the phone, introduce yourself with this is…, not I am….", vietnamese: "Khi gọi điện, giới thiệu bằng this is…, không dùng I am…." },
+        why: { english: "On the phone, introduce yourself with this is…, not I am….", vietnamese: "Khi gọi điện, giới thiệu bản thân bằng this is…, không dùng I am…." },
       },
     }],
     examples: [
@@ -276,7 +276,7 @@ export const unit: UnitSource = {
       pattern: "First of all, I'd like to + verb · Moving on to + noun · As you can see, … · To finish / To sum up, …",
       explanation: {
         english: "Signposting phrases tell the audience where they are in your talk. First of all, I'd like to… starts the first part. Moving on to… and let's now look at… change the topic. As you can see… directs eyes to a slide or chart. To finish… and to sum up… tell people the end is near, so they listen again.",
-        vietnamese: "Các cụm từ dẫn dắt cho người nghe biết họ đang ở đâu trong bài nói. First of all, I'd like to… mở đầu phần đầu tiên. Moving on to… và let's now look at… chuyển chủ đề. As you can see… hướng mắt người nghe vào trang chiếu hoặc biểu đồ. To finish… và to sum up… báo hiệu sắp kết thúc để mọi người chú ý trở lại.",
+        vietnamese: "Các cụm định hướng cho khán giả biết họ đang ở phần nào của bài nói. First of all, I'd like to… mở đầu phần thứ nhất. Moving on to… và let's now look at… chuyển chủ đề. As you can see… hướng mắt người nghe vào slide hoặc biểu đồ. To finish… và to sum up… báo hiệu sắp kết thúc, nên mọi người sẽ chú ý lại.",
       },
       examples: [
         { english: "Moving on to our plans for next year…", vietnamese: "Chuyển sang kế hoạch của chúng ta cho năm tới…" },
@@ -284,7 +284,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Moving on our next topic, the budget.", right: "Moving on to our next topic, the budget.",
-        why: { english: "Moving on needs to before the new topic.", vietnamese: "Moving on cần có to trước chủ đề mới." },
+        why: { english: "Moving on needs to before the new topic.", vietnamese: "Moving on cần to trước chủ đề mới." },
       },
     }],
     examples: [
@@ -352,7 +352,7 @@ export const unit: UnitSource = {
       pattern: "Mind if I join you? · What brings you here? · Have you been to … before? · It's been great talking to you. · Let's keep in touch.",
       explanation: {
         english: "Open with a question that is easy to answer: mind if I join you? (the answer is usually not at all), what brings you here? or have you been to one of these before? End warmly, in the present perfect: it's been great talking to you, then give a reason to move on and suggest a next step.",
-        vietnamese: "Mở đầu bằng câu hỏi dễ trả lời: mind if I join you? (câu trả lời thường là not at all), what brings you here? hoặc have you been to one of these before? Kết thúc thân thiện bằng thì hiện tại hoàn thành: it's been great talking to you, sau đó đưa ra lý do rời đi và gợi ý bước tiếp theo.",
+        vietnamese: "Mở đầu bằng câu hỏi dễ trả lời: mind if I join you? (câu trả lời thường là not at all), what brings you here? hoặc have you been to one of these before? Kết thúc thân thiện bằng thì hiện tại hoàn thành: it's been great talking to you, rồi nêu lý do để rời đi và gợi ý bước tiếp theo.",
       },
       examples: [
         { english: "Hi, mind if I join you?", vietnamese: "Chào, tôi ngồi cùng được không?" },
@@ -360,7 +360,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "What brings you to here?", right: "What brings you here?",
-        why: { english: "Here is an adverb, so it does not need to.", vietnamese: "Here là trạng từ nên không cần to." },
+        why: { english: "Here is an adverb, so it does not need to.", vietnamese: "Here là trạng từ, nên không cần to." },
       },
     }],
     examples: [
@@ -426,7 +426,7 @@ export const unit: UnitSource = {
       pattern: "Please find attached … · Sorry to interrupt, but … · This is … speaking · Moving on to … · It's been great talking to you",
       explanation: {
         english: "This unit's language in use: polite emails with I'm writing to, please find attached and I look forward to + -ing; joining a meeting with sorry to interrupt and can I just come in here?; the phone with this is… speaking and I'm afraid…; guiding an audience with first of all, moving on to and as you can see; and networking with mind if I join you? and it's been great talking to you.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: email lịch sự với I'm writing to, please find attached và I look forward to + -ing; tham gia cuộc họp với sorry to interrupt và can I just come in here?; điện thoại với this is… speaking và I'm afraid…; dẫn dắt người nghe với first of all, moving on to và as you can see; giao lưu với mind if I join you? và it's been great talking to you.",
+        vietnamese: "Ngôn ngữ của bài này: email lịch sự với I'm writing to, please find attached và I look forward to + V-ing; tham gia cuộc họp với sorry to interrupt và can I just come in here?; gọi điện với this is… speaking và I'm afraid…; dẫn dắt khán giả với first of all, moving on to và as you can see; và giao lưu kết nối với mind if I join you? và it's been great talking to you.",
       },
       examples: [
         { english: "Please find attached the minutes of today's meeting.", vietnamese: "Xin gửi kèm biên bản cuộc họp hôm nay." },

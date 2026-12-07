@@ -32,7 +32,7 @@ export const unit: UnitSource = {
       pattern: "If + present simple, will + base verb · will + base verb + if + present simple",
       explanation: {
         english: "For a real, likely situation in the future, use the present simple after if and will in the result: If it rains, we'll stay in. Even though the if part is about the future, it takes the present: never will after if. The if part can come first (with a comma) or second.",
-        vietnamese: "Với tình huống có thật, có khả năng xảy ra trong tương lai, dùng hiện tại đơn sau if và will ở mệnh đề kết quả: If it rains, we'll stay in. Dù vế if nói về tương lai, nó vẫn dùng thì hiện tại: không bao giờ dùng will sau if. Vế if có thể đứng trước (có dấu phẩy) hoặc sau.",
+        vietnamese: "Câu điều kiện loại 1 diễn tả tình huống có thật, có khả năng xảy ra trong tương lai: If + hiện tại đơn, will + động từ nguyên mẫu: If it rains, we'll stay in. Dù mệnh đề if nói về tương lai, nó vẫn dùng thì hiện tại: không bao giờ dùng will sau if. Mệnh đề if có thể đứng trước (có dấu phẩy) hoặc đứng sau.",
       },
       examples: [
         { english: "If you leave now, you'll catch the bus.", vietnamese: "Nếu bạn đi bây giờ, bạn sẽ kịp xe buýt." },
@@ -40,14 +40,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "If it will rain tomorrow, we'll stay in.", right: "If it rains tomorrow, we'll stay in.",
-        why: { english: "After if, English uses the present simple for the future, not will.", vietnamese: "Sau if, tiếng Anh dùng hiện tại đơn cho tương lai, không dùng will." },
+        why: { english: "After if, English uses the present simple for the future, not will.", vietnamese: "Sau if, tiếng Anh dùng thì hiện tại đơn cho tương lai, không dùng will." },
       },
     }, {
       title: "Might for a possible result",
       pattern: "If + present simple, might / may + base verb · If you heat water, it boils (always true)",
       explanation: {
         english: "If the result is only possible, not certain, use might or may: If we're late, we might miss the start. Don't use can for “có thể” about the future; can is for ability or permission. For things that are always true, use the present in both parts: If you heat ice, it melts.",
-        vietnamese: "Nếu kết quả chỉ là có thể, không chắc chắn, dùng might hoặc may: If we're late, we might miss the start. Đừng dùng can cho nghĩa “có thể” về tương lai; can dùng cho khả năng hoặc sự cho phép. Với điều luôn đúng, dùng thì hiện tại ở cả hai vế: If you heat ice, it melts.",
+        vietnamese: "Nếu kết quả chỉ có thể xảy ra chứ không chắc chắn, dùng might hoặc may: If we're late, we might miss the start. Không dùng can cho “có thể” về tương lai; can chỉ khả năng hoặc sự cho phép. Với sự thật luôn đúng (câu điều kiện loại 0), dùng thì hiện tại ở cả hai vế: If you heat ice, it melts.",
       },
       examples: [
         { english: "If the traffic is bad, we might be a bit late.", vietnamese: "Nếu tắc đường, có thể chúng tôi sẽ đến muộn một chút." },
@@ -55,7 +55,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "If you don't hurry, you can miss the train.", right: "If you don't hurry, you might miss the train.",
-        why: { english: "Vietnamese “có thể” for a possibility in the future is might or may in English, not can.", vietnamese: "“Có thể” chỉ khả năng xảy ra trong tương lai là might hoặc may trong tiếng Anh, không phải can." },
+        why: { english: "Vietnamese “có thể” for a possibility in the future is might or may in English, not can.", vietnamese: "“Có thể” khi nói về khả năng trong tương lai là might hoặc may trong tiếng Anh, không phải can." },
       },
     }],
     examples: [
@@ -107,7 +107,7 @@ export const unit: UnitSource = {
       pattern: "when / as soon as / until / before / after + present simple, will + base verb",
       explanation: {
         english: "After time words like when, as soon as, until, before and after, use the present simple for the future, just as after if: I'll call you when I arrive. The other part of the sentence has will. You can also use the present perfect to show something will be finished: I'll tell you after I've spoken to him.",
-        vietnamese: "Sau các từ chỉ thời gian như when, as soon as, until, before và after, dùng hiện tại đơn cho tương lai, giống như sau if: I'll call you when I arrive. Vế còn lại dùng will. Bạn cũng có thể dùng hiện tại hoàn thành để nhấn mạnh việc đã xong: I'll tell you after I've spoken to him.",
+        vietnamese: "Sau các liên từ chỉ thời gian như when, as soon as, until, before, after, dùng thì hiện tại đơn cho tương lai, giống như sau if: I'll call you when I arrive. Vế còn lại dùng will. Cũng có thể dùng thì hiện tại hoàn thành để nhấn mạnh việc sẽ xong: I'll tell you after I've spoken to him.",
       },
       examples: [
         { english: "As soon as the results come out, I'll let you know.", vietnamese: "Ngay khi có kết quả, tôi sẽ báo bạn." },
@@ -115,14 +115,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I'll call you when I will arrive.", right: "I'll call you when I arrive.",
-        why: { english: "Like if, time words such as when take the present simple for the future.", vietnamese: "Giống if, các từ chỉ thời gian như when dùng hiện tại đơn cho tương lai." },
+        why: { english: "Like if, time words such as when take the present simple for the future.", vietnamese: "Giống if, các liên từ chỉ thời gian như when dùng thì hiện tại đơn cho tương lai." },
       },
     }, {
       title: "Unless and in case",
       pattern: "unless + positive verb (= if … not) · in case + present simple (as a precaution)",
       explanation: {
         english: "Unless means if … not, so the verb after it is positive: Unless you hurry, you'll be late (= If you don't hurry…). In case is different: you do something now because something might happen later: Take a jumper in case it gets cold.",
-        vietnamese: "Unless nghĩa là if … not, nên động từ theo sau ở dạng khẳng định: Unless you hurry, you'll be late (= If you don't hurry…). In case khác: bạn làm gì đó bây giờ vì có thể điều gì đó xảy ra sau này: Take a jumper in case it gets cold.",
+        vietnamese: "Unless nghĩa là if … not, nên động từ sau nó ở thể khẳng định: Unless you hurry, you'll be late (= If you don't hurry…). In case khác: làm việc gì bây giờ để phòng khi điều gì đó xảy ra sau này: Take a jumper in case it gets cold.",
       },
       examples: [
         { english: "I won't go unless you come with me.", vietnamese: "Tôi sẽ không đi trừ khi bạn đi cùng." },
@@ -130,7 +130,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Unless you don't study, you'll fail.", right: "Unless you study, you'll fail.",
-        why: { english: "Unless already means if … not, so don't add another not.", vietnamese: "Unless đã mang nghĩa if … not, nên đừng thêm not nữa." },
+        why: { english: "Unless already means if … not, so don't add another not.", vietnamese: "Unless đã mang nghĩa if … not, nên không thêm not nữa." },
       },
     }],
     examples: [
@@ -182,7 +182,7 @@ export const unit: UnitSource = {
       pattern: "If + past simple, would / 'd + base verb · would + base verb + if + past simple",
       explanation: {
         english: "For situations that are imaginary or very unlikely, now or in the future, use the past simple after if and would in the result: If I won the lottery, I'd travel the world. The past form doesn't mean the past here; it shows the situation isn't real. Never use would after if.",
-        vietnamese: "Với tình huống tưởng tượng hoặc rất khó xảy ra, ở hiện tại hay tương lai, dùng quá khứ đơn sau if và would ở mệnh đề kết quả: If I won the lottery, I'd travel the world. Dạng quá khứ ở đây không chỉ quá khứ; nó cho thấy tình huống không có thật. Không bao giờ dùng would sau if.",
+        vietnamese: "Câu điều kiện loại 2 diễn tả tình huống không có thật hoặc rất khó xảy ra ở hiện tại hay tương lai: If + quá khứ đơn, would / 'd + động từ nguyên mẫu: If I won the lottery, I'd travel the world. Dạng quá khứ ở đây không chỉ thời gian quá khứ mà cho thấy tình huống không có thật. Không bao giờ dùng would sau if.",
       },
       examples: [
         { english: "If I had more free time, I'd learn to play the piano.", vietnamese: "Nếu có nhiều thời gian rảnh hơn, tôi sẽ học chơi piano." },
@@ -190,14 +190,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "If I have a lot of money, I would buy a house.", right: "If I had a lot of money, I would buy a house.",
-        why: { english: "With would in the result, the if part takes the past simple.", vietnamese: "Khi vế kết quả có would, vế if dùng quá khứ đơn." },
+        why: { english: "With would in the result, the if part takes the past simple.", vietnamese: "Khi vế kết quả có would, mệnh đề if dùng thì quá khứ đơn." },
       },
     }, {
       title: "Likely or unlikely?",
       pattern: "First: If I see him, I'll tell him (likely) · Second: If I saw a ghost, I'd scream (unlikely)",
       explanation: {
         english: "The choice depends on how real the situation feels to you. If it is a real possibility, use the first conditional. If it is imaginary, impossible or very unlikely, use the second. Compare: If I get the job, I'll move to Hanoi (I've had an interview). If I got a job in Paris, I'd move there (just a dream).",
-        vietnamese: "Lựa chọn phụ thuộc vào việc tình huống có thật đến đâu với bạn. Nếu đó là khả năng có thật, dùng câu điều kiện loại 1. Nếu là tưởng tượng, không thể hoặc rất khó xảy ra, dùng loại 2. So sánh: If I get the job, I'll move to Hanoi (tôi đã phỏng vấn rồi). If I got a job in Paris, I'd move there (chỉ là mơ ước).",
+        vietnamese: "Lựa chọn phụ thuộc vào việc bạn thấy tình huống thật đến đâu. Có khả năng thật thì dùng câu điều kiện loại 1. Tưởng tượng, không thể xảy ra hoặc rất khó xảy ra thì dùng loại 2. So sánh: If I get the job, I'll move to Hanoi (tôi đã đi phỏng vấn). If I got a job in Paris, I'd move there (chỉ là mơ ước).",
       },
       examples: [
         { english: "If it's sunny tomorrow, we'll go swimming.", vietnamese: "Nếu mai trời nắng, chúng ta sẽ đi bơi." },
@@ -205,7 +205,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "If I would have more time, I would help you.", right: "If I had more time, I would help you.",
-        why: { english: "Would goes only in the result, never in the if part.", vietnamese: "Would chỉ đứng ở vế kết quả, không bao giờ ở vế if." },
+        why: { english: "Would goes only in the result, never in the if part.", vietnamese: "Would chỉ đứng ở vế kết quả, không bao giờ ở mệnh đề if." },
       },
     }],
     examples: [
@@ -257,7 +257,7 @@ export const unit: UnitSource = {
       pattern: "I wish + past simple · I wish I were / was · I wish I could + base verb",
       explanation: {
         english: "To say you want the present to be different, use I wish (or If only) + the past simple: I wish I had more spare time (but I don't). With be, were is common in careful English: I wish I were taller. For abilities, use could: I wish I could speak French.",
-        vietnamese: "Để nói bạn muốn hiện tại khác đi, dùng I wish (hoặc If only) + quá khứ đơn: I wish I had more spare time (nhưng tôi không có). Với be, dạng were hay dùng trong tiếng Anh chuẩn mực: I wish I were taller. Với khả năng, dùng could: I wish I could speak French.",
+        vietnamese: "Để diễn tả mong muốn hiện tại khác đi, dùng I wish (hoặc If only) + quá khứ đơn: I wish I had more spare time (nhưng thực tế không có). Với to be, văn phong cẩn trọng thường dùng were: I wish I were taller. Với khả năng, dùng could: I wish I could speak French.",
       },
       examples: [
         { english: "I wish I didn't have to work this weekend.", vietnamese: "Ước gì cuối tuần này tôi không phải làm việc." },
@@ -272,7 +272,7 @@ export const unit: UnitSource = {
       pattern: "I wish + someone / something + would + base verb",
       explanation: {
         english: "Use wish + would to complain about something another person does, or something you want to change but can't control: I wish my neighbours would turn their music down. I wish it would stop raining. Don't use it about yourself: not I wish I would.",
-        vietnamese: "Dùng wish + would để phàn nàn về việc người khác làm, hoặc điều bạn muốn thay đổi nhưng không kiểm soát được: I wish my neighbours would turn their music down. I wish it would stop raining. Không dùng cấu trúc này cho chính mình: không nói I wish I would.",
+        vietnamese: "Wish + would dùng để phàn nàn về việc người khác làm, hoặc điều bạn muốn thay đổi nhưng không kiểm soát được: I wish my neighbours would turn their music down. I wish it would stop raining. Không dùng cho chính mình: không nói I wish I would.",
       },
       examples: [
         { english: "I wish you would listen to me!", vietnamese: "Ước gì anh chịu nghe em nói!" },
@@ -332,7 +332,7 @@ export const unit: UnitSource = {
       pattern: "If I were you, I'd (I would) + base verb · I wouldn't + base verb if I were you",
       explanation: {
         english: "A friendly way to give advice is to imagine you are the other person, with the second conditional: If I were you, I'd talk to your manager. Use were, not am or was, in this fixed phrase, and would (not will) in the result.",
-        vietnamese: "Một cách thân thiện để khuyên là tưởng tượng mình là người kia, dùng câu điều kiện loại 2: If I were you, I'd talk to your manager. Dùng were, không dùng am hay was, trong cụm cố định này, và would (không phải will) ở vế kết quả.",
+        vietnamese: "Một cách khuyên thân thiện là đặt mình vào vị trí người khác, dùng câu điều kiện loại 2: If I were you, I'd talk to your manager. Trong cụm cố định này dùng were, không dùng am hay was, và vế kết quả dùng would (không dùng will).",
       },
       examples: [
         { english: "If I were you, I'd take the job.", vietnamese: "Nếu tôi là bạn, tôi sẽ nhận công việc đó." },
@@ -340,14 +340,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "If I am you, I will see a doctor.", right: "If I were you, I'd see a doctor.",
-        why: { english: "You can't really be the other person, so English uses the unreal form: If I were you, I'd…", vietnamese: "Bạn không thể thật sự là người kia, nên tiếng Anh dùng dạng không có thật: If I were you, I'd…" },
+        why: { english: "You can't really be the other person, so English uses the unreal form: If I were you, I'd…", vietnamese: "Bạn không thể thực sự là người kia, nên tiếng Anh dùng dạng không có thật: If I were you, I'd…" },
       },
     }, {
       title: "Suggest and advise",
       pattern: "suggest + -ing · suggest (that) + someone + (should) + verb · advise + someone + to + verb",
       explanation: {
         english: "Suggest is followed by -ing or by a that-clause: I suggest taking a taxi. I suggest (that) you take a taxi. It is never followed by someone + to. Advise works differently: advise someone to do something. Other ways: Why don't you…? It might be worth + -ing. You ought to…",
-        vietnamese: "Suggest đi với V-ing hoặc mệnh đề that: I suggest taking a taxi. I suggest (that) you take a taxi. Không bao giờ dùng suggest + ai đó + to. Advise thì khác: advise someone to do something. Các cách khác: Why don't you…? It might be worth + V-ing. You ought to…",
+        vietnamese: "Suggest đi với V-ing hoặc mệnh đề that: I suggest taking a taxi. I suggest (that) you take a taxi. Suggest không bao giờ đi với someone + to. Advise thì khác: advise someone to do something. Các cách khác: Why don't you…? It might be worth + V-ing. You ought to…",
       },
       examples: [
         { english: "My teacher advised me to read more in English.", vietnamese: "Cô giáo khuyên tôi đọc nhiều hơn bằng tiếng Anh." },
@@ -355,7 +355,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "He suggested me to rest.", right: "He suggested that I should rest.",
-        why: { english: "Suggest never takes someone + to. Use -ing or a that-clause.", vietnamese: "Suggest không bao giờ đi với ai đó + to. Dùng V-ing hoặc mệnh đề that." },
+        why: { english: "Suggest never takes someone + to. Use -ing or a that-clause.", vietnamese: "Suggest không bao giờ đi với someone + to. Hãy dùng V-ing hoặc mệnh đề that." },
       },
     }],
     examples: [
@@ -404,7 +404,7 @@ export const unit: UnitSource = {
       pattern: "If it rains, we'll… · when I arrive · unless + positive · If I had…, I'd… · I wish I could… · If I were you",
       explanation: {
         english: "Check these: likely futures take if + present and will; when, as soon as, until and before also take the present for the future; unless means if … not, so no extra not; imaginary situations take if + past and would, and would never goes after if; wish + past (or could) for the present, wish + would for other people's habits; advice: If I were you, I'd…, suggest + -ing, advise someone to.",
-        vietnamese: "Hãy kiểm tra: tương lai có khả năng xảy ra dùng if + hiện tại và will; when, as soon as, until và before cũng dùng hiện tại cho tương lai; unless nghĩa là if … not, nên không thêm not; tình huống tưởng tượng dùng if + quá khứ và would, và would không bao giờ đứng sau if; wish + quá khứ (hoặc could) cho hiện tại, wish + would cho thói quen của người khác; lời khuyên: If I were you, I'd…, suggest + V-ing, advise someone to.",
+        vietnamese: "Hãy kiểm tra: tương lai có khả năng xảy ra dùng if + hiện tại và will; when, as soon as, until, before cũng dùng thì hiện tại cho tương lai; unless nghĩa là if … not, nên không thêm not; tình huống tưởng tượng dùng if + quá khứ và would, không bao giờ đặt would sau if; wish + quá khứ (hoặc could) cho hiện tại, wish + would cho thói quen của người khác; lời khuyên: If I were you, I'd…, suggest + V-ing, advise someone to.",
       },
       examples: [
         { english: "I'll tell you as soon as I know, unless they ask me not to.", vietnamese: "Tôi sẽ báo bạn ngay khi biết, trừ khi họ dặn tôi đừng nói." },

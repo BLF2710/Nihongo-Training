@@ -69,7 +69,7 @@ const graded = (id, overrides = {}) => ({
 
     // ================= Azure delivery =================
     let { context, page, state, errors } = await run({ delivery: 'azure' });
-    await page.goto(base + '/speaking'); await page.getByRole('link', { name: /Speaking test · N3 and above/ }).click(); await page.waitForURL('**/speaking/test');
+    await page.goto(base + '/speaking'); await page.getByRole('link', { name: /the speaking test \(N3 and above\)/ }).click(); await page.waitForURL('**/speaking/test');
     await page.getByRole('heading', { name: 'Speaking test', exact: true }).waitFor();
     assert.equal(await page.getByRole('button', { name: 'N3' }).getAttribute('aria-pressed'), 'true', 'N3 by default for an N5/N4 learner');
     await page.getByText('0 of 30 answers graded today').waitFor();

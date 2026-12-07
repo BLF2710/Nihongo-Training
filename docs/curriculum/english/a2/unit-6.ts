@@ -31,7 +31,7 @@ export const unit: UnitSource = {
       pattern: "I've got a cold / a headache / a sore throat / a temperature · I feel sick / tired / ill",
       explanation: {
         english: "Say what is wrong with I've got (British) or I have + a / an: I've got a headache, a cough, a temperature. Stomach ache and toothache can go without a. Use feel + adjective for how you feel: I feel ill. I feel better today.",
-        vietnamese: "Nói mình bị gì bằng I've got (tiếng Anh Anh) hoặc I have + a / an: I've got a headache, a cough, a temperature. Stomach ache và toothache có thể không cần a. Dùng feel + tính từ để nói cảm giác: I feel ill. I feel better today.",
+        vietnamese: "Nói về triệu chứng bệnh bằng I've got (kiểu Anh) hoặc I have + a / an: I've got a headache, a cough, a temperature. Stomach ache và toothache có thể không cần a. Dùng feel + tính từ để nói cảm thấy thế nào: I feel ill. I feel better today.",
       },
       examples: [
         { english: "I've got a cold and a sore throat.", vietnamese: "Tôi bị cảm và đau họng." },
@@ -39,14 +39,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I have headache.", right: "I've got a headache.",
-        why: { english: "“Tôi bị đau đầu” has no article, but English counts one headache, one cold, one cough: use a.", vietnamese: "“Tôi bị đau đầu” không có mạo từ, nhưng tiếng Anh đếm một cơn đau đầu, một lần cảm, một cơn ho: hãy dùng a." },
+        why: { english: "“Tôi bị đau đầu” has no article, but English counts one headache, one cold, one cough: use a.", vietnamese: "“Tôi bị đau đầu” không có mạo từ, nhưng tiếng Anh coi một cơn đau đầu, một lần cảm, một cơn ho là danh từ đếm được: cần có a." },
       },
     }, {
       title: "It hurts",
       pattern: "My back hurts · My feet hurt · I've hurt my arm",
       explanation: {
         english: "For pain, the part of the body is the subject of hurt: My head hurts (not My head is hurt). Add -s with one body part: My leg hurts. My legs hurt. When you injure yourself, you are the subject: I've hurt my wrist.",
-        vietnamese: "Khi nói về cơn đau, bộ phận cơ thể là chủ ngữ của hurt: My head hurts (không nói My head is hurt). Thêm -s khi chỉ một bộ phận: My leg hurts. My legs hurt. Khi bạn bị chấn thương, chủ ngữ là bạn: I've hurt my wrist.",
+        vietnamese: "Khi nói về cơn đau, bộ phận cơ thể làm chủ ngữ của động từ hurt: My head hurts (không nói My head is hurt). Một bộ phận thì hurt thêm -s: My leg hurts. My legs hurt. Khi bị thương, người là chủ ngữ: I've hurt my wrist.",
       },
       examples: [
         { english: "My eyes hurt after a long day at the computer.", vietnamese: "Mắt tôi đau sau một ngày dài làm việc với máy tính." },
@@ -54,7 +54,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "My stomach is hurt.", right: "My stomach hurts.",
-        why: { english: "Hurt is the verb here, like ache. You don't need is.", vietnamese: "Hurt ở đây là động từ, giống ache. Không cần is." },
+        why: { english: "Hurt is the verb here, like ache. You don't need is.", vietnamese: "Hurt ở đây là động từ, giống như ache, nên không cần is." },
       },
     }],
     examples: [
@@ -106,7 +106,7 @@ export const unit: UnitSource = {
       pattern: "How long have you had …? · I've had it for three days / since Monday",
       explanation: {
         english: "Doctors ask How long have you had this cough? It means from the start until now. Answer with I've had it for + a length of time (for three days, for a week) or since + the starting point (since Monday, since last week). Don't use the present: not I have it since Monday.",
-        vietnamese: "Bác sĩ hay hỏi How long have you had this cough? nghĩa là từ lúc bắt đầu đến bây giờ. Trả lời bằng I've had it for + khoảng thời gian (for three days, for a week) hoặc since + mốc bắt đầu (since Monday, since last week). Đừng dùng thì hiện tại: không nói I have it since Monday.",
+        vietnamese: "Bác sĩ hỏi How long have you had this cough? nghĩa là từ lúc bắt đầu đến giờ. Trả lời bằng thì hiện tại hoàn thành: I've had it for + khoảng thời gian (for three days, for a week) hoặc since + mốc thời gian (since Monday, since last week). Không dùng thì hiện tại đơn: không nói I have it since Monday.",
       },
       examples: [
         { english: "I've had a sore throat for four days.", vietnamese: "Tôi bị đau họng bốn ngày nay." },
@@ -114,14 +114,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I have this headache since Friday.", right: "I've had this headache since Friday.",
-        why: { english: "When something started in the past and is still true now, English uses have had (the present perfect), not the present.", vietnamese: "Khi một việc bắt đầu trong quá khứ và vẫn còn đến bây giờ, tiếng Anh dùng have had (thì hiện tại hoàn thành), không dùng thì hiện tại." },
+        why: { english: "When something started in the past and is still true now, English uses have had (the present perfect), not the present.", vietnamese: "Khi việc gì bắt đầu trong quá khứ và vẫn còn đến hiện tại, tiếng Anh dùng thì hiện tại hoàn thành (have had), không dùng thì hiện tại đơn." },
       },
     }, {
       title: "Take medicine",
       pattern: "take medicine / tablets / painkillers · twice a day · after meals",
       explanation: {
         english: "In English you take medicine and take tablets; you don't drink them, even with water. Say how often with once, twice, three times + a day: Take one tablet twice a day after meals.",
-        vietnamese: "Trong tiếng Anh, uống thuốc là take medicine, take tablets; không dùng drink, kể cả khi uống với nước. Nói tần suất bằng once, twice, three times + a day: Take one tablet twice a day after meals.",
+        vietnamese: "Trong tiếng Anh, uống thuốc là take medicine, take tablets, không dùng drink, kể cả khi uống với nước. Nói về tần suất bằng once, twice, three times + a day: Take one tablet twice a day after meals.",
       },
       examples: [
         { english: "Take these tablets three times a day.", vietnamese: "Uống thuốc này ngày ba lần." },
@@ -129,7 +129,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I drink medicine every morning.", right: "I take medicine every morning.",
-        why: { english: "Vietnamese “uống thuốc” uses “uống” (drink), but English uses take for medicine.", vietnamese: "Tiếng Việt “uống thuốc” dùng “uống”, nhưng tiếng Anh dùng take cho thuốc." },
+        why: { english: "Vietnamese “uống thuốc” uses “uống” (drink), but English uses take for medicine.", vietnamese: "Tiếng Việt nói “uống thuốc” với động từ “uống” (drink), nhưng tiếng Anh dùng take với thuốc." },
       },
     }],
     examples: [
@@ -182,7 +182,7 @@ export const unit: UnitSource = {
       pattern: "You should + verb · You shouldn't + verb",
       explanation: {
         english: "Should gives advice: it is a good idea. Shouldn't means it is a bad idea. After should, use the base verb with no to and no -s: She should rest (not should to rest, should rests). Should is the same for every person.",
-        vietnamese: "Should dùng để khuyên: đó là ý hay. Shouldn't nghĩa là đó là ý không hay. Sau should dùng động từ nguyên mẫu, không có to, không thêm -s: She should rest (không nói should to rest, should rests). Should giống nhau với mọi ngôi.",
+        vietnamese: "Động từ khuyết thiếu should dùng để khuyên nên làm gì; shouldn't là không nên. Sau should là động từ nguyên mẫu không có to và không thêm -s: She should rest (không nói should to rest, should rests). Should giữ nguyên dạng với mọi chủ ngữ.",
       },
       examples: [
         { english: "You should drink plenty of water and rest.", vietnamese: "Bạn nên uống nhiều nước và nghỉ ngơi." },
@@ -190,14 +190,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "You should to see a doctor.", right: "You should see a doctor.",
-        why: { english: "“Bạn nên đi khám” has no extra word, and English doesn't either: no to after should.", vietnamese: "“Bạn nên đi khám” không có từ thừa nào, tiếng Anh cũng vậy: không có to sau should." },
+        why: { english: "“Bạn nên đi khám” has no extra word, and English doesn't either: no to after should.", vietnamese: "“Bạn nên đi khám” không có từ nào thêm vào, tiếng Anh cũng vậy: sau should không có to." },
       },
     }, {
       title: "Asking for advice",
       pattern: "What should I do? · Should I …? · Can you give me some advice?",
       explanation: {
         english: "Ask for advice with What should I do? or Should I + verb?: Should I call the doctor? Advice is uncountable: some advice, a piece of advice (not an advice, advices). If I were you, I'd … is another way to give advice.",
-        vietnamese: "Hỏi xin lời khuyên bằng What should I do? hoặc Should I + động từ?: Should I call the doctor? Advice không đếm được: some advice, a piece of advice (không nói an advice, advices). If I were you, I'd … là một cách khác để khuyên.",
+        vietnamese: "Xin lời khuyên bằng What should I do? hoặc Should I + động từ nguyên mẫu?: Should I call the doctor? Advice là danh từ không đếm được: some advice, a piece of advice (không nói an advice, advices). If I were you, I'd … cũng là một cách khuyên.",
       },
       examples: [
         { english: "I can't sleep. What should I do?", vietnamese: "Tôi không ngủ được. Tôi nên làm gì?" },
@@ -253,7 +253,7 @@ export const unit: UnitSource = {
       pattern: "I / you / we / they have to · he / she / it has to · Do you have to …?",
       explanation: {
         english: "Have to says that something is necessary, often because of a rule: Nurses have to work at night. Use has to after he, she and it. Questions and negatives use do / does: Does she have to wear a uniform? The past is had to: I had to wait an hour.",
-        vietnamese: "Have to cho biết một việc là cần thiết, thường do quy định: Nurses have to work at night. Dùng has to sau he, she và it. Câu hỏi và phủ định dùng do / does: Does she have to wear a uniform? Quá khứ là had to: I had to wait an hour.",
+        vietnamese: "Have to diễn tả sự bắt buộc, thường do quy định: Nurses have to work at night. Ngôi thứ ba số ít dùng has to. Câu nghi vấn và phủ định mượn do / does: Does she have to wear a uniform? Quá khứ là had to: I had to wait an hour.",
       },
       examples: [
         { english: "My brother has to get up at five for work.", vietnamese: "Anh trai tôi phải dậy lúc năm giờ để đi làm." },
@@ -264,7 +264,7 @@ export const unit: UnitSource = {
       pattern: "don't have to = it isn't necessary · mustn't = it isn't allowed",
       explanation: {
         english: "These look similar but mean very different things. You don't have to come means you can choose: it isn't necessary. You mustn't come means don't come: it is against the rules. Can't also means not allowed: You can't park here.",
-        vietnamese: "Hai cụm này trông giống nhau nhưng nghĩa khác hẳn. You don't have to come nghĩa là bạn được chọn: không bắt buộc. You mustn't come nghĩa là đừng đến: trái quy định. Can't cũng có nghĩa là không được phép: You can't park here.",
+        vietnamese: "Hai cấu trúc trông giống nhau nhưng nghĩa rất khác: don't have to là không cần thiết, có thể chọn (You don't have to come). Mustn't là bị cấm, không được phép (You mustn't come). Can't cũng có nghĩa là không được phép: You can't park here.",
       },
       examples: [
         { english: "You don't have to pay. The museum is free.", vietnamese: "Bạn không phải trả tiền. Bảo tàng miễn phí." },
@@ -272,7 +272,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "You don't have to smoke here. It's a hospital.", right: "You mustn't smoke here. It's a hospital.",
-        why: { english: "Vietnamese “không phải” (not necessary) and “không được” (not allowed) are different, and so are don't have to and mustn't. For a ban, use mustn't.", vietnamese: "Tiếng Việt phân biệt “không phải” (không cần) và “không được” (bị cấm), tiếng Anh cũng vậy với don't have to và mustn't. Khi cấm, dùng mustn't." },
+        why: { english: "Vietnamese “không phải” (not necessary) and “không được” (not allowed) are different, and so are don't have to and mustn't. For a ban, use mustn't.", vietnamese: "Tiếng Việt phân biệt “không phải” (không cần) và “không được” (bị cấm), tiếng Anh cũng vậy: don't have to và mustn't. Muốn nói bị cấm thì dùng mustn't." },
       },
     }],
     examples: [
@@ -325,7 +325,7 @@ export const unit: UnitSource = {
       pattern: "Verb-ing as subject: Walking is … · Eating too much sugar is …",
       explanation: {
         english: "To talk about an activity as a subject, use the -ing form: Swimming is good for you. Smoking is bad for your health. The -ing subject is singular, so use is. Don't use the base verb or a noun for the person: not Smoke is bad, not Swim is good.",
-        vietnamese: "Để nói về một hoạt động làm chủ ngữ, dùng dạng -ing: Swimming is good for you. Smoking is bad for your health. Chủ ngữ -ing là số ít, nên dùng is. Đừng dùng động từ nguyên mẫu: không nói Smoke is bad, không nói Swim is good.",
+        vietnamese: "Khi một hoạt động làm chủ ngữ, dùng danh động từ (V-ing): Swimming is good for you. Smoking is bad for your health. Chủ ngữ V-ing được coi là số ít, nên dùng is. Không dùng động từ nguyên mẫu: không nói Smoke is bad, Swim is good.",
       },
       examples: [
         { english: "Working out in the morning gives me energy.", vietnamese: "Tập luyện vào buổi sáng cho tôi năng lượng." },
@@ -333,14 +333,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Smoke is bad for your health.", right: "Smoking is bad for your health.",
-        why: { english: "“Hút thuốc có hại” uses the verb as it is, but in English the activity as a subject takes -ing. (Smoke on its own is the grey cloud from a fire.)", vietnamese: "“Hút thuốc có hại” dùng nguyên động từ, nhưng trong tiếng Anh hoạt động làm chủ ngữ phải thêm -ing. (Smoke đứng riêng là khói từ đám cháy.)" },
+        why: { english: "“Hút thuốc có hại” uses the verb as it is, but in English the activity as a subject takes -ing. (Smoke on its own is the grey cloud from a fire.)", vietnamese: "“Hút thuốc có hại” dùng nguyên động từ, nhưng trong tiếng Anh, hoạt động làm chủ ngữ phải ở dạng V-ing. (Smoke đứng một mình là khói.)" },
       },
     }, {
       title: "Because and so",
       pattern: "result + because + reason · reason + so + result",
       explanation: {
         english: "Because gives the reason: I walk to work because it's healthy. So gives the result: Walking is healthy, so I walk to work. Use one, not both: not Because it's healthy, so I walk.",
-        vietnamese: "Because nêu lý do: I walk to work because it's healthy. So nêu kết quả: Walking is healthy, so I walk to work. Chỉ dùng một trong hai, không dùng cả hai: không nói Because it's healthy, so I walk.",
+        vietnamese: "Because nêu nguyên nhân: I walk to work because it's healthy. So nêu kết quả: Walking is healthy, so I walk to work. Chỉ dùng một trong hai: không nói Because it's healthy, so I walk.",
       },
       examples: [
         { english: "I'm cutting down on coffee because I can't sleep.", vietnamese: "Tôi đang giảm cà phê vì không ngủ được." },
@@ -397,7 +397,7 @@ export const unit: UnitSource = {
       pattern: "a headache · take medicine · for / since · should + verb · don't have to ≠ mustn't",
       explanation: {
         english: "Check these: a or an with an illness (a cold, a headache); take, not drink, medicine; for + a length of time and since + a starting point, with have had; should + base verb, with no to; don't have to means not necessary, mustn't means not allowed. And an activity as a subject takes -ing.",
-        vietnamese: "Hãy kiểm tra: a hoặc an trước bệnh (a cold, a headache); dùng take, không dùng drink, với thuốc; for + khoảng thời gian và since + mốc bắt đầu, với have had; should + động từ nguyên mẫu, không có to; don't have to là không cần, mustn't là bị cấm. Và hoạt động làm chủ ngữ thì thêm -ing.",
+        vietnamese: "Hãy kiểm tra: a / an với tên bệnh (a cold, a headache); take, không dùng drink, với thuốc; for + khoảng thời gian và since + mốc thời gian, với have had; should + động từ nguyên mẫu không có to; don't have to là không cần, mustn't là bị cấm. Và hoạt động làm chủ ngữ thì dùng V-ing.",
       },
       examples: [
         { english: "I've had a headache since lunch. Should I take something?", vietnamese: "Tôi bị đau đầu từ trưa. Tôi có nên uống thuốc gì không?" },

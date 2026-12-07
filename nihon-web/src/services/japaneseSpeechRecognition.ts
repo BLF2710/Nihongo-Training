@@ -1,3 +1,5 @@
+import { en } from "../i18n/study/en.ts";
+
 // Thin wrapper over the browser's Web Speech recognition (available in Chromium-based browsers and Safari).
 type RecognitionResultEvent = { resultIndex?: number; results: ArrayLike<ArrayLike<{ transcript: string }> & { isFinal?: boolean }> };
 type Recognition = {
@@ -17,14 +19,8 @@ const recognitionConstructor = () => {
 
 export const supportsSpeechRecognition = () => Boolean(recognitionConstructor());
 
-const ERROR_MESSAGES: Record<string, string> = {
-  "not-allowed": "Microphone access is blocked. Allow the microphone for this site, then try again.",
-  "service-not-allowed": "Microphone access is blocked. Allow the microphone for this site, then try again.",
-  "audio-capture": "No microphone was found. Connect one, then try again.",
-  "no-speech": "We did not hear anything. Try again and speak a little louder.",
-  "network": "The speech recognition service could not be reached. Check your connection and try again.",
-};
-export const recognitionErrorMessage = (code: string) => ERROR_MESSAGES[code] ?? "Speech recognition stopped unexpectedly. Please try again.";
+/** What went wrong, in English, for the pages that are not translated; the English course words it in its catalog. */
+export const recognitionErrorMessage = (code: string) => en.speakingCard.recognitionError(code);
 
 export type RecognitionHandlers = { onResult: (alternatives: string[]) => void; onError: (code: string) => void; onEnd: () => void };
 

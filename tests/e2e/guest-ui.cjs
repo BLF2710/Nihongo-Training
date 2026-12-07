@@ -18,7 +18,7 @@ const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base6
       if (path === '/quiz/characters') return json({ characters: [{ id: 1, kana: url.searchParams.get('type') === 'katakana' ? 'ア' : 'あ', romaji: 'a' }] });
       if (path === '/quiz/answer') return json({ correct: body.answer === 'a', correctAnswer: 'a', type: body.type });
       if (path === '/units') return json({ units: [] });
-      if (path === '/profile/me') return json({ display_name: 'Kai', username: 'kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { progressPercent: 0, nextLevelXp: 100 } });
+      if (path === '/profile/me') return json({ display_name: 'Kai', username: 'kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 } });
       return json({});
     });
     const heading = name => page.getByRole('heading', { name, exact: true });

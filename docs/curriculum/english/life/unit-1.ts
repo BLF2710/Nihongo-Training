@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "First, … · Then / Next, … · At the same time / Meanwhile, … · Once + clause, … · As a result, …",
       explanation: {
         english: "Science texts describe processes step by step in the present simple. First, then and next give the order. At the same time and meanwhile show two things happening together. Once means 'as soon as' and is followed by a clause. As a result introduces what happens because of the step before.",
-        vietnamese: "Văn bản khoa học mô tả quá trình từng bước bằng thì hiện tại đơn. First, then và next cho biết thứ tự. At the same time và meanwhile cho thấy hai việc xảy ra cùng lúc. Once nghĩa là “ngay khi” và theo sau là một mệnh đề. As a result dẫn vào điều xảy ra do bước trước đó.",
+        vietnamese: "Văn bản khoa học mô tả quá trình từng bước bằng thì hiện tại đơn. First, then và next cho biết thứ tự. At the same time và meanwhile cho thấy hai việc diễn ra cùng lúc. Once nghĩa là “ngay khi” và đi với một mệnh đề. As a result giới thiệu điều xảy ra do bước trước đó.",
       },
       examples: [
         { english: "Once food reaches the stomach, it is broken down.", vietnamese: "Ngay khi thức ăn đến dạ dày, nó bị phân giải." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Once the food will reach the stomach, it is broken down.", right: "Once the food reaches the stomach, it is broken down.",
-        why: { english: "After once, use the present simple, not will.", vietnamese: "Sau once, dùng thì hiện tại đơn, không dùng will." },
+        why: { english: "After once, use the present simple, not will.", vietnamese: "Sau once, dùng hiện tại đơn, không dùng will." },
       },
     }],
     examples: [
@@ -123,7 +123,7 @@ export const unit: UnitSource = {
       pattern: "about / roughly the size of … · X times a day / per minute · enough to + verb · more than / less than …",
       explanation: {
         english: "Science writers help readers imagine numbers by comparing them with familiar things: the heart is about the size of a fist. Use a or per for rates: a hundred thousand times a day, sixty beats per minute. Enough to + verb shows what an amount can do: enough blood vessels to go around the world twice.",
-        vietnamese: "Người viết khoa học giúp người đọc hình dung các con số bằng cách so sánh với những thứ quen thuộc: the heart is about the size of a fist. Dùng a hoặc per cho tần suất: a hundred thousand times a day, sixty beats per minute. Enough to + động từ cho thấy một lượng có thể làm được gì: enough blood vessels to go around the world twice.",
+        vietnamese: "Người viết khoa học giúp người đọc hình dung con số bằng cách so sánh với những thứ quen thuộc: the heart is about the size of a fist. Dùng a hoặc per cho tần suất: a hundred thousand times a day, sixty beats per minute. Enough to + động từ cho thấy một lượng có thể làm được gì: enough blood vessels to go around the world twice.",
       },
       examples: [
         { english: "A red blood cell is about a tenth of the width of a hair.", vietnamese: "Một tế bào hồng cầu rộng khoảng một phần mười sợi tóc." },
@@ -198,7 +198,7 @@ export const unit: UnitSource = {
       pattern: "X causes Y · X leads to Y · Y is caused by X · Y happens because of X · X, which leads to Y",
       explanation: {
         english: "Science explains why things happen. Cause and lead to go from the cause to the effect: the signals lead to inflammation. To start with the effect, use the passive is caused by: a fever is caused by the body raising its temperature. Because of is followed by a noun, while because is followed by a clause.",
-        vietnamese: "Khoa học giải thích vì sao sự việc xảy ra. Cause và lead to đi từ nguyên nhân đến kết quả: the signals lead to inflammation. Để bắt đầu bằng kết quả, dùng bị động is caused by: a fever is caused by the body raising its temperature. Sau because of là danh từ, còn sau because là mệnh đề.",
+        vietnamese: "Khoa học giải thích vì sao sự việc xảy ra. Cause và lead to đi từ nguyên nhân đến kết quả: the signals lead to inflammation. Để bắt đầu bằng kết quả, dùng câu bị động is caused by: a fever is caused by the body raising its temperature. Because of đi với danh từ, còn because đi với mệnh đề.",
       },
       examples: [
         { english: "Overuse of antibiotics has led to resistant bacteria.", vietnamese: "Lạm dụng kháng sinh đã dẫn đến vi khuẩn kháng thuốc." },
@@ -206,7 +206,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Flu is caused from a virus.", right: "Flu is caused by a virus.",
-        why: { english: "The passive of cause uses by.", vietnamese: "Bị động của cause dùng by." },
+        why: { english: "The passive of cause uses by.", vietnamese: "Dạng bị động của cause dùng by." },
       },
     }],
     examples: [
@@ -274,7 +274,7 @@ export const unit: UnitSource = {
       pattern: "You should / shouldn't + verb · It's best to + verb · Try (not) to + verb · Avoid + -ing · Don't + verb",
       explanation: {
         english: "Experts often give advice with should and shouldn't. It's best to and try to are a little softer. Avoid is followed by the -ing form, not to: avoid looking at screens. The imperative (Don't lie in bed worrying) is direct and common in guides and interviews.",
-        vietnamese: "Chuyên gia thường đưa lời khuyên bằng should và shouldn't. It's best to và try to nhẹ nhàng hơn một chút. Sau avoid là dạng -ing, không phải to: avoid looking at screens. Câu mệnh lệnh (Don't lie in bed worrying) trực tiếp và phổ biến trong hướng dẫn và phỏng vấn.",
+        vietnamese: "Chuyên gia thường khuyên bằng should và shouldn't. It's best to và try to nhẹ nhàng hơn một chút. Avoid đi với V-ing, không đi với to: avoid looking at screens. Câu mệnh lệnh (Don't lie in bed worrying) trực tiếp và phổ biến trong sách hướng dẫn và các buổi phỏng vấn.",
       },
       examples: [
         { english: "Try not to drink coffee after lunch.", vietnamese: "Cố gắng đừng uống cà phê sau bữa trưa." },
@@ -282,7 +282,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Avoid to look at screens before bed.", right: "Avoid looking at screens before bed.",
-        why: { english: "Avoid is followed by the -ing form.", vietnamese: "Sau avoid là dạng -ing." },
+        why: { english: "Avoid is followed by the -ing form.", vietnamese: "Avoid đi với dạng V-ing." },
       },
     }],
     examples: [
@@ -350,7 +350,7 @@ export const unit: UnitSource = {
       pattern: "plenty of · enough + noun · too much + uncountable · too many + countable · a lack of · a small amount of",
       explanation: {
         english: "Nutrition advice is about having the right amount. Plenty of means more than enough. Use too much with uncountable nouns (too much salt) and too many with countable nouns (too many calories). A lack of and a deficiency of mean not enough. A small amount of is used with uncountable nouns.",
-        vietnamese: "Lời khuyên dinh dưỡng là về lượng phù hợp. Plenty of nghĩa là nhiều hơn mức đủ. Dùng too much với danh từ không đếm được (too much salt) và too many với danh từ đếm được (too many calories). A lack of và a deficiency of nghĩa là không đủ. A small amount of dùng với danh từ không đếm được.",
+        vietnamese: "Lời khuyên dinh dưỡng xoay quanh việc có lượng vừa đủ. Plenty of nghĩa là nhiều hơn mức đủ. Dùng too much với danh từ không đếm được (too much salt) và too many với danh từ đếm được (too many calories). A lack of và a deficiency of nghĩa là không đủ. A small amount of dùng với danh từ không đếm được.",
       },
       examples: [
         { english: "Eat plenty of vegetables and not too much sugar.", vietnamese: "Ăn nhiều rau và không quá nhiều đường." },
@@ -358,7 +358,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "He eats too much calories.", right: "He eats too many calories.",
-        why: { english: "Calories are countable, so use too many.", vietnamese: "Calorie đếm được nên dùng too many." },
+        why: { english: "Calories are countable, so use too many.", vietnamese: "Calories là danh từ đếm được, nên dùng too many." },
       },
     }],
     examples: [
@@ -423,7 +423,7 @@ export const unit: UnitSource = {
       pattern: "First…, then…, as a result… · about the size of… · X leads to Y · You should… / Avoid -ing · too much / too many / plenty of",
       explanation: {
         english: "This unit's language in use: describing a process with first, then, once and as a result; size and scale with about the size of and times a day; cause and effect with cause, lead to and be caused by; advice with should, it's best to and avoid + -ing; and quantities with plenty of, too much, too many and a lack of.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: mô tả quá trình với first, then, once và as a result; kích thước và quy mô với about the size of và times a day; nguyên nhân – kết quả với cause, lead to và be caused by; lời khuyên với should, it's best to và avoid + -ing; số lượng với plenty of, too much, too many và a lack of.",
+        vietnamese: "Ngôn ngữ của bài này: mô tả quá trình với first, then, once và as a result; kích thước và quy mô với about the size of và times a day; nguyên nhân và kết quả với cause, lead to và be caused by; lời khuyên với should, it's best to và avoid + V-ing; và số lượng với plenty of, too much, too many và a lack of.",
       },
       examples: [
         { english: "A lack of sleep can lead to infection.", vietnamese: "Thiếu ngủ có thể dẫn đến nhiễm trùng." },

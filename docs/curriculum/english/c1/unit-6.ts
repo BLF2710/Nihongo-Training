@@ -33,7 +33,7 @@ export const unit: UnitSource = {
       pattern: "blunt word → polite euphemism: die → pass away · sack → let go · unemployed → between jobs · old → elderly / senior",
       explanation: {
         english: "A euphemism is a gentler word for something unpleasant. Use them when the topic is sensitive or the listener may be upset: I'm sorry to hear your father passed away. In factual or scientific writing, however, the plain word is clearer: Ten people died in the accident. Too many euphemisms can sound dishonest.",
-        vietnamese: "Uyển ngữ là từ nhẹ nhàng hơn cho điều không dễ chịu. Dùng khi chủ đề nhạy cảm hoặc người nghe có thể buồn: I'm sorry to hear your father passed away. Tuy nhiên, trong văn bản thông tin hoặc khoa học, từ thông thường rõ ràng hơn: Ten people died in the accident. Quá nhiều uyển ngữ có thể nghe thiếu trung thực.",
+        vietnamese: "Uyển ngữ (euphemism) là cách nói nhẹ nhàng hơn cho điều không dễ chịu. Dùng khi chủ đề nhạy cảm hoặc người nghe có thể buồn: I'm sorry to hear your father passed away. Tuy nhiên, trong văn bản thông tin hoặc khoa học, từ thông thường rõ ràng hơn: Ten people died in the accident. Dùng quá nhiều uyển ngữ có thể nghe thiếu trung thực.",
       },
       examples: [
         { english: "The company let go of two hundred workers.", vietnamese: "Công ty đã cho hai trăm công nhân nghỉ việc." },
@@ -41,14 +41,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I was so sorry to hear that your mother kicked the bucket.", right: "I was so sorry to hear that your mother passed away.",
-        why: { english: "Kick the bucket is a joking idiom; use pass away for condolences.", vietnamese: "Kick the bucket là thành ngữ đùa cợt; dùng pass away khi chia buồn." },
+        why: { english: "Kick the bucket is a joking idiom; use pass away for condolences.", vietnamese: "Kick the bucket là thành ngữ đùa cợt; khi chia buồn, dùng pass away." },
       },
     }, {
       title: "Register",
       pattern: "formal (purchase, request, assist) · neutral (buy, ask, help) · informal (grab, pick up, give a hand)",
       explanation: {
         english: "English often has three words for one idea. Formal: We would like to request your assistance. Neutral: Can you help us? Informal: Can you give us a hand? Keep one register in a text. Mixing formal and informal words, such as Dear Sir, can you give me a hand, sounds odd.",
-        vietnamese: "Tiếng Anh thường có ba từ cho một ý. Trang trọng: We would like to request your assistance. Trung tính: Can you help us? Thân mật: Can you give us a hand? Giữ một văn phong trong một văn bản. Trộn từ trang trọng và thân mật, như Dear Sir, can you give me a hand, nghe rất kỳ.",
+        vietnamese: "Tiếng Anh thường có ba từ cho cùng một ý. Trang trọng: We would like to request your assistance. Trung tính: Can you help us? Thân mật: Can you give us a hand? Giữ một văn phong trong cả bài. Trộn từ trang trọng với thân mật, như Dear Sir, can you give me a hand, nghe rất lạ.",
       },
       examples: [
         { english: "Customers may purchase tickets online.", vietnamese: "Khách hàng có thể mua vé trực tuyến." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Dear Sir, I wanna ask about the job.", right: "Dear Sir, I would like to enquire about the position.",
-        why: { english: "A formal letter needs formal words throughout.", vietnamese: "Thư trang trọng cần từ ngữ trang trọng xuyên suốt." },
+        why: { english: "A formal letter needs formal words throughout.", vietnamese: "Thư trang trọng cần từ ngữ trang trọng từ đầu đến cuối." },
       },
     }],
     examples: [
@@ -108,7 +108,7 @@ export const unit: UnitSource = {
       pattern: "very / extremely / fairly + gradable (tired, cold, angry) · absolutely / completely / utterly + extreme (exhausted, freezing, furious)",
       explanation: {
         english: "Gradable adjectives have degrees, so we use very, extremely or fairly: very tired, fairly cold. Extreme adjectives already mean very, so we use absolutely, completely or utterly: absolutely exhausted, completely furious. Don't say very exhausted or absolutely tired. Really works with both.",
-        vietnamese: "Tính từ có mức độ có thể tăng giảm, nên dùng very, extremely hoặc fairly: very tired, fairly cold. Tính từ cực độ đã mang nghĩa rất, nên dùng absolutely, completely hoặc utterly: absolutely exhausted, completely furious. Đừng nói very exhausted hay absolutely tired. Really dùng được với cả hai.",
+        vietnamese: "Tính từ có mức độ (gradable) có thể tăng giảm, nên dùng very, extremely hoặc fairly: very tired, fairly cold. Tính từ cực đại (extreme) đã mang nghĩa “rất”, nên dùng absolutely, completely hoặc utterly: absolutely exhausted, completely furious. Không nói very exhausted hay absolutely tired. Really dùng được với cả hai.",
       },
       examples: [
         { english: "It was very cold in the morning and absolutely freezing at night.", vietnamese: "Buổi sáng rất lạnh và buổi tối thì lạnh cóng." },
@@ -116,14 +116,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "After the trip, I was very exhausted.", right: "After the trip, I was absolutely exhausted.",
-        why: { english: "Exhausted is extreme, so use absolutely, not very.", vietnamese: "Exhausted là tính từ cực độ, nên dùng absolutely, không dùng very." },
+        why: { english: "Exhausted is extreme, so use absolutely, not very.", vietnamese: "Exhausted là tính từ cực đại, nên dùng absolutely, không dùng very." },
       },
     }, {
       title: "Intensifier collocations",
       pattern: "highly likely / unlikely / successful · bitterly disappointed / cold · deeply moved / concerned · utterly ridiculous / useless",
       explanation: {
         english: "Some intensifiers have fixed partners. Highly goes with likely, unlikely, successful and recommended. Bitterly goes with disappointed, cold and regret. Deeply goes with feelings: deeply concerned, deeply moved. Utterly often goes with negative words: utterly useless. Learn these pairs as chunks.",
-        vietnamese: "Một số từ nhấn mạnh có cặp cố định. Highly đi với likely, unlikely, successful và recommended. Bitterly đi với disappointed, cold và regret. Deeply đi với cảm xúc: deeply concerned, deeply moved. Utterly thường đi với từ tiêu cực: utterly useless. Hãy học những cặp này như một cụm.",
+        vietnamese: "Một số từ nhấn mạnh có cặp từ cố định. Highly đi với likely, unlikely, successful và recommended. Bitterly đi với disappointed, cold và regret. Deeply đi với cảm xúc: deeply concerned, deeply moved. Utterly thường đi với từ tiêu cực: utterly useless. Hãy học các cặp này như một khối.",
       },
       examples: [
         { english: "The restaurant is highly recommended.", vietnamese: "Nhà hàng này rất được khuyên dùng." },
@@ -183,7 +183,7 @@ export const unit: UnitSource = {
       pattern: "only / even + the word or phrase you focus on · Only Lan passed (no one else) · Lan only passed (she didn't do well) · Lan passed only one test (not more)",
       explanation: {
         english: "In careful writing, put only and even directly before the word they focus on, because their position changes the meaning. Only I saw the email = nobody else saw it. I only saw the email = I didn't reply. I saw only the email = nothing else. Even works the same way: Even the teacher was confused.",
-        vietnamese: "Trong văn viết cẩn thận, đặt only và even ngay trước từ chúng nhấn mạnh, vì vị trí thay đổi nghĩa. Only I saw the email = không ai khác thấy. I only saw the email = tôi không trả lời. I saw only the email = không gì khác. Even cũng vậy: Even the teacher was confused.",
+        vietnamese: "Trong văn viết cẩn thận, đặt only và even ngay trước từ được nhấn mạnh, vì vị trí của chúng làm thay đổi nghĩa. Only I saw the email = không ai khác thấy. I only saw the email = tôi chỉ xem chứ không trả lời. I saw only the email = không thấy gì khác. Even cũng vậy: Even the teacher was confused.",
       },
       examples: [
         { english: "Only the manager can clarify the rules.", vietnamese: "Chỉ có quản lý mới làm rõ được các quy định." },
@@ -191,14 +191,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I only have met him once. (meaning: once, not more)", right: "I have met him only once.",
-        why: { english: "Put only right before the phrase it focuses on: once.", vietnamese: "Đặt only ngay trước cụm nó nhấn mạnh: once." },
+        why: { english: "Put only right before the phrase it focuses on: once.", vietnamese: "Đặt only ngay trước cụm từ nó nhấn mạnh: once." },
       },
     }, {
       title: "Not only… but also, even if, even though",
       pattern: "not only A but also B · Not only + auxiliary + subject… (front) · even though + fact · even if + possibility",
       explanation: {
         english: "Not only A but also B adds a surprising second point: She speaks not only English but also Korean. At the front of a sentence, it takes inversion: Not only is it cheap, but it is also fast. Even though introduces a fact: Even though he's rich, he's unhappy. Even if introduces a possibility: Even if you apologise, she won't forgive you.",
-        vietnamese: "Not only A but also B thêm một ý thứ hai bất ngờ: She speaks not only English but also Korean. Ở đầu câu, cần đảo ngữ: Not only is it cheap, but it is also fast. Even though dẫn ra một sự thật: Even though he's rich, he's unhappy. Even if dẫn ra một khả năng: Even if you apologise, she won't forgive you.",
+        vietnamese: "Not only A but also B thêm một ý thứ hai gây bất ngờ: She speaks not only English but also Korean. Khi đứng đầu câu, nó cần đảo ngữ: Not only is it cheap, but it is also fast. Even though mở đầu một sự thật: Even though he's rich, he's unhappy. Even if mở đầu một khả năng: Even if you apologise, she won't forgive you.",
       },
       examples: [
         { english: "Not only did the plan fail, but it also cost millions.", vietnamese: "Kế hoạch không chỉ thất bại mà còn tốn hàng triệu." },
@@ -206,7 +206,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Not only it is cheap, but it is also fast.", right: "Not only is it cheap, but it is also fast.",
-        why: { english: "At the front, not only needs inversion.", vietnamese: "Ở đầu câu, not only cần đảo ngữ." },
+        why: { english: "At the front, not only needs inversion.", vietnamese: "Khi đứng đầu câu, not only cần đảo ngữ." },
       },
     }],
     examples: [
@@ -258,7 +258,7 @@ export const unit: UnitSource = {
       pattern: "change words (synonyms) + change structure (verb ↔ noun, active ↔ passive, clause order) + keep the meaning",
       explanation: {
         english: "Changing a few words is not enough, and it can count as plagiarism. Change the structure too. Original: The government increased taxes, which angered voters. Paraphrase: Voters were angry about the rise in taxes. Here a verb became a noun, the order changed, and the meaning stayed the same.",
-        vietnamese: "Chỉ thay vài từ là chưa đủ, và có thể bị coi là đạo văn. Hãy thay cả cấu trúc. Bản gốc: The government increased taxes, which angered voters. Diễn giải: Voters were angry about the rise in taxes. Ở đây động từ thành danh từ, trật tự thay đổi, còn nghĩa giữ nguyên.",
+        vietnamese: "Chỉ đổi vài từ là chưa đủ, và có thể bị coi là đạo văn. Hãy đổi cả cấu trúc. Câu gốc: The government increased taxes, which angered voters. Diễn đạt lại: Voters were angry about the rise in taxes. Ở đây động từ thành danh từ, trật tự thay đổi, còn ý nghĩa giữ nguyên.",
       },
       examples: [
         { english: "Original: Many people lost their jobs. Paraphrase: There was a sharp rise in unemployment.", vietnamese: "Bản gốc: Nhiều người mất việc. Diễn giải: Tỷ lệ thất nghiệp tăng mạnh." },
@@ -266,14 +266,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Original: The film was very popular. Paraphrase: The movie was very popular.", right: "Original: The film was very popular. Paraphrase: The film attracted huge audiences.",
-        why: { english: "Change the structure as well as the words.", vietnamese: "Hãy thay cả cấu trúc lẫn từ ngữ." },
+        why: { english: "Change the structure as well as the words.", vietnamese: "Đổi cả cấu trúc chứ không chỉ đổi từ." },
       },
     }, {
       title: "Summary phrases",
       pattern: "In a nutshell, … · In other words, … · To put it simply, … · The gist (of it) is that… · Overall, the writer argues that…",
       explanation: {
         english: "Signal a summary or a simpler version with a fixed phrase. In a nutshell and to put it simply are good in speech. In other words restates the last point. In writing, report the main idea neutrally: Overall, the writer argues that… The gist is that… is fine in speech but too informal for essays.",
-        vietnamese: "Báo hiệu một bản tóm tắt hoặc cách nói đơn giản hơn bằng một cụm cố định. In a nutshell và to put it simply phù hợp khi nói. In other words nói lại ý vừa rồi. Trong văn viết, nêu ý chính một cách trung lập: Overall, the writer argues that… The gist is that… dùng khi nói được, nhưng quá thân mật cho bài luận.",
+        vietnamese: "Báo hiệu phần tóm tắt hoặc cách nói đơn giản hơn bằng cụm cố định. In a nutshell và to put it simply hợp với văn nói. In other words nhắc lại ý vừa nêu. Trong văn viết, thuật lại ý chính một cách trung lập: Overall, the writer argues that… The gist is that… dùng được khi nói nhưng quá thân mật cho bài luận.",
       },
       examples: [
         { english: "Overall, the writer argues that cities should ban cars.", vietnamese: "Nhìn chung, tác giả lập luận rằng các thành phố nên cấm ô tô." },
@@ -281,7 +281,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "In nutshell, the plan is too expensive.", right: "In a nutshell, the plan is too expensive.",
-        why: { english: "The idiom is in a nutshell, with a.", vietnamese: "Thành ngữ là in a nutshell, có a." },
+        why: { english: "The idiom is in a nutshell, with a.", vietnamese: "Thành ngữ đúng là in a nutshell, có a." },
       },
     }],
     examples: [
@@ -333,7 +333,7 @@ export const unit: UnitSource = {
       pattern: "This essay will examine / discuss… · It can be argued / It is widely believed that… · There is evidence that… · The data suggest that…",
       explanation: {
         english: "Academic writing focuses on ideas, not the writer. Instead of I think, use It can be argued that or There is evidence that. Instead of In this essay I will talk about, write This essay will examine. Let the evidence be the subject: The data suggest that…",
-        vietnamese: "Văn học thuật tập trung vào ý tưởng, không phải người viết. Thay vì I think, dùng It can be argued that hoặc There is evidence that. Thay vì In this essay I will talk about, viết This essay will examine. Hãy để bằng chứng làm chủ ngữ: The data suggest that…",
+        vietnamese: "Văn học thuật tập trung vào ý tưởng, không phải người viết. Thay cho I think, dùng It can be argued that hoặc There is evidence that. Thay cho In this essay I will talk about, viết This essay will examine. Để bằng chứng làm chủ ngữ: The data suggest that…",
       },
       examples: [
         { english: "It is widely believed that social media affects sleep.", vietnamese: "Nhiều người tin rằng mạng xã hội ảnh hưởng đến giấc ngủ." },
@@ -341,14 +341,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "In this essay I'm going to talk about pollution.", right: "This essay will examine the causes of pollution.",
-        why: { english: "Use an impersonal opening with a precise verb.", vietnamese: "Dùng câu mở đầu khách quan với động từ chính xác." },
+        why: { english: "Use an impersonal opening with a precise verb.", vietnamese: "Dùng cách mở đầu khách quan với động từ chính xác." },
       },
     }, {
       title: "Formal choices",
       pattern: "no contractions (do not, it is) · no you / I (one, people, it) · formal words (furthermore, numerous, obtain) · no lots of / a bit / get",
       explanation: {
         english: "In essays, write full forms: does not, it is. Avoid you for people in general; use people or one. Choose formal vocabulary: numerous instead of lots of, obtain instead of get, furthermore instead of plus. Don't start sentences with And or But. Use However or In addition instead.",
-        vietnamese: "Trong bài luận, viết dạng đầy đủ: does not, it is. Tránh dùng you cho người nói chung; dùng people hoặc one. Chọn từ trang trọng: numerous thay cho lots of, obtain thay cho get, furthermore thay cho plus. Đừng bắt đầu câu bằng And hoặc But. Hãy dùng However hoặc In addition.",
+        vietnamese: "Trong bài luận, viết dạng đầy đủ: does not, it is. Tránh dùng you để chỉ người nói chung; dùng people hoặc one. Chọn từ vựng trang trọng: numerous thay cho lots of, obtain thay cho get, furthermore thay cho plus. Không mở đầu câu bằng And hoặc But; hãy dùng However hoặc In addition.",
       },
       examples: [
         { english: "Numerous studies have examined this issue.", vietnamese: "Nhiều nghiên cứu đã xem xét vấn đề này." },
@@ -405,7 +405,7 @@ export const unit: UnitSource = {
       pattern: "passed away / let go · very tired but absolutely exhausted · Only I saw it / I saw it only once · paraphrase words and structure · This essay will examine / It can be argued that",
       explanation: {
         english: "Check these: use euphemisms for sensitive topics and keep one register throughout; use very with gradable adjectives, absolutely with extreme ones, and learn pairs like highly likely; put only and even right before the word they focus on, and invert after a fronted not only; paraphrase by changing structure as well as words; and in essays, write impersonally with no contractions or you.",
-        vietnamese: "Hãy kiểm tra: dùng uyển ngữ cho chủ đề nhạy cảm và giữ một văn phong xuyên suốt; dùng very với tính từ có mức độ, absolutely với tính từ cực độ, và học các cặp như highly likely; đặt only và even ngay trước từ chúng nhấn mạnh, và đảo ngữ sau not only ở đầu câu; diễn giải bằng cách thay cả cấu trúc lẫn từ ngữ; và trong bài luận, viết khách quan, không dùng dạng rút gọn hay you.",
+        vietnamese: "Hãy kiểm tra: dùng uyển ngữ cho chủ đề nhạy cảm và giữ một văn phong xuyên suốt; very đi với tính từ có mức độ, absolutely đi với tính từ cực đại, và học các cặp như highly likely; đặt only và even ngay trước từ được nhấn mạnh, và đảo ngữ sau not only ở đầu câu; diễn đạt lại bằng cách đổi cả cấu trúc lẫn từ; trong bài luận, viết khách quan, không dùng dạng rút gọn hay you.",
       },
       examples: [
         { english: "Not only is the evidence objective, but it is also highly convincing.", vietnamese: "Bằng chứng không chỉ khách quan mà còn rất thuyết phục." },

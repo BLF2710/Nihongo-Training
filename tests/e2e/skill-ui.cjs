@@ -34,7 +34,7 @@ const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base6
       if (request.method() !== 'GET') writes.push(p === '/activity/practice' ? { p, ...request.postDataJSON() } : p);
       if (p === '/units') return route.fulfill({ json: { units } });
       if (p === '/site') return route.fulfill({ json: { registration_enabled: true, announcement: '', disabled: [] } });
-      if (p === '/profile/me') return route.fulfill({ json: { display_name: 'Kai', username: 'kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { progressPercent: 0, nextLevelXp: 100 } } });
+      if (p === '/profile/me') return route.fulfill({ json: { display_name: 'Kai', username: 'kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 } } });
       return route.fulfill({ json: {} });
     });
     const heading = name => page.getByRole('heading', { name, exact: true });

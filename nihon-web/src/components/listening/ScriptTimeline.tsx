@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import type { KeyboardEvent, PointerEvent } from "react";
 import type { ListeningLine } from "../../../../shared/course/listening.ts";
+import { useStudyMessages } from "../../i18n/study/catalogs";
 import { fractionBefore, lineAtFraction } from "../../lib/listeningTimeline";
 
 /** `weights` is each line's share of the bar (lib/listeningTimeline.ts and its Japanese counterpart work them out). */
@@ -9,6 +10,7 @@ type TimelineProps = { lines: readonly ListeningLine[]; weights: readonly number
 /** The script's progress bar: a segment per line, filled up to the line being read. Clicking or dragging along it
  *  moves to the line there; as a slider it also takes the arrow keys (a line at a time), Home and End. */
 export function ScriptTimeline({ lines, weights, lineIndex, isPlaying, onSeek }: TimelineProps) {
+  const { text: { player: text } } = useStudyMessages();
   const track = useRef<HTMLDivElement>(null);
   // While dragging, the bar shows where the drag is; the seek happens when it is let go.
   const [draggedLine, setDraggedLine] = useState<number | null>(null);
@@ -37,9 +39,9 @@ export function ScriptTimeline({ lines, weights, lineIndex, isPlaying, onSeek }:
     onSeek(target);
   };
 
-  return <div role="slider" tabIndex={0} aria-label="Position in the recording" aria-valuemin={1} aria-valuemax={lines.length}
+  return <div role="slider" tabIndex={0} aria-label={text.position} aria-valuemin={1} aria-valuemax={lines.length}
     aria-valuenow={Math.min(shownLine + 1, lines.length)}
-    aria-valuetext={isAtEnd ? "End of the recording" : `Line ${shownLine + 1} of ${lines.length}${current ? `, ${current.speaker}` : ""}`}
+    aria-valuetext={isAtEnd ? text.end : text.line(shownLine + 1, lines.length, current?.speaker)}
     onKeyDown={moveByKey} onPointerDown={startDrag} onPointerMove={event => { if (draggedLine !== null) setDraggedLine(lineAtPointer(event)); }}
     onPointerUp={endDrag} onPointerCancel={() => setDraggedLine(null)}
     className="group relative cursor-pointer touch-none select-none rounded-full py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600">

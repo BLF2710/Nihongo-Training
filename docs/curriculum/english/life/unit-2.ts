@@ -47,7 +47,7 @@ export const unit: UnitSource = {
       pattern: "X is responsible for + noun / -ing · X controls + noun · X allows us to + verb · X is used for + -ing",
       explanation: {
         english: "To say what a part does, use be responsible for followed by a noun or -ing: the cortex is responsible for thinking. Control takes a direct object. Allow takes an object and to + verb: it allows us to see. Be used for is followed by -ing.",
-        vietnamese: "Để nói một bộ phận làm gì, dùng be responsible for và theo sau là danh từ hoặc -ing: the cortex is responsible for thinking. Control đi kèm tân ngữ trực tiếp. Allow đi với tân ngữ và to + động từ: it allows us to see. Sau be used for là -ing.",
+        vietnamese: "Để nói một bộ phận làm gì, dùng be responsible for kèm danh từ hoặc V-ing: the cortex is responsible for thinking. Control đi với tân ngữ trực tiếp. Allow đi với tân ngữ và to + động từ: it allows us to see. Be used for đi với V-ing.",
       },
       examples: [
         { english: "The back of the brain is responsible for vision.", vietnamese: "Phần sau của não đảm nhận thị giác." },
@@ -55,7 +55,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "This area is responsible to plan.", right: "This area is responsible for planning.",
-        why: { english: "Responsible is followed by for + noun or -ing.", vietnamese: "Sau responsible là for + danh từ hoặc -ing." },
+        why: { english: "Responsible is followed by for + noun or -ing.", vietnamese: "Responsible đi với for + danh từ hoặc V-ing." },
       },
     }],
     examples: [
@@ -122,7 +122,7 @@ export const unit: UnitSource = {
       pattern: "remember / forget + to + verb (a task to do) · remember / forget + -ing (an event in the past)",
       explanation: {
         english: "With to + verb, remember and forget are about a task you need to do: remember to lock the door. With -ing, they are about a memory of something you did: I remember meeting her at a party. Forget + -ing is most common in the negative with never: I'll never forget seeing the sea for the first time.",
-        vietnamese: "Với to + động từ, remember và forget nói về việc cần làm: remember to lock the door. Với -ing, chúng nói về ký ức về việc đã làm: I remember meeting her at a party. Forget + -ing thường dùng ở dạng phủ định với never: I'll never forget seeing the sea for the first time.",
+        vietnamese: "Với to + động từ, remember và forget nói về việc cần làm: remember to lock the door. Với V-ing, chúng nói về ký ức về việc đã làm: I remember meeting her at a party. Forget + V-ing thường gặp nhất ở dạng phủ định với never: I'll never forget seeing the sea for the first time.",
       },
       examples: [
         { english: "Did you remember to set a reminder?", vietnamese: "Bạn có nhớ đặt lời nhắc không?" },
@@ -130,7 +130,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I remember to meet her at a party last year.", right: "I remember meeting her at a party last year.",
-        why: { english: "For a memory of the past, use remember + -ing.", vietnamese: "Với ký ức về quá khứ, dùng remember + -ing." },
+        why: { english: "For a memory of the past, use remember + -ing.", vietnamese: "Với ký ức trong quá khứ, dùng remember + V-ing." },
       },
     }],
     examples: [
@@ -198,7 +198,7 @@ export const unit: UnitSource = {
       pattern: "-ed = how a person feels (I'm frustrated) · -ing = what causes the feeling (It's frustrating)",
       explanation: {
         english: "Many adjectives of feeling have two forms. The -ed form describes how someone feels: I'm frightened, she's frustrated. The -ing form describes the thing or situation that causes the feeling: snakes are frightening, slow computers are frustrating. Learners often say I'm boring when they mean I'm bored.",
-        vietnamese: "Nhiều tính từ chỉ cảm xúc có hai dạng. Dạng -ed mô tả cảm giác của một người: I'm frightened, she's frustrated. Dạng -ing mô tả sự vật hay tình huống gây ra cảm giác đó: snakes are frightening, slow computers are frustrating. Người học hay nói I'm boring khi ý muốn nói là I'm bored.",
+        vietnamese: "Nhiều tính từ chỉ cảm xúc có hai dạng. Dạng -ed mô tả cảm xúc của người: I'm frightened, she's frustrated. Dạng -ing mô tả sự vật hoặc tình huống gây ra cảm xúc: snakes are frightening, slow computers are frustrating. Người học hay nói I'm boring khi muốn nói I'm bored.",
       },
       examples: [
         { english: "The exam results were disappointing.", vietnamese: "Kết quả thi thật đáng thất vọng." },
@@ -206,7 +206,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I'm very frustrating with this homework.", right: "I'm very frustrated with this homework.",
-        why: { english: "Use the -ed form for how you feel.", vietnamese: "Dùng dạng -ed để nói cảm giác của bạn." },
+        why: { english: "Use the -ed form for how you feel.", vietnamese: "Dùng dạng -ed để nói cảm xúc của bạn." },
       },
     }],
     examples: [
@@ -274,7 +274,7 @@ export const unit: UnitSource = {
       pattern: "be used to + noun / -ing (it is normal for me) · get used to + noun / -ing (it is becoming normal)",
       explanation: {
         english: "Be used to means something is familiar and normal for you: I'm used to driving in traffic. Get used to describes the process of it becoming normal: I'm getting used to driving on the left. In both, to is a preposition, so it is followed by a noun or -ing, not the base verb. Don't confuse them with used to + verb for past habits.",
-        vietnamese: "Be used to nghĩa là điều gì đó đã quen thuộc, bình thường với bạn: I'm used to driving in traffic. Get used to mô tả quá trình dần trở nên quen: I'm getting used to driving on the left. Trong cả hai, to là giới từ nên theo sau là danh từ hoặc -ing, không phải động từ nguyên mẫu. Đừng nhầm với used to + động từ chỉ thói quen trong quá khứ.",
+        vietnamese: "Be used to nghĩa là điều gì đó đã quen thuộc và bình thường với bạn: I'm used to driving in traffic. Get used to mô tả quá trình dần quen: I'm getting used to driving on the left. Ở cả hai, to là giới từ, nên theo sau là danh từ hoặc V-ing, không phải động từ nguyên mẫu. Đừng nhầm với used to + động từ chỉ thói quen trong quá khứ.",
       },
       examples: [
         { english: "I'm not used to studying without music.", vietnamese: "Tôi chưa quen học mà không có nhạc." },
@@ -282,7 +282,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I'm getting used to drive on the left.", right: "I'm getting used to driving on the left.",
-        why: { english: "In get used to, to is a preposition, so use -ing.", vietnamese: "Trong get used to, to là giới từ nên dùng -ing." },
+        why: { english: "In get used to, to is a preposition, so use -ing.", vietnamese: "Trong get used to, to là giới từ, nên dùng V-ing." },
       },
     }],
     examples: [
@@ -350,7 +350,7 @@ export const unit: UnitSource = {
       pattern: "tend to + verb · will + verb (typical behaviour) · keep + -ing · be in the habit of + -ing",
       explanation: {
         english: "To describe a habit, use tend to + verb or the present simple with usually. Will can describe typical behaviour: he'll check his phone every five minutes. Keep + -ing shows something repeated, often annoyingly: I keep forgetting my keys. Be in the habit of is followed by -ing.",
-        vietnamese: "Để mô tả thói quen, dùng tend to + động từ hoặc hiện tại đơn với usually. Will có thể mô tả hành vi điển hình: he'll check his phone every five minutes. Keep + -ing cho thấy việc lặp đi lặp lại, thường gây khó chịu: I keep forgetting my keys. Sau be in the habit of là -ing.",
+        vietnamese: "Để mô tả thói quen, dùng tend to + động từ hoặc hiện tại đơn với usually. Will có thể mô tả hành vi điển hình: he'll check his phone every five minutes. Keep + V-ing cho thấy việc lặp đi lặp lại, thường gây khó chịu: I keep forgetting my keys. Be in the habit of đi với V-ing.",
       },
       examples: [
         { english: "I tend to procrastinate when I'm tired.", vietnamese: "Tôi hay trì hoãn khi mệt." },
@@ -358,7 +358,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I keep to forget my keys.", right: "I keep forgetting my keys.",
-        why: { english: "Keep is followed by -ing.", vietnamese: "Sau keep là -ing." },
+        why: { english: "Keep is followed by -ing.", vietnamese: "Keep đi với V-ing." },
       },
     }],
     examples: [
@@ -423,7 +423,7 @@ export const unit: UnitSource = {
       pattern: "X is responsible for… · remember to do / remember doing · frustrated / frustrating · get used to + -ing · keep + -ing / tend to",
       explanation: {
         english: "This unit's language in use: describing functions with be responsible for, control and allow us to; remember and forget with to (a task) or -ing (a past event); -ed adjectives for feelings and -ing adjectives for causes; be used to and get used to + -ing; and habits with tend to, keep + -ing and be in the habit of.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: mô tả chức năng với be responsible for, control và allow us to; remember và forget với to (việc cần làm) hoặc -ing (sự việc đã qua); tính từ -ed cho cảm giác và -ing cho nguyên nhân; be used to và get used to + -ing; thói quen với tend to, keep + -ing và be in the habit of.",
+        vietnamese: "Ngôn ngữ của bài này: mô tả chức năng với be responsible for, control và allow us to; remember và forget với to (việc cần làm) hoặc V-ing (sự việc đã qua); tính từ -ed cho cảm xúc và tính từ -ing cho nguyên nhân; be used to và get used to + V-ing; và thói quen với tend to, keep + V-ing và be in the habit of.",
       },
       examples: [
         { english: "I'm getting used to studying without my phone.", vietnamese: "Tôi đang quen dần với việc học không có điện thoại." },

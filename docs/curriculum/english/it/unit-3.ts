@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "can / can't + verb · is able to + verb · might + verb · is likely to + verb",
       explanation: {
         english: "Use can, can't or is able to for what something is capable of doing. Might shows that something is possible but not certain, and is likely to means it will probably happen. These phrases let you describe technology fairly, without claiming more than you know.",
-        vietnamese: "Dùng can, can't hoặc is able to cho điều mà thứ gì đó có khả năng làm. Might cho thấy điều gì đó có thể xảy ra nhưng không chắc chắn, còn is likely to nghĩa là nhiều khả năng sẽ xảy ra. Các cụm này giúp bạn mô tả công nghệ một cách công bằng, không khẳng định quá mức hiểu biết của mình.",
+        vietnamese: "Dùng can, can't hoặc is able to cho điều một thứ có khả năng làm. Might cho thấy điều gì đó có thể xảy ra nhưng không chắc chắn, còn is likely to nghĩa là nhiều khả năng sẽ xảy ra. Những cụm này giúp bạn mô tả công nghệ một cách công bằng, không khẳng định vượt quá hiểu biết của mình.",
       },
       examples: [
         { english: "The app is able to translate a menu from a photo.", vietnamese: "Ứng dụng có thể dịch thực đơn từ một bức ảnh." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "AI is likely improve next year.", right: "AI is likely to improve next year.",
-        why: { english: "Is likely needs to before the verb.", vietnamese: "Is likely cần có to trước động từ." },
+        why: { english: "Is likely needs to before the verb.", vietnamese: "Is likely cần to trước động từ." },
       },
     }],
     examples: [
@@ -123,7 +123,7 @@ export const unit: UnitSource = {
       pattern: "The main advantage is (that) … · The downside is (that) … · What I like about + noun + is … · It's worth it / It isn't worth it",
       explanation: {
         english: "Name the strongest point with the main advantage is…, and a weak point with the downside is… (less formal than disadvantage). What I like about the system is… puts your opinion first and focuses on one detail. End with your judgement: it's worth it or it isn't worth it.",
-        vietnamese: "Nêu điểm mạnh nhất bằng the main advantage is…, và điểm yếu bằng the downside is… (ít trang trọng hơn disadvantage). What I like about the system is… đưa quan điểm của bạn lên trước và tập trung vào một chi tiết. Kết thúc bằng đánh giá: it's worth it hoặc it isn't worth it.",
+        vietnamese: "Nêu điểm mạnh nhất bằng the main advantage is…, và điểm yếu bằng the downside is… (ít trang trọng hơn disadvantage). What I like about the system is… đưa ý kiến của bạn lên trước và tập trung vào một chi tiết. Kết thúc bằng đánh giá của bạn: it's worth it hoặc it isn't worth it.",
       },
       examples: [
         { english: "The main advantage is that our bills are lower.", vietnamese: "Ưu điểm chính là hoá đơn của chúng tôi thấp hơn." },
@@ -131,7 +131,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "What I like the speaker is the sound.", right: "What I like about the speaker is the sound.",
-        why: { english: "The pattern is what I like about + noun + is.", vietnamese: "Mẫu câu đúng là what I like about + danh từ + is." },
+        why: { english: "The pattern is what I like about + noun + is.", vietnamese: "Cấu trúc đúng là what I like about + danh từ + is." },
       },
     }],
     examples: [
@@ -198,7 +198,7 @@ export const unit: UnitSource = {
       pattern: "will probably + verb · is likely / unlikely to + verb · I doubt (that) … · in ten years' time",
       explanation: {
         english: "To predict with some confidence, use will probably (probably comes after will) or is likely to. For things you don't expect, use is unlikely to or I doubt that…, which sounds more polite than a flat no. Put the time at the end with in + period + time: in ten years' time, in a few years' time.",
-        vietnamese: "Để dự đoán với mức độ tự tin nhất định, dùng will probably (probably đứng sau will) hoặc is likely to. Với điều bạn không nghĩ sẽ xảy ra, dùng is unlikely to hoặc I doubt that…, nghe lịch sự hơn một lời phủ định thẳng. Đặt mốc thời gian ở cuối với in + khoảng thời gian + time: in ten years' time, in a few years' time.",
+        vietnamese: "Để dự đoán với mức độ tự tin nhất định, dùng will probably (probably đứng sau will) hoặc is likely to. Với điều bạn không mong đợi, dùng is unlikely to hoặc I doubt that…, nghe lịch sự hơn một câu phủ định thẳng thừng. Đặt thời gian ở cuối với in + khoảng thời gian + time: in ten years' time, in a few years' time.",
       },
       examples: [
         { english: "Driverless buses will probably arrive in our city soon.", vietnamese: "Xe buýt không người lái có lẽ sẽ sớm có mặt ở thành phố chúng ta." },
@@ -273,7 +273,7 @@ export const unit: UnitSource = {
       pattern: "used to + verb, but now … · has been replaced by … · More and more + noun + are being + past participle",
       explanation: {
         english: "Used to + verb describes a past habit or situation that is no longer true; follow it with but now… to show the contrast. Has been replaced by… (present perfect passive) describes a change whose result we see today. More and more jobs are being automated (present continuous passive) describes a change still happening.",
-        vietnamese: "Used to + động từ mô tả thói quen hoặc tình trạng trong quá khứ nay không còn nữa; theo sau bằng but now… để thể hiện sự đối lập. Has been replaced by… (bị động hiện tại hoàn thành) mô tả thay đổi có kết quả thấy được hôm nay. More and more jobs are being automated (bị động hiện tại tiếp diễn) mô tả thay đổi vẫn đang diễn ra.",
+        vietnamese: "Used to + động từ mô tả thói quen hoặc tình huống trong quá khứ nay không còn đúng; theo sau bằng but now… để thể hiện sự tương phản. Has been replaced by… (bị động ở hiện tại hoàn thành) mô tả sự thay đổi mà kết quả còn thấy hôm nay. More and more jobs are being automated (bị động ở hiện tại tiếp diễn) mô tả sự thay đổi vẫn đang diễn ra.",
       },
       examples: [
         { english: "I used to pack boxes by hand, but now a machine does it.", vietnamese: "Tôi từng đóng thùng bằng tay, nhưng giờ máy làm việc đó." },
@@ -348,7 +348,7 @@ export const unit: UnitSource = {
       pattern: "First, … · As soon as + present, … will … · Once + present, … · … so that + clause",
       explanation: {
         english: "To explain a process, put the steps in order with first, then and finally. As soon as… shows that one thing happens immediately after another, and once… means after something is complete. Both are followed by the present simple, even when talking about the future. So that… explains the purpose of a step.",
-        vietnamese: "Để giải thích một quy trình, sắp xếp các bước bằng first, then và finally. As soon as… cho thấy việc này xảy ra ngay sau việc kia, còn once… nghĩa là sau khi việc gì đã hoàn tất. Cả hai theo sau bởi thì hiện tại đơn, kể cả khi nói về tương lai. So that… giải thích mục đích của một bước.",
+        vietnamese: "Để giải thích một quy trình, sắp xếp các bước theo thứ tự với first, then và finally. As soon as… cho thấy một việc xảy ra ngay sau việc kia, còn once… nghĩa là sau khi việc gì đã xong. Cả hai đều đi với hiện tại đơn, kể cả khi nói về tương lai. So that… giải thích mục đích của một bước.",
       },
       examples: [
         { english: "As soon as you connect to Wi-Fi, your photos will upload.", vietnamese: "Ngay khi bạn kết nối Wi-Fi, ảnh của bạn sẽ được tải lên." },
@@ -356,7 +356,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "As soon as you will log in, you'll see your files.", right: "As soon as you log in, you'll see your files.",
-        why: { english: "After as soon as and once, use the present simple, not will.", vietnamese: "Sau as soon as và once, dùng thì hiện tại đơn, không dùng will." },
+        why: { english: "After as soon as and once, use the present simple, not will.", vietnamese: "Sau as soon as và once, dùng hiện tại đơn, không dùng will." },
       },
     }],
     examples: [
@@ -420,7 +420,7 @@ export const unit: UnitSource = {
       pattern: "is able to / might · The main advantage is … · will probably / I doubt … · used to …, but now … · As soon as …, … will …",
       explanation: {
         english: "This unit's language in use: talk about ability and possibility with is able to, can't, might and is likely to; weigh advantages and disadvantages with the main advantage is and the downside is; predict with will probably, is unlikely to and I doubt that; describe change with used to… but now and has been replaced by; and explain how something works with first, as soon as, once and so that.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: nói về khả năng với is able to, can't, might và is likely to; cân nhắc ưu nhược điểm với the main advantage is và the downside is; dự đoán với will probably, is unlikely to và I doubt that; mô tả thay đổi với used to… but now và has been replaced by; giải thích cách hoạt động với first, as soon as, once và so that.",
+        vietnamese: "Ngôn ngữ của bài này: nói về khả năng với is able to, can't, might và is likely to; cân nhắc ưu nhược điểm với the main advantage is và the downside is; dự đoán với will probably, is unlikely to và I doubt that; mô tả sự thay đổi với used to… but now và has been replaced by; và giải thích cách vận hành với first, as soon as, once và so that.",
       },
       examples: [
         { english: "The downside is that the system might fail.", vietnamese: "Nhược điểm là hệ thống có thể gặp lỗi." },

@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "Make sure (that) you + verb · You'd better + verb · Never + verb · It's a good idea to + verb",
       explanation: {
         english: "Make sure you… tells someone to check that something happens. You'd better (you had better) is a strong piece of advice: something bad may happen if you don't. Never + verb is a clear warning, and it's a good idea to… is softer advice. After you'd better, use the verb without to.",
-        vietnamese: "Make sure you… nhắc ai đó đảm bảo một việc được thực hiện. You'd better (you had better) là lời khuyên mạnh: nếu không làm, có thể có chuyện xấu. Never + động từ là lời cảnh báo rõ ràng, còn it's a good idea to… là lời khuyên nhẹ nhàng hơn. Sau you'd better, dùng động từ nguyên mẫu không có to.",
+        vietnamese: "Make sure you… bảo ai đó kiểm tra để chắc chắn việc gì xảy ra. You'd better (you had better) là lời khuyên mạnh: có thể có chuyện không hay nếu bạn không làm. Never + động từ là lời cảnh báo rõ ràng, còn it's a good idea to… là lời khuyên nhẹ nhàng hơn. Sau you'd better, dùng động từ không có to.",
       },
       examples: [
         { english: "Make sure you turn on two-factor authentication.", vietnamese: "Hãy đảm bảo bạn bật xác thực hai lớp." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "You'd better to change your password.", right: "You'd better change your password.",
-        why: { english: "After had better, use the verb without to.", vietnamese: "Sau had better, dùng động từ nguyên mẫu không có to." },
+        why: { english: "After had better, use the verb without to.", vietnamese: "Sau had better, dùng động từ không có to." },
       },
     }],
     examples: [
@@ -123,7 +123,7 @@ export const unit: UnitSource = {
       pattern: "I was about to + verb when … · It turned out (that) … · At first I thought …, but …",
       explanation: {
         english: "I was about to… when… describes something you nearly did, stopped by a sudden event. It turned out that… introduces the surprising truth you discovered later. At first I thought…, but… shows how your understanding changed. These phrases make a short story easy to follow.",
-        vietnamese: "I was about to… when… mô tả việc bạn suýt làm thì bị một sự việc bất ngờ ngắt lại. It turned out that… giới thiệu sự thật bất ngờ mà sau đó bạn mới biết. At first I thought…, but… cho thấy suy nghĩ của bạn đã thay đổi. Các cụm này giúp câu chuyện ngắn dễ theo dõi.",
+        vietnamese: "I was about to… when… mô tả việc bạn suýt làm thì bị một sự việc bất ngờ ngăn lại. It turned out that… giới thiệu sự thật bất ngờ bạn phát hiện sau đó. At first I thought…, but… cho thấy cách hiểu của bạn đã thay đổi. Những cụm này giúp câu chuyện ngắn dễ theo dõi.",
       },
       examples: [
         { english: "I was about to click the link when I noticed the spelling mistakes.", vietnamese: "Tôi định bấm vào đường link thì nhận ra lỗi chính tả." },
@@ -131,7 +131,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "It turned out the caller is not from the bank.", right: "It turned out that the caller wasn't from the bank.",
-        why: { english: "In a story about the past, keep the verb after it turned out in the past too.", vietnamese: "Khi kể chuyện quá khứ, động từ sau it turned out cũng ở thì quá khứ." },
+        why: { english: "In a story about the past, keep the verb after it turned out in the past too.", vietnamese: "Khi kể chuyện quá khứ, động từ sau it turned out cũng giữ ở quá khứ." },
       },
     }],
     examples: [
@@ -198,7 +198,7 @@ export const unit: UnitSource = {
       pattern: "I'm worried that … · What bothers me is (that) … · I'd rather (not) + verb · I'd rather + verb + than + verb",
       explanation: {
         english: "I'm worried that… and what bothers me is… introduce something that concerns you; what bothers me is… puts the focus on the exact problem. I'd rather (I would rather) shows what you prefer, followed by the verb without to: I'd rather not say, I'd rather pay than share my data.",
-        vietnamese: "I'm worried that… và what bothers me is… giới thiệu điều khiến bạn lo ngại; what bothers me is… nhấn mạnh đúng vấn đề. I'd rather (I would rather) thể hiện điều bạn thích hơn, theo sau là động từ nguyên mẫu không có to: I'd rather not say, I'd rather pay than share my data.",
+        vietnamese: "I'm worried that… và what bothers me is… giới thiệu điều khiến bạn lo lắng; what bothers me is… tập trung vào đúng vấn đề. I'd rather (I would rather) cho thấy điều bạn thích hơn, theo sau là động từ không có to: I'd rather not say, I'd rather pay than share my data.",
       },
       examples: [
         { english: "What bothers me is that the app shares my location.", vietnamese: "Điều làm tôi khó chịu là ứng dụng chia sẻ vị trí của tôi." },
@@ -206,7 +206,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I'd rather to keep my photos private.", right: "I'd rather keep my photos private.",
-        why: { english: "After would rather, use the verb without to.", vietnamese: "Sau would rather, dùng động từ nguyên mẫu không có to." },
+        why: { english: "After would rather, use the verb without to.", vietnamese: "Sau would rather, dùng động từ không có to." },
       },
     }],
     examples: [
@@ -274,7 +274,7 @@ export const unit: UnitSource = {
       pattern: "Apparently, … · According to + source, … · It's claimed that … · There's no evidence that …",
       explanation: {
         english: "When you pass on information you have not checked yourself, show where it comes from. Apparently means you heard or read it somewhere. According to names the source. It's claimed that… reports a claim without accepting it, and there's no evidence that… says a claim has not been proved. These phrases help you share news responsibly.",
-        vietnamese: "Khi truyền lại thông tin bạn chưa tự kiểm chứng, hãy cho biết nguồn gốc. Apparently nghĩa là bạn nghe hoặc đọc ở đâu đó. According to nêu tên nguồn. It's claimed that… thuật lại một khẳng định mà không chấp nhận nó, còn there's no evidence that… nói rằng khẳng định đó chưa được chứng minh. Các cụm này giúp bạn chia sẻ tin tức có trách nhiệm.",
+        vietnamese: "Khi truyền lại thông tin mà bạn chưa tự kiểm chứng, hãy cho biết nó đến từ đâu. Apparently nghĩa là bạn nghe hoặc đọc được ở đâu đó. According to nêu tên nguồn. It's claimed that… thuật lại một nhận định mà không chấp nhận nó, còn there's no evidence that… nói nhận định đó chưa được chứng minh. Những cụm này giúp bạn chia sẻ tin tức có trách nhiệm.",
       },
       examples: [
         { english: "According to the BBC, the bridge will reopen next week.", vietnamese: "Theo BBC, cây cầu sẽ mở lại vào tuần sau." },
@@ -282,7 +282,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "According to me, the story is false.", right: "In my opinion, the story is false.",
-        why: { english: "According to introduces someone else's information; for your own view, use in my opinion.", vietnamese: "According to dùng để dẫn thông tin của người khác; với ý kiến của bản thân, dùng in my opinion." },
+        why: { english: "According to introduces someone else's information; for your own view, use in my opinion.", vietnamese: "According to giới thiệu thông tin của người khác; với quan điểm của mình, dùng in my opinion." },
       },
     }],
     examples: [
@@ -350,7 +350,7 @@ export const unit: UnitSource = {
       pattern: "It's not your fault. · You don't have to + verb · If I were you, I'd + verb · Have you thought about + -ing?",
       explanation: {
         english: "To comfort someone, it's not your fault removes blame and you don't have to… tells them something is not necessary. To give gentle advice, use if I were you, I'd… (with were, not was) or the question have you thought about + -ing?, which leaves the choice to them.",
-        vietnamese: "Để an ủi ai đó, it's not your fault giúp họ không tự trách mình, còn you don't have to… cho biết họ không bắt buộc phải làm gì. Để khuyên nhẹ nhàng, dùng if I were you, I'd… (dùng were, không dùng was) hoặc câu hỏi have you thought about + -ing?, để họ tự quyết định.",
+        vietnamese: "Để an ủi ai đó, it's not your fault giúp họ không tự trách, còn you don't have to… cho biết việc gì là không cần thiết. Để khuyên nhẹ nhàng, dùng if I were you, I'd… (dùng were, không dùng was) hoặc câu hỏi have you thought about + V-ing?, để họ tự quyết định.",
       },
       examples: [
         { english: "You don't have to reply to those messages.", vietnamese: "Bạn không cần phải trả lời những tin nhắn đó." },
@@ -358,7 +358,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "If I was you, I will block him.", right: "If I were you, I'd block him.",
-        why: { english: "In this advice pattern, use were and would ('d).", vietnamese: "Trong mẫu câu khuyên này, dùng were và would ('d)." },
+        why: { english: "In this advice pattern, use were and would ('d).", vietnamese: "Trong cấu trúc lời khuyên này, dùng were và would ('d)." },
       },
     }],
     examples: [
@@ -423,7 +423,7 @@ export const unit: UnitSource = {
       pattern: "Make sure you … · I was about to … when … · What bothers me is … · According to … · If I were you, I'd …",
       explanation: {
         english: "This unit's language in use: give advice and warnings with make sure you, you'd better and never; tell what happened with I was about to… when… and it turned out that…; express concern with I'm worried that, what bothers me is and I'd rather not; report claims carefully with apparently, according to and there's no evidence that; and offer support with it's not your fault and if I were you, I'd….",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: khuyên và cảnh báo bằng make sure you, you'd better và never; kể chuyện đã xảy ra với I was about to… when… và it turned out that…; bày tỏ lo ngại bằng I'm worried that, what bothers me is và I'd rather not; thuật lại thông tin cẩn thận bằng apparently, according to và there's no evidence that; an ủi và hỗ trợ bằng it's not your fault và if I were you, I'd….",
+        vietnamese: "Ngôn ngữ của bài này: khuyên và cảnh báo với make sure you, you'd better và never; kể lại chuyện đã xảy ra với I was about to… when… và it turned out that…; bày tỏ lo ngại với I'm worried that, what bothers me is và I'd rather not; thuật lại thông tin thận trọng với apparently, according to và there's no evidence that; và động viên với it's not your fault và if I were you, I'd….",
       },
       examples: [
         { english: "You'd better turn on two-factor authentication.", vietnamese: "Bạn nên bật xác thực hai lớp." },

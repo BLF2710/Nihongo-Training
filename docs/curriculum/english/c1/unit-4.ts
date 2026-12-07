@@ -33,7 +33,7 @@ export const unit: UnitSource = {
       pattern: "-ing = what causes the feeling (a gripping plot) · -ed = how a person feels (I was gripped)",
       explanation: {
         english: "Reviews describe both the work and your reaction. Use -ing for the thing that causes a feeling: The ending is disappointing. Use -ed for the person who feels it: I was disappointed by the ending. Saying I was boring means you were the boring one!",
-        vietnamese: "Bài bình luận mô tả cả tác phẩm lẫn cảm xúc của bạn. Dùng -ing cho thứ gây ra cảm xúc: The ending is disappointing. Dùng -ed cho người cảm nhận: I was disappointed by the ending. Nói I was boring nghĩa là chính bạn mới là người nhàm chán!",
+        vietnamese: "Bài nhận xét miêu tả cả tác phẩm lẫn cảm xúc của bạn. Dùng -ing cho thứ gây ra cảm xúc: The ending is disappointing. Dùng -ed cho người có cảm xúc đó: I was disappointed by the ending. Nói I was boring nghĩa là chính bạn mới là người nhàm chán!",
       },
       examples: [
         { english: "The second half was confusing, and I was confused.", vietnamese: "Nửa sau rất khó hiểu, và tôi đã bị rối." },
@@ -41,14 +41,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I was boring by the second half.", right: "I was bored by the second half.",
-        why: { english: "For how a person feels, use -ed.", vietnamese: "Với cảm xúc của người, dùng -ed." },
+        why: { english: "For how a person feels, use -ed.", vietnamese: "Để nói cảm xúc của người, dùng -ed." },
       },
     }, {
       title: "Grading a judgement",
       pattern: "mildly / somewhat / rather + adjective (softer) · hugely / deeply / thoroughly + adjective (stronger)",
       explanation: {
         english: "A good review weighs its praise and criticism. Soften with mildly, somewhat or rather: The plot is somewhat far-fetched. Sharpen with hugely, deeply or thoroughly: a thoroughly enjoyable evening. Use a balanced structure: While the acting is superb, the plot is predictable.",
-        vietnamese: "Một bài bình luận hay cân nhắc lời khen và lời chê. Làm nhẹ đi bằng mildly, somewhat hoặc rather: The plot is somewhat far-fetched. Làm mạnh lên bằng hugely, deeply hoặc thoroughly: a thoroughly enjoyable evening. Dùng cấu trúc cân bằng: While the acting is superb, the plot is predictable.",
+        vietnamese: "Một bài nhận xét tốt biết cân nhắc lời khen và lời chê. Làm nhẹ bằng mildly, somewhat hoặc rather: The plot is somewhat far-fetched. Làm mạnh bằng hugely, deeply hoặc thoroughly: a thoroughly enjoyable evening. Dùng cấu trúc cân bằng: While the acting is superb, the plot is predictable.",
       },
       examples: [
         { english: "While the cast is superb, the script is mildly disappointing.", vietnamese: "Dù dàn diễn viên tuyệt vời, kịch bản lại hơi đáng thất vọng." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "The film is very very good and very interesting.", right: "The film is thoroughly enjoyable and genuinely thought-provoking.",
-        why: { english: "Choose precise adverbs and adjectives instead of repeating very.", vietnamese: "Hãy chọn trạng từ và tính từ chính xác thay vì lặp lại very." },
+        why: { english: "Choose precise adverbs and adjectives instead of repeating very.", vietnamese: "Chọn trạng từ và tính từ chính xác thay vì lặp lại very." },
       },
     }],
     examples: [
@@ -108,7 +108,7 @@ export const unit: UnitSource = {
       pattern: "Adjective / adverb + as / though + subject + verb, … (= although) · Try as I might, …",
       explanation: {
         english: "For a strong concession, put the adjective first, then as or though: Strange as it may seem, the painting sold for millions. (= Although it may seem strange.) Try as I might means however hard I tried: Try as I might, I couldn't finish the book. Don't put although before the adjective.",
-        vietnamese: "Để nhượng bộ mạnh, đặt tính từ lên đầu, rồi as hoặc though: Strange as it may seem, the painting sold for millions. (= Although it may seem strange.) Try as I might nghĩa là dù có cố đến mấy: Try as I might, I couldn't finish the book. Đừng đặt although trước tính từ.",
+        vietnamese: "Để nhượng bộ mạnh, đặt tính từ lên trước, rồi đến as hoặc though: Strange as it may seem, the painting sold for millions. (= Although it may seem strange.) Try as I might nghĩa là dù cố gắng đến đâu: Try as I might, I couldn't finish the book. Không đặt although trước tính từ.",
       },
       examples: [
         { english: "Talented as she is, she has never exhibited her work.", vietnamese: "Dù tài năng như vậy, cô ấy chưa bao giờ triển lãm tác phẩm của mình." },
@@ -116,14 +116,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Although strange it may seem, it's true.", right: "Strange as it may seem, it's true.",
-        why: { english: "Put the adjective first and use as, not although.", vietnamese: "Đặt tính từ lên đầu và dùng as, không dùng although." },
+        why: { english: "Put the adjective first and use as, not although.", vietnamese: "Đặt tính từ lên trước và dùng as, không dùng although." },
       },
     }, {
       title: "However + adjective and fronted place",
       pattern: "However + adjective / adverb + subject + verb · Place phrase + verb + subject (In the centre stands a statue)",
       explanation: {
         english: "However + adjective or adverb comes first, then subject + verb: However hard I try, I can't paint. However eccentric he seems, he's a genius. In descriptive writing, a place phrase can come first with the verb before the subject: On the wall hangs a huge canvas.",
-        vietnamese: "However + tính từ hoặc trạng từ đứng trước, rồi đến chủ ngữ + động từ: However hard I try, I can't paint. However eccentric he seems, he's a genius. Trong văn miêu tả, cụm chỉ nơi chốn có thể đứng đầu với động từ trước chủ ngữ: On the wall hangs a huge canvas.",
+        vietnamese: "However + tính từ hoặc trạng từ đứng đầu, rồi đến chủ ngữ + động từ: However hard I try, I can't paint. However eccentric he seems, he's a genius. Trong văn miêu tả, cụm chỉ nơi chốn có thể đứng đầu, với động từ đứng trước chủ ngữ (đảo ngữ): On the wall hangs a huge canvas.",
       },
       examples: [
         { english: "However often I see it, the painting still moves me.", vietnamese: "Dù xem bao nhiêu lần, bức tranh vẫn làm tôi xúc động." },
@@ -131,7 +131,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "However I try hard, I can't draw faces.", right: "However hard I try, I can't draw faces.",
-        why: { english: "Keep the adjective or adverb straight after however.", vietnamese: "Đặt tính từ hoặc trạng từ ngay sau however." },
+        why: { english: "Keep the adjective or adverb straight after however.", vietnamese: "Giữ tính từ hoặc trạng từ ngay sau however." },
       },
     }],
     examples: [
@@ -183,7 +183,7 @@ export const unit: UnitSource = {
       pattern: "over- (too much) · under- (too little) · out- + verb (do more or better than someone)",
       explanation: {
         english: "Over- means too much: overrated, overcooked, overpriced. Under- means not enough: underpaid, underestimate, underrated. Out- makes a verb meaning to do better or more than someone: outshine, outnumber, outlive, outsell. Out- verbs take a direct object: The book outsold all its rivals.",
-        vietnamese: "Over- nghĩa là quá mức: overrated, overcooked, overpriced. Under- nghĩa là chưa đủ: underpaid, underestimate, underrated. Out- tạo động từ nghĩa là làm tốt hơn hoặc nhiều hơn ai đó: outshine, outnumber, outlive, outsell. Động từ với out- có tân ngữ trực tiếp: The book outsold all its rivals.",
+        vietnamese: "Over- nghĩa là quá mức: overrated, overcooked, overpriced. Under- nghĩa là chưa đủ: underpaid, underestimate, underrated. Out- tạo động từ mang nghĩa làm tốt hơn hoặc nhiều hơn ai đó: outshine, outnumber, outlive, outsell. Động từ với out- đi với tân ngữ trực tiếp: The book outsold all its rivals.",
       },
       examples: [
         { english: "The tickets were overpriced, and the musicians were underpaid.", vietnamese: "Vé thì quá đắt, còn nhạc công thì bị trả lương thấp." },
@@ -191,14 +191,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Fans overnumber the seats in the theatre.", right: "Fans outnumber the seats in the theatre.",
-        why: { english: "For more in number, use out-, not over-.", vietnamese: "Với nghĩa đông hơn, dùng out-, không dùng over-." },
+        why: { english: "For more in number, use out-, not over-.", vietnamese: "Để nói nhiều hơn về số lượng, dùng out-, không dùng over-." },
       },
     }, {
       title: "Mis-, re- and counter-",
       pattern: "mis- (wrongly) · re- (again) · counter- (against or matching)",
       explanation: {
         english: "Mis- means wrongly: misunderstand, misinterpret, mispronounce. Re- means again: reissue, rewrite, reconsider. Counter- means against or matching: counterargument, counterpart. Don't confuse mis- with dis-, which means not or the opposite: dislike, disagree. We say misunderstand, never disunderstand.",
-        vietnamese: "Mis- nghĩa là sai: misunderstand, misinterpret, mispronounce. Re- nghĩa là lại: reissue, rewrite, reconsider. Counter- nghĩa là chống lại hoặc tương ứng: counterargument, counterpart. Đừng nhầm mis- với dis-, nghĩa là không hoặc ngược lại: dislike, disagree. Ta nói misunderstand, không bao giờ nói disunderstand.",
+        vietnamese: "Mis- nghĩa là sai: misunderstand, misinterpret, mispronounce. Re- nghĩa là lại: reissue, rewrite, reconsider. Counter- nghĩa là chống lại hoặc tương ứng: counterargument, counterpart. Đừng nhầm mis- với dis-, có nghĩa là không hoặc ngược lại: dislike, disagree. Ta nói misunderstand, không bao giờ nói disunderstand.",
       },
       examples: [
         { english: "The actor mispronounced the director's name.", vietnamese: "Nam diễn viên phát âm sai tên đạo diễn." },
@@ -206,7 +206,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I think you disunderstood the poem.", right: "I think you misunderstood the poem.",
-        why: { english: "Mis- means wrongly; disunderstand is not a word.", vietnamese: "Mis- nghĩa là sai; disunderstand không phải là một từ." },
+        why: { english: "Mis- means wrongly; disunderstand is not a word.", vietnamese: "Mis- nghĩa là sai; disunderstand không phải là từ." },
       },
     }],
     examples: [
@@ -258,7 +258,7 @@ export const unit: UnitSource = {
       pattern: "I think / hope / expect / suppose so · I hope not / I'm afraid not · I don't think so",
       explanation: {
         english: "To avoid repeating a clause, use so after think, hope, expect, suppose and I'm afraid: Will it be sold out? I expect so. For the negative, hope and afraid take not: I hope not. I'm afraid not. With think and expect, we usually make the verb negative: I don't think so. Never say I don't hope so.",
-        vietnamese: "Để tránh lặp lại mệnh đề, dùng so sau think, hope, expect, suppose và I'm afraid: Will it be sold out? I expect so. Với phủ định, hope và afraid đi với not: I hope not. I'm afraid not. Với think và expect, ta thường phủ định động từ: I don't think so. Không bao giờ nói I don't hope so.",
+        vietnamese: "Để tránh lặp lại cả mệnh đề, dùng so sau think, hope, expect, suppose và I'm afraid: Will it be sold out? I expect so. Ở dạng phủ định, hope và afraid đi với not: I hope not. I'm afraid not. Với think và expect, ta thường phủ định động từ: I don't think so. Không bao giờ nói I don't hope so.",
       },
       examples: [
         { english: "“Is the venue far?” “I'm afraid so. It's an hour away.”", vietnamese: "“Địa điểm có xa không?” “Tiếc là có. Mất một tiếng đi đường.”" },
@@ -273,7 +273,7 @@ export const unit: UnitSource = {
       pattern: "do so (= repeat the action) · one / ones (= repeat a countable noun) · want / like / hope + to (drop the verb)",
       explanation: {
         english: "Do so replaces a verb phrase in formal English: Audiences may leave, but few did so. One and ones replace a countable noun: The old theatre is nicer than the new one. After want, like, would love, hope and try, you can keep to and drop the rest: I'd love to. I didn't mean to.",
-        vietnamese: "Do so thay cho một cụm động từ trong văn trang trọng: Audiences may leave, but few did so. One và ones thay cho danh từ đếm được: The old theatre is nicer than the new one. Sau want, like, would love, hope và try, có thể giữ to và bỏ phần còn lại: I'd love to. I didn't mean to.",
+        vietnamese: "Do so thay cho cụm động từ trong tiếng Anh trang trọng: Audiences may leave, but few did so. One và ones thay cho danh từ đếm được: The old theatre is nicer than the new one. Sau want, like, would love, hope và try, có thể giữ to và bỏ phần còn lại: I'd love to. I didn't mean to.",
       },
       examples: [
         { english: "“Will you come to the audition?” “I'd love to.”", vietnamese: "“Bạn sẽ đến buổi thử vai chứ?” “Mình rất muốn.”" },
@@ -333,7 +333,7 @@ export const unit: UnitSource = {
       pattern: "simile: as + adjective + as + noun / like + noun · metaphor: noun is noun / a sea of + noun",
       explanation: {
         english: "A simile compares with as or like: as light as a feather, he sings like an angel. A metaphor says one thing is another: Her voice is honey. Many metaphors use a + noun + of: a sea of faces, a flood of complaints, a mountain of paperwork. Use the article: a sea of faces, not sea of faces.",
-        vietnamese: "Phép so sánh dùng as hoặc like: as light as a feather, he sings like an angel. Phép ẩn dụ nói vật này là vật kia: Her voice is honey. Nhiều phép ẩn dụ dùng a + danh từ + of: a sea of faces, a flood of complaints, a mountain of paperwork. Nhớ dùng mạo từ: a sea of faces, không phải sea of faces.",
+        vietnamese: "Phép so sánh (simile) dùng as hoặc like: as light as a feather, he sings like an angel. Phép ẩn dụ (metaphor) nói vật này là vật kia: Her voice is honey. Nhiều ẩn dụ dùng a + danh từ + of: a sea of faces, a flood of complaints, a mountain of paperwork. Phải có mạo từ: a sea of faces, không phải sea of faces.",
       },
       examples: [
         { english: "The stage lights were as bright as the sun.", vietnamese: "Ánh đèn sân khấu sáng như mặt trời." },
@@ -341,14 +341,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "She looked out at sea of faces.", right: "She looked out at a sea of faces.",
-        why: { english: "These metaphors need the article a.", vietnamese: "Các phép ẩn dụ này cần mạo từ a." },
+        why: { english: "These metaphors need the article a.", vietnamese: "Những ẩn dụ này cần mạo từ a." },
       },
     }, {
       title: "English images, not translations",
       pattern: "Use the English image: as busy as a bee · as quiet as a mouse · as cool as a cucumber · as good as gold",
       explanation: {
         english: "Every language has its own images, and translating them word for word sounds strange. Vietnamese may compare a busy person to an ant, but English says as busy as a bee. A calm person is as cool as a cucumber, a quiet one is as quiet as a mouse, and a well-behaved child is as good as gold.",
-        vietnamese: "Mỗi ngôn ngữ có hình ảnh riêng, và dịch từng chữ sẽ nghe rất lạ. Tiếng Việt có thể so người bận rộn với con kiến, nhưng tiếng Anh nói as busy as a bee. Người bình tĩnh là as cool as a cucumber, người im lặng là as quiet as a mouse, và đứa trẻ ngoan là as good as gold.",
+        vietnamese: "Mỗi ngôn ngữ có hình ảnh riêng, và dịch từng chữ sẽ nghe lạ. Tiếng Việt có thể ví người chăm chỉ với con kiến, nhưng tiếng Anh nói as busy as a bee. Người điềm tĩnh là as cool as a cucumber, người im lặng là as quiet as a mouse, và đứa trẻ ngoan là as good as gold.",
       },
       examples: [
         { english: "Despite the pressure, the conductor stayed as cool as a cucumber.", vietnamese: "Dù chịu áp lực, nhạc trưởng vẫn bình tĩnh như không." },
@@ -356,7 +356,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "During the festival, I was as busy as an ant.", right: "During the festival, I was as busy as a bee.",
-        why: { english: "Use the English image: a bee, not an ant.", vietnamese: "Dùng hình ảnh tiếng Anh: con ong, không phải con kiến." },
+        why: { english: "Use the English image: a bee, not an ant.", vietnamese: "Dùng hình ảnh của tiếng Anh: con ong, không phải con kiến." },
       },
     }],
     examples: [
@@ -405,7 +405,7 @@ export const unit: UnitSource = {
       pattern: "I was bored by a boring plot · Strange as it may seem / However hard I try · overrated, outnumber, misunderstand · I hope not / the old one / do so · a sea of faces / as busy as a bee",
       explanation: {
         english: "Check these: use -ing for what causes a feeling and -ed for the person who feels it; front the adjective with as or though, and keep the adjective straight after however; over- means too much, out- means more than, and mis- means wrongly; say I hope not and I'm afraid not, and use one, ones and do so to avoid repeating; metaphors like a sea of need the article, and similes should use English images.",
-        vietnamese: "Hãy kiểm tra: dùng -ing cho thứ gây ra cảm xúc và -ed cho người cảm nhận; đưa tính từ lên đầu với as hoặc though, và đặt tính từ ngay sau however; over- nghĩa là quá mức, out- nghĩa là hơn, và mis- nghĩa là sai; nói I hope not và I'm afraid not, và dùng one, ones và do so để tránh lặp; ẩn dụ như a sea of cần mạo từ, và phép so sánh nên dùng hình ảnh tiếng Anh.",
+        vietnamese: "Hãy kiểm tra: -ing cho thứ gây ra cảm xúc, -ed cho người có cảm xúc; đặt tính từ lên trước với as hoặc though, và giữ tính từ ngay sau however; over- là quá mức, out- là hơn, mis- là sai; nói I hope not và I'm afraid not, dùng one, ones và do so để tránh lặp; ẩn dụ như a sea of cần mạo từ, và phép so sánh nên dùng hình ảnh của tiếng Anh.",
       },
       examples: [
         { english: "Overrated as it may be, the film is still gripping.", vietnamese: "Dù có thể được đánh giá quá cao, bộ phim vẫn cuốn hút." },

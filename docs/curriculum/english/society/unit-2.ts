@@ -127,7 +127,7 @@ export const unit: UnitSource = {
       pattern: "Could you + verb? · Would you mind + -ing? · Is it possible to + verb? · Do you know where… is? (no question order after the opening)",
       explanation: {
         english: "Could you…? is the most common polite request. Would you mind + -ing? is even more polite; answer No, not at all if you agree, because you are saying you don't mind. Is it possible to…? asks about rules. Indirect questions (Could you tell me where the gate is?) use normal word order after the opening, not question order.",
-        vietnamese: "Could you…? là cách nhờ lịch sự phổ biến nhất. Would you mind + -ing? còn lịch sự hơn; nếu đồng ý thì trả lời No, not at all, vì nghĩa là bạn không phiền. Is it possible to…? hỏi về quy định. Câu hỏi gián tiếp (Could you tell me where the gate is?) dùng trật tự câu bình thường sau phần mở đầu, không đảo ngữ.",
+        vietnamese: "Could you…? là lời đề nghị lịch sự phổ biến nhất. Would you mind + V-ing? còn lịch sự hơn; nếu đồng ý, trả lời No, not at all, vì bạn đang nói mình không phiền. Is it possible to…? hỏi về quy định. Câu hỏi gián tiếp (Could you tell me where the gate is?) giữ trật tự câu trần thuật sau cụm mở đầu, không đảo như câu hỏi.",
       },
       examples: [
         { english: "Would you mind swapping seats with me?", vietnamese: "Anh có phiền đổi chỗ với tôi không?" },
@@ -203,7 +203,7 @@ export const unit: UnitSource = {
       pattern: "much / far / a bit + comparative + than · not as + adjective + as · the + superlative · by far the + superlative",
       explanation: {
         english: "To show a big difference, put much or far before a comparative: far cheaper than. For a small difference, use a bit or slightly: a bit more expensive. Not as… as compares in the negative: it wasn't as comfortable as a hotel. By far makes a superlative stronger: by far the most comfortable.",
-        vietnamese: "Để nhấn mạnh khác biệt lớn, đặt much hoặc far trước so sánh hơn: far cheaper than. Khác biệt nhỏ thì dùng a bit hoặc slightly: a bit more expensive. Not as… as so sánh ở dạng phủ định: it wasn't as comfortable as a hotel. By far làm so sánh nhất mạnh hơn: by far the most comfortable.",
+        vietnamese: "Để thể hiện khác biệt lớn, đặt much hoặc far trước so sánh hơn: far cheaper than. Với khác biệt nhỏ, dùng a bit hoặc slightly: a bit more expensive. Not as… as so sánh ở dạng phủ định: it wasn't as comfortable as a hotel. By far làm so sánh nhất mạnh hơn: by far the most comfortable.",
       },
       examples: [
         { english: "The hostel was much noisier than the hotel.", vietnamese: "Nhà nghỉ tập thể ồn hơn khách sạn nhiều." },
@@ -211,7 +211,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "The hotel was very more comfortable than the hostel.", right: "The hotel was much more comfortable than the hostel.",
-        why: { english: "Use much or far, not very, before a comparative.", vietnamese: "Dùng much hoặc far, không dùng very, trước so sánh hơn." },
+        why: { english: "Use much or far, not very, before a comparative.", vietnamese: "Trước so sánh hơn, dùng much hoặc far, không dùng very." },
       },
     }],
     examples: [
@@ -279,7 +279,7 @@ export const unit: UnitSource = {
       pattern: "I am writing to complain about… · I'm afraid + clause · I was expecting… · I would be grateful if you could + verb · I look forward to your reply.",
       explanation: {
         english: "A good complaint is firm but polite. State the problem clearly, give facts (dates, numbers), and say what you want. I'm afraid softens bad news. I was expecting… shows disappointment without anger. I would be grateful if you could… is a polite, formal request. Avoid rude or emotional language; it makes the reader less likely to help.",
-        vietnamese: "Một lời khiếu nại tốt cần cứng rắn nhưng lịch sự. Nêu rõ vấn đề, đưa ra dữ kiện (ngày tháng, con số), và nói bạn muốn gì. I'm afraid làm nhẹ tin xấu. I was expecting… thể hiện thất vọng mà không giận dữ. I would be grateful if you could… là yêu cầu trang trọng, lịch sự. Tránh ngôn ngữ thô lỗ hoặc cảm xúc; nó khiến người đọc ít muốn giúp hơn.",
+        vietnamese: "Một lời phàn nàn tốt cần cứng rắn nhưng lịch sự. Nêu rõ vấn đề, đưa ra dữ kiện (ngày tháng, con số), và nói bạn muốn gì. I'm afraid làm nhẹ tin không vui. I was expecting… thể hiện sự thất vọng mà không giận dữ. I would be grateful if you could… là lời đề nghị lịch sự, trang trọng. Tránh ngôn ngữ thô lỗ hoặc quá cảm xúc; nó khiến người đọc ít muốn giúp hơn.",
       },
       examples: [
         { english: "I'm afraid the room was not cleaned during our stay.", vietnamese: "Tôi e rằng phòng không được dọn trong suốt thời gian chúng tôi ở." },
@@ -356,7 +356,7 @@ export const unit: UnitSource = {
       pattern: "must + verb (a rule) · mustn't + verb (forbidden) · be (not) allowed to + verb · be expected to + verb (what people think is right) · don't have to (not necessary)",
       explanation: {
         english: "Must and mustn't give strong rules: your shoulders must be covered; you mustn't touch the statues. Be allowed to talks about permission: visitors aren't allowed to take photos inside. Be expected to describes what is polite or normal, even if it isn't a law: you are expected to take off your shoes. Note: mustn't means 'it is forbidden', but don't have to means 'it isn't necessary'.",
-        vietnamese: "Must và mustn't đưa ra quy định mạnh: your shoulders must be covered; you mustn't touch the statues. Be allowed to nói về sự cho phép: visitors aren't allowed to take photos inside. Be expected to mô tả điều được coi là lịch sự hoặc bình thường, dù không phải luật: you are expected to take off your shoes. Lưu ý: mustn't là “bị cấm”, còn don't have to là “không cần thiết”.",
+        vietnamese: "Must và mustn't đưa ra quy định nghiêm ngặt: your shoulders must be covered; you mustn't touch the statues. Be allowed to nói về sự cho phép: visitors aren't allowed to take photos inside. Be expected to mô tả điều được coi là lịch sự hoặc bình thường, dù không phải luật: you are expected to take off your shoes. Lưu ý: mustn't nghĩa là “bị cấm”, còn don't have to nghĩa là “không cần thiết”.",
       },
       examples: [
         { english: "You aren't allowed to fly drones here.", vietnamese: "Bạn không được phép bay flycam ở đây." },
@@ -428,7 +428,7 @@ export const unit: UnitSource = {
       pattern: "We're flying on… / I'm going to… · Could you…? / Would you mind + -ing? · much cheaper than / not as… as · I'm afraid… / I would be grateful if… · must / mustn't / be allowed to",
       explanation: {
         english: "This unit's language in use: plans and arrangements with going to and the present continuous; polite requests; comparing options; complaining politely; and rules and expectations with must, be allowed to and be expected to.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: kế hoạch với going to và hiện tại tiếp diễn; lời nhờ vả lịch sự; so sánh lựa chọn; khiếu nại lịch sự; và quy định, kỳ vọng với must, be allowed to và be expected to.",
+        vietnamese: "Ngôn ngữ của bài này: kế hoạch và sắp xếp với going to và hiện tại tiếp diễn; lời đề nghị lịch sự; so sánh các lựa chọn; phàn nàn lịch sự; và quy định, kỳ vọng với must, be allowed to và be expected to.",
       },
       examples: [
         { english: "Would you mind helping me with my bag?", vietnamese: "Anh có phiền giúp tôi mang túi không?" },

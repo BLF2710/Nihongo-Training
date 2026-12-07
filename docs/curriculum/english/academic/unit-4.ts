@@ -49,7 +49,7 @@ export const unit: UnitSource = {
       pattern: "People are more / less likely to + verb · People tend to + verb · People are prone to + noun / -ing",
       explanation: {
         english: "Psychology describes what people usually do, not what every person always does. Be more likely to and be less likely to compare probabilities: people are more likely to conform in large groups. Tend to describes a general pattern. Be prone to describes a tendency towards something negative: we are prone to errors when tired.",
-        vietnamese: "Tâm lý học mô tả điều con người thường làm, chứ không phải điều mọi người luôn làm. Be more likely to và be less likely to so sánh khả năng: people are more likely to conform in large groups. Tend to mô tả một xu hướng chung. Be prone to mô tả xu hướng dễ mắc điều gì tiêu cực: we are prone to errors when tired.",
+        vietnamese: "Tâm lý học mô tả điều con người thường làm, không phải điều mọi người luôn làm. Be more likely to và be less likely to so sánh khả năng: people are more likely to conform in large groups. Tend to mô tả một xu hướng chung. Be prone to mô tả xu hướng dễ mắc điều tiêu cực: we are prone to errors when tired.",
       },
       examples: [
         { english: "People are less likely to conform if someone else disagrees.", vietnamese: "Người ta ít làm theo số đông hơn nếu có người khác bất đồng." },
@@ -57,7 +57,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Teenagers are more likely conform.", right: "Teenagers are more likely to conform.",
-        why: { english: "Be likely is followed by to + verb.", vietnamese: "Sau be likely là to + động từ." },
+        why: { english: "Be likely is followed by to + verb.", vietnamese: "Be likely đi với to + động từ." },
       },
     }],
     examples: [
@@ -125,7 +125,7 @@ export const unit: UnitSource = {
       pattern: "The + comparative …, the + comparative … · The higher the price, the lower the demand. · The more you save, the more you have.",
       explanation: {
         english: "To show that two things change together, use the + comparative, the + comparative. Both halves need the: the scarcer it is, the more it costs. With adjectives, use their comparative form (higher, scarcer, more expensive). Often the verb can be left out when the meaning is clear: the higher the price, the lower the demand.",
-        vietnamese: "Để cho thấy hai điều thay đổi cùng nhau, dùng the + so sánh hơn, the + so sánh hơn. Cả hai vế đều cần the: the scarcer it is, the more it costs. Với tính từ, dùng dạng so sánh hơn (higher, scarcer, more expensive). Thường có thể bỏ động từ khi nghĩa đã rõ: the higher the price, the lower the demand.",
+        vietnamese: "Để cho thấy hai điều cùng thay đổi, dùng the + so sánh hơn, the + so sánh hơn (so sánh kép). Cả hai vế đều cần the: the scarcer it is, the more it costs. Với tính từ, dùng dạng so sánh hơn (higher, scarcer, more expensive). Khi nghĩa đã rõ, thường có thể lược bỏ động từ: the higher the price, the lower the demand.",
       },
       examples: [
         { english: "The higher the interest rate, the less people borrow.", vietnamese: "Lãi suất càng cao, người ta càng vay ít." },
@@ -201,7 +201,7 @@ export const unit: UnitSource = {
       pattern: "Unlike + noun, … · …, whereas … · Both X and Y … · Similarly, …",
       explanation: {
         english: "Unlike introduces a contrast and is followed by a noun: unlike English, Vietnamese is tonal. Whereas joins two contrasting clauses in one sentence. Both… and… shows that two things share a feature. Similarly starts a new sentence that makes a comparable point.",
-        vietnamese: "Unlike dẫn vào sự đối lập và theo sau là danh từ: unlike English, Vietnamese is tonal. Whereas nối hai mệnh đề đối lập trong một câu. Both… and… cho thấy hai thứ có chung một đặc điểm. Similarly mở đầu câu mới nêu một ý tương tự.",
+        vietnamese: "Unlike mở đầu sự tương phản và đi với danh từ: unlike English, Vietnamese is tonal. Whereas nối hai mệnh đề tương phản trong cùng một câu. Both… and… cho thấy hai thứ có chung một đặc điểm. Similarly mở đầu câu mới nêu một ý tương tự.",
       },
       examples: [
         { english: "Unlike French, English has no gender for nouns.", vietnamese: "Không giống tiếng Pháp, danh từ tiếng Anh không có giống." },
@@ -209,7 +209,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Unlike English is, Vietnamese is tonal.", right: "Unlike English, Vietnamese is tonal.",
-        why: { english: "Unlike is followed by a noun, not a clause. Use whereas before a clause.", vietnamese: "Sau unlike là danh từ, không phải mệnh đề. Dùng whereas trước mệnh đề." },
+        why: { english: "Unlike is followed by a noun, not a clause. Use whereas before a clause.", vietnamese: "Unlike đi với danh từ, không đi với mệnh đề. Trước mệnh đề, dùng whereas." },
       },
     }],
     examples: [
@@ -277,7 +277,7 @@ export const unit: UnitSource = {
       pattern: "By the time + past simple, … had (already) + past participle · Before + past simple, … had … · After … had + past participle, … + past simple",
       explanation: {
         english: "Historians often need to show which of two past events happened first. Use the past perfect (had + past participle) for the earlier event: by the time the armies arrived, Angkor had already declined. By the time… is followed by the past simple. After and before already show the order, so the past perfect is optional with them.",
-        vietnamese: "Các nhà sử học thường cần cho thấy sự kiện quá khứ nào xảy ra trước. Dùng quá khứ hoàn thành (had + quá khứ phân từ) cho sự kiện xảy ra trước: by the time the armies arrived, Angkor had already declined. Sau by the time… là quá khứ đơn. After và before đã cho thấy thứ tự, nên với chúng quá khứ hoàn thành là không bắt buộc.",
+        vietnamese: "Nhà sử học thường cần cho thấy sự kiện nào trong hai sự kiện quá khứ xảy ra trước. Dùng thì quá khứ hoàn thành (had + quá khứ phân từ) cho sự kiện xảy ra trước: by the time the armies arrived, Angkor had already declined. By the time… đi với quá khứ đơn. After và before đã thể hiện thứ tự, nên với chúng thì quá khứ hoàn thành là không bắt buộc.",
       },
       examples: [
         { english: "By the time the war ended, the city had lost half its people.", vietnamese: "Khi chiến tranh kết thúc, thành phố đã mất một nửa dân số." },
@@ -285,7 +285,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "By the time the army arrived, the city already declined.", right: "By the time the army arrived, the city had already declined.",
-        why: { english: "Use the past perfect for the earlier action after by the time.", vietnamese: "Dùng quá khứ hoàn thành cho hành động xảy ra trước, trong câu có by the time." },
+        why: { english: "Use the past perfect for the earlier action after by the time.", vietnamese: "Sau by the time, dùng thì quá khứ hoàn thành cho hành động xảy ra trước." },
       },
     }],
     examples: [
@@ -352,7 +352,7 @@ export const unit: UnitSource = {
       pattern: "Imagine (that) + present / past · Suppose (that) + past · What would you do if + past? · If I were …, I would + verb",
       explanation: {
         english: "Thought experiments describe imagined situations. Imagine… and suppose… set up the situation. To ask about it, use the second conditional: what would you do if you saw…? Answer with I would… or I wouldn't…. In formal English, use were for all persons after if: if I were you, I wouldn't push him.",
-        vietnamese: "Thí nghiệm tư duy mô tả những tình huống giả định. Imagine… và suppose… dựng nên tình huống. Để hỏi về nó, dùng câu điều kiện loại hai: what would you do if you saw…? Trả lời bằng I would… hoặc I wouldn't…. Trong tiếng Anh trang trọng, dùng were cho mọi ngôi sau if: if I were you, I wouldn't push him.",
+        vietnamese: "Thí nghiệm tư duy mô tả các tình huống tưởng tượng. Imagine… và suppose… đặt ra tình huống. Để hỏi về nó, dùng câu điều kiện loại 2: what would you do if you saw…? Trả lời bằng I would… hoặc I wouldn't…. Trong tiếng Anh trang trọng, dùng were cho mọi ngôi sau if: if I were you, I wouldn't push him.",
       },
       examples: [
         { english: "Suppose you found a wallet full of money. What would you do?", vietnamese: "Giả sử bạn nhặt được một chiếc ví đầy tiền. Bạn sẽ làm gì?" },
@@ -360,7 +360,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "What will you do if you found a wallet?", right: "What would you do if you found a wallet?",
-        why: { english: "In an imagined situation, use would with if + past, not will.", vietnamese: "Trong tình huống giả định, dùng would với if + quá khứ, không dùng will." },
+        why: { english: "In an imagined situation, use would with if + past, not will.", vietnamese: "Trong tình huống tưởng tượng, dùng would với if + quá khứ, không dùng will." },
       },
     }],
     examples: [
@@ -426,7 +426,7 @@ export const unit: UnitSource = {
       pattern: "People are more likely to … · The higher …, the lower … · Unlike X, Y … · By the time …, … had … · What would you do if …?",
       explanation: {
         english: "This unit's language in use: likelihood with be more / less likely to, tend to and be prone to; linked changes with the + comparative, the + comparative; comparing with unlike, whereas, both… and… and similarly; sequencing the past with by the time + past perfect; and hypotheticals with suppose, imagine and what would you do if…?",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: khả năng với be more / less likely to, tend to và be prone to; thay đổi tương quan với the + so sánh hơn, the + so sánh hơn; so sánh với unlike, whereas, both… and… và similarly; trình tự quá khứ với by the time + quá khứ hoàn thành; giả định với suppose, imagine và what would you do if…?",
+        vietnamese: "Ngôn ngữ của bài này: khả năng với be more / less likely to, tend to và be prone to; những thay đổi liên quan với the + so sánh hơn, the + so sánh hơn; so sánh với unlike, whereas, both… and… và similarly; trình tự quá khứ với by the time + quá khứ hoàn thành; và giả định với suppose, imagine và what would you do if…?",
       },
       examples: [
         { english: "The more students arrive, the higher the rents.", vietnamese: "Càng nhiều sinh viên đến, tiền thuê nhà càng cao." },

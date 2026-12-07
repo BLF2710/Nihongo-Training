@@ -32,7 +32,7 @@ export const unit: UnitSource = {
       pattern: "is / are + past participle (present) · was / were + past participle (past) · + by + the doer",
       explanation: {
         english: "Use the passive when the action, or the thing it happens to, matters more than who does it: Coffee is grown in the Central Highlands. The bridge was built in 1890. Add by only when the doer is important: It was designed by Gustave Eiffel. Vietnamese “được” and “bị” both become be + past participle.",
-        vietnamese: "Dùng câu bị động khi hành động, hoặc đối tượng chịu tác động, quan trọng hơn người thực hiện: Coffee is grown in the Central Highlands. The bridge was built in 1890. Chỉ thêm by khi người thực hiện quan trọng: It was designed by Gustave Eiffel. Cả “được” và “bị” trong tiếng Việt đều thành be + quá khứ phân từ.",
+        vietnamese: "Câu bị động dùng khi hành động, hoặc đối tượng chịu tác động, quan trọng hơn người thực hiện: Coffee is grown in the Central Highlands. The bridge was built in 1890. Cấu trúc: is / are + quá khứ phân từ (hiện tại), was / were + quá khứ phân từ (quá khứ). Chỉ thêm by + tác nhân khi người thực hiện quan trọng: It was designed by Gustave Eiffel. Cả “được” và “bị” trong tiếng Việt đều chuyển thành be + quá khứ phân từ.",
       },
       examples: [
         { english: "English is spoken all over the world.", vietnamese: "Tiếng Anh được nói khắp thế giới." },
@@ -47,7 +47,7 @@ export const unit: UnitSource = {
       pattern: "happen, arrive, die, appear, disappear → no passive · something happened (not was happened)",
       explanation: {
         english: "Only verbs with an object can be passive. Verbs like happen, arrive, die, appear and disappear have no object, so they are never passive: The accident happened at night. Vietnamese “xảy ra” has no “bị” either, so don't add was.",
-        vietnamese: "Chỉ động từ có tân ngữ mới chuyển được sang bị động. Các động từ như happen, arrive, die, appear và disappear không có tân ngữ, nên không bao giờ ở dạng bị động: The accident happened at night. Tiếng Việt “xảy ra” cũng không có “bị”, nên đừng thêm was.",
+        vietnamese: "Chỉ ngoại động từ (động từ có tân ngữ) mới chuyển sang bị động được. Các nội động từ như happen, arrive, die, appear, disappear không có tân ngữ nên không bao giờ ở dạng bị động: The accident happened at night. “Xảy ra” trong tiếng Việt cũng không có “bị”, nên đừng thêm was.",
       },
       examples: [
         { english: "What happened to your car?", vietnamese: "Xe của bạn bị làm sao vậy?" },
@@ -107,7 +107,7 @@ export const unit: UnitSource = {
       pattern: "say (that) … · say something to someone · tell someone (that) …",
       explanation: {
         english: "Tell always needs a person after it: She told me (that) she was tired. Say does not take a person directly: She said (that) she was tired, or She said something to me. So you can say told me, but not said me. That is often left out in speaking.",
-        vietnamese: "Tell luôn cần có người nghe đứng sau: She told me (that) she was tired. Say không đi trực tiếp với người nghe: She said (that) she was tired, hoặc She said something to me. Vì vậy có told me, nhưng không có said me. That thường được lược bỏ khi nói.",
+        vietnamese: "Tell luôn cần người nghe đứng ngay sau: She told me (that) she was tired. Say không đi trực tiếp với người nghe: She said (that) she was tired, hoặc She said something to me. Vì vậy nói told me, không nói said me. Khi nói, that thường được lược bỏ.",
       },
       examples: [
         { english: "My boss told us that the meeting was cancelled.", vietnamese: "Sếp bảo chúng tôi rằng cuộc họp bị huỷ." },
@@ -115,14 +115,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "She said me that she was busy.", right: "She told me that she was busy.",
-        why: { english: "“Nói với tôi” is told me. Say can't be followed directly by a person.", vietnamese: "“Nói với tôi” là told me. Say không đi trực tiếp với người nghe." },
+        why: { english: "“Nói với tôi” is told me. Say can't be followed directly by a person.", vietnamese: "“Nói với tôi” là told me. Say không đi ngay với người nghe." },
       },
     }, {
       title: "Moving the tense back",
       pattern: "am / is → was · will → would · can → could · present perfect / past → had + past participle",
       explanation: {
         english: "When you report what someone said earlier, the tense usually moves one step back: “I'm tired” → She said she was tired. “I'll call you” → He said he would call me. “I can't come” → She said she couldn't come. “I've finished” → He said he had finished. Pronouns and time words change too: tomorrow → the next day.",
-        vietnamese: "Khi thuật lại lời ai đó nói trước đó, thì của động từ thường lùi một bậc: “I'm tired” → She said she was tired. “I'll call you” → He said he would call me. “I can't come” → She said she couldn't come. “I've finished” → He said he had finished. Đại từ và từ chỉ thời gian cũng đổi: tomorrow → the next day.",
+        vietnamese: "Trong câu tường thuật, khi thuật lại lời ai đó nói trước đây, thì của động từ thường lùi một bậc: “I'm tired” → She said she was tired. “I'll call you” → He said he would call me. “I can't come” → She said she couldn't come. “I've finished” → He said he had finished. Đại từ và trạng từ chỉ thời gian cũng thay đổi: tomorrow → the next day.",
       },
       examples: [
         { english: "“We're moving to Can Tho.” → They said they were moving to Can Tho.", vietnamese: "“Chúng tôi sắp chuyển đến Cần Thơ.” → Họ nói họ sắp chuyển đến Cần Thơ." },
@@ -130,7 +130,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Last week he said he will come to the party.", right: "Last week he said he would come to the party.",
-        why: { english: "In reported speech after said, will usually becomes would.", vietnamese: "Trong câu tường thuật sau said, will thường đổi thành would." },
+        why: { english: "In reported speech after said, will usually becomes would.", vietnamese: "Trong câu tường thuật sau said, will thường chuyển thành would." },
       },
     }],
     examples: [
@@ -182,7 +182,7 @@ export const unit: UnitSource = {
       pattern: "asked (me) + who / what / where / when / why / how + subject + verb (tense moved back)",
       explanation: {
         english: "A reported question is no longer a real question, so it has normal sentence order: subject before verb, no do, does or did, and no question mark. Move the tense back as in reported statements: “Where do you live?” → He asked me where I lived.",
-        vietnamese: "Câu hỏi tường thuật không còn là câu hỏi thật, nên dùng trật tự câu bình thường: chủ ngữ trước động từ, không có do, does hay did, và không có dấu chấm hỏi. Lùi thì như câu tường thuật: “Where do you live?” → He asked me where I lived.",
+        vietnamese: "Câu hỏi tường thuật không còn là câu hỏi thật, nên giữ trật tự câu trần thuật: chủ ngữ trước động từ, không dùng do, does, did và không có dấu chấm hỏi. Lùi thì như câu tường thuật thông thường: “Where do you live?” → He asked me where I lived.",
       },
       examples: [
         { english: "“What are you doing?” → She asked me what I was doing.", vietnamese: "“Bạn đang làm gì thế?” → Cô ấy hỏi tôi đang làm gì." },
@@ -190,14 +190,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "He asked me where did I live.", right: "He asked me where I lived.",
-        why: { english: "Reported questions use normal order, with no did.", vietnamese: "Câu hỏi tường thuật dùng trật tự bình thường, không có did." },
+        why: { english: "Reported questions use normal order, with no did.", vietnamese: "Câu hỏi tường thuật giữ trật tự câu trần thuật, không có did." },
       },
     }, {
       title: "If or whether",
       pattern: "asked (me) + if / whether + subject + verb",
       explanation: {
         english: "To report a yes / no question, use if or whether, then normal order: “Do you like coffee?” → She asked me if I liked coffee. Whether is a little more formal and is common with or not: They asked whether or not I agreed.",
-        vietnamese: "Để tường thuật câu hỏi có / không, dùng if hoặc whether, rồi trật tự bình thường: “Do you like coffee?” → She asked me if I liked coffee. Whether trang trọng hơn một chút và hay đi với or not: They asked whether or not I agreed.",
+        vietnamese: "Để tường thuật câu hỏi Yes / No, dùng if hoặc whether, rồi giữ trật tự câu trần thuật: “Do you like coffee?” → She asked me if I liked coffee. Whether trang trọng hơn một chút và hay đi với or not: They asked whether or not I agreed.",
       },
       examples: [
         { english: "“Are you a student?” → The journalist asked if I was a student.", vietnamese: "“Bạn là sinh viên à?” → Nhà báo hỏi tôi có phải sinh viên không." },
@@ -205,7 +205,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "She asked me do I like spicy food.", right: "She asked me if I liked spicy food.",
-        why: { english: "A reported yes / no question needs if or whether, with no do.", vietnamese: "Câu hỏi có / không khi tường thuật cần if hoặc whether, không có do." },
+        why: { english: "A reported yes / no question needs if or whether, with no do.", vietnamese: "Câu hỏi Yes / No khi tường thuật cần if hoặc whether, không có do." },
       },
     }],
     examples: [
@@ -257,7 +257,7 @@ export const unit: UnitSource = {
       pattern: "people: who / that · things: which / that · places: where (+ subject + verb)",
       explanation: {
         english: "A relative clause tells us which person, thing or place we mean. Use who (or that) for people, which (or that) for things, and where for places: the man who lives next door, the phone which I bought, the café where we met. Vietnamese uses “mà” or nothing for all of these, but English chooses by the noun.",
-        vietnamese: "Mệnh đề quan hệ cho biết ta đang nói về người, vật hay nơi nào. Dùng who (hoặc that) cho người, which (hoặc that) cho vật, và where cho nơi chốn: the man who lives next door, the phone which I bought, the café where we met. Tiếng Việt dùng “mà” hoặc không dùng gì cho tất cả, còn tiếng Anh chọn theo danh từ.",
+        vietnamese: "Mệnh đề quan hệ cho biết ta đang nói đến người, vật hay nơi nào. Dùng who (hoặc that) cho người, which (hoặc that) cho vật, where cho nơi chốn: the man who lives next door, the phone which I bought, the café where we met. Tiếng Việt dùng “mà” hoặc không dùng gì cho tất cả các trường hợp, còn tiếng Anh chọn đại từ quan hệ theo danh từ.",
       },
       examples: [
         { english: "The woman who runs the bakery is very friendly.", vietnamese: "Người phụ nữ điều hành tiệm bánh rất thân thiện." },
@@ -272,7 +272,7 @@ export const unit: UnitSource = {
       pattern: "whose + noun (= his / her / their) · the book (which) I bought (not I bought it)",
       explanation: {
         english: "Whose shows that something belongs to someone: the author whose books I love. When who, which or that is the object, it replaces the pronoun, so don't add it or him again: the book which I bought yesterday. You can also leave out who, which or that when it is the object: the book I bought yesterday.",
-        vietnamese: "Whose chỉ sự sở hữu: the author whose books I love. Khi who, which hay that làm tân ngữ, nó đã thay cho đại từ, nên đừng thêm it hay him nữa: the book which I bought yesterday. Bạn cũng có thể bỏ who, which hay that khi nó làm tân ngữ: the book I bought yesterday.",
+        vietnamese: "Whose chỉ sự sở hữu (= his / her / their): the author whose books I love. Khi who, which, that làm tân ngữ, chúng đã thay cho đại từ, nên không thêm it hay him nữa: the book which I bought yesterday. Đại từ quan hệ làm tân ngữ cũng có thể lược bỏ: the book I bought yesterday.",
       },
       examples: [
         { english: "That's the girl whose brother plays for Hanoi FC.", vietnamese: "Đó là cô gái có anh trai chơi cho câu lạc bộ Hà Nội." },
@@ -280,7 +280,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "This is the bag which I bought it in Hoi An.", right: "This is the bag which I bought in Hoi An.",
-        why: { english: "Which already stands for the bag, so don't add it.", vietnamese: "Which đã thay cho the bag, nên đừng thêm it." },
+        why: { english: "Which already stands for the bag, so don't add it.", vietnamese: "Which đã thay cho cái túi, nên không thêm it." },
       },
     }],
     examples: [
@@ -332,7 +332,7 @@ export const unit: UnitSource = {
       pattern: "present simple = a past event · to + verb = a future event · past participle = passive · few articles",
       explanation: {
         english: "Headlines save space. The present simple usually reports something that has just happened: Storm hits coast (= a storm has hit the coast). To + verb means the future: PM to visit Hanoi (= the Prime Minister is going to visit). A past participle alone is passive: Ten injured in crash (= ten people were injured). Articles and be are often left out.",
-        vietnamese: "Tiêu đề báo tiết kiệm chữ. Hiện tại đơn thường báo tin vừa xảy ra: Storm hits coast (= bão đã đổ bộ vào bờ biển). To + động từ chỉ tương lai: PM to visit Hanoi (= Thủ tướng sẽ đến thăm Hà Nội). Quá khứ phân từ đứng một mình là bị động: Ten injured in crash (= mười người bị thương trong vụ tai nạn). Mạo từ và be thường bị lược bỏ.",
+        vietnamese: "Tiêu đề báo dùng ngữ pháp rút gọn để tiết kiệm chỗ. Thì hiện tại đơn thường thuật lại việc vừa xảy ra: Storm hits coast (= một cơn bão đã đổ bộ vào bờ biển). To + động từ chỉ tương lai: PM to visit Hanoi (= Thủ tướng sẽ thăm Hà Nội). Quá khứ phân từ đứng một mình là bị động: Ten injured in crash (= mười người bị thương). Mạo từ và be thường bị lược bỏ.",
       },
       examples: [
         { english: "Headline: “Local girl wins national prize” = A local girl has won a national prize.", vietnamese: "Tiêu đề: “Local girl wins national prize” = Một cô gái địa phương đã đoạt giải quốc gia." },
@@ -340,14 +340,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "“Minister to resign” means the minister resigned last week.", right: "“Minister to resign” means the minister is going to resign.",
-        why: { english: "In a headline, to + verb is about the future.", vietnamese: "Trong tiêu đề báo, to + động từ nói về tương lai." },
+        why: { english: "In a headline, to + verb is about the future.", vietnamese: "Trong tiêu đề báo, to + động từ chỉ tương lai." },
       },
     }, {
       title: "According to and in my opinion",
       pattern: "According to + another person / source · In my opinion, / I think / Personally, …",
       explanation: {
         english: "According to reports what someone else says: According to the police, … It is not used for your own view. For your opinion, say In my opinion, I think or Personally. Vietnamese “theo tôi” is In my opinion in English.",
-        vietnamese: "According to dùng để thuật lại lời người khác: According to the police, … Không dùng cho quan điểm của chính mình. Để nêu ý kiến, nói In my opinion, I think hoặc Personally. “Theo tôi” trong tiếng Việt là In my opinion trong tiếng Anh.",
+        vietnamese: "According to dùng để thuật lại lời người khác hoặc nguồn khác: According to the police, … Không dùng cho ý kiến của chính mình. Để nêu ý kiến riêng, nói In my opinion, I think hoặc Personally. “Theo tôi” trong tiếng Việt là In my opinion.",
       },
       examples: [
         { english: "According to a new survey, people read less news than before.", vietnamese: "Theo một khảo sát mới, mọi người đọc tin tức ít hơn trước." },
@@ -355,7 +355,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "According to me, the news is too negative.", right: "In my opinion, the news is too negative.",
-        why: { english: "According to is for other people's words. For your own view, use In my opinion.", vietnamese: "According to dùng cho lời người khác. Với quan điểm của mình, dùng In my opinion." },
+        why: { english: "According to is for other people's words. For your own view, use In my opinion.", vietnamese: "According to dùng cho lời của người khác. Ý kiến của mình thì dùng In my opinion." },
       },
     }],
     examples: [
@@ -404,7 +404,7 @@ export const unit: UnitSource = {
       pattern: "was built (not was happened) · told me / said that · will → would · asked where I lived · who / which / where, no extra pronoun",
       explanation: {
         english: "Check these: the passive is be + past participle, but happen, arrive and die have no passive; tell needs a person (told me), say doesn't (said that); in reported speech the tense moves back (will → would, am → was); reported questions keep normal order with no did, and yes / no questions take if; who for people, which for things, where for places, whose for belonging, and no extra pronoun. And for your own view, say In my opinion.",
-        vietnamese: "Hãy kiểm tra: bị động là be + quá khứ phân từ, nhưng happen, arrive và die không có bị động; tell cần người nghe (told me), say thì không (said that); trong câu tường thuật thì lùi một bậc (will → would, am → was); câu hỏi tường thuật giữ trật tự bình thường, không có did, câu hỏi có / không dùng if; who cho người, which cho vật, where cho nơi chốn, whose cho sở hữu, và không thêm đại từ. Và nêu quan điểm của mình thì nói In my opinion.",
+        vietnamese: "Hãy kiểm tra: câu bị động là be + quá khứ phân từ, nhưng happen, arrive, die không có bị động; tell cần người nghe (told me), say thì không (said that); câu tường thuật lùi thì (will → would, am → was); câu hỏi tường thuật giữ trật tự trần thuật, không có did, câu hỏi Yes / No dùng if; who cho người, which cho vật, where cho nơi chốn, whose cho sở hữu, và không thêm đại từ thừa. Ý kiến của mình thì nói In my opinion.",
       },
       examples: [
         { english: "The journalist who wrote the article said it had been checked twice.", vietnamese: "Nhà báo viết bài đó nói rằng nó đã được kiểm tra hai lần." },

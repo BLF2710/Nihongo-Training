@@ -21,7 +21,7 @@ const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base6
       if (p === '/admin/settings') { if (request.method() === 'PUT') { saves.push(request.postDataJSON()); settings = { ...settings, ...request.postDataJSON() }; } return json(settings); }
       if (p === '/admin/overview') return json({ users: { total: 1, active: 1, admins: 1 }, database: 'connected', databaseLatencyMs: 2, uptimeSeconds: 60, checkedAt: '2026-10-22T08:00:00.000Z', latestMigration: null });
       if (p === '/admin/analytics') return json({ generatedAt: '2026-10-22T08:00:00.000Z', learners: { total: 0, newLast30Days: 0, activeToday: 0, activeLast7Days: 0, activeLast30Days: 0 }, dailyActive: [], funnel: [], dropOffs: [], practice: [] });
-      if (p === '/profile/me') return json({ username: 'kai', display_name: 'Kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { progressPercent: 0, nextLevelXp: 100 } });
+      if (p === '/profile/me') return json({ username: 'kai', display_name: 'Kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 } });
       if (p === '/units') return json({ units: [] });
       if (p === '/inbox') return json({ direct: 0, support: 0, total: 0, friendRequests: 0 });
       return json({});

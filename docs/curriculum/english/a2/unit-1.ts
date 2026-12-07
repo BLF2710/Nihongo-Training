@@ -31,7 +31,7 @@ export const unit: UnitSource = {
       pattern: "I am · you / we / they are · he / she / it is",
       explanation: {
         english: "Use be to say who someone is, where they are from and what they do. In speech we usually shorten it: I'm, you're, he's, she's, we're, they're. Questions put be first: Are you a student? Where is he from?",
-        vietnamese: "Dùng động từ be để nói ai đó là ai, đến từ đâu và làm nghề gì. Khi nói, ta thường viết tắt: I'm, you're, he's, she's, we're, they're. Câu hỏi đưa be lên đầu: Are you a student? Where is he from?",
+        vietnamese: "Động từ to be (am / is / are) dùng để giới thiệu tên, quê quán và nghề nghiệp. Chọn dạng theo chủ ngữ: I đi với am; you, we, they đi với are; he, she, it đi với is. Khi nói thường dùng dạng rút gọn: I'm, you're, he's, she's, we're, they're. Câu hỏi: đảo be lên trước chủ ngữ: Are you a student? Where is he from?",
       },
       examples: [
         { english: "I'm from Vietnam. My friends are from Japan.", vietnamese: "Tôi đến từ Việt Nam. Các bạn tôi đến từ Nhật Bản." },
@@ -42,7 +42,7 @@ export const unit: UnitSource = {
       pattern: "I'm a teacher · She's an engineer",
       explanation: {
         english: "A job after be needs a or an. Use an before a vowel sound (an engineer, an artist) and a before other sounds (a doctor, a nurse). With more than one person, use the plural and no article: They're nurses.",
-        vietnamese: "Danh từ chỉ nghề nghiệp sau be cần có a hoặc an. Dùng an trước nguyên âm (an engineer, an artist) và a trước các âm khác (a doctor, a nurse). Khi nói về nhiều người, dùng số nhiều và không có mạo từ: They're nurses.",
+        vietnamese: "Danh từ chỉ nghề nghiệp số ít luôn cần mạo từ a / an. Chọn a hay an theo âm đầu khi đọc, không theo chữ cái: an đứng trước âm nguyên âm (an engineer, an artist, an hour), a đứng trước âm phụ âm (a doctor, a nurse, a university). Nghề nghiệp ở số nhiều thì không dùng mạo từ: They're nurses.",
       },
       examples: [
         { english: "My brother is a doctor.", vietnamese: "Anh trai tôi là bác sĩ." },
@@ -50,7 +50,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I am engineer.", right: "I am an engineer.",
-        why: { english: "Vietnamese says “Tôi là kỹ sư” with no article, but English needs a or an before one job.", vietnamese: "Tiếng Việt nói “Tôi là kỹ sư” không có mạo từ, nhưng tiếng Anh cần a hoặc an trước danh từ chỉ một nghề." },
+        why: { english: "Vietnamese says “Tôi là kỹ sư” with no article, but English needs a or an before one job.", vietnamese: "Tiếng Việt nói “Tôi là kỹ sư”, không có từ nào tương ứng với mạo từ. Tiếng Anh thì bắt buộc có a / an trước danh từ số ít chỉ nghề nghiệp." },
       },
     }],
     examples: [
@@ -100,7 +100,7 @@ export const unit: UnitSource = {
       pattern: "I / you / we / they work · he / she / it works",
       explanation: {
         english: "In the present simple, add -s to the verb after he, she, it or one person's name. Add -es after -ch, -sh, -s, -x and -o (watches, goes), and change consonant + y to -ies (studies). Have becomes has. Questions and negatives use does / doesn't, and then the verb has no -s: Does she work? She doesn't work.",
-        vietnamese: "Ở thì hiện tại đơn, thêm -s vào động từ sau he, she, it hoặc tên một người. Thêm -es sau -ch, -sh, -s, -x và -o (watches, goes), và đổi phụ âm + y thành -ies (studies). Have đổi thành has. Câu hỏi và câu phủ định dùng does / doesn't, khi đó động từ không thêm -s: Does she work? She doesn't work.",
+        vietnamese: "Thì hiện tại đơn: khi chủ ngữ là ngôi thứ ba số ít (he, she, it, hoặc tên một người), động từ thêm -s. Thêm -es với động từ tận cùng bằng -ch, -sh, -s, -x, -o (watches, goes); động từ tận cùng bằng phụ âm + y thì đổi y thành -ies (studies). Have đổi thành has. Câu phủ định và nghi vấn mượn trợ động từ does / doesn't, khi đó động từ chính trở về dạng nguyên mẫu, không thêm -s: Does she work? She doesn't work.",
       },
       examples: [
         { english: "My mother gets up at five and goes to the market.", vietnamese: "Mẹ tôi dậy lúc năm giờ và đi chợ." },
@@ -108,14 +108,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "She work in a bank.", right: "She works in a bank.",
-        why: { english: "Vietnamese verbs never change, so the -s is easy to forget. After he, she and it, say the -s clearly.", vietnamese: "Động từ tiếng Việt không bao giờ thay đổi, nên rất dễ quên -s. Sau he, she và it, hãy phát âm rõ âm -s." },
+        why: { english: "Vietnamese verbs never change, so the -s is easy to forget. After he, she and it, say the -s clearly.", vietnamese: "Động từ tiếng Việt không chia theo chủ ngữ, nên người Việt rất hay quên đuôi -s. Với chủ ngữ ngôi thứ ba số ít, hãy nhớ thêm -s và đọc rõ âm cuối này." },
       },
     }, {
       title: "How often: always, usually, never",
       pattern: "subject + always / usually / often / sometimes / rarely / never + verb",
       explanation: {
         english: "Words for how often go before the main verb (I usually walk), but after be (I'm usually tired). Sometimes can also start the sentence.",
-        vietnamese: "Các trạng từ chỉ tần suất đứng trước động từ chính (I usually walk), nhưng đứng sau be (I'm usually tired). Sometimes cũng có thể đứng đầu câu.",
+        vietnamese: "Trạng từ chỉ tần suất (always, usually, often, sometimes, rarely, never) đứng trước động từ thường (I usually walk) nhưng đứng sau động từ to be (I'm usually tired). Riêng sometimes còn có thể đứng đầu câu.",
       },
       examples: [
         { english: "I never have breakfast on weekdays.", vietnamese: "Tôi không bao giờ ăn sáng vào các ngày trong tuần." },
@@ -169,7 +169,7 @@ export const unit: UnitSource = {
       pattern: "like / love / enjoy / hate / can't stand + verb-ing",
       explanation: {
         english: "After like, love, enjoy, hate and can't stand, the next verb takes -ing: I love reading. After enjoy and can't stand, only -ing is correct. With prefer, use to between the two things: I prefer swimming to running.",
-        vietnamese: "Sau like, love, enjoy, hate và can't stand, động từ theo sau thêm -ing: I love reading. Sau enjoy và can't stand, chỉ dạng -ing là đúng. Với prefer, dùng to giữa hai thứ: I prefer swimming to running.",
+        vietnamese: "Các động từ chỉ sở thích like, love, enjoy, hate, can't stand thường đi với V-ing: I love reading. Riêng enjoy và can't stand chỉ đi với V-ing, không dùng to V. Cấu trúc prefer V-ing to V-ing nghĩa là thích việc này hơn việc kia: I prefer swimming to running.",
       },
       examples: [
         { english: "They enjoy playing badminton after work.", vietnamese: "Họ thích chơi cầu lông sau giờ làm." },
@@ -177,14 +177,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I like watch films.", right: "I like watching films.",
-        why: { english: "In Vietnamese two verbs sit side by side (“thích xem phim”). In English the second verb after like needs -ing.", vietnamese: "Trong tiếng Việt hai động từ đứng cạnh nhau (“thích xem phim”). Trong tiếng Anh, động từ thứ hai sau like cần thêm -ing." },
+        why: { english: "In Vietnamese two verbs sit side by side (“thích xem phim”). In English the second verb after like needs -ing.", vietnamese: "Tiếng Việt đặt hai động từ liền nhau (“thích xem phim”). Tiếng Anh thì động từ thứ hai phải đổi dạng: sau like dùng V-ing (I like watching films)." },
       },
     }, {
       title: "Asking about likes",
       pattern: "Do you like …? · Yes, I do. / No, I don't. · What do you like doing?",
       explanation: {
         english: "Answer Do you like …? questions with a short answer, not just Yes or No: Yes, I do. / No, I don't. Keen on also takes -ing or a noun: I'm keen on hiking.",
-        vietnamese: "Trả lời câu hỏi Do you like …? bằng câu trả lời ngắn, không chỉ Yes hoặc No: Yes, I do. / No, I don't. Keen on cũng đi với -ing hoặc danh từ: I'm keen on hiking.",
+        vietnamese: "Với câu hỏi Yes / No như Do you like …?, nên trả lời bằng câu trả lời ngắn có trợ động từ thay vì chỉ nói Yes hoặc No: Yes, I do. / No, I don't. Cụm be keen on (thích, say mê) đi với V-ing hoặc danh từ: I'm keen on hiking.",
       },
       examples: [
         { english: "Do you like karaoke? Yes, I do. I love singing.", vietnamese: "Bạn có thích karaoke không? Có, mình rất thích hát." },
@@ -238,7 +238,7 @@ export const unit: UnitSource = {
       pattern: "I / you / we / they have got ('ve got) · he / she / it has got ('s got)",
       explanation: {
         english: "British speakers often say have got for family and things you own: I've got two sisters. Questions put have or has first: Have you got any children? Negatives: I haven't got a car. Have and have got mean the same here; only have got changes in questions (Have you got …? not Do you got …?).",
-        vietnamese: "Người Anh thường dùng have got khi nói về gia đình và đồ mình sở hữu: I've got two sisters. Câu hỏi đưa have hoặc has lên đầu: Have you got any children? Phủ định: I haven't got a car. Ở đây have và have got cùng nghĩa; chỉ có have got đổi trật tự trong câu hỏi (Have you got …? chứ không phải Do you got …?).",
+        vietnamese: "Trong tiếng Anh - Anh, have got (= have, nghĩa là “có”) rất hay dùng khi nói về gia đình và đồ vật sở hữu: I've got two sisters. Ngôi thứ ba số ít dùng has got. Câu nghi vấn: đảo have / has lên trước chủ ngữ: Have you got any children? Câu phủ định: haven't / hasn't got: I haven't got a car. Không dùng do với have got (Have you got …?, không nói Do you got …?).",
       },
       examples: [
         { english: "She's got three cousins in Hue.", vietnamese: "Cô ấy có ba người anh chị em họ ở Huế." },
@@ -249,7 +249,7 @@ export const unit: UnitSource = {
       pattern: "owner + 's + thing · parents' (plural owner ending in -s)",
       explanation: {
         english: "To show who something belongs to, add 's to the owner and put the owner first: my sister's car, Nam's phone. With a plural that ends in -s, add only the apostrophe: my parents' house.",
-        vietnamese: "Để nói vật gì thuộc về ai, thêm 's vào người sở hữu và đặt người sở hữu lên trước: my sister's car, Nam's phone. Với danh từ số nhiều tận cùng bằng -s, chỉ thêm dấu phẩy trên: my parents' house.",
+        vietnamese: "Sở hữu cách dùng để nói vật gì thuộc về ai: người sở hữu đứng trước, thêm 's, rồi đến vật được sở hữu: my sister's car, Nam's phone. Danh từ số nhiều đã tận cùng bằng -s thì chỉ thêm dấu nháy đơn ('): my parents' house. Danh từ số nhiều không có -s vẫn thêm 's: the children's room.",
       },
       examples: [
         { english: "This is my mother's favourite photo.", vietnamese: "Đây là bức ảnh mẹ tôi thích nhất." },
@@ -257,7 +257,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "the flat of my brother", right: "my brother's flat",
-        why: { english: "Vietnamese puts the owner last (“căn hộ của anh tôi”). For people, English usually puts the owner first with 's.", vietnamese: "Tiếng Việt đặt người sở hữu ở sau (“căn hộ của anh tôi”). Với người, tiếng Anh thường đặt người sở hữu lên trước và thêm 's." },
+        why: { english: "Vietnamese puts the owner last (“căn hộ của anh tôi”). For people, English usually puts the owner first with 's.", vietnamese: "Tiếng Việt đặt người sở hữu ở sau (“căn hộ của anh tôi”). Khi người sở hữu là người, tiếng Anh thường dùng sở hữu cách: người sở hữu đứng trước, thêm 's (my brother's flat)." },
       },
     }],
     examples: [
@@ -307,7 +307,7 @@ export const unit: UnitSource = {
       pattern: "subject + am / is / are + (very / quite / a bit) + adjective",
       explanation: {
         english: "An adjective after the subject always needs be: She is tall. They are friendly. Very, quite and a bit go between be and the adjective. Before a noun there is no be: a tall woman, friendly neighbours.",
-        vietnamese: "Tính từ đứng sau chủ ngữ luôn cần động từ be: She is tall. They are friendly. Very, quite và a bit đứng giữa be và tính từ. Khi tính từ đứng trước danh từ thì không có be: a tall woman, friendly neighbours.",
+        vietnamese: "Khi tính từ làm vị ngữ (đứng sau chủ ngữ), câu bắt buộc có động từ to be: She is tall. They are friendly. Trạng từ chỉ mức độ very, quite, a bit đứng giữa be và tính từ. Khi tính từ đứng trước danh từ để bổ nghĩa thì không cần be: a tall woman, friendly neighbours.",
       },
       examples: [
         { english: "My grandfather is quite shy, but he's very generous.", vietnamese: "Ông tôi khá nhút nhát, nhưng ông rất hào phóng." },
@@ -315,14 +315,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "She very kind.", right: "She is very kind.",
-        why: { english: "Vietnamese says “Cô ấy rất tốt” with no verb. English needs is, am or are before an adjective.", vietnamese: "Tiếng Việt nói “Cô ấy rất tốt” mà không cần động từ. Tiếng Anh cần is, am hoặc are trước tính từ." },
+        why: { english: "Vietnamese says “Cô ấy rất tốt” with no verb. English needs is, am or are before an adjective.", vietnamese: "Tiếng Việt nói “Cô ấy rất tốt” mà không cần động từ. Tiếng Anh thì câu nào cũng cần động từ, nên trước tính từ phải có am / is / are." },
       },
     }, {
       title: "Looks or character?",
       pattern: "What does she look like? (appearance) · What is she like? (character)",
       explanation: {
         english: "What does he look like? asks about appearance: He's tall with short hair. What is he like? asks about character: He's friendly and funny. Use have got for hair and eyes: She's got long, curly hair.",
-        vietnamese: "What does he look like? hỏi về ngoại hình: He's tall with short hair. What is he like? hỏi về tính cách: He's friendly and funny. Dùng have got khi nói về tóc và mắt: She's got long, curly hair.",
+        vietnamese: "Hai câu hỏi dễ nhầm: What does he look like? hỏi về ngoại hình (He's tall with short hair), còn What is he like? hỏi về tính cách (He's friendly and funny). Khi tả tóc và mắt, dùng have got: She's got long, curly hair.",
       },
       examples: [
         { english: "What does your cousin look like? She's slim and she's got curly hair.", vietnamese: "Chị họ bạn trông thế nào? Chị ấy mảnh mai và tóc xoăn." },
@@ -373,7 +373,7 @@ export const unit: UnitSource = {
       pattern: "an engineer · she works · like reading · my brother's flat · she is kind",
       explanation: {
         english: "Before you speak or write, check these: a or an before one job; -s on the verb after he, she and it; -ing after like, love, enjoy and can't stand; the owner first with 's; and be before an adjective.",
-        vietnamese: "Trước khi nói hoặc viết, hãy kiểm tra: a hoặc an trước một nghề; -s ở động từ sau he, she và it; -ing sau like, love, enjoy và can't stand; người sở hữu đứng trước với 's; và be trước tính từ.",
+        vietnamese: "Trước khi nói hoặc viết, hãy kiểm tra năm lỗi hay gặp: mạo từ a / an trước nghề nghiệp số ít; đuôi -s của động từ với ngôi thứ ba số ít; V-ing sau like, love, enjoy, can't stand; sở hữu cách 's với người sở hữu đứng trước; và to be trước tính từ làm vị ngữ.",
       },
       examples: [
         { english: "My sister's an engineer. She works in Da Nang and she enjoys surfing.", vietnamese: "Chị gái tôi là kỹ sư. Chị ấy làm việc ở Đà Nẵng và thích lướt sóng." },

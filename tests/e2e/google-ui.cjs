@@ -35,7 +35,7 @@ window.google = { accounts: { id: {
           return json({ token: 'test.' + Buffer.from(JSON.stringify({ userId: admin ? 9 : 1 })).toString('base64url') + '.x', user: { id: 1, username: admin ? 'boss' : 'mika_sato', email: claims.email, role: admin ? 'admin' : 'learner' }, created: true });
         }
         if (p === '/admin/access') return json({ id: 9, username: 'boss', role: 'admin' });
-        if (p === '/profile/me') return json({ username: 'mika_sato', display_name: 'Mika', email: 'mika@gmail.com', email_verified_at: '2026-10-26T00:00:00Z', bio: '', learning_language: 'Japanese', learning_goal: null, daily_goal: 10, profile_visibility: 'private', friend_requests: 'everyone', xp: 0, level: 1, rank: 'Beginner', lessons_completed: 0, current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { nextLevelXp: 100, progressPercent: 0 }, sign_in: state.profile });
+        if (p === '/profile/me') return json({ username: 'mika_sato', display_name: 'Mika', email: 'mika@gmail.com', email_verified_at: '2026-10-26T00:00:00Z', bio: '', avatar: null, learning_language: 'Japanese', learning_goal: null, daily_goal: 10, profile_visibility: 'private', friend_requests: 'everyone', xp: 0, level: 1, rank: 'Beginner', lessons_completed: 0, current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 }, sign_in: state.profile });
         if (p === '/units') return json({ units: [] });
         if (p === '/inbox') return json({ direct: 0, support: 0, total: 0, friendRequests: 0, notifications: 0 });
         return json({});

@@ -31,7 +31,7 @@ export const unit: UnitSource = {
       pattern: "There is (There's) a bank · There are two parks · Is there …? Are there …?",
       explanation: {
         english: "To say that something exists in a place, use there is with one thing and there are with more than one. Questions swap the words: Is there a bank near here? Are there any shops? Negatives: There isn't a cinema. There aren't any parks.",
-        vietnamese: "Để nói một vật có ở đâu đó, dùng there is với một vật và there are với nhiều vật. Câu hỏi thì đảo từ: Is there a bank near here? Are there any shops? Phủ định: There isn't a cinema. There aren't any parks.",
+        vietnamese: "Cấu trúc there is / there are dùng để nói ở đâu đó có cái gì: there is với danh từ số ít, there are với danh từ số nhiều. Câu nghi vấn: đảo is / are lên trước there: Is there a bank near here? Are there any shops? Câu phủ định: There isn't a cinema. There aren't any parks.",
       },
       examples: [
         { english: "There's a post office on the high street.", vietnamese: "Có một bưu điện trên phố chính." },
@@ -39,14 +39,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Have a chemist's near here?", right: "Is there a chemist's near here?",
-        why: { english: "Vietnamese uses “có” for both “have” and “there is”. To say something exists in a place, English uses there is / there are, not have.", vietnamese: "Tiếng Việt dùng “có” cho cả “have” và “there is”. Để nói một vật tồn tại ở đâu đó, tiếng Anh dùng there is / there are, không dùng have." },
+        why: { english: "Vietnamese uses “có” for both “have” and “there is”. To say something exists in a place, English uses there is / there are, not have.", vietnamese: "Tiếng Việt dùng “có” cho cả nghĩa “sở hữu” (have) lẫn “tồn tại” (there is). Khi nói ở một nơi có cái gì, tiếng Anh dùng there is / there are, không dùng have." },
       },
     }, {
       title: "Some and any",
       pattern: "There are some shops · Are there any shops? · There aren't any shops",
       explanation: {
         english: "Use some in positive sentences with plural or uncountable nouns, and any in questions and negatives. With one thing, use a or an instead: There's a library, but there aren't any museums.",
-        vietnamese: "Dùng some trong câu khẳng định với danh từ số nhiều hoặc không đếm được, và any trong câu hỏi và câu phủ định. Với một vật, dùng a hoặc an: There's a library, but there aren't any museums.",
+        vietnamese: "Some dùng trong câu khẳng định, any dùng trong câu phủ định và nghi vấn; cả hai đi với danh từ số nhiều hoặc danh từ không đếm được. Với danh từ đếm được số ít, dùng a / an: There's a library, but there aren't any museums.",
       },
       examples: [
         { english: "There are some nice cafés near the lake.", vietnamese: "Gần hồ có vài quán cà phê đẹp." },
@@ -102,7 +102,7 @@ export const unit: UnitSource = {
       pattern: "next to / opposite / behind / in front of / near + the place · between A and B",
       explanation: {
         english: "These prepositions come before the place they describe: next to the bank, opposite the station. Between needs two places joined by and. Say near the lake, not near to the lake or nearby the lake.",
-        vietnamese: "Các giới từ này đứng trước nơi chốn mà chúng mô tả: next to the bank, opposite the station. Between cần hai nơi nối với nhau bằng and. Nói near the lake, không nói near to the lake hay nearby the lake.",
+        vietnamese: "Các giới từ chỉ vị trí đứng trước địa điểm: next to the bank (bên cạnh), opposite the station (đối diện), behind (phía sau), in front of (phía trước), near (gần). Between (ở giữa) cần hai địa điểm nối bằng and. Nói near the lake, không nói near to the lake hay nearby the lake.",
       },
       examples: [
         { english: "The bus stop is in front of the library.", vietnamese: "Bến xe buýt ở trước thư viện." },
@@ -110,14 +110,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "The bank is opposite of the hotel.", right: "The bank is opposite the hotel.",
-        why: { english: "Opposite needs no of before the place. (In front of does have of.)", vietnamese: "Opposite không cần of trước nơi chốn. (In front of thì có of.)" },
+        why: { english: "Opposite needs no of before the place. (In front of does have of.)", vietnamese: "Sau opposite không có of. (In front of thì có of.)" },
       },
     }, {
       title: "In, on, at for places",
       pattern: "in Hanoi · on Tran Phu Street · at 25 Tran Phu Street · on the second floor",
       explanation: {
         english: "Use in with cities and countries (in Hanoi, in England), on with streets and floors (on Tran Phu Street, on the second floor), and at with an exact address or a point (at 25 Tran Phu Street, at the station).",
-        vietnamese: "Dùng in với thành phố và quốc gia (in Hanoi, in England), on với tên đường và tầng (on Tran Phu Street, on the second floor), và at với địa chỉ cụ thể hoặc một điểm (at 25 Tran Phu Street, at the station).",
+        vietnamese: "Giới từ chỉ nơi chốn: in dùng với thành phố, quốc gia (in Hanoi, in England); on dùng với tên đường và tầng (on Tran Phu Street, on the second floor); at dùng với địa chỉ cụ thể có số nhà hoặc một địa điểm (at 25 Tran Phu Street, at the station).",
       },
       examples: [
         { english: "She lives in Hai Phong, on a quiet street near the sea.", vietnamese: "Cô ấy sống ở Hải Phòng, trên một con phố yên tĩnh gần biển." },
@@ -125,7 +125,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I live in Le Loi Street.", right: "I live on Le Loi Street.",
-        why: { english: "British English uses on for the name of a street (in is also heard, but on is safest). Use at with the house number.", vietnamese: "Tiếng Anh Anh dùng on với tên đường (đôi khi người ta nói in, nhưng on là an toàn nhất). Dùng at khi có số nhà." },
+        why: { english: "British English uses on for the name of a street (in is also heard, but on is safest). Use at with the house number.", vietnamese: "Tiếng Anh - Anh dùng on với tên đường (cũng có người nói in, nhưng on là an toàn nhất). Khi có số nhà thì dùng at." },
       },
     }],
     examples: [
@@ -176,7 +176,7 @@ export const unit: UnitSource = {
       pattern: "Go straight on · Turn left / right · Take the first / second left · It's on your right",
       explanation: {
         english: "Give directions with the base form of the verb and no subject (this is called the imperative): Go straight on. Turn right at the roundabout. Don't turn left. Add when you finish: It's on your left / right, or You can't miss it.",
-        vietnamese: "Chỉ đường bằng động từ nguyên mẫu, không có chủ ngữ (gọi là câu mệnh lệnh): Go straight on. Turn right at the roundabout. Don't turn left. Khi kết thúc, thêm: It's on your left / right, hoặc You can't miss it (bạn không thể không thấy đâu).",
+        vietnamese: "Khi chỉ đường, dùng câu mệnh lệnh: động từ nguyên mẫu đứng đầu, không có chủ ngữ: Go straight on. Turn right at the roundabout. Phủ định: Don't turn left. Kết thúc bằng: It's on your left / right, hoặc You can't miss it.",
       },
       examples: [
         { english: "Go past the bank and turn right at the traffic lights.", vietnamese: "Đi qua ngân hàng rồi rẽ phải ở đèn giao thông." },
@@ -187,7 +187,7 @@ export const unit: UnitSource = {
       pattern: "Could you tell me where the station is? · How do I get to …?",
       explanation: {
         english: "To a stranger, a polite question is better than Where is…?. After Could you tell me where…, the words go in the normal order: subject, then verb. Say Could you tell me where the station is? (not where is the station).",
-        vietnamese: "Với người lạ, một câu hỏi lịch sự tốt hơn Where is…?. Sau Could you tell me where…, các từ theo trật tự bình thường: chủ ngữ rồi động từ. Nói Could you tell me where the station is? (không nói where is the station).",
+        vietnamese: "Khi hỏi người lạ, câu hỏi gián tiếp lịch sự hơn Where is…?. Sau Could you tell me where…, câu giữ trật tự bình thường: chủ ngữ rồi mới đến động từ. Nói Could you tell me where the station is? (không nói where is the station).",
       },
       examples: [
         { english: "Excuse me, could you tell me where the post office is?", vietnamese: "Xin lỗi, anh có thể chỉ cho tôi bưu điện ở đâu không?" },
@@ -195,7 +195,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Could you tell me where is the bank?", right: "Could you tell me where the bank is?",
-        why: { english: "Inside a polite question, the verb goes after the subject, as in a normal sentence.", vietnamese: "Trong câu hỏi lịch sự, động từ đứng sau chủ ngữ, giống câu bình thường." },
+        why: { english: "Inside a polite question, the verb goes after the subject, as in a normal sentence.", vietnamese: "Trong câu hỏi gián tiếp, động từ đứng sau chủ ngữ như trong câu trần thuật." },
       },
     }],
     examples: [
@@ -247,7 +247,7 @@ export const unit: UnitSource = {
       pattern: "cheap → cheaper · big → bigger · busy → busier · expensive → more expensive",
       explanation: {
         english: "With one-syllable adjectives, add -er (cheap – cheaper). Double the last letter after one vowel + one consonant (big – bigger, hot – hotter). Change -y to -ier (busy – busier, noisy – noisier). With longer adjectives, put more before them (more expensive, more polluted). Irregular: good – better, bad – worse, far – further.",
-        vietnamese: "Với tính từ một âm tiết, thêm -er (cheap – cheaper). Gấp đôi phụ âm cuối nếu trước nó là một nguyên âm (big – bigger, hot – hotter). Đổi -y thành -ier (busy – busier, noisy – noisier). Với tính từ dài, thêm more phía trước (more expensive, more polluted). Bất quy tắc: good – better, bad – worse, far – further.",
+        vietnamese: "So sánh hơn: tính từ ngắn (một âm tiết) thêm -er (cheap – cheaper). Tính từ tận cùng bằng một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (big – bigger, hot – hotter). Tính từ tận cùng bằng -y thì đổi thành -ier (busy – busier, noisy – noisier). Tính từ dài thêm more phía trước (more expensive, more polluted). Bất quy tắc: good – better, bad – worse, far – further.",
       },
       examples: [
         { english: "Da Nang is hotter than Da Lat.", vietnamese: "Đà Nẵng nóng hơn Đà Lạt." },
@@ -255,14 +255,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Hanoi is more cheaper than London.", right: "Hanoi is cheaper than London.",
-        why: { english: "Vietnamese adds “hơn” to every adjective, so learners add more too. Use -er or more, never both.", vietnamese: "Tiếng Việt thêm “hơn” sau mọi tính từ, nên người học hay thêm cả more. Chỉ dùng -er hoặc more, không dùng cả hai." },
+        why: { english: "Vietnamese adds “hơn” to every adjective, so learners add more too. Use -er or more, never both.", vietnamese: "Tiếng Việt thêm “hơn” sau mọi tính từ, nên người học hay thêm more vào cả tính từ ngắn. Chỉ dùng -er hoặc more, không dùng cả hai." },
       },
     }, {
       title: "Than, and much",
       pattern: "A is bigger than B · A is much bigger than B",
       explanation: {
         english: "Use than (not that or with) to name the second thing. To say the difference is big, put much or a lot before the comparative: much cheaper, a lot more expensive. For a small difference, use a bit: a bit colder.",
-        vietnamese: "Dùng than (không dùng that hay with) để nêu vật thứ hai. Để nói khác biệt lớn, đặt much hoặc a lot trước dạng so sánh hơn: much cheaper, a lot more expensive. Với khác biệt nhỏ, dùng a bit: a bit colder.",
+        vietnamese: "Dùng than (không dùng that hay with) trước đối tượng được so sánh. Muốn nhấn mạnh sự khác biệt lớn, thêm much hoặc a lot trước tính từ so sánh hơn: much cheaper, a lot more expensive. Khác biệt nhỏ thì dùng a bit: a bit colder.",
       },
       examples: [
         { english: "My hometown is much quieter than Ho Chi Minh City.", vietnamese: "Quê tôi yên tĩnh hơn Thành phố Hồ Chí Minh nhiều." },
@@ -318,7 +318,7 @@ export const unit: UnitSource = {
       pattern: "the cheapest · the biggest · the busiest · the most beautiful · the best / the worst",
       explanation: {
         english: "To compare one thing with all the others in a group, use the + -est with short adjectives (the cheapest, the biggest, the busiest) and the most with long ones (the most famous). Irregular: good – the best, bad – the worst, far – the furthest. Don't forget the.",
-        vietnamese: "Để so sánh một vật với tất cả các vật khác trong nhóm, dùng the + -est với tính từ ngắn (the cheapest, the biggest, the busiest) và the most với tính từ dài (the most famous). Bất quy tắc: good – the best, bad – the worst, far – the furthest. Đừng quên the.",
+        vietnamese: "So sánh nhất dùng để so sánh một vật với tất cả những vật khác trong nhóm: tính từ ngắn dùng the + -est (the cheapest, the biggest, the busiest), tính từ dài dùng the most (the most famous). Bất quy tắc: good – the best, bad – the worst, far – the furthest. Đừng quên the.",
       },
       examples: [
         { english: "Ho Chi Minh City is the biggest city in Vietnam.", vietnamese: "Thành phố Hồ Chí Minh là thành phố lớn nhất Việt Nam." },
@@ -326,14 +326,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "It's the most cheapest hotel.", right: "It's the cheapest hotel.",
-        why: { english: "Like -er and more, use -est or most, never both.", vietnamese: "Giống -er và more, chỉ dùng -est hoặc most, không dùng cả hai." },
+        why: { english: "Like -er and more, use -est or most, never both.", vietnamese: "Cũng như so sánh hơn, chỉ dùng -est hoặc most, không dùng cả hai." },
       },
     }, {
       title: "In the town, I've ever seen",
       pattern: "the best café in Hanoi · the most beautiful place I've ever seen",
       explanation: {
         english: "After a superlative, name the group with in for places (the tallest building in London, not of London) and of for a time or a number of things (the best day of my life, the cheapest of the three). Or add a phrase with ever: the best film I've ever seen.",
-        vietnamese: "Sau so sánh nhất, nêu nhóm bằng in với nơi chốn (the tallest building in London, không dùng of London) và of với khoảng thời gian hoặc số lượng (the best day of my life, the cheapest of the three). Hoặc thêm cụm với ever: the best film I've ever seen.",
+        vietnamese: "Sau so sánh nhất, dùng in trước địa điểm (the tallest building in London, không nói of London) và of trước khoảng thời gian hoặc một nhóm số lượng (the best day of my life, the cheapest of the three). Hoặc thêm cụm với ever: the best film I've ever seen.",
       },
       examples: [
         { english: "It's the oldest café in the Old Quarter.", vietnamese: "Đó là quán cà phê lâu đời nhất phố cổ." },
@@ -386,7 +386,7 @@ export const unit: UnitSource = {
       pattern: "there is a bank · opposite the hotel · where the station is · cheaper than · the most famous",
       explanation: {
         english: "Check these: there is / there are (not have) for what exists in a place; opposite and near with no of; subject before verb in Could you tell me where … is?; -er or more, then than; and the + -est or the most, with in + the place.",
-        vietnamese: "Hãy kiểm tra: dùng there is / there are (không dùng have) để nói cái gì có ở đâu; opposite và near không có of; chủ ngữ đứng trước động từ trong Could you tell me where … is?; dùng -er hoặc more, rồi than; và the + -est hoặc the most, với in + nơi chốn.",
+        vietnamese: "Hãy kiểm tra: there is / there are (không dùng have) để nói nơi nào có gì; opposite và near không có of; câu hỏi gián tiếp Could you tell me where … is? có chủ ngữ đứng trước động từ; so sánh hơn với -er hoặc more rồi than; so sánh nhất với the + -est hoặc the most, kèm in + địa điểm.",
       },
       examples: [
         { english: "There's a great café opposite the station. It's the best in town.", vietnamese: "Có một quán cà phê tuyệt vời đối diện nhà ga. Nó ngon nhất thị trấn." },

@@ -49,7 +49,7 @@ export const unit: UnitSource = {
       pattern: "First, … · Once + clause, … · After that, … · Finally, …",
       explanation: {
         english: "To describe the steps of a process or method, use sequencers. First and after that order the steps. Once… means 'as soon as' or 'after' and is followed by a full clause in the present or past, not will: once the rule was in place. Finally introduces the last step.",
-        vietnamese: "Để mô tả các bước của một quy trình hay phương pháp, dùng từ chỉ trình tự. First và after that sắp xếp các bước. Once… nghĩa là “ngay khi” hoặc “sau khi”, theo sau là mệnh đề ở hiện tại hoặc quá khứ, không dùng will: once the rule was in place. Finally mở đầu bước cuối cùng.",
+        vietnamese: "Để mô tả các bước của một quy trình hay phương pháp, dùng từ chỉ trình tự. First và after that sắp xếp các bước. Once… nghĩa là “ngay khi” hoặc “sau khi”, theo sau là mệnh đề đầy đủ ở hiện tại hoặc quá khứ, không dùng will: once the rule was in place. Finally mở đầu bước cuối cùng.",
       },
       examples: [
         { english: "First, form a hypothesis. After that, design a test.", vietnamese: "Trước tiên, đặt giả thuyết. Sau đó, thiết kế phép thử." },
@@ -125,7 +125,7 @@ export const unit: UnitSource = {
       pattern: "was / were + past participle (by …) · Participants were divided into … · The results were recorded …",
       explanation: {
         english: "Reports describe methods in the passive, because what was done matters more than who did it. Use was or were + the past participle: the participants were divided into two groups. Add by… only when the person doing it is important: the experiment was carried out by three students.",
-        vietnamese: "Báo cáo mô tả phương pháp bằng câu bị động, vì việc được làm quan trọng hơn người làm. Dùng was hoặc were + quá khứ phân từ: the participants were divided into two groups. Chỉ thêm by… khi người thực hiện là thông tin quan trọng: the experiment was carried out by three students.",
+        vietnamese: "Báo cáo mô tả phương pháp bằng câu bị động, vì việc được làm quan trọng hơn ai làm. Dùng was hoặc were + quá khứ phân từ: the participants were divided into two groups. Chỉ thêm by… khi người thực hiện là quan trọng: the experiment was carried out by three students.",
       },
       examples: [
         { english: "The samples were measured every hour.", vietnamese: "Các mẫu được đo mỗi giờ." },
@@ -201,7 +201,7 @@ export const unit: UnitSource = {
       pattern: "X is linked to Y · X is associated with Y · There is a correlation between X and Y · X causes / leads to Y",
       explanation: {
         english: "Choose your verb to match your evidence. Is linked to, is associated with and there is a correlation between… only say that two things happen together. Causes and leads to claim that one makes the other happen, so use them only when the evidence is strong. Note the prepositions: linked to, associated with, a correlation between.",
-        vietnamese: "Chọn động từ phù hợp với bằng chứng. Is linked to, is associated with và there is a correlation between… chỉ nói rằng hai điều xảy ra cùng nhau. Causes và leads to khẳng định cái này gây ra cái kia, nên chỉ dùng khi bằng chứng mạnh. Chú ý giới từ: linked to, associated with, a correlation between.",
+        vietnamese: "Chọn động từ phù hợp với bằng chứng của bạn. Is linked to, is associated with và there is a correlation between… chỉ nói rằng hai điều xảy ra cùng nhau (tương quan). Causes và leads to khẳng định điều này gây ra điều kia (quan hệ nhân quả), nên chỉ dùng khi bằng chứng mạnh. Chú ý giới từ: linked to, associated with, a correlation between.",
       },
       examples: [
         { english: "Poor sleep is associated with lower grades.", vietnamese: "Ngủ kém có liên quan đến điểm số thấp hơn." },
@@ -277,7 +277,7 @@ export const unit: UnitSource = {
       pattern: "The authors claim / argue / suggest that … · The study found that … · According to + source, …",
       explanation: {
         english: "Reporting verbs show how strongly a writer makes a claim and how far you trust it. Found reports a result. Suggest is cautious. Argue presents a reasoned position. Claim can show that you are not sure the statement is true. According to… gives the source of information; don't add 'said' after it.",
-        vietnamese: "Động từ tường thuật cho biết người viết khẳng định mạnh đến đâu và bạn tin đến mức nào. Found tường thuật một kết quả. Suggest mang tính thận trọng. Argue trình bày một lập luận có lý lẽ. Claim có thể cho thấy bạn chưa chắc điều đó đúng. According to… nêu nguồn thông tin; không thêm 'said' sau cụm này.",
+        vietnamese: "Động từ tường thuật cho thấy người viết khẳng định mạnh đến đâu và bạn tin nó đến mức nào. Found thuật lại một kết quả. Suggest mang tính thận trọng. Argue trình bày một lập luận có cơ sở. Claim có thể cho thấy bạn không chắc điều đó là đúng. According to… nêu nguồn thông tin; không thêm said sau nó.",
       },
       examples: [
         { english: "The study found that students slept less before exams.", vietnamese: "Nghiên cứu phát hiện sinh viên ngủ ít hơn trước kỳ thi." },
@@ -353,7 +353,7 @@ export const unit: UnitSource = {
       pattern: "How do they know (that)? · Who paid for the study? · Compared with what? · Is there any evidence that …?",
       explanation: {
         english: "A sceptical reader asks short, direct questions. How do they know? asks about the method. Who paid for…? asks about possible bias. Compared with what? asks for context: 'twice as likely' means little if the risk was tiny. Is there any evidence that…? asks for proof politely. Notice the word order in direct questions: who paid, how do they know.",
-        vietnamese: "Người đọc hoài nghi đặt những câu hỏi ngắn và thẳng. How do they know? hỏi về phương pháp. Who paid for…? hỏi về khả năng thiên lệch. Compared with what? đòi bối cảnh: “khả năng cao gấp đôi” chẳng mấy ý nghĩa nếu rủi ro vốn rất nhỏ. Is there any evidence that…? hỏi bằng chứng một cách lịch sự. Chú ý trật tự từ trong câu hỏi trực tiếp: who paid, how do they know.",
+        vietnamese: "Người đọc hoài nghi đặt những câu hỏi ngắn, trực tiếp. How do they know? hỏi về phương pháp. Who paid for…? hỏi về khả năng thiên vị. Compared with what? hỏi về bối cảnh: “khả năng cao gấp đôi” chẳng có ý nghĩa gì nếu rủi ro ban đầu rất nhỏ. Is there any evidence that…? hỏi bằng chứng một cách lịch sự. Chú ý trật tự từ trong câu hỏi trực tiếp: who paid, how do they know.",
       },
       examples: [
         { english: "How do they know it works in humans?", vietnamese: "Làm sao họ biết nó có tác dụng trên người?" },
@@ -361,7 +361,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "How they know that?", right: "How do they know that?",
-        why: { english: "Questions with a main verb need do / does / did.", vietnamese: "Câu hỏi với động từ thường cần do / does / did." },
+        why: { english: "Questions with a main verb need do / does / did.", vietnamese: "Câu hỏi có động từ thường cần do / does / did." },
       },
     }],
     examples: [
@@ -426,7 +426,7 @@ export const unit: UnitSource = {
       pattern: "First…, once…, finally… · Participants were divided into … · X is associated with Y · The authors argue that … · How do they know?",
       explanation: {
         english: "This unit's language in use: describing a process with first, once and finally; describing a method with the passive (were divided, was carried out); linking without claiming cause with is linked to and is associated with; reporting research with found, suggest, argue, claim and according to; and questioning claims with how do they know?, who paid for it? and compared with what?",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: mô tả quy trình với first, once và finally; mô tả phương pháp bằng câu bị động (were divided, was carried out); nêu mối liên hệ mà không khẳng định nhân quả với is linked to và is associated with; tường thuật nghiên cứu với found, suggest, argue, claim và according to; đặt câu hỏi hoài nghi với how do they know?, who paid for it? và compared with what?",
+        vietnamese: "Ngôn ngữ của bài này: mô tả quy trình với first, once và finally; mô tả phương pháp bằng câu bị động (were divided, was carried out); nói về mối liên hệ mà không khẳng định nhân quả với is linked to và is associated with; thuật lại nghiên cứu với found, suggest, argue, claim và according to; và đặt câu hỏi về các nhận định với how do they know?, who paid for it? và compared with what?",
       },
       examples: [
         { english: "The participants were divided into two groups.", vietnamese: "Những người tham gia được chia thành hai nhóm." },

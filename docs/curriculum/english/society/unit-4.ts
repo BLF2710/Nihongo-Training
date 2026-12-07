@@ -49,7 +49,7 @@ export const unit: UnitSource = {
       pattern: "say (that) + clause · tell + person + (that) + clause · present → past, past → past perfect, will → would · ask + if / wh- + clause",
       explanation: {
         english: "When we report what someone said, the verb usually moves one step back in time: 'I have found documents' → she said she had found documents. Say is not followed by a person; tell is: she told me…, she said that…. Reported questions use if or a wh-word and normal word order: he asked who had told me. If the information is still true now, you don't have to change the tense.",
-        vietnamese: "Khi thuật lại lời ai đó, động từ thường lùi một thì: 'I have found documents' → she said she had found documents. Say không có tân ngữ chỉ người theo sau; tell thì có: she told me…, she said that…. Câu hỏi gián tiếp dùng if hoặc từ để hỏi và trật tự câu bình thường: he asked who had told me. Nếu thông tin vẫn còn đúng hiện tại, không bắt buộc lùi thì.",
+        vietnamese: "Khi thuật lại lời ai đó, động từ thường lùi một thì: “I have found documents” → she said she had found documents. Say không đi trực tiếp với người nghe; tell thì có: she told me…, she said that…. Câu hỏi tường thuật dùng if hoặc từ để hỏi, với trật tự câu trần thuật: he asked who had told me. Nếu thông tin vẫn còn đúng ở hiện tại, không bắt buộc phải lùi thì.",
       },
       examples: [
         { english: "The minister said that the report would be published soon.", vietnamese: "Bộ trưởng nói rằng báo cáo sẽ sớm được công bố." },
@@ -57,7 +57,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "She said me that the story was true.", right: "She told me that the story was true.",
-        why: { english: "Use tell + person; say is not followed by a person.", vietnamese: "Dùng tell + người; say không đi trực tiếp với người." },
+        why: { english: "Use tell + person; say is not followed by a person.", vietnamese: "Dùng tell + người nghe; say không đi trực tiếp với người nghe." },
       },
     }],
     examples: [
@@ -126,7 +126,7 @@ export const unit: UnitSource = {
       pattern: "claim (that) + clause · deny + -ing / deny (that) · admit + -ing / admit (that) · warn + person + (not) to + verb · accuse + person + of + -ing",
       explanation: {
         english: "Reporting verbs say more than said: they show how someone spoke. Claim suggests the statement may not be true. Deny means to say you didn't do something, and admit means to agree you did; both can take -ing: he denied sharing the photo, she admitted making a mistake. Warn uses an object and to: they warned us not to click the link.",
-        vietnamese: "Động từ tường thuật nói nhiều hơn said: chúng cho biết người nói nói như thế nào. Claim gợi ý rằng điều được nói có thể không đúng. Deny là nói mình không làm, admit là thừa nhận mình đã làm; cả hai có thể đi với -ing: he denied sharing the photo, she admitted making a mistake. Warn dùng tân ngữ và to: they warned us not to click the link.",
+        vietnamese: "Động từ tường thuật nói được nhiều hơn said: chúng cho thấy người nói đã nói như thế nào. Claim ngụ ý điều được nói có thể không đúng. Deny nghĩa là nói mình không làm, còn admit là thừa nhận mình đã làm; cả hai có thể đi với V-ing: he denied sharing the photo, she admitted making a mistake. Warn đi với tân ngữ và to: they warned us not to click the link.",
       },
       examples: [
         { english: "The website claimed that the vaccine was dangerous.", vietnamese: "Trang web khẳng định vắc-xin nguy hiểm." },
@@ -134,7 +134,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "He denied to share the video.", right: "He denied sharing the video.",
-        why: { english: "Deny is followed by -ing, not to.", vietnamese: "Sau deny là -ing, không dùng to." },
+        why: { english: "Deny is followed by -ing, not to.", vietnamese: "Deny đi với V-ing, không đi với to." },
       },
     }],
     examples: [
@@ -202,7 +202,7 @@ export const unit: UnitSource = {
       pattern: "I couldn't agree more. · That's true to some extent, but… · I see your point, but… · I'm not sure I agree. · I take your point, although…",
       explanation: {
         english: "In discussion, it is more polite to show you have understood before you disagree: I see your point, but… or that's true to some extent, but…. I'm not sure I agree is a soft way to say no. To agree strongly, say I couldn't agree more (= I agree completely). Avoid you're wrong, which sounds rude in English.",
-        vietnamese: "Khi thảo luận, sẽ lịch sự hơn nếu thể hiện mình đã hiểu trước khi phản đối: I see your point, but… hoặc that's true to some extent, but…. I'm not sure I agree là cách nhẹ nhàng để nói không. Để đồng ý mạnh, nói I couldn't agree more (= tôi hoàn toàn đồng ý). Tránh nói you're wrong vì nghe thô lỗ trong tiếng Anh.",
+        vietnamese: "Khi thảo luận, lịch sự hơn nếu cho thấy bạn đã hiểu trước khi phản đối: I see your point, but… hoặc that's true to some extent, but…. I'm not sure I agree là cách nhẹ nhàng để nói không. Để đồng ý mạnh mẽ, nói I couldn't agree more (= hoàn toàn đồng ý). Tránh nói you're wrong, nghe thô lỗ trong tiếng Anh.",
       },
       examples: [
         { english: "I see your point, but social media also helps people connect.", vietnamese: "Tôi hiểu ý bạn, nhưng mạng xã hội cũng giúp mọi người kết nối." },
@@ -210,7 +210,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I am agree with you.", right: "I agree with you.",
-        why: { english: "Agree is a verb, so don't use am before it.", vietnamese: "Agree là động từ, nên không dùng am phía trước." },
+        why: { english: "Agree is a verb, so don't use am before it.", vietnamese: "Agree là động từ, nên không dùng am trước nó." },
       },
     }],
     examples: [
@@ -278,7 +278,7 @@ export const unit: UnitSource = {
       pattern: "used to + verb (a past habit or state, not now) · would + verb (a repeated past action) · be used to + -ing / noun (familiar) · get used to + -ing / noun (become familiar)",
       explanation: {
         english: "Used to + verb describes a habit or state in the past that is no longer true: we used to work in the rice fields. Would + verb can also describe repeated past actions, but not states: I would cry every Sunday. Don't confuse these with be used to + -ing (= be familiar with) and get used to + -ing (= become familiar with): we're used to the noise now; it took years to get used to living in the city.",
-        vietnamese: "Used to + động từ mô tả thói quen hoặc trạng thái trong quá khứ nay không còn: we used to work in the rice fields. Would + động từ cũng mô tả hành động lặp lại trong quá khứ, nhưng không dùng cho trạng thái: I would cry every Sunday. Đừng nhầm với be used to + -ing (= đã quen) và get used to + -ing (= dần quen): we're used to the noise now; it took years to get used to living in the city.",
+        vietnamese: "Used to + động từ mô tả thói quen hoặc trạng thái trong quá khứ nay không còn đúng: we used to work in the rice fields. Would + động từ cũng mô tả hành động lặp lại trong quá khứ, nhưng không dùng cho trạng thái: I would cry every Sunday. Đừng nhầm với be used to + V-ing (= đã quen với) và get used to + V-ing (= dần quen với): we're used to the noise now; it took years to get used to living in the city.",
       },
       examples: [
         { english: "I used to live in a small village.", vietnamese: "Tôi từng sống ở một ngôi làng nhỏ." },
@@ -286,7 +286,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I'm used to live in the city now.", right: "I'm used to living in the city now.",
-        why: { english: "After be used to, use the -ing form.", vietnamese: "Sau be used to, dùng dạng -ing." },
+        why: { english: "After be used to, use the -ing form.", vietnamese: "Sau be used to, dùng dạng V-ing." },
       },
     }],
     examples: [
@@ -354,7 +354,7 @@ export const unit: UnitSource = {
       pattern: "Although + clause, … · …, whereas + clause · … . However, … · Despite + noun / -ing, …",
       explanation: {
         english: "Although and whereas join two clauses in one sentence. Although shows a surprising contrast: although women make up half the workforce, they hold a quarter of senior jobs. Whereas compares two different things: boys are told to be strong, whereas girls are praised for being quiet. However starts a new sentence. Despite is followed by a noun or -ing, never a clause.",
-        vietnamese: "Although và whereas nối hai mệnh đề trong một câu. Although cho thấy sự tương phản bất ngờ: although women make up half the workforce, they hold a quarter of senior jobs. Whereas so sánh hai điều khác nhau: boys are told to be strong, whereas girls are praised for being quiet. However mở đầu câu mới. Sau despite là danh từ hoặc -ing, không bao giờ là mệnh đề.",
+        vietnamese: "Although và whereas nối hai mệnh đề trong cùng một câu. Although thể hiện sự tương phản bất ngờ: although women make up half the workforce, they hold a quarter of senior jobs. Whereas so sánh hai điều khác nhau: boys are told to be strong, whereas girls are praised for being quiet. However mở đầu câu mới. Despite đi với danh từ hoặc V-ing, không bao giờ đi với mệnh đề.",
       },
       examples: [
         { english: "Despite having the same qualifications, she was paid less.", vietnamese: "Dù có cùng bằng cấp, cô ấy bị trả lương thấp hơn." },
@@ -362,7 +362,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Despite she was qualified, she didn't get the job.", right: "Although she was qualified, she didn't get the job.",
-        why: { english: "Despite takes a noun or -ing; use although before a clause.", vietnamese: "Despite đi với danh từ hoặc -ing; dùng although trước mệnh đề." },
+        why: { english: "Despite takes a noun or -ing; use although before a clause.", vietnamese: "Despite đi với danh từ hoặc V-ing; trước mệnh đề, dùng although." },
       },
     }],
     examples: [
@@ -426,7 +426,7 @@ export const unit: UnitSource = {
       pattern: "she said (that)… / told me… · claim, deny + -ing, admit, warn · I see your point, but… · used to / be used to + -ing · although / whereas / despite",
       explanation: {
         english: "This unit's language in use: reported speech with say and tell; reporting verbs such as claim, deny, admit and warn; agreeing and disagreeing politely; past habits and change with used to, be used to and get used to; and contrasting ideas with although, whereas, however and despite.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: câu tường thuật với say và tell; động từ tường thuật như claim, deny, admit và warn; đồng ý và phản đối lịch sự; thói quen quá khứ và sự thay đổi với used to, be used to và get used to; và đối lập ý với although, whereas, however và despite.",
+        vietnamese: "Ngôn ngữ của bài này: câu tường thuật với say và tell; động từ tường thuật như claim, deny, admit và warn; đồng ý và phản đối lịch sự; thói quen trong quá khứ và sự thay đổi với used to, be used to và get used to; và tương phản với although, whereas, however và despite.",
       },
       examples: [
         { english: "The manager denied refusing rural workers.", vietnamese: "Quản lý phủ nhận việc từ chối lao động nông thôn." },

@@ -47,7 +47,7 @@ export const unit: UnitSource = {
       pattern: "on top · below / beneath / under · at the centre of · surrounded by · between X and Y · lies + place",
       explanation: {
         english: "To describe layers, writers move from the top down or the centre out. Below, beneath and under show a lower position; beneath is a little more formal. Lie is often used to say where something is: below it lies the mantle. Note the inversion after a phrase of place: Below it lies the mantle (not Below it the mantle lies).",
-        vietnamese: "Để mô tả các lớp, người viết đi từ trên xuống hoặc từ trong ra ngoài. Below, beneath và under chỉ vị trí thấp hơn; beneath trang trọng hơn một chút. Động từ lie thường dùng để nói vị trí của vật: below it lies the mantle. Chú ý đảo ngữ sau cụm chỉ nơi chốn: Below it lies the mantle (không nói Below it the mantle lies).",
+        vietnamese: "Để mô tả các lớp, người viết đi từ trên xuống hoặc từ tâm ra ngoài. Below, beneath và under chỉ vị trí thấp hơn; beneath trang trọng hơn một chút. Lie thường dùng để nói vật nằm ở đâu: below it lies the mantle. Chú ý đảo ngữ sau cụm chỉ nơi chốn: Below it lies the mantle (không nói Below it the mantle lies).",
       },
       examples: [
         { english: "The mantle lies between the crust and the core.", vietnamese: "Lớp manti nằm giữa vỏ và lõi." },
@@ -123,7 +123,7 @@ export const unit: UnitSource = {
       pattern: "was / were + -ing (background, in progress) + when + past simple (sudden event)",
       explanation: {
         english: "To tell the story of a sudden event, use the past continuous for what was happening at the time and the past simple for the event that interrupted it: people were shopping when the ground began to shake. While is usually followed by the past continuous: while we were sleeping, the tremor started.",
-        vietnamese: "Để kể một sự kiện bất ngờ, dùng quá khứ tiếp diễn cho việc đang diễn ra lúc đó và quá khứ đơn cho sự kiện cắt ngang: people were shopping when the ground began to shake. Sau while thường là quá khứ tiếp diễn: while we were sleeping, the tremor started.",
+        vietnamese: "Để kể về một sự kiện bất ngờ, dùng quá khứ tiếp diễn cho việc đang diễn ra lúc đó và quá khứ đơn cho sự kiện xen vào: people were shopping when the ground began to shake. While thường đi với quá khứ tiếp diễn: while we were sleeping, the tremor started.",
       },
       examples: [
         { english: "I was having lunch when the earthquake struck.", vietnamese: "Tôi đang ăn trưa thì động đất xảy ra." },
@@ -199,7 +199,7 @@ export const unit: UnitSource = {
       pattern: "which (things) · who (people) · whose (possession) · where (places) · , which… (extra information, with commas)",
       explanation: {
         english: "Relative clauses add information about a noun. Use which for things, who for people, whose for possession (volcanoes whose magma is thick) and where for places (in Hawaii, where the magma is runny). When the clause adds extra information that isn't needed to identify the noun, put it between commas and don't use that.",
-        vietnamese: "Mệnh đề quan hệ bổ sung thông tin cho danh từ. Dùng which cho vật, who cho người, whose cho sở hữu (volcanoes whose magma is thick) và where cho nơi chốn (in Hawaii, where the magma is runny). Khi mệnh đề chỉ thêm thông tin phụ, không cần để xác định danh từ, đặt nó giữa hai dấu phẩy và không dùng that.",
+        vietnamese: "Mệnh đề quan hệ bổ sung thông tin cho danh từ. Dùng which cho vật, who cho người, whose cho sở hữu (volcanoes whose magma is thick) và where cho nơi chốn (in Hawaii, where the magma is runny). Khi mệnh đề chỉ bổ sung thông tin, không cần để xác định danh từ, đặt nó giữa hai dấu phẩy và không dùng that.",
       },
       examples: [
         { english: "Vesuvius, which destroyed Pompeii, is still dangerous.", vietnamese: "Vesuvius, ngọn núi đã phá huỷ Pompeii, vẫn còn nguy hiểm." },
@@ -275,7 +275,7 @@ export const unit: UnitSource = {
       pattern: "the + -est / most + adjective · one of the + superlative + plural noun · the least + adjective · among the + superlative + plural",
       explanation: {
         english: "Use the superlative to say something is at the top or bottom of a group: the deepest point on Earth. After one of the and among the, use a plural noun: one of the least explored places. The least is the opposite of the most. A superlative is often followed by in + place or of + group, not of + place.",
-        vietnamese: "Dùng so sánh nhất để nói điều gì đứng đầu hay cuối một nhóm: the deepest point on Earth. Sau one of the và among the, dùng danh từ số nhiều: one of the least explored places. The least là ngược lại với the most. Sau so sánh nhất thường dùng in + nơi chốn hoặc of + nhóm, không dùng of + nơi chốn.",
+        vietnamese: "Dùng so sánh nhất để nói thứ gì đứng đầu hoặc cuối một nhóm: the deepest point on Earth. Sau one of the và among the, dùng danh từ số nhiều: one of the least explored places. The least là ngược lại của the most. Sau so sánh nhất thường là in + nơi chốn hoặc of + nhóm, không dùng of + nơi chốn.",
       },
       examples: [
         { english: "The Pacific is the largest ocean in the world.", vietnamese: "Thái Bình Dương là đại dương lớn nhất thế giới." },
@@ -351,7 +351,7 @@ export const unit: UnitSource = {
       pattern: "date from / date back to + time · X million years old · X million years ago · during the … period · long before / shortly after",
       explanation: {
         english: "To say how old something is, use date from or date back to: the rock dates from the age of the dinosaurs. These verbs are used in the present simple, because the object still exists. Use X years old for age and X years ago for when something happened. Note: two hundred million years (no s on million after a number).",
-        vietnamese: "Để nói thứ gì cổ bao nhiêu, dùng date from hoặc date back to: the rock dates from the age of the dinosaurs. Các động từ này dùng ở hiện tại đơn vì vật đó vẫn còn tồn tại. Dùng X years old cho tuổi và X years ago cho thời điểm sự việc xảy ra. Lưu ý: two hundred million years (million không thêm s sau con số).",
+        vietnamese: "Để nói thứ gì có niên đại bao lâu, dùng date from hoặc date back to: the rock dates from the age of the dinosaurs. Các động từ này dùng ở hiện tại đơn, vì vật đó vẫn còn tồn tại. Dùng X years old cho tuổi và X years ago cho thời điểm xảy ra. Lưu ý: two hundred million years (million sau số đếm không thêm s).",
       },
       examples: [
         { english: "The fossil dates back to the Jurassic period.", vietnamese: "Hoá thạch này có từ kỷ Jura." },
@@ -359,7 +359,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "This rock is dating back to 300 million years ago.", right: "This rock dates back 300 million years.",
-        why: { english: "Date back is used in the present simple; with a period of time, don't add ago.", vietnamese: "Date back dùng ở hiện tại đơn; với khoảng thời gian thì không thêm ago." },
+        why: { english: "Date back is used in the present simple; with a period of time, don't add ago.", vietnamese: "Date back dùng ở hiện tại đơn; với một mốc thời kỳ, không thêm ago." },
       },
     }],
     examples: [
@@ -423,7 +423,7 @@ export const unit: UnitSource = {
       pattern: "beneath / lies · was + -ing when + past simple · which / where / whose · one of the + superlative + plural · dates back to",
       explanation: {
         english: "This unit's language in use: describing position with beneath, below and lie; telling the story of an event with the past continuous and past simple; adding information with relative clauses; superlatives with one of the and among the; and dating the past with date back to, years old and years ago.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: mô tả vị trí với beneath, below và lie; kể sự kiện bằng quá khứ tiếp diễn và quá khứ đơn; bổ sung thông tin bằng mệnh đề quan hệ; so sánh nhất với one of the và among the; xác định niên đại với date back to, years old và years ago.",
+        vietnamese: "Ngôn ngữ của bài này: mô tả vị trí với beneath, below và lie; kể lại một sự kiện bằng quá khứ tiếp diễn và quá khứ đơn; bổ sung thông tin bằng mệnh đề quan hệ; so sánh nhất với one of the và among the; và nói về niên đại với date back to, years old và years ago.",
       },
       examples: [
         { english: "We were walking on the beach when the tremor started.", vietnamese: "Chúng tôi đang đi dạo trên bãi biển thì chấn động bắt đầu." },

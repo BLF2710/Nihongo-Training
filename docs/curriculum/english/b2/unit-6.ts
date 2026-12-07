@@ -33,7 +33,7 @@ export const unit: UnitSource = {
       pattern: "+ -ing: suggest, recommend, deny, admit · + to + verb: refuse, agree, offer, promise · + object + to + verb: advise, persuade, warn, tell",
       explanation: {
         english: "Reporting verbs sum up what someone said, but each has its own pattern. Suggest, recommend and deny take -ing (or a that clause): She suggested leaving early. Refuse, agree and offer take to + verb: He refused to help. Advise, persuade and warn take an object + to: They advised us to wait. Suggest never takes object + to.",
-        vietnamese: "Động từ tường thuật tóm tắt điều ai đó đã nói, nhưng mỗi động từ có cấu trúc riêng. Suggest, recommend và deny đi với -ing (hoặc mệnh đề that): She suggested leaving early. Refuse, agree và offer đi với to + động từ: He refused to help. Advise, persuade và warn đi với tân ngữ + to: They advised us to wait. Suggest không bao giờ đi với tân ngữ + to.",
+        vietnamese: "Động từ tường thuật tóm tắt lời ai đó nói, nhưng mỗi động từ có cấu trúc riêng. Suggest, recommend và deny đi với V-ing (hoặc mệnh đề that): She suggested leaving early. Refuse, agree và offer đi với to + động từ: He refused to help. Advise, persuade và warn đi với tân ngữ + to: They advised us to wait. Suggest không bao giờ đi với tân ngữ + to.",
       },
       examples: [
         { english: "The guide recommended visiting the caves in the morning.", vietnamese: "Hướng dẫn viên khuyên nên tham quan hang vào buổi sáng." },
@@ -41,14 +41,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "She suggested me to go by train.", right: "She suggested going by train. / She suggested that I go by train.",
-        why: { english: "Suggest takes -ing or a that clause, never object + to.", vietnamese: "Suggest đi với -ing hoặc mệnh đề that, không bao giờ đi với tân ngữ + to." },
+        why: { english: "Suggest takes -ing or a that clause, never object + to.", vietnamese: "Suggest đi với V-ing hoặc mệnh đề that, không bao giờ đi với tân ngữ + to." },
       },
     }, {
       title: "Verb + preposition + -ing",
       pattern: "accuse someone of · blame someone for · apologise for · insist on · thank someone for + verb-ing",
       explanation: {
         english: "Some reporting verbs are followed by a preposition, and a preposition is always followed by -ing: They accused her of cheating. He apologised for breaking the glass. She insisted on paying. Don't use to + verb after these.",
-        vietnamese: "Một số động từ tường thuật đi kèm giới từ, mà sau giới từ luôn là -ing: They accused her of cheating. He apologised for breaking the glass. She insisted on paying. Không dùng to + động từ sau các cụm này.",
+        vietnamese: "Một số động từ tường thuật đi kèm giới từ, và sau giới từ luôn là V-ing: They accused her of cheating. He apologised for breaking the glass. She insisted on paying. Không dùng to + động từ sau các cụm này.",
       },
       examples: [
         { english: "The manager blamed me for losing the client.", vietnamese: "Quản lý đổ lỗi cho tôi vì làm mất khách hàng." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "He apologised to be late.", right: "He apologised for being late.",
-        why: { english: "Apologise for + -ing.", vietnamese: "Apologise đi với for + -ing." },
+        why: { english: "Apologise for + -ing.", vietnamese: "Apologise for + V-ing." },
       },
     }],
     examples: [
@@ -108,7 +108,7 @@ export const unit: UnitSource = {
       pattern: "must have + past participle (I'm sure it happened) · can't / couldn't have + past participle (I'm sure it didn't happen)",
       explanation: {
         english: "For guesses about the past, add have + past participle to the modal. Use must have when the evidence makes you almost sure: The window is broken. They must have broken in. The opposite is can't have or couldn't have, not mustn't have: He can't have done it. He was in Hanoi.",
-        vietnamese: "Để phỏng đoán về quá khứ, thêm have + quá khứ phân từ sau động từ khuyết thiếu. Dùng must have khi bằng chứng khiến bạn gần như chắc chắn: The window is broken. They must have broken in. Ngược lại là can't have hoặc couldn't have, không phải mustn't have: He can't have done it. He was in Hanoi.",
+        vietnamese: "Để suy đoán về quá khứ, thêm have + quá khứ phân từ sau động từ khuyết thiếu. Dùng must have khi bằng chứng khiến bạn gần như chắc chắn: The window is broken. They must have broken in. Dạng ngược lại là can't have hoặc couldn't have, không phải mustn't have: He can't have done it. He was in Hanoi.",
       },
       examples: [
         { english: "You must have been exhausted after the flight.", vietnamese: "Chắc hẳn bạn đã kiệt sức sau chuyến bay." },
@@ -116,7 +116,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "He mustn't have heard the alarm.", right: "He can't have heard the alarm.",
-        why: { english: "For a negative guess about the past, use can't have.", vietnamese: "Phỏng đoán phủ định về quá khứ dùng can't have." },
+        why: { english: "For a negative guess about the past, use can't have.", vietnamese: "Suy đoán phủ định về quá khứ thì dùng can't have." },
       },
     }, {
       title: "Might have, may have, could have",
@@ -183,7 +183,7 @@ export const unit: UnitSource = {
       pattern: "What + subject + verb + is / was + the focus (What I need is a holiday)",
       explanation: {
         english: "To make one part of a sentence stand out, move it to the end after What … is: I need a holiday → What I need is a holiday. She hates the noise → What she hates is the noise. Use what alone, not the thing what. For actions, use do: What we did was call the police.",
-        vietnamese: "Để làm nổi bật một phần của câu, đưa phần đó về cuối sau What … is: I need a holiday → What I need is a holiday. She hates the noise → What she hates is the noise. Chỉ dùng what, không dùng the thing what. Với hành động, dùng do: What we did was call the police.",
+        vietnamese: "Để làm nổi bật một phần của câu, chuyển nó xuống cuối sau What … is (câu chẻ): I need a holiday → What I need is a holiday. She hates the noise → What she hates is the noise. Chỉ dùng what, không dùng the thing what. Với hành động, dùng do: What we did was call the police.",
       },
       examples: [
         { english: "What really matters is your health.", vietnamese: "Điều thực sự quan trọng là sức khoẻ của bạn." },
@@ -198,7 +198,7 @@ export const unit: UnitSource = {
       pattern: "It is / was + the focus + that / who + the rest of the sentence",
       explanation: {
         english: "Another way to emphasise is It is / It was + the focus + that (or who for people): My sister called you → It was my sister who called you (not my brother). We met in 2010 → It was in 2010 that we met. Use that for times and places, not when or where.",
-        vietnamese: "Một cách nhấn mạnh khác là It is / It was + phần cần nhấn + that (hoặc who với người): My sister called you → It was my sister who called you (không phải anh trai tôi). We met in 2010 → It was in 2010 that we met. Dùng that cho thời gian và nơi chốn, không dùng when hay where.",
+        vietnamese: "Một cách nhấn mạnh khác là It is / It was + phần cần nhấn mạnh + that (hoặc who với người): My sister called you → It was my sister who called you (không phải anh tôi). We met in 2010 → It was in 2010 that we met. Dùng that cho thời gian và nơi chốn, không dùng when hay where.",
       },
       examples: [
         { english: "It's the price that worries me, not the quality.", vietnamese: "Chính giá cả mới làm tôi lo, không phải chất lượng." },
@@ -258,7 +258,7 @@ export const unit: UnitSource = {
       pattern: "It seems / appears that + clause · subject + seems / appears + to + verb (or to have + past participle)",
       explanation: {
         english: "Seem and appear make a statement less direct, which sounds polite and careful: Prices are rising → It seems that prices are rising / Prices seem to be rising. For the past, use to have + past participle: He appears to have left. Seem and appear are not used in the passive.",
-        vietnamese: "Seem và appear làm câu nói bớt trực tiếp, nghe lịch sự và cẩn trọng: Prices are rising → It seems that prices are rising / Prices seem to be rising. Với quá khứ, dùng to have + quá khứ phân từ: He appears to have left. Seem và appear không dùng ở dạng bị động.",
+        vietnamese: "Seem và appear làm câu khẳng định bớt trực tiếp, nghe lịch sự và thận trọng: Prices are rising → It seems that prices are rising / Prices seem to be rising. Với quá khứ, dùng to have + quá khứ phân từ: He appears to have left. Seem và appear không dùng ở dạng bị động.",
       },
       examples: [
         { english: "It appears that the train has been delayed.", vietnamese: "Có vẻ như chuyến tàu đã bị hoãn." },
@@ -273,7 +273,7 @@ export const unit: UnitSource = {
       pattern: "be likely / unlikely + to + verb · It is likely that + clause · tend to, generally, arguably, to some extent",
       explanation: {
         english: "Likely is an adjective, so it follows be and takes to + verb: Prices are likely to rise. Or use It is likely that…: It is likely that prices will rise. Other softeners make claims safer: Students tend to… / Generally,… / This is arguably… / I agree to some extent. They are very useful in essays.",
-        vietnamese: "Likely là tính từ, nên đứng sau be và đi với to + động từ: Prices are likely to rise. Hoặc dùng It is likely that…: It is likely that prices will rise. Các từ làm mềm khác giúp nhận định an toàn hơn: Students tend to… / Generally,… / This is arguably… / I agree to some extent. Chúng rất hữu ích trong bài luận.",
+        vietnamese: "Likely là tính từ, nên đứng sau be và đi với to + động từ: Prices are likely to rise. Hoặc dùng It is likely that…: It is likely that prices will rise. Các cách nói giảm nhẹ khác giúp nhận định an toàn hơn: Students tend to… / Generally,… / This is arguably… / I agree to some extent. Chúng rất hữu ích trong bài luận.",
       },
       examples: [
         { english: "The meeting is unlikely to finish before six.", vietnamese: "Cuộc họp khó có thể kết thúc trước sáu giờ." },
@@ -333,7 +333,7 @@ export const unit: UnitSource = {
       pattern: "First of all, / Firstly, … · Secondly, … · Finally, / Lastly, … · In conclusion, / To conclude, …",
       explanation: {
         english: "Guide the reader through your points with sequencing words, each followed by a comma. Use First of all or Firstly, but not both together. Give each point its own paragraph, with a topic sentence, an explanation and an example. Start the last paragraph with In conclusion or To conclude, and don't add new ideas there.",
-        vietnamese: "Dẫn người đọc qua các ý bằng từ chỉ thứ tự, mỗi từ có dấu phẩy phía sau. Dùng First of all hoặc Firstly, nhưng không dùng cả hai cùng lúc. Mỗi ý một đoạn văn, có câu chủ đề, phần giải thích và ví dụ. Bắt đầu đoạn cuối bằng In conclusion hoặc To conclude, và đừng thêm ý mới ở đó.",
+        vietnamese: "Dẫn người đọc qua các ý bằng từ chỉ thứ tự, mỗi từ có dấu phẩy theo sau. Dùng First of all hoặc Firstly, không dùng cả hai cùng lúc. Mỗi ý một đoạn, có câu chủ đề, phần giải thích và ví dụ. Mở đầu đoạn cuối bằng In conclusion hoặc To conclude, và không đưa ý mới vào đó.",
       },
       examples: [
         { english: "Firstly, online learning saves time. Secondly, it is cheaper.", vietnamese: "Thứ nhất, học trực tuyến tiết kiệm thời gian. Thứ hai, nó rẻ hơn." },
@@ -348,7 +348,7 @@ export const unit: UnitSource = {
       pattern: "In my view, / In my opinion, / From my point of view, … · It could be argued that… · While some people argue that…, I believe…",
       explanation: {
         english: "In an essay, give your view with a formal phrase: In my view… / From my point of view… (not In my point of view). Show the opposing view fairly before answering it: While some people argue that cities are too crowded, I believe they offer more opportunities. It could be argued that… presents an idea without saying it's yours.",
-        vietnamese: "Trong bài luận, nêu quan điểm bằng cụm trang trọng: In my view… / From my point of view… (không nói In my point of view). Trình bày quan điểm trái chiều một cách công bằng trước khi phản bác: While some people argue that cities are too crowded, I believe they offer more opportunities. It could be argued that… đưa ra một ý mà không nói đó là ý của mình.",
+        vietnamese: "Trong bài luận, nêu quan điểm bằng cụm trang trọng: In my view… / From my point of view… (không nói In my point of view). Trình bày công bằng quan điểm trái chiều trước khi phản bác: While some people argue that cities are too crowded, I believe they offer more opportunities. It could be argued that… đưa ra một ý mà không nói đó là ý của mình.",
       },
       examples: [
         { english: "From my point of view, school uniforms are a good idea.", vietnamese: "Theo quan điểm của tôi, đồng phục học sinh là một ý hay." },
@@ -405,7 +405,7 @@ export const unit: UnitSource = {
       pattern: "suggested going / advised me to go / apologised for being · must have / can't have / might have + past participle · What I need is… / It was … that · It seems that / likely to · First of all / From my point of view",
       explanation: {
         english: "Check these: suggest and deny take -ing, refuse takes to, advise and persuade take object + to, and prepositions take -ing; past guesses use must have, can't have or might have + past participle; for emphasis, use What … is or It is … that, never the thing what; seem is never passive, and likely takes to + verb; in essays, say First of all or Firstly, and From my point of view or In my view.",
-        vietnamese: "Hãy kiểm tra: suggest và deny đi với -ing, refuse đi với to, advise và persuade đi với tân ngữ + to, và sau giới từ là -ing; phỏng đoán quá khứ dùng must have, can't have hoặc might have + quá khứ phân từ; để nhấn mạnh, dùng What … is hoặc It is … that, không bao giờ dùng the thing what; seem không ở bị động, và likely đi với to + động từ; trong bài luận, nói First of all hoặc Firstly, và From my point of view hoặc In my view.",
+        vietnamese: "Hãy kiểm tra: suggest và deny đi với V-ing, refuse đi với to, advise và persuade đi với tân ngữ + to, và sau giới từ là V-ing; suy đoán về quá khứ dùng must have, can't have hoặc might have + quá khứ phân từ; để nhấn mạnh, dùng What … is hoặc It is … that, không bao giờ dùng the thing what; seem không có bị động, và likely đi với to + động từ; trong bài luận, nói First of all hoặc Firstly, và From my point of view hoặc In my view.",
       },
       examples: [
         { english: "The suspect denied breaking in, but he must have been there.", vietnamese: "Nghi phạm phủ nhận việc đột nhập, nhưng chắc chắn hắn đã ở đó." },

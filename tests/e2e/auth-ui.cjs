@@ -18,7 +18,7 @@ const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base6
       if (p === '/site') return json({ registration_enabled: true, announcement: '', disabled: [] });
       if (p === '/quiz/characters') return json({ characters: [{ id: 1, kana: 'あ', romaji: 'a' }] });
       if (p === '/units') return json({ units: [] });
-      if (p === '/profile/me') return json({ display_name: 'Kai', username: 'kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { progressPercent: 0, nextLevelXp: 100 } });
+      if (p === '/profile/me') return json({ display_name: 'Kai', username: 'kai', xp: 0, level: 1, rank: 'Beginner', current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 } });
       if (p === '/admin/access') return json({ id: 1, username: 'boss', role: 'admin' });
       if (p === '/admin/analytics') return json({ generatedAt: '2026-10-12T00:00:00.000Z', learners: { total: 0, newLast30Days: 0, activeToday: 0, activeLast7Days: 0, activeLast30Days: 0 }, dailyActive: [], funnel: [], dropOffs: [], practice: [] });
       if (p === '/admin/overview') return json({ users: { total: 1, active: 1, admins: 1 }, database: 'connected', databaseLatencyMs: 3, uptimeSeconds: 60, checkedAt: '2026-10-12T00:00:00.000Z', latestMigration: null });

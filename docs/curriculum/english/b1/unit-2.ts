@@ -32,7 +32,7 @@ export const unit: UnitSource = {
       pattern: "used to + base verb · didn't use to + base verb · Did you use to + base verb?",
       explanation: {
         english: "Used to shows habits and states in the past that are not true now: I used to smoke (but I don't now). It has no be before it. In negatives and questions, after did, write use to without d: I didn't use to like coffee. Did you use to live here?",
-        vietnamese: "Used to diễn tả thói quen hoặc trạng thái trong quá khứ mà nay không còn: I used to smoke (giờ tôi không hút nữa). Không có be đứng trước. Trong câu phủ định và câu hỏi, sau did viết use to, không có d: I didn't use to like coffee. Did you use to live here?",
+        vietnamese: "Used to + động từ nguyên mẫu diễn tả thói quen hoặc trạng thái trong quá khứ nay không còn: I used to smoke (nhưng giờ thì không). Trước used to không có be. Trong câu phủ định và nghi vấn, sau did viết use to, không có d: I didn't use to like coffee. Did you use to live here?",
       },
       examples: [
         { english: "My grandfather used to be a teacher.", vietnamese: "Ông tôi từng là giáo viên." },
@@ -40,14 +40,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I was used to live in Hue.", right: "I used to live in Hue.",
-        why: { english: "For “từng”, used to has no be. Be used to means “quen với”, which is different.", vietnamese: "Với nghĩa “từng”, used to không có be. Be used to nghĩa là “quen với”, khác hẳn." },
+        why: { english: "For “từng”, used to has no be. Be used to means “quen với”, which is different.", vietnamese: "Với nghĩa “từng”, used to không có be. Be used to nghĩa là “quen với”, là cấu trúc khác." },
       },
     }, {
       title: "Be used to and get used to",
       pattern: "be used to + noun / -ing (quen với) · get used to + noun / -ing (dần quen với)",
       explanation: {
         english: "Be used to means something is normal for you now: I'm used to working at night. Get used to means it is becoming normal: I'm getting used to the cold. Here to is a preposition, so it is followed by a noun or -ing, not a base verb.",
-        vietnamese: "Be used to nghĩa là việc gì đó đã bình thường với bạn: I'm used to working at night. Get used to nghĩa là đang dần quen: I'm getting used to the cold. Ở đây to là giới từ, nên theo sau là danh từ hoặc V-ing, không phải động từ nguyên mẫu.",
+        vietnamese: "Be used to + danh từ / V-ing nghĩa là đã quen với: I'm used to working at night. Get used to + danh từ / V-ing nghĩa là dần quen với: I'm getting used to the cold. Ở đây to là giới từ, nên theo sau là danh từ hoặc V-ing, không phải động từ nguyên mẫu.",
       },
       examples: [
         { english: "She isn't used to driving on the left.", vietnamese: "Cô ấy chưa quen lái xe bên trái." },
@@ -55,7 +55,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I'm used to get up early.", right: "I'm used to getting up early.",
-        why: { english: "After be used to, the verb takes -ing, because to is a preposition here.", vietnamese: "Sau be used to, động từ thêm -ing, vì to ở đây là giới từ." },
+        why: { english: "After be used to, the verb takes -ing, because to is a preposition here.", vietnamese: "Sau be used to, động từ ở dạng V-ing vì to ở đây là giới từ." },
       },
     }],
     examples: [
@@ -107,7 +107,7 @@ export const unit: UnitSource = {
       pattern: "I'm bored / interested / tired (how I feel) · It's boring / interesting / tiring (what makes me feel it)",
       explanation: {
         english: "Adjectives ending in -ed describe how a person feels: I'm interested. Adjectives ending in -ing describe the thing or person that causes the feeling: The film is interesting. So I'm boring means other people find you dull. To say “tôi thấy chán”, say I'm bored.",
-        vietnamese: "Tính từ đuôi -ed mô tả cảm giác của một người: I'm interested. Tính từ đuôi -ing mô tả sự vật hoặc người gây ra cảm giác đó: The film is interesting. Vì vậy I'm boring nghĩa là người khác thấy bạn nhạt nhẽo. Để nói “tôi thấy chán”, hãy nói I'm bored.",
+        vietnamese: "Tính từ đuôi -ed miêu tả cảm xúc của người: I'm interested. Tính từ đuôi -ing miêu tả người hoặc vật gây ra cảm xúc đó: The film is interesting. Vì vậy I'm boring nghĩa là người khác thấy bạn nhàm chán. Muốn nói “tôi thấy chán”, hãy nói I'm bored.",
       },
       examples: [
         { english: "The journey was tiring, so we were tired when we arrived.", vietnamese: "Chuyến đi mệt mỏi nên chúng tôi mệt rã rời khi đến nơi." },
@@ -115,14 +115,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I'm boring. There's nothing to do.", right: "I'm bored. There's nothing to do.",
-        why: { english: "“Chán” about your feeling is bored. Boring describes something that makes people feel bored.", vietnamese: "“Chán” nói về cảm giác của bạn là bored. Boring mô tả thứ khiến người khác thấy chán." },
+        why: { english: "“Chán” about your feeling is bored. Boring describes something that makes people feel bored.", vietnamese: "“Chán” khi nói về cảm xúc của mình là bored. Boring miêu tả thứ khiến người khác thấy chán." },
       },
     }, {
       title: "Feeling + preposition",
       pattern: "interested in · bored with / of · disappointed with / by · embarrassed about · worried about · excited about",
       explanation: {
         english: "Many -ed adjectives go with a fixed preposition, followed by a noun or -ing: I'm interested in history. She's excited about starting university. Learn them together as one phrase.",
-        vietnamese: "Nhiều tính từ đuôi -ed đi với một giới từ cố định, theo sau là danh từ hoặc V-ing: I'm interested in history. She's excited about starting university. Hãy học chúng cùng nhau như một cụm.",
+        vietnamese: "Nhiều tính từ đuôi -ed đi với một giới từ cố định, sau đó là danh từ hoặc V-ing: interested in, bored with / of, disappointed with / by, embarrassed about, worried about, excited about. Ví dụ: I'm interested in history. She's excited about starting university. Hãy học cả cụm.",
       },
       examples: [
         { english: "Are you interested in working abroad?", vietnamese: "Bạn có hứng thú làm việc ở nước ngoài không?" },
@@ -130,7 +130,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I'm interesting in photography.", right: "I'm interested in photography.",
-        why: { english: "For your own interest, use interested (-ed), and the preposition is in.", vietnamese: "Khi nói về sở thích của bạn, dùng interested (-ed), và giới từ là in." },
+        why: { english: "For your own interest, use interested (-ed), and the preposition is in.", vietnamese: "Nói về sự quan tâm của mình thì dùng interested (đuôi -ed), và giới từ là in." },
       },
     }],
     examples: [
@@ -182,7 +182,7 @@ export const unit: UnitSource = {
       pattern: "enjoy / avoid / finish / mind / can't stand / suggest + -ing · want / decide / hope / plan / afford / agree + to + verb",
       explanation: {
         english: "When one verb follows another, the first verb decides the form. Enjoy, avoid, finish, mind, can't stand and suggest take -ing: I enjoy cooking. Want, decide, hope, plan, afford and agree take to + base verb: I want to cook. Like, love and hate can take either. There is no rule that tells you which: learn each verb with its pattern.",
-        vietnamese: "Khi một động từ đi sau một động từ khác, động từ đầu quyết định dạng của động từ sau. Enjoy, avoid, finish, mind, can't stand và suggest đi với V-ing: I enjoy cooking. Want, decide, hope, plan, afford và agree đi với to + động từ nguyên mẫu: I want to cook. Like, love và hate dùng được cả hai. Không có quy tắc chung: hãy học mỗi động từ cùng cấu trúc của nó.",
+        vietnamese: "Khi hai động từ đi liền nhau, động từ thứ nhất quyết định dạng của động từ thứ hai. Enjoy, avoid, finish, mind, can't stand, suggest + V-ing: I enjoy cooking. Want, decide, hope, plan, afford, agree + to V: I want to cook. Like, love, hate đi được với cả hai. Không có quy tắc chung: hãy học mỗi động từ cùng cấu trúc của nó.",
       },
       examples: [
         { english: "Have you finished writing your CV?", vietnamese: "Bạn viết xong CV chưa?" },
@@ -197,7 +197,7 @@ export const unit: UnitSource = {
       pattern: "look forward to / keen on / good at / interested in / instead of / before / after + -ing",
       explanation: {
         english: "After a preposition, a verb always takes -ing. Be careful with look forward to: to is a preposition here, so it is followed by -ing or a noun, not a base verb. This is a very common line in emails: I look forward to hearing from you.",
-        vietnamese: "Sau giới từ, động từ luôn ở dạng V-ing. Cẩn thận với look forward to: to ở đây là giới từ, nên theo sau là V-ing hoặc danh từ, không phải động từ nguyên mẫu. Đây là câu rất hay gặp trong email: I look forward to hearing from you.",
+        vietnamese: "Sau giới từ, động từ luôn ở dạng V-ing. Cẩn thận với look forward to: to ở đây là giới từ, nên theo sau là V-ing hoặc danh từ, không phải động từ nguyên mẫu. Câu kết thư rất phổ biến: I look forward to hearing from you.",
       },
       examples: [
         { english: "He's good at explaining difficult ideas.", vietnamese: "Anh ấy giỏi giải thích những ý tưởng khó." },
@@ -205,7 +205,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I look forward to hear from you.", right: "I look forward to hearing from you.",
-        why: { english: "To in look forward to is a preposition, so the verb takes -ing.", vietnamese: "To trong look forward to là giới từ, nên động từ phải thêm -ing." },
+        why: { english: "To in look forward to is a preposition, so the verb takes -ing.", vietnamese: "To trong look forward to là giới từ, nên động từ ở dạng V-ing." },
       },
     }],
     examples: [
@@ -257,7 +257,7 @@ export const unit: UnitSource = {
       pattern: "I have experience in + noun / -ing · I'm good at + -ing · I was responsible for + noun / -ing",
       explanation: {
         english: "In an interview, describe your experience with fixed phrases and the right preposition: experience in (an area), good at (a skill), responsible for (a task). Each is followed by a noun or -ing. Give an example after each claim: I'm good at solving problems. For example, …",
-        vietnamese: "Khi phỏng vấn, hãy mô tả kinh nghiệm bằng các cụm cố định với đúng giới từ: experience in (một lĩnh vực), good at (một kỹ năng), responsible for (một nhiệm vụ). Theo sau là danh từ hoặc V-ing. Hãy đưa ví dụ sau mỗi điều bạn nói: I'm good at solving problems. For example, …",
+        vietnamese: "Khi phỏng vấn, mô tả kinh nghiệm bằng các cụm cố định với đúng giới từ: experience in (một lĩnh vực), good at (một kỹ năng), responsible for (một nhiệm vụ). Theo sau mỗi cụm là danh từ hoặc V-ing. Nêu ví dụ sau mỗi ý: I'm good at solving problems. For example, …",
       },
       examples: [
         { english: "I have three years' experience in customer service.", vietnamese: "Tôi có ba năm kinh nghiệm trong dịch vụ khách hàng." },
@@ -272,7 +272,7 @@ export const unit: UnitSource = {
       pattern: "Could you tell me + question word + subject + verb? · Do you know if / whether …?",
       explanation: {
         english: "To ask politely, start with Could you tell me…? or Do you know…?, then use normal sentence order (subject before verb), with no do / does / did: Could you tell me when the job starts? For yes / no questions, add if: Do you know if there is a dress code?",
-        vietnamese: "Để hỏi lịch sự, mở đầu bằng Could you tell me…? hoặc Do you know…?, rồi dùng trật tự câu bình thường (chủ ngữ trước động từ), không có do / does / did: Could you tell me when the job starts? Với câu hỏi có / không, thêm if: Do you know if there is a dress code?",
+        vietnamese: "Câu hỏi gián tiếp lịch sự bắt đầu bằng Could you tell me…? hoặc Do you know…?, sau đó giữ trật tự câu trần thuật (chủ ngữ trước động từ) và không dùng do / does / did: Could you tell me when the job starts? Với câu hỏi Yes / No, thêm if: Do you know if there is a dress code?",
       },
       examples: [
         { english: "Could you tell me how many people work in the team?", vietnamese: "Anh / chị có thể cho tôi biết nhóm có bao nhiêu người không?" },
@@ -280,7 +280,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Could you tell me what is the salary?", right: "Could you tell me what the salary is?",
-        why: { english: "Inside an indirect question, the verb comes after the subject, as in a normal sentence.", vietnamese: "Trong câu hỏi gián tiếp, động từ đứng sau chủ ngữ, như câu bình thường." },
+        why: { english: "Inside an indirect question, the verb comes after the subject, as in a normal sentence.", vietnamese: "Trong câu hỏi gián tiếp, động từ đứng sau chủ ngữ như câu trần thuật." },
       },
     }],
     examples: [
@@ -332,7 +332,7 @@ export const unit: UnitSource = {
       pattern: "I'm writing to + verb · I would be grateful if you could … · Could you please …? · Please find attached …",
       explanation: {
         english: "Start a formal email by saying why you are writing: I'm writing to enquire / apply / complain. Ask for things politely: I would be grateful if you could send me… Avoid short forms and slang in very formal emails: I am, not I'm; would like, not want.",
-        vietnamese: "Mở đầu email trang trọng bằng lý do bạn viết: I'm writing to enquire / apply / complain. Đề nghị một cách lịch sự: I would be grateful if you could send me… Tránh viết tắt và từ lóng trong email rất trang trọng: dùng I am, không dùng I'm; dùng would like, không dùng want.",
+        vietnamese: "Mở đầu email trang trọng bằng lý do viết: I'm writing to enquire / apply / complain. Đề nghị lịch sự: I would be grateful if you could send me… Trong email rất trang trọng, tránh dạng rút gọn và tiếng lóng: viết I am thay vì I'm; would like thay vì want.",
       },
       examples: [
         { english: "I am writing to apply for the position of receptionist.", vietnamese: "Tôi viết thư này để ứng tuyển vị trí lễ tân." },
@@ -340,14 +340,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I write to ask about the course.", right: "I'm writing to ask about the course.",
-        why: { english: "For the reason you are writing now, English uses the present continuous: I'm writing to…", vietnamese: "Để nói lý do bạn đang viết, tiếng Anh dùng hiện tại tiếp diễn: I'm writing to…" },
+        why: { english: "For the reason you are writing now, English uses the present continuous: I'm writing to…", vietnamese: "Để nói lý do mình đang viết, tiếng Anh dùng thì hiện tại tiếp diễn: I'm writing to…" },
       },
     }, {
       title: "Opening and closing",
       pattern: "Dear Sir or Madam → Yours faithfully · Dear Ms Taylor → Yours sincerely · Hi Tom → Best wishes",
       explanation: {
         english: "If you don't know the person's name, begin Dear Sir or Madam and end Yours faithfully. If you know the name, begin Dear Mr / Ms + family name and end Yours sincerely. In British English, Mr and Ms have no full stop. With colleagues you know, Best wishes or Kind regards is fine.",
-        vietnamese: "Nếu không biết tên người nhận, mở đầu bằng Dear Sir or Madam và kết thúc bằng Yours faithfully. Nếu biết tên, mở đầu bằng Dear Mr / Ms + họ và kết thúc bằng Yours sincerely. Trong tiếng Anh Anh, Mr và Ms không có dấu chấm. Với đồng nghiệp quen biết, dùng Best wishes hoặc Kind regards là được.",
+        vietnamese: "Nếu không biết tên người nhận, mở đầu Dear Sir or Madam và kết thúc Yours faithfully. Nếu biết tên, mở đầu Dear Mr / Ms + họ và kết thúc Yours sincerely. Trong tiếng Anh - Anh, Mr và Ms không có dấu chấm. Với đồng nghiệp quen biết, Best wishes hoặc Kind regards là được.",
       },
       examples: [
         { english: "Dear Ms Taylor, Thank you for your email of 3 May.", vietnamese: "Kính gửi chị Taylor, Cảm ơn email ngày 3 tháng 5 của chị." },
@@ -404,7 +404,7 @@ export const unit: UnitSource = {
       pattern: "used to + verb ≠ be used to + -ing · bored ≠ boring · enjoy + -ing, decide + to · Could you tell me what it is? · Dear Sir or Madam → Yours faithfully",
       explanation: {
         english: "Check these: used to + base verb is a past habit, be used to + -ing is “quen với”; -ed adjectives are feelings, -ing adjectives are causes; some verbs take -ing (enjoy, avoid, mind) and some take to (want, decide, afford), and prepositions always take -ing (look forward to hearing); indirect questions keep normal order (what the salary is); Dear Sir or Madam ends Yours faithfully.",
-        vietnamese: "Hãy kiểm tra: used to + động từ nguyên mẫu là thói quen trong quá khứ, be used to + V-ing là “quen với”; tính từ -ed là cảm giác, tính từ -ing là nguyên nhân; có động từ đi với V-ing (enjoy, avoid, mind), có động từ đi với to (want, decide, afford), và sau giới từ luôn là V-ing (look forward to hearing); câu hỏi gián tiếp giữ trật tự bình thường (what the salary is); Dear Sir or Madam kết thúc bằng Yours faithfully.",
+        vietnamese: "Hãy kiểm tra: used to + động từ nguyên mẫu là thói quen trong quá khứ, be used to + V-ing là “quen với”; tính từ -ed chỉ cảm xúc, -ing chỉ nguyên nhân; một số động từ đi với V-ing (enjoy, avoid, mind), một số đi với to V (want, decide, afford), và sau giới từ luôn là V-ing (look forward to hearing); câu hỏi gián tiếp giữ trật tự câu trần thuật (what the salary is); Dear Sir or Madam kết thúc bằng Yours faithfully.",
       },
       examples: [
         { english: "I used to hate public speaking, but now I'm used to giving presentations.", vietnamese: "Tôi từng ghét nói trước đám đông, nhưng giờ tôi đã quen thuyết trình." },

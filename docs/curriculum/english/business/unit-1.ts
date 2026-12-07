@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "… is essential · … is desirable · … would be an advantage · … is required · You will have / The ideal candidate has …",
       explanation: {
         english: "Job adverts separate what you must have from what would be nice. Essential and is required mean necessary. Desirable and would be an advantage mean helpful but not necessary. You will have… and the ideal candidate has… describe the person the employer hopes to find.",
-        vietnamese: "Tin tuyển dụng phân biệt điều bạn bắt buộc phải có với điều có thì tốt. Essential và is required nghĩa là cần thiết. Desirable và would be an advantage nghĩa là có ích nhưng không bắt buộc. You will have… và the ideal candidate has… mô tả người mà nhà tuyển dụng mong tìm được.",
+        vietnamese: "Tin tuyển dụng tách riêng điều bắt buộc phải có và điều có thì tốt. Essential và is required nghĩa là bắt buộc. Desirable và would be an advantage nghĩa là có ích nhưng không bắt buộc. You will have… và the ideal candidate has… mô tả người mà nhà tuyển dụng mong tìm được.",
       },
       examples: [
         { english: "A driving licence is essential.", vietnamese: "Bắt buộc phải có bằng lái xe." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Japanese would be advantage.", right: "Japanese would be an advantage.",
-        why: { english: "Advantage is a countable noun here, so it needs an.", vietnamese: "Ở đây advantage là danh từ đếm được nên cần có an." },
+        why: { english: "Advantage is a countable noun here, so it needs an.", vietnamese: "Ở đây advantage là danh từ đếm được, nên cần an." },
       },
     }],
     examples: [
@@ -124,7 +124,7 @@ export const unit: UnitSource = {
       pattern: "I led / created / reduced + noun · I was responsible for + noun / -ing · I increased + noun + by + number",
       explanation: {
         english: "On a CV and in interviews, show what you achieved, not only what your job was. Start with a past action verb (led, created, organised, reduced), and add a number if you can. Increase by shows the size of a change: increased sales by ten per cent. Was responsible for describes a duty, so follow it with a result.",
-        vietnamese: "Trong CV và khi phỏng vấn, hãy cho thấy bạn đã đạt được gì, không chỉ công việc của bạn là gì. Bắt đầu bằng động từ hành động ở quá khứ (led, created, organised, reduced) và thêm con số nếu có thể. Increase by cho biết mức độ thay đổi: increased sales by ten per cent. Was responsible for mô tả nhiệm vụ, nên hãy nói thêm kết quả.",
+        vietnamese: "Trong CV và khi phỏng vấn, hãy cho thấy thành tích của bạn chứ không chỉ công việc bạn làm. Mở đầu bằng động từ hành động ở quá khứ (led, created, organised, reduced), và thêm con số nếu có thể. Increase by cho biết mức thay đổi: increased sales by ten per cent. Was responsible for mô tả nhiệm vụ, nên hãy nêu kết quả theo sau.",
       },
       examples: [
         { english: "I led a team of five and reduced costs by fifteen per cent.", vietnamese: "Tôi dẫn dắt một nhóm năm người và giảm chi phí mười lăm phần trăm." },
@@ -132,7 +132,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I increased sales with twenty per cent.", right: "I increased sales by twenty per cent.",
-        why: { english: "Use by to show the size of an increase or decrease.", vietnamese: "Dùng by để chỉ mức độ tăng hoặc giảm." },
+        why: { english: "Use by to show the size of an increase or decrease.", vietnamese: "Dùng by để chỉ mức tăng hoặc giảm." },
       },
     }],
     examples: [
@@ -200,7 +200,7 @@ export const unit: UnitSource = {
       pattern: "One of my strengths is … · I'd say (that) … · For example, in my last job, I … · That's a good question.",
       explanation: {
         english: "One of my strengths is… introduces a quality without sounding boastful (strengths is plural after one of). I'd say… makes an answer sound thoughtful. Always support a claim with for example, in my last job… and a real story. That's a good question gives you a moment to think.",
-        vietnamese: "One of my strengths is… giới thiệu một phẩm chất mà không nghe khoe khoang (sau one of, strengths ở số nhiều). I'd say… khiến câu trả lời nghe chín chắn. Luôn chứng minh bằng for example, in my last job… và một câu chuyện thật. That's a good question cho bạn chút thời gian suy nghĩ.",
+        vietnamese: "One of my strengths is… giới thiệu một phẩm chất mà không nghe khoe khoang (sau one of, strengths ở số nhiều). I'd say… khiến câu trả lời nghe chín chắn. Luôn chứng minh nhận định bằng for example, in my last job… và một câu chuyện thật. That's a good question cho bạn chút thời gian suy nghĩ.",
       },
       examples: [
         { english: "One of my strengths is solving problems quickly.", vietnamese: "Một trong những điểm mạnh của tôi là giải quyết vấn đề nhanh." },
@@ -275,7 +275,7 @@ export const unit: UnitSource = {
       pattern: "Feel free to + verb · Don't hesitate to + verb · Could you show me how to + verb? · Who should I ask about + noun?",
       explanation: {
         english: "Feel free to… and don't hesitate to… are friendly ways to give permission or encourage someone: feel free to ask questions. As a new starter, ask for help politely with could you show me how to…? and who should I ask about…? Both are followed by the base form of the verb after to.",
-        vietnamese: "Feel free to… và don't hesitate to… là cách thân thiện để cho phép hoặc khuyến khích ai đó: feel free to ask questions. Khi là nhân viên mới, hãy nhờ giúp đỡ lịch sự bằng could you show me how to…? và who should I ask about…? Sau to là động từ nguyên mẫu.",
+        vietnamese: "Feel free to… và don't hesitate to… là cách thân thiện để cho phép hoặc khuyến khích ai đó: feel free to ask questions. Là người mới, hãy nhờ giúp đỡ lịch sự bằng could you show me how to…? và who should I ask about…? Sau to, dùng động từ nguyên mẫu.",
       },
       examples: [
         { english: "Don't hesitate to call me if you have any problems.", vietnamese: "Đừng ngại gọi cho tôi nếu bạn gặp vấn đề gì." },
@@ -350,7 +350,7 @@ export const unit: UnitSource = {
       pattern: "In my country we tend to + verb, whereas … · It's considered polite / rude to + verb · It's common / unusual to + verb",
       explanation: {
         english: "To compare two cultures without judging either, use tend to (usually) and whereas to join the contrast. It's considered polite to… and it's considered rude to… describe what people in a place think. It's common to… and it's unusual to… describe what usually happens.",
-        vietnamese: "Để so sánh hai nền văn hoá mà không phán xét bên nào, dùng tend to (thường) và whereas để nối hai ý đối lập. It's considered polite to… và it's considered rude to… mô tả cách nhìn nhận của người ở nơi đó. It's common to… và it's unusual to… mô tả điều thường xảy ra.",
+        vietnamese: "Để so sánh hai nền văn hóa mà không phán xét bên nào, dùng tend to (thường) và whereas để nối hai ý tương phản. It's considered polite to… và it's considered rude to… mô tả cách người ở một nơi nhìn nhận. It's common to… và it's unusual to… mô tả điều thường xảy ra.",
       },
       examples: [
         { english: "In Vietnam we tend to use titles, whereas here people use first names.", vietnamese: "Ở Việt Nam chúng tôi thường dùng chức danh, còn ở đây mọi người gọi bằng tên." },
@@ -358,7 +358,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "It's considered polite bring a small gift.", right: "It's considered polite to bring a small gift.",
-        why: { english: "It's considered polite is followed by to + verb.", vietnamese: "Sau it's considered polite là to + động từ." },
+        why: { english: "It's considered polite is followed by to + verb.", vietnamese: "It's considered polite đi với to + động từ." },
       },
     }],
     examples: [
@@ -422,7 +422,7 @@ export const unit: UnitSource = {
       pattern: "… would be an advantage · I increased … by … · One of my strengths is … · Feel free to … · We tend to …, whereas …",
       explanation: {
         english: "This unit's language in use: read requirements with essential, desirable and would be an advantage; describe achievements with action verbs and increase by; answer interview questions with one of my strengths is, I'd say and for example, in my last job; welcome people and ask for help with feel free to, don't hesitate to and could you show me how to; and compare cultures with tend to, whereas and it's considered polite to.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: đọc yêu cầu tuyển dụng với essential, desirable và would be an advantage; mô tả thành tích bằng động từ hành động và increase by; trả lời phỏng vấn với one of my strengths is, I'd say và for example, in my last job; chào đón và nhờ giúp đỡ với feel free to, don't hesitate to và could you show me how to; so sánh văn hoá với tend to, whereas và it's considered polite to.",
+        vietnamese: "Ngôn ngữ của bài này: đọc yêu cầu tuyển dụng với essential, desirable và would be an advantage; mô tả thành tích bằng động từ hành động và increase by; trả lời phỏng vấn với one of my strengths is, I'd say và for example, in my last job; chào đón và nhờ giúp đỡ với feel free to, don't hesitate to và could you show me how to; và so sánh văn hóa với tend to, whereas và it's considered polite to.",
       },
       examples: [
         { english: "Experience in logistics would be an advantage.", vietnamese: "Có kinh nghiệm về logistics là một lợi thế." },

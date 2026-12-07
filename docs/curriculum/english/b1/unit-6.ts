@@ -32,7 +32,7 @@ export const unit: UnitSource = {
       pattern: "pollution, waste, rubbish, energy, information → no a / an, no -s · much / a lot of / less",
       explanation: {
         english: "Many environment words are uncountable: pollution, rubbish, waste, energy, traffic. They have no plural and no a / an. Use a lot of, much, little or less with them: There's a lot of pollution. We should use less energy. To count them, use a word like a bag of or a piece of: a bag of rubbish.",
-        vietnamese: "Nhiều từ về môi trường là danh từ không đếm được: pollution, rubbish, waste, energy, traffic. Chúng không có số nhiều và không đi với a / an. Dùng a lot of, much, little hoặc less: There's a lot of pollution. We should use less energy. Muốn đếm thì dùng từ như a bag of hoặc a piece of: a bag of rubbish.",
+        vietnamese: "Nhiều từ về môi trường là danh từ không đếm được: pollution, rubbish, waste, energy, traffic. Chúng không có số nhiều và không đi với a / an. Dùng a lot of, much, little, less với chúng: There's a lot of pollution. We should use less energy. Muốn đếm, dùng từ chỉ đơn vị như a bag of, a piece of: a bag of rubbish.",
       },
       examples: [
         { english: "There's too much rubbish in the canal.", vietnamese: "Có quá nhiều rác trong kênh." },
@@ -40,14 +40,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Hanoi has many pollutions.", right: "Hanoi has a lot of pollution.",
-        why: { english: "Pollution is uncountable: no -s, and use a lot of or much, not many.", vietnamese: "Pollution không đếm được: không thêm -s, và dùng a lot of hoặc much, không dùng many." },
+        why: { english: "Pollution is uncountable: no -s, and use a lot of or much, not many.", vietnamese: "Pollution là danh từ không đếm được: không thêm -s, và dùng a lot of hoặc much, không dùng many." },
       },
     }, {
       title: "Should, need to, have to",
       pattern: "should + verb (advice) · need to / have to + verb (necessary) · shouldn't / don't have to",
       explanation: {
         english: "Should gives advice or says what is right: We should recycle more. Need to and have to say something is necessary: We have to act now. Should is followed by the base verb with no to. Don't have to means it isn't necessary; shouldn't means it's a bad idea.",
-        vietnamese: "Should dùng để khuyên hoặc nói điều nên làm: We should recycle more. Need to và have to nói điều cần thiết: We have to act now. Sau should là động từ nguyên mẫu, không có to. Don't have to nghĩa là không cần thiết; shouldn't nghĩa là không nên.",
+        vietnamese: "Should dùng để khuyên hoặc nói điều nên làm: We should recycle more. Need to và have to diễn tả sự cần thiết: We have to act now. Sau should là động từ nguyên mẫu không có to. Don't have to là không cần thiết; shouldn't là không nên.",
       },
       examples: [
         { english: "You shouldn't throw plastic into the sea.", vietnamese: "Bạn không nên vứt nhựa xuống biển." },
@@ -107,7 +107,7 @@ export const unit: UnitSource = {
       pattern: "too + adjective · too much + uncountable noun · too many + plural noun (= more than is good)",
       explanation: {
         english: "Too means more than is good or acceptable. Use too before an adjective: It's too hot. Use too much with uncountable nouns: too much traffic. Use too many with plural nouns: too many cars. Vietnamese “quá nhiều” can be too much or too many, so check whether the noun is countable.",
-        vietnamese: "Too nghĩa là nhiều hơn mức tốt hoặc chấp nhận được. Dùng too trước tính từ: It's too hot. Dùng too much với danh từ không đếm được: too much traffic. Dùng too many với danh từ số nhiều: too many cars. “Quá nhiều” trong tiếng Việt có thể là too much hoặc too many, nên hãy xem danh từ có đếm được không.",
+        vietnamese: "Too nghĩa là quá mức chấp nhận được. Too + tính từ: It's too hot. Too much + danh từ không đếm được: too much traffic. Too many + danh từ số nhiều: too many cars. “Quá nhiều” trong tiếng Việt có thể là too much hoặc too many, nên hãy xem danh từ có đếm được không.",
       },
       examples: [
         { english: "There are too many motorbikes on the pavements.", vietnamese: "Có quá nhiều xe máy trên vỉa hè." },
@@ -115,14 +115,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "There are too much people in the market.", right: "There are too many people in the market.",
-        why: { english: "People is plural, so use too many, not too much.", vietnamese: "People là số nhiều, nên dùng too many, không dùng too much." },
+        why: { english: "People is plural, so use too many, not too much.", vietnamese: "People là danh từ số nhiều, nên dùng too many, không dùng too much." },
       },
     }, {
       title: "Enough",
       pattern: "adjective + enough · enough + noun · not … enough (+ to + verb / for + person)",
       explanation: {
         english: "Enough means as much as you need. It goes after an adjective: big enough, warm enough. But it goes before a noun: enough money, enough space. Add to + verb or for + someone: The flat isn't big enough for us. I'm not old enough to vote.",
-        vietnamese: "Enough nghĩa là đủ như mức cần. Nó đứng sau tính từ: big enough, warm enough. Nhưng đứng trước danh từ: enough money, enough space. Có thể thêm to + động từ hoặc for + người: The flat isn't big enough for us. I'm not old enough to vote.",
+        vietnamese: "Enough nghĩa là đủ. Enough đứng sau tính từ: big enough, warm enough. Nhưng đứng trước danh từ: enough money, enough space. Có thể thêm to + động từ hoặc for + người: The flat isn't big enough for us. I'm not old enough to vote.",
       },
       examples: [
         { english: "Is the bus fast enough to get you to work on time?", vietnamese: "Xe buýt có đủ nhanh để đưa bạn đến chỗ làm đúng giờ không?" },
@@ -182,7 +182,7 @@ export const unit: UnitSource = {
       pattern: "must + verb = I'm almost sure it's true · can't + verb = I'm almost sure it's not true",
       explanation: {
         english: "Use must when the evidence makes you almost sure: The lights are on. They must be at home. The opposite is can't, not mustn't: The lights are off. They can't be at home. Mustn't means “it is not allowed”, so it is never used for guesses.",
-        vietnamese: "Dùng must khi bằng chứng khiến bạn gần như chắc chắn: The lights are on. They must be at home. Ngược lại là can't, không phải mustn't: The lights are off. They can't be at home. Mustn't nghĩa là “không được phép”, nên không bao giờ dùng để phỏng đoán.",
+        vietnamese: "Động từ khuyết thiếu chỉ sự suy đoán: must + động từ nguyên mẫu khi gần như chắc chắn điều đó đúng dựa trên bằng chứng: The lights are on. They must be at home. Phủ định là can't, không phải mustn't: The lights are off. They can't be at home. Mustn't nghĩa là “không được phép”, nên không bao giờ dùng để suy đoán.",
       },
       examples: [
         { english: "He's been working for twelve hours. He must be exhausted.", vietnamese: "Anh ấy đã làm việc mười hai tiếng. Chắc anh ấy kiệt sức rồi." },
@@ -190,14 +190,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Her car isn't here, so she mustn't be at work.", right: "Her car isn't here, so she can't be at work.",
-        why: { english: "For a negative guess, use can't. Mustn't means “not allowed”.", vietnamese: "Phỏng đoán phủ định dùng can't. Mustn't nghĩa là “không được phép”." },
+        why: { english: "For a negative guess, use can't. Mustn't means “not allowed”.", vietnamese: "Suy đoán phủ định thì dùng can't. Mustn't nghĩa là “không được phép”." },
       },
     }, {
       title: "Might, may, could",
       pattern: "might / may / could + base verb = perhaps it's true · might not / may not = perhaps it isn't",
       explanation: {
         english: "When you are not sure, use might, may or could with the base verb: She might be at the gym. It could be his phone. For a negative, use might not or may not: He may not know about it. After these words the verb never takes -s, and you don't add maybe as well.",
-        vietnamese: "Khi không chắc, dùng might, may hoặc could với động từ nguyên mẫu: She might be at the gym. It could be his phone. Phủ định dùng might not hoặc may not: He may not know about it. Sau các từ này, động từ không bao giờ thêm -s, và không cần thêm maybe nữa.",
+        vietnamese: "Khi không chắc chắn, dùng might, may hoặc could + động từ nguyên mẫu: She might be at the gym. It could be his phone. Phủ định dùng might not hoặc may not: He may not know about it. Sau các từ này động từ không bao giờ thêm -s, và không cần thêm maybe.",
       },
       examples: [
         { english: "Take a coat. It might get cold later.", vietnamese: "Mang áo khoác đi. Lát nữa có thể trời lạnh." },
@@ -205,7 +205,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "He might is in a meeting.", right: "He might be in a meeting.",
-        why: { english: "After might, use the base verb: be, not is.", vietnamese: "Sau might dùng động từ nguyên mẫu: be, không phải is." },
+        why: { english: "After might, use the base verb: be, not is.", vietnamese: "Sau might là động từ nguyên mẫu: be, không phải is." },
       },
     }],
     examples: [
@@ -257,7 +257,7 @@ export const unit: UnitSource = {
       pattern: "Although / Even though + subject + verb, + main clause (no but)",
       explanation: {
         english: "Although and even though join two clauses that seem to go against each other. Vietnamese says “Mặc dù… nhưng…”, but English uses only one linking word: although or but, never both. Although it was late, we kept working. Or: It was late, but we kept working. Even though is stronger.",
-        vietnamese: "Although và even though nối hai mệnh đề có vẻ trái ngược nhau. Tiếng Việt nói “Mặc dù… nhưng…”, còn tiếng Anh chỉ dùng một từ nối: although hoặc but, không bao giờ dùng cả hai. Although it was late, we kept working. Hoặc: It was late, but we kept working. Even though mang nghĩa mạnh hơn.",
+        vietnamese: "Although và even though nối hai mệnh đề có ý trái ngược nhau. Tiếng Việt nói “Mặc dù… nhưng…”, còn tiếng Anh chỉ dùng một liên từ: although hoặc but, không dùng cả hai. Although it was late, we kept working. Hoặc: It was late, but we kept working. Even though mang nghĩa nhấn mạnh hơn.",
       },
       examples: [
         { english: "Although the flat is small, it's very bright.", vietnamese: "Mặc dù căn hộ nhỏ, nó rất sáng sủa." },
@@ -272,7 +272,7 @@ export const unit: UnitSource = {
       pattern: "Sentence. However, sentence. · Despite / In spite of + noun or -ing (not + subject + verb)",
       explanation: {
         english: "However usually starts a new sentence and has a comma after it: The food was good. However, the service was slow. Despite and in spite of are followed by a noun or an -ing form, not a full clause: despite the rain, despite being tired. To use a clause, choose although instead.",
-        vietnamese: "However thường đứng đầu câu mới và có dấu phẩy phía sau: The food was good. However, the service was slow. Despite và in spite of đi với danh từ hoặc dạng -ing, không đi với cả mệnh đề: despite the rain, despite being tired. Muốn dùng mệnh đề, hãy chọn although.",
+        vietnamese: "However thường đứng đầu câu mới và có dấu phẩy theo sau: The food was good. However, the service was slow. Despite và in spite of đi với danh từ hoặc V-ing, không đi với mệnh đề: despite the rain, despite being tired. Muốn dùng mệnh đề thì chọn although.",
       },
       examples: [
         { english: "Despite being tired, he finished the report.", vietnamese: "Dù mệt, anh ấy vẫn hoàn thành bản báo cáo." },
@@ -280,7 +280,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Despite it was cold, we swam in the sea.", right: "Despite the cold, we swam in the sea.",
-        why: { english: "Despite takes a noun or -ing, not subject + verb.", vietnamese: "Despite đi với danh từ hoặc -ing, không đi với chủ ngữ + động từ." },
+        why: { english: "Despite takes a noun or -ing, not subject + verb.", vietnamese: "Despite đi với danh từ hoặc V-ing, không đi với chủ ngữ + động từ." },
       },
     }],
     examples: [
@@ -332,7 +332,7 @@ export const unit: UnitSource = {
       pattern: "I agree (with you / that …) · I don't agree · I disagree (not I'm agree / I'm not agree)",
       explanation: {
         english: "Agree is a verb, not an adjective, so there is no am or is before it: I agree with you. The negative uses don't: I don't agree. To disagree politely, soften it first: I see your point, but… / I'm not sure about that. / That's true, but…",
-        vietnamese: "Agree là động từ, không phải tính từ, nên không có am hay is đứng trước: I agree with you. Phủ định dùng don't: I don't agree. Để phản đối lịch sự, hãy nói nhẹ nhàng trước: I see your point, but… / I'm not sure about that. / That's true, but…",
+        vietnamese: "Agree là động từ, không phải tính từ, nên trước nó không có am hay is: I agree with you. Phủ định dùng don't: I don't agree. Muốn phản đối lịch sự, hãy làm nhẹ trước: I see your point, but… / I'm not sure about that. / That's true, but…",
       },
       examples: [
         { english: "I agree that we need more cycle lanes.", vietnamese: "Tôi đồng ý rằng chúng ta cần thêm làn đường cho xe đạp." },
@@ -347,7 +347,7 @@ export const unit: UnitSource = {
       pattern: "positive: So do I / Me too · negative: Neither do I / Me neither",
       explanation: {
         english: "To agree with a positive sentence, say So do I or Me too: “I love this city.” “So do I.” To agree with a negative sentence, say Neither do I or Me neither: “I don't like the heat.” “Me neither.” Me too after a negative sounds wrong. Change do to the verb in the sentence: “I'm tired.” “So am I.”",
-        vietnamese: "Để đồng tình với câu khẳng định, nói So do I hoặc Me too: “I love this city.” “So do I.” Để đồng tình với câu phủ định, nói Neither do I hoặc Me neither: “I don't like the heat.” “Me neither.” Nói Me too sau câu phủ định là sai. Đổi do theo động từ trong câu: “I'm tired.” “So am I.”",
+        vietnamese: "Để đồng tình với câu khẳng định, nói So do I hoặc Me too: “I love this city.” “So do I.” Để đồng tình với câu phủ định, nói Neither do I hoặc Me neither: “I don't like the heat.” “Me neither.” Nói Me too sau câu phủ định là sai. Đổi do theo động từ trong câu gốc: “I'm tired.” “So am I.”",
       },
       examples: [
         { english: "“I can't stand traffic jams.” “Neither can I.”", vietnamese: "“Tôi không chịu nổi tắc đường.” “Tôi cũng vậy.”" },
@@ -404,7 +404,7 @@ export const unit: UnitSource = {
       pattern: "a lot of pollution · too many people / big enough · can't be (not mustn't be) · Although …, (no but) · I agree (not I'm agree)",
       explanation: {
         english: "Check these: pollution, waste and rubbish are uncountable, and should takes the base verb; too many goes with plurals, too much with uncountables, and enough goes after adjectives but before nouns; must is for near certainty, can't for the opposite, and might for maybe; although never pairs with but, and despite takes a noun or -ing; agree is a verb, and after a negative say Me neither.",
-        vietnamese: "Hãy kiểm tra: pollution, waste và rubbish không đếm được, và sau should là động từ nguyên mẫu; too many đi với số nhiều, too much với danh từ không đếm được, còn enough đứng sau tính từ nhưng trước danh từ; must dùng khi gần như chắc chắn, can't cho điều ngược lại, might cho điều có thể; although không đi với but, và despite đi với danh từ hoặc -ing; agree là động từ, và sau câu phủ định thì nói Me neither.",
+        vietnamese: "Hãy kiểm tra: pollution, waste, rubbish là danh từ không đếm được, và should đi với động từ nguyên mẫu; too many với danh từ số nhiều, too much với danh từ không đếm được, enough đứng sau tính từ nhưng trước danh từ; must là gần như chắc chắn, can't là điều ngược lại, might là có lẽ; although không đi với but, despite đi với danh từ hoặc V-ing; agree là động từ, và sau câu phủ định nói Me neither.",
       },
       examples: [
         { english: "Although the city is crowded, there isn't enough public transport.", vietnamese: "Mặc dù thành phố đông đúc, lại không có đủ phương tiện công cộng." },

@@ -33,7 +33,7 @@ export const unit: UnitSource = {
       pattern: "If + had + past participle, would have + past participle (an imagined past that didn't happen)",
       explanation: {
         english: "Use the third conditional to imagine a different past and its result: If I had warmed up, I wouldn't have hurt my back. (I didn't warm up, so I hurt it.) Would never goes in the if part. Both parts can be contracted: If I'd known, I'd have come.",
-        vietnamese: "Dùng câu điều kiện loại 3 để tưởng tượng một quá khứ khác và kết quả của nó: If I had warmed up, I wouldn't have hurt my back. (Tôi đã không khởi động, nên bị đau lưng.) Không bao giờ dùng would trong mệnh đề if. Cả hai vế đều có thể rút gọn: If I'd known, I'd have come.",
+        vietnamese: "Câu điều kiện loại 3 tưởng tượng một quá khứ khác và kết quả của nó: If I had warmed up, I wouldn't have hurt my back. (Tôi đã không khởi động, nên bị đau lưng.) Không bao giờ dùng would trong mệnh đề if. Cả hai vế đều có thể rút gọn: If I'd known, I'd have come.",
       },
       examples: [
         { english: "If she hadn't slipped, she wouldn't have broken her arm.", vietnamese: "Nếu cô ấy không trượt chân thì đã không gãy tay." },
@@ -41,14 +41,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "If I would have known, I would have helped.", right: "If I had known, I would have helped.",
-        why: { english: "The if part uses had + past participle, never would.", vietnamese: "Vế if dùng had + quá khứ phân từ, không bao giờ dùng would." },
+        why: { english: "The if part uses had + past participle, never would.", vietnamese: "Mệnh đề if dùng had + quá khứ phân từ, không bao giờ dùng would." },
       },
     }, {
       title: "Could have, might have",
       pattern: "If + had + past participle, could have / might have + past participle (possible, not certain)",
       explanation: {
         english: "Replace would have with could have (it was possible) or might have (perhaps) when you are less sure of the result: If he'd had treatment sooner, he might have recovered faster. Keep have + past participle after these modals, not has or the past simple.",
-        vietnamese: "Thay would have bằng could have (đã có thể) hoặc might have (có lẽ) khi bạn ít chắc chắn hơn về kết quả: If he'd had treatment sooner, he might have recovered faster. Sau các động từ khuyết thiếu này luôn là have + quá khứ phân từ, không dùng has hay quá khứ đơn.",
+        vietnamese: "Thay would have bằng could have (đã có thể) hoặc might have (có lẽ đã) khi bạn không chắc về kết quả: If he'd had treatment sooner, he might have recovered faster. Sau các động từ khuyết thiếu này, giữ have + quá khứ phân từ, không dùng has hay quá khứ đơn.",
       },
       examples: [
         { english: "If you'd asked me, I could have driven you there.", vietnamese: "Nếu bạn nhờ thì tôi đã có thể chở bạn đến đó." },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "If she'd taken the medicine, she might has felt better.", right: "If she'd taken the medicine, she might have felt better.",
-        why: { english: "After might, use have, never has.", vietnamese: "Sau might luôn dùng have, không bao giờ dùng has." },
+        why: { english: "After might, use have, never has.", vietnamese: "Sau might dùng have, không bao giờ dùng has." },
       },
     }],
     examples: [
@@ -108,7 +108,7 @@ export const unit: UnitSource = {
       pattern: "If + had + past participle, would / wouldn't + base verb (now)",
       explanation: {
         english: "A mixed conditional joins two times. When an imagined past would change the present, use the past perfect in the if part and would + base verb in the result: If I had slept properly, I wouldn't be tired now. If she'd taken the job, she'd be living in London. Words like now and today show the result is present.",
-        vietnamese: "Câu điều kiện hỗn hợp nối hai mốc thời gian. Khi một quá khứ tưởng tượng sẽ thay đổi hiện tại, dùng quá khứ hoàn thành ở vế if và would + động từ nguyên mẫu ở vế kết quả: If I had slept properly, I wouldn't be tired now. If she'd taken the job, she'd be living in London. Các từ như now và today cho thấy kết quả ở hiện tại.",
+        vietnamese: "Câu điều kiện hỗn hợp kết hợp hai thời điểm. Khi một quá khứ tưởng tượng sẽ làm thay đổi hiện tại, dùng quá khứ hoàn thành trong mệnh đề if và would + động từ nguyên mẫu ở vế kết quả: If I had slept properly, I wouldn't be tired now. If she'd taken the job, she'd be living in London. Các từ như now, today cho thấy kết quả ở hiện tại.",
       },
       examples: [
         { english: "If he hadn't given up sport, he wouldn't be so unfit.", vietnamese: "Nếu anh ấy không bỏ thể thao thì giờ đã không yếu như vậy." },
@@ -123,7 +123,7 @@ export const unit: UnitSource = {
       pattern: "If + past simple (a general truth now), would have + past participle (a past result)",
       explanation: {
         english: "The other mix uses a present or general fact to explain a past result: If I were fitter, I would have finished the race. (I'm not fit, so I didn't finish.) If she didn't love dancing, she wouldn't have trained so hard. Use were for all persons in formal English.",
-        vietnamese: "Kiểu hỗn hợp còn lại dùng một sự thật hiện tại hoặc chung để giải thích kết quả trong quá khứ: If I were fitter, I would have finished the race. (Tôi không khoẻ, nên đã không về đích.) If she didn't love dancing, she wouldn't have trained so hard. Dùng were cho mọi ngôi trong tiếng Anh trang trọng.",
+        vietnamese: "Kiểu hỗn hợp còn lại dùng một sự thật ở hiện tại hoặc chung chung để giải thích kết quả trong quá khứ: If I were fitter, I would have finished the race. (Tôi không khỏe, nên đã không về đích.) If she didn't love dancing, she wouldn't have trained so hard. Trong tiếng Anh trang trọng, dùng were cho mọi ngôi.",
       },
       examples: [
         { english: "If I weren't allergic to nuts, I'd have tried the cake.", vietnamese: "Nếu tôi không dị ứng hạt thì đã ăn thử bánh rồi." },
@@ -131,7 +131,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "If I am more energetic, I would have gone to the gym.", right: "If I were more energetic, I would have gone to the gym.",
-        why: { english: "The if part of an unreal condition uses the past: were.", vietnamese: "Vế if của điều kiện không có thật dùng quá khứ: were." },
+        why: { english: "The if part of an unreal condition uses the past: were.", vietnamese: "Mệnh đề if của điều kiện không có thật dùng dạng quá khứ: were." },
       },
     }],
     examples: [
@@ -183,7 +183,7 @@ export const unit: UnitSource = {
       pattern: "should have + past participle (it was a good idea, but you didn't) · shouldn't have + past participle (you did, but it was a mistake)",
       explanation: {
         english: "To criticise a past action, or to talk about your own regrets, use should have or shouldn't have + past participle: I should have gone to the doctor sooner. You shouldn't have skipped lunch. In speech, should have sounds like “should've”, but never write should of.",
-        vietnamese: "Để phê bình một hành động trong quá khứ, hoặc nói về sự hối tiếc của bản thân, dùng should have hoặc shouldn't have + quá khứ phân từ: I should have gone to the doctor sooner. You shouldn't have skipped lunch. Khi nói, should have nghe như “should've”, nhưng không bao giờ viết should of.",
+        vietnamese: "Để chê trách một hành động trong quá khứ, hoặc nói về điều mình hối tiếc, dùng should have hoặc shouldn't have + quá khứ phân từ: I should have gone to the doctor sooner. You shouldn't have skipped lunch. Khi nói, should have nghe như “should've”, nhưng không bao giờ viết should of.",
       },
       examples: [
         { english: "I shouldn't have eaten so much last night.", vietnamese: "Lẽ ra tối qua tôi không nên ăn nhiều như vậy." },
@@ -198,7 +198,7 @@ export const unit: UnitSource = {
       pattern: "I wish / If only + subject + had + past participle (I'm sorry it happened, or didn't happen)",
       explanation: {
         english: "For regrets about the past, use wish or if only with the past perfect: I wish I had listened to you. If only I hadn't ignored the warning! Compare: I wish I was fitter (now) with I wish I had exercised (in the past). If only is stronger and more emotional.",
-        vietnamese: "Với sự hối tiếc về quá khứ, dùng wish hoặc if only với quá khứ hoàn thành: I wish I had listened to you. If only I hadn't ignored the warning! So sánh: I wish I was fitter (hiện tại) với I wish I had exercised (quá khứ). If only mạnh hơn và giàu cảm xúc hơn.",
+        vietnamese: "Để nói về điều hối tiếc trong quá khứ, dùng wish hoặc if only với thì quá khứ hoàn thành: I wish I had listened to you. If only I hadn't ignored the warning! So sánh: I wish I was fitter (hiện tại) với I wish I had exercised (quá khứ). If only mạnh và giàu cảm xúc hơn.",
       },
       examples: [
         { english: "I wish I hadn't overslept this morning.", vietnamese: "Ước gì sáng nay tôi không ngủ quên." },
@@ -206,7 +206,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I wish I listened to my mum when I was young.", right: "I wish I had listened to my mum when I was young.",
-        why: { english: "A regret about the past needs the past perfect.", vietnamese: "Hối tiếc về quá khứ cần thì quá khứ hoàn thành." },
+        why: { english: "A regret about the past needs the past perfect.", vietnamese: "Điều hối tiếc trong quá khứ cần thì quá khứ hoàn thành." },
       },
     }],
     examples: [
@@ -258,7 +258,7 @@ export const unit: UnitSource = {
       pattern: "had better ('d better) + base verb · had better not + base verb (strong advice; or something bad will happen)",
       explanation: {
         english: "Had better gives strong advice about a particular situation, often with a warning: You'd better see a doctor about that cough. We'd better not be late, or they'll start without us. It refers to now or the future, not the past, even though it uses had. It takes the base verb with no to.",
-        vietnamese: "Had better dùng để khuyên mạnh trong một tình huống cụ thể, thường kèm cảnh báo: You'd better see a doctor about that cough. We'd better not be late, or they'll start without us. Nó nói về hiện tại hoặc tương lai, không phải quá khứ, dù dùng had. Theo sau là động từ nguyên mẫu, không có to.",
+        vietnamese: "Had better đưa ra lời khuyên mạnh cho một tình huống cụ thể, thường kèm cảnh báo: You'd better see a doctor about that cough. We'd better not be late, or they'll start without us. Nó nói về hiện tại hoặc tương lai, không phải quá khứ, dù có had. Theo sau là động từ nguyên mẫu không có to.",
       },
       examples: [
         { english: "You'd better take the painkillers with food.", vietnamese: "Bạn nên uống thuốc giảm đau cùng đồ ăn." },
@@ -273,7 +273,7 @@ export const unit: UnitSource = {
       pattern: "should / ought to + base verb (advice) · had better (stronger, urgent) · must / have to (necessary)",
       explanation: {
         english: "Should and ought to mean the same: it's a good idea. Ought always needs to: You ought to drink more water. Had better is stronger and more urgent. Must and have to say it's necessary, not just a good idea: You must take all the tablets. Choose the strength that fits the situation.",
-        vietnamese: "Should và ought to có cùng nghĩa: đó là ý hay. Ought luôn cần có to: You ought to drink more water. Had better mạnh hơn và khẩn cấp hơn. Must và have to nói rằng điều đó cần thiết, không chỉ là ý hay: You must take all the tablets. Hãy chọn mức độ phù hợp với tình huống.",
+        vietnamese: "Should và ought to cùng nghĩa: nên làm. Ought luôn cần to: You ought to drink more water. Had better mạnh và gấp hơn. Must và have to nói điều đó là cần thiết, không chỉ là nên: You must take all the tablets. Hãy chọn mức độ phù hợp với tình huống.",
       },
       examples: [
         { english: "You ought to get some rest this weekend.", vietnamese: "Cuối tuần này bạn nên nghỉ ngơi." },
@@ -333,7 +333,7 @@ export const unit: UnitSource = {
       pattern: "under the weather (not below / in bad weather) · on the mend · back on your feet · as fit as a fiddle",
       explanation: {
         english: "An idiom's meaning is not the sum of its words, and its words can't be changed. Say under the weather, not below the weather; back on my feet, not back on my legs. You can usually change the verb tense or the pronoun: She's been under the weather. I'll be back on my feet soon. Idioms are mostly informal, so avoid them in formal writing.",
-        vietnamese: "Nghĩa của thành ngữ không phải tổng nghĩa các từ, và không thể thay đổi từ trong đó. Nói under the weather, không nói below the weather; back on my feet, không nói back on my legs. Thường có thể đổi thì của động từ hoặc đại từ: She's been under the weather. I'll be back on my feet soon. Thành ngữ phần lớn là thân mật, nên tránh dùng trong văn viết trang trọng.",
+        vietnamese: "Nghĩa của thành ngữ không phải là tổng nghĩa các từ, và không được thay đổi từ trong đó. Nói under the weather, không nói below the weather; back on my feet, không nói back on my legs. Thường vẫn có thể đổi thì của động từ hoặc đại từ: She's been under the weather. I'll be back on my feet soon. Thành ngữ phần lớn mang tính thân mật, nên tránh dùng trong văn viết trang trọng.",
       },
       examples: [
         { english: "He's been under the weather all week.", vietnamese: "Cả tuần nay anh ấy không được khoẻ." },
@@ -348,7 +348,7 @@ export const unit: UnitSource = {
       pattern: "feel + adjective (feel sick) · feel like + noun (feel like a new person) · feel like + -ing (= want to)",
       explanation: {
         english: "Feel + adjective describes your state: I feel run-down. Feel like + noun compares: After the holiday, I feel like a new person. Feel like + -ing means “want to”: I don't feel like going out tonight. Don't use to after feel like.",
-        vietnamese: "Feel + tính từ mô tả trạng thái: I feel run-down. Feel like + danh từ để so sánh: After the holiday, I feel like a new person. Feel like + -ing nghĩa là “muốn”: I don't feel like going out tonight. Không dùng to sau feel like.",
+        vietnamese: "Feel + tính từ miêu tả trạng thái: I feel run-down. Feel like + danh từ dùng để so sánh: After the holiday, I feel like a new person. Feel like + V-ing nghĩa là “muốn”: I don't feel like going out tonight. Không dùng to sau feel like.",
       },
       examples: [
         { english: "I feel much better today, thanks.", vietnamese: "Hôm nay tôi thấy khoẻ hơn nhiều rồi, cảm ơn." },
@@ -356,7 +356,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I don't feel like to go to work today.", right: "I don't feel like going to work today.",
-        why: { english: "Feel like (= want) is followed by -ing.", vietnamese: "Feel like (= muốn) theo sau là -ing." },
+        why: { english: "Feel like (= want) is followed by -ing.", vietnamese: "Feel like (= muốn) đi với V-ing." },
       },
     }],
     examples: [
@@ -405,7 +405,7 @@ export const unit: UnitSource = {
       pattern: "If I had known, I would have… · If I'd slept, I wouldn't be tired now · should have gone · I wish I had… · You'd better rest · under the weather",
       explanation: {
         english: "Check these: in the third conditional, the if part has had + past participle and never would; a mixed conditional uses would + verb for a present result; regrets use should have / shouldn't have + past participle, and wish or if only + past perfect; had better takes the base verb without to, and ought always needs to; idioms are fixed, and feel like (want) takes -ing.",
-        vietnamese: "Hãy kiểm tra: trong câu điều kiện loại 3, vế if dùng had + quá khứ phân từ và không bao giờ có would; câu điều kiện hỗn hợp dùng would + động từ cho kết quả ở hiện tại; sự hối tiếc dùng should have / shouldn't have + quá khứ phân từ, và wish hoặc if only + quá khứ hoàn thành; had better đi với động từ nguyên mẫu không có to, còn ought luôn cần to; thành ngữ là cố định, và feel like (muốn) đi với -ing.",
+        vietnamese: "Hãy kiểm tra: trong câu điều kiện loại 3, mệnh đề if dùng had + quá khứ phân từ và không bao giờ có would; câu điều kiện hỗn hợp dùng would + động từ nguyên mẫu cho kết quả ở hiện tại; điều hối tiếc dùng should have / shouldn't have + quá khứ phân từ, và wish hoặc if only + quá khứ hoàn thành; had better đi với động từ nguyên mẫu không có to, còn ought luôn cần to; thành ngữ là cố định, và feel like (muốn) đi với V-ing.",
       },
       examples: [
         { english: "If I'd warmed up, I wouldn't have got this injury.", vietnamese: "Nếu tôi khởi động thì đã không bị chấn thương này." },

@@ -5,6 +5,7 @@ import type { EnglishPronunciationResult } from "../../api/englishPronunciation"
 import { apiErrorMessage } from "../../api/errors";
 import { MicrophoneError, startRecording } from "../../lib/wavRecorder";
 import type { RecorderSession } from "../../lib/wavRecorder";
+import { useStudyMessages } from "../../i18n/study/catalogs";
 import { focusRing } from "./EnglishStudyFrame";
 
 const button = `rounded-xl border border-emerald-300 bg-white px-4 py-2 font-semibold text-emerald-800 hover:bg-gray-100 disabled:cursor-not-allowed disabled:opacity-50 ${focusRing}`;
@@ -18,6 +19,7 @@ type CheckProps = { target: string; hearButton: ReactNode; onAttempt: (isPassed:
 /** Records the learner reading `target` and has the server score it (Azure pronunciation assessment): accuracy,
  *  fluency, completeness, and the words to work on. */
 export function AzureSpeechCheck({ target, hearButton, onAttempt }: CheckProps) {
+  const { text: { speakingCard: text } } = useStudyMessages();
   const [step, setStep] = useState<Step>("idle");
   const [result, setResult] = useState<EnglishPronunciationResult | null>(null);
   const [error, setError] = useState("");
@@ -37,7 +39,7 @@ export function AzureSpeechCheck({ target, hearButton, onAttempt }: CheckProps) 
       setResult(scored);
       onAttempt(scored.status === "assessed" && scored.passed);
     } catch (failure) {
-      setError(failure instanceof MicrophoneError ? failure.message : apiErrorMessage(failure, "Your reading couldn't be scored. Please try again."));
+      setError(failure instanceof MicrophoneError ? failure.message : apiErrorMessage(failure, text.scoreFailed));
     } finally {
       setStep("idle");
     }
@@ -50,7 +52,7 @@ export function AzureSpeechCheck({ target, hearButton, onAttempt }: CheckProps) 
       setStep("recording");
       autoStop.current = window.setTimeout(() => void finish(), MAX_RECORDING_MS);
     } catch (failure) {
-      setError(failure instanceof MicrophoneError ? failure.message : "The microphone couldn't be started. Please try again.");
+      setError(failure instanceof MicrophoneError ? failure.message : text.microphoneFailed);
     }
   };
 
@@ -58,8 +60,8 @@ export function AzureSpeechCheck({ target, hearButton, onAttempt }: CheckProps) 
     <div className="mt-4 flex flex-wrap gap-3">
       {hearButton}
       {step === "recording"
-        ? <button type="button" className={button} onClick={() => void finish()}>■ Stop and score</button>
-        : <button type="button" className={button} disabled={step === "scoring"} onClick={() => void start()}>{step === "scoring" ? "Scoring…" : result ? "🎤 Try again" : "🎤 Start reading"}</button>}
+        ? <button type="button" className={button} onClick={() => void finish()}>{text.stopAndScore}</button>
+        : <button type="button" className={button} disabled={step === "scoring"} onClick={() => void start()}>{step === "scoring" ? text.scoring : result ? text.tryAgain : text.startReading}</button>}
     </div>
     {error && <p role="alert" className="mt-3 rounded-xl bg-red-50 p-3 text-sm text-red-700">{error}</p>}
     {result && <AzureScore result={result} />}
@@ -67,13 +69,14 @@ export function AzureSpeechCheck({ target, hearButton, onAttempt }: CheckProps) 
 }
 
 function AzureScore({ result }: { result: EnglishPronunciationResult }) {
+  const { text: { speakingCard: text } } = useStudyMessages();
   if (result.status === "no_speech") return <p role="status" className="mt-3 rounded-xl bg-gray-50 p-3 text-sm text-gray-700">{result.message}</p>;
-  const scores = [["Accuracy", result.accuracy], ["Fluency", result.fluency], ["Completeness", result.completeness]] as const;
+  const scores = [[text.scores.accuracy, result.accuracy], [text.scores.fluency, result.fluency], [text.scores.completeness, result.completeness]] as const;
   return <div role="status" className="mt-3 rounded-xl bg-gray-50 p-3">
-    <p className={`font-bold ${result.passed ? "text-emerald-700" : "text-red-700"}`}>{result.passed ? "Well said!" : "Not quite: listen again and try once more."}</p>
+    <p className={`font-bold ${result.passed ? "text-emerald-700" : "text-red-700"}`}>{result.passed ? text.wellSaid : text.notQuite}</p>
     <dl className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm">{scores.map(([name, score]) =>
       <div key={name} className="flex gap-1"><dt className="text-gray-600">{name}</dt><dd className="font-bold text-gray-900">{Math.round(score)}/100</dd></div>)}
     </dl>
-    {result.weakWords.length > 0 && <p className="mt-1 text-sm text-gray-700">Work on: <span lang="en-GB" className="font-semibold">{result.weakWords.map(word => word.word).join(", ")}</span></p>}
+    {result.weakWords.length > 0 && <p className="mt-1 text-sm text-gray-700">{text.workOn} <span lang="en-GB" className="font-semibold">{result.weakWords.map(word => word.word).join(", ")}</span></p>}
   </div>;
 }

@@ -41,7 +41,7 @@ const courseUnit = unit => ({
       if (/^\/lessons\/[^/]+\/complete$/.test(p)) return json({ lessonCompleted: true, xpAwarded: 0 });
       if (p === "/mock-exams/N3/results" && request.method() === "POST") { mockPosts.push(request.postDataJSON()); return route.fulfill({ status: 201, json: { result: { id: 1, level: "N3", correct: 40, total: 40, percent: 100, passed: true, timedOut: false, sections: [], createdAt: new Date().toISOString() } } }); }
       if (p === "/mock-exams/N3/results") return json({ results: [], attempts: 0, bestPercent: null, hasPassed: false });
-      if (p === "/profile/me") return json({ username: "mika", display_name: "Mika", level: 1, rank: "Beginner", xp: 0, xpProgress: { progressPercent: 0, nextLevelXp: 100 }, current_streak: 0, achievements_count: 0 });
+      if (p === "/profile/me") return json({ username: "mika", display_name: "Mika", level: 1, rank: "Beginner", xp: 0, xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 }, current_streak: 0, achievements_count: 0 });
       if (p === "/inbox") return json({ direct: 0, support: 0, total: 0, friendRequests: 0, notifications: 0 });
       return json({});
     });

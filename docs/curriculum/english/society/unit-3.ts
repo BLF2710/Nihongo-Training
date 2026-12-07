@@ -49,7 +49,7 @@ export const unit: UnitSource = {
       pattern: "X is caused by Y · X is due to + noun · Y leads to / results in X · As a result, … · because of + noun",
       explanation: {
         english: "To give the cause, use caused by, due to or because of + noun: deaths due to heart disease. To give the effect, use lead to or result in + noun: burning straw leads to spikes in pollution. As a result starts a new sentence or clause that gives the effect. Note that due to and because of are followed by a noun, not a clause.",
-        vietnamese: "Để nêu nguyên nhân, dùng caused by, due to hoặc because of + danh từ: deaths due to heart disease. Để nêu kết quả, dùng lead to hoặc result in + danh từ: burning straw leads to spikes in pollution. As a result mở đầu câu hoặc mệnh đề nêu kết quả. Lưu ý due to và because of đi với danh từ, không đi với mệnh đề.",
+        vietnamese: "Để nêu nguyên nhân, dùng caused by, due to hoặc because of + danh từ: deaths due to heart disease. Để nêu kết quả, dùng lead to hoặc result in + danh từ: burning straw leads to spikes in pollution. As a result mở đầu câu hoặc mệnh đề mới nêu kết quả. Lưu ý due to và because of đi với danh từ, không đi với mệnh đề.",
       },
       examples: [
         { english: "The smog is caused by traffic and factories.", vietnamese: "Khói bụi do giao thông và nhà máy gây ra." },
@@ -57,7 +57,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Schools closed due to the air was dirty.", right: "Schools closed due to the dirty air.",
-        why: { english: "Due to is followed by a noun; for a clause, use because.", vietnamese: "Sau due to là danh từ; nếu là mệnh đề, dùng because." },
+        why: { english: "Due to is followed by a noun; for a clause, use because.", vietnamese: "Due to đi với danh từ; với mệnh đề, dùng because." },
       },
     }],
     examples: [
@@ -125,7 +125,7 @@ export const unit: UnitSource = {
       pattern: "is / are + past participle · has / have been + past participle · was / were + past participle · It is estimated / believed / reported that…",
       explanation: {
         english: "News reports often use the passive when the action matters more than who did it: plastic bags were banned; only nine per cent has been recycled. It is estimated that… and it is believed that… let a writer report figures and opinions without naming the source. Use by only if the person who did the action is important.",
-        vietnamese: "Bản tin thường dùng bị động khi hành động quan trọng hơn người thực hiện: plastic bags were banned; only nine per cent has been recycled. It is estimated that… và it is believed that… giúp người viết đưa số liệu và ý kiến mà không cần nêu nguồn. Chỉ dùng by khi người thực hiện là quan trọng.",
+        vietnamese: "Bản tin thường dùng câu bị động khi hành động quan trọng hơn người thực hiện: plastic bags were banned; only nine per cent has been recycled. It is estimated that… và it is believed that… giúp người viết thuật lại số liệu và ý kiến mà không nêu nguồn. Chỉ dùng by khi người thực hiện là quan trọng.",
       },
       examples: [
         { english: "Plastic straws have been banned in many countries.", vietnamese: "Ống hút nhựa đã bị cấm ở nhiều nước." },
@@ -133,7 +133,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Plastic bags has been banned.", right: "Plastic bags have been banned.",
-        why: { english: "The subject is plural (bags), so use have been.", vietnamese: "Chủ ngữ số nhiều (bags) nên dùng have been." },
+        why: { english: "The subject is plural (bags), so use have been.", vietnamese: "Chủ ngữ ở số nhiều (bags), nên dùng have been." },
       },
     }],
     examples: [
@@ -201,7 +201,7 @@ export const unit: UnitSource = {
       pattern: "It's time we + past simple · We need to / must + verb · Surely + statement (= this must be true) · Why not + verb? · In other words, …",
       explanation: {
         english: "Opinion writers use strong but friendly language to persuade. It's time we + past simple says something should already be happening: it's time we stopped making excuses. Surely presents an opinion as obvious. Why not + base verb is a friendly suggestion. In other words restates an idea more simply, to make sure the reader gets it.",
-        vietnamese: "Người viết bài quan điểm dùng ngôn ngữ mạnh mẽ nhưng thân thiện để thuyết phục. It's time we + quá khứ đơn nói rằng việc gì đó lẽ ra đã phải diễn ra: it's time we stopped making excuses. Surely trình bày một ý kiến như điều hiển nhiên. Why not + động từ nguyên mẫu là gợi ý thân thiện. In other words nhắc lại ý đơn giản hơn để người đọc hiểu.",
+        vietnamese: "Người viết bài bình luận dùng ngôn ngữ mạnh mẽ nhưng thân thiện để thuyết phục. It's time we + quá khứ đơn nói việc gì đó lẽ ra phải đang diễn ra rồi: it's time we stopped making excuses. Surely trình bày một ý kiến như điều hiển nhiên. Why not + động từ nguyên mẫu là lời gợi ý thân thiện. In other words nhắc lại ý theo cách đơn giản hơn để chắc chắn người đọc hiểu.",
       },
       examples: [
         { english: "It's time we took climate change seriously.", vietnamese: "Đã đến lúc chúng ta nghiêm túc với biến đổi khí hậu." },
@@ -277,7 +277,7 @@ export const unit: UnitSource = {
       pattern: "If + past simple, … would / could + verb · If I were…, … (for advice) · would + verb, if + past simple",
       explanation: {
         english: "Use the second conditional for situations that are imagined, unlikely or not true now: if more people cycled, the air would be cleaner. The if-clause uses the past simple, but it talks about the present or future. The main clause uses would (or could for possibility). With be, were is used for all persons in careful English: if I were the mayor, I'd ban cars.",
-        vietnamese: "Dùng câu điều kiện loại 2 cho tình huống tưởng tượng, khó xảy ra hoặc không đúng hiện tại: if more people cycled, the air would be cleaner. Mệnh đề if dùng quá khứ đơn nhưng nói về hiện tại hoặc tương lai. Mệnh đề chính dùng would (hoặc could cho khả năng). Với be, dùng were cho mọi ngôi trong tiếng Anh chuẩn mực: if I were the mayor, I'd ban cars.",
+        vietnamese: "Dùng câu điều kiện loại 2 cho tình huống tưởng tượng, khó xảy ra hoặc không đúng ở hiện tại: if more people cycled, the air would be cleaner. Mệnh đề if dùng quá khứ đơn nhưng nói về hiện tại hoặc tương lai. Mệnh đề chính dùng would (hoặc could cho khả năng). Với be, tiếng Anh cẩn trọng dùng were cho mọi ngôi: if I were the mayor, I'd ban cars.",
       },
       examples: [
         { english: "If the city had more parks, it would be cooler.", vietnamese: "Nếu thành phố có thêm công viên, trời sẽ mát hơn." },
@@ -355,7 +355,7 @@ export const unit: UnitSource = {
       pattern: "fewer + plural countable noun · less + uncountable noun · too many + countable / too much + uncountable · not enough + noun",
       explanation: {
         english: "Use fewer with things you can count (fewer clothes, fewer bags) and less with things you can't (less waste, less packaging). In the same way, use too many with countable nouns (too many clothes) and too much with uncountable ones (too much plastic). Not enough shows there is a lack of something. In everyday speech many people say 'less' with countable nouns, but in careful English, fewer is correct.",
-        vietnamese: "Dùng fewer với thứ đếm được (fewer clothes, fewer bags) và less với thứ không đếm được (less waste, less packaging). Tương tự, too many đi với danh từ đếm được (too many clothes) và too much với danh từ không đếm được (too much plastic). Not enough cho thấy thiếu thứ gì đó. Trong văn nói nhiều người dùng less với danh từ đếm được, nhưng trong tiếng Anh chuẩn mực, fewer mới đúng.",
+        vietnamese: "Dùng fewer với thứ đếm được (fewer clothes, fewer bags) và less với thứ không đếm được (less waste, less packaging). Tương tự, dùng too many với danh từ đếm được (too many clothes) và too much với danh từ không đếm được (too much plastic). Not enough cho thấy thiếu thứ gì đó. Trong văn nói hằng ngày, nhiều người dùng less với danh từ đếm được, nhưng trong tiếng Anh cẩn trọng, fewer mới đúng.",
       },
       examples: [
         { english: "Buy fewer clothes and produce less waste.", vietnamese: "Mua ít quần áo hơn và tạo ra ít rác hơn." },
@@ -363,7 +363,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "We should buy less clothes.", right: "We should buy fewer clothes.",
-        why: { english: "Clothes is a plural countable noun, so use fewer.", vietnamese: "Clothes là danh từ đếm được số nhiều nên dùng fewer." },
+        why: { english: "Clothes is a plural countable noun, so use fewer.", vietnamese: "Clothes là danh từ đếm được số nhiều, nên dùng fewer." },
       },
     }],
     examples: [
@@ -428,7 +428,7 @@ export const unit: UnitSource = {
       pattern: "due to / lead to · has been banned / it is estimated that · it's time we + past · if + past, would · fewer / less",
       explanation: {
         english: "This unit's language in use: cause and effect with due to, lead to and as a result; the passive in the news; persuading with it's time we…, surely and why not…?; imagining changes with the second conditional; and talking about quantity with fewer, less, too much and too many.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: nguyên nhân và kết quả với due to, lead to và as a result; câu bị động trong tin tức; thuyết phục với it's time we…, surely và why not…?; tưởng tượng thay đổi với câu điều kiện loại 2; và nói về số lượng với fewer, less, too much và too many.",
+        vietnamese: "Ngôn ngữ của bài này: nguyên nhân và kết quả với due to, lead to và as a result; câu bị động trong tin tức; thuyết phục với it's time we…, surely và why not…?; tưởng tượng sự thay đổi với câu điều kiện loại 2; và nói về số lượng với fewer, less, too much và too many.",
       },
       examples: [
         { english: "If everyone recycled, there would be less waste.", vietnamese: "Nếu ai cũng tái chế, sẽ có ít rác hơn." },

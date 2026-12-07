@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "How about + -ing? · Why don't we + verb? · Shall I + verb? · I could + verb",
       explanation: {
         english: "Suggestions keep teamwork friendly. How about… is followed by -ing or a noun: how about meeting on Monday? Why don't we… and shall I… are followed by the base verb. I could… offers help without pushing: I could write the first draft.",
-        vietnamese: "Đưa ra gợi ý giúp làm việc nhóm thân thiện hơn. Sau How about… là -ing hoặc danh từ: how about meeting on Monday? Sau Why don't we… và shall I… là động từ nguyên mẫu. I could… đề nghị giúp đỡ mà không ép buộc: I could write the first draft.",
+        vietnamese: "Lời gợi ý giúp làm việc nhóm thân thiện. How about… đi với V-ing hoặc danh từ: how about meeting on Monday? Why don't we… và shall I… đi với động từ nguyên mẫu. I could… đề nghị giúp mà không ép buộc: I could write the first draft.",
       },
       examples: [
         { english: "Why don't we split the work into three parts?", vietnamese: "Sao chúng ta không chia công việc thành ba phần?" },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "How about to meet on Monday?", right: "How about meeting on Monday?",
-        why: { english: "How about is followed by -ing, not to + verb.", vietnamese: "Sau how about dùng -ing, không dùng to + động từ." },
+        why: { english: "How about is followed by -ing, not to + verb.", vietnamese: "How about đi với V-ing, không đi với to + động từ." },
       },
     }],
     examples: [
@@ -124,7 +124,7 @@ export const unit: UnitSource = {
       pattern: "We're on track to + verb · It should be ready by + time · It's going to take longer than (we thought) · Would it be possible to + verb?",
       explanation: {
         english: "Use on track to… for good progress. Should be ready by… gives a likely finish time; by means 'not later than'. When things go wrong, it's going to take longer than… gives the bad news honestly, and would it be possible to…? asks for more time politely.",
-        vietnamese: "Dùng on track to… khi tiến độ tốt. Should be ready by… nêu thời điểm dự kiến xong; by nghĩa là “không muộn hơn”. Khi có trục trặc, it's going to take longer than… báo tin xấu một cách trung thực, còn would it be possible to…? xin thêm thời gian một cách lịch sự.",
+        vietnamese: "Dùng on track to… khi tiến độ tốt. Should be ready by… đưa ra thời điểm dự kiến xong; by nghĩa là “không muộn hơn”. Khi có trục trặc, it's going to take longer than… báo tin xấu một cách trung thực, và would it be possible to…? xin thêm thời gian một cách lịch sự.",
       },
       examples: [
         { english: "The report should be ready by Thursday.", vietnamese: "Báo cáo sẽ xong trước thứ Năm." },
@@ -132,7 +132,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "It should be ready until Friday.", right: "It should be ready by Friday.",
-        why: { english: "Use by for a deadline (not later than). Until means 'continuing up to'.", vietnamese: "Dùng by cho hạn chót (không muộn hơn). Until nghĩa là “kéo dài cho đến”." },
+        why: { english: "Use by for a deadline (not later than). Until means 'continuing up to'.", vietnamese: "Dùng by cho hạn chót (không muộn hơn). Until nghĩa là “kéo dài đến”." },
       },
     }],
     examples: [
@@ -200,7 +200,7 @@ export const unit: UnitSource = {
       pattern: "You might want to + verb · It might be worth + -ing · I wonder if you could + verb · Perhaps you could + verb",
       explanation: {
         english: "In British workplaces, criticism is usually softened so it sounds like a suggestion. You might want to… and perhaps you could… are followed by the base verb. It might be worth… is followed by -ing. I wonder if you could… is a very polite request. The message is still clear: something should change.",
-        vietnamese: "Ở nơi làm việc tại Anh, lời phê bình thường được nói giảm nhẹ để nghe như lời gợi ý. Sau You might want to… và perhaps you could… là động từ nguyên mẫu. Sau It might be worth… là -ing. I wonder if you could… là lời đề nghị rất lịch sự. Thông điệp vẫn rõ ràng: cần thay đổi điều gì đó.",
+        vietnamese: "Ở nơi làm việc tại Anh, lời phê bình thường được làm nhẹ để nghe như một gợi ý. You might want to… và perhaps you could… đi với động từ nguyên mẫu. It might be worth… đi với V-ing. I wonder if you could… là lời đề nghị rất lịch sự. Thông điệp vẫn rõ ràng: cần thay đổi điều gì đó.",
       },
       examples: [
         { english: "You might want to shorten the introduction.", vietnamese: "Có lẽ bạn nên rút ngắn phần mở đầu." },
@@ -208,7 +208,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "It might be worth to check the figures.", right: "It might be worth checking the figures.",
-        why: { english: "Worth is followed by -ing.", vietnamese: "Sau worth dùng -ing." },
+        why: { english: "Worth is followed by -ing.", vietnamese: "Worth đi với V-ing." },
       },
     }],
     examples: [
@@ -277,7 +277,7 @@ export const unit: UnitSource = {
       pattern: "If you + present, we could / we'll + verb · We'd be willing to + verb, as long as + present · What if we + past / present …?",
       explanation: {
         english: "Bargaining language links what you give to what you get. If you order more, we could lower the price. We'd be willing to… as long as… sets a condition. What if we… offers a new idea without committing to it. After if and as long as, use the present simple, not will.",
-        vietnamese: "Ngôn ngữ mặc cả gắn điều bạn cho với điều bạn nhận. If you order more, we could lower the price. We'd be willing to… as long as… đặt ra điều kiện. What if we… đưa ra ý tưởng mới mà chưa cam kết. Sau if và as long as, dùng thì hiện tại đơn, không dùng will.",
+        vietnamese: "Ngôn ngữ mặc cả gắn điều bạn đưa ra với điều bạn nhận lại. If you order more, we could lower the price. We'd be willing to… as long as… đặt điều kiện. What if we… đưa ra ý mới mà không ràng buộc. Sau if và as long as, dùng hiện tại đơn, không dùng will.",
       },
       examples: [
         { english: "If you pay in advance, we could offer a discount.", vietnamese: "Nếu anh trả trước, chúng tôi có thể giảm giá." },
@@ -285,7 +285,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "If you will order today, we could deliver on Friday.", right: "If you order today, we could deliver on Friday.",
-        why: { english: "Use the present simple after if, not will.", vietnamese: "Sau if dùng hiện tại đơn, không dùng will." },
+        why: { english: "Use the present simple after if, not will.", vietnamese: "Sau if, dùng hiện tại đơn, không dùng will." },
       },
     }],
     examples: [
@@ -353,7 +353,7 @@ export const unit: UnitSource = {
       pattern: "I see what you mean, but … · I'm not sure I agree. · That's a fair point, but … · Let's agree to disagree.",
       explanation: {
         english: "A direct No, you're wrong sounds aggressive in English at work. Start by showing you have listened: I see what you mean or that's a fair point, then add but and your view. I'm not sure I agree is a polite way to say I disagree. Let's agree to disagree ends a discussion that cannot be settled, in a friendly way.",
-        vietnamese: "Nói thẳng No, you're wrong nghe rất gay gắt trong môi trường công sở. Hãy bắt đầu bằng việc cho thấy bạn đã lắng nghe: I see what you mean hoặc that's a fair point, rồi thêm but và quan điểm của bạn. I'm not sure I agree là cách lịch sự để nói tôi không đồng ý. Let's agree to disagree kết thúc một cuộc tranh luận không thể ngã ngũ một cách thân thiện.",
+        vietnamese: "Câu No, you're wrong trực tiếp nghe gay gắt trong môi trường công sở tiếng Anh. Hãy bắt đầu bằng việc cho thấy bạn đã lắng nghe: I see what you mean hoặc that's a fair point, rồi thêm but và quan điểm của bạn. I'm not sure I agree là cách lịch sự để nói không đồng ý. Let's agree to disagree kết thúc một cuộc tranh luận không ngã ngũ một cách thân thiện.",
       },
       examples: [
         { english: "I see what you mean, but I think it's too risky.", vietnamese: "Tôi hiểu ý anh, nhưng tôi nghĩ nó quá rủi ro." },
@@ -361,7 +361,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I am not agree with you.", right: "I don't agree with you. / I'm not sure I agree.",
-        why: { english: "Agree is a verb, so use don't, not am not.", vietnamese: "Agree là động từ nên dùng don't, không dùng am not." },
+        why: { english: "Agree is a verb, so use don't, not am not.", vietnamese: "Agree là động từ, nên dùng don't, không dùng am not." },
       },
     }],
     examples: [
@@ -427,7 +427,7 @@ export const unit: UnitSource = {
       pattern: "Why don't we …? · We're on track to … · You might want to … · If you …, we could … · I see what you mean, but …",
       explanation: {
         english: "This unit's language in use: suggestions with how about + -ing, why don't we and shall I; progress with on track to, should be ready by and would it be possible to; softened criticism with you might want to and it might be worth + -ing; bargaining with if you…, we could… and as long as; and polite disagreement with I see what you mean, but… and let's agree to disagree.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: gợi ý với how about + -ing, why don't we và shall I; báo tiến độ với on track to, should be ready by và would it be possible to; phê bình nhẹ nhàng với you might want to và it might be worth + -ing; mặc cả với if you…, we could… và as long as; bất đồng lịch sự với I see what you mean, but… và let's agree to disagree.",
+        vietnamese: "Ngôn ngữ của bài này: gợi ý với how about + V-ing, why don't we và shall I; tiến độ với on track to, should be ready by và would it be possible to; phê bình nhẹ nhàng với you might want to và it might be worth + V-ing; mặc cả với if you…, we could… và as long as; và phản đối lịch sự với I see what you mean, but… và let's agree to disagree.",
       },
       examples: [
         { english: "We're on track to finish by the end of the month.", vietnamese: "Chúng ta đang đúng tiến độ để xong vào cuối tháng." },

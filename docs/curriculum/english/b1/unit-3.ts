@@ -32,7 +32,7 @@ export const unit: UnitSource = {
       pattern: "pick up the children / pick the children up · pick them up (not pick up them)",
       explanation: {
         english: "Many phrasal verbs can be separated: pick up the children or pick the children up. But when the object is a pronoun (me, you, him, her, it, us, them), it must go in the middle: pick them up, drop me off. Some phrasal verbs, like set off and get back, have no object at all.",
-        vietnamese: "Nhiều cụm động từ có thể tách ra: pick up the children hoặc pick the children up. Nhưng khi tân ngữ là đại từ (me, you, him, her, it, us, them), nó phải đứng ở giữa: pick them up, drop me off. Một số cụm như set off và get back không có tân ngữ.",
+        vietnamese: "Nhiều cụm động từ (phrasal verb) có thể tách ra: pick up the children hoặc pick the children up. Nhưng khi tân ngữ là đại từ (me, you, him, her, it, us, them), nó bắt buộc đứng giữa động từ và tiểu từ: pick them up, drop me off. Một số cụm động từ như set off, get back không có tân ngữ.",
       },
       examples: [
         { english: "I'll drop you off on my way to work.", vietnamese: "Tôi sẽ đưa bạn đi trên đường đến chỗ làm." },
@@ -40,14 +40,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "Can you pick up me at the hotel?", right: "Can you pick me up at the hotel?",
-        why: { english: "A pronoun object goes between the verb and the particle: pick me up.", vietnamese: "Tân ngữ là đại từ phải đứng giữa động từ và tiểu từ: pick me up." },
+        why: { english: "A pronoun object goes between the verb and the particle: pick me up.", vietnamese: "Đại từ tân ngữ đứng giữa động từ và tiểu từ: pick me up." },
       },
     }, {
       title: "Run out of",
       pattern: "run out of + noun · check in at / check into + place · get back to + place",
       explanation: {
         english: "Some phrasal verbs need a preposition before their object. Run out of always has of: We ran out of money. You check in at the airport or check into a hotel, and you get back to the hotel. Learn the whole phrase, including the preposition.",
-        vietnamese: "Một số cụm động từ cần giới từ trước tân ngữ. Run out of luôn có of: We ran out of money. Bạn check in at sân bay hoặc check into khách sạn, và get back to khách sạn. Hãy học cả cụm, kể cả giới từ.",
+        vietnamese: "Một số cụm động từ cần thêm giới từ trước tân ngữ. Run out of luôn có of: We ran out of money. Check in at sân bay hoặc check into khách sạn, và get back to khách sạn. Hãy học cả cụm, kể cả giới từ.",
       },
       examples: [
         { english: "My phone has run out of battery.", vietnamese: "Điện thoại tôi hết pin rồi." },
@@ -55,7 +55,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "We ran out money on the second day.", right: "We ran out of money on the second day.",
-        why: { english: "Run out needs of before the thing that is finished.", vietnamese: "Run out cần có of trước thứ bị hết." },
+        why: { english: "Run out needs of before the thing that is finished.", vietnamese: "Run out cần of trước thứ đã hết." },
       },
     }],
     examples: [
@@ -107,7 +107,7 @@ export const unit: UnitSource = {
       pattern: "had + past participle (the first event) · past simple (the later event)",
       explanation: {
         english: "When you tell a story in the past and want to show that one thing happened before another, use the past perfect (had + past participle) for the earlier event: When we got to the cinema, the film had started. Compare: When we got there, the film started (we arrived, then it started).",
-        vietnamese: "Khi kể chuyện trong quá khứ và muốn cho thấy việc này xảy ra trước việc kia, dùng thì quá khứ hoàn thành (had + quá khứ phân từ) cho việc xảy ra trước: When we got to the cinema, the film had started. So sánh: When we got there, the film started (chúng tôi đến rồi phim mới bắt đầu).",
+        vietnamese: "Khi kể chuyện trong quá khứ và muốn cho thấy việc này xảy ra trước việc kia, dùng thì quá khứ hoàn thành (had + quá khứ phân từ) cho việc xảy ra trước: When we got to the cinema, the film had started. So sánh: When we got there, the film started (chúng tôi đến, rồi phim mới bắt đầu).",
       },
       examples: [
         { english: "By the time I found the gate, they had closed it.", vietnamese: "Lúc tôi tìm được cửa ra máy bay thì họ đã đóng rồi." },
@@ -115,14 +115,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "When we arrived, the film already started.", right: "When we arrived, the film had already started.",
-        why: { english: "Vietnamese uses “đã” for both events; English shows the earlier one with had + past participle.", vietnamese: "Tiếng Việt dùng “đã” cho cả hai việc; tiếng Anh đánh dấu việc xảy ra trước bằng had + quá khứ phân từ." },
+        why: { english: "Vietnamese uses “đã” for both events; English shows the earlier one with had + past participle.", vietnamese: "Tiếng Việt dùng “đã” cho cả hai việc; tiếng Anh dùng had + quá khứ phân từ để chỉ việc xảy ra trước." },
       },
     }, {
       title: "Reasons in the past",
       pattern: "past simple + because + had (not) + past participle",
       explanation: {
         english: "The past perfect also explains a situation in the past: the reason happened earlier. I was exhausted because I hadn't slept on the plane. She was nervous because she had never flown before.",
-        vietnamese: "Thì quá khứ hoàn thành còn dùng để giải thích một tình huống trong quá khứ: nguyên nhân xảy ra trước. I was exhausted because I hadn't slept on the plane. She was nervous because she had never flown before.",
+        vietnamese: "Thì quá khứ hoàn thành còn dùng để giải thích một tình huống trong quá khứ, khi nguyên nhân xảy ra trước đó: I was exhausted because I hadn't slept on the plane. She was nervous because she had never flown before.",
       },
       examples: [
         { english: "We were hungry because we hadn't eaten since breakfast.", vietnamese: "Chúng tôi đói vì chưa ăn gì từ bữa sáng." },
@@ -130,7 +130,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I was tired because I didn't sleep all night.", right: "I was tired because I hadn't slept all night.",
-        why: { english: "Not sleeping came before being tired: use the past perfect for the earlier reason.", vietnamese: "Việc không ngủ xảy ra trước việc mệt: dùng quá khứ hoàn thành cho nguyên nhân xảy ra trước." },
+        why: { english: "Not sleeping came before being tired: use the past perfect for the earlier reason.", vietnamese: "Việc không ngủ xảy ra trước việc mệt: dùng thì quá khứ hoàn thành cho nguyên nhân xảy ra trước." },
       },
     }],
     examples: [
@@ -182,7 +182,7 @@ export const unit: UnitSource = {
       pattern: "no the: Vietnam, France, Hanoi, London, Asia · the: the UK, the USA, the Philippines, the Netherlands",
       explanation: {
         english: "Most countries, cities and continents have no article: I live in Vietnam. She works in London. Use the when the name has a word like kingdom, states or republic (the United Kingdom, the USA, the Czech Republic) or is plural (the Philippines, the Netherlands).",
-        vietnamese: "Hầu hết tên nước, thành phố và châu lục không có mạo từ: I live in Vietnam. She works in London. Dùng the khi tên có các từ như kingdom, states hay republic (the United Kingdom, the USA, the Czech Republic) hoặc ở dạng số nhiều (the Philippines, the Netherlands).",
+        vietnamese: "Hầu hết tên quốc gia, thành phố, châu lục không dùng mạo từ: I live in Vietnam. She works in London. Dùng the khi tên có các từ như kingdom, states, republic (the United Kingdom, the USA, the Czech Republic) hoặc ở dạng số nhiều (the Philippines, the Netherlands).",
       },
       examples: [
         { english: "My aunt moved from Vietnam to the USA in 2010.", vietnamese: "Dì tôi chuyển từ Việt Nam sang Mỹ năm 2010." },
@@ -190,14 +190,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I come from the Vietnam.", right: "I come from Vietnam.",
-        why: { english: "Most country names, including Vietnam, take no article.", vietnamese: "Hầu hết tên nước, kể cả Vietnam, không có mạo từ." },
+        why: { english: "Most country names, including Vietnam, take no article.", vietnamese: "Hầu hết tên quốc gia, kể cả Vietnam, không dùng mạo từ." },
       },
     }, {
       title: "Natural places",
       pattern: "the: the Mekong, the Thames, the Pacific, the Alps · no the: Lake Windermere, Mount Everest, Ha Long Bay",
       explanation: {
         english: "Use the with rivers, seas, oceans, deserts and mountain ranges: the Mekong, the Red Sea, the Atlantic, the Himalayas. Don't use the with single mountains, lakes and most bays: Mount Fuji, Lake Geneva, Ha Long Bay. With rivers, the word river is often left out: the Thames.",
-        vietnamese: "Dùng the với sông, biển, đại dương, sa mạc và dãy núi: the Mekong, the Red Sea, the Atlantic, the Himalayas. Không dùng the với từng ngọn núi riêng lẻ, hồ và hầu hết các vịnh: Mount Fuji, Lake Geneva, Ha Long Bay. Với sông, từ river thường được lược bỏ: the Thames.",
+        vietnamese: "Dùng the với tên sông, biển, đại dương, sa mạc và dãy núi: the Mekong, the Red Sea, the Atlantic, the Himalayas. Không dùng the với tên một ngọn núi, hồ và hầu hết các vịnh: Mount Fuji, Lake Geneva, Ha Long Bay. Với tên sông, từ river thường được lược bỏ: the Thames.",
       },
       examples: [
         { english: "We took a boat trip on the Mekong.", vietnamese: "Chúng tôi đi thuyền trên sông Mê Kông." },
@@ -205,7 +205,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "We swam in Atlantic and climbed the Mount Snowdon.", right: "We swam in the Atlantic and climbed Mount Snowdon.",
-        why: { english: "Oceans take the; a single mountain does not.", vietnamese: "Đại dương có the; một ngọn núi riêng lẻ thì không." },
+        why: { english: "Oceans take the; a single mountain does not.", vietnamese: "Đại dương dùng the; một ngọn núi riêng lẻ thì không." },
       },
     }],
     examples: [
@@ -257,7 +257,7 @@ export const unit: UnitSource = {
       pattern: "was / were + past participle: My flight was delayed. Our bags were lost.",
       explanation: {
         english: "When something bad happens to you and it doesn't matter who did it, English often uses was / were + past participle: My phone was stolen. The tour was cancelled. Vietnamese uses “bị”, but English needs was / were, and the verb must be the past participle (stolen, not stole).",
-        vietnamese: "Khi điều không may xảy ra với bạn và không quan trọng ai gây ra, tiếng Anh thường dùng was / were + quá khứ phân từ: My phone was stolen. The tour was cancelled. Tiếng Việt dùng “bị”, còn tiếng Anh cần was / were, và động từ phải ở dạng quá khứ phân từ (stolen, không phải stole).",
+        vietnamese: "Khi điều không hay xảy ra với bạn và không quan trọng ai gây ra, tiếng Anh thường dùng câu bị động was / were + quá khứ phân từ: My phone was stolen. The tour was cancelled. Tiếng Việt dùng “bị”, còn tiếng Anh cần was / were, và động từ phải ở dạng quá khứ phân từ (stolen, không phải stole).",
       },
       examples: [
         { english: "Our train was cancelled, so we took a coach.", vietnamese: "Tàu của chúng tôi bị huỷ, nên chúng tôi đi xe khách." },
@@ -265,14 +265,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "My flight delayed for two hours.", right: "My flight was delayed for two hours.",
-        why: { english: "The flight didn't delay anything; something delayed it. Use was + past participle, like “bị” in Vietnamese.", vietnamese: "Chuyến bay không tự làm trễ cái gì; nó bị làm trễ. Dùng was + quá khứ phân từ, giống “bị” trong tiếng Việt." },
+        why: { english: "The flight didn't delay anything; something delayed it. Use was + past participle, like “bị” in Vietnamese.", vietnamese: "Chuyến bay không tự trì hoãn gì cả; có điều gì đó làm nó bị trì hoãn. Dùng câu bị động was + quá khứ phân từ, giống “bị” trong tiếng Việt." },
       },
     }, {
       title: "Reporting a problem",
       pattern: "There's a problem with + noun · Something's wrong with … · The … isn't working / doesn't work",
       explanation: {
         english: "To report a problem politely, say There's a problem with my room / my booking, or The air conditioning isn't working. Then ask for help: Could you send someone to look at it? Could you help me, please?",
-        vietnamese: "Để báo sự cố một cách lịch sự, hãy nói There's a problem with my room / my booking, hoặc The air conditioning isn't working. Rồi nhờ giúp đỡ: Could you send someone to look at it? Could you help me, please?",
+        vietnamese: "Để báo một sự cố một cách lịch sự, nói There's a problem with my room / my booking, hoặc The air conditioning isn't working. Sau đó nhờ giúp: Could you send someone to look at it? Could you help me, please?",
       },
       examples: [
         { english: "Excuse me, there's a problem with my bill.", vietnamese: "Xin lỗi, hoá đơn của tôi có vấn đề." },
@@ -280,7 +280,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "My room has problem.", right: "There's a problem with my room.",
-        why: { english: "English says There's a problem with… and problem needs a. “Phòng tôi có vấn đề” does not translate word for word.", vietnamese: "Tiếng Anh nói There's a problem with… và problem cần có a. “Phòng tôi có vấn đề” không dịch từng chữ được." },
+        why: { english: "English says There's a problem with… and problem needs a. “Phòng tôi có vấn đề” does not translate word for word.", vietnamese: "Tiếng Anh nói There's a problem with…, và problem cần có a. “Phòng tôi có vấn đề” không dịch từng chữ được." },
       },
     }],
     examples: [
@@ -332,7 +332,7 @@ export const unit: UnitSource = {
       pattern: "complain (to someone) about + noun / -ing · make a complaint (about …)",
       explanation: {
         english: "Complain is followed by about before the problem, and to before the person: She complained to the manager about the noise. The noun is complaint, and you make a complaint. Don't put the problem straight after complain.",
-        vietnamese: "Complain đi với about trước vấn đề, và với to trước người nghe: She complained to the manager about the noise. Danh từ là complaint, và ta nói make a complaint. Đừng đặt vấn đề ngay sau complain.",
+        vietnamese: "Complain đi với about trước vấn đề và to trước người nghe: She complained to the manager about the noise. Danh từ là complaint, và ta nói make a complaint. Không đặt vấn đề ngay sau complain.",
       },
       examples: [
         { english: "We complained about the dirty towels.", vietnamese: "Chúng tôi phàn nàn về khăn tắm bẩn." },
@@ -340,14 +340,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I want to complain the noise.", right: "I want to complain about the noise.",
-        why: { english: "Complain needs about before the problem.", vietnamese: "Complain cần có about trước vấn đề." },
+        why: { english: "Complain needs about before the problem.", vietnamese: "Complain cần about trước vấn đề." },
       },
     }, {
       title: "Softening a complaint",
       pattern: "I'm afraid … · I'm sorry, but … · Would it be possible to + verb? · I was wondering if you could …",
       explanation: {
         english: "British English softens complaints so they don't sound rude. Start with I'm afraid… or I'm sorry, but…, then ask with Would it be possible to…? or I was wondering if you could… Direct orders like You must change my room sound very rude.",
-        vietnamese: "Tiếng Anh Anh thường làm nhẹ lời phàn nàn để không bị thô lỗ. Mở đầu bằng I'm afraid… hoặc I'm sorry, but…, rồi đề nghị bằng Would it be possible to…? hoặc I was wondering if you could… Câu ra lệnh trực tiếp như You must change my room nghe rất thô lỗ.",
+        vietnamese: "Tiếng Anh - Anh thường làm nhẹ lời phàn nàn để không nghe thô lỗ. Mở đầu bằng I'm afraid… hoặc I'm sorry, but…, rồi đề nghị bằng Would it be possible to…? hoặc I was wondering if you could… Câu mệnh lệnh trực tiếp như You must change my room nghe rất bất lịch sự.",
       },
       examples: [
         { english: "I'm sorry, but this soup is cold.", vietnamese: "Xin lỗi, nhưng món súp này nguội rồi." },
@@ -355,7 +355,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "You must give me another room.", right: "Would it be possible to have another room?",
-        why: { english: "Must sounds like an order. A polite question gets a better result.", vietnamese: "Must nghe như ra lệnh. Một câu hỏi lịch sự sẽ hiệu quả hơn." },
+        why: { english: "Must sounds like an order. A polite question gets a better result.", vietnamese: "Must nghe như ra lệnh. Một câu hỏi lịch sự sẽ có hiệu quả hơn." },
       },
     }],
     examples: [
@@ -404,7 +404,7 @@ export const unit: UnitSource = {
       pattern: "pick me up · had + past participle · Vietnam but the UK, the Mekong · was delayed / stolen · complain about, Would it be possible…?",
       explanation: {
         english: "Check these: a pronoun goes in the middle of a phrasal verb (pick me up), and run out needs of; the earlier of two past events takes had + past participle; most countries take no the, but the UK, the Philippines, rivers, seas and mountain ranges do; things that happen to you take was / were + past participle; complain about something, and soften complaints with I'm afraid and Would it be possible…?",
-        vietnamese: "Hãy kiểm tra: đại từ đứng giữa cụm động từ (pick me up), và run out cần có of; việc xảy ra trước trong hai việc quá khứ dùng had + quá khứ phân từ; hầu hết tên nước không có the, nhưng the UK, the Philippines, sông, biển và dãy núi thì có; điều xảy ra với bạn dùng was / were + quá khứ phân từ; complain about một vấn đề, và làm nhẹ lời phàn nàn bằng I'm afraid và Would it be possible…?",
+        vietnamese: "Hãy kiểm tra: đại từ đứng giữa cụm động từ (pick me up), và run out cần of; trong hai việc quá khứ, việc xảy ra trước dùng had + quá khứ phân từ; hầu hết tên nước không dùng the, nhưng the UK, the Philippines, tên sông, biển và dãy núi thì có; việc xảy ra với bạn dùng câu bị động was / were + quá khứ phân từ; complain about, và làm nhẹ lời phàn nàn bằng I'm afraid và Would it be possible…?",
       },
       examples: [
         { english: "By the time the taxi picked us up, the ferry had left.", vietnamese: "Lúc taxi đến đón thì phà đã rời bến." },

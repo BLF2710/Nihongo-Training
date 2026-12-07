@@ -16,7 +16,7 @@ const KEY = 'a'.repeat(32);
     const context = await browser.newContext({ viewport: { width: 1366, height: 900 } });
     await context.addInitScript(t => { localStorage.setItem('token', t); localStorage.setItem('app_language', 'japanese'); localStorage.setItem('user_role', 'learner'); }, token);
     let avatar = null; const uploads = []; let deletes = 0;
-    const me = () => ({ username: 'kai', display_name: 'Kai', avatar, bio: '', learning_language: 'Japanese', native_language: null, learning_goal: null, daily_goal: 10, profile_visibility: 'private', friend_requests: 'everyone', xp: 0, level: 1, rank: 'Beginner', lessons_completed: 0, current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { nextLevelXp: 100, progressPercent: 0 }, email: 'kai@example.com', sign_in: { password: true, google: null } });
+    const me = () => ({ username: 'kai', display_name: 'Kai', avatar, bio: '', learning_language: 'Japanese', native_language: null, learning_goal: null, daily_goal: 10, profile_visibility: 'private', friend_requests: 'everyone', xp: 0, level: 1, rank: 'Beginner', lessons_completed: 0, current_streak: 0, achievements_count: 0, achievements: [], xpProgress: { currentLevelXp: 0, nextLevelXp: 100, progressXp: 0, progressPercent: 0 }, email: 'kai@example.com', sign_in: { password: true, google: null } });
     await context.route('http://localhost:5000/api/**', async route => {
       const request = route.request(), p = new URL(request.url()).pathname.replace('/api', ''), method = request.method(), json = (data, status = 200) => route.fulfill({ status, json: data });
       if (p === '/site') return json({ registration_enabled: true, announcement: '', disabled: [] });

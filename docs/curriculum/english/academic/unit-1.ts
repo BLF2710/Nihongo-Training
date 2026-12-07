@@ -49,7 +49,7 @@ export const unit: UnitSource = {
       pattern: "You're expected to + verb · You're required to + verb · It's up to you to + verb · You don't have to + verb",
       explanation: {
         english: "Universities describe rules and expectations with fixed phrases. You're required to… is a formal rule. You're expected to… is what people assume you will do, even if nobody checks. It's up to you to… means it is your decision and your responsibility. You don't have to… means it is not necessary; it does not mean you must not.",
-        vietnamese: "Các trường đại học mô tả quy định và kỳ vọng bằng những cụm cố định. You're required to… là quy định chính thức. You're expected to… là điều mọi người mặc định bạn sẽ làm, dù không ai kiểm tra. It's up to you to… nghĩa là bạn tự quyết định và tự chịu trách nhiệm. You don't have to… nghĩa là không bắt buộc, không có nghĩa là cấm.",
+        vietnamese: "Các trường đại học mô tả quy định và kỳ vọng bằng những cụm cố định. You're required to… là quy định chính thức. You're expected to… là điều mọi người mặc định bạn sẽ làm, dù không ai kiểm tra. It's up to you to… nghĩa là việc đó do bạn quyết định và tự chịu trách nhiệm. You don't have to… nghĩa là không bắt buộc; nó không có nghĩa là bạn không được làm.",
       },
       examples: [
         { english: "You're expected to do the reading before each seminar.", vietnamese: "Bạn được kỳ vọng đọc tài liệu trước mỗi buổi thảo luận." },
@@ -57,7 +57,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "You're required attend all classes.", right: "You're required to attend all classes.",
-        why: { english: "Be required and be expected are followed by to + verb.", vietnamese: "Sau be required và be expected là to + động từ." },
+        why: { english: "Be required and be expected are followed by to + verb.", vietnamese: "Be required và be expected đi với to + động từ." },
       },
     }],
     examples: [
@@ -125,7 +125,7 @@ export const unit: UnitSource = {
       pattern: "The main point is … · In other words, … · To put it another way, … · This brings me to … · Let me give you an example.",
       explanation: {
         english: "Lecturers use signposts to show how ideas connect. The main point is… marks a key idea: write it down. In other words… and to put it another way… repeat an idea more simply, which helps if you missed it the first time. This brings me to… starts a new section. Let me give you an example introduces support for the last point.",
-        vietnamese: "Giảng viên dùng các cụm báo hiệu để cho thấy các ý liên kết thế nào. The main point is… đánh dấu ý chính: hãy ghi lại. In other words… và to put it another way… nhắc lại một ý đơn giản hơn, giúp ích nếu bạn bỏ lỡ lần đầu. This brings me to… mở đầu phần mới. Let me give you an example dẫn vào ví dụ minh hoạ cho ý vừa nêu.",
+        vietnamese: "Giảng viên dùng các cụm định hướng để cho thấy các ý liên kết với nhau thế nào. The main point is… đánh dấu ý quan trọng: hãy ghi lại. In other words… và to put it another way… nhắc lại một ý theo cách đơn giản hơn, rất hữu ích nếu bạn bỏ lỡ lần đầu. This brings me to… mở đầu phần mới. Let me give you an example đưa ra ví dụ minh họa cho ý vừa nêu.",
       },
       examples: [
         { english: "The main point is that sleep affects memory.", vietnamese: "Ý chính là giấc ngủ ảnh hưởng đến trí nhớ." },
@@ -133,7 +133,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "In other word, it doesn't work.", right: "In other words, it doesn't work.",
-        why: { english: "The phrase is always in other words, with a plural.", vietnamese: "Cụm này luôn là in other words, ở số nhiều." },
+        why: { english: "The phrase is always in other words, with a plural.", vietnamese: "Cụm này luôn là in other words, với words ở số nhiều." },
       },
     }],
     examples: [
@@ -202,7 +202,7 @@ export const unit: UnitSource = {
       pattern: "This suggests that … · It could be argued that … · … appears to / seems to + verb · … may / might + verb",
       explanation: {
         english: "Academic writers avoid claiming more than their evidence shows. This is called hedging. This suggests that… is safer than this proves that…. It could be argued that… presents a view without saying it is certain. Appears to, seems to, may and might all make a claim less absolute: social media may affect sleep.",
-        vietnamese: "Người viết học thuật tránh khẳng định vượt quá bằng chứng. Cách này gọi là nói giảm mức chắc chắn (hedging). This suggests that… an toàn hơn this proves that…. It could be argued that… nêu một quan điểm mà không khẳng định chắc chắn. Appears to, seems to, may và might đều làm nhận định bớt tuyệt đối: social media may affect sleep.",
+        vietnamese: "Người viết học thuật tránh khẳng định vượt quá những gì bằng chứng cho thấy. Đây gọi là cách nói rào đón (hedging). This suggests that… an toàn hơn this proves that…. It could be argued that… đưa ra một quan điểm mà không nói là chắc chắn. Appears to, seems to, may và might đều làm nhận định bớt tuyệt đối: social media may affect sleep.",
       },
       examples: [
         { english: "These results suggest that diet affects mood.", vietnamese: "Các kết quả này cho thấy chế độ ăn ảnh hưởng đến tâm trạng." },
@@ -210,7 +210,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "This study proves that coffee causes stress.", right: "This study suggests that coffee may increase stress.",
-        why: { english: "One study rarely proves something; hedge the claim with suggest and may.", vietnamese: "Một nghiên cứu hiếm khi chứng minh được điều gì; hãy nói giảm bằng suggest và may." },
+        why: { english: "One study rarely proves something; hedge the claim with suggest and may.", vietnamese: "Một nghiên cứu hiếm khi chứng minh được điều gì; hãy rào đón bằng suggest và may." },
       },
     }],
     examples: [
@@ -278,7 +278,7 @@ export const unit: UnitSource = {
       pattern: "Make sure (that) you + verb · It's best to + verb · Try to avoid + -ing · You'd better + verb",
       explanation: {
         english: "Make sure you… stresses something important not to forget. It's best to… gives the advice you think works best. Try to avoid is followed by -ing: try to avoid cramming. You'd better… (you had better) is strong advice with a warning: you'd better start now, or you won't finish. After 'd better, use the base verb, without to.",
-        vietnamese: "Make sure you… nhấn mạnh điều quan trọng không được quên. It's best to… đưa ra lời khuyên bạn cho là hiệu quả nhất. Sau try to avoid là -ing: try to avoid cramming. You'd better… (you had better) là lời khuyên mạnh kèm cảnh báo: you'd better start now, or you won't finish. Sau 'd better dùng động từ nguyên mẫu, không có to.",
+        vietnamese: "Make sure you… nhấn mạnh điều quan trọng không được quên. It's best to… đưa ra lời khuyên bạn cho là hiệu quả nhất. Try to avoid đi với V-ing: try to avoid cramming. You'd better… (you had better) là lời khuyên mạnh kèm cảnh báo: you'd better start now, or you won't finish. Sau 'd better, dùng động từ nguyên mẫu không có to.",
       },
       examples: [
         { english: "Make sure you sleep well before the exam.", vietnamese: "Hãy chắc chắn bạn ngủ đủ trước kỳ thi." },
@@ -286,7 +286,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "You'd better to start revising now.", right: "You'd better start revising now.",
-        why: { english: "Had better is followed by the base verb without to.", vietnamese: "Sau had better là động từ nguyên mẫu không có to." },
+        why: { english: "Had better is followed by the base verb without to.", vietnamese: "Had better đi với động từ nguyên mẫu không có to." },
       },
     }],
     examples: [
@@ -354,7 +354,7 @@ export const unit: UnitSource = {
       pattern: "One advantage of + noun / -ing is that … · The main drawback is (that) … · On the other hand, … · Overall, …",
       explanation: {
         english: "To give a balanced view, introduce points with one advantage of… is that… and the main drawback is…. On the other hand introduces the opposite side. Overall gives your final judgement after considering both. After advantage of, use a noun or -ing: one advantage of studying abroad.",
-        vietnamese: "Để đưa ra quan điểm cân bằng, dùng one advantage of… is that… và the main drawback is… để nêu ý. On the other hand dẫn vào mặt đối lập. Overall đưa ra nhận định cuối cùng sau khi xem xét cả hai mặt. Sau advantage of dùng danh từ hoặc -ing: one advantage of studying abroad.",
+        vietnamese: "Để đưa ra quan điểm cân bằng, mở đầu các ý bằng one advantage of… is that… và the main drawback is…. On the other hand mở đầu mặt ngược lại. Overall đưa ra đánh giá cuối cùng sau khi đã xem xét cả hai mặt. Sau advantage of, dùng danh từ hoặc V-ing: one advantage of studying abroad.",
       },
       examples: [
         { english: "One advantage of living in halls is that you make friends quickly.", vietnamese: "Một lợi thế của việc ở ký túc xá là bạn kết bạn nhanh." },
@@ -362,7 +362,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "One advantage of study abroad is the experience.", right: "One advantage of studying abroad is the experience.",
-        why: { english: "After the preposition of, use -ing.", vietnamese: "Sau giới từ of dùng -ing." },
+        why: { english: "After the preposition of, use -ing.", vietnamese: "Sau giới từ of, dùng V-ing." },
       },
     }],
     examples: [
@@ -427,7 +427,7 @@ export const unit: UnitSource = {
       pattern: "You're expected to … · The main point is … · This suggests that … · Make sure you … · One advantage of … is that …",
       explanation: {
         english: "This unit's language in use: expectations with you're expected to, you're required to and it's up to you to; a lecture's signposts with the main point is, in other words and this brings me to; hedging with this suggests that, it could be argued that and may; study advice with make sure you, it's best to and you'd better; and balanced views with one advantage of… is that, the main drawback is and overall.",
-        vietnamese: "Cách dùng ngôn ngữ trong bài: kỳ vọng với you're expected to, you're required to và it's up to you to; cụm báo hiệu trong bài giảng với the main point is, in other words và this brings me to; nói giảm mức chắc chắn với this suggests that, it could be argued that và may; lời khuyên học tập với make sure you, it's best to và you'd better; quan điểm cân bằng với one advantage of… is that, the main drawback is và overall.",
+        vietnamese: "Ngôn ngữ của bài này: nói về kỳ vọng với you're expected to, you're required to và it's up to you to; các cụm định hướng trong bài giảng như the main point is, in other words và this brings me to; rào đón với this suggests that, it could be argued that và may; lời khuyên học tập với make sure you, it's best to và you'd better; và quan điểm cân bằng với one advantage of… is that, the main drawback is và overall.",
       },
       examples: [
         { english: "You're expected to do the reading before each seminar.", vietnamese: "Bạn được kỳ vọng đọc tài liệu trước mỗi buổi thảo luận." },

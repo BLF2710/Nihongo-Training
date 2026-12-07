@@ -33,7 +33,7 @@ export const unit: UnitSource = {
       pattern: "separable: bring up my sister / bring my sister up / bring her up (not bring up her) · inseparable: look after her",
       explanation: {
         english: "Some phrasal verbs can be split. With a noun, the noun can go before or after the particle: They brought up three children / They brought three children up. With a pronoun (me, him, it, them), the pronoun must go in the middle: They brought them up. Other phrasal verbs can't be split, so the object always comes after: look after her, count on him. A good dictionary marks which is which.",
-        vietnamese: "Một số cụm động từ có thể tách ra. Với danh từ, danh từ có thể đứng trước hoặc sau tiểu từ: They brought up three children / They brought three children up. Với đại từ (me, him, it, them), đại từ bắt buộc đứng giữa: They brought them up. Các cụm động từ khác không tách được, nên tân ngữ luôn đứng sau: look after her, count on him. Từ điển tốt sẽ ghi rõ loại nào.",
+        vietnamese: "Một số cụm động từ có thể tách ra. Khi tân ngữ là danh từ, nó đứng trước hoặc sau tiểu từ đều được: They brought up three children / They brought three children up. Khi tân ngữ là đại từ (me, him, it, them), nó bắt buộc đứng giữa: They brought them up. Những cụm động từ khác không tách được, nên tân ngữ luôn đứng sau: look after her, count on him. Từ điển tốt sẽ ghi rõ loại nào.",
       },
       examples: [
         { english: "My aunt brought me up after my parents moved abroad.", vietnamese: "Dì tôi nuôi tôi khi bố mẹ tôi ra nước ngoài." },
@@ -48,7 +48,7 @@ export const unit: UnitSource = {
       pattern: "get on with · fall out with · put up with · look up to · + object (never split)",
       explanation: {
         english: "Some phrasal verbs have three parts: a verb, a particle and a preposition. Keep all three together, with the object at the end: I get on with my boss. She looks up to her mum. If there is no object, the last word drops: We get on well. They fell out.",
-        vietnamese: "Một số cụm động từ có ba phần: động từ, tiểu từ và giới từ. Giữ cả ba đi liền nhau, tân ngữ đặt cuối: I get on with my boss. She looks up to her mum. Nếu không có tân ngữ thì bỏ từ cuối: We get on well. They fell out.",
+        vietnamese: "Một số cụm động từ gồm ba phần: động từ, tiểu từ và giới từ. Giữ cả ba liền nhau, tân ngữ đứng cuối: I get on with my boss. She looks up to her mum. Khi không có tân ngữ, giới từ cuối bị lược bỏ: We get on well. They fell out.",
       },
       examples: [
         { english: "How do you put up with all that noise?", vietnamese: "Làm sao bạn chịu nổi chừng ấy tiếng ồn?" },
@@ -56,7 +56,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I get on well my sister.", right: "I get on well with my sister.",
-        why: { english: "With an object, get on needs with.", vietnamese: "Khi có tân ngữ, get on cần có with." },
+        why: { english: "With an object, get on needs with.", vietnamese: "Khi có tân ngữ, get on cần with." },
       },
     }],
     examples: [
@@ -108,7 +108,7 @@ export const unit: UnitSource = {
       pattern: "un- (unreliable) · in- (insensitive) · im- before p / m (impatient, immature) · dis- (dishonest) · ir- before r (irresponsible)",
       explanation: {
         english: "Many personality adjectives make their opposite with a prefix. un- is the most common: unreliable, unfriendly. in- is used with some: insensitive. Before p and m it becomes im-: impatient, impolite, immature. Before r it becomes ir-: irresponsible. dis- goes with a few: dishonest, disorganised. Learn each one with its prefix.",
-        vietnamese: "Nhiều tính từ chỉ tính cách tạo từ trái nghĩa bằng tiền tố. un- phổ biến nhất: unreliable, unfriendly. in- dùng với một số từ: insensitive. Trước p và m thì thành im-: impatient, impolite, immature. Trước r thì thành ir-: irresponsible. dis- đi với một vài từ: dishonest, disorganised. Hãy học mỗi từ kèm tiền tố của nó.",
+        vietnamese: "Nhiều tính từ chỉ tính cách tạo nghĩa trái ngược bằng tiền tố phủ định. Phổ biến nhất là un-: unreliable, unfriendly. Một số dùng in-: insensitive. Trước p và m, in- thành im-: impatient, impolite, immature. Trước r thành ir-: irresponsible. Một số đi với dis-: dishonest, disorganised. Hãy học mỗi từ cùng tiền tố của nó.",
       },
       examples: [
         { english: "It was very insensitive of him to laugh.", vietnamese: "Anh ta cười như vậy thật thiếu tế nhị." },
@@ -131,7 +131,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "My boss is very open mind.", right: "My boss is very open-minded.",
-        why: { english: "Use the compound adjective open-minded, with -ed and a hyphen.", vietnamese: "Dùng tính từ ghép open-minded, có -ed và dấu gạch nối." },
+        why: { english: "Use the compound adjective open-minded, with -ed and a hyphen.", vietnamese: "Dùng tính từ ghép open-minded, có đuôi -ed và dấu gạch nối." },
       },
     }],
     examples: [
@@ -183,7 +183,7 @@ export const unit: UnitSource = {
       pattern: "be + always / constantly + verb-ing (= this happens too often and it annoys me)",
       explanation: {
         english: "The present simple with always is neutral: He always walks to work. The present continuous with always or constantly shows that a habit annoys you: He's always leaving his socks on the floor! Put always between be and the -ing verb. Keep on + -ing has a similar meaning: She keeps on interrupting me.",
-        vietnamese: "Hiện tại đơn với always mang nghĩa trung tính: He always walks to work. Hiện tại tiếp diễn với always hoặc constantly cho thấy thói quen đó làm bạn khó chịu: He's always leaving his socks on the floor! Đặt always giữa be và động từ -ing. Keep on + -ing có nghĩa tương tự: She keeps on interrupting me.",
+        vietnamese: "Thì hiện tại đơn với always mang nghĩa trung tính: He always walks to work. Thì hiện tại tiếp diễn với always hoặc constantly thể hiện sự bực mình về một thói quen: He's always leaving his socks on the floor! Đặt always giữa be và V-ing. Keep on + V-ing cũng có nghĩa tương tự: She keeps on interrupting me.",
       },
       examples: [
         { english: "My flatmate is always eating my food!", vietnamese: "Bạn cùng phòng tôi cứ ăn đồ của tôi suốt!" },
@@ -191,14 +191,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "She is always borrow my charger.", right: "She is always borrowing my charger.",
-        why: { english: "After be always, use the -ing form.", vietnamese: "Sau be always, dùng dạng -ing." },
+        why: { english: "After be always, use the -ing form.", vietnamese: "Sau be always, dùng dạng V-ing." },
       },
     }, {
       title: "Would and used to",
       pattern: "past actions: would / used to + verb · past states (be, have, live, like): used to only",
       explanation: {
         english: "For repeated actions in the past, you can use used to or would: Every summer we would go to the beach. For past states, such as be, have, live, like or know, only used to is possible: I used to have long hair (not I would have). Would for habits usually appears in stories, after the time has been set.",
-        vietnamese: "Với hành động lặp lại trong quá khứ, có thể dùng used to hoặc would: Every summer we would go to the beach. Với trạng thái trong quá khứ, như be, have, live, like hay know, chỉ dùng được used to: I used to have long hair (không dùng I would have). Would chỉ thói quen thường xuất hiện khi kể chuyện, sau khi đã nói rõ thời gian.",
+        vietnamese: "Với hành động lặp lại trong quá khứ, dùng được cả used to lẫn would: Every summer we would go to the beach. Với trạng thái trong quá khứ (be, have, live, like, know), chỉ dùng used to: I used to have long hair (không nói I would have). Would chỉ thói quen thường xuất hiện trong lời kể, sau khi mốc thời gian đã được nêu.",
       },
       examples: [
         { english: "When I was a child, my grandmother would tell me stories every night.", vietnamese: "Hồi nhỏ, tối nào bà cũng kể chuyện cho tôi nghe." },
@@ -206,7 +206,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "I would have a dog when I was young.", right: "I used to have a dog when I was young.",
-        why: { english: "Have (own) is a state, so use used to, not would.", vietnamese: "Have (sở hữu) là trạng thái, nên dùng used to, không dùng would." },
+        why: { english: "Have (own) is a state, so use used to, not would.", vietnamese: "Have (sở hữu) là động từ chỉ trạng thái, nên dùng used to, không dùng would." },
       },
     }],
     examples: [
@@ -258,7 +258,7 @@ export const unit: UnitSource = {
       pattern: "look / seem / appear / sound / feel + adjective (not adverb)",
       explanation: {
         english: "Look, seem, appear, sound and feel describe the subject, not the action, so they are followed by an adjective: She looks happy. He seems nervous. It sounds great. Don't use an adverb with -ly: not She looks happily. Seem and appear can also take to + verb: He seems to be tired.",
-        vietnamese: "Look, seem, appear, sound và feel mô tả chủ ngữ, không mô tả hành động, nên theo sau là tính từ: She looks happy. He seems nervous. It sounds great. Đừng dùng trạng từ đuôi -ly: không nói She looks happily. Seem và appear cũng có thể đi với to + động từ: He seems to be tired.",
+        vietnamese: "Look, seem, appear, sound, feel là động từ nối: chúng miêu tả chủ ngữ chứ không miêu tả hành động, nên theo sau là tính từ: She looks happy. He seems nervous. It sounds great. Không dùng trạng từ đuôi -ly: không nói She looks happily. Seem và appear còn đi với to + động từ: He seems to be tired.",
       },
       examples: [
         { english: "You look smart. Have you got an interview?", vietnamese: "Bạn trông bảnh thế. Có buổi phỏng vấn à?" },
@@ -273,7 +273,7 @@ export const unit: UnitSource = {
       pattern: "look like + noun · look as if / as though + subject + verb · look + adjective",
       explanation: {
         english: "Use look like before a noun: He looks like a footballer. She looks like her mother. Use look as if or look as though before a clause: You look as if you haven't slept. With an adjective alone, use look with no like: He looks tired (not He looks like tired).",
-        vietnamese: "Dùng look like trước danh từ: He looks like a footballer. She looks like her mother. Dùng look as if hoặc look as though trước một mệnh đề: You look as if you haven't slept. Với tính từ đứng một mình, dùng look không có like: He looks tired (không nói He looks like tired).",
+        vietnamese: "Look like + danh từ: He looks like a footballer. She looks like her mother. Look as if / as though + mệnh đề: You look as if you haven't slept. Với tính từ thì chỉ dùng look, không có like: He looks tired (không nói He looks like tired).",
       },
       examples: [
         { english: "It looks as if it's going to rain.", vietnamese: "Trông như trời sắp mưa." },
@@ -281,7 +281,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "You look like tired.", right: "You look tired.",
-        why: { english: "Before an adjective, use look without like.", vietnamese: "Trước tính từ, dùng look không có like." },
+        why: { english: "Before an adjective, use look without like.", vietnamese: "Trước tính từ, dùng look, không có like." },
       },
     }],
     examples: [
@@ -333,7 +333,7 @@ export const unit: UnitSource = {
       pattern: "positive sentence + negative tag (It's hot, isn't it?) · negative sentence + positive tag (You don't smoke, do you?)",
       explanation: {
         english: "A question tag invites the other person to agree, which makes it perfect for small talk. Repeat the auxiliary verb (be, do, have, can, will) with a pronoun, and change positive to negative: You're from Da Nang, aren't you? She went home, didn't she? Vietnamese uses “phải không” for everything, but English tags must match the verb and subject.",
-        vietnamese: "Câu hỏi đuôi mời người nghe đồng tình, nên rất hợp cho chuyện xã giao. Lặp lại trợ động từ (be, do, have, can, will) kèm đại từ, và đổi khẳng định thành phủ định: You're from Da Nang, aren't you? She went home, didn't she? Tiếng Việt dùng “phải không” cho mọi câu, nhưng đuôi câu trong tiếng Anh phải khớp với động từ và chủ ngữ.",
+        vietnamese: "Câu hỏi đuôi mời người nghe đồng tình, rất hợp khi nói chuyện xã giao. Lặp lại trợ động từ (be, do, have, can, will) với đại từ, và đổi khẳng định thành phủ định: You're from Da Nang, aren't you? She went home, didn't she? Câu phủ định thì đuôi khẳng định: You don't smoke, do you? Tiếng Việt dùng “phải không” cho mọi câu, nhưng câu hỏi đuôi tiếng Anh phải khớp với động từ và chủ ngữ.",
       },
       examples: [
         { english: "Lovely weather today, isn't it?", vietnamese: "Hôm nay thời tiết đẹp nhỉ?" },
@@ -341,14 +341,14 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "You're a teacher, isn't it?", right: "You're a teacher, aren't you?",
-        why: { english: "The tag repeats the verb and subject: you are → aren't you.", vietnamese: "Đuôi câu lặp lại động từ và chủ ngữ: you are → aren't you." },
+        why: { english: "The tag repeats the verb and subject: you are → aren't you.", vietnamese: "Câu hỏi đuôi lặp lại động từ và chủ ngữ: you are → aren't you." },
       },
     }, {
       title: "Showing interest",
       pattern: "Have you? / Do you? / Did she? / Really? / How interesting! (+ a follow-up question)",
       explanation: {
         english: "Good listeners react. A short echo question repeats the auxiliary verb from what the other person said: “I've been to Scotland.” “Have you?” “I work in a bank.” “Do you?” Then ask a follow-up question to keep the chat going: What was it like? How long have you been there?",
-        vietnamese: "Người nghe giỏi luôn phản hồi. Câu hỏi đáp ngắn lặp lại trợ động từ trong câu người kia vừa nói: “I've been to Scotland.” “Have you?” “I work in a bank.” “Do you?” Sau đó hỏi thêm để câu chuyện tiếp tục: What was it like? How long have you been there?",
+        vietnamese: "Người nghe giỏi luôn phản hồi. Câu hỏi phản hồi ngắn lặp lại trợ động từ trong câu của người nói: “I've been to Scotland.” “Have you?” “I work in a bank.” “Do you?” Sau đó hỏi thêm để duy trì cuộc trò chuyện: What was it like? How long have you been there?",
       },
       examples: [
         { english: "“I can speak four languages.” “Can you? That's amazing!”", vietnamese: "“Tôi nói được bốn thứ tiếng.” “Thật à? Giỏi quá!”" },
@@ -356,7 +356,7 @@ export const unit: UnitSource = {
       ],
       mistake: {
         wrong: "“I've just got back from Japan.” “Do you?”", right: "“I've just got back from Japan.” “Have you?”",
-        why: { english: "The echo question uses the same auxiliary: I've → Have you?", vietnamese: "Câu hỏi đáp dùng cùng trợ động từ: I've → Have you?" },
+        why: { english: "The echo question uses the same auxiliary: I've → Have you?", vietnamese: "Câu hỏi phản hồi dùng cùng trợ động từ: I've → Have you?" },
       },
     }],
     examples: [
@@ -405,7 +405,7 @@ export const unit: UnitSource = {
       pattern: "bring me up · get on with · impatient / open-minded · I used to have (not would have) · look tired · You're…, aren't you?",
       explanation: {
         english: "Check these: a pronoun goes in the middle of a separable phrasal verb, and three-part verbs stay together; learn each opposite with its prefix (impatient, dishonest), and write compound adjectives with a hyphen; be always + -ing complains about a habit, and would is for past actions but not states; look, seem and sound take an adjective, look like a noun and look as if a clause; question tags and echo questions repeat the auxiliary verb.",
-        vietnamese: "Hãy kiểm tra: đại từ đứng giữa cụm động từ tách được, còn cụm ba phần thì giữ liền nhau; học từ trái nghĩa kèm tiền tố (impatient, dishonest), và viết tính từ ghép có gạch nối; be always + -ing để phàn nàn về thói quen, còn would dùng cho hành động trong quá khứ chứ không cho trạng thái; look, seem và sound đi với tính từ, look like với danh từ và look as if với mệnh đề; câu hỏi đuôi và câu hỏi đáp lặp lại trợ động từ.",
+        vietnamese: "Hãy kiểm tra: đại từ đứng giữa cụm động từ tách được, còn cụm động từ ba phần giữ liền nhau; học mỗi từ trái nghĩa cùng tiền tố (impatient, dishonest), và viết tính từ ghép có dấu gạch nối; be always + V-ing để phàn nàn về thói quen, would dùng cho hành động trong quá khứ nhưng không dùng cho trạng thái; look, seem, sound đi với tính từ, look like với danh từ, look as if với mệnh đề; câu hỏi đuôi và câu hỏi phản hồi lặp lại trợ động từ.",
       },
       examples: [
         { english: "You get on with your boss, don't you?", vietnamese: "Bạn hợp với sếp, đúng không?" },

@@ -37,12 +37,12 @@ const details = name => ({ bio: `${people[name].displayName} studies every morni
     // Fixture state: kai is signed in.
     const state = { friends: [], incoming: [], outgoing: [], nextId: 10, direct: 0, support: 0, notes: [] };
     const lists = () => ({
-      friends: state.friends.map(u => ({ username: u, displayName: people[u].displayName, since: now, progress: people[u].visibility === 'private' ? null : { level: 3, currentStreak: 4, activeToday: true } })),
+      friends: state.friends.map(u => ({ username: u, displayName: people[u].displayName, since: now, progress: people[u].visibility === 'private' ? null : { level: 3, currentStreak: 4, activeToday: true, friendStreak: 0, studyingNow: false } })),
       incoming: state.incoming.map(r => ({ ...r, displayName: people[r.username].displayName, sentAt: now })),
       outgoing: state.outgoing.map(r => ({ ...r, displayName: people[r.username].displayName, sentAt: now })),
     });
     const stateOf = u => u === 'kai' ? { state: 'self' } : state.friends.includes(u) ? { state: 'friends' } : state.outgoing.find(r => r.username === u) ? { state: 'outgoing', requestId: state.outgoing.find(r => r.username === u).id } : state.incoming.find(r => r.username === u) ? { state: 'incoming', requestId: state.incoming.find(r => r.username === u).id } : { state: 'none' };
-    const writes = []; let friendLoads = 0; let me = { username: 'kai', display_name: 'Kai', avatar: null, bio: '', learning_language: 'Japanese', native_language: null, learning_goal: null, daily_goal: 10, profile_visibility: 'private', friend_requests: 'everyone', xp: 120, level: 2, rank: 'Beginner', lessons_completed: 3, current_streak: 1, longest_streak: 2, achievements_count: 0, achievements: [], xpProgress: { nextLevelXp: 250, progressPercent: 20 } };
+    const writes = []; let friendLoads = 0; let me = { username: 'kai', display_name: 'Kai', avatar: null, bio: '', learning_language: 'Japanese', native_language: null, learning_goal: null, daily_goal: 10, profile_visibility: 'private', friend_requests: 'everyone', xp: 120, level: 2, rank: 'Beginner', lessons_completed: 3, current_streak: 1, longest_streak: 2, achievements_count: 0, achievements: [], xpProgress: { currentLevelXp: 100, nextLevelXp: 250, progressXp: 30, progressPercent: 20 } };
     await context.route('http://localhost:5000/api/**', route => {
       const request = route.request(), url = new URL(request.url()), p = url.pathname.replace('/api', ''), method = request.method();
       const json = (data, status = 200) => route.fulfill({ status, json: data });
