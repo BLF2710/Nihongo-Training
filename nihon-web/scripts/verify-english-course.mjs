@@ -144,8 +144,8 @@ test("English ids give their CEFR level, Japanese ids their JLPT level, and neit
 });
 
 test("a phone shows a conversation four lines at a time, each page labelled with its lines", () => {
-  assert.deepEqual(dialoguePagesOf(7).map(page => page.label), ["Lines 1–4", "Lines 5–7"]);
-  assert.deepEqual(dialoguePagesOf(5).map(page => page.label), ["Lines 1–4", "Line 5"]);
+  assert.deepEqual(dialoguePagesOf(7).map(({ first, last }) => [first, last]), [[1, 4], [5, 7]]);
+  assert.deepEqual(dialoguePagesOf(5).map(({ first, last }) => [first, last]), [[1, 4], [5, 5]]);
   assert.equal(dialoguePagesOf(4).length, 1);
   assert.equal(dialoguePageOfLine(4), 1);
 });

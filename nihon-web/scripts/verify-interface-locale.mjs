@@ -7,6 +7,9 @@ import { en } from "../src/i18n/dashboard/en.ts";
 import { vi } from "../src/i18n/dashboard/vi.ts";
 import { en as menuEn } from "../src/i18n/menu/en.ts";
 import { vi as menuVi } from "../src/i18n/menu/vi.ts";
+import { en as lessonEn } from "../src/i18n/lesson/en.ts";
+import { vi as lessonVi } from "../src/i18n/lesson/vi.ts";
+import { dialoguePagesOf } from "../src/lib/dialoguePages.ts";
 
 // The interface language: the saved choice, plural forms, and the English dashboard's catalogs.
 
@@ -35,6 +38,26 @@ test("the Vietnamese menu catalog has every entry the English one has", () => {
   assert.deepEqual(entriesOf(menuVi).sort(), entriesOf(menuEn).sort());
 });
 
+test("the Vietnamese lesson catalog has every entry the English one has", () => {
+  assert.deepEqual(entriesOf(lessonVi).sort(), entriesOf(lessonEn).sort());
+});
+
+test("keeps the English lesson-complete messages as they were", () => {
+  assert.deepEqual([{ kind: "level", from: 2, to: 3 }, { kind: "rank", from: "Novice", to: "Explorer" }, { kind: "achievement" }].map(lessonEn.celebration),
+    ["LEVEL UP! Level 2 → Level 3", "RANK UP! Novice → Explorer", "Achievement unlocked!"]);
+});
+
+test("labels a conversation's phone pages in either language", () => {
+  const pages = dialoguePagesOf(5);
+  assert.deepEqual(pages.map(lessonEn.conversation.page), ["Lines 1–4", "Line 5"]);
+  assert.deepEqual(pages.map(lessonVi.conversation.page), ["Câu 1–4", "Câu 5"]);
+});
+
+test("names every lesson heading differently in the two languages, so the pair beside it says something new", () => {
+  const same = Object.keys(lessonEn.headings).filter(id => lessonEn.headings[id] === lessonVi.headings[id]);
+  assert.deepEqual(same, []);
+});
+
 test("names every course in the menu in both languages", () => {
   assert.deepEqual(Object.keys(menuVi.courses.names).sort(), Object.keys(menuEn.courses.names).sort());
 });
@@ -47,8 +70,8 @@ test("counts the menu's friend requests with the right English form", () => {
 const textsOf = (catalog, prefix = "") => Object.entries(catalog).flatMap(([key, value]) =>
   typeof value === "string" ? [[`${prefix}${key}`, value]] : value !== null && typeof value === "object" ? textsOf(value, `${prefix}${key}.`) : []);
 
-test("no dashboard or menu text is left empty, except the loading card's detail line", () => {
-  const empty = [en, vi, menuEn, menuVi].flatMap(catalog => textsOf(catalog).filter(([path, text]) => text === "" && path !== "nextStep.loading.detail"));
+test("no dashboard, menu or lesson text is left empty, except the loading card's detail line", () => {
+  const empty = [en, vi, menuEn, menuVi, lessonEn, lessonVi].flatMap(catalog => textsOf(catalog).filter(([path, text]) => text === "" && path !== "nextStep.loading.detail"));
   assert.deepEqual(empty, []);
 });
 

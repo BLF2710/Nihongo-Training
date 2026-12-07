@@ -318,7 +318,17 @@ Added 2026-12-04. 24 scripts (A2–C1, one per unit), read aloud with browser vo
       today!" (it used to say Japanese on both courses).
 - [ ] **The Japanese course stays English** everywhere, menu included, even with VI chosen; switching back to English
       shows VI again.
-- [ ] **Only the dashboard, the menu and notifications change.** The other pages stay English for now.
+- [ ] **English lessons in Vietnamese** (level and topic-track lessons): the header line ("Tiếng Anh A2 · Unit 2 •
+      Bài 1"), the step name over the progress bar, every step heading (now "Luyện tập · Practice"), the buttons
+      (Tiếp tục, Quay lại, Câu tiếp theo, Xem điểm của tôi), "Đúng rồi!" / "Chưa đúng." with the English explanation, the
+      phone's conversation pages ("Câu 1–4"), the reading step's word panel, and the lesson-complete message (try one
+      that levels you up). Lesson content (titles, words, sentences, questions, grammar explanations) is unchanged, and
+      the grammar's own English / Tiếng Việt switch still works on its own. Fits 1366×768 and 390×844.
+- [ ] **With EN, lessons look exactly as before**, including "LEVEL UP! Level 2 → Level 3" on the Japanese lessons.
+- [ ] **Shared pieces on other English pages** (the word card on Vocabulary, a grammar point on Grammar, the reading
+      word panel, review questions) now follow the choice too; the rest of those pages is still English.
+- [ ] **Only the dashboard, the menu, notifications and lessons change.** The other pages stay English for now.
 - [ ] **Screen reader:** the switch reads as "English" / "Tiếng Việt" (pressed or not), and the Vietnamese text is
       read with a Vietnamese voice.
-- [ ] **Wording review by a native speaker:** `nihon-web/src/i18n/dashboard/vi.ts` `nihon-web/src/i18n/menu/vi.ts` and `nihon-web/src/i18n/notifications/vi.ts` are drafts.
+- [ ] **Wording review by a native speaker:** the `vi.ts` files in `nihon-web/src/i18n/`
+      (dashboard, menu, notifications, lesson) are drafts.
