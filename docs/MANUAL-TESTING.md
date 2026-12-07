@@ -246,3 +246,53 @@ Added 2026-12-04. 24 scripts (A2–C1, one per unit), read aloud with browser vo
       and lone trees, and shrubs (no stones), none standing on another, on a road or blocking the way out; the
       hills sit low in the distance.
 - [ ] **Performance.** The places still run smoothly on a laptop and a phone with the countryside drawn.
+
+## Island style on every island door's page
+
+- [ ] **Kana review** (`/review/hiragana`, `/review/katakana`): the Kana island banner, the indigo かな board, Chun's
+      note above the size choice; a whole review (questions, feedback, summary) still works and fits the screen.
+- [ ] **Japanese statistics** (`/statistics/japanese/…`): the Progress (Fuji) banner and the tatami 道場 board, Kurama's
+      note above the tabs; every tab, the kana filters and a character's details still work. The English view is unchanged.
+- [ ] **Empty screens on a board**: with no unit reached yet, Listening and Speaking (稽古 board), Unit review (庭 board)
+      and the mock exam, before its level or when it isn't available (道場 board), show their note pinned to the board.
+
+## English townsfolk portraits
+
+- [ ] **Talking to the townsfolk.** In the castle, the market square and the other English places, walk up to Sir
+      Edmund, Morwen, Wren, Bran and Kit: each talk panel shows their drawn portrait (smiling when they have news),
+      not an emoji. Check them in dark mode too.
+- [ ] **English lessons.** A lesson's welcome step and its "Well done" note after the challenge show Sir Edmund, not
+      Hakase the owl.
+- [ ] **Gallery.** `/dev/cast` (development only) shows the five townsfolk in all three moods.
+
+## The Katakana island's banner and the loanword market
+
+- [ ] **Banner.** `/katakana/loanwords` shows the Katakana island strip under the top bar (in Japanese and in English),
+      with Chun and Wren greeting together and "The island" taking you back to /katakana.
+- [ ] **Board.** The market sits on the blue-grey カタカナ board; Browse shows a theme's words in three lines each
+      (katakana and the hear button; English and romaji; Vietnamese and where it came from), and a whole theme fits at
+      1366×768. On a phone the words scroll inside the board. The quiz still works on the board.
+
+## Shorter headers (Listening, Speaking, Daily review)
+
+- [ ] **Listening / Speaking:** the title and level switch share a row; Listen & answer (or the speaking test) is a link
+      after the intro (the intro hides on a phone). The start screen fits 1366×768 with a unit reached.
+- [ ] **Daily review** fits 1366×768 before starting.
+
+## Statistics (after the split)
+
+- [ ] **Kana tab:** totals, the two script cards (choosing one changes the grid), the filters with their counts, a
+      character's dialog with ← / → (wrapping round), Escape and "Practice"; Review Hiragana/Katakana opens the review.
+- [ ] **English view:** totals, each game, recent games, and the empty state before any game.
+- [ ] **Errors:** with the server down, "Try Again" reloads; an expired session also offers "Go to Login".
+
+## Checked API responses (zod at the boundary)
+
+- [ ] **Real data still loads.** Signed in with a real account that has activity: Lessons (Japanese and English), the
+      Profile, Achievements, Friends, the mistake notebook (both courses), kana Practice, the daily review's summary and
+      every Statistics tab show your data as before. (Checked against a scratch API on 2026-12-07; worth a look on the
+      real database, where older rows exist.)
+- [ ] **A broken response shows a message.** With the API stopped mid-session, or returning errors, each of those pages
+      shows its own "could not be loaded" message with a retry, never a blank page.
+- [ ] **A page that still crashes** shows "This page hit rough water" with "Try again" and "Back to the map", and the
+      rest of the site keeps working once you navigate away.

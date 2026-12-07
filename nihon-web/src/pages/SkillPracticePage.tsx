@@ -24,9 +24,12 @@ const TAMA_SAYS: Record<Skill, string> = {
   listening: "Ears ready? Listen to each one as often as you like, then choose what you heard.",
   speaking: "Say each phrase out loud, clearly and at your own pace. I'm listening!",
 };
-const COPY: Record<Skill, { title: string; intro: string }> = {
-  listening: { title: "Listening", intro: "Hear words, sentences, and short dialogues from the units you have reached, then choose what you heard." },
-  speaking: { title: "Speaking", intro: "Say words, sentences, and dialogue replies from the units you have reached. Your speech is checked against the phrase." },
+/** Each skill's heading, what it practises, and the longer exercise for the same skill elsewhere on the island. */
+const COPY: Record<Skill, { title: string; intro: string; further: { to: string; label: string } }> = {
+  listening: { title: "Listening", intro: "Hear words, sentences, and short dialogues from the units you have reached, then choose what you heard.",
+    further: { to: "/listen-and-answer", label: "Whole conversations: Listen & answer" } },
+  speaking: { title: "Speaking", intro: "Say words, sentences, and dialogue replies from the units you have reached. Your speech is checked against the phrase.",
+    further: { to: "/speaking/test", label: "Answer in your own words: the speaking test (N3 and above)" } },
 };
 
 export default function SkillPracticePage({ skill }: { skill: Skill }) {
@@ -43,7 +46,7 @@ export default function SkillPracticePage({ skill }: { skill: Skill }) {
     return () => controller.abort();
   }, [retry]);
 
-  const { title, intro } = COPY[skill];
+  const { title, intro, further } = COPY[skill];
   // Only units with practice material are offered; a unit opens here at the same moment its lessons open.
   const level = useShownLevel(params.get("unit"));
   const course = (units ?? []).filter(unit => inLevel(level)(unit) && !unit.isPlaceholder && getSkillUnit(unit.id));
@@ -53,26 +56,17 @@ export default function SkillPracticePage({ skill }: { skill: Skill }) {
   const audioAvailable = supportsJapaneseSpeech();
   const canCheckSpeech = supportsSpeechRecognition();
 
-  return <div className="min-h-screen bg-gray-50 text-gray-900"><Navbar island={isStarted ? undefined : "practice"} /><main className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-6">
-    <div className="mt-6"><LevelSwitch level={level} /></div>
-    <h1 className="mt-3 text-3xl font-black">{title}</h1>
-    <p className="mt-2 text-gray-600">{intro}</p>
-    {skill === "listening" && <Link to="/listen-and-answer" className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-emerald-200 bg-white p-4 hover:border-emerald-400">
-      <span><span className="block font-bold text-gray-900">Listen & answer · conversations</span><span className="block text-sm text-gray-600">Hear a whole conversation or announcement from each unit, then answer exam-style questions on it.</span></span>
-      <span className="font-bold text-emerald-700">Open →</span>
-    </Link>}
-    {skill === "speaking" && <Link to="/speaking/test" className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-emerald-200 bg-white p-4 hover:border-emerald-400">
-      <span><span className="block font-bold text-gray-900">Speaking test · N3 and above</span><span className="block text-sm text-gray-600">Answer in your own words and get graded on task, grammar, vocabulary, pronunciation and fluency.</span></span>
-      <span className="font-bold text-emerald-700">Open →</span>
-    </Link>}
+  return <div className="min-h-screen bg-gray-50 text-gray-900"><Navbar island={isStarted ? undefined : "practice"} /><main className="mx-auto w-full max-w-4xl px-4 py-4 sm:px-6">
+    <div className="flex flex-wrap items-center justify-between gap-2"><h1 className="text-3xl font-black">{title}</h1><LevelSwitch level={level} /></div>
+    <p className="mt-1 text-gray-600"><span className="max-sm:hidden">{intro} </span><Link to={further.to} className="font-bold text-emerald-700 hover:underline focus-visible:outline-2 focus-visible:outline-emerald-600">{further.label} →</Link></p>
     {error && <p role="alert" className="mt-5 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">Your units could not be loaded. <button className="ml-2 font-bold underline" onClick={() => setRetry(value => value + 1)}>Retry</button></p>}
     {!units && !error && <p role="status" className="mt-5 text-gray-500">Loading your units…</p>}
-    {units && !cleared.length && <section className="mt-6 rounded-3xl border border-gray-200 bg-white p-6 sm:p-8">
+    {units && !cleared.length && <IslandBoard island="practice" className="mt-4"><section className={SHEET}>
       <h2 className="text-xl font-bold">No unit is open for {title.toLowerCase()} practice yet</h2>
       <GuideNote character="tama" className="mt-4"><p className="text-gray-600">A unit appears here as soon as you reach it on the Lessons page, with its own vocabulary, sentences, and dialogues.</p></GuideNote>
       <Link to="/lessons" className="mt-5 inline-block rounded-xl bg-emerald-600 px-5 py-3 font-bold text-white hover:bg-emerald-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600">Go to lessons →</Link>
-    </section>}
-    {material && !isStarted && <IslandBoard island="practice" className="mt-6"><SessionStart character="tama" heading={`${title} · Unit ${selected.number}`} startLabel="Start practice →" onStart={() => setIsStarted(true)} className={SHEET} options={<>
+    </section></IslandBoard>}
+    {material && !isStarted && <IslandBoard island="practice" className="mt-4"><SessionStart character="tama" heading={`${title} · Unit ${selected.number}`} startLabel="Start practice →" onStart={() => setIsStarted(true)} className={SHEET} options={<>
       <label className="block max-w-md text-sm font-bold text-gray-700">Choose a unit
         <select value={material.unitId} onChange={event => { setParams({ unit: event.target.value }); setRound(1); }} className="mt-2 w-full rounded-xl border border-gray-200 bg-white p-3 text-gray-900 focus:outline-2 focus:outline-emerald-600">
           {course.map(unit => <option key={unit.id} value={unit.id} disabled={!unit.allowed}>Unit {unit.number}: {unit.title}{unit.allowed ? "" : ` — 🔒 ${unit.reasons.join(" + ")}`}</option>)}
@@ -86,7 +80,7 @@ export default function SkillPracticePage({ skill }: { skill: Skill }) {
     </>}>
       <p>{TAMA_SAYS[skill]}</p>
     </SessionStart></IslandBoard>}
-    {material && isStarted && <IslandBoard island="practice" className="mt-6">
+    {material && isStarted && <IslandBoard island="practice" className="mt-4">
       <p className="board-label flex flex-wrap items-center justify-between gap-2 text-sm font-semibold"><span>Unit {selected.number} · {SKILL_SECTIONS.find(item => item.key === section)?.label}</span>
         <button onClick={() => setIsStarted(false)} className="font-bold text-emerald-700 underline">Change unit or practice</button></p>
   <PracticeRound key={`${skill}:${material.unitId}:${section}:${round}`} skill={skill} unit={material} section={section} canCheckSpeech={canCheckSpeech} onRestart={() => setRound(value => value + 1)} />

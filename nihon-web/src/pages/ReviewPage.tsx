@@ -2,6 +2,8 @@ import { useActivity, useActivityState } from "../context/ActivityContext";
 import { useRef, useState } from "react";
 
 import Navbar from "../components/Navbar";
+import { GuideNote } from "../components/cast/GuideNote";
+import { IslandBoard, SHEET } from "../components/theme/IslandBoard";
 import QuizChoices from "../components/QuizChoices";
 import { submitKanaAnswer } from "../api/quiz";
 import { fetchStatistics } from "../api/statistics";
@@ -73,23 +75,26 @@ export default function ReviewPage({ script }: { script: KanaScript }) {
   const learning = latest?.filter(c => reviewed.has(c.id) && c.status === "learning");
 
   return <div className="min-h-screen bg-gray-50 text-gray-900">
-    <Navbar />
-    <main className="max-w-4xl mx-auto px-4 py-8 sm:py-12">
-
-      <h1 className="text-3xl font-bold mt-5 mb-6">{title} Review</h1>
-      {phase === "quiz" && <button className={`${button} mb-5`} disabled={busy} onClick={() => void start()}>Start new Review</button>}
-      <section className="bg-white border border-gray-200 rounded-2xl shadow-sm p-6 sm:p-8">
+    <Navbar island="kana" />
+    <main className="max-w-4xl mx-auto px-4 py-6 sm:px-6">
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <h1 className="text-3xl font-bold">{title} Review</h1>
+        {phase === "quiz" && <button className={`${button} bg-white`} disabled={busy} onClick={() => void start()}>Start new Review</button>}
+      </div>
+      <IslandBoard island="kana">
+      <section className={SHEET}>
         {error && <p role="alert" className="mb-5 rounded-xl bg-red-50 text-red-700 p-4">{error}</p>}
         {phase === "setup" && <>
+          <GuideNote character="chun" className="mb-5"><p>Chun! Let's go over the {title.toLowerCase()} you're still learning, with a few new and mastered ones mixed in.</p></GuideNote>
           <h2 className="text-xl font-semibold mb-4">How many characters do you want to review?</h2>
           <div className="flex flex-wrap gap-3">{REVIEW_SIZES.map(n => <button key={n} disabled={busy} aria-pressed={size === n} onClick={() => setSize(n)} className={`${button} ${size === n ? "bg-emerald-100 border-emerald-500" : ""}`}>{n}</button>)}</div>
-          <p className="text-gray-500 my-5">Focus on Learning characters, with a few Untested and Mastered characters. Answers count toward your existing Speed Quiz statistics.</p>
-          <button className={button} disabled={busy} onClick={() => void start()}>{busy ? "Loading…" : "Start Review"}</button>
+          <p className="text-gray-500 my-4">Answers count toward your existing Speed Quiz statistics.</p>
+          <button className={`${button} border-emerald-600 bg-emerald-600 text-white hover:bg-emerald-700`} disabled={busy} onClick={() => void start()}>{busy ? "Loading…" : "Start Review"}</button>
         </>}
         {phase === "quiz" && question && <>
           <p className="text-gray-500 text-center">Question {index + 1} / {questions.length}</p>
           <progress className="w-full mt-3 accent-emerald-500" value={answers.length} max={questions.length} aria-label="Review progress" />
-          <div lang="ja" className="text-center text-7xl sm:text-8xl py-10">{question.character.kana}</div>
+          <div lang="ja" className="text-center text-7xl sm:text-8xl py-6">{question.character.kana}</div>
           <h2 className="text-center font-semibold mb-5">Which romaji matches this character?</h2>
           <QuizChoices choices={question.choices} selected={selected} disabled={selected !== null || busy} onChoose={choice => void answer(choice)} />
           <div aria-live="polite" className="mt-5">
@@ -100,13 +105,14 @@ export default function ReviewPage({ script }: { script: KanaScript }) {
         </>}
         {phase === "summary" && <>
           <h2 className="text-2xl font-bold mb-5">Review Summary</h2>
-          <dl className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6">{[["Questions reviewed", answers.length], ["Correct", correct], ["Wrong", answers.length - correct], ["Accuracy", `${Math.round(correct / answers.length * 100)}%`]].map(([label, value]) => <div key={label} className="bg-gray-50 rounded-xl p-4"><dt className="text-sm text-gray-500">{label}</dt><dd className="text-2xl font-bold">{value}</dd></div>)}</dl>
+          <dl className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6">{[["Questions reviewed", answers.length], ["Correct", correct], ["Wrong", answers.length - correct], ["Accuracy", `${Math.round(correct / answers.length * 100)}%`]].map(([label, value]) => <div key={label} className="bg-white/70 rounded-xl p-4"><dt className="text-sm text-gray-500">{label}</dt><dd className="text-2xl font-bold">{value}</dd></div>)}</dl>
           {busy && <p role="status">Loading updated character progress…</p>}
           {latest && <div className="space-y-4 mb-6"><div><h3 className="font-semibold">Characters that reached Mastered</h3><p lang="ja" className="text-2xl mt-2">{newlyMastered?.map(c => c.kana).join(" · ") || "None this session"}</p></div><div><h3 className="font-semibold">Characters still Learning</h3><p lang="ja" className="text-2xl mt-2">{learning?.map(c => c.kana).join(" · ") || "None this session"}</p></div></div>}
           {error && <button className={button} disabled={busy} onClick={() => void refreshSummary()}>Retry loading progress</button>}
           <div className="flex flex-wrap gap-3 mt-5"><button className={button} disabled={busy} onClick={() => { guard.current = false; setPhase("setup"); setError(""); }}>Review Again</button></div>
         </>}
       </section>
+      </IslandBoard>
     </main>
   </div>;
 }

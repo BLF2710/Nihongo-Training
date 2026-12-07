@@ -1,14 +1,24 @@
+import { z } from "zod";
 import api from "./axios";
+import { numeric, parseResponse } from "./responses";
 
 export type FriendshipState = "self" | "friends" | "outgoing" | "incoming" | "none";
-export type Person = { username: string; displayName: string; /** Profile picture address, when the API includes it. */ avatar?: string | null };
-export type Friend = Person & {
-  since: string;
+const personSchema = z.object({
+  username: z.string(), displayName: z.string(),
+  /** Profile picture address, when the API includes it. */
+  avatar: z.string().nullish(),
+});
+const friendSchema = personSchema.extend({
+  since: z.string(),
   /** Days in a row you both studied, and whether they're studying right now (only if they chose to show it). */
-  progress: { level: number; currentStreak: number; activeToday: boolean; friendStreak: number; studyingNow: boolean } | null;
-};
-export type FriendRequest = Person & { id: number; sentAt: string };
-export type FriendLists = { friends: Friend[]; incoming: FriendRequest[]; outgoing: FriendRequest[] };
+  progress: z.object({ level: numeric, currentStreak: numeric, activeToday: z.boolean(), friendStreak: numeric, studyingNow: z.boolean() }).nullable(),
+});
+const friendRequestSchema = personSchema.extend({ id: numeric, sentAt: z.string() });
+const friendListsSchema = z.object({ friends: z.array(friendSchema), incoming: z.array(friendRequestSchema), outgoing: z.array(friendRequestSchema) });
+export type Person = z.infer<typeof personSchema>;
+export type Friend = z.infer<typeof friendSchema>;
+export type FriendRequest = z.infer<typeof friendRequestSchema>;
+export type FriendLists = z.infer<typeof friendListsSchema>;
 export type ProfileVisibility = "private" | "friends" | "public";
 export type PublicProfile = Person & {
   joinedAt: string; visibility: ProfileVisibility; visible: boolean; canRequest: boolean;
@@ -34,7 +44,7 @@ type Change = { state: FriendshipState; requestId?: number; person?: Person };
 export type LeaderboardEntry = Person & { self: boolean; weeklyXp: number; weeklyLessons: number; currentStreak: number; activeToday: boolean };
 export type Leaderboard = { period: { from: string; to: string }; entries: LeaderboardEntry[]; hidden: number };
 export const fetchLeaderboard = async (signal?: AbortSignal) => (await api.get<Leaderboard>("/friends/leaderboard", { signal })).data;
-export const fetchFriends = async (signal?: AbortSignal) => (await api.get<FriendLists>("/friends", { signal })).data;
+export const fetchFriends = async (signal?: AbortSignal) => parseResponse(friendListsSchema, (await api.get<unknown>("/friends", { signal })).data, "/friends");
 export const sendFriendRequest = async (username: string) => (await api.post<Change>("/friends/requests", { username })).data;
 export const answerFriendRequest = async (id: number, accept: boolean) => (await api.put<Change>(`/friends/requests/${id}`, { accept })).data;
 export const cancelFriendRequest = async (id: number) => (await api.delete<Change>(`/friends/requests/${id}`)).data;

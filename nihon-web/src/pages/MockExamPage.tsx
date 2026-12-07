@@ -13,7 +13,7 @@ import { isCourseLevel, levelOfId, useCourseLevel } from "../lib/courseLevel";
 import { climbedShare, resultShare, trailStations } from "../lib/fujiTrail";
 import { GuideNote } from "../components/cast/GuideNote";
 import { FujiTrail } from "../components/exam/FujiTrail";
-import { IslandBoard } from "../components/theme/IslandBoard";
+import { IslandBoard, SHEET } from "../components/theme/IslandBoard";
 
 const primary = "rounded-xl bg-emerald-600 px-5 py-3 font-bold text-white hover:bg-emerald-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 disabled:cursor-not-allowed disabled:opacity-50";
 const button = "rounded-xl border border-gray-200 bg-white px-5 py-3 font-semibold hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-emerald-600";
@@ -57,19 +57,19 @@ export default function MockExamPage() {
 
   return <div className="min-h-screen bg-gray-50 text-gray-900"><Navbar island={isClimbing ? undefined : "fuji"} /><main className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-6">
     <h1 className="mt-6 text-3xl font-black">{level} mock exam</h1>
-    {!exam ? <section className="mt-6">
+    {!exam ? <IslandBoard island="fuji" className="mt-6"><section className={SHEET}>
       <GuideNote character="kurama" mood="worried"><p className="text-gray-600">The {level} mock exam is not available yet. It arrives together with the level's units.</p></GuideNote>
       <Link to="/levels?next=/mock-exam" className={`${primary} mt-5 inline-block`}>Choose another level →</Link>
-    </section> : <>
+    </section></IslandBoard> : <>
       {error && <p role="alert" className="mt-5 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">Your units could not be loaded. <button className="ml-2 font-bold underline" onClick={() => setRetry(value => value + 1)}>Retry</button></p>}
       {!units && !error && <p role="status" className="mt-5 text-gray-500">Loading your units…</p>}
-      {units && !levelReached(course) && <section className="mt-6">
+      {units && !levelReached(course) && <IslandBoard island="fuji" className="mt-6"><section className={SHEET}>
         <GuideNote character="kurama">
           <p className="font-bold">🔒 The mock exam opens when you reach the last unit of {level}.</p>
           <p className="mt-1 text-gray-600">It covers every unit of the level, so it is best taken at the end. The mountain will wait.</p>
         </GuideNote>
         <Link to="/lessons" className={`${primary} mt-5 inline-block`}>Go to lessons →</Link>
-      </section>}
+      </section></IslandBoard>}
       {units && levelReached(course) && <Exam key={exam.id} exam={exam} onClimbingChange={setIsClimbing} />}
     </>}
   </main></div>;

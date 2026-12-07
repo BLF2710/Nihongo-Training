@@ -94,7 +94,7 @@ function LessonSteps({ lesson }: { lesson: EnglishLesson }) {
     {error && <p role="alert" className="mt-3 rounded-xl bg-red-50 p-4 text-sm text-red-800">{error}</p>}
     {notice && <p role="status" className="mt-4 rounded-xl bg-indigo-50 p-4 text-center font-black text-indigo-800">🎉 {notice}</p>}
     <section className="mt-3 rounded-2xl border border-gray-200 bg-white p-3 shadow-sm sm:p-5">
-      {shown === "Welcome" && <div><Portrait character="hakase" mood="happy" /><h2 className="mt-3 text-2xl font-black">In this lesson</h2>
+      {shown === "Welcome" && <div><Portrait character="knight" mood="happy" /><h2 className="mt-3 text-2xl font-black">In this lesson</h2>
         <ul className="mt-3 space-y-1 text-gray-700">{lesson.objectives.map(objective => <li key={objective}>✓ {objective}</li>)}</ul></div>}
       {(shown === "Vocabulary" || shown === "Useful words") && <VocabularyStep words={lesson.vocabulary} />}
       {shown === "Reading" && lesson.reading && <ReadingStep reading={lesson.reading} vocabulary={lesson.vocabulary} />}

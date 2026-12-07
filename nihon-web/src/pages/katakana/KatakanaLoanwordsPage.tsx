@@ -1,5 +1,7 @@
 import { useState } from "react";
 import Navbar from "../../components/Navbar";
+import { KatakanaStrip } from "../../components/islandMap/KatakanaStrip";
+import { IslandBoard } from "../../components/theme/IslandBoard";
 import { useActivityTitle } from "../../context/ActivityContext";
 import { LOANWORDS, LOANWORD_THEMES } from "../../data/katakana/loanwords";
 import { isRightChoice, loanwordRound, wordsOfTheme } from "../../lib/katakana/loanwordQuiz";
@@ -28,22 +30,25 @@ export default function KatakanaLoanwordsPage() {
   const [theme, setTheme] = useState<LoanwordTheme>(FIRST_THEME);
   const [quizTheme, setQuizTheme] = useState<QuizTheme>(null);
 
-  return <div className="flex h-dvh flex-col bg-gray-50 text-gray-900"><Navbar back={{ to: "/katakana" }} />
+  return <div className="flex h-dvh flex-col bg-gray-50 text-gray-900"><Navbar back={{ to: "/katakana" }} banner={<KatakanaStrip />} />
     <main className="mx-auto flex min-h-0 w-full max-w-5xl flex-1 flex-col px-4 pb-4 pt-3 sm:px-6">
+      <IslandBoard island="katakana" className="flex min-h-0 flex-1 flex-col">
+      <div className="notice-sheet px-4 pb-1 pt-4">
       <header className="flex flex-wrap items-center justify-between gap-2">
-        <h1 className="text-xl font-black sm:text-2xl">The loanword market <span lang="ja" className="text-base font-bold text-gray-500">がいらいご</span></h1>
+        <h1 className="text-xl font-black sm:text-2xl">The loanword market <span lang="ja" className="whitespace-nowrap text-base font-bold text-gray-500">がいらいご</span></h1>
         <div role="tablist" aria-label="Browse or quiz" className="flex gap-1 rounded-xl bg-gray-100 p-1">
           <button type="button" role="tab" aria-selected={tab === "browse"} onClick={() => setTab("browse")} className={segment(tab === "browse")}>Browse</button>
           <button type="button" role="tab" aria-selected={tab === "quiz"} onClick={() => setTab("quiz")} className={segment(tab === "quiz")}>Quiz</button>
         </div>
       </header>
-      <p className="mt-1 text-sm text-gray-600 max-sm:hidden">Words Japanese borrowed from other languages are written in katakana. Some were made in Japan and mean something new.</p>
       {tab === "browse"
         ? <ThemeChips key="browse" label="Theme" chosen={theme} onChoose={chosen => { if (chosen) setTheme(chosen); }} />
         : <ThemeChips key="quiz" label="Quiz on" chosen={quizTheme} onChoose={setQuizTheme} allLabel="Every word" />}
+      </div>
       <div role="tabpanel" className="mt-3 min-h-0 flex-1">
         {tab === "browse" ? <WordGrid words={wordsOfTheme(LOANWORDS, theme)} /> : <QuizRound key={quizTheme ?? "all"} words={wordsOfTheme(LOANWORDS, quizTheme)} />}
       </div>
+      </IslandBoard>
     </main>
   </div>;
 }
@@ -60,16 +65,15 @@ function ThemeChips({ label, chosen, onChoose, allLabel }: ThemeChipsProps) {
 
 /** A theme's words, each with its katakana, romaji and meaning, and a button to hear it. */
 function WordGrid({ words }: { words: readonly Loanword[] }) {
-  return <ul className="grid h-full auto-rows-fr grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3">
-    {words.map(word => <li key={word.katakana} className="flex min-h-0 flex-col justify-center overflow-hidden rounded-2xl border border-gray-200 bg-white px-3 py-1.5 shadow-sm sm:py-2">
+  return <ul className="grid h-full auto-rows-[1fr] grid-cols-2 gap-2 overflow-y-auto sm:grid-cols-3 sm:gap-3">
+    {words.map(word => <li key={word.katakana} className="flex flex-col justify-center rounded-2xl border border-gray-200 bg-white px-3 py-1.5 shadow-sm sm:py-2">
       <div className="flex items-start justify-between gap-1">
         <span lang="ja" className="text-lg font-black leading-tight wrap-anywhere sm:text-2xl">{word.katakana}</span>
         <HearButton word={word} />
       </div>
-      <span className="text-xs text-gray-500">{word.romaji}</span>
-      <span lang="en-GB" className="font-bold">{word.english}</span>
-      <span lang="vi" className="text-xs text-gray-600 sm:text-sm">{word.vietnamese}</span>
-      {hasTellingOrigin(word) && <span className="text-xs text-gray-500 max-sm:hidden">from <span lang="en">{word.origin}</span></span>}
+      <p><span lang="en-GB" className="font-bold">{word.english}</span> <span className="text-xs text-gray-500">{word.romaji}</span></p>
+      <p className="text-xs text-gray-600 sm:text-sm"><span lang="vi">{word.vietnamese}</span>
+        {hasTellingOrigin(word) && <span className="text-gray-500 max-sm:hidden"> · from <span lang="en">{word.origin}</span></span>}</p>
     </li>)}
   </ul>;
 }

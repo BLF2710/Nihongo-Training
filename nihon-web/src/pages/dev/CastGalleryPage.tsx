@@ -1,6 +1,7 @@
 import { GuideNote, Portrait } from "../../components/cast/GuideNote";
 import { FujiTrail } from "../../components/exam/FujiTrail";
 import { CAST } from "../../lib/cast";
+import { TOWNSFOLK } from "../../lib/englishTown/townsfolk";
 import { trailStations } from "../../lib/fujiTrail";
 import type { Mood } from "../../lib/cast";
 
@@ -19,6 +20,12 @@ export default function CastGalleryPage() {
       <p className="font-bold">{character.name} <span className="font-normal text-gray-500">· {character.island}</span></p>
       <div className="mt-3 flex gap-3">{MOODS.map(mood => <Portrait key={mood} character={character.id} mood={mood} />)}</div>
     </li>)}</ul>
+    <h2 className="mt-10 text-xl font-black">English townsfolk</h2>
+    <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{Object.values(TOWNSFOLK).map(person => <li key={person.id} className="rounded-2xl border border-gray-200 bg-white p-4">
+      <p className="font-bold">{person.name} <span className="font-normal text-gray-500">· {person.role}</span></p>
+      <div className="mt-3 flex gap-3">{MOODS.map(mood => <Portrait key={mood} character={person.id} mood={mood} />)}</div>
+    </li>)}</ul>
+    <GuideNote character="knight" mood="happy" className="mt-8 max-w-xl"><p>Welcome to the castle. Your next lesson awaits.</p></GuideNote>
     <GuideNote character="zen" className="mt-8 max-w-xl"><p>The garden is raked. Nothing to review right now.</p></GuideNote>
     <h2 className="mt-10 text-xl font-black">Fuji climb</h2>
     <div className="mt-4 space-y-4">{CLIMBS.map(climbed => <FujiTrail key={climbed} stations={stationsAt(climbed)} climbed={climbed} label={`Climbed ${climbed * 100}%`} className="aspect-[35/9] rounded-2xl border border-gray-200" />)}</div>

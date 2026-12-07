@@ -1,11 +1,11 @@
 import type { ReactNode } from "react";
-import type { CharacterId } from "../../lib/cast";
+import type { SpeakerId } from "../../lib/cast";
 import { GuideNote } from "./GuideNote";
 
 const primary = "rounded-xl bg-emerald-600 px-6 py-3 font-bold text-white hover:bg-emerald-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 disabled:cursor-not-allowed disabled:opacity-50";
 
 type SessionStartProps = {
-  character: CharacterId; heading: string; startLabel: string; onStart: () => void;
+  character: SpeakerId; heading: string; startLabel: string; onStart: () => void;
   /** What the island's character says about the session ahead. */
   children: ReactNode;
   /** Choices made before starting (a unit, a kind of practice), shown above the start button. */

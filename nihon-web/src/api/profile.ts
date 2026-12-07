@@ -1,30 +1,36 @@
+import { z } from "zod";
 import api from "./axios";
+import { maybe, numeric, parseResponse } from "./responses";
 
-export type Profile = {
-  username: string; display_name: string; email?: string; email_verified_at?: string | null; bio: string;
+const visibilitySchema = z.enum(["private", "friends", "public"]);
+const friendRequestsSchema = z.enum(["everyone", "nobody"]);
+const profileSchema = z.object({
+  username: z.string(), display_name: z.string(), email: maybe(z.string()), email_verified_at: z.string().nullish(), bio: z.string(),
   /** The uploaded picture's address on the API (see lib/avatar.ts), or null. */
-  avatar: string | null;
-  learning_language: string; native_language?: string | null; learning_goal: string | null; daily_goal: number;
-  profile_visibility: "private" | "friends" | "public"; friend_requests?: "everyone" | "nobody";
-  xp: number; level: number; rank: string; lessons_completed: number;
+  avatar: z.string().nullable(),
+  learning_language: z.string(), native_language: z.string().nullish(), learning_goal: z.string().nullable(), daily_goal: numeric,
+  profile_visibility: visibilitySchema, friend_requests: maybe(friendRequestsSchema),
+  xp: numeric, level: numeric, rank: z.string(), lessons_completed: numeric,
   /** Days in a row with learning work, counting today or yesterday; 0 once a day is missed. */
-  current_streak: number; longest_streak?: number; active_today?: boolean; time_zone?: string;
-  achievements_count: number; achievements: { id: string; title: string; description: string; icon?: string; earned_at?: string }[];
-  xpProgress: { currentLevelXp: number; nextLevelXp: number; progressXp: number; progressPercent: number };
+  current_streak: numeric, longest_streak: maybe(numeric), active_today: maybe(z.boolean()), time_zone: maybe(z.string()),
+  achievements_count: numeric,
+  achievements: z.array(z.object({ id: z.string(), title: z.string(), description: z.string(), icon: maybe(z.string()), earned_at: maybe(z.string()) })),
+  xpProgress: z.object({ currentLevelXp: numeric, nextLevelXp: numeric, progressXp: numeric, progressPercent: numeric }),
   /** How this account can sign in. */
-  sign_in?: { password: boolean; google: { email: string } | null };
-};
+  sign_in: maybe(z.object({ password: z.boolean(), google: z.object({ email: z.string() }).nullable() })),
+});
+export type Profile = z.infer<typeof profileSchema>;
 export type ProfileUpdate = {
   displayName: string; bio: string; learningLanguage: string; learningGoal: string;
   dailyGoal: number; profileVisibility: Profile["profile_visibility"]; nativeLanguage: string; friendRequests: "everyone" | "nobody";
 };
 
 export async function fetchProfile(signal?: AbortSignal) {
-  return (await api.get<Profile>("/profile/me", { signal })).data;
+  return parseResponse(profileSchema, (await api.get<unknown>("/profile/me", { signal })).data, "/profile/me");
 }
 
 export async function updateProfile(update: ProfileUpdate) {
-  return (await api.put<Profile>("/profile/me", update)).data;
+  return parseResponse(profileSchema, (await api.put<unknown>("/profile/me", update)).data, "/profile/me");
 }
 
 /** Saves the browser's IANA time zone, which decides when a learner's day starts for streaks. */

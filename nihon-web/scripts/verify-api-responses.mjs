@@ -1,0 +1,30 @@
+// Checking API responses at the boundary (src/api/responses.ts): numbers sent as text, fields left out or null, and the
+// typed error a page shows instead of crashing. Run with --experimental-strip-types (see package.json).
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { z } from "zod";
+import { InvalidResponseError, maybe, numeric, parseResponse } from "../src/api/responses.ts";
+
+const unitSchema = z.object({ number: numeric, title: z.string(), assessmentId: maybe(z.string()), lessons: z.array(z.string()) });
+
+test("a number the database sent as text (COUNT, SUM, BIGSERIAL) reads as a number", () => {
+  assert.equal(parseResponse(numeric, "42", "/test"), 42);
+  assert.equal(parseResponse(numeric, 7, "/test"), 7);
+});
+
+test("text that isn't a number is not taken for one", () => {
+  assert.throws(() => parseResponse(numeric, "", "/test"), InvalidResponseError);
+  assert.throws(() => parseResponse(numeric, "12 cards", "/test"), InvalidResponseError);
+});
+
+test("a field left out or sent as null reads as not there", () => {
+  const leftOut = parseResponse(unitSchema, { number: 1, title: "Greetings", lessons: [] }, "/units");
+  const sentAsNull = parseResponse(unitSchema, { number: 1, title: "Greetings", assessmentId: null, lessons: [] }, "/units");
+  assert.equal(leftOut.assessmentId, undefined);
+  assert.equal(sentAsNull.assessmentId, undefined);
+});
+
+test("an empty response is a typed error naming the endpoint and the missing fields, not a crash later on", () => {
+  assert.throws(() => parseResponse(unitSchema, {}, "/units"), (error) =>
+    error instanceof InvalidResponseError && error.endpoint === "/units" && error.issues.includes("lessons"));
+});

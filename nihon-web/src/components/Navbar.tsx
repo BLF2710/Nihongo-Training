@@ -1,6 +1,7 @@
 import BackButton from "./BackButton";
 import type { BackTarget } from "./BackButton";
 import { useEffect, useState } from "react";
+import type { ReactNode } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext";
 import { clearSession, getToken, getUserEmail, getUserName, isAdmin } from "../lib/authStorage";
@@ -26,8 +27,9 @@ const WALKING_PATH_PREFIXES = ["/wilds/", "/islands/", "/sail/"];
 const hasBackButton = (pathname: string) => !PATHS_WITHOUT_BACK_BUTTON.includes(pathname) && !WALKING_PATH_PREFIXES.some(prefix => pathname.startsWith(prefix));
 
 /** `back` gives the Back button a fixed destination instead of the previous page in history. `island` shows that
- *  island's strip on a page that has none of its own, such as the start screen before a practice session. */
-export default function Navbar({ back, island }: { back?: BackTarget; island?: IslandId } = {}) {
+ *  island's strip on a page that has none of its own, such as the start screen before a practice session. `banner` is
+ *  shown there instead, in either language, by a place that is on neither side's map (the Katakana island). */
+export default function Navbar({ back, island, banner }: { back?: BackTarget; island?: IslandId; banner?: ReactNode } = {}) {
   const navigate = useNavigate();
   const location = useLocation();
   const { language, supportedLanguages } = useLanguage();
@@ -103,7 +105,7 @@ export default function Navbar({ back, island }: { back?: BackTarget; island?: I
           </div>
         </div>
       </header>
-      {token && !isAdmin() && language === "japanese" && <IslandStrip island={island} />}
+      {token && !isAdmin() && (banner ?? (language === "japanese" && <IslandStrip island={island} />))}
 
       {token && profileOpen && <div className="fixed top-16 right-4 sm:right-6 z-50 w-72 bg-white border border-gray-200 rounded-2xl shadow-xl p-4">
         <div className="flex items-center gap-3">

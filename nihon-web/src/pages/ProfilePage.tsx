@@ -28,7 +28,9 @@ function ProfileView() {
   const [profile, setProfile] = useState<Profile | null>(null); const [message, setMessage] = useState("");
   const load = async () => { try { const data = await fetchProfile(); setProfile(data); saveUserName(data.display_name || data.username); saveUserHandle(data.username); saveUserAvatar(data.avatar); } catch { setMessage("Could not load your account."); } };
   useEffect(() => { void load(); }, []);
-  if (!profile) return <div className="min-h-screen bg-gray-50"><Navbar /><main className="max-w-5xl mx-auto p-8"><p>{message || "Loading profile…"}</p></main></div>;
+  if (!profile) return <div className="min-h-screen bg-gray-50"><Navbar /><main className="max-w-5xl mx-auto p-8">{message
+    ? <p role="alert">{message} <button className="ml-2 font-bold underline" onClick={() => { setMessage(""); void load(); }}>Try again</button></p>
+    : <p role="status">Loading profile…</p>}</main></div>;
   return <div className="flex min-h-screen flex-col bg-gray-50"><Navbar /><div className="relative isolate flex-1 overflow-hidden"><JapaneseRoom /><RoomTraveller /><main className="relative max-w-5xl mx-auto px-4 sm:px-6 py-10 xl:max-w-4xl"><><section className="room-panel relative p-6">
       <div className="flex items-start gap-5 pr-12 sm:pr-32">
         <div className="flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-full bg-indigo-600 text-3xl font-black text-white">{profile.avatar ? <img src={avatarUrl(profile.avatar)} alt="" className="h-full w-full object-cover" /> : profile.display_name.charAt(0)}</div>

@@ -53,13 +53,13 @@ export default function SrsReviewPage() {
 
   const current = session?.cards[session.position];
   const isReviewing = Boolean(current) && isStarted;
-  return <div className="min-h-screen bg-gray-50 text-gray-900"><Navbar island={isReviewing ? undefined : "review"} /><main className="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6">
-    <div className="mt-4 flex flex-wrap items-baseline justify-between gap-2"><h1 className="text-3xl font-black">Daily review</h1>
+  return <div className="min-h-screen bg-gray-50 text-gray-900"><Navbar island={isReviewing ? undefined : "review"} /><main className="mx-auto w-full max-w-3xl px-4 py-4 sm:px-6">
+    <div className="flex flex-wrap items-baseline justify-between gap-2"><h1 className="text-3xl font-black">Daily review</h1>
       <Link to="/srs/deck" className={`text-sm font-semibold text-emerald-700 hover:underline ${focus}`}>Your deck →</Link></div>
     <p className="mt-1 text-gray-600">Words and kanji from your completed lessons come back just before you would forget them.</p>
     {loadError && <p role="alert" className="mt-5 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">{loadError} <button className="ml-2 font-bold underline" onClick={() => setRetry(value => value + 1)}>Retry</button></p>}
     {!session && !loadError && <p role="status" className="mt-6 text-gray-500">Loading your reviews…</p>}
-    {session && <IslandBoard island="review" className="mt-6">
+    {session && <IslandBoard island="review" className="mt-4">
     {!current && <Finished session={session} onReviewAhead={next => { setSession(next); setIsStarted(true); }} />}
     {current && !isStarted && <SessionStart character="zen" heading="Today's review" startLabel="Begin review →" onStart={() => setIsStarted(true)} className={card}>
       <p className="font-semibold">{session.cards.length} {session.cards.length === 1 ? "card is" : "cards are"} waiting in the garden today.</p>

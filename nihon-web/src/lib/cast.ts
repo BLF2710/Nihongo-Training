@@ -1,4 +1,6 @@
 import type { IslandId } from "./islandMap.ts";
+import { introduceTownsperson, TOWNSFOLK } from "./englishTown/townsfolk.ts";
+import type { TownsfolkId } from "./englishTown/townsfolk.ts";
 
 /** The island cast: one character per island, who speaks on that island's pages (components/cast). */
 export type CharacterId = "kon" | "hakase" | "tama" | "pon" | "zen" | "tsuru" | "chun" | "kurama" | "hato" | "sensei" | "momo";
@@ -27,3 +29,13 @@ export function characterOf(island: IslandId): Character {
 
 /** "Zen, the garden monk": how a character is introduced beside what they say. */
 export const introduce = ({ name, role }: Character) => `${name}, ${role}`;
+
+/** Whoever speaks on a page: one of the Japanese islands' cast, or one of the English isle's townsfolk. */
+export type SpeakerId = CharacterId | TownsfolkId;
+
+const isCastMember = (speaker: SpeakerId): speaker is CharacterId => speaker in CAST;
+
+/** "Sir Edmund, the castle knight", "Zen, the garden monk": how a speaker is introduced beside what they say. */
+export function introduceSpeaker(speaker: SpeakerId): string {
+  return isCastMember(speaker) ? introduce(CAST[speaker]) : introduceTownsperson(TOWNSFOLK[speaker]);
+}

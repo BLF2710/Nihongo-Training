@@ -23,6 +23,7 @@ import EnglishArcadePage from "./pages/EnglishArcadePage";
 import JapaneseHelloLessonPage from "./pages/JapaneseHelloLessonPage";
 import ProfilePage from "./pages/ProfilePage";
 import HiraganaLearningPage from "./pages/HiraganaLearningPage";
+import { PageErrorBoundary } from "./components/PageErrorBoundary";
 import ActivitySessionBoundary from "./components/ActivitySessionBoundary";
 import SiteGate from "./components/SiteGate";
 import XpToast from "./components/XpToast";
@@ -110,7 +111,7 @@ function App() {
       <BrowserRouter>
         <StudyTimeTracker />
         <XpToast />
-        <SiteGate><ActivitySessionBoundary><Routes>
+        <SiteGate><ActivitySessionBoundary><PageErrorBoundary><Routes>
           <Route path="/admin/*" element={<ProtectedRoute><Suspense fallback={<p role="status" className="mx-auto max-w-lg p-8">Loading admin…</p>}><AdminPage /></Suspense></ProtectedRoute>} />
           {/* The island map is the home page now; old links and bookmarks to /map still find it. */}
           <Route path="/map" element={<Navigate to="/" replace />} />
@@ -202,7 +203,7 @@ function App() {
           <Route path="/learn/katakana" element={signedIn(<HiraganaLearningPage key="katakana" script="katakana" />)} />
           <Route path="/learn/katakana/:characterId" element={signedIn(<HiraganaLearningPage key="katakana" script="katakana" />)} />
           <Route path="/" element={<LearnerRoute><HomePage /></LearnerRoute>} />
-        </Routes></ActivitySessionBoundary></SiteGate>
+        </Routes></PageErrorBoundary></ActivitySessionBoundary></SiteGate>
       </BrowserRouter>
       </KeptScenesProvider>
     </LanguageProvider>

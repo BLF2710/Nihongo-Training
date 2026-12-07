@@ -20,7 +20,7 @@ import type { ReviewItem } from "../lib/reviewSession";
 import type { ListeningExercise } from "../lib/skillRounds";
 import { supportsJapaneseSpeech } from "../services/japaneseSpeech";
 import { supportsSpeechRecognition } from "../services/japaneseSpeechRecognition";
-import { IslandBoard } from "../components/theme/IslandBoard";
+import { IslandBoard, SHEET } from "../components/theme/IslandBoard";
 
 const button = "rounded-xl border border-gray-200 bg-white px-5 py-3 font-semibold hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-emerald-600 disabled:cursor-not-allowed disabled:opacity-50";
 const primary = "rounded-xl bg-emerald-600 px-5 py-3 font-bold text-white hover:bg-emerald-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 disabled:cursor-not-allowed disabled:opacity-50";
@@ -78,7 +78,7 @@ export default function UnitReviewPage() {
     <p className="mt-2 text-gray-600">A mixed set for one unit: question-bank questions, word games, vocabulary, listening, and speaking.</p>
     {unitsError && <p role="alert" className="mt-5 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">Your units could not be loaded. <button className="ml-2 font-bold underline" onClick={() => setRetry(value => value + 1)}>Retry</button></p>}
     {!units && !unitsError && <p role="status" className="mt-5 text-gray-500">Loading your units…</p>}
-    {units && !selected && <GuideNote character="zen" className="mt-6"><p className="text-gray-600">No unit is open for review yet. A unit appears here as soon as you reach it on the Lessons page.</p></GuideNote>}
+    {units && !selected && <IslandBoard island="review" className="mt-6"><GuideNote character="zen" className={SHEET}><p className="text-gray-600">No unit is open for review yet. A unit appears here as soon as you reach it on the Lessons page.</p></GuideNote></IslandBoard>}
     {selected && !session && <IslandBoard island="review" className="mt-6"><section className="notice-sheet p-6 pt-7 sm:p-8">
       <GuideNote character="zen" mood="happy" className="mb-5"><p>A mixed set from one unit: questions, words, listening and speaking. Take your time; a review never changes your score.</p></GuideNote>
       <label className="block max-w-md text-sm font-bold text-gray-700">Choose a unit

@@ -1,17 +1,20 @@
+import { z } from "zod";
 import api from "./axios";
+import { numeric, parseResponse } from "./responses";
 
 export type SrsGrade = "again" | "hard" | "good" | "easy";
 export type SrsItemType = "vocabulary" | "kanji";
 export type SrsItem = { itemType: SrsItemType; itemId: string };
 /** A card due today; `intervals` is the wait (ms) until it returns for each grade. */
 export type SrsQueueCard = SrsItem & { isNew: boolean; repetitions: number; lapses: number; intervals: Record<SrsGrade, number> };
-export type SrsSummary = {
-  total: number; newCards: number; dueNow: number; dueToday: number; learned: number; mature: number; reviewedToday: number;
+export const srsSummarySchema = z.object({
+  total: numeric, newCards: numeric, dueNow: numeric, dueToday: numeric, learned: numeric, mature: numeric, reviewedToday: numeric,
   /** Studied cards due within the next day that can be reviewed ahead, and hidden cards (left out of reviews). */
-  dueSoon: number; suspended: number;
+  dueSoon: numeric, suspended: numeric,
   /** New cards still allowed today, and reviews plus new cards ready now. */
-  newToday: number; dueTotal: number;
-};
+  newToday: numeric, dueTotal: numeric,
+});
+export type SrsSummary = z.infer<typeof srsSummarySchema>;
 
 /** Each course has its own deck: English words, or Japanese words and Kanji. */
 export type SrsCourse = "japanese" | "english";
@@ -20,7 +23,7 @@ export type SrsCourse = "japanese" | "english";
 const ENROLMENT_BATCH = 500;
 
 export async function fetchSrsSummary(signal?: AbortSignal, course: SrsCourse = "japanese") {
-  return (await api.get<SrsSummary>("/srs/summary", { signal, params: { course } })).data;
+  return parseResponse(srsSummarySchema, (await api.get<unknown>("/srs/summary", { signal, params: { course } })).data, "/srs/summary");
 }
 
 /** Today's cards, or with `ahead` the studied cards due within the next day. */

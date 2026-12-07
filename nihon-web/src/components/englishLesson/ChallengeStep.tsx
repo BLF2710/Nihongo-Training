@@ -12,7 +12,7 @@ export function ChallengeStep({ questions, answers, onAnswer, score, onFinish }:
   if (score !== null) return <div className="py-6 text-center">
     <h2 className="text-3xl font-black">Lesson Complete!</h2>
     <p className="mt-3 text-lg">Score: <strong>{score}%</strong></p>
-    <GuideNote character="hakase" mood="happy" className="mx-auto mt-5 max-w-md text-left"><p>Well done. On to the next lesson when you are ready.</p></GuideNote>
+    <GuideNote character="knight" mood="happy" className="mx-auto mt-5 max-w-md text-left"><p>Well done. On to the next lesson when you are ready.</p></GuideNote>
   </div>;
   const isAllAnswered = Object.keys(answers).length === questions.length;
   return <div>
