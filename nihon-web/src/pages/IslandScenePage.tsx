@@ -134,7 +134,7 @@ function Island3D({ scene, position, facing, isWalking, isRunning, door, challen
   const prompt = useMemo(() => door ? doorPrompt(door)
     : challenger ? villagerPrompt(challenger.tile, FIGHT, `Challenge ${challenger.name}`)
       : talker ? villagerPrompt(talker.tile, TALK, `Talk to ${talker.talk.name.toLowerCase()}`) : null, [door, challenger, talker]);
-  const markers = useMemo(() => scene.layout.villagers.filter(({ id }) => markedIds.includes(id) && !challenger).map(({ id, tile }) => villagerMarker(id, tile)),
+  const markers = useMemo(() => scene.layout.villagers.filter(({ id }) => markedIds.includes(id) && !challenger).map(({ id, tile }) => villagerMarker(id, CAST[id].name, tile)),
     [scene, markedIds, challenger]);
   return <IslandScene3D sceneKey={sceneKey} island={island} maker={maker} position={position} facing={facing} isWalking={isWalking} isRunning={isRunning}
     prompt={prompt} onPrompt={onAct} markers={markers}>{children}</IslandScene3D>;

@@ -7,6 +7,7 @@
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
+const { statisticsFixture, statisticsOverviewFixture } = require('./fixtures.cjs');
 const [base, shots] = process.argv.slice(2);
 const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base64url')}.x`;
 const STARTER_SET = { starter: 'ka', kanaIds: [1, 2, 3, 4, 5, 6] };
@@ -34,8 +35,8 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
         if (p === '/profile/me') return json(profile);
         if (p === '/srs/summary') return json({ total: 0, newCards: 0, dueNow: 0, dueToday: 0, learned: 0, mature: 0, reviewedToday: 0, dueSoon: 0, suspended: 0, newToday: 0, dueTotal: 0 });
         if (p === '/friends') return json({ friends: [], incoming: [], outgoing: [] });
-        if (p === '/statistics/overview') return json({ practice: [], srs: { mature: 0, learned: 0 }, kanji: { mastered: 0 } });
-        if (p === '/statistics') return json({ hiragana: { characters: [] }, katakana: { characters: [] } });
+        if (p === '/statistics/overview') return json(statisticsOverviewFixture());
+        if (p === '/statistics') return json(statisticsFixture());
         if (p === '/inbox') return json({ direct: 0, support: 0, total: 0, friendRequests: 0, notifications: 0 });
         if (p === '/kana-wilds/collection') return json(withAnswers(state.collection));
         if (p === '/kana-wilds/starter') { state.collection = { starter: request.postDataJSON().starter, kanaIds: [1, 2, 3, 4, 5, 6] }; return json(withAnswers(state.collection), 201); }
@@ -49,6 +50,26 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     const setRoll = (page, roll) => page.evaluate(value => { window.__roll = value; }, roll);
     const arena = page => page.getByRole('region', { name: 'Battle against a wild kana' });
     /** Holds a key until `isDone` (checked often) or the time runs out. */
+    /** The traveller's feet, in tiles, as the 3D scene writes them on its element (data-traveller-x / -y). */
+    const travellerAt = page => page.locator('[data-traveller-x]').first().evaluate(scene => ({ x: Number(scene.dataset.travellerX), y: Number(scene.dataset.travellerY) }));
+    /** Taps a key at a time until the traveller's `axis` is within `tolerance` of `target`: a held key can overshoot by
+     *  most of a tile in a slow headless run. */
+    const nudgeTo = async (page, axis, target, tolerance = 0.15) => {
+      for (let tap = 0; tap < 30; tap++) {
+        const at = (await travellerAt(page))[axis];
+        if (Math.abs(at - target) <= tolerance) return true;
+        const key = axis === 'x' ? (at < target ? 'ArrowRight' : 'ArrowLeft') : (at < target ? 'ArrowDown' : 'ArrowUp');
+        await page.keyboard.down(key); await page.waitForTimeout(20); await page.keyboard.up(key); await page.waitForTimeout(60);
+      }
+      return false;
+    };
+    /** From the village end (y 7.0, feet over rows 6 and 7) east into the tall-grass band at columns 17–18: half a tile
+     *  south first, clear of the stone lantern on row 6. Waits for the scene's first frames, before which keys do nothing. */
+    const walkEastIntoTallGrass = async (page, isBattle) => {
+      await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+      if (!await nudgeTo(page, 'y', 7.5)) return false;
+      return holdUntil(page, 'ArrowRight', isBattle);
+    };
     const holdUntil = async (page, key, isDone, ms = 12000) => {
       await page.keyboard.down(key);
       const deadline = Date.now() + ms;
@@ -71,7 +92,7 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     // ---- off the path's grass nothing happens; into the tall grass, a battle starts
     await setRoll(page, 0);
     const isBattle = async () => Boolean(await arena(page).count());
-    assert.ok(await holdUntil(page, 'ArrowRight', isBattle), 'walking east into the tall grass starts a battle');
+    assert.ok(await walkEastIntoTallGrass(page, isBattle), 'walking east into the tall grass starts a battle');
     await setRoll(page, null);
     await page.locator('.kw-info--enemy').getByText('Wild ？').waitFor();
     assert.ok(await fitsScreen(page), 'the battle fits one screen over the path');
@@ -84,7 +105,14 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     // ---- just after a battle the grass is safe, even with loaded dice; on to the far end and off the path
     await setRoll(page, 0);
     const leave = page.getByRole('button', { name: 'On to the Kana island' });
-    assert.ok(await holdUntil(page, 'ArrowRight', async () => Boolean(await leave.count()) || await isBattle(), 15000), 'reached the far end');
+    // Round the ema rack and bush across the path at column 24: along row 8, then up to the bridge's row.
+    const isStopped = async () => Boolean(await leave.count()) || await isBattle();
+    const at = async () => travellerAt(page);
+    assert.ok(await holdUntil(page, 'ArrowRight', async () => await isStopped() || (await at()).x >= 19.5), 'out of the grass band');
+    assert.ok(await nudgeTo(page, 'y', 8.5), 'down to row 8');
+    assert.ok(await holdUntil(page, 'ArrowRight', async () => await isStopped() || (await at()).x >= 32.2), 'along row 8');
+    assert.ok(await nudgeTo(page, 'y', 6.5), 'up to the bridge');
+    assert.ok(await holdUntil(page, 'ArrowRight', isStopped, 15000), 'reached the far end');
     assert.equal(await isBattle(), false, 'no battle in the safe steps after the last one');
     await setRoll(page, null);
     await page.keyboard.press('KeyE');
@@ -114,6 +142,11 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     // ---- west along the path (the dice kind this time) to the village square
     await setRoll(page, 1);
     const home = page.getByRole('button', { name: 'Back to the village' });
+    // The same way round, back: along row 8 past the ema rack and bush, then row 7, below the stone lantern.
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    assert.ok(await nudgeTo(page, 'y', 8.5), 'down to row 8');
+    assert.ok(await holdUntil(page, 'ArrowLeft', async () => (await travellerAt(page)).x <= 16.8), 'west along row 8');
+    assert.ok(await nudgeTo(page, 'x', 16.5) && await nudgeTo(page, 'y', 7.5), 'up to row 7');
     assert.ok(await holdUntil(page, 'ArrowLeft', async () => Boolean(await home.count()), 20000), 'walked back to the village end');
     await page.keyboard.press('KeyE');
     await page.waitForURL(url => new URL(url).pathname === '/village');
@@ -132,7 +165,7 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     assert.ok(await fitsScreen(page), 'the path fits a phone');
     await page.screenshot({ path: path.join(shots, 'wild-path-phone.png') });
     await setRoll(page, 0);
-    assert.ok(await holdUntil(page, 'ArrowRight', isBattle), 'a battle starts on a phone too');
+    assert.ok(await walkEastIntoTallGrass(page, isBattle), 'a battle starts on a phone too');
     await setRoll(page, null);
     await arena(page).getByRole('group').first().waitFor();
     assert.ok(await fitsScreen(page), 'the battle fits a phone: ' + JSON.stringify(await page.evaluate(() => [document.scrollingElement.scrollHeight, innerHeight])));

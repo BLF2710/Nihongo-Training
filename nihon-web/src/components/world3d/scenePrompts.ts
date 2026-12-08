@@ -6,8 +6,8 @@ import type { Door } from "../../lib/village/villageDoors.ts";
 /** A prompt over `at` (a point of the island, in tiles), `height` tiles above the ground: `action` on its button,
  *  `label` what a screen reader says it does. */
 export type ScenePrompt = { at: Vector; height: number; action: string; label: string };
-/** A mark (a "!") over someone, `height` tiles above the ground. */
-export type SceneMarker = { id: string; at: Vector; height: number };
+/** A mark (a "!") over someone, `height` tiles above the ground; `name` says who, for screen readers. */
+export type SceneMarker = { id: string; name: string; at: Vector; height: number };
 
 /** How high over a door's tile its prompt floats (about a door's height), and over a villager's (above their head). */
 const DOOR_PROMPT_HEIGHT = 1.6;
@@ -25,4 +25,4 @@ export const villagerPrompt = (tile: Vector, action: string, label: string): Sce
   at: middleOf(tile), height: VILLAGER_PROMPT_HEIGHT, action, label,
 });
 
-export const villagerMarker = (id: string, tile: Vector): SceneMarker => ({ id, at: middleOf(tile), height: VILLAGER_PROMPT_HEIGHT });
+export const villagerMarker = (id: string, name: string, tile: Vector): SceneMarker => ({ id, name, at: middleOf(tile), height: VILLAGER_PROMPT_HEIGHT });

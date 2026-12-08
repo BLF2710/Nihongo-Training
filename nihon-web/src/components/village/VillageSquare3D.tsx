@@ -38,7 +38,7 @@ export function VillageSquare3D({ square, litLanterns, position, facing, isWalki
     return villager ? villagerPrompt(villager.tile, TALK, `Talk to ${CAST[villager.id].name}`) : null;
   }, [square, nearbyDoor, nearbyId]);
   // The one in reach has the prompt over them instead of their mark.
-  const markers = useMemo(() => square.villagers.filter(({ id }) => markedIds.includes(id) && id !== nearbyId).map(({ id, tile }) => villagerMarker(id, tile)),
+  const markers = useMemo(() => square.villagers.filter(({ id }) => markedIds.includes(id) && id !== nearbyId).map(({ id, tile }) => villagerMarker(id, CAST[id].name, tile)),
     [square, markedIds, nearbyId]);
   return <IslandScene3D sceneKey={sceneKey} island={island} maker={maker} litLanterns={litLanterns} position={position} facing={facing} isWalking={isWalking} isRunning={isRunning}
     prompt={prompt} onPrompt={onAct} markers={markers}>{children}</IslandScene3D>;

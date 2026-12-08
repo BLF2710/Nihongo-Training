@@ -77,7 +77,7 @@ export function EnglishPlaceWalk({ place, sceneKey, rememberKey, talkingTo = nul
     return talker ? villagerPrompt(talker.tile, TALK, `Talk to ${talker.talk.name.toLowerCase()}`) : null;
   }, [door, townspersonId, place, talker]);
   // The one in reach has the prompt over them instead of their mark.
-  const markers = useMemo(() => place.townsfolk.filter(({ id }) => markedIds.includes(id) && id !== townspersonId).map(({ id, tile }) => villagerMarker(id, tile)),
+  const markers = useMemo(() => place.townsfolk.filter(({ id }) => markedIds.includes(id) && id !== townspersonId).map(({ id, tile }) => villagerMarker(id, TOWNSFOLK[id].name, tile)),
     [place, markedIds, townspersonId]);
   const canTalk = people.length > 0;
 

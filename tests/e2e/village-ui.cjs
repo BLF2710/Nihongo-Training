@@ -6,10 +6,11 @@
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
+const { mistakeNotebookFixture, statisticsFixture, statisticsOverviewFixture } = require('./fixtures.cjs');
 const [base, shots] = process.argv.slice(2);
 const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base64url')}.x`;
 const PLACE_KEY = 'village-square:place';
-const NEXT_TO = { zen: { x: 7.5, y: 3.6 }, hato: { x: 23.5, y: 21.6 }, hakase: { x: 23.5, y: 5.6 }, home: { x: 22.5, y: 12.6 } };
+const NEXT_TO = { zen: { x: 5.5, y: 4.6 }, hato: { x: 34.5, y: 12.4 }, hakase: { x: 31.5, y: 5.6 }, home: { x: 22.5, y: 15.4 } };
 
 const lesson = (slug, title, completed) => ({ id: slug, slug, title, description: '', isPlaceholder: false, allowed: true, reasons: [], completed });
 const units = { units: [{ id: 'japanese-n5-unit-3', number: 3, title: 'Shopping', description: '', requiredLevel: 1, allowed: true, reasons: [], completedLessons: 1, totalLessons: 2, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 0, passPercent: null,
@@ -35,12 +36,12 @@ async function open(browser, { done = false, failing = false, viewport = { width
     if (p === '/units') return json(units);
     if (p === '/profile/me') return json(profile);
     if (p === '/friends') return json({ friends: [], incoming: [], outgoing: [] });
-    if (p === '/statistics/overview') return json({ practice: [], srs: { mature: 0, learned: 0 }, kanji: { mastered: 0 } });
-    if (p === '/statistics') return json({ hiragana: { characters: [] }, katakana: { characters: [] } });
+    if (p === '/statistics/overview') return json(statisticsOverviewFixture());
+    if (p === '/statistics') return json(statisticsFixture());
     if (p === '/srs/cards') return json({ added: 0 });
     if (p === '/srs/summary') return json(srs(done));
     if (p === '/profile/me/gamification') return json(gamification(done));
-    if (p === '/mistakes') return json({ counts: { open: 3, resolved: 0 }, mistakes: [] });
+    if (p === '/mistakes') return json(mistakeNotebookFixture({ counts: { open: 3, resolved: 0, bySource: { lesson: 3, review: 0, assessment: 0, mock_exam: 0, kana: 0, kanji: 0 } } }));
     if (p === '/activity/today') return json(done ? { secondsToday: 1200, minutesToday: 20, goalMinutes: 15, isGoalMet: true } : { secondsToday: 240, minutesToday: 4, goalMinutes: 15, isGoalMet: false });
     if (p === '/inbox') return json({ direct: 2, support: 0, total: 2, friendRequests: done ? 0 : 1, notifications: 0 });
     return json({});
@@ -71,9 +72,14 @@ async function moveNextTo(page, id, prompt = 'Talk E') {
     // The first line of each: the second is the screen-reader "Not done yet."
     assert.deepEqual(tasks.map(text => text.split('\n')[0].trim()), ["Clear today's review cards. (Zen)", 'Finish a new lesson. (Hakase)', 'Do a listening, speaking or reading round. (Tama)', 'Study for 15 minutes. (Kon)']);
     assert.equal(await board.getByRole('link', { name: /Finish a new lesson/ }).getAttribute('href'), '/lessons/japanese/japanese-n5-unit-3-lesson-2');
-    for (const name of ['Zen', 'Hato', 'Hakase', 'Tama', 'Kon']) await page.getByRole('button', { name: `${name} (has something for you)` }).waitFor();
-    await page.getByRole('button', { name: 'Momo', exact: true }).waitFor();
-    assert.equal(await page.locator('.village-lantern-lit').count(), 0, 'no lanterns lit yet');
+    // The square is drawn in 3D: the villagers with news are listed for screen readers (Momo has none), and how many
+    // lanterns are lit is written on the scene's element.
+    const square = page.locator('[data-scene^="village:"]');
+    await square.waitFor({ state: 'attached' });
+    const marked = page.getByRole('list', { name: 'Has something for you' }).getByRole('listitem');
+    await marked.first().waitFor({ state: 'attached' });
+    assert.deepEqual((await marked.allTextContents()).sort(), ['Hakase', 'Hato', 'Kon', 'Tama', 'Zen']);
+    assert.equal(await square.getAttribute('data-lit-lanterns'), '0', 'no lanterns lit yet');
     assert.equal(await page.getByRole('button', { name: '← Back' }).count(), 0, 'the square is a starting point, with no Back row');
     await page.screenshot({ path: path.join(shots, 'village-square.png') });
 
@@ -110,18 +116,18 @@ async function moveNextTo(page, id, prompt = 'Talk E') {
     // The village is replaced once the Messages page has loaded (until then the router keeps showing it).
     await dialog.waitFor({ state: 'detached' });
     await page.goBack(); await page.waitForURL('**/village');
-    await page.getByRole('button', { name: /^Hato/ }).getByText('Talk E').waitFor();
+    await page.getByRole('button', { name: 'Talk to Hato' }).getByText('Talk E').waitFor();
 
     // ---- Hakase points to the next lesson; E closes as well
     await standNextTo('hakase');
-    await page.getByRole('button', { name: /^Hakase/ }).click();
+    await page.getByRole('button', { name: 'Talk to Hakase' }).click();
     await dialog.getByText('Your next lesson: At the shop.').waitFor();
     await page.keyboard.press('KeyE'); await dialog.waitFor({ state: 'detached' });
     assert.deepEqual(errors, []);
 
     // ---- M opens the island map and Tab the dashboard, and the same key again comes back to the same spot
     // (the fixtures don't cover those pages, so only where each key goes is checked)
-    const backAtHakase = () => page.getByRole('button', { name: /^Hakase/ }).getByText('Talk E').waitFor();
+    const backAtHakase = () => page.getByRole('button', { name: 'Talk to Hakase' }).getByText('Talk E').waitFor();
     await page.keyboard.press('KeyM'); await page.waitForURL(url => new URL(url).pathname === '/'); await page.waitForTimeout(1000);
     await page.keyboard.press('KeyM'); await page.waitForURL('**/village'); await backAtHakase();
     await page.keyboard.press('Tab'); await page.waitForURL('**/dashboard'); await page.waitForTimeout(1000);
@@ -130,7 +136,8 @@ async function moveNextTo(page, id, prompt = 'Talk E') {
     // ---- the learner's house: at its door E goes in, to the profile
     await moveNextTo(page, 'home', 'Enter E');
     await page.getByRole('button', { name: 'Go into your house' }).waitFor();
-    await page.locator('.village-sign', { hasText: 'Kai のいえ' }).waitFor();
+    // The house's sign is part of what names the scene.
+    await page.locator('[data-scene*="Kai のいえ"]').waitFor({ state: 'attached' });
     await page.screenshot({ path: path.join(shots, 'village-home.png') });
     await page.keyboard.press('KeyE'); await page.waitForURL('**/profile');
     await context.close();
@@ -139,8 +146,8 @@ async function moveNextTo(page, id, prompt = 'Talk E') {
     ({ context, page, errors } = await open(browser, { done: true }));
     await page.getByRole('heading', { name: "Today's errands · 4 of 4" }).waitFor();
     await page.getByText('All done: the lanterns are lit!').waitFor();
-    assert.equal(await page.locator('.village-lantern-lit').count(), 16);
-    assert.equal(await page.getByRole('button', { name: /has something for you/ }).count(), 1, 'only Hato, with unread mail');
+    await page.locator('[data-scene^="village:"][data-lit-lanterns="16"]').waitFor({ state: 'attached' });
+    assert.deepEqual(await page.getByRole('list', { name: 'Has something for you' }).getByRole('listitem').allTextContents(), ['Hato'], 'only Hato, with unread mail');
     await moveNextTo(page, 'zen');
     await page.keyboard.press('KeyE');
     await page.getByRole('dialog', { name: 'Talking with Zen' }).getByText("Thank you! Today's errand is done.").waitFor();
@@ -162,7 +169,7 @@ async function moveNextTo(page, id, prompt = 'Talk E') {
     // ---- a phone: the board and touch controls fit, nothing scrolls sideways
     ({ context, page, errors } = await open(browser, { viewport: { width: 390, height: 844 }, mobile: true }));
     await page.getByRole('heading', { name: "Today's errands · 0 of 4" }).waitFor();
-    assert.equal(await page.getByRole('listitem').count(), 0, 'the list starts folded on a phone');
+    assert.equal(await page.getByRole('region', { name: /Today's errands/ }).getByRole('listitem').count(), 0, 'the list starts folded on a phone');
     await page.screenshot({ path: path.join(shots, 'village-phone.png') });
     await page.getByRole('button', { name: "Today's errands · 0 of 4" }).click();
     assert.equal(await page.getByRole('region', { name: /Today's errands/ }).getByRole('listitem').count(), 4);

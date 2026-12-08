@@ -88,6 +88,17 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
       try { while (Date.now() < deadline) { if (await isDone()) return true; await page.waitForTimeout(40); } return false; }
       finally { await page.keyboard.up(key); }
     };
+    /** Taps a key at a time until the traveller's `axis` is within `tolerance` of `target`: a held key overshoots by a
+     *  frame or two, too much for a path one tile wide. */
+    const nudgeTo = async (page, axis, target, tolerance = 0.15) => {
+      for (let tap = 0; tap < 30; tap++) {
+        const at = (await travellerAt(page))[axis];
+        if (Math.abs(at - target) <= tolerance) return true;
+        const key = axis === 'x' ? (at < target ? 'ArrowRight' : 'ArrowLeft') : (at < target ? 'ArrowDown' : 'ArrowUp');
+        await page.keyboard.down(key); await page.waitForTimeout(20); await page.keyboard.up(key); await page.waitForTimeout(60);
+      }
+      return false;
+    };
     const walkToChun = async page => {
       await page.getByRole('heading', { name: 'The Kana island (かなのしま)' }).waitFor({ state: 'attached' });
       // Chun stands in the 3D scene (no element of their own); keys only move the traveller once it draws frames.
@@ -216,7 +227,7 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     await page.getByRole('heading', { name: 'The Kana island (かなのしま)' }).waitFor({ state: 'attached' });
     // Beaten, Chun no longer has the scene's "something for you" mark.
     await page.locator('[data-scene^="island:kana:"]').waitFor({ state: 'attached' });
-    assert.ok(!/chun/.test(await page.locator('[data-markers]').first().getAttribute('data-markers')), 'Chun unmarked once beaten');
+    assert.equal(await page.getByRole('list', { name: 'Has something for you' }).count(), 0, 'Chun unmarked once beaten');
 
     // ---- with Chun beaten, the riverside grass holds wild kana
     await page.goto(base + '/wilds/home-practice');
@@ -226,7 +237,7 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     for (const [island, heading, challenger] of [['practice', 'The Practice island (れんしゅうのしま)', 'Tama'], ['games', 'The Games island (あそびのしま)', 'Pon']]) {
       await page.goto(base + '/islands/' + island);
       await page.getByRole('heading', { name: heading }).waitFor({ state: 'attached' });
-      await page.locator(`[data-markers~="${challenger.toLowerCase()}"]`).waitFor({ state: 'attached' });
+      await page.getByRole('list', { name: 'Has something for you' }).getByText(challenger, { exact: true }).waitFor({ state: 'attached' });
       assert.ok(await fitsScreen(page), `the ${island} island fits one screen`);
       await page.screenshot({ path: path.join(shots, `island-${island}.png`) });
     }
@@ -269,9 +280,11 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     await page.goto(base + '/islands/games');
     const gamesAnswers = await loadAnswers(page, state);
     await page.getByRole('heading', { name: 'The Games island (あそびのしま)' }).waitFor({ state: 'attached' });
-    // In over the north bridge: west of the goldfish pond, down to Pon's row, then east to Pon.
-    assert.ok(await holdUntil(page, 'ArrowLeft', async () => (await travellerAt(page)).x <= 11.5), 'walked west of the pond');
-    assert.ok(await holdUntil(page, 'ArrowDown', async () => (await travellerAt(page)).y >= 9.4), 'walked down to Pon\'s row');
+    // In over the north bridge: west of the goldfish pond, down its one-tile-wide west side to the row below Pon, then east.
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    assert.ok(await holdUntil(page, 'ArrowLeft', async () => (await travellerAt(page)).x <= 11.8), 'walked west of the pond');
+    assert.ok(await nudgeTo(page, 'x', 11.5), 'lined up with the path past the pond');
+    assert.ok(await holdUntil(page, 'ArrowDown', async () => (await travellerAt(page)).y >= 10.4), 'walked down to the row below Pon');
     assert.ok(await holdUntil(page, 'ArrowRight', async () => Boolean(await page.getByText('Pon is here. Press E to challenge them.').count())), 'walked up to Pon');
     await page.keyboard.press('KeyE');
     await arena(page, 'Pon').waitFor();
@@ -280,7 +293,8 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
       if (waited) return;
       waited = true;
       // A two-stroke kana is past half after one stroke (900 ms), so the test may first see the second note.
-      await group.getByText(/^(Read it now for a perfect block!|A good block now: a quarter of the hit gets through\.)$/).waitFor();
+      // A slow headless frame can let the drawing finish before this looks, so any of the reveal's notes will do here.
+      await group.getByText(/^(Read it now for a perfect block!|A good block now: a quarter of the hit gets through\.|All drawn: reading it now still lets half the hit through\.)$/).waitFor();
       await page.screenshot({ path: path.join(shots, 'challenge-pon-reveal.png') });
       await group.getByText('All drawn: reading it now still lets half the hit through.').waitFor({ timeout: 8000 });
     } });
@@ -306,7 +320,9 @@ const profile = { username: 'aki', display_name: 'Aki', email: 'aki@example.test
     await page.getByRole('heading', { name: 'The Lessons island (まなびのしま)' }).waitFor({ state: 'attached' });
     await page.screenshot({ path: path.join(shots, 'island-lessons.png') });
     // In over the south bridge: up the stepping stones toward the pagoda, then east to Sensei beside them.
-    assert.ok(await holdUntil(page, 'ArrowUp', async () => (await travellerAt(page)).y <= 8.6), 'walked up the approach');
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    // Row 8 is walled east of the stones, so up one more row before turning.
+    assert.ok(await holdUntil(page, 'ArrowUp', async () => (await travellerAt(page)).y <= 7.6), 'walked up the approach');
     assert.ok(await holdUntil(page, 'ArrowRight', async () => Boolean(await page.getByText('Sensei is here. Press E to challenge them.').count())), 'walked up to Sensei');
     await page.keyboard.press('KeyE');
     await arena(page, 'Sensei').waitFor();

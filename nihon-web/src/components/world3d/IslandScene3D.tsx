@@ -20,6 +20,7 @@ type Pinned = { at: Vector; height: number };
 
 const PROMPT_KEY = "prompt";
 const NO_MARKERS: readonly SceneMarker[] = [];
+const MARKED_LIST_LABEL = "Has something for you";
 
 type IslandScene3DProps = {
   /** Names the scene built from `island` and `maker`: a scene kept under the same name is shown again instead of
@@ -112,10 +113,12 @@ export function IslandScene3D({ sceneKey, island, maker, litLanterns = 0, positi
   if (loadState === "failed") return <DoorList doors={island.doors}>{children}</DoorList>;
 
   // Pinned things start hidden, until the first frame puts them in place. The scene is drawn on a canvas, so which
-  // scene it is (its key, the traveller's look included), where the traveller stands (in tiles) and who is marked are
+  // scene it is (its key, the traveller's look included), where the traveller stands (in tiles), who is marked and how
+  // many lanterns are lit are
   // also written on it for browser tests and debugging to read.
   return <div className="relative size-full overflow-hidden bg-sky-200 dark:bg-slate-900" data-scene={sceneKey}
-    data-traveller-x={position.x.toFixed(2)} data-traveller-y={position.y.toFixed(2)} data-markers={markers.map(marker => marker.id).join(" ")}>
+    data-traveller-x={position.x.toFixed(2)} data-traveller-y={position.y.toFixed(2)} data-markers={markers.map(marker => marker.id).join(" ")}
+    data-lit-lanterns={litLanterns}>
     <div ref={hostRef} className="absolute inset-0" />
     {loadState === "loading" && <p role="status" className="absolute inset-0 grid place-items-center text-sm font-semibold text-gray-700 dark:text-gray-200">Loading the island…</p>}
     {loadState === "ready" && markers.map(marker => <span key={marker.id} ref={pin(marker.id)} aria-hidden="true" style={{ visibility: "hidden" }}
@@ -123,6 +126,8 @@ export function IslandScene3D({ sceneKey, island, maker, litLanterns = 0, positi
     {loadState === "ready" && prompt && <button ref={pin(PROMPT_KEY)} type="button" tabIndex={-1} onClick={onPrompt} aria-label={prompt.label} style={{ visibility: "hidden" }}
       className="absolute left-0 top-0 z-[700] whitespace-nowrap rounded-lg border border-gray-800 bg-white px-2 py-0.5 text-xs font-bold text-gray-900 shadow">
       {prompt.action} <kbd className="font-mono">E</kbd></button>}
+    {/* The marks are drawn for sighted players only; this says who they are over. */}
+    {markers.length > 0 && <ul aria-label={MARKED_LIST_LABEL} className="sr-only">{markers.map(marker => <li key={marker.id}>{marker.name}</li>)}</ul>}
     {children}
   </div>;
 }

@@ -53,9 +53,9 @@ const kanjiIn = unit => new Set(catalog.lessonIntroductions.filter(i => i.lesson
     await heading('A clearer place to start.Step by step.').waitFor().catch(async () => page.getByRole('heading', { level: 1 }).waitFor());
     assert.match(await page.getByRole('heading', { level: 1 }).innerText(), /A clearer place to start\.\s*Step by step\./);
     const cards = page.locator('main ol > li button');
-    assert.deepEqual(await cards.evaluateAll(list => list.map(b => b.querySelector('span').textContent)), ['N5', 'N4', 'N3', 'N2', 'N1']);
+    assert.deepEqual(await cards.evaluateAll(list => list.map(b => b.querySelector('span > span').textContent)), ['N5', 'N4', 'N3', 'N2', 'N1']);
     assert.deepEqual(await cards.evaluateAll(list => list.map(b => b.getAttribute('aria-pressed'))), ['true', 'false', 'false', 'false', 'false']);
-    await cards.nth(0).getByText('9 units').waitFor(); await cards.nth(1).getByText('9 units').waitFor(); await cards.nth(2).getByText('9 units').waitFor(); await cards.nth(3).getByText('Coming soon').waitFor(); await cards.nth(0).getByText('Current level ✓').waitFor();
+    await cards.nth(0).getByText('9 units').waitFor(); await cards.nth(1).getByText('9 units').waitFor(); await cards.nth(2).getByText('9 units').waitFor(); await cards.nth(3).getByText('Coming soon').waitFor(); await cards.nth(0).getByText('Current ✓').waitFor();
     await page.screenshot({ path: shots + '/levels.png', fullPage: true });
     await cards.nth(1).click(); await page.waitForURL(base + '/lessons');
     await heading('N4 lessons are coming soon').waitFor(); await page.getByText('Japanese • N4 Build Basics').waitFor();
