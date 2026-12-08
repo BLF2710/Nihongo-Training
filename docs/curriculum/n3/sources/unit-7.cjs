@@ -351,6 +351,18 @@ const lessons = [
       ["閉", "close", [["閉める", "しめる", "to close"], ["閉まる", "しまる", "to close"]], "A bar (才) set inside the gate (門): closed."],
       ["皿", "plate", [["皿", "さら", "plate"], ["灰皿", "はいざら", "ashtray"]], "A shallow dish seen from the side."],
     ],
+    reading: {
+      genre: "Chat messages",
+      text: "母{はは}：今日{きょう}はおそくなるね。晩{ばん}ごはんは冷蔵庫{れいぞうこ}にあるから、温{あたた}めて食{た}べていいよ。\nたろう：ありがとう。でも、宿題{しゅくだい}が多{おお}いから、先{さき}にやらなくちゃ。\n母{はは}：えらいね。食{た}べたら、お皿{さら}を洗{あら}ってね。\nたろう：うん。ゴミは？\n母{はは}：明日{あした}の朝{あさ}出{だ}さなきゃいけないから、玄関{げんかん}に置{お}いておいて。あ、雨{あめ}がふりそうだから、窓{まど}を閉{し}めてね。\nたろう：もう閉{し}めたよ。\n母{はは}：ありがとう。夜{よる}おそくまでゲームしちゃだめだよ。\nたろう：はいはい。",
+      en: "Mum: I'll be late today. Dinner's in the fridge, so you can heat it up and eat. Taro: Thanks. But I've got loads of homework, so I need to do that first. Mum: Good for you. When you've eaten, wash the plates, OK? Taro: Yeah. What about the rubbish? Mum: It has to go out tomorrow morning, so leave it by the front door. Oh, it looks like rain, so close the windows. Taro: I already have. Mum: Thanks. And no games until late at night. Taro: Yes, yes.",
+      questions: [
+        ["Where is Taro's dinner?", "In the fridge", ["On the table", "At a restaurant", "Mum will bring it"], "晩{ばん}ごはんは冷蔵庫{れいぞうこ}にある."],
+        ["What will Taro do first?", "His homework", ["Eat dinner", "Wash the plates", "Play games"], "宿題{しゅくだい}が多{おお}いから、先{さき}にやらなくちゃ。"],
+        { type: "true-false", statement: "Taro had already closed the windows.", answer: "true", explanation: "もう閉{し}めたよ。" },
+        { type: "true-false", statement: "Mum says Taro may play games late.", answer: "false", explanation: "夜{よる}おそくまでゲームしちゃだめだよ。" },
+        { type: "evidence", prompt: "Which message says where to put the rubbish?", find: "玄関{げんかん}", explanation: "玄関{げんかん}に置{お}いておいて: leave it by the front door." },
+      ],
+    },
     practice: [
       ["Review: complete 少{すこ}し手伝{てつだ}って＿＿ないでしょうか。", "いただけ", ["いただき", "もらい", "くださら"], "Could you possibly: ていただけないでしょうか."],
       ["What is the casual form of 行{い}かなければならない?", "行{い}かなきゃ", ["行{い}かなくて", "行{い}っちゃ", "行{い}っていい"], "なければ → なきゃ."],

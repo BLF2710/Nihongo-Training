@@ -351,6 +351,18 @@ const lessons = [
       ["府", "government office", [["政府", "せいふ", "government"], ["大阪府", "おおさかふ", "Osaka Prefecture"]], "A building (广) where people (亻) attach (付) documents."],
       ["相", "mutual; minister", [["首相", "しゅしょう", "prime minister"], ["相手", "あいて", "partner"]], "An eye (目) looking at a tree (木): looking at each other."],
     ],
+    reading: {
+      genre: "News article",
+      text: "政府{せいふ}は昨日{きのう}、去年{きょねん}日本{にほん}を訪{おとず}れた外国人{がいこくじん}観光客{かんこうきゃく}が、その前{まえ}の年{とし}より大{おお}きく増{ふ}えたと発表{はっぴょう}した。円{えん}が安{やす}くなったことから、日本{にほん}への旅行{りょこう}が安{やす}くなったためとされる。首都{しゅと}東京{とうきょう}だけでなく、地方{ちほう}を訪{おとず}れる人{ひと}も多{おお}く、地方{ちほう}の経済{けいざい}にとってよいニュースである。一方{いっぽう}、観光地{かんこうち}では、ごみや交通{こうつう}の問題{もんだい}が増{ふ}えている。首相{しゅしょう}は記者会見{きしゃかいけん}で「観光客{かんこうきゃく}と住民{じゅうみん}が気持{きも}ちよく過{す}ごせるよう、地元{じもと}と相談{そうだん}しながら対策{たいさく}を進{すす}めたい」と述{の}べた。",
+      en: "The government announced yesterday that the number of foreign tourists who visited Japan last year rose sharply compared with the year before. This is said to be because the weaker yen made travel to Japan cheaper. Many visitors go not only to the capital, Tokyo, but also to the regions, which is good news for regional economies. On the other hand, problems with rubbish and traffic are increasing at tourist spots. At a press conference, the prime minister said, \"We want to take measures, in consultation with local communities, so that both tourists and residents can be comfortable.\"",
+      questions: [
+        ["What did the government announce?", "Many more foreign tourists visited last year.", ["Fewer tourists came last year.", "Travel to Japan became more expensive.", "Tokyo will limit tourists."], "外国人{がいこくじん}観光客{かんこうきゃく}が〜大{おお}きく増{ふ}えたと発表{はっぴょう}した。"],
+        ["Why did the number rise, according to the article?", "The weaker yen made travel cheaper.", ["New airports opened.", "Hotels became free.", "The weather was good."], "円{えん}が安{やす}くなったことから."],
+        { type: "true-false", statement: "Only Tokyo has more visitors.", answer: "false", explanation: "首都{しゅと}東京{とうきょう}だけでなく、地方{ちほう}を訪{おとず}れる人{ひと}も多{おお}く." },
+        ["What problems are increasing at tourist spots?", "Rubbish and traffic", ["Crime and noise", "Prices and taxes", "Weather and floods"], "ごみや交通{こうつう}の問題{もんだい}が増{ふ}えている。"],
+        { type: "evidence", prompt: "Which sentence reports the prime minister's words?", find: "記者会見{きしゃかいけん}", explanation: "首相{しゅしょう}は記者会見{きしゃかいけん}で〜と述{の}べた。" },
+      ],
+    },
     practice: [
       ["Review: complete 少々{しょうしょう}お待{ま}ち＿＿。", "ください", ["いただきます", "なさい", "させます"], "Please: お〜ください."],
       ["Complete: この寺{てら}は日本{にほん}で一番{いちばん}古{ふる}いと＿＿ています。", "され", ["させ", "し", "なり"], "It is said: とされている."],

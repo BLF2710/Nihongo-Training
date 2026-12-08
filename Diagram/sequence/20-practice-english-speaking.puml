@@ -1,0 +1,84 @@
+' 20. Practice English speaking (scored by Azure)
+' Use case: Practice English speaking (Learn English) · Actor: Learner · Secondary: Azure Speech
+'
+' Design patterns:
+'   - Adapter: «interface» PronunciationAssessor → AzurePronunciationAssessor, the same adapter as diagram 7, built
+'     here for British English (pronunciationAssessorFromEnv(env, "en-GB")); null when Azure isn't configured
+'   - Dependency injection: createEnglishPronunciationService({ assessor }) receives it (tests inject a fake)
+'   - Strategy (web): useEnglishSpeechChecker() picks how speech is checked: Azure, the browser's own recognition, or
+'     none
+'   - Validation at the boundary: the sentence is required, NFC-normalised, at most 300 characters; the recording must
+'     be a WAV file
+' Nothing is stored for a scored sentence; the finished round is saved as a practice session (streak day).
+' Lifelines use BCE stereotypes: «boundary» screens and outside services, «control» use-case logic (controllers,
+' services, and the adapter interface in front of the outside service), «entity» stored data; the database keeps its
+' own symbol.
+@startuml 20 Practice English speaking
+title 20. Practice English speaking
+autonumber
+skinparam sequenceMessageAlign left
+skinparam responseMessageBelowArrow true
+
+actor Learner
+boundary "Web app\n(speaking practice)" as Web
+control "English pronunciation\ncontroller" as Ctrl
+control "English pronunciation\nservice" as Svc
+control "«interface»\nPronunciationAssessor" as Assessor
+boundary "Azure Speech" as Azure
+control "Activity controller\n+ practice service" as Activity
+entity "Repository" as Repo
+database "Database" as DB
+
+note over Ctrl, Assessor : «Dependency injection»: createEnglishPronunciationService({ assessor })\n«Chain of responsibility»: headers → CORS → authenticate → controller
+
+Learner -> Web : Open Speaking (a unit or the whole level)
+Web -> Ctrl : GET /api/english-pronunciation
+Ctrl -> Svc : status()
+Svc --> Ctrl : { available, dailyLimit: 100 }
+Ctrl --> Web : status
+Web -> Web : choose the checker «Strategy»: Azure if available and the browser can record,\nelse the browser's speech recognition, else none
+Web -> Web : draw the round's sentences, show the first one
+
+loop each sentence of the round
+  Learner -> Web : Listen (optional), then Record and read the sentence aloud
+  Web -> Web : record a WAV (stops by itself after the time limit)
+  alt checker = Azure
+    Web -> Ctrl : POST /api/english-pronunciation/assessments { text, audio }
+    Ctrl -> Svc : assessSentence(userId, body)
+    alt Azure not configured
+      Svc --> Web : 503
+    end
+    Svc -> Svc : sentenceOf(text): required, NFC, ≤ 300 characters?\nreadWav(audio): a WAV file?
+    alt invalid
+      Svc --> Web : 400
+    end
+    Svc -> Svc : takeQuota(): 100 scored sentences a day
+    alt limit used
+      Svc --> Web : 429 "Your browser checks your speaking until tomorrow."
+    end
+    Svc -> Assessor : assessReading(wav, text)
+    note right of Assessor : «Adapter»\nAzurePronunciationAssessor\n(en-GB)
+    Assessor -> Azure : pronunciation assessment (reference text)
+    Azure --> Assessor : transcript, accuracy, fluency, completeness, word scores
+    Assessor --> Svc : our own result type
+    alt nothing heard
+      Svc --> Ctrl : { status: "no_speech" }
+      Ctrl --> Web : no_speech
+      Web -> Web : show "Nothing was heard. Check your microphone…"
+    else assessed
+      Svc -> Svc : passed = accuracy ≥ 60 and completeness ≥ 80\nweak words = accuracy < 60 or an error
+      Svc --> Ctrl : scores, passed, weak words
+      Ctrl --> Web : result
+      Web -> Web : show the scores and the words to work on; count the sentence right or wrong
+    end
+  else checker = browser
+    Web -> Web : the browser's recognition hears the sentence and compares it
+  end
+end
+
+Web -> Activity : POST /api/activity/practice { kind: "speaking", scope, answered, correct }
+Activity -> Repo : save the practice session and the streak day
+Repo -> DB : INSERT practice_sessions …
+Activity --> Web : 201
+Web -> Web : show the round's result, "Practise again"
+@enduml

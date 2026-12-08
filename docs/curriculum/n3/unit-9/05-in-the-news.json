@@ -390,10 +390,57 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "News article",
+    "text_jp": "<ruby>政府<rt>せいふ</rt></ruby>は<ruby>昨日<rt>きのう</rt></ruby>、<ruby>去年<rt>きょねん</rt></ruby><ruby>日本<rt>にほん</rt></ruby>をおとずれた<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>観光客<rt>かんこうきゃく</rt></ruby>が、その<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>とし</rt></ruby>より<ruby>大<rt>おお</rt></ruby>きく<ruby>増<rt>ふ</rt></ruby>えたと<ruby>発表<rt>はっぴょう</rt></ruby>した。<ruby>円<rt>えん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなったことから、<ruby>日本<rt>にほん</rt></ruby>への<ruby>旅行<rt>りょこう</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなったためとされる。<ruby>首都<rt>しゅと</rt></ruby><ruby>東京<rt>とうきょう</rt></ruby>だけでなく、<ruby>地方<rt>ちほう</rt></ruby>をおとずれる<ruby>人<rt>ひと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>く、<ruby>地方<rt>ちほう</rt></ruby>の<ruby>経済<rt>けいざい</rt></ruby>にとってよいニュースである。<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>観光地<rt>かんこうち</rt></ruby>では、ごみや<ruby>交通<rt>こうつう</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えている。<ruby>首相<rt>しゅしょう</rt></ruby>は<ruby>記者会見<rt>きしゃかいけん</rt></ruby>で「<ruby>観光客<rt>かんこうきゃく</rt></ruby>と<ruby>住民<rt>じゅうみん</rt></ruby>が<ruby>気持<rt>きも</rt></ruby>ちよくすごせるよう、じもととそうだんしながらたいさくをすすめたい」とのべた。",
+    "en_translation": "The government announced yesterday that the number of foreign tourists who visited Japan last year rose sharply compared with the year before. This is said to be because the weaker yen made travel to Japan cheaper. Many visitors go not only to the capital, Tokyo, but also to the regions, which is good news for regional economies. On the other hand, problems with rubbish and traffic are increasing at tourist spots. At a press conference, the prime minister said, \"We want to take measures, in consultation with local communities, so that both tourists and residents can be comfortable.\"",
+    "questions": [
+      {
+        "prompt": "What did the government announce?",
+        "options": [
+          "Fewer tourists came last year.",
+          "Many more foreign tourists visited last year.",
+          "Travel to Japan became more expensive.",
+          "Tokyo will limit tourists."
+        ],
+        "correct": "Many more foreign tourists visited last year.",
+        "explanation": "<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>観光客<rt>かんこうきゃく</rt></ruby>が〜<ruby>大<rt>おお</rt></ruby>きく<ruby>増<rt>ふ</rt></ruby>えたと<ruby>発表<rt>はっぴょう</rt></ruby>した。"
+      },
+      {
+        "prompt": "Why did the number rise, according to the article?",
+        "options": [
+          "New airports opened.",
+          "Hotels became free.",
+          "The weaker yen made travel cheaper.",
+          "The weather was good."
+        ],
+        "correct": "The weaker yen made travel cheaper.",
+        "explanation": "<ruby>円<rt>えん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなったことから."
+      },
+      {
+        "type": "true-false",
+        "statement": "Only Tokyo has more visitors.",
+        "answer": "false",
+        "explanation": "<ruby>首都<rt>しゅと</rt></ruby><ruby>東京<rt>とうきょう</rt></ruby>だけでなく、<ruby>地方<rt>ちほう</rt></ruby>をおとずれる<ruby>人<rt>ひと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>く."
+      },
+      {
+        "prompt": "What problems are increasing at tourist spots?",
+        "options": [
+          "Rubbish and traffic",
+          "Crime and noise",
+          "Prices and taxes",
+          "Weather and floods"
+        ],
+        "correct": "Rubbish and traffic",
+        "explanation": "ごみや<ruby>交通<rt>こうつう</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えている。"
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence reports the prime minister's words?",
+        "explanation": "<ruby>首相<rt>しゅしょう</rt></ruby>は<ruby>記者会見<rt>きしゃかいけん</rt></ruby>で〜とのべた。",
+        "paragraph": 1,
+        "sentence": 5
+      }
+    ]
   },
   "practice": [
     {

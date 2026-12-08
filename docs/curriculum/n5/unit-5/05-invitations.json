@@ -363,10 +363,54 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Message",
+    "text_jp": "ゆきさん、こんにちは。けんです。どようびは ひまですか。えきの ちかくに えいがかんが あります。いっしょに えいがを みませんか。それから、カフェで しょくじを しましょう。ごご いちじに えきで あいませんか。にちようびは しごとですから、どようびが いいです。",
+    "en_translation": "Hi Yuki, it's Ken. Are you free on Saturday? There's a cinema near the station. Would you like to see a film together? After that, let's have a meal at a café. Shall we meet at the station at 1 p.m.? I'm working on Sunday, so Saturday is good for me.",
+    "questions": [
+      {
+        "prompt": "What does Ken invite Yuki to do?",
+        "options": [
+          "Study together",
+          "See a film",
+          "Go shopping",
+          "Cook at home"
+        ],
+        "correct": "See a film",
+        "explanation": "いっしょに えいがを みませんか。"
+      },
+      {
+        "prompt": "Where does Ken want to meet?",
+        "options": [
+          "At the cinema",
+          "At the café",
+          "At the station",
+          "At Ken's house"
+        ],
+        "correct": "At the station",
+        "explanation": "えきで あいませんか。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Ken is free on Sunday.",
+        "answer": "false",
+        "explanation": "にちようびは しごとです: he works on Sunday."
+      },
+      {
+        "type": "gap",
+        "sentence": "ごご ___に えきで あいませんか。",
+        "answers": [
+          "いちじ"
+        ],
+        "explanation": "ごご いちじ: 1 p.m."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence suggests having a meal?",
+        "explanation": "カフェで しょくじを しましょう: let's eat at a café.",
+        "paragraph": 1,
+        "sentence": 6
+      }
+    ]
   },
   "practice": [
     {

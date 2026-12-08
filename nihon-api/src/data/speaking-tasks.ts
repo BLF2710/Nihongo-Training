@@ -45,6 +45,55 @@ const TASKS: TaskSource[] = [
     instructions: "Your friend invites you to a film. You can't go on Saturday: say no politely, give a reason, and suggest another day.",
     speaker: "Friend", prompt: "来週{らいしゅう}の土曜日{どようび}、一緒{いっしょ}に映画{えいが}を見{み}に行{い}かない？",
   },
+  // Each further N3 task practises one unit's theme (docs/curriculum/blueprint-n3.json).
+  {
+    id: "n3-read-dorm-rules", level: "N3", kind: "read_aloud", title: "Read aloud: the rules of my dorm", minSeconds: 6,
+    canDo: "Can read aloud a short text about rules and habits clearly enough to be understood.",
+    instructions: "Read the passage aloud at a natural pace.",
+    passage: "この寮{りょう}では、夜{よる}十一時{じゅういちじ}からは静{しず}かにすることになっています。ごみは決{き}められた日{ひ}の朝{あさ}に出{だ}さなければなりません。わたしは毎朝{まいあさ}六時{ろくじ}に起{お}きることにしています。早{はや}く起{お}きると、一日{いちにち}を長{なが}く使{つか}えるからです。",
+  },
+  {
+    id: "n3-read-news", level: "N3", kind: "read_aloud", title: "Read aloud: a local news report", minSeconds: 6,
+    canDo: "Can read aloud a short news report in formal Japanese with clear pronunciation.",
+    instructions: "Read the news report aloud, clearly and at a steady pace, like a newsreader.",
+    passage: "昨日{きのう}、市内{しない}で大雨{おおあめ}による事故{じこ}がありました。警察{けいさつ}によると、けがをした人{ひと}はいないということです。雨{あめ}は今夜{こんや}まで続{つづ}く見込{みこ}みで、市{し}は注意{ちゅうい}を呼{よ}びかけています。",
+  },
+  {
+    id: "n3-plans-changed", level: "N3", kind: "production", title: "When plans suddenly changed", minSeconds: 15,
+    canDo: "Can tell what they were about to do, were doing or had just done when something happened, in order.",
+    instructions: "Talk about a time your plans suddenly changed: what you were about to do, what happened, and what you did then.",
+    prompt: "何{なに}かをしようとしたところで、急{きゅう}に予定{よてい}が変{か}わったことはありますか。何{なに}があったか、そのときどうしたかを話{はな}してください。",
+  },
+  {
+    id: "n3-city-or-country", level: "N3", kind: "production", title: "City or countryside?", minSeconds: 15,
+    canDo: "Can compare two options and explain which they prefer, with reasons.",
+    instructions: "If you could choose, would you rather live in a big city or in the countryside? Compare the two and give your reasons.",
+    prompt: "住{す}むなら、都会{とかい}と田舎{いなか}とどちらがいいですか。二{ふた}つを比{くら}べて、理由{りゆう}も話{はな}してください。",
+  },
+  {
+    id: "n3-healthy-habit", level: "N3", kind: "production", title: "A habit you keep", minSeconds: 15,
+    canDo: "Can describe a habit they keep, say when and why they started it, and what has changed since.",
+    instructions: "Talk about something you make a point of doing for your health: since when, why you started, and how it has helped.",
+    prompt: "健康{けんこう}のために、毎日{まいにち}するようにしていることはありますか。いつから、どうして始{はじ}めたか、何{なに}が変{か}わったかを話{はな}してください。",
+  },
+  {
+    id: "n3-cant-sleep", level: "N3", kind: "interaction", title: "Advise a friend who can't sleep", minSeconds: 8,
+    canDo: "Can respond to a friend's problem with sympathy, a guess at the cause and a suggestion.",
+    instructions: "Your friend says they can't sleep well lately. Show sympathy, guess at a possible cause, and suggest something to try.",
+    speaker: "Friend", prompt: "最近{さいきん}、夜{よる}よく眠{ねむ}れないんだ。どうしたらいいと思{おも}う？",
+  },
+  {
+    id: "n3-exchange", level: "N3", kind: "interaction", title: "Return faulty headphones", minSeconds: 8,
+    canDo: "Can explain a problem with something they bought and ask politely for an exchange.",
+    instructions: "You bought headphones here yesterday, but one side makes no sound. Explain the problem politely and ask to exchange them.",
+    speaker: "Shop assistant", prompt: "いらっしゃいませ。どうなさいましたか。",
+  },
+  {
+    id: "n3-favour", level: "N3", kind: "interaction", title: "Ask a senior for a favour", minSeconds: 8,
+    canDo: "Can ask someone senior for a favour politely, saying why and thanking them.",
+    instructions: "You have written an email in Japanese for work and are not sure it is correct. Ask your senior colleague politely to check it, say why, and thank them.",
+    speaker: "Senior colleague", prompt: "どうしたの？何{なに}か困{こま}ってる？",
+  },
   // ---- N2 (B2)
   {
     id: "n2-read-remote", level: "N2", kind: "read_aloud", title: "Read aloud: working from home", minSeconds: 6,

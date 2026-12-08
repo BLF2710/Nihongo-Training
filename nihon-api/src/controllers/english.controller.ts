@@ -1,3 +1,4 @@
+import { ALL_LEVELS } from "../learning/arcadeWords";
 import * as englishGameService from "../services/english-game.service";
 import { action } from "../utils/action";
 import { getOptionalUserId } from "../utils/request-user";
@@ -6,14 +7,13 @@ const DEFAULT_MATCH_PAIRS = 6;
 const DEFAULT_SCRAMBLE_WORDS = 8;
 
 export const getWordMatchGame = action(async (req, res) => {
-  const difficulty = (req.query.difficulty as string) || "all";
-  const count = parseInt(req.query.count as string, 10) || DEFAULT_MATCH_PAIRS;
-  return res.json(englishGameService.buildWordMatchGame(difficulty, count));
+  const count = parseInt(String(req.query.count), 10) || DEFAULT_MATCH_PAIRS;
+  return res.json(await englishGameService.buildWordMatchGame(req.query.level ?? ALL_LEVELS, count));
 }, { label: "Error in getWordMatchGame:", message: "Server error" });
 
 export const getWordScrambleGame = action(async (req, res) => {
-  const count = parseInt(req.query.count as string, 10) || DEFAULT_SCRAMBLE_WORDS;
-  return res.json(englishGameService.buildWordScrambleGame(count));
+  const count = parseInt(String(req.query.count), 10) || DEFAULT_SCRAMBLE_WORDS;
+  return res.json(await englishGameService.buildWordScrambleGame(req.query.level ?? ALL_LEVELS, count));
 }, { label: "Error in getWordScrambleGame:", message: "Server error" });
 
 export const submitGameScore = action(async (req, res) => {

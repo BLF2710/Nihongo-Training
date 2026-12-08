@@ -3551,5 +3551,3211 @@
         "explanation": "\"Many of you won't, and that's perfectly fine. I didn't.\""
       }
     ]
+  },
+  {
+    "title": "Grandma's First Online Order",
+    "kind": "conversation",
+    "setting": "You will hear Minh helping his grandmother, Mrs Hoa, order something online for the first time.",
+    "speakers": [
+      {
+        "name": "Minh",
+        "voice": "male"
+      },
+      {
+        "name": "Mrs Hoa",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mrs Hoa",
+        "text": "Minh, can you show me how to buy that kettle online? The shop in town has closed, and my old one leaks."
+      },
+      {
+        "speaker": "Minh",
+        "text": "Of course, Grandma. First we need to [[download]] the shop's app. Here, I'll do it on your phone. It only takes a minute."
+      },
+      {
+        "speaker": "Mrs Hoa",
+        "text": "And then I just press the picture of the kettle?"
+      },
+      {
+        "speaker": "Minh",
+        "text": "Almost. Before you can buy anything, you need an [[account]]. That's your name, your address and a password, so the shop knows who you are and where to send things."
+      },
+      {
+        "speaker": "Mrs Hoa",
+        "text": "A password? I'll forget it, I always do."
+      },
+      {
+        "speaker": "Minh",
+        "text": "Then let's choose a long one that you'll remember, like a sentence about your garden. Don't use your birthday, though. That's too easy to guess."
+      },
+      {
+        "speaker": "Mrs Hoa",
+        "text": "All right. My roses are red in June. Is that long enough?"
+      },
+      {
+        "speaker": "Minh",
+        "text": "Perfect. Now, here's the kettle. It's twenty-four pounds, and it has very good reviews. If you're happy with it, press 'Add to basket', and then we go to the [[checkout]]."
+      },
+      {
+        "speaker": "Mrs Hoa",
+        "text": "What's the checkout? Is it like the till in a supermarket?"
+      },
+      {
+        "speaker": "Minh",
+        "text": "Exactly like that. You check your order, choose how to pay and pick a delivery day. Standard delivery is free, but it takes three days. Next-day delivery costs four pounds."
+      },
+      {
+        "speaker": "Mrs Hoa",
+        "text": "Three days is fine. I can boil water in a pan until then."
+      },
+      {
+        "speaker": "Minh",
+        "text": "Great. Now type the number on your bank card. I'll look away. There. You'll get an email to say the order is confirmed, and the app will send you a [[notification]] when the kettle is on its way."
+      },
+      {
+        "speaker": "Mrs Hoa",
+        "text": "A notification? Is that the little sound the phone makes?"
+      },
+      {
+        "speaker": "Minh",
+        "text": "That's it. And if the kettle arrives broken, you can send it back free within thirty days."
+      },
+      {
+        "speaker": "Mrs Hoa",
+        "text": "Well, that was easier than catching the bus into town. Next time I'll do it myself."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "download",
+        "ipa": "/ˌdaʊnˈləʊd/",
+        "partOfSpeech": "verb",
+        "vietnamese": "tải xuống",
+        "definition": "to copy a program or file from the internet onto your phone or computer"
+      },
+      {
+        "word": "account",
+        "ipa": "/əˈkaʊnt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "tài khoản",
+        "definition": "your personal record on a website or app, which you sign in to"
+      },
+      {
+        "word": "checkout",
+        "ipa": "/ˈtʃekaʊt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "trang thanh toán",
+        "definition": "the part of a shopping website where you pay for what you have chosen"
+      },
+      {
+        "word": "notification",
+        "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "thông báo",
+        "definition": "a short message that an app shows or sounds on your phone"
+      }
+    ],
+    "summaryVi": "Minh giúp bà ngoại lần đầu mua ấm đun nước trên mạng: tải ứng dụng, tạo tài khoản với mật khẩu dài dễ nhớ (không dùng ngày sinh), cho hàng vào giỏ rồi đến trang thanh toán và chọn giao hàng miễn phí trong ba ngày. Ứng dụng sẽ gửi thông báo khi hàng đang được giao, và bà có thể trả hàng miễn phí trong ba mươi ngày.",
+    "id": "english-it-unit-1-listening-grandma-shops-online",
+    "unitId": "english-it-unit-1",
+    "level": "IT",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why does Mrs Hoa want to buy a kettle online?",
+        "options": [
+          "Minh told her to.",
+          "The shop in town has closed.",
+          "It is cheaper online."
+        ],
+        "correct": "The shop in town has closed.",
+        "explanation": "\"The shop in town has closed, and my old one leaks.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Minh says a birthday makes a good password.",
+        "answer": "false",
+        "explanation": "\"Don't use your birthday, though. That's too easy to guess.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "Which delivery does Mrs Hoa choose?",
+        "options": [
+          "Collecting it from the shop",
+          "Next-day delivery for four pounds",
+          "Free delivery in three days"
+        ],
+        "correct": "Free delivery in three days",
+        "explanation": "\"Three days is fine.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "She can send the kettle back free within ___ days.",
+        "answers": [
+          "thirty"
+        ],
+        "explanation": "\"You can send it back free within thirty days.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Mrs Hoa has ordered from this shop before.",
+        "answer": "false",
+        "explanation": "It is her first online order: she needs a new account."
+      }
+    ]
+  },
+  {
+    "title": "Is This Message Real?",
+    "kind": "talk",
+    "setting": "You will hear a short radio segment in which a presenter gives tips about scam text messages.",
+    "speakers": [
+      {
+        "name": "Presenter",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Presenter",
+        "text": "Good morning, and welcome to Tech Tips, the slot where we try to make your digital life a little safer. Today: text messages that aren't what they seem."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Last week a listener called Gareth wrote to us. He'd had a text that said, 'Your parcel could not be delivered. Pay a small fee to rearrange delivery,' with a link. He was expecting a parcel, so he nearly clicked it. Luckily, something made him stop. It was a [[scam]]."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Messages like this are designed to catch you at a busy moment. So here are three questions to ask before you do anything."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "First: is it rushing me? Scammers love words like 'urgent', 'final warning' or 'within twenty-four hours'. Real companies rarely give you only a few hours to act. If a message makes you panic, that's a reason to slow down."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Second: does anything look [[suspicious]]? Look at the link carefully. A delivery company's real website won't end in a strange string of numbers and letters. Look at the spelling, too. Scam messages often have small mistakes."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Third, and most important: can I [[verify]] it another way? Don't use the link or the phone number in the message. Instead, open the company's app, or type its address yourself, and check your order there. If your bank texts you, ring the number on the back of your card."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "And if you've already clicked? Don't be embarrassed; it happens to clever people every day. Change your passwords, call your bank straight away if you entered card details, and keep an eye on your account."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Finally, please [[report]] scam texts. In the UK you can forward them free to 7726, which spells 'spam' on an old phone keypad. It helps phone companies block the senders for everyone."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "So, Gareth, well done for stopping, and thank you for writing in. That's all from Tech Tips this week."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "scam",
+        "ipa": "/skæm/",
+        "partOfSpeech": "noun",
+        "vietnamese": "trò lừa đảo",
+        "definition": "a dishonest plan to get money from someone by tricking them"
+      },
+      {
+        "word": "suspicious",
+        "ipa": "/səˈspɪʃəs/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "đáng ngờ",
+        "definition": "making you feel that something is wrong or dishonest"
+      },
+      {
+        "word": "verify",
+        "ipa": "/ˈverɪfaɪ/",
+        "partOfSpeech": "verb",
+        "vietnamese": "xác minh",
+        "definition": "to check that something is true or correct"
+      },
+      {
+        "word": "report",
+        "ipa": "/rɪˈpɔːt/",
+        "partOfSpeech": "verb",
+        "vietnamese": "báo cáo, trình báo",
+        "definition": "to tell someone in authority about something bad that has happened"
+      }
+    ],
+    "summaryVi": "Một chương trình phát thanh hướng dẫn nhận biết tin nhắn lừa đảo, ví dụ tin nhắn báo phải trả phí giao bưu kiện. Trước khi làm gì, hãy tự hỏi: tin nhắn có hối thúc mình không, có gì đáng ngờ không (đường link lạ, lỗi chính tả), và có thể xác minh bằng cách khác không. Nếu lỡ bấm, hãy đổi mật khẩu và gọi ngân hàng; ở Anh có thể chuyển tiếp tin lừa đảo miễn phí đến số 7726.",
+    "id": "english-it-unit-2-listening-scam-texts",
+    "unitId": "english-it-unit-2",
+    "level": "IT",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why did Gareth nearly click the link?",
+        "options": [
+          "The message came from his bank.",
+          "He wanted to win a prize.",
+          "He was expecting a parcel."
+        ],
+        "correct": "He was expecting a parcel.",
+        "explanation": "\"He was expecting a parcel, so he nearly clicked it.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The presenter says real companies often give you only a few hours to act.",
+        "answer": "false",
+        "explanation": "\"Real companies rarely give you only a few hours to act.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "What is the safest way to check a message from your bank?",
+        "options": [
+          "Ring the number on the back of your card.",
+          "Click the link and look carefully.",
+          "Reply to the text."
+        ],
+        "correct": "Ring the number on the back of your card.",
+        "explanation": "\"If your bank texts you, ring the number on the back of your card.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "In the UK you can forward scam texts free to ___.",
+        "answers": [
+          "7726"
+        ],
+        "explanation": "\"You can forward them free to 7726.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Gareth lost money to the scam.",
+        "answer": "false",
+        "explanation": "Something made him stop before he clicked."
+      }
+    ]
+  },
+  {
+    "title": "Living in a Smart Home",
+    "kind": "interview",
+    "setting": "You will hear a podcast host talking to Priya, whose family has made their house a 'smart home'.",
+    "speakers": [
+      {
+        "name": "Host",
+        "voice": "male"
+      },
+      {
+        "name": "Priya",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Host",
+        "text": "Priya, your family moved into a smart home last year. What does that actually mean day to day?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Well, lots of things in the house are connected to the internet and to each other. The lights, the heating, the doorbell, even the washing machine. We can control them with our phones or just by talking to a speaker in the kitchen."
+      },
+      {
+        "speaker": "Host",
+        "text": "What do you use most?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Honestly, the smart [[thermostat]]. It learns when we're usually at home and warms the house just before we arrive. Our heating bill has gone down by about fifteen per cent, which surprised me."
+      },
+      {
+        "speaker": "Host",
+        "text": "And the lights?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "There's a [[sensor]] in the hall, so the light comes on when someone walks past at night. My dad loves that, because he used to trip over the dog. It's really [[convenient]] when your hands are full of shopping, too."
+      },
+      {
+        "speaker": "Host",
+        "text": "Has anything gone wrong?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Oh, yes. Once the internet went down for a whole afternoon, and we couldn't turn the lights on with our phones. We had to use the switches on the wall like it was the nineteen-nineties! And the speaker sometimes mishears us. I asked it to play some jazz and it ordered more washing powder."
+      },
+      {
+        "speaker": "Host",
+        "text": "That's quite funny. What about [[privacy]]? Some people worry that a speaker is always listening."
+      },
+      {
+        "speaker": "Priya",
+        "text": "I did think about that. We read the settings carefully, turned off the recordings, and we never put a camera inside the house, only by the front door. I think it's important to choose what you're comfortable with, rather than just accepting everything."
+      },
+      {
+        "speaker": "Host",
+        "text": "Would you go back to an ordinary house?"
+      },
+      {
+        "speaker": "Priya",
+        "text": "Not really. It isn't magic, and you still have to think, but it saves time and energy. I'd just tell people to start small, with one or two things, and see if they actually help."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "thermostat",
+        "ipa": "/ˈθɜːməstæt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "bộ điều nhiệt",
+        "definition": "a device that controls the temperature of a room or building"
+      },
+      {
+        "word": "sensor",
+        "ipa": "/ˈsensə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "cảm biến",
+        "definition": "a device that notices movement, light, heat and so on, and reacts to it"
+      },
+      {
+        "word": "convenient",
+        "ipa": "/kənˈviːniənt/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "tiện lợi",
+        "definition": "easy to use and saving you time or trouble"
+      },
+      {
+        "word": "privacy",
+        "ipa": "/ˈprɪvəsi/",
+        "partOfSpeech": "noun",
+        "vietnamese": "quyền riêng tư",
+        "definition": "the right to keep your personal life and information to yourself"
+      }
+    ],
+    "summaryVi": "Priya kể về ngôi nhà thông minh của gia đình: đèn, máy sưởi, chuông cửa đều nối mạng và điều khiển bằng điện thoại hoặc giọng nói. Bộ điều nhiệt giúp giảm khoảng mười lăm phần trăm tiền sưởi, cảm biến bật đèn hành lang ban đêm. Có lúc mất mạng hoặc loa nghe nhầm, và về quyền riêng tư, gia đình đã tắt ghi âm và không đặt camera trong nhà. Lời khuyên của cô: bắt đầu từ một hai thiết bị.",
+    "id": "english-it-unit-3-listening-smart-home",
+    "unitId": "english-it-unit-3",
+    "level": "IT",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Which smart device does Priya use most?",
+        "options": [
+          "The washing machine",
+          "The doorbell",
+          "The thermostat"
+        ],
+        "correct": "The thermostat",
+        "explanation": "\"Honestly, the smart thermostat.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "Their heating bill has gone down by about ___ per cent.",
+        "answers": [
+          "fifteen"
+        ],
+        "explanation": "\"Our heating bill has gone down by about fifteen per cent.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The speaker once ordered washing powder by mistake.",
+        "answer": "true",
+        "explanation": "She asked for jazz \"and it ordered more washing powder\"."
+      },
+      {
+        "type": "true-false",
+        "statement": "The family has cameras in every room.",
+        "answer": "false",
+        "explanation": "\"We never put a camera inside the house, only by the front door.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "What is Priya's advice to other people?",
+        "options": [
+          "Wait until it gets cheaper.",
+          "Buy everything at once.",
+          "Start small with one or two things."
+        ],
+        "correct": "Start small with one or two things.",
+        "explanation": "\"Start small, with one or two things, and see if they actually help.\""
+      }
+    ]
+  },
+  {
+    "title": "A Developer Who Works from Home",
+    "kind": "interview",
+    "setting": "You will hear a careers adviser interviewing Dan, a software developer at a small start-up.",
+    "speakers": [
+      {
+        "name": "Adviser",
+        "voice": "female"
+      },
+      {
+        "name": "Dan",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Adviser",
+        "text": "Dan, thanks for joining us. Could you tell the students what you do?"
+      },
+      {
+        "speaker": "Dan",
+        "text": "Sure. I'm a software developer at a [[start-up]] that makes an app for booking sports courts. There are only eleven of us, so I do a bit of everything: writing code, fixing bugs, and sometimes answering customers' emails."
+      },
+      {
+        "speaker": "Adviser",
+        "text": "And you work from home?"
+      },
+      {
+        "speaker": "Dan",
+        "text": "Mostly, yes. The whole team is [[remote]]. Our designer lives in Scotland, two developers are in Poland and our boss is in Bristol. We meet in person about four times a year."
+      },
+      {
+        "speaker": "Adviser",
+        "text": "What's a normal day like?"
+      },
+      {
+        "speaker": "Dan",
+        "text": "I start at half past eight with a fifteen-minute video call, where everyone says what they're working on. After that it's mostly quiet, focused work. I find I get much more done without the noise of an office. The hardest part is switching off in the evening, because my desk is in the corner of the living room."
+      },
+      {
+        "speaker": "Adviser",
+        "text": "Is working at a start-up stressful?"
+      },
+      {
+        "speaker": "Dan",
+        "text": "It can be. We need money from an [[investor]] to grow, so when we're about to show them a new feature, the [[deadline]] really matters. Last spring we worked late for two weeks to finish on time. But it's exciting, too. Things I build on Monday can be in thousands of people's phones by Friday."
+      },
+      {
+        "speaker": "Adviser",
+        "text": "What advice would you give someone who wants to do your job?"
+      },
+      {
+        "speaker": "Dan",
+        "text": "Build things. Employers want to see what you've actually made, even small projects, more than certificates. And practise explaining your work in plain English, because you'll spend a lot of time talking to people who don't write code."
+      },
+      {
+        "speaker": "Adviser",
+        "text": "Thanks, Dan. That's really useful."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "start-up",
+        "ipa": "/ˈstɑːt ʌp/",
+        "partOfSpeech": "noun",
+        "vietnamese": "công ty khởi nghiệp",
+        "definition": "a new, small company, often in technology, that is trying to grow quickly"
+      },
+      {
+        "word": "remote",
+        "ipa": "/rɪˈməʊt/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "làm việc từ xa",
+        "definition": "working from home or another place, not in the company's office"
+      },
+      {
+        "word": "investor",
+        "ipa": "/ɪnˈvestə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "nhà đầu tư",
+        "definition": "a person or company that puts money into a business to make a profit"
+      },
+      {
+        "word": "deadline",
+        "ipa": "/ˈdedlaɪn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "hạn chót",
+        "definition": "a time or day by which something must be finished"
+      }
+    ],
+    "summaryVi": "Dan là lập trình viên ở một công ty khởi nghiệp mười một người làm ứng dụng đặt sân thể thao. Cả nhóm làm việc từ xa ở nhiều nơi và gặp nhau khoảng bốn lần một năm. Mỗi sáng có cuộc gọi video ngắn, sau đó anh làm việc tập trung; khó nhất là ngừng làm việc vào buổi tối. Hạn chót trước khi gặp nhà đầu tư có thể căng thẳng. Lời khuyên: hãy tự làm sản phẩm và tập giải thích công việc bằng tiếng Anh đơn giản.",
+    "id": "english-it-unit-4-listening-remote-developer",
+    "unitId": "english-it-unit-4",
+    "level": "IT",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What does Dan's company's app do?",
+        "options": [
+          "It sells sports clothes.",
+          "It teaches coding.",
+          "It books sports courts."
+        ],
+        "correct": "It books sports courts.",
+        "explanation": "\"An app for booking sports courts.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "There are only ___ people at the start-up.",
+        "answers": [
+          "eleven"
+        ],
+        "explanation": "\"There are only eleven of us.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Dan finds it hard to stop working in the evening.",
+        "answer": "true",
+        "explanation": "\"The hardest part is switching off in the evening.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "What do employers want to see most, according to Dan?",
+        "options": [
+          "Certificates",
+          "Years in an office",
+          "Things you have actually made"
+        ],
+        "correct": "Things you have actually made",
+        "explanation": "\"Employers want to see what you've actually made… more than certificates.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Dan's boss lives in Poland.",
+        "answer": "false",
+        "explanation": "Two developers are in Poland; \"our boss is in Bristol\"."
+      }
+    ]
+  },
+  {
+    "title": "A Call About Your Application",
+    "kind": "phone message",
+    "setting": "You will hear a voicemail that a recruiter has left for Thu, who applied for a job as a marketing assistant.",
+    "speakers": [
+      {
+        "name": "Recruiter",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Recruiter",
+        "text": "Hello, this is a message for Thu Nguyen. My name's Claire Watson, and I'm calling from Greenleaf Recruitment about your application for the marketing assistant job at Brightside Foods."
+      },
+      {
+        "speaker": "Recruiter",
+        "text": "I've got some good news. The company received over a hundred applications, and you're one of six people they'd like to meet. They were really impressed by your [[CV]], especially the social media work you did for the student film festival."
+      },
+      {
+        "speaker": "Recruiter",
+        "text": "So, the [[interview]] will be next Tuesday, the fourteenth, at ten thirty, at their office on Station Road in Leeds. It's a two-storey building opposite the train station, so it's easy to find. Please arrive about ten minutes early and ask for Mark Davies at reception."
+      },
+      {
+        "speaker": "Recruiter",
+        "text": "Let me tell you a bit about how it works. It'll last around forty-five minutes. First there'll be some questions about your experience. Then they'll ask you to give a short presentation, just five minutes, on how you'd promote one of their products to young people. You can bring slides on a laptop, but you don't have to."
+      },
+      {
+        "speaker": "Recruiter",
+        "text": "There'll be two other [[candidate]] interviews that morning, so please don't be late, as the timetable is quite tight."
+      },
+      {
+        "speaker": "Recruiter",
+        "text": "One more thing: they'll need the names of two people who can give you a [[reference]]. One of them should be a teacher or a manager who knows your work. If you could email those to me before Friday, that would be great."
+      },
+      {
+        "speaker": "Recruiter",
+        "text": "Could you call me back to confirm you can make it? My number is 0113 496 0782. I'm in the office until half past five today. Good luck, Thu. I think you've got a really good chance. Bye for now."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "CV",
+        "ipa": "/ˌsiː ˈviː/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sơ yếu lý lịch",
+        "definition": "a document listing your education and work experience, sent when you apply for a job"
+      },
+      {
+        "word": "interview",
+        "ipa": "/ˈɪntəvjuː/",
+        "partOfSpeech": "noun",
+        "vietnamese": "buổi phỏng vấn",
+        "definition": "a meeting where an employer asks questions to decide whether to give you a job"
+      },
+      {
+        "word": "candidate",
+        "ipa": "/ˈkændɪdət/",
+        "partOfSpeech": "noun",
+        "vietnamese": "ứng viên",
+        "definition": "a person who is trying to get a job"
+      },
+      {
+        "word": "reference",
+        "ipa": "/ˈrefrəns/",
+        "partOfSpeech": "noun",
+        "vietnamese": "thư giới thiệu, người giới thiệu",
+        "definition": "a statement from someone who knows you, about your character and abilities"
+      }
+    ],
+    "summaryVi": "Chị Claire, nhân viên tuyển dụng, để lại tin nhắn cho Thu: Thu là một trong sáu ứng viên được mời phỏng vấn cho vị trí trợ lý marketing. Buổi phỏng vấn vào thứ Ba ngày mười bốn lúc mười giờ rưỡi ở Leeds, kéo dài khoảng bốn mươi lăm phút, gồm câu hỏi về kinh nghiệm và bài thuyết trình năm phút. Thu cần gửi tên hai người giới thiệu trước thứ Sáu và gọi lại để xác nhận.",
+    "id": "english-business-unit-1-listening-recruiter-voicemail",
+    "unitId": "english-business-unit-1",
+    "level": "BUSINESS",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "How many people has the company invited to an interview?",
+        "options": [
+          "Six",
+          "A hundred",
+          "Two"
+        ],
+        "correct": "Six",
+        "explanation": "\"You're one of six people they'd like to meet.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "At reception, Thu should ask for Mark ___.",
+        "answers": [
+          "Davies"
+        ],
+        "explanation": "\"Ask for Mark Davies at reception.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Thu must bring slides on a laptop.",
+        "answer": "false",
+        "explanation": "\"You can bring slides on a laptop, but you don't have to.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "What should Thu email before Friday?",
+        "options": [
+          "Her presentation",
+          "A new CV",
+          "The names of two referees"
+        ],
+        "correct": "The names of two referees",
+        "explanation": "They need \"the names of two people who can give you a reference\"."
+      },
+      {
+        "type": "true-false",
+        "statement": "The recruiter is in the office until six o'clock.",
+        "answer": "false",
+        "explanation": "\"I'm in the office until half past five today.\""
+      }
+    ]
+  },
+  {
+    "title": "Monday's Project Meeting",
+    "kind": "conversation",
+    "setting": "You will hear three colleagues, Helen, Kofi and Anna, in a short meeting about a new website.",
+    "speakers": [
+      {
+        "name": "Helen",
+        "voice": "female"
+      },
+      {
+        "name": "Kofi",
+        "voice": "male"
+      },
+      {
+        "name": "Anna",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Helen",
+        "text": "Right, shall we start? There are three things on the [[agenda]] today: the new website, the budget, and the trip to the trade fair. Anna, could you take the [[minutes]], please?"
+      },
+      {
+        "speaker": "Anna",
+        "text": "Yes, no problem."
+      },
+      {
+        "speaker": "Helen",
+        "text": "Thanks. So, Kofi, can you give us a quick [[update]] on the website?"
+      },
+      {
+        "speaker": "Kofi",
+        "text": "Sure. The designers sent the first version on Friday. Overall it looks great, but the product pages load quite slowly on phones, which is a problem, because about seventy per cent of our customers shop on their phones."
+      },
+      {
+        "speaker": "Helen",
+        "text": "Can they fix that before the launch?"
+      },
+      {
+        "speaker": "Kofi",
+        "text": "They think so, but they need smaller photos from us. I've asked the photographer, and she'll send them by Wednesday."
+      },
+      {
+        "speaker": "Helen",
+        "text": "OK. And are we still on track to launch on the first of March?"
+      },
+      {
+        "speaker": "Kofi",
+        "text": "If the photos arrive on time, yes. If not, we might need another week."
+      },
+      {
+        "speaker": "Anna",
+        "text": "Sorry, can I just check: is that the first of March or the first week of March?"
+      },
+      {
+        "speaker": "Kofi",
+        "text": "The first of March, the date itself."
+      },
+      {
+        "speaker": "Anna",
+        "text": "Thanks. I've written that down, just to be sure we all agree."
+      },
+      {
+        "speaker": "Helen",
+        "text": "Good. Moving on to the budget. We've spent about sixty per cent so far, which is fine. I'll send everyone the figures after the meeting, so let's not go through them now."
+      },
+      {
+        "speaker": "Anna",
+        "text": "And the trade fair?"
+      },
+      {
+        "speaker": "Helen",
+        "text": "Let's leave that until next week, as Raj is away today and he's organising it. So, to sum up: Kofi will [[follow up]] with the photographer, I'll email the budget, and Anna will send round the minutes. Anything else? No? Great, thanks, everyone."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "agenda",
+        "ipa": "/əˈdʒendə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "chương trình họp",
+        "definition": "a list of the things to be discussed at a meeting"
+      },
+      {
+        "word": "minutes",
+        "ipa": "/ˈmɪnɪts/",
+        "partOfSpeech": "noun",
+        "vietnamese": "biên bản cuộc họp",
+        "definition": "a written record of what is said and decided at a meeting"
+      },
+      {
+        "word": "update",
+        "ipa": "/ˈʌpdeɪt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "thông tin cập nhật",
+        "definition": "the newest information about something"
+      },
+      {
+        "word": "follow up",
+        "ipa": "/ˌfɒləʊ ˈʌp/",
+        "partOfSpeech": "phrasal verb",
+        "vietnamese": "theo dõi, liên hệ tiếp",
+        "definition": "to contact someone again to check or continue something"
+      }
+    ],
+    "summaryVi": "Ba đồng nghiệp họp ngắn về trang web mới. Kofi báo cáo trang sản phẩm tải chậm trên điện thoại, trong khi khoảng bảy mươi phần trăm khách mua bằng điện thoại; cần ảnh nhỏ hơn trước thứ Tư để kịp ra mắt ngày một tháng Ba. Ngân sách đã dùng khoảng sáu mươi phần trăm, Helen sẽ gửi số liệu. Chuyện hội chợ thương mại để tuần sau vì Raj vắng mặt. Anna ghi biên bản.",
+    "id": "english-business-unit-2-listening-project-meeting",
+    "unitId": "english-business-unit-2",
+    "level": "BUSINESS",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What is the problem with the new website?",
+        "options": [
+          "The design looks old.",
+          "Product pages load slowly on phones.",
+          "It costs too much."
+        ],
+        "correct": "Product pages load slowly on phones.",
+        "explanation": "\"The product pages load quite slowly on phones.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "About ___ per cent of customers shop on their phones.",
+        "answers": [
+          "seventy"
+        ],
+        "explanation": "\"About seventy per cent of our customers shop on their phones.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The website will launch on the first of March if the photos arrive on time.",
+        "answer": "true",
+        "explanation": "\"If the photos arrive on time, yes.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "They discuss the trade fair in detail.",
+        "answer": "false",
+        "explanation": "They leave it until next week because Raj is away."
+      },
+      {
+        "type": "choice",
+        "prompt": "Who will send the budget figures?",
+        "options": [
+          "Kofi",
+          "Helen",
+          "Anna"
+        ],
+        "correct": "Helen",
+        "explanation": "\"I'll send everyone the figures after the meeting.\""
+      }
+    ]
+  },
+  {
+    "title": "Can I Give You Some Feedback?",
+    "kind": "conversation",
+    "setting": "You will hear Sarah, a team leader, giving feedback to Long after he gave a presentation to a client.",
+    "speakers": [
+      {
+        "name": "Sarah",
+        "voice": "female"
+      },
+      {
+        "name": "Long",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Sarah",
+        "text": "Long, have you got ten minutes? I wanted to give you some [[feedback]] on this morning's presentation."
+      },
+      {
+        "speaker": "Long",
+        "text": "Of course. I was a bit nervous, to be honest. How did it go?"
+      },
+      {
+        "speaker": "Sarah",
+        "text": "Mostly very well. Your slides were clear, and the client loved the examples from other companies. You obviously knew the numbers really well, and when they asked about costs, you answered calmly and without notes."
+      },
+      {
+        "speaker": "Long",
+        "text": "Thanks, that's good to hear."
+      },
+      {
+        "speaker": "Sarah",
+        "text": "There's one thing I'd like you to work on, though. The presentation was meant to be twenty minutes, and it went on for nearly forty. By the end, the client's manager was checking her watch, and we didn't have time for their questions, which is really the most important part."
+      },
+      {
+        "speaker": "Long",
+        "text": "Ah. I didn't realise it was that long. I wanted to include everything."
+      },
+      {
+        "speaker": "Sarah",
+        "text": "I understand, and it shows you care. But clients usually remember three or four points, not fifteen. Next time, try choosing the top three messages first, and put the rest in a document they can read later."
+      },
+      {
+        "speaker": "Long",
+        "text": "That makes sense. Could I practise the next one with you beforehand?"
+      },
+      {
+        "speaker": "Sarah",
+        "text": "Good idea. Let's book half an hour the day before. We've got the Henderson presentation on the twelfth, so that's our next [[deadline]]. It's a [[priority]] client, so it's worth getting right."
+      },
+      {
+        "speaker": "Long",
+        "text": "Great. And thank you for telling me. It's much better to hear it now than to keep making the same mistake."
+      },
+      {
+        "speaker": "Sarah",
+        "text": "That's exactly the idea. Feedback should be [[constructive]]: something you can actually use. Honestly, you did a good job today. This is just about making it even better."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "feedback",
+        "ipa": "/ˈfiːdbæk/",
+        "partOfSpeech": "noun",
+        "vietnamese": "nhận xét, góp ý",
+        "definition": "comments about how well or badly someone has done something"
+      },
+      {
+        "word": "deadline",
+        "ipa": "/ˈdedlaɪn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "hạn chót",
+        "definition": "a time or day by which something must be finished"
+      },
+      {
+        "word": "priority",
+        "ipa": "/praɪˈɒrəti/",
+        "partOfSpeech": "noun",
+        "vietnamese": "ưu tiên",
+        "definition": "something that is more important than other things and needs attention first"
+      },
+      {
+        "word": "constructive",
+        "ipa": "/kənˈstrʌktɪv/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "mang tính xây dựng",
+        "definition": "helpful and meant to improve something"
+      }
+    ],
+    "summaryVi": "Sarah, trưởng nhóm, góp ý cho Long sau buổi thuyết trình với khách hàng. Điểm tốt: slide rõ ràng, ví dụ hay, trả lời bình tĩnh về chi phí. Điểm cần cải thiện: bài dự kiến hai mươi phút nhưng kéo dài gần bốn mươi phút nên không còn thời gian hỏi đáp. Sarah khuyên chọn ba ý chính, phần còn lại gửi bằng tài liệu. Hai người hẹn tập trước buổi thuyết trình ngày mười hai. Góp ý nên mang tính xây dựng.",
+    "id": "english-business-unit-3-listening-giving-feedback",
+    "unitId": "english-business-unit-3",
+    "level": "BUSINESS",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What did the client especially like?",
+        "options": [
+          "The examples from other companies",
+          "The length of the talk",
+          "The handouts"
+        ],
+        "correct": "The examples from other companies",
+        "explanation": "\"The client loved the examples from other companies.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "The presentation went on for nearly ___ minutes.",
+        "answers": [
+          "forty"
+        ],
+        "explanation": "\"It went on for nearly forty.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The client had plenty of time for questions.",
+        "answer": "false",
+        "explanation": "\"We didn't have time for their questions.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "What does Sarah suggest Long should do next time?",
+        "options": [
+          "Choose his top three messages first.",
+          "Speak more slowly.",
+          "Use more slides."
+        ],
+        "correct": "Choose his top three messages first.",
+        "explanation": "\"Try choosing the top three messages first.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Long is upset by the feedback.",
+        "answer": "false",
+        "explanation": "He thanks her: \"It's much better to hear it now.\""
+      }
+    ]
+  },
+  {
+    "title": "Why Customers Come Back",
+    "kind": "interview",
+    "setting": "You will hear a business podcast in which the host talks to Mai, who owns two cafés in Manchester.",
+    "speakers": [
+      {
+        "name": "Host",
+        "voice": "male"
+      },
+      {
+        "name": "Mai",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Host",
+        "text": "Mai, there are coffee shops on every corner in Manchester. How did your cafés survive?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "Good question! When we opened eight years ago, I thought the coffee would be the most important thing. It matters, of course, but I soon learned that people come back because of how they're treated."
+      },
+      {
+        "speaker": "Host",
+        "text": "What does that mean in practice?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "Simple things. We learn regular [[customer]] names and their usual orders. If someone's waiting longer than five minutes, we apologise and give them a free biscuit. It costs us almost nothing, but people remember it."
+      },
+      {
+        "speaker": "Host",
+        "text": "And when things go wrong?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "We listen first. Last year a woman left an angry online [[review]] because her cake was stale. I wrote back the same day, said sorry and invited her for a free lunch. She came, she loved it, and she changed her review to five stars. Now she's one of our most [[loyal]] customers."
+      },
+      {
+        "speaker": "Host",
+        "text": "That must take a lot of time, though."
+      },
+      {
+        "speaker": "Mai",
+        "text": "It does, but keeping a customer is much cheaper than finding a new one. Some studies say five times cheaper. So I see it as an investment, not a cost."
+      },
+      {
+        "speaker": "Host",
+        "text": "Has it been good for [[profit]]?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "Yes. About sixty per cent of our sales come from people who visit at least once a week. That's what paid for our second café. We didn't spend much on advertising at all; our customers did it for us by telling their friends."
+      },
+      {
+        "speaker": "Host",
+        "text": "Any advice for someone starting a small business?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "Train your staff well and trust them. If a waiter can fix a problem straight away without asking me, the customer leaves happy. And always answer reviews, good and bad. People read the replies, too."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "customer",
+        "ipa": "/ˈkʌstəmə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "khách hàng",
+        "definition": "a person who buys things from a shop or business"
+      },
+      {
+        "word": "review",
+        "ipa": "/rɪˈvjuː/",
+        "partOfSpeech": "noun",
+        "vietnamese": "bài đánh giá",
+        "definition": "a written opinion of a product or service, often online"
+      },
+      {
+        "word": "loyal",
+        "ipa": "/ˈlɔɪəl/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "trung thành",
+        "definition": "always buying from the same shop or business"
+      },
+      {
+        "word": "profit",
+        "ipa": "/ˈprɒfɪt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "lợi nhuận",
+        "definition": "the money a business makes after its costs have been paid"
+      }
+    ],
+    "summaryVi": "Mai, chủ hai quán cà phê ở Manchester, kể bí quyết giữ khách: nhớ tên và món quen của khách, xin lỗi và tặng bánh quy khi khách phải đợi lâu, lắng nghe khi có sự cố. Một khách để lại đánh giá xấu đã được mời ăn trưa miễn phí và đổi thành năm sao. Giữ khách rẻ hơn tìm khách mới; khoảng sáu mươi phần trăm doanh thu đến từ khách quen. Lời khuyên: đào tạo và tin tưởng nhân viên, luôn trả lời đánh giá.",
+    "id": "english-business-unit-4-listening-cafe-customer-service",
+    "unitId": "english-business-unit-4",
+    "level": "BUSINESS",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why do people come back to Mai's cafés, according to her?",
+        "options": [
+          "Because of how they're treated",
+          "Because the coffee is cheap",
+          "Because of the advertising"
+        ],
+        "correct": "Because of how they're treated",
+        "explanation": "\"People come back because of how they're treated.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "If someone waits too long, they get a free ___.",
+        "answers": [
+          "biscuit"
+        ],
+        "explanation": "\"We apologise and give them a free biscuit.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The unhappy customer changed her review to five stars.",
+        "answer": "true",
+        "explanation": "\"She changed her review to five stars.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "How much of Mai's sales come from people who visit at least once a week?",
+        "options": [
+          "About sixty per cent",
+          "About half",
+          "About five per cent"
+        ],
+        "correct": "About sixty per cent",
+        "explanation": "\"About sixty per cent of our sales come from people who visit at least once a week.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Mai spent a lot of money on advertising for her second café.",
+        "answer": "false",
+        "explanation": "\"We didn't spend much on advertising at all.\""
+      }
+    ]
+  },
+  {
+    "title": "Welcome to Your Course",
+    "kind": "announcement",
+    "setting": "You will hear a lecturer welcoming new students to a business degree during their first week at university.",
+    "speakers": [
+      {
+        "name": "Lecturer",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Lecturer",
+        "text": "Good morning, everyone, and welcome to the university. I'm Dr Ellis, and I'll be your course leader for the next three years. I know this week is busy, so I'll keep this short and practical."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "This is your [[induction]] week, which means there are no real classes yet. Instead, you'll get your student cards, set up your email and meet your personal tutor. Please check your timetable online; your tutor meeting is on it."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "From next Monday, teaching starts properly. Each module has two kinds of class. A [[lecture]] is a talk for the whole year group, around two hundred of you, in the big hall. You listen and take notes, and the slides go online afterwards. A [[seminar]] is a small group of about fifteen, where you discuss the reading and ask questions. Seminars are where most of the learning happens, so please do the reading before you come."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "Something that surprises many international students is how much study is independent. You'll have about twelve hours of classes a week, but we expect around twenty-five more hours of reading and writing on your own. Nobody will check that you've done it, until the essay arrives."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "Speaking of essays: every assignment has a [[deadline]], and they're strict. Work handed in late loses marks, unless you have a serious reason, such as illness, and you apply before the deadline, not after."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "Finally, if you're struggling, with the work, with money, or just with being far from home, please talk to someone. Your tutor, the student support team in the library building, or me. Asking for help early is a sign of a good student, not a weak one."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "Right. Go and enjoy the welcome fair this afternoon, and I'll see you all on Monday at nine."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "induction",
+        "ipa": "/ɪnˈdʌkʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "tuần định hướng",
+        "definition": "an introduction to a new job, course or organisation"
+      },
+      {
+        "word": "lecture",
+        "ipa": "/ˈlektʃə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "bài giảng",
+        "definition": "a talk on a subject given to a large group of students"
+      },
+      {
+        "word": "seminar",
+        "ipa": "/ˈsemɪnɑː/",
+        "partOfSpeech": "noun",
+        "vietnamese": "buổi thảo luận nhóm",
+        "definition": "a class in which a small group of students discuss a subject with a teacher"
+      },
+      {
+        "word": "deadline",
+        "ipa": "/ˈdedlaɪn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "hạn nộp",
+        "definition": "a time or day by which something must be finished"
+      }
+    ],
+    "summaryVi": "Tiến sĩ Ellis chào đón sinh viên năm nhất trong tuần định hướng: chưa có lớp học, sinh viên nhận thẻ, cài email và gặp giáo viên hướng dẫn. Từ thứ Hai, mỗi môn có bài giảng cho khoảng hai trăm người và buổi thảo luận nhóm khoảng mười lăm người. Ngoài mười hai giờ trên lớp, sinh viên cần tự học khoảng hai mươi lăm giờ mỗi tuần. Hạn nộp bài rất nghiêm; xin gia hạn phải làm trước hạn. Nếu gặp khó khăn, hãy tìm người giúp sớm.",
+    "id": "english-academic-unit-1-listening-welcome-week",
+    "unitId": "english-academic-unit-1",
+    "level": "ACADEMIC",
+    "questions": [
+      {
+        "type": "true-false",
+        "statement": "There are real classes during induction week.",
+        "answer": "false",
+        "explanation": "\"There are no real classes yet.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "How many students are in a seminar?",
+        "options": [
+          "About twenty-five",
+          "About two hundred",
+          "About fifteen"
+        ],
+        "correct": "About fifteen",
+        "explanation": "\"A seminar is a small group of about fifteen.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "Students should study on their own for around ___ more hours a week.",
+        "answers": [
+          "twenty-five"
+        ],
+        "explanation": "\"We expect around twenty-five more hours of reading and writing on your own.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "When must a student apply for more time on an essay?",
+        "options": [
+          "After the deadline",
+          "At the end of the year",
+          "Before the deadline"
+        ],
+        "correct": "Before the deadline",
+        "explanation": "\"You apply before the deadline, not after.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The student support team is in the library building.",
+        "answer": "true",
+        "explanation": "\"The student support team in the library building.\""
+      }
+    ]
+  },
+  {
+    "title": "Does Music Help Plants Grow?",
+    "kind": "talk",
+    "setting": "You will hear part of an introductory science lecture about how to design a fair experiment.",
+    "speakers": [
+      {
+        "name": "Lecturer",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Lecturer",
+        "text": "Let's start today with a question my daughter asked me: does music help plants grow? It sounds like a silly question, but it's a perfect way to see how scientists actually work."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "The first step is to turn the question into a [[hypothesis]]: a clear statement we can test. For example: 'Tomato plants that hear music for three hours a day will grow taller than plants that don't.' Notice how specific that is. Which plants, how much music, and what we'll measure."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "Next, we think about the [[variable]] we're testing. Here, it's the music. Everything else must stay the same: the same kind of seeds, the same soil, the same amount of water and light. If one group of plants sits by a sunny window and the other doesn't, we won't know whether the music or the sunlight made the difference."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "That's why we need a [[control group]]: plants that are treated in exactly the same way, except that they don't hear any music. Without it, we have nothing to compare our results with."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "How many plants? One in each group is far too few. Plants vary naturally, just like people. So we'd want at least twenty in each group, and we'd measure them all at the same time each week for, say, six weeks."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "When my daughter and I actually tried this, at a much smaller scale, the music plants were about two centimetres taller on average. Does that prove music helps? Not really. The difference was small, and with only ten plants in each group, it could easily be chance."
+      },
+      {
+        "speaker": "Lecturer",
+        "text": "And that's the most important point of today. A single experiment rarely proves anything. Scientists look for [[evidence]] that is repeated, by different people in different places, before they believe a result. So, music and plants? The honest answer is: we'd need more research."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "hypothesis",
+        "ipa": "/haɪˈpɒθəsɪs/",
+        "partOfSpeech": "noun",
+        "vietnamese": "giả thuyết",
+        "definition": "an idea that explains something and can be tested by experiments"
+      },
+      {
+        "word": "variable",
+        "ipa": "/ˈveəriəbl/",
+        "partOfSpeech": "noun",
+        "vietnamese": "biến số",
+        "definition": "something in an experiment that can change or be changed"
+      },
+      {
+        "word": "control group",
+        "ipa": "/kənˈtrəʊl ɡruːp/",
+        "partOfSpeech": "noun",
+        "vietnamese": "nhóm đối chứng",
+        "definition": "a group in an experiment that is not changed, so others can be compared with it"
+      },
+      {
+        "word": "evidence",
+        "ipa": "/ˈevɪdəns/",
+        "partOfSpeech": "noun",
+        "vietnamese": "bằng chứng",
+        "definition": "facts or information that show whether something is true"
+      }
+    ],
+    "summaryVi": "Bài giảng dùng câu hỏi \"nhạc có giúp cây lớn nhanh hơn không?\" để giải thích cách làm thí nghiệm công bằng: đặt giả thuyết cụ thể, chỉ thay đổi một biến số (âm nhạc), giữ mọi thứ khác như nhau và có nhóm đối chứng không nghe nhạc. Cần nhiều cây, ít nhất hai mươi cây mỗi nhóm. Thí nghiệm nhỏ ở nhà cho cây nghe nhạc cao hơn khoảng hai xăng-ti-mét nhưng chưa chứng minh được gì; khoa học cần bằng chứng được lặp lại.",
+    "id": "english-academic-unit-2-listening-fair-test",
+    "unitId": "english-academic-unit-2",
+    "level": "ACADEMIC",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What does the hypothesis in the lecture say?",
+        "options": [
+          "Tomatoes need more light.",
+          "Plants that hear music will grow taller.",
+          "Music is bad for plants."
+        ],
+        "correct": "Plants that hear music will grow taller.",
+        "explanation": "\"Tomato plants that hear music… will grow taller.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "In a fair test, only the music should be different between the groups.",
+        "answer": "true",
+        "explanation": "\"Everything else must stay the same.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "We'd want at least ___ plants in each group.",
+        "answers": [
+          "twenty"
+        ],
+        "explanation": "\"We'd want at least twenty in each group.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "Why didn't the home experiment prove anything?",
+        "options": [
+          "The difference was small and there were few plants.",
+          "The plants died.",
+          "They forgot the control group."
+        ],
+        "correct": "The difference was small and there were few plants.",
+        "explanation": "\"The difference was small, and with only ten plants in each group, it could easily be chance.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The lecturer's daughter is studying science at university.",
+        "answer": "not given",
+        "explanation": "We only hear that she asked the question and helped with the experiment."
+      }
+    ]
+  },
+  {
+    "title": "Finding Good Sources",
+    "kind": "conversation",
+    "setting": "You will hear Ngoc, a first-year student, asking a librarian for help with her essay.",
+    "speakers": [
+      {
+        "name": "Ngoc",
+        "voice": "female"
+      },
+      {
+        "name": "Librarian",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Ngoc",
+        "text": "Hi, I hope you can help. I'm writing an essay on fast fashion and the environment, and I'm not sure where to find good information."
+      },
+      {
+        "speaker": "Librarian",
+        "text": "Of course. Where have you looked so far?"
+      },
+      {
+        "speaker": "Ngoc",
+        "text": "Mostly websites. I found a really interesting blog, but my tutor said it wasn't a good [[source]]."
+      },
+      {
+        "speaker": "Librarian",
+        "text": "Ah, yes. A blog can be a good place to get ideas, but for an essay you need sources that are [[reliable]]. Ask yourself: who wrote it, what do they know about the subject, and where does their information come from? A blog by a clothing company, for example, might not tell the whole story."
+      },
+      {
+        "speaker": "Ngoc",
+        "text": "That makes sense. So where should I look?"
+      },
+      {
+        "speaker": "Librarian",
+        "text": "Start with the library search page. If you type 'fast fashion' and tick the box that says 'peer-reviewed', you'll only see articles that other experts have checked. There are also reports from organisations like the United Nations, which are useful for statistics."
+      },
+      {
+        "speaker": "Ngoc",
+        "text": "Can I just copy the useful sentences into my essay?"
+      },
+      {
+        "speaker": "Librarian",
+        "text": "Only if you put them in quotation marks and give a [[reference]]: the author, the year and where it was published. Otherwise it's [[plagiarism]], even if you didn't mean it. The university takes that very seriously."
+      },
+      {
+        "speaker": "Ngoc",
+        "text": "What if I write the idea in my own words?"
+      },
+      {
+        "speaker": "Librarian",
+        "text": "That's usually better, but you still need to give the reference, because the idea isn't yours. A good rule is: if you learned it from somewhere, say where."
+      },
+      {
+        "speaker": "Ngoc",
+        "text": "OK. And how many sources should I use?"
+      },
+      {
+        "speaker": "Librarian",
+        "text": "For a two-thousand-word essay, your tutor will probably expect around eight to twelve. Quality matters more than numbers, though. There's a free workshop on referencing every Wednesday at two, here on the ground floor, if you'd like to come."
+      },
+      {
+        "speaker": "Ngoc",
+        "text": "Great, I'll be there. Thank you so much."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "source",
+        "ipa": "/sɔːs/",
+        "partOfSpeech": "noun",
+        "vietnamese": "nguồn tài liệu",
+        "definition": "a book, article or person that gives you information"
+      },
+      {
+        "word": "reliable",
+        "ipa": "/rɪˈlaɪəbl/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "đáng tin cậy",
+        "definition": "that you can trust to be correct"
+      },
+      {
+        "word": "reference",
+        "ipa": "/ˈrefrəns/",
+        "partOfSpeech": "noun",
+        "vietnamese": "trích dẫn nguồn",
+        "definition": "a note saying where a piece of information comes from"
+      },
+      {
+        "word": "plagiarism",
+        "ipa": "/ˈpleɪdʒərɪzəm/",
+        "partOfSpeech": "noun",
+        "vietnamese": "đạo văn",
+        "definition": "using someone else's words or ideas as if they were your own"
+      }
+    ],
+    "summaryVi": "Ngọc, sinh viên năm nhất, hỏi thủ thư cách tìm tài liệu cho bài luận về thời trang nhanh và môi trường. Thủ thư giải thích nguồn đáng tin cậy là gì, khuyên tìm bài báo đã được chuyên gia thẩm định trên trang thư viện và báo cáo của các tổ chức như Liên Hợp Quốc. Chép câu phải để trong ngoặc kép và ghi nguồn, kể cả khi viết lại bằng lời mình, nếu không là đạo văn. Bài hai nghìn từ thường cần tám đến mười hai nguồn.",
+    "id": "english-academic-unit-3-listening-library-sources",
+    "unitId": "english-academic-unit-3",
+    "level": "ACADEMIC",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What is Ngoc's essay about?",
+        "options": [
+          "Fast fashion and the environment",
+          "Online shopping",
+          "The history of clothing"
+        ],
+        "correct": "Fast fashion and the environment",
+        "explanation": "\"An essay on fast fashion and the environment.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The librarian says blogs are useless.",
+        "answer": "false",
+        "explanation": "\"A blog can be a good place to get ideas.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "Ticking the ___ box shows only articles that experts have checked.",
+        "answers": [
+          "peer-reviewed"
+        ],
+        "explanation": "\"Tick the box that says 'peer-reviewed'.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Ideas written in your own words still need a reference.",
+        "answer": "true",
+        "explanation": "\"You still need to give the reference, because the idea isn't yours.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "When is the free referencing workshop?",
+        "options": [
+          "Every Wednesday at two",
+          "Every Monday at nine",
+          "Once a month"
+        ],
+        "correct": "Every Wednesday at two",
+        "explanation": "\"Every Wednesday at two, here on the ground floor.\""
+      }
+    ]
+  },
+  {
+    "title": "The Price of Choosing",
+    "kind": "talk",
+    "setting": "You will hear part of a podcast that explains one big idea from economics.",
+    "speakers": [
+      {
+        "name": "Presenter",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Presenter",
+        "text": "Hello, and welcome to Big Ideas in Ten Minutes. Today's idea comes from economics, and once you understand it, you'll see it everywhere. It's called [[opportunity cost]]."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Here's the basic problem that every [[economist]] starts with. Time, money and resources are [[scarce]]: there's never enough of them for everything we want. So every time we choose one thing, we give up something else. The opportunity cost of a choice is the best thing you didn't choose."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Let's make that real. Imagine it's Saturday, and you've got four free hours. You could work a shift at the café and earn forty pounds, or you could go to the beach with friends. If you choose the beach, it isn't free, even if you don't spend a penny. It costs you forty pounds you could have earned."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Or think about university. The obvious cost is the fees. But economists would add something else: the money you could have earned in a full-time job during those three years. For some people, that's a bigger cost than the fees."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Governments face the same [[trade-off]], just with bigger numbers. Money spent on a new motorway can't also be spent on hospitals or schools. That doesn't mean the motorway is a bad idea. It means the real question isn't 'Is this good?' but 'Is this the best use of what we have?'"
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Now, one common mistake. Opportunity cost isn't the total of everything you gave up. It's only the single best alternative. If your choices were the café, the beach or tidying your room, and you went to the beach, the cost is the café shift, not the café shift plus a tidy room."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "So, next time you make a decision, try asking: what am I really giving up? You might still make the same choice, but you'll make it with your eyes open. That's all for today. Next week: why we're so bad at predicting what will make us happy."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "opportunity cost",
+        "ipa": "/ˌɒpəˈtjuːnəti kɒst/",
+        "partOfSpeech": "noun",
+        "vietnamese": "chi phí cơ hội",
+        "definition": "the value of the best thing you give up when you choose something else"
+      },
+      {
+        "word": "economist",
+        "ipa": "/ɪˈkɒnəmɪst/",
+        "partOfSpeech": "noun",
+        "vietnamese": "nhà kinh tế học",
+        "definition": "a person who studies how money, trade and resources work"
+      },
+      {
+        "word": "scarce",
+        "ipa": "/skeəs/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "khan hiếm",
+        "definition": "not available in large enough amounts"
+      },
+      {
+        "word": "trade-off",
+        "ipa": "/ˈtreɪd ɒf/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sự đánh đổi",
+        "definition": "a situation where you accept losing one thing to get another"
+      }
+    ],
+    "summaryVi": "Một podcast giải thích khái niệm chi phí cơ hội trong kinh tế học: vì thời gian, tiền bạc và tài nguyên đều khan hiếm, mỗi lựa chọn đều phải từ bỏ một thứ khác, và chi phí cơ hội là phương án tốt nhất bị bỏ qua. Ví dụ: đi biển thay vì làm ca ở quán cà phê mất bốn mươi bảng; học đại học còn mất khoản lương có thể kiếm được. Chính phủ cũng phải đánh đổi. Lưu ý: chỉ tính phương án tốt nhất, không cộng tất cả.",
+    "id": "english-academic-unit-4-listening-opportunity-cost",
+    "unitId": "english-academic-unit-4",
+    "level": "ACADEMIC",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What is the opportunity cost of a choice?",
+        "options": [
+          "Everything you gave up",
+          "The best thing you didn't choose",
+          "The money you spend"
+        ],
+        "correct": "The best thing you didn't choose",
+        "explanation": "\"The opportunity cost of a choice is the best thing you didn't choose.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "A shift at the café would earn ___ pounds.",
+        "answers": [
+          "forty"
+        ],
+        "explanation": "\"Work a shift at the café and earn forty pounds.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The presenter says a new motorway is a bad idea.",
+        "answer": "false",
+        "explanation": "\"That doesn't mean the motorway is a bad idea.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "What does an economist add to the cost of university?",
+        "options": [
+          "The cost of books",
+          "The money you could have earned working",
+          "The price of a flat"
+        ],
+        "correct": "The money you could have earned working",
+        "explanation": "\"The money you could have earned in a full-time job during those three years.\""
+      }
+    ]
+  },
+  {
+    "title": "A Hundred Thousand Beats a Day",
+    "kind": "talk",
+    "setting": "You will hear part of a short health talk given at a community centre about how the heart works.",
+    "speakers": [
+      {
+        "name": "Speaker",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Speaker",
+        "text": "Good evening, everyone. Before we start, put two fingers on the inside of your wrist, just below your thumb. Can you feel that small beat? That's your [[pulse]], and it's your heart saying hello."
+      },
+      {
+        "speaker": "Speaker",
+        "text": "Your heart is a [[muscle]] about the size of your fist, and it never takes a holiday. It beats around a hundred thousand times a day, and in an average life, that's nearly three billion beats, all without you thinking about it once."
+      },
+      {
+        "speaker": "Speaker",
+        "text": "So what is it doing? It's a pump. Each beat pushes blood around your body through tubes called blood vessels. The blood carries [[oxygen]] from your lungs to every part of you: your brain, your stomach, the tips of your toes. Then it comes back to the heart and goes to the lungs to collect more. The whole journey takes about a minute."
+      },
+      {
+        "speaker": "Speaker",
+        "text": "For most adults, a normal resting heart rate is between sixty and a hundred beats a minute. Very fit people, like long-distance runners, often have much lower rates, sometimes in the forties, because their hearts pump more blood with each beat."
+      },
+      {
+        "speaker": "Speaker",
+        "text": "How can you look after yours? The good news is that the advice is simple. Move every day; even a brisk thirty-minute walk counts. Eat plenty of vegetables and not too much salt. Don't smoke. And try to sleep well, because the heart rests when you do."
+      },
+      {
+        "speaker": "Speaker",
+        "text": "One more thing. Your [[blood pressure]] is how hard the blood pushes against the walls of those vessels. High blood pressure usually has no signs at all, so many people don't know they have it. It only takes a minute to check, and there's a free machine by the door tonight. Please use it on your way out."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "pulse",
+        "ipa": "/pʌls/",
+        "partOfSpeech": "noun",
+        "vietnamese": "mạch đập",
+        "definition": "the regular beat of blood that you can feel, for example in your wrist"
+      },
+      {
+        "word": "muscle",
+        "ipa": "/ˈmʌsl/",
+        "partOfSpeech": "noun",
+        "vietnamese": "cơ",
+        "definition": "a part of the body that can tighten and relax to make movement"
+      },
+      {
+        "word": "oxygen",
+        "ipa": "/ˈɒksɪdʒən/",
+        "partOfSpeech": "noun",
+        "vietnamese": "khí ô-xy",
+        "definition": "a gas in the air that people, animals and plants need to live"
+      },
+      {
+        "word": "blood pressure",
+        "ipa": "/ˈblʌd preʃə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "huyết áp",
+        "definition": "the force with which blood pushes against the walls of the blood vessels"
+      }
+    ],
+    "summaryVi": "Bài nói về tim tại một trung tâm cộng đồng: tim là một cơ cỡ nắm tay, đập khoảng một trăm nghìn lần mỗi ngày, bơm máu mang ô-xy đi khắp cơ thể. Nhịp tim lúc nghỉ bình thường là sáu mươi đến một trăm lần mỗi phút; người rất khỏe thường thấp hơn. Để giữ tim khỏe: vận động mỗi ngày, ăn nhiều rau, ít muối, không hút thuốc, ngủ đủ. Huyết áp cao thường không có dấu hiệu nên nên đo thử ở máy miễn phí cạnh cửa.",
+    "id": "english-life-unit-1-listening-heart-at-work",
+    "unitId": "english-life-unit-1",
+    "level": "LIFE",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "About how big is the heart?",
+        "options": [
+          "The size of a fist",
+          "The size of a lung",
+          "The size of a thumb"
+        ],
+        "correct": "The size of a fist",
+        "explanation": "\"A muscle about the size of your fist.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "The heart beats around a hundred ___ times a day.",
+        "answers": [
+          "thousand"
+        ],
+        "explanation": "\"It beats around a hundred thousand times a day.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Very fit people usually have a higher resting heart rate.",
+        "answer": "false",
+        "explanation": "They \"often have much lower rates\"."
+      },
+      {
+        "type": "choice",
+        "prompt": "Why do many people not know they have high blood pressure?",
+        "options": [
+          "It only happens to old people.",
+          "The test is expensive.",
+          "It usually has no signs."
+        ],
+        "correct": "It usually has no signs.",
+        "explanation": "\"High blood pressure usually has no signs at all.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The speaker is a doctor.",
+        "answer": "not given",
+        "explanation": "The talk never says what her job is."
+      }
+    ]
+  },
+  {
+    "title": "Why We Need to Sleep",
+    "kind": "interview",
+    "setting": "You will hear a radio presenter talking to Dr Okafor, who studies sleep and memory.",
+    "speakers": [
+      {
+        "name": "Presenter",
+        "voice": "male"
+      },
+      {
+        "name": "Dr Okafor",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Presenter",
+        "text": "Dr Okafor, lots of students think sleep is a waste of time, especially before exams. What would you say to them?"
+      },
+      {
+        "speaker": "Dr Okafor",
+        "text": "I'd say they've got it the wrong way round! Sleep is when your [[brain]] does some of its most important work. During the day, you collect information. At night, the brain sorts it, keeps what matters and moves it into long-term [[memory]]."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "So sleeping actually helps you learn?"
+      },
+      {
+        "speaker": "Dr Okafor",
+        "text": "Yes. In one of our studies, two groups learned the same list of words in the evening. One group slept, the other stayed awake all night. The next day, the people who'd slept remembered about forty per cent more."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "That's a big difference. How much sleep do young people need?"
+      },
+      {
+        "speaker": "Dr Okafor",
+        "text": "Teenagers need around eight to ten hours, and adults seven to nine. But surveys show most teenagers get less than seven on school nights."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Why is that, do you think?"
+      },
+      {
+        "speaker": "Dr Okafor",
+        "text": "Partly biology. In the teenage years, the body clock shifts, so teenagers naturally feel sleepy later at night. Then school starts early, so they're short of sleep. Phones make it worse, because the bright screen tells the brain it's still daytime."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "What happens if you don't get enough?"
+      },
+      {
+        "speaker": "Dr Okafor",
+        "text": "Your [[concentration]] drops, you make more mistakes and your mood suffers. You also crave sugary food. Over a long time, poor sleep is linked to illness, too."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Any practical tips?"
+      },
+      {
+        "speaker": "Dr Okafor",
+        "text": "Keep regular hours, even at weekends. Put the phone in another room an hour before bed. And avoid coffee after lunch, because caffeine is a [[stimulant]] that stays in your body for hours. Oh, and before an exam, a good night's sleep is worth more than three extra hours of revision."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "brain",
+        "ipa": "/breɪn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "não",
+        "definition": "the organ inside your head that controls thought, feeling and movement"
+      },
+      {
+        "word": "memory",
+        "ipa": "/ˈmeməri/",
+        "partOfSpeech": "noun",
+        "vietnamese": "trí nhớ",
+        "definition": "the ability to remember things, or the part of the mind where they are kept"
+      },
+      {
+        "word": "concentration",
+        "ipa": "/ˌkɒnsnˈtreɪʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sự tập trung",
+        "definition": "the ability to give all your attention to something"
+      },
+      {
+        "word": "stimulant",
+        "ipa": "/ˈstɪmjələnt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "chất kích thích",
+        "definition": "a substance that makes the body or mind more active"
+      }
+    ],
+    "summaryVi": "Tiến sĩ Okafor giải thích rằng khi ngủ, não sắp xếp thông tin trong ngày và đưa vào trí nhớ dài hạn. Trong một nghiên cứu, nhóm được ngủ nhớ nhiều hơn khoảng bốn mươi phần trăm. Thanh thiếu niên cần tám đến mười tiếng nhưng thường ngủ ít hơn bảy, một phần vì đồng hồ sinh học dịch muộn và màn hình điện thoại. Thiếu ngủ làm giảm tập trung và tâm trạng. Lời khuyên: giờ giấc đều đặn, cất điện thoại trước khi ngủ, tránh cà phê buổi chiều.",
+    "id": "english-life-unit-2-listening-sleep-and-memory",
+    "unitId": "english-life-unit-2",
+    "level": "LIFE",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What does the brain do during sleep, according to Dr Okafor?",
+        "options": [
+          "It forgets the day.",
+          "It rests completely.",
+          "It sorts information and stores it."
+        ],
+        "correct": "It sorts information and stores it.",
+        "explanation": "\"The brain sorts it, keeps what matters and moves it into long-term memory.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "The group that slept remembered about ___ per cent more words.",
+        "answers": [
+          "forty"
+        ],
+        "explanation": "\"Remembered about forty per cent more.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Teenagers need less sleep than adults.",
+        "answer": "false",
+        "explanation": "Teenagers need eight to ten hours; adults seven to nine."
+      },
+      {
+        "type": "choice",
+        "prompt": "Why do phones make sleep problems worse?",
+        "options": [
+          "They make people hungry.",
+          "They are too noisy.",
+          "The bright screen tells the brain it's daytime."
+        ],
+        "correct": "The bright screen tells the brain it's daytime.",
+        "explanation": "\"The bright screen tells the brain it's still daytime.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Dr Okafor says students should never study before an exam.",
+        "answer": "false",
+        "explanation": "She only says a good night's sleep is worth more than extra revision."
+      }
+    ]
+  },
+  {
+    "title": "The Birds That Changed Our Thinking",
+    "kind": "talk",
+    "setting": "You will hear a guide talking to visitors at a natural history museum.",
+    "speakers": [
+      {
+        "name": "Guide",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Guide",
+        "text": "If you'd like to gather round this case, please. These small brown birds don't look very exciting, do they? But they helped to change the way we understand life on Earth."
+      },
+      {
+        "speaker": "Guide",
+        "text": "They're finches from the Galápagos Islands, in the Pacific Ocean. Charles Darwin collected birds like these when he visited in 1835. Back in London, an expert noticed something strange: the birds from different islands had very different beaks."
+      },
+      {
+        "speaker": "Guide",
+        "text": "Look closely. This one has a short, thick beak, like a nutcracker, for breaking hard seeds. This one has a long, thin beak for catching insects. And this one uses its beak to hold a cactus spine and dig insects out of trees. That's a bird using a tool!"
+      },
+      {
+        "speaker": "Guide",
+        "text": "Darwin's big idea was [[natural selection]]. In every group of animals, individuals are slightly different. On an island where most food is hard seeds, birds with stronger beaks find more to eat, so they're more likely to [[survive]] and have young. Their young often have strong beaks too, because the parents pass on their [[genes]]. Over thousands of generations, the whole group changes."
+      },
+      {
+        "speaker": "Guide",
+        "text": "That slow change is what we call [[evolution]]. For a long time, people thought it was too slow to see. But in the 1970s, two scientists, Peter and Rosemary Grant, began studying finches on one tiny island every year. During a terrible dry season, small seeds disappeared, and only birds with bigger beaks could crack the large ones. The next generation had beaks that were measurably bigger. They watched evolution happen in a few years."
+      },
+      {
+        "speaker": "Guide",
+        "text": "The Grants carried on their work for about forty years, which shows how patient good science can be. Right, let's move on. In the next room, there's a whale skeleton that has a surprise in it: tiny leg bones."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "natural selection",
+        "ipa": "/ˌnætʃrəl sɪˈlekʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "chọn lọc tự nhiên",
+        "definition": "the process by which living things that suit their environment survive and have more young"
+      },
+      {
+        "word": "survive",
+        "ipa": "/səˈvaɪv/",
+        "partOfSpeech": "verb",
+        "vietnamese": "sống sót",
+        "definition": "to continue to live, especially in difficult conditions"
+      },
+      {
+        "word": "genes",
+        "ipa": "/dʒiːnz/",
+        "partOfSpeech": "noun",
+        "vietnamese": "gen",
+        "definition": "the parts of a cell, passed from parents, that control how a living thing grows"
+      },
+      {
+        "word": "evolution",
+        "ipa": "/ˌiːvəˈluːʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sự tiến hóa",
+        "definition": "the slow change in living things over many generations"
+      }
+    ],
+    "summaryVi": "Hướng dẫn viên bảo tàng giới thiệu chim sẻ ở quần đảo Galápagos mà Darwin thu thập năm 1835: chim ở mỗi đảo có mỏ khác nhau tùy thức ăn, có loài còn dùng gai xương rồng làm dụng cụ. Darwin đưa ra thuyết chọn lọc tự nhiên: cá thể thích nghi tốt sống sót và truyền gen cho đời sau, qua nhiều thế hệ dẫn đến tiến hóa. Vợ chồng nhà khoa học Grant nghiên cứu khoảng bốn mươi năm và thấy mỏ chim to hơn chỉ sau một mùa khô hạn.",
+    "id": "english-life-unit-3-listening-finches-museum",
+    "unitId": "english-life-unit-3",
+    "level": "LIFE",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "What was strange about the finches?",
+        "options": [
+          "Birds from different islands had different beaks.",
+          "They were all the same colour.",
+          "They could not fly."
+        ],
+        "correct": "Birds from different islands had different beaks.",
+        "explanation": "\"The birds from different islands had very different beaks.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "Darwin visited the Galápagos Islands in ___.",
+        "answers": [
+          "1835"
+        ],
+        "explanation": "\"When he visited in 1835.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "One kind of finch uses a cactus spine as a tool.",
+        "answer": "true",
+        "explanation": "\"That's a bird using a tool!\""
+      },
+      {
+        "type": "choice",
+        "prompt": "What happened after the terrible dry season?",
+        "options": [
+          "All the finches left the island.",
+          "The finches stopped eating seeds.",
+          "The next generation had bigger beaks."
+        ],
+        "correct": "The next generation had bigger beaks.",
+        "explanation": "\"The next generation had beaks that were measurably bigger.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The Grants studied the finches for about ten years.",
+        "answer": "false",
+        "explanation": "\"About forty years.\""
+      }
+    ]
+  },
+  {
+    "title": "A Morning at the Wetland",
+    "kind": "conversation",
+    "setting": "You will hear Minh, a volunteer, talking to Ruth, a ranger at a nature reserve in the east of England.",
+    "speakers": [
+      {
+        "name": "Minh",
+        "voice": "male"
+      },
+      {
+        "name": "Ruth",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Ruth",
+        "text": "Morning, Minh! Thanks for coming so early. The birds are most active just after sunrise, so this is the best time for the count."
+      },
+      {
+        "speaker": "Minh",
+        "text": "No problem. So, what exactly are we counting?"
+      },
+      {
+        "speaker": "Ruth",
+        "text": "Every bird we see on the lake, by type. We do it on the first Saturday of every month, and we've done it for twenty years. That gives us a picture of how healthy the [[habitat]] is."
+      },
+      {
+        "speaker": "Minh",
+        "text": "How can birds tell you that?"
+      },
+      {
+        "speaker": "Ruth",
+        "text": "Well, everything here is connected. It's an [[ecosystem]]. The reeds give shelter to insects, the insects feed the fish and the small birds, and the fish feed the herons. If the water gets polluted, the insects go first, and then you see fewer birds a few months later."
+      },
+      {
+        "speaker": "Minh",
+        "text": "And what have the counts shown?"
+      },
+      {
+        "speaker": "Ruth",
+        "text": "Mixed news. Twenty years ago, this was a farm field that flooded every winter. We let it become a wetland again, and the number of bird types has doubled. We've even got bitterns now. They're shy brown birds that make a deep booming sound, and they were nearly [[extinct]] in Britain in the 1990s."
+      },
+      {
+        "speaker": "Minh",
+        "text": "That's amazing. What's the bad news?"
+      },
+      {
+        "speaker": "Ruth",
+        "text": "Some summer visitors, like swallows, are arriving later and in smaller numbers. They fly here from Africa, and changes in the weather along the way make the journey harder. So protecting one place isn't enough on its own. We need to look after the whole route."
+      },
+      {
+        "speaker": "Minh",
+        "text": "What can ordinary people do?"
+      },
+      {
+        "speaker": "Ruth",
+        "text": "Plant flowers for insects, keep cats in at dawn, and join a count like this one. Your records really are used by scientists. Right, here are your binoculars and notebook. That large grey bird standing perfectly still by the reeds? That's a heron. Write it down. That's your first one."
+      },
+      {
+        "speaker": "Minh",
+        "text": "One heron. I'm a [[conservation]] volunteer already!"
+      }
+    ],
+    "glossary": [
+      {
+        "word": "habitat",
+        "ipa": "/ˈhæbɪtæt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "môi trường sống",
+        "definition": "the natural home of an animal or plant"
+      },
+      {
+        "word": "ecosystem",
+        "ipa": "/ˈiːkəʊsɪstəm/",
+        "partOfSpeech": "noun",
+        "vietnamese": "hệ sinh thái",
+        "definition": "all the living things in an area and the way they affect each other"
+      },
+      {
+        "word": "extinct",
+        "ipa": "/ɪkˈstɪŋkt/",
+        "partOfSpeech": "adjective",
+        "vietnamese": "tuyệt chủng",
+        "definition": "no longer existing anywhere"
+      },
+      {
+        "word": "conservation",
+        "ipa": "/ˌkɒnsəˈveɪʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "bảo tồn",
+        "definition": "the protection of nature, plants and animals"
+      }
+    ],
+    "summaryVi": "Minh làm tình nguyện viên đếm chim cùng kiểm lâm Ruth ở một khu bảo tồn đất ngập nước. Việc đếm diễn ra vào thứ Bảy đầu tiên mỗi tháng suốt hai mươi năm, cho biết môi trường sống có khỏe không, vì mọi sinh vật trong hệ sinh thái liên kết với nhau. Tin tốt: từ khi cánh đồng trở lại thành đất ngập nước, số loài chim tăng gấp đôi, có cả loài vạc suýt tuyệt chủng. Tin xấu: chim nhạn đến muộn và ít hơn. Người dân có thể trồng hoa và tham gia đếm chim.",
+    "id": "english-life-unit-4-listening-ranger-wetland",
+    "unitId": "english-life-unit-4",
+    "level": "LIFE",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why do they count birds early in the morning?",
+        "options": [
+          "The birds are most active then.",
+          "It is cooler.",
+          "The reserve closes at noon."
+        ],
+        "correct": "The birds are most active then.",
+        "explanation": "\"The birds are most active just after sunrise.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "They count the birds on the first ___ of every month.",
+        "answers": [
+          "Saturday"
+        ],
+        "explanation": "\"On the first Saturday of every month.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The wetland used to be a farm field.",
+        "answer": "true",
+        "explanation": "\"This was a farm field that flooded every winter.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "What is happening to the swallows?",
+        "options": [
+          "They now stay all winter.",
+          "They arrive later and in smaller numbers.",
+          "They have stopped flying to Africa."
+        ],
+        "correct": "They arrive later and in smaller numbers.",
+        "explanation": "\"Arriving later and in smaller numbers.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Minh has done the bird count many times before.",
+        "answer": "false",
+        "explanation": "The heron is his first bird: \"That's your first one.\""
+      }
+    ]
+  },
+  {
+    "title": "Standing on a Volcano",
+    "kind": "talk",
+    "setting": "You will hear a tour guide speaking to a group of visitors at a volcano in Iceland.",
+    "speakers": [
+      {
+        "name": "Guide",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Guide",
+        "text": "Welcome, everyone. Please stay on the path, because the ground here can be hotter than it looks. You're now standing on a [[volcano]] that last erupted just four years ago. The black rock under your feet was liquid then."
+      },
+      {
+        "speaker": "Guide",
+        "text": "So why does Iceland have so many volcanoes? It's all about the ground beneath us. The outside of the Earth, the [[crust]], isn't one solid piece. It's broken into huge sections called [[tectonic plates]], and they move very slowly, about as fast as your fingernails grow."
+      },
+      {
+        "speaker": "Guide",
+        "text": "Iceland sits right on the line where two of those plates meet: the North American plate and the Eurasian plate. They're moving apart by about two centimetres a year. As they separate, hot melted rock from deep below rises up to fill the gap. When it reaches the surface, we call it [[lava]]."
+      },
+      {
+        "speaker": "Guide",
+        "text": "In fact, if you look to your left, you can see a long crack in the ground. That's where the two plates are pulling apart. You could stand with one foot on each side, though I don't recommend it today, as it's rather windy."
+      },
+      {
+        "speaker": "Guide",
+        "text": "Living with volcanoes isn't always easy. In 2010, a volcano under a glacier erupted and sent a huge cloud of ash into the sky. Planes across Europe couldn't fly for about a week, and millions of travellers were stuck."
+      },
+      {
+        "speaker": "Guide",
+        "text": "But volcanoes also help Icelanders. The heat underground warms water, and about nine out of ten homes here are heated by it. You'll see that later when we visit the outdoor hot pool, which stays at around thirty-eight degrees all year, even in the snow."
+      },
+      {
+        "speaker": "Guide",
+        "text": "Right, let's walk up to the crater. It takes about twenty minutes, and the view from the top is worth every step."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "volcano",
+        "ipa": "/vɒlˈkeɪnəʊ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "núi lửa",
+        "definition": "a mountain with a hole at the top through which hot melted rock and gas can come out"
+      },
+      {
+        "word": "crust",
+        "ipa": "/krʌst/",
+        "partOfSpeech": "noun",
+        "vietnamese": "vỏ Trái Đất",
+        "definition": "the hard outer layer of the Earth"
+      },
+      {
+        "word": "tectonic plates",
+        "ipa": "/tekˈtɒnɪk pleɪts/",
+        "partOfSpeech": "noun",
+        "vietnamese": "các mảng kiến tạo",
+        "definition": "the very large pieces that the Earth's surface is broken into, which move slowly"
+      },
+      {
+        "word": "lava",
+        "ipa": "/ˈlɑːvə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "dung nham",
+        "definition": "hot liquid rock that comes out of a volcano"
+      }
+    ],
+    "summaryVi": "Hướng dẫn viên ở Iceland giải thích vì sao nước này có nhiều núi lửa: vỏ Trái Đất chia thành các mảng kiến tạo di chuyển rất chậm, và Iceland nằm đúng chỗ hai mảng tách nhau khoảng hai xăng-ti-mét mỗi năm, làm đá nóng chảy trào lên thành dung nham. Năm 2010, tro núi lửa khiến máy bay ở châu Âu ngừng bay khoảng một tuần. Nhưng nhiệt dưới lòng đất cũng sưởi ấm khoảng chín phần mười số nhà ở Iceland.",
+    "id": "english-earth-unit-1-listening-iceland-volcano",
+    "unitId": "english-earth-unit-1",
+    "level": "EARTH",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "How fast do tectonic plates move, according to the guide?",
+        "options": [
+          "About as fast as fingernails grow",
+          "About as fast as a person walks",
+          "About a metre a year"
+        ],
+        "correct": "About as fast as fingernails grow",
+        "explanation": "\"About as fast as your fingernails grow.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "The two plates are moving apart by about two ___ a year.",
+        "answers": [
+          "centimetres"
+        ],
+        "explanation": "\"Moving apart by about two centimetres a year.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "In 2010, planes across Europe couldn't fly for about a week.",
+        "answer": "true",
+        "explanation": "\"Planes across Europe couldn't fly for about a week.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "How many homes in Iceland are heated by underground heat?",
+        "options": [
+          "About one in ten",
+          "About half",
+          "About nine out of ten"
+        ],
+        "correct": "About nine out of ten",
+        "explanation": "\"About nine out of ten homes here are heated by it.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The walk up to the crater takes about an hour.",
+        "answer": "false",
+        "explanation": "\"It takes about twenty minutes.\""
+      }
+    ]
+  },
+  {
+    "title": "A Storm on the Way",
+    "kind": "interview",
+    "setting": "You will hear a radio presenter talking to a meteorologist about a storm that is coming.",
+    "speakers": [
+      {
+        "name": "Presenter",
+        "voice": "male"
+      },
+      {
+        "name": "Meteorologist",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Presenter",
+        "text": "Joining me now is Jess Hale, a [[meteorologist]]. Jess, we've heard there's a big storm on the way. What can people expect?"
+      },
+      {
+        "speaker": "Meteorologist",
+        "text": "Yes. Storm Agnes will reach the west coast tomorrow afternoon. We're expecting very strong winds, up to eighty miles an hour on the coast, and heavy rain overnight. We've issued an amber warning for Wales and the north-west."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "What does an amber warning actually mean?"
+      },
+      {
+        "speaker": "Meteorologist",
+        "text": "It means there's a real risk to people and property. Trees may fall, there may be power cuts, and some roads and trains could be closed. It's one level below red, which is the most serious."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "How do you know all this a day before it happens?"
+      },
+      {
+        "speaker": "Meteorologist",
+        "text": "We collect millions of measurements: from weather stations, balloons, ships and satellites in space. Then very powerful computers use them to predict what the [[atmosphere]] will do next. A [[forecast]] for tomorrow is right about nine times out of ten now. Thirty years ago, a three-day forecast was as good as a one-day forecast is today."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "People often ask whether storms like this are linked to [[climate change]]."
+      },
+      {
+        "speaker": "Meteorologist",
+        "text": "It's a fair question. We can't blame one storm on climate change. But we do know a warmer atmosphere holds more water, so when it rains, it tends to rain harder. That's why flooding is becoming a bigger problem in the UK."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Finally, any advice for listeners?"
+      },
+      {
+        "speaker": "Meteorologist",
+        "text": "Check before you travel tomorrow evening, and avoid the coast. Bring in anything from the garden that could blow away, like chairs or bins. And charge your phone tonight, in case the power goes off. By Thursday morning, it should be calm and sunny again, if a bit colder."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "meteorologist",
+        "ipa": "/ˌmiːtiəˈrɒlədʒɪst/",
+        "partOfSpeech": "noun",
+        "vietnamese": "nhà khí tượng học",
+        "definition": "a scientist who studies the weather"
+      },
+      {
+        "word": "atmosphere",
+        "ipa": "/ˈætməsfɪə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "khí quyển",
+        "definition": "the layer of gases around the Earth"
+      },
+      {
+        "word": "forecast",
+        "ipa": "/ˈfɔːkɑːst/",
+        "partOfSpeech": "noun",
+        "vietnamese": "dự báo",
+        "definition": "a statement about what the weather is likely to be in the future"
+      },
+      {
+        "word": "climate change",
+        "ipa": "/ˈklaɪmət tʃeɪndʒ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "biến đổi khí hậu",
+        "definition": "long-term changes in the Earth's weather, especially warming caused by people"
+      }
+    ],
+    "summaryVi": "Nhà khí tượng học Jess Hale cảnh báo bão Agnes sẽ đổ bộ bờ biển phía tây vào chiều mai với gió tới tám mươi dặm một giờ và mưa lớn; đã có cảnh báo cấp cam, chỉ dưới cấp đỏ. Dự báo dựa trên hàng triệu số đo từ trạm, bóng thám không, tàu và vệ tinh, xử lý bằng siêu máy tính. Không thể đổ lỗi một cơn bão cho biến đổi khí hậu, nhưng khí quyển ấm hơn khiến mưa nặng hơn. Lời khuyên: tránh bờ biển, cất đồ ngoài vườn, sạc điện thoại.",
+    "id": "english-earth-unit-2-listening-storm-forecast",
+    "unitId": "english-earth-unit-2",
+    "level": "EARTH",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "When will Storm Agnes reach the west coast?",
+        "options": [
+          "Tomorrow afternoon",
+          "On Thursday morning",
+          "Tonight"
+        ],
+        "correct": "Tomorrow afternoon",
+        "explanation": "\"Storm Agnes will reach the west coast tomorrow afternoon.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "Winds could reach ___ miles an hour on the coast.",
+        "answers": [
+          "eighty"
+        ],
+        "explanation": "\"Up to eighty miles an hour on the coast.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "An amber warning is the most serious level.",
+        "answer": "false",
+        "explanation": "\"It's one level below red, which is the most serious.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Jess says Storm Agnes was caused by climate change.",
+        "answer": "false",
+        "explanation": "\"We can't blame one storm on climate change.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "Why should listeners charge their phones?",
+        "options": [
+          "Trains will be cancelled.",
+          "The radio station will call them.",
+          "The power may go off."
+        ],
+        "correct": "The power may go off.",
+        "explanation": "\"In case the power goes off.\""
+      }
+    ]
+  },
+  {
+    "title": "Where Does Your Electricity Go?",
+    "kind": "conversation",
+    "setting": "You will hear Lan and her flatmate Tom talking after their electricity bill arrives.",
+    "speakers": [
+      {
+        "name": "Lan",
+        "voice": "female"
+      },
+      {
+        "name": "Tom",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Tom",
+        "text": "Lan, have you seen this? The electricity bill is a hundred and forty pounds for three months. That's nearly twice what we paid in the summer."
+      },
+      {
+        "speaker": "Lan",
+        "text": "Really? Well, it's winter, so the lights are on longer, and we've been using that little heater in the living room a lot."
+      },
+      {
+        "speaker": "Tom",
+        "text": "Is the heater really that bad? It's tiny."
+      },
+      {
+        "speaker": "Lan",
+        "text": "Size doesn't matter much. It's the [[power]] that counts. Look at the label: two thousand watts. That's the same as about two hundred LED bulbs. If we run it for four hours every evening, that's eight kilowatt hours a day just for the heater."
+      },
+      {
+        "speaker": "Tom",
+        "text": "OK, you clearly paid attention in physics. What's a kilowatt hour?"
+      },
+      {
+        "speaker": "Lan",
+        "text": "It's how electricity companies measure the [[energy]] you use. One kilowatt hour is a thousand watts for one hour. We pay about twenty-five pence for each one, so the heater alone costs us about two pounds a night."
+      },
+      {
+        "speaker": "Tom",
+        "text": "Two pounds a night! What else uses a lot?"
+      },
+      {
+        "speaker": "Lan",
+        "text": "Anything that makes heat: the kettle, the tumble dryer, the oven. The fridge is on all day, but it's quite efficient. And things on standby, like the TV and the games console, use a little bit all the time."
+      },
+      {
+        "speaker": "Tom",
+        "text": "So what should we do? Freeze?"
+      },
+      {
+        "speaker": "Lan",
+        "text": "No! But we could put a thick curtain over the door to stop the heat escaping, wear jumpers, and only boil as much water as we need. Drying clothes on a rack instead of in the dryer would help too."
+      },
+      {
+        "speaker": "Tom",
+        "text": "And turning things off at the wall."
+      },
+      {
+        "speaker": "Lan",
+        "text": "Exactly. Each change is small, but together it adds up. And remember, most of our [[electricity]] still comes from burning gas, so using less is better for the planet as well."
+      },
+      {
+        "speaker": "Tom",
+        "text": "Right. I'll go and find a jumper. And I'll put a note on the [[appliance]] cupboard: 'Switch me off!'"
+      }
+    ],
+    "glossary": [
+      {
+        "word": "power",
+        "ipa": "/ˈpaʊə/",
+        "partOfSpeech": "noun",
+        "vietnamese": "công suất",
+        "definition": "how fast a machine uses energy, measured in watts"
+      },
+      {
+        "word": "energy",
+        "ipa": "/ˈenədʒi/",
+        "partOfSpeech": "noun",
+        "vietnamese": "năng lượng",
+        "definition": "the ability to do work, such as making light, heat or movement"
+      },
+      {
+        "word": "electricity",
+        "ipa": "/ɪˌlekˈtrɪsəti/",
+        "partOfSpeech": "noun",
+        "vietnamese": "điện",
+        "definition": "a form of energy that is carried through wires and used for light, heat and machines"
+      },
+      {
+        "word": "appliance",
+        "ipa": "/əˈplaɪəns/",
+        "partOfSpeech": "noun",
+        "vietnamese": "thiết bị gia dụng",
+        "definition": "a machine used in the home, such as a fridge or a kettle"
+      }
+    ],
+    "summaryVi": "Lan và Tom nhận hóa đơn điện một trăm bốn mươi bảng cho ba tháng, gần gấp đôi mùa hè. Lan giải thích công suất quan trọng hơn kích thước: chiếc máy sưởi nhỏ hai nghìn oát dùng bốn tiếng mỗi tối tốn khoảng hai bảng. Các thiết bị tạo nhiệt như ấm đun, máy sấy, lò nướng tốn điện nhất. Cách tiết kiệm: rèm dày chắn cửa, mặc áo len, đun vừa đủ nước, phơi quần áo trên giá, tắt hẳn thiết bị. Dùng ít điện cũng tốt cho hành tinh.",
+    "id": "english-earth-unit-3-listening-electricity-bill",
+    "unitId": "english-earth-unit-3",
+    "level": "EARTH",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why is the bill higher than in the summer?",
+        "options": [
+          "Lights are on longer and they use a heater.",
+          "The price doubled.",
+          "They bought a new fridge."
+        ],
+        "correct": "Lights are on longer and they use a heater.",
+        "explanation": "Lan mentions the lights being on longer and the little heater."
+      },
+      {
+        "type": "gap",
+        "sentence": "The heater's label says two thousand ___.",
+        "answers": [
+          "watts"
+        ],
+        "explanation": "\"Look at the label: two thousand watts.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The heater costs them about two pounds a night.",
+        "answer": "true",
+        "explanation": "\"The heater alone costs us about two pounds a night.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Lan says the fridge uses the most electricity.",
+        "answer": "false",
+        "explanation": "\"The fridge is on all day, but it's quite efficient.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "Which of these does Lan suggest?",
+        "options": [
+          "Moving to a new flat",
+          "Buying a bigger heater",
+          "Drying clothes on a rack"
+        ],
+        "correct": "Drying clothes on a rack",
+        "explanation": "\"Drying clothes on a rack instead of in the dryer would help too.\""
+      }
+    ]
+  },
+  {
+    "title": "Next Stop: Mars",
+    "kind": "talk",
+    "setting": "You will hear a presenter at the start of a planetarium show about Mars.",
+    "speakers": [
+      {
+        "name": "Presenter",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Presenter",
+        "text": "Good afternoon, and welcome to the planetarium. Lean back in your seats and look up. In a moment, the lights will go down and we'll leave Earth behind. Our destination today is the red [[planet]]: Mars."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "First, how far away is it? Both Earth and Mars travel around the Sun, each in its own [[orbit]], so the distance changes all the time. At its closest, Mars is about fifty-five million kilometres away. A spacecraft takes around seven months to get there, so astronauts would need to take a lot of sandwiches."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "And what would they find? A cold, dusty desert. The average temperature is about minus sixty degrees. The red colour comes from rust, the same stuff you see on an old bike. The air is very thin and mostly carbon dioxide, so you couldn't breathe it. And because Mars has weaker [[gravity]] than Earth, about a third, you could jump three times higher."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Mars has the tallest volcano in the solar system, Olympus Mons. It's nearly three times as high as Mount Everest. And it has two tiny moons, Phobos and Deimos, which look more like potatoes than moons."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "But the biggest question is: was there ever life on Mars? Today the surface is dry. But robot explorers called rovers have found old river beds and rocks that can only form in water. So billions of years ago, Mars was probably warmer and wetter. Right now, a rover is collecting rock samples that a future [[mission]] will bring back to Earth, so scientists can look for signs of tiny ancient life."
+      },
+      {
+        "speaker": "Presenter",
+        "text": "Could people live there one day? Perhaps, but it won't be easy. Now, the lights are going down. Hold on to your seats. Here we go."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "planet",
+        "ipa": "/ˈplænɪt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "hành tinh",
+        "definition": "a large round object in space that moves around a star"
+      },
+      {
+        "word": "orbit",
+        "ipa": "/ˈɔːbɪt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "quỹ đạo",
+        "definition": "the curved path of an object travelling around a planet or star"
+      },
+      {
+        "word": "gravity",
+        "ipa": "/ˈɡrævəti/",
+        "partOfSpeech": "noun",
+        "vietnamese": "trọng lực",
+        "definition": "the force that pulls things towards a planet and makes them fall"
+      },
+      {
+        "word": "mission",
+        "ipa": "/ˈmɪʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sứ mệnh, chuyến bay",
+        "definition": "a journey into space to do a particular job"
+      }
+    ],
+    "summaryVi": "Buổi chiếu ở nhà mô phỏng vũ trụ giới thiệu sao Hỏa: lúc gần nhất cách Trái Đất khoảng năm mươi lăm triệu ki-lô-mét, tàu vũ trụ bay mất khoảng bảy tháng. Sao Hỏa là sa mạc lạnh, trung bình âm sáu mươi độ, màu đỏ do gỉ sắt, không khí loãng, trọng lực chỉ bằng khoảng một phần ba Trái Đất. Có núi lửa cao nhất hệ Mặt Trời và hai mặt trăng nhỏ. Xe tự hành đã tìm thấy lòng sông cổ; mẫu đá sẽ được mang về để tìm dấu hiệu sự sống xưa.",
+    "id": "english-earth-unit-4-listening-planetarium-mars",
+    "unitId": "english-earth-unit-4",
+    "level": "EARTH",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why is Mars red?",
+        "options": [
+          "Because of rust",
+          "Because it is hot",
+          "Because of its moons"
+        ],
+        "correct": "Because of rust",
+        "explanation": "\"The red colour comes from rust.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "A spacecraft takes around ___ months to reach Mars.",
+        "answers": [
+          "seven"
+        ],
+        "explanation": "\"A spacecraft takes around seven months to get there.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "You could jump higher on Mars than on Earth.",
+        "answer": "true",
+        "explanation": "\"You could jump three times higher.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "What have rovers found on Mars?",
+        "options": [
+          "A frozen sea",
+          "Old river beds",
+          "Living plants"
+        ],
+        "correct": "Old river beds",
+        "explanation": "\"Rovers have found old river beds and rocks that can only form in water.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Scientists have already found life on Mars.",
+        "answer": "false",
+        "explanation": "Samples will be brought back so scientists \"can look for signs\" of life."
+      }
+    ]
+  },
+  {
+    "title": "At the Doctor's",
+    "kind": "conversation",
+    "setting": "You will hear Hoa, a student in Bristol, at an appointment with her GP (family doctor).",
+    "speakers": [
+      {
+        "name": "Doctor",
+        "voice": "male"
+      },
+      {
+        "name": "Hoa",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Doctor",
+        "text": "Hello, Hoa. Come in and take a seat. What can I do for you today?"
+      },
+      {
+        "speaker": "Hoa",
+        "text": "Hi. I've had a cough and a sore throat for about ten days now, and it isn't getting better. I'm also really tired all the time."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "I see. Any fever, or any pain in your chest when you breathe?"
+      },
+      {
+        "speaker": "Hoa",
+        "text": "I had a bit of a fever at the beginning, but not now. No chest pain."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "OK. Let me listen to your chest. Breathe in deeply... and out. Good. Your chest sounds clear, and your throat is a little red, but nothing serious. These are the typical [[symptoms]] of a virus. They often last two or three weeks, especially the cough."
+      },
+      {
+        "speaker": "Hoa",
+        "text": "So do I need [[antibiotics]]? At home my mum always gets them when she has a cough."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "That's a question I hear a lot. Antibiotics only work against bacteria, not viruses, so they wouldn't help you, and taking them when you don't need them makes them work less well in the future. What will help is rest, plenty of water and honey and lemon for your throat."
+      },
+      {
+        "speaker": "Hoa",
+        "text": "OK. Can I take anything for the pain?"
+      },
+      {
+        "speaker": "Doctor",
+        "text": "Yes, paracetamol is fine. You don't need a [[prescription]] for that; you can buy it at any chemist or supermarket. Follow the dose on the box, and don't take more than eight tablets in twenty-four hours."
+      },
+      {
+        "speaker": "Hoa",
+        "text": "And the tiredness? I've got exams in three weeks."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "Tiredness after a virus is normal, but if you're still exhausted in two weeks, book another [[appointment]] and we'll do a blood test, just to check. And try not to stay up late studying. Sleep is part of the treatment."
+      },
+      {
+        "speaker": "Hoa",
+        "text": "That's good to know. Thank you."
+      },
+      {
+        "speaker": "Doctor",
+        "text": "You're welcome. And come back sooner if you find it hard to breathe or the fever returns. Good luck with the exams."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "symptoms",
+        "ipa": "/ˈsɪmptəmz/",
+        "partOfSpeech": "noun",
+        "vietnamese": "triệu chứng",
+        "definition": "signs of an illness, such as a cough or a high temperature"
+      },
+      {
+        "word": "antibiotics",
+        "ipa": "/ˌæntibaɪˈɒtɪks/",
+        "partOfSpeech": "noun",
+        "vietnamese": "thuốc kháng sinh",
+        "definition": "medicines that kill bacteria"
+      },
+      {
+        "word": "prescription",
+        "ipa": "/prɪˈskrɪpʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "đơn thuốc",
+        "definition": "a doctor's written order for a medicine"
+      },
+      {
+        "word": "appointment",
+        "ipa": "/əˈpɔɪntmənt/",
+        "partOfSpeech": "noun",
+        "vietnamese": "cuộc hẹn",
+        "definition": "an arrangement to see someone at a particular time"
+      }
+    ],
+    "summaryVi": "Hoa, sinh viên ở Bristol, đi khám vì ho và đau họng khoảng mười ngày, rất mệt. Bác sĩ nghe phổi thấy bình thường, kết luận là triệu chứng của virus, thường kéo dài hai đến ba tuần. Kháng sinh chỉ diệt vi khuẩn nên không giúp được và dùng bừa sẽ làm thuốc kém hiệu quả. Hoa nên nghỉ ngơi, uống nhiều nước, mật ong chanh, có thể dùng paracetamol không cần đơn, tối đa tám viên mỗi ngày. Nếu sau hai tuần vẫn kiệt sức thì quay lại xét nghiệm máu.",
+    "id": "english-society-unit-1-listening-gp-appointment",
+    "unitId": "english-society-unit-1",
+    "level": "SOCIETY",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "How long has Hoa had a cough?",
+        "options": [
+          "About three weeks",
+          "About ten days",
+          "Two days"
+        ],
+        "correct": "About ten days",
+        "explanation": "\"For about ten days now.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "The doctor gives Hoa antibiotics.",
+        "answer": "false",
+        "explanation": "\"They wouldn't help you.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "Hoa shouldn't take more than ___ tablets in twenty-four hours.",
+        "answers": [
+          "eight"
+        ],
+        "explanation": "\"Don't take more than eight tablets in twenty-four hours.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "When should Hoa book another appointment?",
+        "options": [
+          "Tomorrow",
+          "After her exams",
+          "If she is still exhausted in two weeks"
+        ],
+        "correct": "If she is still exhausted in two weeks",
+        "explanation": "\"If you're still exhausted in two weeks, book another appointment.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Hoa is studying medicine.",
+        "answer": "not given",
+        "explanation": "We only hear that she has exams in three weeks."
+      }
+    ]
+  },
+  {
+    "title": "Your Train Has Been Cancelled",
+    "kind": "conversation",
+    "setting": "You will hear an announcement at a railway station, then Duc asking a member of staff for help.",
+    "speakers": [
+      {
+        "name": "Announcer",
+        "voice": "female"
+      },
+      {
+        "name": "Duc",
+        "voice": "male"
+      },
+      {
+        "name": "Staff",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Announcer",
+        "text": "We're sorry to announce that the ten fifteen service to Edinburgh has been cancelled. This is due to a fault with the train. Passengers for Edinburgh can use the ten forty-five service from [[platform]] four. Your tickets will be accepted. We apologise for the [[delay]] to your journey."
+      },
+      {
+        "speaker": "Duc",
+        "text": "Excuse me, sorry. I was supposed to be on the ten fifteen to Edinburgh. Is the ten forty-five definitely running?"
+      },
+      {
+        "speaker": "Staff",
+        "text": "Yes, it's on time at the moment. Platform four, over the bridge. It'll be very busy, though, because it's carrying two trainloads of people."
+      },
+      {
+        "speaker": "Duc",
+        "text": "The thing is, I've got a seat [[reservation]] on the cancelled train. Will it still count?"
+      },
+      {
+        "speaker": "Staff",
+        "text": "I'm afraid not. Reservations are for one particular train, so you'll have to find a free seat. Try the front two carriages; people usually crowd into the middle."
+      },
+      {
+        "speaker": "Duc",
+        "text": "OK. And I'm meeting someone at Edinburgh, so I'll arrive thirty minutes late. Is there anything I can do about that?"
+      },
+      {
+        "speaker": "Staff",
+        "text": "Well, you can claim some money back. If your journey is delayed by more than thirty minutes, you can get a [[refund]] of part of your fare. Keep your ticket and fill in the form on our website within twenty-eight days."
+      },
+      {
+        "speaker": "Duc",
+        "text": "Brilliant, thanks. Is there time to get a coffee?"
+      },
+      {
+        "speaker": "Staff",
+        "text": "There's a café by platform one, but the queue's long right now. There's a machine on platform four, which is quicker."
+      },
+      {
+        "speaker": "Duc",
+        "text": "Perfect. Thanks so much for your help."
+      },
+      {
+        "speaker": "Staff",
+        "text": "No problem. Have a good journey, and sorry again about the cancellation."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "Platform four for the ten forty-five service to Edinburgh, calling at York, Durham and Newcastle. Please stand back from the edge of the platform."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "platform",
+        "ipa": "/ˈplætfɔːm/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sân ga",
+        "definition": "the place in a station where you get on and off a train"
+      },
+      {
+        "word": "delay",
+        "ipa": "/dɪˈleɪ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "sự chậm trễ",
+        "definition": "a period of time when someone or something is late"
+      },
+      {
+        "word": "reservation",
+        "ipa": "/ˌrezəˈveɪʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "chỗ đặt trước",
+        "definition": "an arrangement to keep a seat or room for someone"
+      },
+      {
+        "word": "refund",
+        "ipa": "/ˈriːfʌnd/",
+        "partOfSpeech": "noun",
+        "vietnamese": "tiền hoàn lại",
+        "definition": "money that is given back to you"
+      }
+    ],
+    "summaryVi": "Chuyến tàu mười giờ mười lăm đi Edinburgh bị hủy do tàu hỏng; hành khách có thể đi chuyến mười giờ bốn mươi lăm ở sân ga số bốn. Đức hỏi nhân viên: chỗ đặt trước không còn giá trị nên phải tìm ghế trống, nên thử hai toa đầu. Vì đến muộn hơn ba mươi phút, Đức có thể xin hoàn một phần tiền vé qua mẫu đơn trên mạng trong vòng hai mươi tám ngày. Có máy bán cà phê ngay sân ga số bốn.",
+    "id": "english-society-unit-2-listening-train-cancelled",
+    "unitId": "english-society-unit-2",
+    "level": "SOCIETY",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why was the ten fifteen train cancelled?",
+        "options": [
+          "Bad weather",
+          "Staff illness",
+          "A fault with the train"
+        ],
+        "correct": "A fault with the train",
+        "explanation": "\"This is due to a fault with the train.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "The ten forty-five leaves from platform ___.",
+        "answers": [
+          "four"
+        ],
+        "explanation": "\"The ten forty-five service from platform four.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Duc's seat reservation is valid on the ten forty-five.",
+        "answer": "false",
+        "explanation": "\"Reservations are for one particular train.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "Where does the staff member suggest Duc should sit?",
+        "options": [
+          "At the back",
+          "In the front two carriages",
+          "In the middle"
+        ],
+        "correct": "In the front two carriages",
+        "explanation": "\"Try the front two carriages.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Duc must claim his refund within twenty-eight days.",
+        "answer": "true",
+        "explanation": "\"Fill in the form on our website within twenty-eight days.\""
+      }
+    ]
+  },
+  {
+    "title": "Don't Throw It Away, Fix It",
+    "kind": "interview",
+    "setting": "You will hear a local radio reporter visiting a repair café and talking to one of the organisers.",
+    "speakers": [
+      {
+        "name": "Reporter",
+        "voice": "female"
+      },
+      {
+        "name": "Organiser",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Reporter",
+        "text": "I'm in a church hall in Sheffield, and it's very busy. There are people at long tables fixing toasters, lamps and bikes. I'm with Gareth, one of the organisers. Gareth, what is a repair café?"
+      },
+      {
+        "speaker": "Organiser",
+        "text": "It's quite simple. Once a month, people bring us things that are broken, and our [[volunteers]] help them fix them, for free. We've got electricians, a tailor, a bike mechanic and someone who's brilliant with computers."
+      },
+      {
+        "speaker": "Reporter",
+        "text": "Why did you start it?"
+      },
+      {
+        "speaker": "Organiser",
+        "text": "I was shocked by how much we throw away. In the UK, every household throws out a lot of electrical items every year, and lots of them only need a small repair. A toaster stops working because of one loose wire, and people buy a new one. That's a lot of [[waste]], and it all ends up in [[landfill]]."
+      },
+      {
+        "speaker": "Reporter",
+        "text": "What's the most common thing people bring?"
+      },
+      {
+        "speaker": "Organiser",
+        "text": "Lamps and clothes, probably. A lamp with a broken switch is a ten-minute job. And with clothes, a lot of people don't know how to sew any more, so our tailor shows them how to fix a zip or a hole themselves. We don't just repair things; we teach."
+      },
+      {
+        "speaker": "Reporter",
+        "text": "And how often are you successful?"
+      },
+      {
+        "speaker": "Organiser",
+        "text": "About seven times out of ten. Last month we fixed sixty-three items, which means sixty-three things didn't go in the bin. Some can't be saved, especially phones that are glued together, which is really frustrating."
+      },
+      {
+        "speaker": "Reporter",
+        "text": "Do people pay?"
+      },
+      {
+        "speaker": "Organiser",
+        "text": "No, but there's a box for [[donations]], and there's tea and cake. Honestly, the community side is as important as the repairs. Retired engineers love sharing their skills, and young people learn something useful. Look at that table: a grandad and a teenager who'd never met, fixing a radio together."
+      },
+      {
+        "speaker": "Reporter",
+        "text": "If listeners want to come?"
+      },
+      {
+        "speaker": "Organiser",
+        "text": "Second Saturday of the month, ten till one. Bring one item each, please, and if it's electrical, bring the plug, too."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "volunteers",
+        "ipa": "/ˌvɒlənˈtɪəz/",
+        "partOfSpeech": "noun",
+        "vietnamese": "tình nguyện viên",
+        "definition": "people who do work without being paid"
+      },
+      {
+        "word": "waste",
+        "ipa": "/weɪst/",
+        "partOfSpeech": "noun",
+        "vietnamese": "rác thải, sự lãng phí",
+        "definition": "things that are thrown away because they are not wanted"
+      },
+      {
+        "word": "landfill",
+        "ipa": "/ˈlændfɪl/",
+        "partOfSpeech": "noun",
+        "vietnamese": "bãi chôn lấp rác",
+        "definition": "a place where rubbish is buried in the ground"
+      },
+      {
+        "word": "donations",
+        "ipa": "/dəʊˈneɪʃnz/",
+        "partOfSpeech": "noun",
+        "vietnamese": "tiền quyên góp",
+        "definition": "money or things given to help a person or organisation"
+      }
+    ],
+    "summaryVi": "Phóng viên đến một quán cà phê sửa đồ ở Sheffield: mỗi tháng một lần, tình nguyện viên giúp mọi người sửa miễn phí máy nướng bánh, đèn, quần áo, xe đạp. Gareth lập ra vì sốc trước lượng đồ điện bị vứt bỏ trong khi chỉ cần sửa nhỏ, gây lãng phí và chất đầy bãi rác. Khoảng bảy trên mười món được sửa thành công; tháng trước sửa sáu mươi ba món. Không thu tiền, chỉ có hộp quyên góp. Mở thứ Bảy thứ hai hàng tháng, mỗi người mang một món.",
+    "id": "english-society-unit-3-listening-repair-cafe",
+    "unitId": "english-society-unit-3",
+    "level": "SOCIETY",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "How often does the repair café open?",
+        "options": [
+          "Every week",
+          "Twice a year",
+          "Once a month"
+        ],
+        "correct": "Once a month",
+        "explanation": "\"Once a month, people bring us things that are broken.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "People must pay for each repair.",
+        "answer": "false",
+        "explanation": "\"For free.\" There's only a box for donations."
+      },
+      {
+        "type": "gap",
+        "sentence": "Last month they fixed ___ items.",
+        "answers": [
+          "sixty-three"
+        ],
+        "explanation": "\"Last month we fixed sixty-three items.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "Which items are hard to repair, according to Gareth?",
+        "options": [
+          "Bikes",
+          "Lamps",
+          "Phones that are glued together"
+        ],
+        "correct": "Phones that are glued together",
+        "explanation": "\"Especially phones that are glued together.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Visitors can bring as many items as they like.",
+        "answer": "false",
+        "explanation": "\"Bring one item each, please.\""
+      }
+    ]
+  },
+  {
+    "title": "The Evening News",
+    "kind": "announcement",
+    "setting": "You will hear a local radio news bulletin.",
+    "speakers": [
+      {
+        "name": "Newsreader",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Newsreader",
+        "text": "Good evening. This is the six o'clock news from Radio Riverside."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "Our [[headline]] tonight: the city council has voted to close Market Street to cars from next spring. The street will become a pedestrian zone, with more trees, benches and space for outdoor cafés. The council says it will reduce [[pollution]] and make the city centre safer. But some shop owners are unhappy. They say customers who drive will go to out-of-town shopping centres instead. The change will be tested for six months before a final decision is made."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "Plans for a new [[housing]] development on the edge of the city have been approved. Four hundred homes will be built on the old factory site, and a third of them will be affordable for first-time buyers. Work is expected to start in the summer."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "A local teenager has raised over three thousand pounds for the children's hospital by swimming the length of the river. Seventeen-year-old Priya Shah swam eleven kilometres in just under four hours on Saturday. She told us she wanted to say thank you to the nurses who looked after her little brother last year."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "A new [[survey]] suggests that people in the city are reading more than they did five years ago. Library visits have gone up by fifteen per cent, and the most popular section is graphic novels. The library says its new evening opening hours, until eight o'clock, have made a big difference."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "And finally, the weather. A dry, bright evening, but it'll turn cold overnight, with a risk of frost in the countryside. Tomorrow will be sunny, with a top temperature of nine degrees."
+      },
+      {
+        "speaker": "Newsreader",
+        "text": "That's the news. Our next bulletin is at seven."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "headline",
+        "ipa": "/ˈhedlaɪn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "tin chính, tiêu đề",
+        "definition": "the most important story in the news, or the title of a news story"
+      },
+      {
+        "word": "pollution",
+        "ipa": "/pəˈluːʃn/",
+        "partOfSpeech": "noun",
+        "vietnamese": "ô nhiễm",
+        "definition": "damage to the air, water or land caused by harmful substances"
+      },
+      {
+        "word": "housing",
+        "ipa": "/ˈhaʊzɪŋ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "nhà ở",
+        "definition": "houses and flats for people to live in"
+      },
+      {
+        "word": "survey",
+        "ipa": "/ˈsɜːveɪ/",
+        "partOfSpeech": "noun",
+        "vietnamese": "cuộc khảo sát",
+        "definition": "a set of questions asked to many people to find out what they think or do"
+      }
+    ],
+    "summaryVi": "Bản tin sáu giờ của đài địa phương: hội đồng thành phố biểu quyết cấm ô tô vào phố Market từ mùa xuân, thử nghiệm sáu tháng; một số chủ cửa hàng lo mất khách. Bốn trăm căn nhà sẽ được xây trên khu nhà máy cũ, một phần ba giá phải chăng cho người mua lần đầu. Priya Shah, mười bảy tuổi, bơi mười một ki-lô-mét dọc sông, quyên được hơn ba nghìn bảng cho bệnh viện nhi. Lượt đến thư viện tăng mười lăm phần trăm. Thời tiết: tối khô ráo, đêm lạnh, mai nắng, chín độ.",
+    "id": "english-society-unit-4-listening-local-news",
+    "unitId": "english-society-unit-4",
+    "level": "SOCIETY",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "Why are some shop owners unhappy about Market Street?",
+        "options": [
+          "They don't like trees.",
+          "They think drivers will shop elsewhere.",
+          "Their rent will go up."
+        ],
+        "correct": "They think drivers will shop elsewhere.",
+        "explanation": "\"Customers who drive will go to out-of-town shopping centres instead.\""
+      },
+      {
+        "type": "gap",
+        "sentence": "The change will be tested for ___ months.",
+        "answers": [
+          "six"
+        ],
+        "explanation": "\"Tested for six months before a final decision is made.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "All four hundred new homes will be affordable for first-time buyers.",
+        "answer": "false",
+        "explanation": "\"A third of them will be affordable.\""
+      },
+      {
+        "type": "choice",
+        "prompt": "Why did Priya Shah do the swim?",
+        "options": [
+          "To win a race",
+          "To get into the national team",
+          "To thank the nurses who helped her brother"
+        ],
+        "correct": "To thank the nurses who helped her brother",
+        "explanation": "\"She wanted to say thank you to the nurses who looked after her little brother.\""
+      },
+      {
+        "type": "true-false",
+        "statement": "Library visits have gone up by fifteen per cent.",
+        "answer": "true",
+        "explanation": "\"Library visits have gone up by fifteen per cent.\""
+      }
+    ]
   }
 ]

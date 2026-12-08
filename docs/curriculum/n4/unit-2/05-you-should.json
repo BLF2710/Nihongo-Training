@@ -307,10 +307,54 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Advice column",
+    "text_jp": "さいきん、<ruby>体<rt>からだ</rt></ruby>のちょうしがよくないです。まいばんおそくまでしごとをして、<ruby>朝<rt>あさ</rt></ruby>はいつもねむいです。<ruby>何<rt>なに</rt></ruby>をしたほうがいいですか。（かいしゃいん、<ruby>三十<rt>さんじゅう</rt></ruby>さい）\nむりをしないほうがいいですよ。<ruby>夜<rt>よる</rt></ruby>は<ruby>早<rt>はや</rt></ruby>くねたほうがいいです。おさけはあまり<ruby>飲<rt>の</rt></ruby>まないほうがいいでしょう。<ruby>毎日<rt>まいにち</rt></ruby><ruby>少<rt>すこ</rt></ruby>しうんどうしたほうがいいです。あるくのもいいですよ。<ruby>体<rt>からだ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
+    "en_translation": "Recently I haven't been feeling well. Every night I work until late, and I'm always sleepy in the morning. What should I do? (Office worker, 30) You shouldn't push yourself too hard. You should go to bed early. It's probably better not to drink much alcohol. You should do a little exercise every day. Walking is good, too. Please look after yourself.",
+    "questions": [
+      {
+        "prompt": "What is the reader's problem?",
+        "options": [
+          "They can't find a job.",
+          "They feel unwell and are always sleepy.",
+          "They can't sleep at all.",
+          "They have no time to eat."
+        ],
+        "correct": "They feel unwell and are always sleepy.",
+        "explanation": "<ruby>体<rt>からだ</rt></ruby>のちょうしがよくないです。<ruby>朝<rt>あさ</rt></ruby>はいつもねむいです。"
+      },
+      {
+        "prompt": "What does the adviser say about alcohol?",
+        "options": [
+          "Drink a little every night.",
+          "Drink only at weekends.",
+          "Don't drink much.",
+          "It doesn't say."
+        ],
+        "correct": "Don't drink much.",
+        "explanation": "おさけはあまり<ruby>飲<rt>の</rt></ruby>まないほうがいいでしょう。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The reader is a student.",
+        "answer": "false",
+        "explanation": "かいしゃいん: an office worker."
+      },
+      {
+        "type": "gap",
+        "sentence": "___をしないほうがいいですよ。",
+        "answers": [
+          "むり"
+        ],
+        "explanation": "むりをしない: don't push yourself."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence recommends exercise?",
+        "explanation": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>少<rt>すこ</rt></ruby>しうんどうしたほうがいいです。",
+        "paragraph": 2,
+        "sentence": 4
+      }
+    ]
   },
   "practice": [
     {

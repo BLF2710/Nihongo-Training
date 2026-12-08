@@ -169,7 +169,8 @@ Each phase is usable when it lands; phases 1–3 come first because the world ne
     comprehension. Conversations, phone messages, announcements and talks written for the course
     (`docs/curriculum/english/<level>/listening.ts`, built into `shared/course/english/listening.json`) are read aloud
     line by line in a browser voice per speaker, with the words hidden until every question is answered; then the
-    transcript and its marked words are shown. Questions are reading's, without "find the sentence". All scripts are
+    transcript and its marked words are shown. Questions are reading's, without "find the sentence". Every unit of A2–C1
+    and of the six topic tracks has a script (48 in all). All scripts are
     open from the start; a finished script is a `listening` practice session for its unit. Listening, Listen & answer
     and Speaking link to each other. Why browser voices, and what could replace them:
     [ENGLISH-LISTENING-AUDIO.md](ENGLISH-LISTENING-AUDIO.md).

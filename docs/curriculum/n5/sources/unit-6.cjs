@@ -355,6 +355,18 @@ const lessons = [
       ["駅", "station", [["駅", "えき", "station"], ["駅前", "えきまえ", "in front of the station"]], "The horse (馬) radical: once a place to change horses."],
       ["国", "country", [["国", "くに", "country"], ["外国", "がいこく", "foreign country"]], "A jewel (玉) kept safe inside borders."],
     ],
+    reading: {
+      genre: "Blog post",
+      text: "わたしの まちは ちいさいです。でも、とても べんりです。えきの ちかくに コンビニと ぎんこうが あります。ゆうびんきょくも あります。ほんやは えきの まえに あります。ちいさい ほんやですが、ほんが たくさん あります。びょういんは すこし とおいです。まちは しずかです。そして、ひとは しんせつです。わたしは この まちが すきです。",
+      en: "My town is small. But it's very convenient. Near the station there's a convenience store and a bank. There's also a post office. The bookshop is in front of the station. It's a small bookshop, but it has a lot of books. The hospital is a little far. The town is quiet. And the people are kind. I like this town.",
+      questions: [
+        ["What is the writer's town like?", "Small but convenient", ["Big and lively", "Small and inconvenient", "Big but quiet"], "ちいさいです。でも、とても べんりです。"],
+        ["What is a little far away?", "The hospital", ["The bank", "The bookshop", "The station"], "びょういんは すこし とおいです。"],
+        { type: "true-false", statement: "There is a post office in the town.", answer: "true", explanation: "ゆうびんきょくも あります。" },
+        { type: "gap", sentence: "ほんやは えきの ___に あります。", answers: ["まえ"], explanation: "えきの まえ: in front of the station." },
+        { type: "evidence", prompt: "Which sentence describes the people?", find: "しんせつです", explanation: "ひとは しんせつです: the people are kind." },
+      ],
+    },
     practice: [
       ["Review: choose the past of たのしいです.", "たのしかったです", ["たのしいでした", "たのしでした", "たのしくでした"], "い-adjectives: drop い and add かったです."],
       ["Where do you go to see a doctor?", "びょういん", ["ぎんこう", "ほんや", "ゆうびんきょく"], "びょういん is a hospital."],

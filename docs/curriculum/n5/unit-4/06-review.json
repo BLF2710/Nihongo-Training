@@ -50,7 +50,60 @@
     ["さくら", "すみません、いま なんじですか。", "アナ", "よじ じゅっぷんです。あしたは やすみですか。"]
   ],
   "introduced_kanji": [],
-  "reading": { "genre": "", "text_jp": "", "en_translation": "", "questions": [] },
+  "reading": {
+    "genre": "Diary",
+    "text_jp": "わたしの まいにちです。まいあさ ろくじはんに おきます。しちじに あさごはんを たべます。はちじに バスで かいしゃに いきます。しごとは くじから ごじまでです。ろくじに うちに かえります。じゅういちじに ねます。どようびと にちようびは やすみです。",
+    "en_translation": "This is my day. Every morning I get up at half past six. At seven I eat breakfast. At eight I go to the office by bus. Work is from nine to five. At six I go home. At eleven I go to bed. Saturdays and Sundays are my days off.",
+    "questions": [
+      {
+        "prompt": "What time does the writer get up?",
+        "options": [
+          "At seven",
+          "At half past six",
+          "At eight",
+          "At six"
+        ],
+        "correct": "At half past six",
+        "explanation": "ろくじはんに おきます。"
+      },
+      {
+        "prompt": "How does the writer go to work?",
+        "options": [
+          "By train",
+          "On foot",
+          "By bus",
+          "By car"
+        ],
+        "correct": "By bus",
+        "explanation": "バスで かいしゃに いきます。"
+      },
+      {
+        "type": "gap",
+        "sentence": "しごとは くじから ___までです。",
+        "answers": [
+          "ごじ"
+        ],
+        "explanation": "くじから ごじまで: from nine to five."
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer works on Saturdays.",
+        "answer": "false",
+        "explanation": "どようびと にちようびは やすみです。"
+      },
+      {
+        "type": "order",
+        "prompt": "Put the writer's day in order.",
+        "steps": [
+          "Gets up",
+          "Eats breakfast",
+          "Goes to the office",
+          "Goes home"
+        ],
+        "explanation": "ろくじはん → しちじ → はちじ → ろくじ."
+      }
+    ]
+  },
   "practice": [
     { "prompt": "Complete: まいあさ しちじ ___ おきます。", "options": ["に", "で", "を", "から"], "correct": "に", "explanation": "に marks the clock time. まいあさ itself takes no particle." },
     { "prompt": "Complete: でんしゃ ___ がっこうに いきます。", "options": ["で", "に", "を", "まで"], "correct": "で", "explanation": "で marks the means of transport." },

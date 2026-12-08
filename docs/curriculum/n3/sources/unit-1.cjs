@@ -351,6 +351,18 @@ const lessons = [
       ["引", "pull", [["引く", "ひく", "to pull"], ["引っ越す", "ひっこす", "to move house"]], "A bow (弓) and its string (丨) being pulled."],
       ["越", "cross over", [["越える", "こえる", "to cross"], ["引っ越す", "ひっこす", "to move house"]], "Running (走) with a halberd (戉) over the border."],
     ],
+    reading: {
+      genre: "Letter",
+      text: "先生{せんせい}、お元気{げんき}ですか。大学{だいがく}を卒業{そつぎょう}して以来{いらい}、ずっと連絡{れんらく}できなくて、すみません。実{じつ}は、去年{きょねん}の春{はる}に結婚{けっこん}して、大阪{おおさか}に引{ひ}っ越{こ}しました。それ以来{いらい}、毎日{まいにち}いそがしく過{す}ごしています。先月{せんげつ}、ひどいかぜを引{ひ}いて、一週間{いっしゅうかん}入院{にゅういん}しましたが、もう退院{たいいん}して元気{げんき}です。検査{けんさ}のけっかも問題{もんだい}ありませんでした。夫{おっと}は「ちゃんと治{なお}ってからでないと、仕事{しごと}に行{い}ってはだめだ」と言{い}って、心配{しんぱい}してくれます。来月{らいげつ}、東京{とうきょう}に行{い}くので、ぜひお会{あ}いしたいです。",
+      en: "Dear Professor, how are you? I'm sorry I haven't been in touch ever since I graduated. The truth is, last spring I got married and moved to Osaka. Ever since then I've been busy every day. Last month I caught a bad cold and was in hospital for a week, but I've been discharged and I'm well now. My test results were fine too. My husband worries about me and says I mustn't go to work until I'm properly better. I'm coming to Tokyo next month, so I'd love to see you.",
+      questions: [
+        ["What happened last spring?", "The writer got married and moved to Osaka.", ["The writer graduated.", "The writer went into hospital.", "The writer moved to Tokyo."], "去年{きょねん}の春{はる}に結婚{けっこん}して、大阪{おおさか}に引{ひ}っ越{こ}しました。"],
+        ["Why was the writer in hospital?", "A bad cold", ["An accident", "Too much work", "A test"], "ひどいかぜを引{ひ}いて、一週間{いっしゅうかん}入院{にゅういん}しました。"],
+        { type: "true-false", statement: "The writer is still in hospital.", answer: "false", explanation: "もう退院{たいいん}して元気{げんき}です。" },
+        { type: "gap", sentence: "検査{けんさ}の___も問題{もんだい}ありませんでした。", answers: ["けっか"], explanation: "けっか: results." },
+        { type: "order", prompt: "Put these in the order they happened.", steps: ["Graduated from university", "Got married", "Went into hospital", "Will visit Tokyo"], explanation: "卒業{そつぎょう} → 去年{きょねん}の春{はる} → 先月{せんげつ} → 来月{らいげつ}." },
+      ],
+    },
     practice: [
       ["Review: complete 会議{かいぎ}の＿＿に、電話{でんわ}が鳴{な}りました。", "最中{さいちゅう}", ["以来{いらい}", "うち", "とたん"], "In the middle: 最中{さいちゅう}."],
       ["Complete: 日本{にほん}に来{き}て＿＿、毎日{まいにち}日本語{にほんご}を使{つか}っています。", "以来{いらい}", ["から", "ばかり", "とたん"], "Ever since: て以来{いらい}."],

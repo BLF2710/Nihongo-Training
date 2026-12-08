@@ -828,6 +828,929 @@
     "summary": "Anna wants to climb Mount Fuji; Ken climbed it once and found it cold. Ken wants to swim in the sea; he can swim, but not fast."
   },
   {
+    "id": "japanese-n5-unit-1-listening-new-neighbour",
+    "unitId": "japanese-n5-unit-1",
+    "level": "N5",
+    "title": "A New Neighbour",
+    "kind": "conversation",
+    "setting": "You will hear two people meeting for the first time.",
+    "speakers": [
+      {
+        "name": "Tanaka",
+        "voice": "female"
+      },
+      {
+        "name": "Lee",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Tanaka",
+        "text": "こんにちは。はじめまして。たなかです。",
+        "en": "Hello. Nice to meet you. I'm Tanaka."
+      },
+      {
+        "speaker": "Lee",
+        "text": "はじめまして。リーです。ちゅうごくから きました。",
+        "en": "Nice to meet you. I'm Lee. I'm from China."
+      },
+      {
+        "speaker": "Tanaka",
+        "text": "リーさんは がくせいですか。",
+        "en": "Are you a student, Lee?"
+      },
+      {
+        "speaker": "Lee",
+        "text": "いいえ、がくせいじゃ ありません。かいしゃいんです。",
+        "en": "No, I'm not a student. I'm an office worker."
+      },
+      {
+        "speaker": "Tanaka",
+        "text": "そうですか。わたしは にほんごの きょうしです。",
+        "en": "I see. I'm a Japanese teacher."
+      },
+      {
+        "speaker": "Lee",
+        "text": "えっ、せんせいですか。よろしく おねがいします。",
+        "en": "Oh, you're a teacher? Pleased to meet you."
+      },
+      {
+        "speaker": "Tanaka",
+        "text": "こちらこそ、よろしく おねがいします。",
+        "en": "Pleased to meet you too."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Where is Lee from?",
+        "options": [
+          "Japan",
+          "China",
+          "Korea",
+          "Vietnam"
+        ],
+        "correct": "China",
+        "explanation": "ちゅうごくから きました。"
+      },
+      {
+        "prompt": "What is Lee's job?",
+        "options": [
+          "Student",
+          "Teacher",
+          "Office worker",
+          "Doctor"
+        ],
+        "correct": "Office worker",
+        "explanation": "かいしゃいんです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Tanaka teaches Japanese.",
+        "answer": "true",
+        "explanation": "にほんごの きょうしです。"
+      },
+      {
+        "type": "gap",
+        "sentence": "___から きました。",
+        "answers": [
+          "ちゅうごく"
+        ],
+        "explanation": "ちゅうごくから: from China."
+      }
+    ],
+    "summary": "Tanaka meets Lee, who comes from China. Lee isn't a student but an office worker, and Tanaka is a Japanese teacher."
+  },
+  {
+    "id": "japanese-n5-unit-2-listening-mai-family",
+    "unitId": "japanese-n5-unit-2",
+    "level": "N5",
+    "title": "Mai's Family",
+    "kind": "talk",
+    "setting": "You will hear Mai talking about her family.",
+    "speakers": [
+      {
+        "name": "Mai",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mai",
+        "text": "まいです。ベトナムの ハノイに すんでいます。",
+        "en": "I'm Mai. I live in Hanoi, in Vietnam."
+      },
+      {
+        "speaker": "Mai",
+        "text": "かぞくは よにんです。ちちと ははと あにと わたしです。",
+        "en": "There are four people in my family: my father, my mother, my older brother and me."
+      },
+      {
+        "speaker": "Mai",
+        "text": "ちちは いしゃです。ははは きょうしです。",
+        "en": "My father is a doctor. My mother is a teacher."
+      },
+      {
+        "speaker": "Mai",
+        "text": "あには だいがくせいです。とうきょうの だいがくに います。",
+        "en": "My older brother is a university student. He's at a university in Tokyo."
+      },
+      {
+        "speaker": "Mai",
+        "text": "これは あにの しゃしんです。",
+        "en": "This is a photo of my brother."
+      },
+      {
+        "speaker": "Mai",
+        "text": "この とけいは ちちの です。",
+        "en": "This watch is my father's."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Where does Mai live?",
+        "options": [
+          "Tokyo",
+          "Hanoi",
+          "Ho Chi Minh City",
+          "Osaka"
+        ],
+        "correct": "Hanoi",
+        "explanation": "ハノイに すんでいます。"
+      },
+      {
+        "prompt": "How many people are in Mai's family?",
+        "options": [
+          "Three",
+          "Five",
+          "Four",
+          "Two"
+        ],
+        "correct": "Four",
+        "explanation": "かぞくは よにんです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Mai's mother is a doctor.",
+        "answer": "false",
+        "explanation": "ははは きょうしです: she is a teacher."
+      },
+      {
+        "type": "gap",
+        "sentence": "あには ___です。",
+        "answers": [
+          "だいがくせい"
+        ],
+        "explanation": "あには だいがくせいです: her brother is a university student."
+      },
+      {
+        "type": "true-false",
+        "statement": "The watch belongs to Mai's father.",
+        "answer": "true",
+        "explanation": "この とけいは ちちの です。"
+      }
+    ],
+    "summary": "Mai lives in Hanoi. Her family is four people: her father is a doctor, her mother a teacher, and her brother studies at a university in Tokyo."
+  },
+  {
+    "id": "japanese-n5-unit-3-listening-food-likes",
+    "unitId": "japanese-n5-unit-3",
+    "level": "N5",
+    "title": "Fish or Meat?",
+    "kind": "conversation",
+    "setting": "You will hear two friends talking about food and drink.",
+    "speakers": [
+      {
+        "name": "Ken",
+        "voice": "male"
+      },
+      {
+        "name": "Ana",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Ken",
+        "text": "アナさんは さかなが すきですか。",
+        "en": "Ana, do you like fish?"
+      },
+      {
+        "speaker": "Ana",
+        "text": "いいえ、あまり すきじゃ ありません。にくが すきです。",
+        "en": "No, not very much. I like meat."
+      },
+      {
+        "speaker": "Ken",
+        "text": "そうですか。わたしは さかなが だいすきです。",
+        "en": "I see. I love fish."
+      },
+      {
+        "speaker": "Ana",
+        "text": "けんさんは なにを のみますか。",
+        "en": "What do you drink, Ken?"
+      },
+      {
+        "speaker": "Ken",
+        "text": "わたしは おちゃを のみます。アナさんは？",
+        "en": "I drink tea. And you?"
+      },
+      {
+        "speaker": "Ana",
+        "text": "わたしは コーヒーを のみます。おちゃは のみません。",
+        "en": "I drink coffee. I don't drink tea."
+      },
+      {
+        "speaker": "Ken",
+        "text": "アナさんは やさいを たべますか。",
+        "en": "Do you eat vegetables, Ana?"
+      },
+      {
+        "speaker": "Ana",
+        "text": "はい、まいにち たべます。",
+        "en": "Yes, every day."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Ana like?",
+        "options": [
+          "Fish",
+          "Meat",
+          "Vegetables",
+          "Rice"
+        ],
+        "correct": "Meat",
+        "explanation": "にくが すきです。"
+      },
+      {
+        "prompt": "What does Ken drink?",
+        "options": [
+          "Coffee",
+          "Water",
+          "Tea",
+          "Juice"
+        ],
+        "correct": "Tea",
+        "explanation": "おちゃを のみます。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Ana drinks tea.",
+        "answer": "false",
+        "explanation": "おちゃは のみません。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Ana eats vegetables every day.",
+        "answer": "true",
+        "explanation": "はい、まいにち たべます。"
+      },
+      {
+        "type": "gap",
+        "sentence": "わたしは さかなが ___です。",
+        "answers": [
+          "だいすき"
+        ],
+        "explanation": "だいすき: love."
+      }
+    ],
+    "summary": "Ana doesn't like fish much and prefers meat; Ken loves fish. Ken drinks tea, Ana drinks coffee and never tea, and Ana eats vegetables every day."
+  },
+  {
+    "id": "japanese-n5-unit-4-listening-library-hours",
+    "unitId": "japanese-n5-unit-4",
+    "level": "N5",
+    "title": "The Library's Opening Hours",
+    "kind": "announcement",
+    "setting": "You will hear a message about a library's opening hours.",
+    "speakers": [
+      {
+        "name": "Announcer",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Announcer",
+        "text": "みなさん、こんにちは。さくら としょかんです。",
+        "en": "Hello, everyone. This is Sakura Library."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "としょかんは ごぜん くじから ごご ろくじまでです。",
+        "en": "The library is open from 9 a.m. to 6 p.m."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "どようびは ごご よじまでです。",
+        "en": "On Saturdays it's open until 4 p.m."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "にちようびと げつようびは やすみです。",
+        "en": "It's closed on Sundays and Mondays."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "こんしゅうの きんようびは ごご はちじまでです。",
+        "en": "This Friday it's open until 8 p.m."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "ありがとう ございました。",
+        "en": "Thank you."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What time does the library open?",
+        "options": [
+          "10 a.m.",
+          "9 a.m.",
+          "8 a.m.",
+          "6 a.m."
+        ],
+        "correct": "9 a.m.",
+        "explanation": "ごぜん くじから."
+      },
+      {
+        "prompt": "Which days is the library closed?",
+        "options": [
+          "Saturday and Sunday",
+          "Monday only",
+          "Sunday and Monday",
+          "Friday"
+        ],
+        "correct": "Sunday and Monday",
+        "explanation": "にちようびと げつようびは やすみです。"
+      },
+      {
+        "type": "gap",
+        "sentence": "どようびは ごご ___までです。",
+        "answers": [
+          "よじ"
+        ],
+        "explanation": "ごご よじまで: until 4 p.m."
+      },
+      {
+        "type": "true-false",
+        "statement": "This Friday the library is open until 8 p.m.",
+        "answer": "true",
+        "explanation": "こんしゅうの きんようびは ごご はちじまでです。"
+      }
+    ],
+    "summary": "Sakura Library is open 9 a.m. to 6 p.m., until 4 p.m. on Saturdays, and closed on Sundays and Mondays. This Friday it stays open until 8 p.m."
+  },
+  {
+    "id": "japanese-n5-unit-5-listening-weekend-talk",
+    "unitId": "japanese-n5-unit-5",
+    "level": "N5",
+    "title": "What Did You Do at the Weekend?",
+    "kind": "conversation",
+    "setting": "You will hear two friends talking about last weekend.",
+    "speakers": [
+      {
+        "name": "Yuki",
+        "voice": "female"
+      },
+      {
+        "name": "Lee",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Yuki",
+        "text": "リーさん、しゅうまつ なにを しましたか。",
+        "en": "Lee, what did you do at the weekend?"
+      },
+      {
+        "speaker": "Lee",
+        "text": "どようびに ともだちと えいがを みました。",
+        "en": "On Saturday I saw a film with a friend."
+      },
+      {
+        "speaker": "Yuki",
+        "text": "どうでしたか。",
+        "en": "How was it?"
+      },
+      {
+        "speaker": "Lee",
+        "text": "いい えいがでした。ゆきさんは？",
+        "en": "It was a good film. And you, Yuki?"
+      },
+      {
+        "speaker": "Yuki",
+        "text": "わたしは にちようびに ははと デパートに いきました。",
+        "en": "On Sunday I went to a department store with my mother."
+      },
+      {
+        "speaker": "Lee",
+        "text": "なにを かいましたか。",
+        "en": "What did you buy?"
+      },
+      {
+        "speaker": "Yuki",
+        "text": "なにも かいませんでした。でも、レストランで ひるごはんを たべました。",
+        "en": "I didn't buy anything. But we had lunch at a restaurant."
+      },
+      {
+        "speaker": "Lee",
+        "text": "そうですか。こんど いっしょに えいがを みませんか。",
+        "en": "I see. Would you like to see a film together next time?"
+      },
+      {
+        "speaker": "Yuki",
+        "text": "いいですね。みましょう。",
+        "en": "Sounds good. Let's."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did Lee do on Saturday?",
+        "options": [
+          "Went shopping",
+          "Saw a film with a friend",
+          "Stayed at home",
+          "Had lunch with his mother"
+        ],
+        "correct": "Saw a film with a friend",
+        "explanation": "ともだちと えいがを みました。"
+      },
+      {
+        "prompt": "Who did Yuki go to the department store with?",
+        "options": [
+          "Lee",
+          "A friend",
+          "Her mother",
+          "Nobody"
+        ],
+        "correct": "Her mother",
+        "explanation": "ははと デパートに いきました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Yuki bought something at the department store.",
+        "answer": "false",
+        "explanation": "なにも かいませんでした。"
+      },
+      {
+        "type": "gap",
+        "sentence": "こんど いっしょに えいがを ___か。",
+        "answers": [
+          "みません"
+        ],
+        "explanation": "みませんか: would you like to see…?"
+      }
+    ],
+    "summary": "Lee saw a good film with a friend on Saturday. Yuki went to a department store with her mother on Sunday, bought nothing and had lunch out. Lee invites her to a film next time."
+  },
+  {
+    "id": "japanese-n5-unit-6-listening-new-apartment",
+    "unitId": "japanese-n5-unit-6",
+    "level": "N5",
+    "title": "Mai's New Flat",
+    "kind": "conversation",
+    "setting": "You will hear two friends talking about a new flat.",
+    "speakers": [
+      {
+        "name": "Ken",
+        "voice": "male"
+      },
+      {
+        "name": "Mai",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Ken",
+        "text": "まいさんの あたらしい アパートは どうですか。",
+        "en": "How's your new flat, Mai?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "ひろいです。でも、すこし ふるいです。",
+        "en": "It's big. But it's a little old."
+      },
+      {
+        "speaker": "Ken",
+        "text": "えきから ちかいですか。",
+        "en": "Is it near the station?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "いいえ、あまり ちかくないです。あるいて じゅうごふんです。",
+        "en": "No, not very near. It's fifteen minutes on foot."
+      },
+      {
+        "speaker": "Ken",
+        "text": "まわりは にぎやかですか。",
+        "en": "Is the area lively?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "いいえ、しずかです。ちかくに こうえんが あります。きれいな こうえんです。",
+        "en": "No, it's quiet. There's a park nearby. It's a pretty park."
+      },
+      {
+        "speaker": "Ken",
+        "text": "アパートは たかいですか。",
+        "en": "Is the flat expensive?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "いいえ、やすいです。わたしは この アパートが すきです。",
+        "en": "No, it's cheap. I like this flat."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is Mai's flat like?",
+        "options": [
+          "Small and new",
+          "Big but a little old",
+          "Big and new",
+          "Small and old"
+        ],
+        "correct": "Big but a little old",
+        "explanation": "ひろいです。でも、すこし ふるいです。"
+      },
+      {
+        "prompt": "How far is it from the station?",
+        "options": [
+          "Five minutes on foot",
+          "Fifteen minutes by bus",
+          "Fifteen minutes on foot",
+          "It's next to the station"
+        ],
+        "correct": "Fifteen minutes on foot",
+        "explanation": "あるいて じゅうごふんです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The area around the flat is lively.",
+        "answer": "false",
+        "explanation": "しずかです: it's quiet."
+      },
+      {
+        "type": "gap",
+        "sentence": "きれいな ___です。",
+        "answers": [
+          "こうえん"
+        ],
+        "explanation": "きれいな こうえん: a pretty park."
+      },
+      {
+        "type": "true-false",
+        "statement": "The flat is expensive.",
+        "answer": "false",
+        "explanation": "やすいです: it's cheap."
+      }
+    ],
+    "summary": "Mai's new flat is big but a little old, fifteen minutes' walk from the station, in a quiet area with a pretty park, and cheap. She likes it."
+  },
+  {
+    "id": "japanese-n5-unit-7-listening-shoe-shop",
+    "unitId": "japanese-n5-unit-7",
+    "level": "N5",
+    "title": "At the Shoe Shop",
+    "kind": "conversation",
+    "setting": "You will hear a customer and a shop assistant in a shoe shop.",
+    "speakers": [
+      {
+        "name": "Assistant",
+        "voice": "female"
+      },
+      {
+        "name": "Lee",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Assistant",
+        "text": "いらっしゃいませ。",
+        "en": "Welcome."
+      },
+      {
+        "speaker": "Lee",
+        "text": "すみません、この くつは いくらですか。",
+        "en": "Excuse me, how much are these shoes?"
+      },
+      {
+        "speaker": "Assistant",
+        "text": "それは はっせんえんです。",
+        "en": "Those are 8,000 yen."
+      },
+      {
+        "speaker": "Lee",
+        "text": "うーん、たかいですね。もう すこし やすい くつは ありますか。",
+        "en": "Hmm, that's expensive. Do you have any slightly cheaper shoes?"
+      },
+      {
+        "speaker": "Assistant",
+        "text": "はい、こちらは ごせんえんです。あかと くろが あります。",
+        "en": "Yes, these are 5,000 yen. They come in red and black."
+      },
+      {
+        "speaker": "Lee",
+        "text": "あかい くつと くろい くつと どちらが いいですか。",
+        "en": "Which are better, the red ones or the black ones?"
+      },
+      {
+        "speaker": "Assistant",
+        "text": "くろい ほうが いいですよ。",
+        "en": "The black ones are better."
+      },
+      {
+        "speaker": "Lee",
+        "text": "じゃあ、くろい くつを ください。",
+        "en": "Then I'll take the black shoes, please."
+      },
+      {
+        "speaker": "Assistant",
+        "text": "ありがとう ございます。ごせんえんです。",
+        "en": "Thank you. That's 5,000 yen."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How much are the first shoes?",
+        "options": [
+          "5,000 yen",
+          "8,000 yen",
+          "800 yen",
+          "18,000 yen"
+        ],
+        "correct": "8,000 yen",
+        "explanation": "それは はっせんえんです。"
+      },
+      {
+        "prompt": "Which shoes does Lee buy?",
+        "options": [
+          "The red ones",
+          "The first ones",
+          "The black ones",
+          "None"
+        ],
+        "correct": "The black ones",
+        "explanation": "くろい くつを ください。"
+      },
+      {
+        "type": "gap",
+        "sentence": "こちらは ___えんです。",
+        "answers": [
+          "ごせん"
+        ],
+        "explanation": "ごせんえん: 5,000 yen."
+      },
+      {
+        "type": "true-false",
+        "statement": "Lee thinks the first shoes are cheap.",
+        "answer": "false",
+        "explanation": "たかいですね: expensive."
+      }
+    ],
+    "summary": "Lee finds the first shoes too expensive at 8,000 yen. The assistant shows him 5,000-yen shoes in red and black, recommends the black, and he buys them."
+  },
+  {
+    "id": "japanese-n5-unit-8-listening-home-visit",
+    "unitId": "japanese-n5-unit-8",
+    "level": "N5",
+    "title": "Visiting Mrs Sato",
+    "kind": "conversation",
+    "setting": "You will hear Ana visiting Mrs Sato's home.",
+    "speakers": [
+      {
+        "name": "Mrs Sato",
+        "voice": "female"
+      },
+      {
+        "name": "Ana",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mrs Sato",
+        "text": "アナさん、いらっしゃい。どうぞ、はいって ください。",
+        "en": "Welcome, Ana. Please come in."
+      },
+      {
+        "speaker": "Ana",
+        "text": "おじゃまします。",
+        "en": "Thank you for having me."
+      },
+      {
+        "speaker": "Mrs Sato",
+        "text": "ここで くつを ぬいで ください。",
+        "en": "Please take your shoes off here."
+      },
+      {
+        "speaker": "Ana",
+        "text": "わかりました。しゃしんを とっても いいですか。",
+        "en": "All right. May I take photos?"
+      },
+      {
+        "speaker": "Mrs Sato",
+        "text": "ええ、いいですよ。でも、あの へやには はいっては いけません。ねこが ねていますから。",
+        "en": "Yes, that's fine. But you mustn't go into that room, because the cat is sleeping."
+      },
+      {
+        "speaker": "Ana",
+        "text": "あ、そうですか。",
+        "en": "Oh, I see."
+      },
+      {
+        "speaker": "Mrs Sato",
+        "text": "いま ばんごはんを つくっています。すこし まって ください。",
+        "en": "I'm making dinner now. Please wait a little."
+      },
+      {
+        "speaker": "Ana",
+        "text": "てつだいましょうか。",
+        "en": "Shall I help?"
+      },
+      {
+        "speaker": "Mrs Sato",
+        "text": "ありがとう。じゃあ、てを あらってから、やさいを きって ください。",
+        "en": "Thank you. Then wash your hands, and after that, please cut the vegetables."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Mrs Sato ask Ana to do first?",
+        "options": [
+          "Wash the dishes",
+          "Take off her shoes",
+          "Take a photo",
+          "Feed the cat"
+        ],
+        "correct": "Take off her shoes",
+        "explanation": "ここで くつを ぬいで ください。"
+      },
+      {
+        "prompt": "Why mustn't Ana go into that room?",
+        "options": [
+          "It is very untidy.",
+          "Someone is studying.",
+          "The cat is sleeping there.",
+          "It is the kitchen."
+        ],
+        "correct": "The cat is sleeping there.",
+        "explanation": "ねこが ねていますから。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Ana may take photos.",
+        "answer": "true",
+        "explanation": "ええ、いいですよ。"
+      },
+      {
+        "type": "gap",
+        "sentence": "いま ばんごはんを ___。",
+        "answers": [
+          "つくっています"
+        ],
+        "explanation": "つくっています: is making."
+      },
+      {
+        "prompt": "What will Ana do after washing her hands?",
+        "options": [
+          "Cook the rice",
+          "Cut the vegetables",
+          "Go home",
+          "Set the table"
+        ],
+        "correct": "Cut the vegetables",
+        "explanation": "てを あらってから、やさいを きって ください。"
+      }
+    ],
+    "summary": "Ana visits Mrs Sato, takes off her shoes and may take photos, but must keep out of the room where the cat sleeps. Ana offers to help with dinner and is asked to wash her hands and cut vegetables."
+  },
+  {
+    "id": "japanese-n5-unit-9-listening-mount-fuji",
+    "unitId": "japanese-n5-unit-9",
+    "level": "N5",
+    "title": "Have You Climbed Mount Fuji?",
+    "kind": "conversation",
+    "setting": "You will hear two friends talking about Mount Fuji.",
+    "speakers": [
+      {
+        "name": "Ken",
+        "voice": "male"
+      },
+      {
+        "name": "Mai",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Ken",
+        "text": "まいさん、ふじさんに のぼった ことが ありますか。",
+        "en": "Mai, have you ever climbed Mount Fuji?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "いいえ、ありません。でも、のぼりたいです。",
+        "en": "No, I haven't. But I want to."
+      },
+      {
+        "speaker": "Ken",
+        "text": "わたしは きょねん のぼりました。",
+        "en": "I climbed it last year."
+      },
+      {
+        "speaker": "Mai",
+        "text": "すごい！ たいへんでしたか。",
+        "en": "Amazing! Was it hard?"
+      },
+      {
+        "speaker": "Ken",
+        "text": "はい。でも、そらが とても きれいでした。",
+        "en": "Yes. But the sky was really beautiful."
+      },
+      {
+        "speaker": "Mai",
+        "text": "わたしも のぼる ことが できますか。",
+        "en": "Could I climb it too?"
+      },
+      {
+        "speaker": "Ken",
+        "text": "できますよ。でも、ふゆは のぼらないで ください。あぶないですから。",
+        "en": "You can. But please don't climb it in winter, because it's dangerous."
+      },
+      {
+        "speaker": "Mai",
+        "text": "わかりました。なつに いきたいです。",
+        "en": "OK. I want to go in summer."
+      },
+      {
+        "speaker": "Ken",
+        "text": "じゃあ、こんどの なつ、いっしょに いきませんか。",
+        "en": "Then shall we go together next summer?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "ほんとう？ ぜひ！",
+        "en": "Really? I'd love to!"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Has Mai climbed Mount Fuji?",
+        "options": [
+          "Yes, last year.",
+          "No, but she wants to.",
+          "Yes, many times.",
+          "No, and she doesn't want to."
+        ],
+        "correct": "No, but she wants to.",
+        "explanation": "いいえ、ありません。でも、のぼりたいです。"
+      },
+      {
+        "prompt": "When did Ken climb it?",
+        "options": [
+          "Last week",
+          "Last winter",
+          "Last year",
+          "Two years ago"
+        ],
+        "correct": "Last year",
+        "explanation": "きょねん のぼりました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Ken says winter is a good time to climb.",
+        "answer": "false",
+        "explanation": "ふゆは のぼらないで ください。あぶないですから。"
+      },
+      {
+        "type": "gap",
+        "sentence": "ふゆは ___で ください。",
+        "answers": [
+          "のぼらない"
+        ],
+        "explanation": "のぼらないで ください: please don't climb."
+      },
+      {
+        "prompt": "When will they go together?",
+        "options": [
+          "Next winter",
+          "Next summer",
+          "Next week",
+          "Tomorrow"
+        ],
+        "correct": "Next summer",
+        "explanation": "こんどの なつ、いっしょに いきませんか。"
+      }
+    ],
+    "summary": "Ken climbed Mount Fuji last year; it was hard but the sky was beautiful. Mai has never climbed it but wants to. Ken warns her not to go in winter, and they plan to go together next summer."
+  },
+  {
     "id": "japanese-n4-unit-1-listening-late-for-class",
     "unitId": "japanese-n4-unit-1",
     "level": "N4",
@@ -1643,6 +2566,966 @@
     "summary": "Professor Tanaka is in a meeting, so the secretary takes Lee's report and will pass on that it may be too long; the professor is back at about four."
   },
   {
+    "id": "japanese-n4-unit-1-listening-closed-bookshop",
+    "unitId": "japanese-n4-unit-1",
+    "level": "N4",
+    "title": "Is the Bookshop Open?",
+    "kind": "conversation",
+    "setting": "You will hear two friends talking about a book Aya needs.",
+    "speakers": [
+      {
+        "name": "Aya",
+        "voice": "female"
+      },
+      {
+        "name": "Tom",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Aya",
+        "text": "トムさん、<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>の<ruby>本屋<rt>ほんや</rt></ruby>、<ruby>今日<rt>きょう</rt></ruby>はあいているかどうか<ruby>知<rt>し</rt></ruby>っていますか。",
+        "en": "Tom, do you know whether the bookshop in front of the station is open today?"
+      },
+      {
+        "speaker": "Tom",
+        "text": "<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、げつようびは<ruby>休<rt>やす</rt></ruby>みだと<ruby>言<rt>い</rt></ruby>っていましたよ。",
+        "en": "The shop staff said it's closed on Mondays."
+      },
+      {
+        "speaker": "Aya",
+        "text": "え、そうなんですか。<ruby>今日<rt>きょう</rt></ruby>、<ruby>買<rt>か</rt></ruby>いたい<ruby>本<rt>ほん</rt></ruby>があったんです。",
+        "en": "Oh, really? There was a book I wanted to buy today."
+      },
+      {
+        "speaker": "Tom",
+        "text": "どんな<ruby>本<rt>ほん</rt></ruby>ですか。",
+        "en": "What kind of book?"
+      },
+      {
+        "speaker": "Aya",
+        "text": "<ruby>先生<rt>せんせい</rt></ruby>がすすめた<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>です。<ruby>明日<rt>あした</rt></ruby>のじゅぎょうでつかうんです。",
+        "en": "A Japanese book the teacher recommended. We're using it in tomorrow's class."
+      },
+      {
+        "speaker": "Tom",
+        "text": "<ruby>大学<rt>だいがく</rt></ruby>のとしょかんにあるかもしれませんよ。",
+        "en": "The university library might have it."
+      },
+      {
+        "speaker": "Aya",
+        "text": "そうですね。でも、かりたい<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いでしょう。",
+        "en": "That's true. But lots of people will probably want to borrow it."
+      },
+      {
+        "speaker": "Tom",
+        "text": "ぼくもおなじ<ruby>本<rt>ほん</rt></ruby>をもっています。かしましょうか。",
+        "en": "I've got the same book. Shall I lend it to you?"
+      },
+      {
+        "speaker": "Aya",
+        "text": "ほんとうですか。ありがとう。",
+        "en": "Really? Thank you."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why is the bookshop closed today?",
+        "options": [
+          "It has moved.",
+          "It's closed on Mondays.",
+          "The staff are ill.",
+          "It closed early."
+        ],
+        "correct": "It's closed on Mondays.",
+        "explanation": "げつようびは<ruby>休<rt>やす</rt></ruby>みだと<ruby>言<rt>い</rt></ruby>っていました。"
+      },
+      {
+        "prompt": "Why does Aya need the book?",
+        "options": [
+          "She wants to give it as a present.",
+          "She has a test today.",
+          "She'll use it in class tomorrow.",
+          "Tom asked her to buy it."
+        ],
+        "correct": "She'll use it in class tomorrow.",
+        "explanation": "<ruby>明日<rt>あした</rt></ruby>のじゅぎょうでつかうんです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Tom thinks the library might have the book.",
+        "answer": "true",
+        "explanation": "としょかんにあるかもしれませんよ。"
+      },
+      {
+        "prompt": "How does Tom help in the end?",
+        "options": [
+          "He offers to lend her his copy.",
+          "He buys the book for her.",
+          "He goes to the library.",
+          "He calls the shop."
+        ],
+        "correct": "He offers to lend her his copy.",
+        "explanation": "かしましょうか。"
+      }
+    ],
+    "summary": "The bookshop is closed on Mondays, so Aya can't buy the Japanese book she needs for tomorrow's class. Tom says the library might have it, then offers to lend her his own copy."
+  },
+  {
+    "id": "japanese-n4-unit-2-listening-borrow-umbrella",
+    "unitId": "japanese-n4-unit-2",
+    "level": "N4",
+    "title": "Could You Lend Me an Umbrella?",
+    "kind": "conversation",
+    "setting": "You will hear two classmates at the end of the day.",
+    "speakers": [
+      {
+        "name": "Rin",
+        "voice": "female"
+      },
+      {
+        "name": "Ken",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Rin",
+        "text": "けんさん、すみません。かさを<ruby>貸<rt>か</rt></ruby>してもらえませんか。",
+        "en": "Ken, excuse me. Could you lend me an umbrella?"
+      },
+      {
+        "speaker": "Ken",
+        "text": "いいですよ。どうしたんですか。",
+        "en": "Sure. What happened?"
+      },
+      {
+        "speaker": "Rin",
+        "text": "<ruby>朝<rt>あさ</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がよかったので、<ruby>持<rt>も</rt></ruby>ってこなかったんです。",
+        "en": "The weather was nice this morning, so I didn't bring one."
+      },
+      {
+        "speaker": "Ken",
+        "text": "このかさ、どうぞ。<ruby>姉<rt>あね</rt></ruby>にもらったかさです。",
+        "en": "Here, take this one. My older sister gave it to me."
+      },
+      {
+        "speaker": "Rin",
+        "text": "ありがとうございます。<ruby>明日<rt>あした</rt></ruby>かえしますね。",
+        "en": "Thank you. I'll give it back tomorrow."
+      },
+      {
+        "speaker": "Ken",
+        "text": "いつでもいいですよ。それから、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>くかえったほうがいいですよ。<ruby>夜<rt>よる</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>がつよくなるでしょう。",
+        "en": "Any time is fine. And you'd better go home early today. The rain will probably get heavier tonight."
+      },
+      {
+        "speaker": "Rin",
+        "text": "わかりました。じゃあ、レポートは<ruby>家<rt>いえ</rt></ruby>で<ruby>書<rt>か</rt></ruby>きます。",
+        "en": "OK. Then I'll write my report at home."
+      },
+      {
+        "speaker": "Ken",
+        "text": "<ruby>体<rt>からだ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてくださいね。",
+        "en": "Take care of yourself."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What does Rin ask Ken for?",
+        "options": [
+          "To help with her report",
+          "To lend her an umbrella",
+          "To walk her home",
+          "To buy an umbrella"
+        ],
+        "correct": "To lend her an umbrella",
+        "explanation": "かさを<ruby>貸<rt>か</rt></ruby>してもらえませんか。"
+      },
+      {
+        "prompt": "Who gave Ken the umbrella?",
+        "options": [
+          "His mother",
+          "Rin",
+          "His older sister",
+          "A friend"
+        ],
+        "correct": "His older sister",
+        "explanation": "<ruby>姉<rt>あね</rt></ruby>にもらったかさです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Rin will give the umbrella back tomorrow.",
+        "answer": "true",
+        "explanation": "<ruby>明日<rt>あした</rt></ruby>かえしますね。"
+      },
+      {
+        "prompt": "What does Ken advise Rin to do?",
+        "options": [
+          "Go home early",
+          "Stay at school",
+          "Buy a new umbrella",
+          "Write the report tonight at school"
+        ],
+        "correct": "Go home early",
+        "explanation": "<ruby>早<rt>はや</rt></ruby>くかえったほうがいいですよ。"
+      }
+    ],
+    "summary": "Rin didn't bring an umbrella because the morning was fine, so Ken lends her the one his sister gave him. He advises her to go home early because the rain will get heavier, and she'll write her report at home."
+  },
+  {
+    "id": "japanese-n4-unit-3-listening-cooking-class",
+    "unitId": "japanese-n4-unit-3",
+    "level": "N4",
+    "title": "Three Months of Cooking Class",
+    "kind": "interview",
+    "setting": "You will hear a cooking teacher talking to one of her students.",
+    "speakers": [
+      {
+        "name": "Teacher",
+        "voice": "female"
+      },
+      {
+        "name": "Lee",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Teacher",
+        "text": "リーさん、りょうりきょうしつに<ruby>来<rt>き</rt></ruby>て、<ruby>三<rt>さん</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>ですね。",
+        "en": "Lee, it's been three months since you started the cooking class."
+      },
+      {
+        "speaker": "Lee",
+        "text": "はい。<ruby>前<rt>まえ</rt></ruby>はたまごもうまくやけませんでしたが、<ruby>今<rt>いま</rt></ruby>はいろいろなりょうりがつくれるようになりました。",
+        "en": "Yes. Before, I couldn't even fry an egg well, but now I can make all sorts of dishes."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "すごいですね。<ruby>何<rt>なに</rt></ruby>がいちばんすきですか。",
+        "en": "That's great. What do you like best?"
+      },
+      {
+        "speaker": "Lee",
+        "text": "カレーです。かんたんだし、<ruby>安<rt>やす</rt></ruby>いし、おいしいし。",
+        "en": "Curry. It's easy, it's cheap and it's tasty."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "<ruby>今日<rt>きょう</rt></ruby>のてんぷらもおいしそうですね。",
+        "en": "Today's tempura looks delicious too."
+      },
+      {
+        "speaker": "Lee",
+        "text": "ありがとうございます。でも、まだ<ruby>魚<rt>さかな</rt></ruby>はうまくきれません。",
+        "en": "Thank you. But I still can't cut fish well."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "だいじょうぶ。すぐきれるようになりますよ。",
+        "en": "Don't worry. You'll be able to soon."
+      },
+      {
+        "speaker": "Lee",
+        "text": "<ruby>来月<rt>らいげつ</rt></ruby>は、かぞくに<ruby>日本<rt>にほん</rt></ruby>のりょうりをつくってあげたいです。",
+        "en": "Next month I want to make Japanese food for my family."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How long has Lee been coming to the class?",
+        "options": [
+          "Three weeks",
+          "Three months",
+          "One year",
+          "Six months"
+        ],
+        "correct": "Three months",
+        "explanation": "<ruby>三<rt>さん</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>ですね。"
+      },
+      {
+        "prompt": "Why does Lee like curry?",
+        "options": [
+          "His family likes it.",
+          "The teacher likes it.",
+          "It's easy, cheap and tasty.",
+          "It's healthy."
+        ],
+        "correct": "It's easy, cheap and tasty.",
+        "explanation": "かんたんだし、<ruby>安<rt>やす</rt></ruby>いし、おいしいし。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Lee can already cut fish well.",
+        "answer": "false",
+        "explanation": "まだ<ruby>魚<rt>さかな</rt></ruby>はうまくきれません。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>今<rt>いま</rt></ruby>はいろいろなりょうりがつくれる___になりました。",
+        "answers": [
+          "よう"
+        ],
+        "explanation": "つくれるようになりました: has become able to make."
+      }
+    ],
+    "summary": "After three months of cooking class Lee can make many dishes. He likes curry best because it's easy, cheap and tasty, still can't cut fish well, and wants to cook Japanese food for his family next month."
+  },
+  {
+    "id": "japanese-n4-unit-4-listening-museum-directions",
+    "unitId": "japanese-n4-unit-4",
+    "level": "N4",
+    "title": "The Way to the Art Museum",
+    "kind": "conversation",
+    "setting": "You will hear a visitor asking a police officer for directions.",
+    "speakers": [
+      {
+        "name": "Visitor",
+        "voice": "female"
+      },
+      {
+        "name": "Officer",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Visitor",
+        "text": "すみません、びじゅつかんへ<ruby>行<rt>い</rt></ruby>きたいんですが。",
+        "en": "Excuse me, I'd like to go to the art museum."
+      },
+      {
+        "speaker": "Officer",
+        "text": "びじゅつかんなら、バスより<ruby>歩<rt>ある</rt></ruby>いたほうが<ruby>早<rt>はや</rt></ruby>いですよ。",
+        "en": "If it's the art museum, it's quicker to walk than take the bus."
+      },
+      {
+        "speaker": "Visitor",
+        "text": "そうですか。どう<ruby>行<rt>い</rt></ruby>けばいいですか。",
+        "en": "I see. How should I go?"
+      },
+      {
+        "speaker": "Officer",
+        "text": "この<ruby>道<rt>みち</rt></ruby>をまっすぐ<ruby>行<rt>い</rt></ruby>って、<ruby>二<rt>ふた</rt></ruby>つ<ruby>目<rt>め</rt></ruby>のしんごうを<ruby>右<rt>みぎ</rt></ruby>にまがると、<ruby>左<rt>ひだり</rt></ruby>にこうえんがあります。",
+        "en": "Go straight along this road, turn right at the second traffic light, and there's a park on the left."
+      },
+      {
+        "speaker": "Officer",
+        "text": "こうえんの<ruby>中<rt>なか</rt></ruby>をとおると、びじゅつかんが<ruby>見<rt>み</rt></ruby>えますよ。",
+        "en": "If you go through the park, you'll see the museum."
+      },
+      {
+        "speaker": "Visitor",
+        "text": "<ruby>何分<rt>なんぷん</rt></ruby>ぐらいかかりますか。",
+        "en": "How many minutes does it take?"
+      },
+      {
+        "speaker": "Officer",
+        "text": "<ruby>十分<rt>じゅっぷん</rt></ruby>ぐらいです。もし<ruby>道<rt>みち</rt></ruby>がわからなかったら、こうえんの<ruby>人<rt>ひと</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いてください。",
+        "en": "About ten minutes. If you lose your way, ask someone in the park."
+      },
+      {
+        "speaker": "Visitor",
+        "text": "ありがとうございます。<ruby>雨<rt>あめ</rt></ruby>がふっても、<ruby>開<rt>あ</rt></ruby>いていますか。",
+        "en": "Thank you. Is it open even if it rains?"
+      },
+      {
+        "speaker": "Officer",
+        "text": "はい、<ruby>雨<rt>あめ</rt></ruby>がふっても<ruby>開<rt>あ</rt></ruby>いています。でも、げつようびは<ruby>休<rt>やす</rt></ruby>みですよ。",
+        "en": "Yes, it's open even in the rain. But it's closed on Mondays."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How does the officer suggest going?",
+        "options": [
+          "By bus",
+          "On foot",
+          "By taxi",
+          "By train"
+        ],
+        "correct": "On foot",
+        "explanation": "バスより<ruby>歩<rt>ある</rt></ruby>いたほうが<ruby>早<rt>はや</rt></ruby>いですよ。"
+      },
+      {
+        "prompt": "Where should the visitor turn right?",
+        "options": [
+          "At the first traffic light",
+          "At the park",
+          "At the second traffic light",
+          "At the station"
+        ],
+        "correct": "At the second traffic light",
+        "explanation": "<ruby>二<rt>ふた</rt></ruby>つ<ruby>目<rt>め</rt></ruby>のしんごうを<ruby>右<rt>みぎ</rt></ruby>にまがる."
+      },
+      {
+        "prompt": "How long will it take?",
+        "options": [
+          "About five minutes",
+          "About twenty minutes",
+          "About an hour",
+          "About ten minutes"
+        ],
+        "correct": "About ten minutes",
+        "explanation": "<ruby>十分<rt>じゅっぷん</rt></ruby>ぐらいです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The museum is closed on Mondays.",
+        "answer": "true",
+        "explanation": "げつようびは<ruby>休<rt>やす</rt></ruby>みですよ。"
+      }
+    ],
+    "summary": "A visitor asks the way to the art museum. Walking is quicker than the bus: straight on, right at the second lights, then through the park, about ten minutes. It's open in the rain but closed on Mondays."
+  },
+  {
+    "id": "japanese-n4-unit-5-listening-weekend-plans",
+    "unitId": "japanese-n4-unit-5",
+    "level": "N4",
+    "title": "What Are You Doing This Weekend?",
+    "kind": "conversation",
+    "setting": "You will hear two friends talking about their weekend plans.",
+    "speakers": [
+      {
+        "name": "Mai",
+        "voice": "female"
+      },
+      {
+        "name": "Sota",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mai",
+        "text": "そうたさん、しゅうまつは<ruby>何<rt>なに</rt></ruby>をするつもりですか。",
+        "en": "Sota, what are you going to do this weekend?"
+      },
+      {
+        "speaker": "Sota",
+        "text": "<ruby>土曜日<rt>どようび</rt></ruby>は、<ruby>山<rt>やま</rt></ruby>にのぼろうと<ruby>思<rt>おも</rt></ruby>っています。",
+        "en": "On Saturday I'm thinking of climbing a mountain."
+      },
+      {
+        "speaker": "Mai",
+        "text": "いいですね。だれと<ruby>行<rt>い</rt></ruby>くんですか。",
+        "en": "Nice. Who are you going with?"
+      },
+      {
+        "speaker": "Sota",
+        "text": "<ruby>大学<rt>だいがく</rt></ruby>の<ruby>友<rt>とも</rt></ruby>だちと<ruby>行<rt>い</rt></ruby>くよていです。<ruby>朝<rt>あさ</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>に<ruby>出<rt>で</rt></ruby>かけます。",
+        "en": "I'm planning to go with friends from university. We're leaving at five in the morning."
+      },
+      {
+        "speaker": "Mai",
+        "text": "<ruby>早<rt>はや</rt></ruby>いですね。",
+        "en": "That's early."
+      },
+      {
+        "speaker": "Sota",
+        "text": "<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>で<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べるために、<ruby>早<rt>はや</rt></ruby>く<ruby>出<rt>で</rt></ruby>かけるんです。まいさんは？",
+        "en": "We're leaving early so that we can eat breakfast at the top. What about you, Mai?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "わたしは<ruby>日本語<rt>にほんご</rt></ruby>のしけんのために、<ruby>家<rt>いえ</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>します。でも、<ruby>日曜日<rt>にちようび</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>は、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>こうと<ruby>思<rt>おも</rt></ruby>っています。",
+        "en": "I'm going to study at home for my Japanese exam. But on Sunday evening I'm thinking of going to see a film."
+      },
+      {
+        "speaker": "Sota",
+        "text": "<ruby>山<rt>やま</rt></ruby>からかえったあとで、ぼくも<ruby>行<rt>い</rt></ruby>っていいですか。",
+        "en": "Can I come too, after I get back from the mountain?"
+      },
+      {
+        "speaker": "Mai",
+        "text": "もちろん！",
+        "en": "Of course!"
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is Sota planning to do on Saturday?",
+        "options": [
+          "Study at home",
+          "Climb a mountain",
+          "See a film",
+          "Go to the sea"
+        ],
+        "correct": "Climb a mountain",
+        "explanation": "<ruby>山<rt>やま</rt></ruby>にのぼろうと<ruby>思<rt>おも</rt></ruby>っています。"
+      },
+      {
+        "prompt": "Why is Sota leaving so early?",
+        "options": [
+          "To avoid the traffic",
+          "To catch the first train",
+          "To eat breakfast at the top",
+          "To get back by noon"
+        ],
+        "correct": "To eat breakfast at the top",
+        "explanation": "<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>で<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べるために."
+      },
+      {
+        "type": "true-false",
+        "statement": "Mai will study at the library.",
+        "answer": "false",
+        "explanation": "<ruby>家<rt>いえ</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>します: at home."
+      },
+      {
+        "prompt": "What will Mai do on Sunday evening?",
+        "options": [
+          "See a film",
+          "Climb a mountain",
+          "Take an exam",
+          "Visit Sota"
+        ],
+        "correct": "See a film",
+        "explanation": "<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>こうと<ruby>思<rt>おも</rt></ruby>っています。"
+      }
+    ],
+    "summary": "Sota plans to climb a mountain with university friends on Saturday, leaving at 5 a.m. to have breakfast at the top. Mai will study at home for her Japanese exam, then see a film on Sunday evening, and Sota will join her."
+  },
+  {
+    "id": "japanese-n4-unit-6-listening-forgot-tickets",
+    "unitId": "japanese-n4-unit-6",
+    "level": "N4",
+    "title": "I Forgot the Tickets!",
+    "kind": "conversation",
+    "setting": "You will hear Kenta and his mother the night before a trip.",
+    "speakers": [
+      {
+        "name": "Mother",
+        "voice": "female"
+      },
+      {
+        "name": "Kenta",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mother",
+        "text": "けんた、<ruby>明日<rt>あした</rt></ruby>の<ruby>旅行<rt>りょこう</rt></ruby>のじゅんびはできた？",
+        "en": "Kenta, have you got ready for tomorrow's trip?"
+      },
+      {
+        "speaker": "Kenta",
+        "text": "うん、<ruby>服<rt>ふく</rt></ruby>はもうかばんに<ruby>入<rt>い</rt></ruby>れておいたよ。",
+        "en": "Yes, I've already put my clothes in the bag."
+      },
+      {
+        "speaker": "Mother",
+        "text": "きっぷは？",
+        "en": "What about the tickets?"
+      },
+      {
+        "speaker": "Kenta",
+        "text": "あっ、しまった！ <ruby>学校<rt>がっこう</rt></ruby>にわすれてきちゃった。",
+        "en": "Oh no! I've left them at school."
+      },
+      {
+        "speaker": "Mother",
+        "text": "えっ！ じゃあ、<ruby>今<rt>いま</rt></ruby>からとりに<ruby>行<rt>い</rt></ruby>かないと。",
+        "en": "What! Then you'll have to go and get them now."
+      },
+      {
+        "speaker": "Kenta",
+        "text": "<ruby>学校<rt>がっこう</rt></ruby>はもうしまっているかもしれない。",
+        "en": "The school might be closed already."
+      },
+      {
+        "speaker": "Mother",
+        "text": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>してみたら？",
+        "en": "Why not try phoning your teacher?"
+      },
+      {
+        "speaker": "Kenta",
+        "text": "そうだね。<ruby>電話<rt>でんわ</rt></ruby>してみる。",
+        "en": "Good idea. I'll try."
+      },
+      {
+        "speaker": "Kenta",
+        "text": "<ruby>先生<rt>せんせい</rt></ruby>はまだ<ruby>学校<rt>がっこう</rt></ruby>にいると<ruby>言<rt>い</rt></ruby>っていた。<ruby>今<rt>いま</rt></ruby>から<ruby>行<rt>い</rt></ruby>ってくるね。",
+        "en": "The teacher said he's still at school. I'll go now."
+      },
+      {
+        "speaker": "Mother",
+        "text": "よかった。まどが<ruby>開<rt>あ</rt></ruby>けてあるから、<ruby>出<rt>で</rt></ruby>かける<ruby>前<rt>まえ</rt></ruby>にしめてね。",
+        "en": "Thank goodness. The window's been left open, so close it before you go."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What has Kenta already done?",
+        "options": [
+          "Bought the tickets",
+          "Put his clothes in the bag",
+          "Closed the window",
+          "Phoned his friend"
+        ],
+        "correct": "Put his clothes in the bag",
+        "explanation": "<ruby>服<rt>ふく</rt></ruby>はもうかばんに<ruby>入<rt>い</rt></ruby>れておいたよ。"
+      },
+      {
+        "prompt": "Where did Kenta leave the tickets?",
+        "options": [
+          "On the train",
+          "At a friend's house",
+          "At school",
+          "In his room"
+        ],
+        "correct": "At school",
+        "explanation": "<ruby>学校<rt>がっこう</rt></ruby>にわすれてきちゃった。"
+      },
+      {
+        "prompt": "What does his mother suggest?",
+        "options": [
+          "Buying new tickets",
+          "Cancelling the trip",
+          "Going tomorrow morning",
+          "Phoning the teacher"
+        ],
+        "correct": "Phoning the teacher",
+        "explanation": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>してみたら？"
+      },
+      {
+        "type": "true-false",
+        "statement": "The teacher had already gone home.",
+        "answer": "false",
+        "explanation": "<ruby>先生<rt>せんせい</rt></ruby>はまだ<ruby>学校<rt>がっこう</rt></ruby>にいる."
+      }
+    ],
+    "summary": "Kenta has packed his clothes for tomorrow's trip but left the tickets at school. His mother suggests phoning the teacher, who is still there, so Kenta goes to fetch them after closing the open window."
+  },
+  {
+    "id": "japanese-n4-unit-7-listening-new-teacher",
+    "unitId": "japanese-n4-unit-7",
+    "level": "N4",
+    "title": "The New Teacher",
+    "kind": "conversation",
+    "setting": "You will hear two students talking about a new teacher.",
+    "speakers": [
+      {
+        "name": "Yui",
+        "voice": "female"
+      },
+      {
+        "name": "Daiki",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Yui",
+        "text": "<ruby>来週<rt>らいしゅう</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>先生<rt>せんせい</rt></ruby>が<ruby>来<rt>く</rt></ruby>るそうだよ。",
+        "en": "I hear a new teacher is coming from next week."
+      },
+      {
+        "speaker": "Daiki",
+        "text": "へえ、どんな<ruby>人<rt>ひと</rt></ruby>？",
+        "en": "Really? What's he like?"
+      },
+      {
+        "speaker": "Yui",
+        "text": "たなかさんによると、アメリカに<ruby>十年<rt>じゅうねん</rt></ruby><ruby>住<rt>す</rt></ruby>んでいたらしい。",
+        "en": "According to Tanaka, he apparently lived in America for ten years."
+      },
+      {
+        "speaker": "Daiki",
+        "text": "じゃあ、<ruby>英語<rt>えいご</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>なはずだね。",
+        "en": "Then his English should be good."
+      },
+      {
+        "speaker": "Yui",
+        "text": "うん。それに、ギターもひけるみたい。",
+        "en": "Yes. And it seems he can play the guitar too."
+      },
+      {
+        "speaker": "Daiki",
+        "text": "<ruby>歌手<rt>かしゅ</rt></ruby>みたいだね。",
+        "en": "He sounds like a singer."
+      },
+      {
+        "speaker": "Yui",
+        "text": "<ruby>今日<rt>きょう</rt></ruby>、しょくいんしつに<ruby>来<rt>き</rt></ruby>ていたようだよ。せが<ruby>高<rt>たか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>だった。",
+        "en": "He seems to have been in the staff room today. He was tall."
+      },
+      {
+        "speaker": "Daiki",
+        "text": "<ruby>会<rt>あ</rt></ruby>ってみたいな。",
+        "en": "I'd like to meet him."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "When will the new teacher start?",
+        "options": [
+          "Today",
+          "Next week",
+          "Next month",
+          "Tomorrow"
+        ],
+        "correct": "Next week",
+        "explanation": "<ruby>来週<rt>らいしゅう</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>先生<rt>せんせい</rt></ruby>が<ruby>来<rt>く</rt></ruby>るそうだよ。"
+      },
+      {
+        "prompt": "Where did the teacher live for ten years?",
+        "options": [
+          "Britain",
+          "Australia",
+          "America",
+          "Canada"
+        ],
+        "correct": "America",
+        "explanation": "アメリカに<ruby>十年<rt>じゅうねん</rt></ruby><ruby>住<rt>す</rt></ruby>んでいたらしい。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Daiki has already met the new teacher.",
+        "answer": "false",
+        "explanation": "<ruby>会<rt>あ</rt></ruby>ってみたいな: he'd like to meet him."
+      },
+      {
+        "prompt": "What else can the teacher apparently do?",
+        "options": [
+          "Play the guitar",
+          "Sing in a band",
+          "Speak Chinese",
+          "Cook"
+        ],
+        "correct": "Play the guitar",
+        "explanation": "ギターもひけるみたい。"
+      }
+    ],
+    "summary": "Yui has heard that a new teacher starts next week. He apparently lived in America for ten years, so his English should be good, and he seems to play the guitar. He was in the staff room today, and Daiki wants to meet him."
+  },
+  {
+    "id": "japanese-n4-unit-8-listening-bad-day",
+    "unitId": "japanese-n4-unit-8",
+    "level": "N4",
+    "title": "A Bad Day",
+    "kind": "conversation",
+    "setting": "You will hear Ken telling Ana about his day.",
+    "speakers": [
+      {
+        "name": "Ana",
+        "voice": "female"
+      },
+      {
+        "name": "Ken",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Ana",
+        "text": "けんさん、げんきがないですね。",
+        "en": "Ken, you look down."
+      },
+      {
+        "speaker": "Ken",
+        "text": "<ruby>今日<rt>きょう</rt></ruby>はたいへんだったんです。<ruby>朝<rt>あさ</rt></ruby>、<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>足<rt>あし</rt></ruby>をふまれました。",
+        "en": "Today was awful. This morning someone stepped on my foot on the train."
+      },
+      {
+        "speaker": "Ana",
+        "text": "それはいたかったでしょう。",
+        "en": "That must have hurt."
+      },
+      {
+        "speaker": "Ken",
+        "text": "それに、<ruby>会社<rt>かいしゃ</rt></ruby>でぶちょうにしかられました。",
+        "en": "And I got told off by the manager at work."
+      },
+      {
+        "speaker": "Ana",
+        "text": "どうしてですか。",
+        "en": "Why?"
+      },
+      {
+        "speaker": "Ken",
+        "text": "かいぎのしりょうをわすれたんです。それで、もう<ruby>一度<rt>いちど</rt></ruby><ruby>作<rt>つく</rt></ruby>らされました。",
+        "en": "I forgot the meeting materials. So I was made to make them again."
+      },
+      {
+        "speaker": "Ana",
+        "text": "たいへんでしたね。<ruby>帰<rt>かえ</rt></ruby>りに<ruby>雨<rt>あめ</rt></ruby>にもふられましたか。",
+        "en": "That's tough. Did you get caught in the rain on the way home too?"
+      },
+      {
+        "speaker": "Ken",
+        "text": "はい、かさがなかったんです。",
+        "en": "Yes, I didn't have an umbrella."
+      },
+      {
+        "speaker": "Ana",
+        "text": "じゃあ、<ruby>今夜<rt>こんや</rt></ruby>はわたしにばんごはんを<ruby>作<rt>つく</rt></ruby>らせてください。",
+        "en": "Then let me make dinner tonight."
+      },
+      {
+        "speaker": "Ken",
+        "text": "ほんとうですか。ありがとう。",
+        "en": "Really? Thank you."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What happened on the train?",
+        "options": [
+          "Ken lost his bag.",
+          "Someone stepped on Ken's foot.",
+          "Ken missed his stop.",
+          "The train stopped."
+        ],
+        "correct": "Someone stepped on Ken's foot.",
+        "explanation": "<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>足<rt>あし</rt></ruby>をふまれました。"
+      },
+      {
+        "prompt": "Why was Ken told off?",
+        "options": [
+          "He was late.",
+          "He fell asleep.",
+          "He forgot the meeting materials.",
+          "He broke a computer."
+        ],
+        "correct": "He forgot the meeting materials.",
+        "explanation": "かいぎのしりょうをわすれたんです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Ken had an umbrella on the way home.",
+        "answer": "false",
+        "explanation": "かさがなかったんです。"
+      },
+      {
+        "prompt": "What does Ana offer to do?",
+        "options": [
+          "Make dinner",
+          "Lend him an umbrella",
+          "Talk to his manager",
+          "Make the materials"
+        ],
+        "correct": "Make dinner",
+        "explanation": "わたしにばんごはんを<ruby>作<rt>つく</rt></ruby>らせてください。"
+      }
+    ],
+    "summary": "Ken had a bad day: his foot was stepped on in the train, his manager told him off for forgetting the meeting materials and made him redo them, and he got caught in the rain without an umbrella. Ana offers to cook dinner."
+  },
+  {
+    "id": "japanese-n4-unit-9-listening-hotel-check-in",
+    "unitId": "japanese-n4-unit-9",
+    "level": "N4",
+    "title": "Checking In at the Hotel",
+    "kind": "conversation",
+    "setting": "You will hear a guest checking in at a hotel.",
+    "speakers": [
+      {
+        "name": "Staff",
+        "voice": "female"
+      },
+      {
+        "name": "Guest",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Staff",
+        "text": "いらっしゃいませ。お<ruby>名前<rt>なまえ</rt></ruby>をおねがいします。",
+        "en": "Welcome. May I have your name, please?"
+      },
+      {
+        "speaker": "Guest",
+        "text": "キムです。<ruby>今日<rt>きょう</rt></ruby>からにはくです。",
+        "en": "It's Kim. Two nights from today."
+      },
+      {
+        "speaker": "Staff",
+        "text": "キムさまですね。お<ruby>待<rt>ま</rt></ruby>ちしておりました。こちらにお<ruby>名前<rt>なまえ</rt></ruby>をお<ruby>書<rt>か</rt></ruby>きください。",
+        "en": "Mr Kim. We've been expecting you. Please write your name here."
+      },
+      {
+        "speaker": "Guest",
+        "text": "はい。<ruby>朝<rt>あさ</rt></ruby>ごはんは<ruby>何時<rt>なんじ</rt></ruby>からですか。",
+        "en": "OK. What time is breakfast?"
+      },
+      {
+        "speaker": "Staff",
+        "text": "<ruby>七時<rt>しちじ</rt></ruby>から<ruby>九時<rt>くじ</rt></ruby>まで、にかいのレストランでございます。",
+        "en": "From seven to nine, in the restaurant on the second floor."
+      },
+      {
+        "speaker": "Guest",
+        "text": "このホテルは<ruby>駅<rt>えき</rt></ruby>から<ruby>近<rt>ちか</rt></ruby>いので、べんりですね。",
+        "en": "This hotel is close to the station, so it's convenient."
+      },
+      {
+        "speaker": "Staff",
+        "text": "ありがとうございます。こちらは<ruby>町<rt>まち</rt></ruby>の<ruby>地図<rt>ちず</rt></ruby>でございます。<ruby>見<rt>み</rt></ruby>やすいので、どうぞお<ruby>使<rt>つか</rt></ruby>いください。",
+        "en": "Thank you. Here is a map of the town. It's easy to read, so please use it."
+      },
+      {
+        "speaker": "Guest",
+        "text": "せっかく<ruby>来<rt>き</rt></ruby>たのに、<ruby>明日<rt>あした</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>らしいですね。",
+        "en": "I've come all this way, but apparently it's going to rain tomorrow."
+      },
+      {
+        "speaker": "Staff",
+        "text": "<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は、びじゅつかんをごらんになってはいかがですか。",
+        "en": "On a rainy day, why not visit the art museum?"
+      },
+      {
+        "speaker": "Guest",
+        "text": "いいですね。そうします。",
+        "en": "Good idea. I'll do that."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "How many nights is the guest staying?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "A week"
+        ],
+        "correct": "Two",
+        "explanation": "<ruby>今日<rt>きょう</rt></ruby>からにはくです。"
+      },
+      {
+        "prompt": "Where is breakfast served?",
+        "options": [
+          "In the guest's room",
+          "In a café near the station",
+          "In the restaurant on the second floor",
+          "In the lobby"
+        ],
+        "correct": "In the restaurant on the second floor",
+        "explanation": "にかいのレストランでございます。"
+      },
+      {
+        "prompt": "What does the staff member suggest for a rainy day?",
+        "options": [
+          "Staying in the hotel",
+          "Going shopping",
+          "Taking a train trip",
+          "Visiting the art museum"
+        ],
+        "correct": "Visiting the art museum",
+        "explanation": "びじゅつかんをごらんになってはいかがですか。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Breakfast is served until ten.",
+        "answer": "false",
+        "explanation": "<ruby>七時<rt>しちじ</rt></ruby>から<ruby>九時<rt>くじ</rt></ruby>まで."
+      }
+    ],
+    "summary": "Mr Kim checks in for two nights. Breakfast is from seven to nine in the second-floor restaurant. The staff member gives him an easy-to-read map and, since rain is forecast, suggests the art museum."
+  },
+  {
     "id": "japanese-n3-unit-1-listening-missed-train",
     "unitId": "japanese-n3-unit-1",
     "level": "N3",
@@ -2430,5 +4313,931 @@
       }
     ],
     "summary": "Yamakawa City sees more tourists every cherry blossom season. It runs castle tours all year, adds English tours this year, and tours start daily at 10 a.m."
+  },
+  {
+    "id": "japanese-n3-unit-1-listening-lost-wallet",
+    "unitId": "japanese-n3-unit-1",
+    "level": "N3",
+    "title": "The Wallet at the Café",
+    "kind": "conversation",
+    "setting": "You will hear Sato phoning her colleague Kimura.",
+    "speakers": [
+      {
+        "name": "Sato",
+        "voice": "female"
+      },
+      {
+        "name": "Kimura",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Sato",
+        "text": "もしもし、きむらさん？ <ruby>今<rt>いま</rt></ruby>、だいじょうぶ？",
+        "en": "Hello, Kimura? Is now OK?"
+      },
+      {
+        "speaker": "Kimura",
+        "text": "ごめん、ちょうど<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>最中<rt>さいちゅう</rt></ruby>なんだ。もうすぐ<ruby>終<rt>お</rt></ruby>わるところだから、あとでかけ<ruby>直<rt>なお</rt></ruby>すね。",
+        "en": "Sorry, I'm right in the middle of a meeting. It's just about to finish, so I'll call you back."
+      },
+      {
+        "speaker": "Kimura",
+        "text": "お<ruby>待<rt>ま</rt></ruby>たせ。どうしたの？",
+        "en": "Sorry to keep you waiting. What's up?"
+      },
+      {
+        "speaker": "Sato",
+        "text": "じつは、<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたとたんに、さいふがないことに<ruby>気<rt>き</rt></ruby>がついたの。",
+        "en": "Actually, the moment I got to the station, I noticed my wallet was gone."
+      },
+      {
+        "speaker": "Kimura",
+        "text": "えっ、たいへん！ どこで<ruby>落<rt>お</rt></ruby>としたの？",
+        "en": "What, that's terrible! Where did you drop it?"
+      },
+      {
+        "speaker": "Sato",
+        "text": "たぶん、さっきまでいたカフェだと<ruby>思<rt>おも</rt></ruby>う。<ruby>出<rt>で</rt></ruby>たばかりなのに。",
+        "en": "Probably at the café I was in just now. I'd only just left."
+      },
+      {
+        "speaker": "Kimura",
+        "text": "<ruby>暗<rt>くら</rt></ruby>くならないうちに、カフェに<ruby>戻<rt>もど</rt></ruby>ったほうがいいよ。",
+        "en": "You'd better go back to the café before it gets dark."
+      },
+      {
+        "speaker": "Sato",
+        "text": "うん。でも、<ruby>電話<rt>でんわ</rt></ruby>している<ruby>間<rt>あいだ</rt></ruby>に、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>来<rt>き</rt></ruby>ちゃった。",
+        "en": "Yes. But while I was on the phone, my train came."
+      },
+      {
+        "speaker": "Kimura",
+        "text": "<ruby>電車<rt>でんしゃ</rt></ruby>は<ruby>次<rt>つぎ</rt></ruby>のに<ruby>乗<rt>の</rt></ruby>ればいいよ。まず、カフェに<ruby>電話<rt>でんわ</rt></ruby>してみて。",
+        "en": "You can just catch the next train. First, try phoning the café."
+      },
+      {
+        "speaker": "Sato",
+        "text": "そうする。ありがとう。",
+        "en": "I'll do that. Thanks."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why couldn't Kimura talk at first?",
+        "options": [
+          "He was on a train.",
+          "He was in the middle of a meeting.",
+          "He was asleep.",
+          "His phone was broken."
+        ],
+        "correct": "He was in the middle of a meeting.",
+        "explanation": "ちょうど<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>最中<rt>さいちゅう</rt></ruby>なんだ。"
+      },
+      {
+        "prompt": "When did Sato notice her wallet was missing?",
+        "options": [
+          "While she was at the café",
+          "When she got home",
+          "The moment she arrived at the station",
+          "On the train"
+        ],
+        "correct": "The moment she arrived at the station",
+        "explanation": "<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたとたんに."
+      },
+      {
+        "prompt": "Where does Sato think she left it?",
+        "options": [
+          "At the office",
+          "On the train",
+          "At the station",
+          "At the café she had just left"
+        ],
+        "correct": "At the café she had just left",
+        "explanation": "さっきまでいたカフェだと<ruby>思<rt>おも</rt></ruby>う。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Kimura tells Sato to wait until tomorrow.",
+        "answer": "false",
+        "explanation": "<ruby>暗<rt>くら</rt></ruby>くならないうちに、カフェに<ruby>戻<rt>もど</rt></ruby>ったほうがいいよ。"
+      }
+    ],
+    "summary": "Kimura is in a meeting when Sato calls, so he calls back. The moment she reached the station she noticed her wallet was missing, probably left at the café. He tells her to go back before dark and to phone the café first."
+  },
+  {
+    "id": "japanese-n3-unit-2-listening-thanks-to-you",
+    "unitId": "japanese-n3-unit-2",
+    "level": "N3",
+    "title": "Thanks to You",
+    "kind": "conversation",
+    "setting": "You will hear two friends after an exam.",
+    "speakers": [
+      {
+        "name": "Haru",
+        "voice": "female"
+      },
+      {
+        "name": "Jun",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Haru",
+        "text": "じゅんくん、<ruby>試験<rt>しけん</rt></ruby>、ごうかくしたよ！ じゅんくんが<ruby>教<rt>おし</rt></ruby>えてくれたおかげだよ。",
+        "en": "Jun, I passed the exam! It's thanks to you teaching me."
+      },
+      {
+        "speaker": "Jun",
+        "text": "おめでとう！ でも、はるちゃんががんばったからだよ。",
+        "en": "Congratulations! But it's because you worked hard."
+      },
+      {
+        "speaker": "Haru",
+        "text": "じつは<ruby>先週<rt>せんしゅう</rt></ruby>、かぜのせいで<ruby>三日<rt>みっか</rt></ruby>も<ruby>休<rt>やす</rt></ruby>んだの。だから、もうだめだと<ruby>思<rt>おも</rt></ruby>ってた。",
+        "en": "Actually, last week I was off for three days because of a cold. So I thought it was hopeless."
+      },
+      {
+        "speaker": "Jun",
+        "text": "それなのにごうかくしたんだ。すごいね。",
+        "en": "And you still passed. That's amazing."
+      },
+      {
+        "speaker": "Haru",
+        "text": "おれいに、ごはんをごちそうしたいんだけど。",
+        "en": "I'd like to treat you to a meal to say thank you."
+      },
+      {
+        "speaker": "Jun",
+        "text": "いいよ、<ruby>気<rt>き</rt></ruby>にしないで。",
+        "en": "No need, don't worry about it."
+      },
+      {
+        "speaker": "Haru",
+        "text": "ううん、<ruby>何<rt>なに</rt></ruby>もしないわけにはいかないよ。",
+        "en": "No, I can't just do nothing."
+      },
+      {
+        "speaker": "Jun",
+        "text": "じゃあ、<ruby>駅前<rt>えきまえ</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しいラーメン<ruby>屋<rt>や</rt></ruby>はどう？ いつもこんでいるらしいよ。",
+        "en": "Then how about the new ramen shop in front of the station? Apparently it's always busy."
+      },
+      {
+        "speaker": "Haru",
+        "text": "こんでいる<ruby>店<rt>みせ</rt></ruby>がおいしいとは<ruby>限<rt>かぎ</rt></ruby>らないけどね。",
+        "en": "A busy shop isn't necessarily a good one, though."
+      },
+      {
+        "speaker": "Jun",
+        "text": "たしかに。でも、<ruby>行<rt>い</rt></ruby>ってみよう。",
+        "en": "True. But let's give it a try."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why does Haru thank Jun?",
+        "options": [
+          "He lent her money.",
+          "He helped her study for the exam.",
+          "He drove her to the exam.",
+          "He found her a job."
+        ],
+        "correct": "He helped her study for the exam.",
+        "explanation": "じゅんくんが<ruby>教<rt>おし</rt></ruby>えてくれたおかげだよ。"
+      },
+      {
+        "prompt": "Why was Haru absent for three days?",
+        "options": [
+          "She was travelling.",
+          "She was working.",
+          "She had a cold.",
+          "She overslept."
+        ],
+        "correct": "She had a cold.",
+        "explanation": "かぜのせいで<ruby>三日<rt>みっか</rt></ruby>も<ruby>休<rt>やす</rt></ruby>んだの。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Haru thinks busy shops are always good.",
+        "answer": "false",
+        "explanation": "こんでいる<ruby>店<rt>みせ</rt></ruby>がおいしいとは<ruby>限<rt>かぎ</rt></ruby>らない."
+      },
+      {
+        "prompt": "Where will they go?",
+        "options": [
+          "A new ramen shop",
+          "A sushi restaurant",
+          "Haru's house",
+          "A café near school"
+        ],
+        "correct": "A new ramen shop",
+        "explanation": "<ruby>駅前<rt>えきまえ</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しいラーメン<ruby>屋<rt>や</rt></ruby>はどう？"
+      }
+    ],
+    "summary": "Haru passed her exam thanks to Jun's help, even after three days off with a cold. She insists on treating him, and they decide to try the busy new ramen shop, though she notes busy shops aren't always good."
+  },
+  {
+    "id": "japanese-n3-unit-3-listening-study-abroad",
+    "unitId": "japanese-n3-unit-3",
+    "level": "N3",
+    "title": "A Year in Britain",
+    "kind": "conversation",
+    "setting": "You will hear a student telling her teacher some news.",
+    "speakers": [
+      {
+        "name": "Mika",
+        "voice": "female"
+      },
+      {
+        "name": "Teacher",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mika",
+        "text": "<ruby>先生<rt>せんせい</rt></ruby>、<ruby>来年<rt>らいねん</rt></ruby>、イギリスに<ruby>留学<rt>りゅうがく</rt></ruby>することにしました。",
+        "en": "Professor, I've decided to study abroad in Britain next year."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "そうですか。それはいいですね。",
+        "en": "Really? That's great."
+      },
+      {
+        "speaker": "Mika",
+        "text": "<ruby>大学<rt>だいがく</rt></ruby>のこうかんプログラムで、<ruby>一年間<rt>いちねんかん</rt></ruby><ruby>行<rt>い</rt></ruby>くことになったんです。",
+        "en": "I'm going for a year on the university's exchange programme."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "<ruby>英語<rt>えいご</rt></ruby>のじゅんびはしていますか。",
+        "en": "Are you preparing your English?"
+      },
+      {
+        "speaker": "Mika",
+        "text": "はい、<ruby>毎日<rt>まいにち</rt></ruby><ruby>英語<rt>えいご</rt></ruby>のニュースを<ruby>聞<rt>き</rt></ruby>くようにしています。",
+        "en": "Yes, I make sure to listen to the news in English every day."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "いいですね。それから、むこうのぶんかについてもしらべておくべきですよ。",
+        "en": "Good. You should also find out about the culture there."
+      },
+      {
+        "speaker": "Mika",
+        "text": "はい。りょうでは、<ruby>料理<rt>りょうり</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>ですることになっているので、<ruby>料理<rt>りょうり</rt></ruby>も<ruby>練習<rt>れんしゅう</rt></ruby>しています。",
+        "en": "Yes. In the dormitory you're supposed to cook for yourself, so I'm practising cooking too."
+      },
+      {
+        "speaker": "Teacher",
+        "text": "えらいですね。<ruby>何<rt>なに</rt></ruby>かこまったら、いつでもそうだんしてください。",
+        "en": "Well done. If you have any problems, come and talk to me any time."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Where will Mika study?",
+        "options": [
+          "America",
+          "Britain",
+          "Australia",
+          "Canada"
+        ],
+        "correct": "Britain",
+        "explanation": "イギリスに<ruby>留学<rt>りゅうがく</rt></ruby>することにしました。"
+      },
+      {
+        "prompt": "How long will she be away?",
+        "options": [
+          "Six months",
+          "Two years",
+          "One year",
+          "One month"
+        ],
+        "correct": "One year",
+        "explanation": "<ruby>一年間<rt>いちねんかん</rt></ruby><ruby>行<rt>い</rt></ruby>くことになったんです。"
+      },
+      {
+        "prompt": "What does Mika do every day?",
+        "options": [
+          "Cooks dinner",
+          "Writes to the university",
+          "Reads English novels",
+          "Listens to the news in English"
+        ],
+        "correct": "Listens to the news in English",
+        "explanation": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>英語<rt>えいご</rt></ruby>のニュースを<ruby>聞<rt>き</rt></ruby>くようにしています。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Meals are provided in the dormitory.",
+        "answer": "false",
+        "explanation": "<ruby>料理<rt>りょうり</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>ですることになっている."
+      }
+    ],
+    "summary": "Mika has decided to spend a year in Britain on an exchange programme. She listens to English news every day, and because students cook for themselves in the dormitory, she's practising cooking. Her teacher advises learning about the culture too."
+  },
+  {
+    "id": "japanese-n3-unit-4-listening-choosing-a-phone",
+    "unitId": "japanese-n3-unit-4",
+    "level": "N3",
+    "title": "Which Phone?",
+    "kind": "conversation",
+    "setting": "You will hear a customer choosing a phone in a shop.",
+    "speakers": [
+      {
+        "name": "Customer",
+        "voice": "female"
+      },
+      {
+        "name": "Assistant",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Customer",
+        "text": "すみません、このスマホとそのスマホ、どちらがいいですか。",
+        "en": "Excuse me, which is better, this phone or that one?"
+      },
+      {
+        "speaker": "Assistant",
+        "text": "こちらは、あちらに<ruby>比<rt>くら</rt></ruby>べて、カメラがきれいです。",
+        "en": "Compared with that one, this one has a better camera."
+      },
+      {
+        "speaker": "Customer",
+        "text": "<ruby>値段<rt>ねだん</rt></ruby>はどうですか。",
+        "en": "What about the price?"
+      },
+      {
+        "speaker": "Assistant",
+        "text": "こちらは<ruby>五万円<rt>ごまんえん</rt></ruby>、あちらは<ruby>三万円<rt>さんまんえん</rt></ruby>です。ただ、あちらはこちらほどでんちが<ruby>長<rt>なが</rt></ruby>くもちません。",
+        "en": "This one is 50,000 yen, that one 30,000. But that one's battery doesn't last as long as this one's."
+      },
+      {
+        "speaker": "Customer",
+        "text": "わたしは<ruby>写真<rt>しゃしん</rt></ruby>をとるというより、<ruby>電話<rt>でんわ</rt></ruby>とメールばかりなんです。",
+        "en": "I don't take photos so much; it's mostly calls and email."
+      },
+      {
+        "speaker": "Assistant",
+        "text": "それなら、むしろ<ruby>安<rt>やす</rt></ruby>いほうがいいかもしれませんね。",
+        "en": "In that case, the cheaper one might actually be better."
+      },
+      {
+        "speaker": "Customer",
+        "text": "<ruby>重<rt>おも</rt></ruby>さはどうですか。",
+        "en": "What about the weight?"
+      },
+      {
+        "speaker": "Assistant",
+        "text": "<ruby>安<rt>やす</rt></ruby>いほうはかるいだけでなく、<ruby>小<rt>ちい</rt></ruby>さいので、ポケットにも<ruby>入<rt>はい</rt></ruby>ります。",
+        "en": "The cheaper one isn't only lighter; it's small, so it fits in a pocket too."
+      },
+      {
+        "speaker": "Customer",
+        "text": "じゃあ、<ruby>安<rt>やす</rt></ruby>いほうにします。",
+        "en": "Then I'll take the cheaper one."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is better about the expensive phone?",
+        "options": [
+          "The size",
+          "The camera",
+          "The weight",
+          "The price"
+        ],
+        "correct": "The camera",
+        "explanation": "あちらに<ruby>比<rt>くら</rt></ruby>べて、カメラがきれいです。"
+      },
+      {
+        "prompt": "How much is the cheaper phone?",
+        "options": [
+          "50,000 yen",
+          "35,000 yen",
+          "30,000 yen",
+          "13,000 yen"
+        ],
+        "correct": "30,000 yen",
+        "explanation": "あちらは<ruby>三万円<rt>さんまんえん</rt></ruby>です。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The cheaper phone's battery lasts longer.",
+        "answer": "false",
+        "explanation": "あちらはこちらほどでんちが<ruby>長<rt>なが</rt></ruby>くもちません。"
+      },
+      {
+        "prompt": "Which phone does the customer choose?",
+        "options": [
+          "The cheaper one",
+          "The more expensive one",
+          "Neither",
+          "Both"
+        ],
+        "correct": "The cheaper one",
+        "explanation": "<ruby>安<rt>やす</rt></ruby>いほうにします。"
+      }
+    ],
+    "summary": "The 50,000-yen phone has a better camera and longer battery; the 30,000-yen one is lighter and pocket-sized. The customer mostly calls and emails, so she takes the cheaper phone."
+  },
+  {
+    "id": "japanese-n3-unit-5-listening-omotenashi",
+    "unitId": "japanese-n3-unit-5",
+    "level": "N3",
+    "title": "A Word Called Omotenashi",
+    "kind": "talk",
+    "setting": "You will hear a guide talking to visitors at a traditional inn.",
+    "speakers": [
+      {
+        "name": "Guide",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Guide",
+        "text": "みなさん、<ruby>今日<rt>きょう</rt></ruby>は「おもてなし」という<ruby>言葉<rt>ことば</rt></ruby>についてお<ruby>話<rt>はな</rt></ruby>しします。",
+        "en": "Everyone, today I'll talk about a word called omotenashi."
+      },
+      {
+        "speaker": "Guide",
+        "text": "おもてなしというのは、おきゃくさんが<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わなくても、あいての<ruby>気持<rt>きも</rt></ruby>ちを<ruby>考<rt>かんが</rt></ruby>えてサービスすることです。",
+        "en": "Omotenashi means serving guests by thinking about how they feel, even when they say nothing."
+      },
+      {
+        "speaker": "Guide",
+        "text": "たとえば、この<ruby>旅館<rt>りょかん</rt></ruby>では、<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に、おきゃくさんのためにタオルを<ruby>用意<rt>ようい</rt></ruby>しておきます。",
+        "en": "For example, at this inn, on rainy days we have towels ready for our guests."
+      },
+      {
+        "speaker": "Guide",
+        "text": "<ruby>日本人<rt>にほんじん</rt></ruby>にとって、おもてなしは<ruby>特別<rt>とくべつ</rt></ruby>なことではなく、<ruby>毎日<rt>まいにち</rt></ruby>のせいかつの<ruby>一部<rt>いちぶ</rt></ruby>です。",
+        "en": "For Japanese people, omotenashi isn't anything special; it's part of daily life."
+      },
+      {
+        "speaker": "Guide",
+        "text": "<ruby>日本<rt>にほん</rt></ruby>といえばおもてなし、と<ruby>言<rt>い</rt></ruby>う<ruby>外国人<rt>がいこくじん</rt></ruby>も<ruby>多<rt>おお</rt></ruby>いです。",
+        "en": "Many visitors from abroad say that when they think of Japan, they think of omotenashi."
+      },
+      {
+        "speaker": "Guide",
+        "text": "わたしもガイドとして、<ruby>毎日<rt>まいにち</rt></ruby>おもてなしの<ruby>心<rt>こころ</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>にしています。",
+        "en": "As a guide, I value the spirit of omotenashi every day too."
+      },
+      {
+        "speaker": "Guide",
+        "text": "では、みなさん、<ruby>旅館<rt>りょかん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>をごあんないしますね。",
+        "en": "Now, everyone, let me show you around the inn."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What is the talk about?",
+        "options": [
+          "The history of the inn",
+          "The word おもてなし",
+          "Japanese weather",
+          "How to become a guide"
+        ],
+        "correct": "The word おもてなし",
+        "explanation": "「おもてなし」という<ruby>言葉<rt>ことば</rt></ruby>についてお<ruby>話<rt>はな</rt></ruby>しします。"
+      },
+      {
+        "prompt": "What does the inn prepare on rainy days?",
+        "options": [
+          "Umbrellas",
+          "Hot tea",
+          "Towels",
+          "Slippers"
+        ],
+        "correct": "Towels",
+        "explanation": "タオルを<ruby>用意<rt>ようい</rt></ruby>しておきます。"
+      },
+      {
+        "type": "true-false",
+        "statement": "For Japanese people, omotenashi is something special.",
+        "answer": "false",
+        "explanation": "<ruby>特別<rt>とくべつ</rt></ruby>なことではなく、<ruby>毎日<rt>まいにち</rt></ruby>のせいかつの<ruby>一部<rt>いちぶ</rt></ruby>です。"
+      },
+      {
+        "prompt": "What is the speaker's job?",
+        "options": [
+          "A guide",
+          "A teacher",
+          "A cook",
+          "A hotel manager"
+        ],
+        "correct": "A guide",
+        "explanation": "ガイドとして."
+      }
+    ],
+    "summary": "A guide explains omotenashi: serving guests by thinking of their feelings before they ask, like the inn preparing towels on rainy days. For Japanese people it's part of everyday life, and many visitors link it with Japan."
+  },
+  {
+    "id": "japanese-n3-unit-6-listening-worried-about-kenji",
+    "unitId": "japanese-n3-unit-6",
+    "level": "N3",
+    "title": "Is Kenji All Right?",
+    "kind": "conversation",
+    "setting": "You will hear two university friends talking about a classmate.",
+    "speakers": [
+      {
+        "name": "Nana",
+        "voice": "female"
+      },
+      {
+        "name": "Shun",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Nana",
+        "text": "<ruby>最近<rt>さいきん</rt></ruby>、けんじくん、げんきがないよね。",
+        "en": "Kenji hasn't seemed himself lately, has he?"
+      },
+      {
+        "speaker": "Shun",
+        "text": "うん。かぜ<ruby>気味<rt>ぎみ</rt></ruby>だって<ruby>言<rt>い</rt></ruby>ってた。",
+        "en": "No. He said he had a bit of a cold."
+      },
+      {
+        "speaker": "Nana",
+        "text": "それだけかな。<ruby>授業<rt>じゅぎょう</rt></ruby>も<ruby>休<rt>やす</rt></ruby>みがちだし、<ruby>何<rt>なに</rt></ruby>かあったに<ruby>違<rt>ちが</rt></ruby>いないよ。",
+        "en": "Is that all? He's been missing classes a lot too. Something must have happened."
+      },
+      {
+        "speaker": "Shun",
+        "text": "そういえば、アルバイトをやめたらしいよ。",
+        "en": "Come to think of it, I heard he quit his part-time job."
+      },
+      {
+        "speaker": "Nana",
+        "text": "お<ruby>金<rt>かね</rt></ruby>のことでこまっているんじゃないかな。",
+        "en": "Maybe he's having money trouble."
+      },
+      {
+        "speaker": "Shun",
+        "text": "<ruby>考<rt>かんが</rt></ruby>えすぎじゃない？ <ruby>昨日<rt>きのう</rt></ruby>はまるで<ruby>子<rt>こ</rt></ruby>どものようにわらっていたよ。",
+        "en": "Aren't you overthinking it? Yesterday he was laughing like a child."
+      },
+      {
+        "speaker": "Nana",
+        "text": "そうなの？ じゃあ、ただ<ruby>疲<rt>つか</rt></ruby>れているだけかな。",
+        "en": "Really? Then maybe he's just tired."
+      },
+      {
+        "speaker": "Shun",
+        "text": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>で<ruby>寝<rt>ね</rt></ruby>ていないに<ruby>決<rt>き</rt></ruby>まってるよ。<ruby>今度<rt>こんど</rt></ruby>、<ruby>三人<rt>さんにん</rt></ruby>でごはんに<ruby>行<rt>い</rt></ruby>こう。",
+        "en": "He must not be sleeping because of exam revision. Let's go out to eat, the three of us."
+      },
+      {
+        "speaker": "Nana",
+        "text": "いいね。けんじくんに<ruby>聞<rt>き</rt></ruby>いてみる。",
+        "en": "Good idea. I'll ask Kenji."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did Kenji say was wrong?",
+        "options": [
+          "He was injured.",
+          "He had a bit of a cold.",
+          "He failed an exam.",
+          "He lost his job."
+        ],
+        "correct": "He had a bit of a cold.",
+        "explanation": "かぜ<ruby>気味<rt>ぎみ</rt></ruby>だって<ruby>言<rt>い</rt></ruby>ってた。"
+      },
+      {
+        "prompt": "What does Nana worry about?",
+        "options": [
+          "Kenji is moving away.",
+          "Kenji is angry with her.",
+          "Kenji might have money problems.",
+          "Kenji has a new girlfriend."
+        ],
+        "correct": "Kenji might have money problems.",
+        "explanation": "お<ruby>金<rt>かね</rt></ruby>のことでこまっているんじゃないかな。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Shun saw Kenji laughing yesterday.",
+        "answer": "true",
+        "explanation": "<ruby>昨日<rt>きのう</rt></ruby>はまるで<ruby>子<rt>こ</rt></ruby>どものようにわらっていたよ。"
+      },
+      {
+        "prompt": "What do they decide to do?",
+        "options": [
+          "Invite Kenji out for a meal",
+          "Lend Kenji money",
+          "Tell the teacher",
+          "Leave Kenji alone"
+        ],
+        "correct": "Invite Kenji out for a meal",
+        "explanation": "<ruby>今度<rt>こんど</rt></ruby>、<ruby>三人<rt>さんにん</rt></ruby>でごはんに<ruby>行<rt>い</rt></ruby>こう。"
+      }
+    ],
+    "summary": "Nana worries about Kenji: he has a slight cold, keeps missing class and quit his job, so she wonders about money trouble. Shun saw him laughing yesterday and thinks exam revision is costing him sleep. They plan a meal together."
+  },
+  {
+    "id": "japanese-n3-unit-7-listening-pool-rules",
+    "unitId": "japanese-n3-unit-7",
+    "level": "N3",
+    "title": "Rules at the Pool",
+    "kind": "announcement",
+    "setting": "You will hear an announcement at a public swimming pool.",
+    "speakers": [
+      {
+        "name": "Announcer",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Announcer",
+        "text": "<ruby>本日<rt>ほんじつ</rt></ruby>もしみんプールをごりよういただき、ありがとうございます。",
+        "en": "Thank you for using the city pool today."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "プールに<ruby>入<rt>はい</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>必<rt>かなら</rt></ruby>ずシャワーをあびること。",
+        "en": "Always take a shower before entering the pool."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "プールサイドでは<ruby>走<rt>はし</rt></ruby>らないこと。",
+        "en": "No running at the poolside."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "<ruby>小学生<rt>しょうがくせい</rt></ruby><ruby>以下<rt>いか</rt></ruby>のお<ruby>子<rt>こ</rt></ruby>さんは、<ruby>大人<rt>おとな</rt></ruby>といっしょに<ruby>入<rt>はい</rt></ruby>ってください。",
+        "en": "Children of primary-school age or younger must swim with an adult."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>は、プールサイドではなく、きゅうけいしつでお<ruby>飲<rt>の</rt></ruby>みください。",
+        "en": "Please have drinks in the rest room, not at the poolside."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "なお、<ruby>午後<rt>ごご</rt></ruby><ruby>三時<rt>さんじ</rt></ruby>から<ruby>三十分間<rt>さんじゅっぷんかん</rt></ruby>は<ruby>掃除<rt>そうじ</rt></ruby>のため、<ruby>全員<rt>ぜんいん</rt></ruby>プールから<ruby>上<rt>あ</rt></ruby>がっていただけますか。",
+        "en": "Also, from 3 p.m. for thirty minutes, could everyone please leave the pool for cleaning?"
+      },
+      {
+        "speaker": "Announcer",
+        "text": "ご<ruby>協力<rt>きょうりょく</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "en": "Thank you for your cooperation."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What must you do before entering the pool?",
+        "options": [
+          "Buy a ticket",
+          "Take a shower",
+          "Put on a cap",
+          "Do exercises"
+        ],
+        "correct": "Take a shower",
+        "explanation": "<ruby>必<rt>かなら</rt></ruby>ずシャワーをあびること。"
+      },
+      {
+        "prompt": "What must young children do?",
+        "options": [
+          "Use the small pool",
+          "Wear a life jacket",
+          "Swim with an adult",
+          "Leave at 3 p.m."
+        ],
+        "correct": "Swim with an adult",
+        "explanation": "<ruby>大人<rt>おとな</rt></ruby>といっしょに<ruby>入<rt>はい</rt></ruby>ってください。"
+      },
+      {
+        "prompt": "What happens at 3 p.m.?",
+        "options": [
+          "The pool closes for the day.",
+          "Swimming lessons start.",
+          "The water is changed.",
+          "Everyone leaves the pool for cleaning."
+        ],
+        "correct": "Everyone leaves the pool for cleaning.",
+        "explanation": "<ruby>午後<rt>ごご</rt></ruby><ruby>三時<rt>さんじ</rt></ruby>から<ruby>三十分間<rt>さんじゅっぷんかん</rt></ruby>は<ruby>掃除<rt>そうじ</rt></ruby>のため."
+      },
+      {
+        "type": "true-false",
+        "statement": "Drinks are allowed at the poolside.",
+        "answer": "false",
+        "explanation": "プールサイドではなく、きゅうけいしつでお<ruby>飲<rt>の</rt></ruby>みください。"
+      }
+    ],
+    "summary": "The city pool's rules: shower before swimming, no running, young children must swim with an adult, and drinks only in the rest room. At 3 p.m. everyone leaves the water for thirty minutes of cleaning."
+  },
+  {
+    "id": "japanese-n3-unit-8-listening-restaurant-review",
+    "unitId": "japanese-n3-unit-8",
+    "level": "N3",
+    "title": "How Was the Restaurant?",
+    "kind": "conversation",
+    "setting": "You will hear two friends talking about a restaurant.",
+    "speakers": [
+      {
+        "name": "Taku",
+        "voice": "male"
+      },
+      {
+        "name": "Erika",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Taku",
+        "text": "<ruby>昨日<rt>きのう</rt></ruby><ruby>行<rt>い</rt></ruby>った<ruby>店<rt>みせ</rt></ruby>、どうだった？",
+        "en": "How was the place you went to yesterday?"
+      },
+      {
+        "speaker": "Erika",
+        "text": "<ruby>値段<rt>ねだん</rt></ruby>のわりに<ruby>量<rt>りょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて、おいしかったよ。",
+        "en": "There was a lot of food for the price, and it was good."
+      },
+      {
+        "speaker": "Taku",
+        "text": "へえ。<ruby>駅<rt>えき</rt></ruby>からとおいにもかかわらず、いつもこんでいるらしいね。",
+        "en": "Really. Apparently it's always busy despite being far from the station."
+      },
+      {
+        "speaker": "Erika",
+        "text": "うん。ただ、<ruby>料理<rt>りょうり</rt></ruby>がおいしい<ruby>反面<rt>はんめん</rt></ruby>、サービスはちょっと<ruby>遅<rt>おそ</rt></ruby>かった。",
+        "en": "Yes. But while the food was good, the service was a bit slow."
+      },
+      {
+        "speaker": "Taku",
+        "text": "<ruby>店長<rt>てんちょう</rt></ruby>は<ruby>若<rt>わか</rt></ruby>いにしては、<ruby>料理<rt>りょうり</rt></ruby>がすごく<ruby>上手<rt>じょうず</rt></ruby>らしいね。",
+        "en": "I hear the owner is a really good cook for someone so young."
+      },
+      {
+        "speaker": "Erika",
+        "text": "そう。それなのに、<ruby>弟<rt>おとうと</rt></ruby>は<ruby>料理<rt>りょうり</rt></ruby>ができないくせに、もんくばかり<ruby>言<rt>い</rt></ruby>っていたよ。",
+        "en": "Yes. And yet my brother, who can't cook at all, did nothing but complain."
+      },
+      {
+        "speaker": "Taku",
+        "text": "ははは。<ruby>今度<rt>こんど</rt></ruby>はぼくも<ruby>行<rt>い</rt></ruby>きたいな。",
+        "en": "Ha ha. I'd like to go next time."
+      },
+      {
+        "speaker": "Erika",
+        "text": "じゃあ、<ruby>来週<rt>らいしゅう</rt></ruby>、わたしのかわりに<ruby>予約<rt>よやく</rt></ruby>してくれる？",
+        "en": "Then could you book it for next week instead of me?"
+      },
+      {
+        "speaker": "Taku",
+        "text": "いいよ。",
+        "en": "Sure."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "What did Erika like about the restaurant?",
+        "options": [
+          "Fast service",
+          "Large portions for the price and tasty food",
+          "It's near the station",
+          "It's quiet"
+        ],
+        "correct": "Large portions for the price and tasty food",
+        "explanation": "<ruby>値段<rt>ねだん</rt></ruby>のわりに<ruby>量<rt>りょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて、おいしかったよ。"
+      },
+      {
+        "prompt": "What was the bad point?",
+        "options": [
+          "The food was cold.",
+          "It was expensive.",
+          "The service was a bit slow.",
+          "It was empty."
+        ],
+        "correct": "The service was a bit slow.",
+        "explanation": "サービスはちょっと<ruby>遅<rt>おそ</rt></ruby>かった。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Erika's brother is a good cook.",
+        "answer": "false",
+        "explanation": "<ruby>料理<rt>りょうり</rt></ruby>ができないくせに."
+      },
+      {
+        "prompt": "What will Taku do?",
+        "options": [
+          "Make the booking",
+          "Cook dinner",
+          "Complain to the owner",
+          "Go there alone"
+        ],
+        "correct": "Make the booking",
+        "explanation": "わたしのかわりに<ruby>予約<rt>よやく</rt></ruby>してくれる？"
+      }
+    ],
+    "summary": "Erika enjoyed the restaurant: big portions for the price and good food from a young owner, though the service was slow, and it's busy despite being far from the station. Her brother complained despite not cooking. Taku will book for next week."
+  },
+  {
+    "id": "japanese-n3-unit-9-listening-train-delay",
+    "unitId": "japanese-n3-unit-9",
+    "level": "N3",
+    "title": "An Announcement on the Train",
+    "kind": "announcement",
+    "setting": "You will hear an announcement on an express train on a snowy day.",
+    "speakers": [
+      {
+        "name": "Announcer",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Announcer",
+        "text": "ご<ruby>乗車<rt>じょうしゃ</rt></ruby>ありがとうございます。この<ruby>電車<rt>でんしゃ</rt></ruby>は<ruby>特急<rt>とっきゅう</rt></ruby>、<ruby>山川<rt>やまかわ</rt></ruby><ruby>行<rt>ゆ</rt></ruby>きです。",
+        "en": "Thank you for travelling with us. This is the express train to Yamakawa."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "<ruby>次<rt>つぎ</rt></ruby>はちゅうおう<ruby>駅<rt>えき</rt></ruby>に<ruby>止<rt>と</rt></ruby>まります。",
+        "en": "The next stop is Chuo Station."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "<ruby>本日<rt>ほんじつ</rt></ruby>は<ruby>大雪<rt>おおゆき</rt></ruby>のため、この<ruby>電車<rt>でんしゃ</rt></ruby>は<ruby>十五分<rt>じゅうごふん</rt></ruby>ほど<ruby>遅<rt>おく</rt></ruby>れております。",
+        "en": "Because of heavy snow today, this train is running about fifteen minutes late."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "お<ruby>急<rt>いそ</rt></ruby>ぎのところ、ご<ruby>迷惑<rt>めいわく</rt></ruby>をおかけして<ruby>申<rt>もう</rt></ruby>しわけございません。",
+        "en": "We apologise for the inconvenience to those of you in a hurry."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "しゃないでは、けいたいでんわでの<ruby>通話<rt>つうわ</rt></ruby>はごえんりょください。",
+        "en": "Please refrain from making phone calls on the train."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "<ruby>雪<rt>ゆき</rt></ruby>のため、ホームがすべりやすくなっております。お<ruby>降<rt>お</rt></ruby>りの<ruby>際<rt>さい</rt></ruby>は、あしもとにお<ruby>気<rt>き</rt></ruby>をつけください。",
+        "en": "Because of the snow, the platforms are slippery. Please watch your step when getting off."
+      },
+      {
+        "speaker": "Announcer",
+        "text": "<ruby>山川<rt>やまかわ</rt></ruby><ruby>駅<rt>えき</rt></ruby>には、<ruby>午後<rt>ごご</rt></ruby><ruby>四時<rt>よじ</rt></ruby><ruby>二十分<rt>にじゅっぷん</rt></ruby>ごろ<ruby>到着<rt>とうちゃく</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
+        "en": "We expect to arrive at Yamakawa at about 4:20 p.m."
+      }
+    ],
+    "questions": [
+      {
+        "prompt": "Why is the train late?",
+        "options": [
+          "An accident",
+          "Heavy snow",
+          "Strong wind",
+          "A broken train"
+        ],
+        "correct": "Heavy snow",
+        "explanation": "<ruby>大雪<rt>おおゆき</rt></ruby>のため."
+      },
+      {
+        "prompt": "How late is the train?",
+        "options": [
+          "About five minutes",
+          "About an hour",
+          "About fifteen minutes",
+          "About thirty minutes"
+        ],
+        "correct": "About fifteen minutes",
+        "explanation": "<ruby>十五分<rt>じゅうごふん</rt></ruby>ほど<ruby>遅<rt>おく</rt></ruby>れております。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Passengers may make phone calls on the train.",
+        "answer": "false",
+        "explanation": "<ruby>通話<rt>つうわ</rt></ruby>はごえんりょください。"
+      },
+      {
+        "prompt": "When will the train reach Yamakawa?",
+        "options": [
+          "At about 4:20 p.m.",
+          "At about 4 p.m.",
+          "At about 2:40 p.m.",
+          "At about 5:20 p.m."
+        ],
+        "correct": "At about 4:20 p.m.",
+        "explanation": "<ruby>午後<rt>ごご</rt></ruby><ruby>四時<rt>よじ</rt></ruby><ruby>二十分<rt>にじゅっぷん</rt></ruby>ごろ<ruby>到着<rt>とうちゃく</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。"
+      }
+    ],
+    "summary": "The express to Yamakawa is about fifteen minutes late because of heavy snow. Passengers are asked not to make phone calls and to watch their step on slippery platforms. It should reach Yamakawa at about 4:20 p.m."
   }
 ]

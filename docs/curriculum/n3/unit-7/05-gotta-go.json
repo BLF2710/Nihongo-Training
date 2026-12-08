@@ -386,10 +386,52 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Chat messages",
+    "text_jp": "<ruby>母<rt>はは</rt></ruby>：<ruby>今日<rt>きょう</rt></ruby>はおそくなるね。ばんごはんはれいぞうこにあるから、<ruby>温<rt>あたた</rt></ruby>めて<ruby>食<rt>た</rt></ruby>べていいよ。\nたろう：ありがとう。でも、<ruby>宿題<rt>しゅくだい</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いから、<ruby>先<rt>さき</rt></ruby>にやらなくちゃ。\n<ruby>母<rt>はは</rt></ruby>：えらいね。<ruby>食<rt>た</rt></ruby>べたら、お<ruby>皿<rt>さら</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>ってね。\nたろう：うん。ゴミは？\n<ruby>母<rt>はは</rt></ruby>：<ruby>明日<rt>あした</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby><ruby>出<rt>だ</rt></ruby>さなきゃいけないから、げんかんにおいておいて。あ、<ruby>雨<rt>あめ</rt></ruby>がふりそうだから、<ruby>窓<rt>まど</rt></ruby>を<ruby>閉<rt>し</rt></ruby>めてね。\nたろう：もう<ruby>閉<rt>し</rt></ruby>めたよ。\n<ruby>母<rt>はは</rt></ruby>：ありがとう。<ruby>夜<rt>よる</rt></ruby>おそくまでゲームしちゃだめだよ。\nたろう：はいはい。",
+    "en_translation": "Mum: I'll be late today. Dinner's in the fridge, so you can heat it up and eat. Taro: Thanks. But I've got loads of homework, so I need to do that first. Mum: Good for you. When you've eaten, wash the plates, OK? Taro: Yeah. What about the rubbish? Mum: It has to go out tomorrow morning, so leave it by the front door. Oh, it looks like rain, so close the windows. Taro: I already have. Mum: Thanks. And no games until late at night. Taro: Yes, yes.",
+    "questions": [
+      {
+        "prompt": "Where is Taro's dinner?",
+        "options": [
+          "On the table",
+          "In the fridge",
+          "At a restaurant",
+          "Mum will bring it"
+        ],
+        "correct": "In the fridge",
+        "explanation": "ばんごはんはれいぞうこにある."
+      },
+      {
+        "prompt": "What will Taro do first?",
+        "options": [
+          "Eat dinner",
+          "Wash the plates",
+          "His homework",
+          "Play games"
+        ],
+        "correct": "His homework",
+        "explanation": "<ruby>宿題<rt>しゅくだい</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いから、<ruby>先<rt>さき</rt></ruby>にやらなくちゃ。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Taro had already closed the windows.",
+        "answer": "true",
+        "explanation": "もう<ruby>閉<rt>し</rt></ruby>めたよ。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Mum says Taro may play games late.",
+        "answer": "false",
+        "explanation": "<ruby>夜<rt>よる</rt></ruby>おそくまでゲームしちゃだめだよ。"
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which message says where to put the rubbish?",
+        "explanation": "げんかんにおいておいて: leave it by the front door.",
+        "paragraph": 5,
+        "sentence": 1
+      }
+    ]
   },
   "practice": [
     {

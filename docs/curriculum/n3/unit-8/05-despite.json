@@ -390,10 +390,57 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "News article",
+    "text_jp": "<ruby>先週<rt>せんしゅう</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>にもかかわらず、しみんマラソンに<ruby>三千人<rt>さんぜんにん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>しました。<ruby>今年<rt>ことし</rt></ruby>は、<ruby>十<rt>じゅっ</rt></ruby>キロのコースに<ruby>加<rt>くわ</rt></ruby>えて、<ruby>子<rt>こ</rt></ruby>どものための<ruby>三<rt>さん</rt></ruby>キロのコースもできました。<ruby>優勝<rt>ゆうしょう</rt></ruby>したのは、<ruby>会社員<rt>かいしゃいん</rt></ruby>の<ruby>山本<rt>やまもと</rt></ruby>さんです。<ruby>山本<rt>やまもと</rt></ruby>さんは<ruby>毎日<rt>まいにち</rt></ruby><ruby>残業<rt>ざんぎょう</rt></ruby>があるにもかかわらず、<ruby>朝<rt>あさ</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて<ruby>練習<rt>れんしゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けてきました。「<ruby>走<rt>はし</rt></ruby>っても<ruby>走<rt>はし</rt></ruby>ってもはやくならないじきもありましたが、<ruby>努力<rt>どりょく</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けた<ruby>結果<rt>けっか</rt></ruby>です」と<ruby>話<rt>はな</rt></ruby>しました。<ruby>賞<rt>しょう</rt></ruby>として、じもとの<ruby>果物<rt>くだもの</rt></ruby>が<ruby>一年分<rt>いちねんぶん</rt></ruby>おくられました。<ruby>最後<rt>さいご</rt></ruby>まで<ruby>会場<rt>かいじょう</rt></ruby>に<ruby>残<rt>のこ</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>大<rt>おお</rt></ruby>きなはくしゅを<ruby>送<rt>おく</rt></ruby>りました。",
+    "en_translation": "Last Sunday, despite the rain, more than three thousand people took part in the city marathon. This year, as well as the ten-kilometre course, there was a new three-kilometre course for children. The winner was Yamamoto, an office worker. Despite working overtime every day, Yamamoto kept training, getting up at five every morning. \"There were times when however much I ran, I didn't get faster, but this is the result of keeping up the effort,\" Yamamoto said. As a prize, Yamamoto received a year's supply of local fruit. The people who stayed at the venue until the end gave a big round of applause.",
+    "questions": [
+      {
+        "prompt": "How many people took part?",
+        "options": [
+          "About 300",
+          "More than 3,000",
+          "Exactly 1,000",
+          "Fewer than 3,000"
+        ],
+        "correct": "More than 3,000",
+        "explanation": "<ruby>三千人<rt>さんぜんにん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>しました。"
+      },
+      {
+        "prompt": "What was new this year?",
+        "options": [
+          "A ten-kilometre course",
+          "A night race",
+          "A three-kilometre course for children",
+          "A prize of money"
+        ],
+        "correct": "A three-kilometre course for children",
+        "explanation": "<ruby>子<rt>こ</rt></ruby>どものための<ruby>三<rt>さん</rt></ruby>キロのコースもできました。"
+      },
+      {
+        "prompt": "What did the winner receive?",
+        "options": [
+          "A new pair of shoes",
+          "A trip abroad",
+          "Some money",
+          "A year's supply of local fruit"
+        ],
+        "correct": "A year's supply of local fruit",
+        "explanation": "<ruby>賞<rt>しょう</rt></ruby>として、じもとの<ruby>果物<rt>くだもの</rt></ruby>が<ruby>一年分<rt>いちねんぶん</rt></ruby>."
+      },
+      {
+        "type": "true-false",
+        "statement": "Yamamoto is a professional runner.",
+        "answer": "false",
+        "explanation": "<ruby>会社員<rt>かいしゃいん</rt></ruby>: an office worker."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows Yamamoto trained despite being busy?",
+        "explanation": "<ruby>残業<rt>ざんぎょう</rt></ruby>があるにもかかわらず、<ruby>朝<rt>あさ</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて<ruby>練習<rt>れんしゅう</rt></ruby>.",
+        "paragraph": 1,
+        "sentence": 4
+      }
+    ]
   },
   "practice": [
     {

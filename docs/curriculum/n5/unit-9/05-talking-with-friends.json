@@ -227,10 +227,47 @@
   ],
   "introduced_kanji": [],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Chat messages",
+    "text_jp": "ゆき：けん、もう しゅくだい した？\nけん：ううん、まだ。ゆきは？\nゆき：うん、きのう した。むずかしかったよ。\nけん：ほんとう？じゃあ、あとで いっしょに しない？\nゆき：いいよ。ろくじに としょかんは どう？\nけん：うん。ありがとう。ゆきは すごいね。\nゆき：じゃあね。",
+    "en_translation": "Yuki: Ken, have you done the homework yet? Ken: No, not yet. You? Yuki: Yes, I did it yesterday. It was hard. Ken: Really? Then shall we do it together later? Yuki: OK. How about the library at six? Ken: Yeah. Thanks. You're amazing, Yuki. Yuki: See you.",
+    "questions": [
+      {
+        "prompt": "Has Ken done his homework?",
+        "options": [
+          "Yes, yesterday",
+          "Not yet",
+          "Yes, this morning",
+          "He has no homework"
+        ],
+        "correct": "Not yet",
+        "explanation": "ううん、まだ。"
+      },
+      {
+        "prompt": "Where will they meet?",
+        "options": [
+          "At school",
+          "At Ken's house",
+          "At the library",
+          "At a café"
+        ],
+        "correct": "At the library",
+        "explanation": "ろくじに としょかんは どう？"
+      },
+      {
+        "type": "true-false",
+        "statement": "Yuki found the homework easy.",
+        "answer": "false",
+        "explanation": "むずかしかったよ: it was hard."
+      },
+      {
+        "type": "gap",
+        "sentence": "ろくじに ___は どう？",
+        "answers": [
+          "としょかん"
+        ],
+        "explanation": "としょかん: the library."
+      }
+    ]
   },
   "practice": [
     {

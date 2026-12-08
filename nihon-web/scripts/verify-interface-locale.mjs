@@ -12,6 +12,8 @@ import { vi as lessonVi } from "../src/i18n/lesson/vi.ts";
 import { dialoguePagesOf } from "../src/lib/dialoguePages.ts";
 import { en as studyEn } from "../src/i18n/study/en.ts";
 import { vi as studyVi } from "../src/i18n/study/vi.ts";
+import { en as arcadeEn } from "../src/i18n/arcade/en.ts";
+import { vi as arcadeVi } from "../src/i18n/arcade/vi.ts";
 import { formatInterval, intervalOf } from "../src/lib/srsIntervals.ts";
 import { recognitionErrorMessage } from "../src/services/japaneseSpeechRecognition.ts";
 
@@ -154,4 +156,10 @@ test("says where an empty list would come from: the whole level or the unit", ()
   const level = { isWholeLevel: true, level: "B1" }, unit = { isWholeLevel: false, level: "B1" };
   assert.match(studyEn.review.empty(level), /of B1/);
   assert.match(studyVi.review.empty(unit), /Unit này/);
+});
+
+test("the Vietnamese Arcade catalog has every entry the English one has", () => {
+  assert.deepEqual(entriesOf(arcadeVi).sort(), entriesOf(arcadeEn).sort());
+  assert.equal(arcadeVi.games.match.rules.length, arcadeEn.games.match.rules.length);
+  assert.equal(arcadeVi.games.scramble.rules.length, arcadeEn.games.scramble.rules.length);
 });

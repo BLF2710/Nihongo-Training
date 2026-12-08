@@ -89,7 +89,55 @@
     { "char": "休", "onyomi": ["キュウ"], "kunyomi": ["やす.む"], "meaning_en": "rest", "stroke_count": 6, "example_words": [{ "word": "休み", "reading": "やすみ", "en": "day off" }, { "word": "休みます", "reading": "やすみます", "en": "to rest" }], "mnemonic": "A person (人) leaning against a tree (木) to rest." },
     { "char": "見", "onyomi": ["ケン"], "kunyomi": ["み.る"], "meaning_en": "see, watch", "stroke_count": 7, "example_words": [{ "word": "見ます", "reading": "みます", "en": "to watch" }, { "word": "花見", "reading": "はなみ", "en": "flower viewing" }], "mnemonic": "An eye (目) on two legs, walking around to look." }
   ],
-  "reading": { "genre": "", "text_jp": "", "en_translation": "", "questions": [] },
+  "reading": {
+    "genre": "Self-introduction",
+    "text_jp": "わたしは がくせいです。げつようびから きんようびまで だいがくに いきます。まいあさ しちじに おきます。でんしゃで いきます。どようびは ともだちと えいがを みます。にちようびは うちで やすみます。ときどき テレビを みます。にちようびは ぜんぜん べんきょうしません。",
+    "en_translation": "I'm a student. From Monday to Friday I go to university. I get up at seven every morning. I go by train. On Saturdays I watch a film with a friend. On Sundays I rest at home. Sometimes I watch TV. On Sundays I don't study at all.",
+    "questions": [
+      {
+        "prompt": "How does the writer go to university?",
+        "options": [
+          "By bus",
+          "By train",
+          "On foot",
+          "By bike"
+        ],
+        "correct": "By train",
+        "explanation": "でんしゃで いきます。"
+      },
+      {
+        "prompt": "What does the writer do on Saturdays?",
+        "options": [
+          "Rests at home",
+          "Goes to university",
+          "Watches a film with a friend",
+          "Studies"
+        ],
+        "correct": "Watches a film with a friend",
+        "explanation": "どようびは ともだちと えいがを みます。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer gets up at seven every morning.",
+        "answer": "true",
+        "explanation": "まいあさ しちじに おきます。"
+      },
+      {
+        "type": "gap",
+        "sentence": "にちようびは うちで ___。",
+        "answers": [
+          "やすみます"
+        ],
+        "explanation": "うちで やすみます: rests at home."
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer likes films very much.",
+        "answer": "not given",
+        "explanation": "The writer watches films on Saturdays but never says whether they like them."
+      }
+    ]
+  },
   "practice": [
     { "prompt": "Review: complete バス ___ がっこうに いきます。", "options": ["で", "に", "を", "は"], "correct": "で", "explanation": "で marks the vehicle: by bus." },
     { "prompt": "What does ときどき mean?", "options": ["sometimes", "always", "every week", "not at all"], "correct": "sometimes", "explanation": "ときどき means sometimes." },

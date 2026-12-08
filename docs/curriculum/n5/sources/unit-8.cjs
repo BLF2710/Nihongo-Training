@@ -343,6 +343,18 @@ const lessons = [
       ["校", "school", [["学校", "がっこう", "school"], ["高校", "こうこう", "high school"]], "A wooden (木) building where people meet (交)."],
       ["空", "sky, empty", [["空", "そら", "sky"], ["空気", "くうき", "air"]], "An opening (穴) with space beneath it: the open sky."],
     ],
+    reading: {
+      genre: "Self-introduction",
+      text: "たなかさんの おねえさんは けっこんしています。おおさかに すんでいます。ぎんこうで はたらいています。まいにち とても いそがしいです。きのう、おねえさんは びょうきでしたから、かいしゃを やすみました。たなかさんは おねえさんに でんわしました。きょうは げんきです。",
+      en: "Tanaka's older sister is married. She lives in Osaka. She works at a bank. She is very busy every day. Yesterday she was ill, so she took the day off work. Tanaka phoned his sister. Today she is well.",
+      questions: [
+        ["Where does Tanaka's sister live?", "Osaka", ["Tokyo", "Kyoto", "Nagoya"], "おおさかに すんでいます。"],
+        ["Why didn't she go to work yesterday?", "She was ill.", ["She was busy.", "She was sleepy.", "It was a holiday."], "びょうきでしたから、かいしゃを やすみました。"],
+        { type: "true-false", statement: "Tanaka's sister is married.", answer: "true", explanation: "おねえさんは けっこんしています。" },
+        { type: "true-false", statement: "Tanaka visited his sister in Osaka.", answer: "false", explanation: "でんわしました: he phoned her." },
+        { type: "gap", sentence: "おねえさんは ぎんこうで ___。", answers: ["はたらいています"], explanation: "ぎんこうで はたらいています: she works at a bank." },
+      ],
+    },
     practice: [
       ["Review: complete てを あらって ___、たべます。", "から", ["まで", "も", "は"], "てから means after doing."],
       ["What does ねむい mean?", "sleepy", ["busy", "ill", "sad"], "ねむい is sleepy. いそがしい is busy."],

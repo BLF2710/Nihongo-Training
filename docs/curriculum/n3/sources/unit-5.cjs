@@ -351,6 +351,18 @@ const lessons = [
       ["示", "show", [["示す", "しめす", "to show"], ["表示", "ひょうじ", "display"]], "An altar where the gods show signs."],
       ["単", "single, simple", [["単語", "たんご", "word"], ["単純", "たんじゅん", "simple"]], "A single drum on a stand: one simple thing."],
     ],
+    reading: {
+      genre: "Magazine article",
+      text: "「もったいない」という言葉{ことば}を知{し}っていますか。もったいないというのは、まだ使{つか}えるものをむだにするのは残念{ざんねん}だ、という意味{いみ}です。ケニアのワンガリ・マータイさんは、この言葉{ことば}を世界{せかい}に広{ひろ}めました。ある記事{きじ}によると、マータイさんは日本{にほん}に来{き}たときにこの単語{たんご}に出会{であ}い、とても気{き}に入{い}ったそうです。今{いま}では、環境{かんきょう}を大切{たいせつ}にする心{こころ}を示{しめ}す言葉{ことば}として、世界中{せかいじゅう}で使{つか}われています。わたしも日記{にっき}に、毎日{まいにち}一{ひと}つ「もったいない」ことを書{か}くようにしています。",
+      en: "Do you know the word mottainai? Mottainai means that it's a shame to waste something that can still be used. Wangari Maathai of Kenya spread this word around the world. According to one article, she came across the word when she visited Japan and liked it very much. Now it's used all over the world as a word that shows care for the environment. I make a point of writing one mottainai thing in my diary every day, too.",
+      questions: [
+        ["What does もったいない mean?", "It's a shame to waste something still usable.", ["It's important to buy new things.", "It's polite to say thank you.", "It's too expensive."], "まだ使{つか}えるものをむだにするのは残念{ざんねん}だ、という意味{いみ}です。"],
+        ["Who spread the word around the world?", "Wangari Maathai", ["A Japanese teacher", "The writer", "A magazine"], "ワンガリ・マータイさんは、この言葉{ことば}を世界{せかい}に広{ひろ}めました。"],
+        { type: "true-false", statement: "Maathai first heard the word in Kenya.", answer: "false", explanation: "日本{にほん}に来{き}たときにこの単語{たんご}に出会{であ}い: she met it in Japan." },
+        { type: "true-false", statement: "The writer writes one もったいない thing in a diary every day.", answer: "true", explanation: "日記{にっき}に、毎日{まいにち}一{ひと}つ「もったいない」ことを書{か}く." },
+        { type: "evidence", prompt: "Which sentence explains what the word means?", find: "という意味{いみ}です", explanation: "もったいないというのは、〜という意味{いみ}です。" },
+      ],
+    },
     practice: [
       ["Review: complete 京都{きょうと}と＿＿、お寺{てら}ですね。", "いえば", ["して", "とって", "ついて"], "Speaking of: といえば."],
       ["Complete: 「さくら」と＿＿店{みせ}で会{あ}いましょう。", "いう", ["いえば", "して", "とって"], "Called: という N."],

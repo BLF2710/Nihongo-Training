@@ -340,6 +340,18 @@ const lessons = [
       ["工", "craft, work", [["工場", "こうじょう", "factory"], ["工事", "こうじ", "construction"]], "A carpenter's square: craft and building work."],
       ["場", "place", [["場所", "ばしょ", "place"], ["会場", "かいじょう", "venue"]], "Ground (土) in the sun (昜): an open place."],
     ],
+    reading: {
+      genre: "Notice",
+      text: "研究室{けんきゅうしつ}のみなさんへ\n来週{らいしゅう}の月曜日{げつようび}から、となりのたてもので工事{こうじ}が始{はじ}まります。工事{こうじ}は二週間{にしゅうかん}ぐらいつづく予定{よてい}です。音{おと}がうるさいかもしれません。その間{あいだ}、会議{かいぎ}のばしょを三階{さんがい}の会議室{かいぎしつ}にかえます。じっけんをする人{ひと}は、工場{こうじょう}の人{ひと}にたのんで、工事{こうじ}の時間{じかん}を教{おし}えてもらってください。また、研究室{けんきゅうしつ}ではしずかにしてほしいです。このことを学生{がくせい}のみなさんにもつたえてほしいです。\n木村{きむら}",
+      en: "To everyone in the lab: from next Monday, construction work will start in the building next door. It's planned to last about two weeks. It may be noisy. During that time, meetings will move to the meeting room on the third floor. If you're doing an experiment, please ask the factory staff to tell you the work times. Also, I'd like you to keep quiet in the lab. I'd like you to pass this on to the students too. Kimura",
+      questions: [
+        ["What will start next Monday?", "Construction work next door", ["A new experiment", "A meeting", "The students' holiday"], "となりのたてもので工事{こうじ}が始{はじ}まります。"],
+        ["How long will it last?", "About two weeks", ["About two days", "About a month", "One week"], "二週間{にしゅうかん}ぐらいつづく予定{よてい}です。"],
+        ["Where will meetings be held?", "In a meeting room on the third floor", ["In the lab", "In the factory", "In the building next door"], "会議{かいぎ}のばしょを三階{さんがい}の会議室{かいぎしつ}にかえます。"],
+        { type: "gap", sentence: "研究室{けんきゅうしつ}では___にしてほしいです。", answers: ["しずか"], explanation: "しずかにしてほしい: I want you to keep quiet." },
+        { type: "true-false", statement: "Kimura wants the notice passed on to the students.", answer: "true", explanation: "学生{がくせい}のみなさんにもつたえてほしいです。" },
+      ],
+    },
     practice: [
       ["Review: complete 一{ひと}つ質問{しつもん}＿＿ください。", "させて", ["して", "されて", "させられて"], "Let me: させてください."],
       ["Complete: 友{とも}だち＿＿来{き}てほしいです。", "に", ["を", "が", "で"], "The other person takes に."],

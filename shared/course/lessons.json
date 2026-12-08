@@ -1754,7 +1754,56 @@
         "correct": "In front of the desk",
         "explanation": "まえ means in front, from Unit 3."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Self-introduction",
+      "text": "わたしは がくせいです。げつようびから きんようびまで だいがくに いきます。まいあさ しちじに おきます。でんしゃで いきます。どようびは ともだちと えいがを みます。にちようびは うちで やすみます。ときどき テレビを みます。にちようびは ぜんぜん べんきょうしません。",
+      "translation": "I'm a student. From Monday to Friday I go to university. I get up at seven every morning. I go by train. On Saturdays I watch a film with a friend. On Sundays I rest at home. Sometimes I watch TV. On Sundays I don't study at all.",
+      "questions": [
+        {
+          "prompt": "How does the writer go to university?",
+          "options": [
+            "By bus",
+            "By train",
+            "On foot",
+            "By bike"
+          ],
+          "correct": "By train",
+          "explanation": "でんしゃで いきます。"
+        },
+        {
+          "prompt": "What does the writer do on Saturdays?",
+          "options": [
+            "Rests at home",
+            "Goes to university",
+            "Watches a film with a friend",
+            "Studies"
+          ],
+          "correct": "Watches a film with a friend",
+          "explanation": "どようびは ともだちと えいがを みます。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer gets up at seven every morning.",
+          "answer": "true",
+          "explanation": "まいあさ しちじに おきます。"
+        },
+        {
+          "type": "gap",
+          "sentence": "にちようびは うちで ___。",
+          "answers": [
+            "やすみます"
+          ],
+          "explanation": "うちで やすみます: rests at home."
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer likes films very much.",
+          "answer": "not given",
+          "explanation": "The writer watches films on Saturdays but never says whether they like them."
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n5-unit-4-review",
@@ -2048,7 +2097,61 @@
         "correct": "あります",
         "explanation": "A bed is a thing, so its existence is stated with あります, from Unit 3."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Diary",
+      "text": "わたしの まいにちです。まいあさ ろくじはんに おきます。しちじに あさごはんを たべます。はちじに バスで かいしゃに いきます。しごとは くじから ごじまでです。ろくじに うちに かえります。じゅういちじに ねます。どようびと にちようびは やすみです。",
+      "translation": "This is my day. Every morning I get up at half past six. At seven I eat breakfast. At eight I go to the office by bus. Work is from nine to five. At six I go home. At eleven I go to bed. Saturdays and Sundays are my days off.",
+      "questions": [
+        {
+          "prompt": "What time does the writer get up?",
+          "options": [
+            "At seven",
+            "At half past six",
+            "At eight",
+            "At six"
+          ],
+          "correct": "At half past six",
+          "explanation": "ろくじはんに おきます。"
+        },
+        {
+          "prompt": "How does the writer go to work?",
+          "options": [
+            "By train",
+            "On foot",
+            "By bus",
+            "By car"
+          ],
+          "correct": "By bus",
+          "explanation": "バスで かいしゃに いきます。"
+        },
+        {
+          "type": "gap",
+          "sentence": "しごとは くじから ___までです。",
+          "answers": [
+            "ごじ"
+          ],
+          "explanation": "くじから ごじまで: from nine to five."
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer works on Saturdays.",
+          "answer": "false",
+          "explanation": "どようびと にちようびは やすみです。"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the writer's day in order.",
+          "steps": [
+            "Gets up",
+            "Eats breakfast",
+            "Goes to the office",
+            "Goes home"
+          ],
+          "explanation": "ろくじはん → しちじ → はちじ → ろくじ."
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n5-unit-5-what-did-you-do",
@@ -3744,7 +3847,57 @@
         "correct": "かいました",
         "explanation": "かいました is bought; the action was yesterday."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Message",
+      "text": "ゆきさん、こんにちは。けんです。どようびは ひまですか。えきの ちかくに えいがかんが あります。いっしょに えいがを みませんか。それから、カフェで しょくじを しましょう。ごご いちじに えきで あいませんか。にちようびは しごとですから、どようびが いいです。",
+      "translation": "Hi Yuki, it's Ken. Are you free on Saturday? There's a cinema near the station. Would you like to see a film together? After that, let's have a meal at a café. Shall we meet at the station at 1 p.m.? I'm working on Sunday, so Saturday is good for me.",
+      "questions": [
+        {
+          "prompt": "What does Ken invite Yuki to do?",
+          "options": [
+            "Study together",
+            "See a film",
+            "Go shopping",
+            "Cook at home"
+          ],
+          "correct": "See a film",
+          "explanation": "いっしょに えいがを みませんか。"
+        },
+        {
+          "prompt": "Where does Ken want to meet?",
+          "options": [
+            "At the cinema",
+            "At the café",
+            "At the station",
+            "At Ken's house"
+          ],
+          "correct": "At the station",
+          "explanation": "えきで あいませんか。"
+        },
+        {
+          "type": "true-false",
+          "statement": "Ken is free on Sunday.",
+          "answer": "false",
+          "explanation": "にちようびは しごとです: he works on Sunday."
+        },
+        {
+          "type": "gap",
+          "sentence": "ごご ___に えきで あいませんか。",
+          "answers": [
+            "いちじ"
+          ],
+          "explanation": "ごご いちじ: 1 p.m."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence suggests having a meal?",
+          "explanation": "カフェで しょくじを しましょう: let's eat at a café.",
+          "paragraph": 1,
+          "sentence": 6
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n5-unit-5-review",
@@ -4038,7 +4191,61 @@
         "correct": "で",
         "explanation": "で marks the means of transport."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Diary",
+      "text": "しがつ とおかは わたしの たんじょうびでした。あさ、くにの ははと でんわで はなしました。ひるは ともだちと レストランで ひるごはんを たべました。ごごは ひとりで としょかんに いきました。いい てんきでした。よる、ともだちが うちに きました。いっしょに ケーキを たべました。いい いちにちでした。",
+      "translation": "10 April was my birthday. In the morning I talked to my mother back home on the phone. At midday I had lunch at a restaurant with a friend. In the afternoon I went to the library on my own. It was nice weather. In the evening my friends came to my home. We ate cake together. It was a good day.",
+      "questions": [
+        {
+          "prompt": "When is the writer's birthday?",
+          "options": [
+            "4 October",
+            "10 April",
+            "1 April",
+            "14 April"
+          ],
+          "correct": "10 April",
+          "explanation": "しがつ とおか: the tenth of April."
+        },
+        {
+          "prompt": "How did the writer talk to their mother?",
+          "options": [
+            "In person",
+            "By letter",
+            "By phone",
+            "By email"
+          ],
+          "correct": "By phone",
+          "explanation": "でんわで はなしました。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer went to the library alone.",
+          "answer": "true",
+          "explanation": "ひとりで としょかんに いきました。"
+        },
+        {
+          "type": "gap",
+          "sentence": "ひるは ともだちと レストランで ___を たべました。",
+          "answers": [
+            "ひるごはん"
+          ],
+          "explanation": "ひるごはん: lunch."
+        },
+        {
+          "type": "order",
+          "prompt": "Put the writer's day in order.",
+          "steps": [
+            "Talked to their mother",
+            "Had lunch at a restaurant",
+            "Went to the library",
+            "Ate cake with friends"
+          ],
+          "explanation": "あさ → ひる → ごご → よる."
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n5-unit-6-i-adjectives",
@@ -5759,7 +5966,57 @@
         "correct": "が",
         "explanation": "が joins two contrasting statements in one sentence."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Blog post",
+      "text": "わたしの まちは ちいさいです。でも、とても べんりです。えきの ちかくに コンビニと ぎんこうが あります。ゆうびんきょくも あります。ほんやは えきの まえに あります。ちいさい ほんやですが、ほんが たくさん あります。びょういんは すこし とおいです。まちは しずかです。そして、ひとは しんせつです。わたしは この まちが すきです。",
+      "translation": "My town is small. But it's very convenient. Near the station there's a convenience store and a bank. There's also a post office. The bookshop is in front of the station. It's a small bookshop, but it has a lot of books. The hospital is a little far. The town is quiet. And the people are kind. I like this town.",
+      "questions": [
+        {
+          "prompt": "What is the writer's town like?",
+          "options": [
+            "Big and lively",
+            "Small but convenient",
+            "Small and inconvenient",
+            "Big but quiet"
+          ],
+          "correct": "Small but convenient",
+          "explanation": "ちいさいです。でも、とても べんりです。"
+        },
+        {
+          "prompt": "What is a little far away?",
+          "options": [
+            "The bank",
+            "The bookshop",
+            "The hospital",
+            "The station"
+          ],
+          "correct": "The hospital",
+          "explanation": "びょういんは すこし とおいです。"
+        },
+        {
+          "type": "true-false",
+          "statement": "There is a post office in the town.",
+          "answer": "true",
+          "explanation": "ゆうびんきょくも あります。"
+        },
+        {
+          "type": "gap",
+          "sentence": "ほんやは えきの ___に あります。",
+          "answers": [
+            "まえ"
+          ],
+          "explanation": "えきの まえ: in front of the station."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence describes the people?",
+          "explanation": "ひとは しんせつです: the people are kind.",
+          "paragraph": 1,
+          "sentence": 9
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n5-unit-6-review",
@@ -7836,7 +8093,57 @@
         "correct": "が",
         "explanation": "The thing wanted takes が, and a question word never takes は."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Blog post",
+      "text": "わたしの まちに スーパーが ふたつ あります。「やまだ」と 「はなまる」です。やまだは はなまるより おおきいです。でも、はなまるは やまだより やすいです。わたしは はなまるの ほうが すきです。はなまるの パンは この まちで いちばん おいしいです。はなまるは よる はちじまでです。やまだは よる じゅうじまでです。",
+      "translation": "There are two supermarkets in my town: Yamada and Hanamaru. Yamada is bigger than Hanamaru. But Hanamaru is cheaper than Yamada. I prefer Hanamaru. Hanamaru's bread is the tastiest in this town. Hanamaru is open until 8 p.m. Yamada is open until 10 p.m.",
+      "questions": [
+        {
+          "prompt": "Which supermarket is bigger?",
+          "options": [
+            "Hanamaru",
+            "Yamada",
+            "They are the same size",
+            "Neither of them"
+          ],
+          "correct": "Yamada",
+          "explanation": "やまだは はなまるより おおきいです。"
+        },
+        {
+          "prompt": "Which supermarket does the writer prefer?",
+          "options": [
+            "Yamada",
+            "Neither of them",
+            "Hanamaru",
+            "Both of them"
+          ],
+          "correct": "Hanamaru",
+          "explanation": "はなまるの ほうが すきです。"
+        },
+        {
+          "type": "true-false",
+          "statement": "Yamada is open later than Hanamaru.",
+          "answer": "true",
+          "explanation": "はなまるは はちじまで, やまだは じゅうじまで."
+        },
+        {
+          "type": "gap",
+          "sentence": "はなまるの パンは この まちで ___ おいしいです。",
+          "answers": [
+            "いちばん"
+          ],
+          "explanation": "いちばん: the most."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence says which shop is cheaper?",
+          "explanation": "はなまるは やまだより やすいです。",
+          "paragraph": 1,
+          "sentence": 4
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n5-unit-7-review",
@@ -9856,7 +10163,56 @@
         "correct": "おきて",
         "explanation": "Join actions with the て-form."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Self-introduction",
+      "text": "たなかさんの おねえさんは けっこんしています。おおさかに すんでいます。ぎんこうで はたらいています。まいにち とても いそがしいです。きのう、おねえさんは びょうきでしたから、かいしゃを やすみました。たなかさんは おねえさんに でんわしました。きょうは げんきです。",
+      "translation": "Tanaka's older sister is married. She lives in Osaka. She works at a bank. She is very busy every day. Yesterday she was ill, so she took the day off work. Tanaka phoned his sister. Today she is well.",
+      "questions": [
+        {
+          "prompt": "Where does Tanaka's sister live?",
+          "options": [
+            "Tokyo",
+            "Osaka",
+            "Kyoto",
+            "Nagoya"
+          ],
+          "correct": "Osaka",
+          "explanation": "おおさかに すんでいます。"
+        },
+        {
+          "prompt": "Why didn't she go to work yesterday?",
+          "options": [
+            "She was busy.",
+            "She was sleepy.",
+            "She was ill.",
+            "It was a holiday."
+          ],
+          "correct": "She was ill.",
+          "explanation": "びょうきでしたから、かいしゃを やすみました。"
+        },
+        {
+          "type": "true-false",
+          "statement": "Tanaka's sister is married.",
+          "answer": "true",
+          "explanation": "おねえさんは けっこんしています。"
+        },
+        {
+          "type": "true-false",
+          "statement": "Tanaka visited his sister in Osaka.",
+          "answer": "false",
+          "explanation": "でんわしました: he phoned her."
+        },
+        {
+          "type": "gap",
+          "sentence": "おねえさんは ぎんこうで ___。",
+          "answers": [
+            "はたらいています"
+          ],
+          "explanation": "ぎんこうで はたらいています: she works at a bank."
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n5-unit-8-review",
@@ -11955,7 +12311,50 @@
         "correct": "のった",
         "explanation": "Experience uses the た-form before ことが あります."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Chat messages",
+      "text": "ゆき：けん、もう しゅくだい した？\nけん：ううん、まだ。ゆきは？\nゆき：うん、きのう した。むずかしかったよ。\nけん：ほんとう？じゃあ、あとで いっしょに しない？\nゆき：いいよ。ろくじに としょかんは どう？\nけん：うん。ありがとう。ゆきは すごいね。\nゆき：じゃあね。",
+      "translation": "Yuki: Ken, have you done the homework yet? Ken: No, not yet. You? Yuki: Yes, I did it yesterday. It was hard. Ken: Really? Then shall we do it together later? Yuki: OK. How about the library at six? Ken: Yeah. Thanks. You're amazing, Yuki. Yuki: See you.",
+      "questions": [
+        {
+          "prompt": "Has Ken done his homework?",
+          "options": [
+            "Yes, yesterday",
+            "Not yet",
+            "Yes, this morning",
+            "He has no homework"
+          ],
+          "correct": "Not yet",
+          "explanation": "ううん、まだ。"
+        },
+        {
+          "prompt": "Where will they meet?",
+          "options": [
+            "At school",
+            "At Ken's house",
+            "At the library",
+            "At a café"
+          ],
+          "correct": "At the library",
+          "explanation": "ろくじに としょかんは どう？"
+        },
+        {
+          "type": "true-false",
+          "statement": "Yuki found the homework easy.",
+          "answer": "false",
+          "explanation": "むずかしかったよ: it was hard."
+        },
+        {
+          "type": "gap",
+          "sentence": "ろくじに ___は どう？",
+          "answers": [
+            "としょかん"
+          ],
+          "explanation": "としょかん: the library."
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n5-unit-9-review",
@@ -13984,7 +14383,57 @@
         "correct": "どうしたんですか。",
         "explanation": "んですか asks for the background."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Weather forecast",
+      "text": "<ruby>明日<rt>あした</rt></ruby>の<ruby>天気<rt>てんき</rt></ruby>よほうです。とうきょうは、<ruby>朝<rt>あさ</rt></ruby>はくもるでしょう。<ruby>昼<rt>ひる</rt></ruby>ごろから<ruby>雨<rt>あめ</rt></ruby>がふるかもしれません。<ruby>夜<rt>よる</rt></ruby>は<ruby>風<rt>かぜ</rt></ruby>がつよくなるでしょう。<ruby>出<rt>で</rt></ruby>かける<ruby>人<rt>ひと</rt></ruby>は、かさをもっていってください。あさっては<ruby>一日中<rt>いちにちじゅう</rt></ruby>はれるでしょう。しゅうまつはあつくなると<ruby>思<rt>おも</rt></ruby>います。",
+      "translation": "Here is tomorrow's weather forecast. In Tokyo it will probably be cloudy in the morning. It may rain from around midday. At night the wind will probably get strong. If you're going out, please take an umbrella. The day after tomorrow it will probably be sunny all day. I think it will get hot at the weekend.",
+      "questions": [
+        {
+          "prompt": "What will tomorrow morning be like?",
+          "options": [
+            "Sunny",
+            "Cloudy",
+            "Rainy",
+            "Windy"
+          ],
+          "correct": "Cloudy",
+          "explanation": "<ruby>朝<rt>あさ</rt></ruby>はくもるでしょう。"
+        },
+        {
+          "prompt": "When might it start to rain?",
+          "options": [
+            "In the morning",
+            "At night",
+            "From around midday",
+            "The day after tomorrow"
+          ],
+          "correct": "From around midday",
+          "explanation": "<ruby>昼<rt>ひる</rt></ruby>ごろから<ruby>雨<rt>あめ</rt></ruby>がふるかもしれません。"
+        },
+        {
+          "type": "true-false",
+          "statement": "Strong winds are expected tomorrow night.",
+          "answer": "true",
+          "explanation": "<ruby>夜<rt>よる</rt></ruby>は<ruby>風<rt>かぜ</rt></ruby>がつよくなるでしょう。"
+        },
+        {
+          "type": "gap",
+          "sentence": "あさっては<ruby>一日中<rt>いちにちじゅう</rt></ruby>___でしょう。",
+          "answers": [
+            "はれる"
+          ],
+          "explanation": "はれるでしょう: it will probably be sunny."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence gives advice to people going out?",
+          "explanation": "かさをもっていってください: take an umbrella.",
+          "paragraph": 1,
+          "sentence": 5
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n4-unit-1-review",
@@ -15998,7 +16447,57 @@
         "correct": "あげました",
         "explanation": "Giving to someone else: あげる."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Advice column",
+      "text": "さいきん、<ruby>体<rt>からだ</rt></ruby>のちょうしがよくないです。まいばんおそくまでしごとをして、<ruby>朝<rt>あさ</rt></ruby>はいつもねむいです。<ruby>何<rt>なに</rt></ruby>をしたほうがいいですか。（かいしゃいん、<ruby>三十<rt>さんじゅう</rt></ruby>さい）\nむりをしないほうがいいですよ。<ruby>夜<rt>よる</rt></ruby>は<ruby>早<rt>はや</rt></ruby>くねたほうがいいです。おさけはあまり<ruby>飲<rt>の</rt></ruby>まないほうがいいでしょう。<ruby>毎日<rt>まいにち</rt></ruby><ruby>少<rt>すこ</rt></ruby>しうんどうしたほうがいいです。あるくのもいいですよ。<ruby>体<rt>からだ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
+      "translation": "Recently I haven't been feeling well. Every night I work until late, and I'm always sleepy in the morning. What should I do? (Office worker, 30) You shouldn't push yourself too hard. You should go to bed early. It's probably better not to drink much alcohol. You should do a little exercise every day. Walking is good, too. Please look after yourself.",
+      "questions": [
+        {
+          "prompt": "What is the reader's problem?",
+          "options": [
+            "They can't find a job.",
+            "They feel unwell and are always sleepy.",
+            "They can't sleep at all.",
+            "They have no time to eat."
+          ],
+          "correct": "They feel unwell and are always sleepy.",
+          "explanation": "<ruby>体<rt>からだ</rt></ruby>のちょうしがよくないです。<ruby>朝<rt>あさ</rt></ruby>はいつもねむいです。"
+        },
+        {
+          "prompt": "What does the adviser say about alcohol?",
+          "options": [
+            "Drink a little every night.",
+            "Drink only at weekends.",
+            "Don't drink much.",
+            "It doesn't say."
+          ],
+          "correct": "Don't drink much.",
+          "explanation": "おさけはあまり<ruby>飲<rt>の</rt></ruby>まないほうがいいでしょう。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The reader is a student.",
+          "answer": "false",
+          "explanation": "かいしゃいん: an office worker."
+        },
+        {
+          "type": "gap",
+          "sentence": "___をしないほうがいいですよ。",
+          "answers": [
+            "むり"
+          ],
+          "explanation": "むりをしない: don't push yourself."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence recommends exercise?",
+          "explanation": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>少<rt>すこ</rt></ruby>しうんどうしたほうがいいです。",
+          "paragraph": 2,
+          "sentence": 4
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n4-unit-2-review",
@@ -17999,7 +18498,57 @@
         "correct": "ように",
         "explanation": "A new ability: ようになる."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Blog post",
+      "text": "きのう、<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しいケーキやさんができました。<ruby>店<rt>みせ</rt></ruby>のまどに、<ruby>赤<rt>あか</rt></ruby>いいちごのケーキや、きいろいレモンのケーキがならんでいました。どれもとてもおいしそうでした。わたしはチョコレートケーキを<ruby>買<rt>か</rt></ruby>いました。<ruby>少<rt>すこ</rt></ruby>しあまかったですが、<ruby>味<rt>あじ</rt></ruby>はとてもよかったです。<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>もやさしそうでした。それに、ねだんも<ruby>高<rt>たか</rt></ruby>くなかったです。こんどは<ruby>友<rt>とも</rt></ruby>だちといっしょに<ruby>行<rt>い</rt></ruby>きたいです。",
+      "translation": "Yesterday a new cake shop opened in front of the station. In the shop window there were red strawberry cakes and yellow lemon cakes. They all looked delicious. I bought a chocolate cake. It was a little sweet, but it tasted very good. The staff looked kind, too. Besides, it wasn't expensive. Next time I want to go with a friend.",
+      "questions": [
+        {
+          "prompt": "Where is the new shop?",
+          "options": [
+            "Next to the school",
+            "In front of the station",
+            "Near the writer's home",
+            "Inside the station"
+          ],
+          "correct": "In front of the station",
+          "explanation": "<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しいケーキやさんができました。"
+        },
+        {
+          "prompt": "What did the writer buy?",
+          "options": [
+            "A strawberry cake",
+            "A lemon cake",
+            "A chocolate cake",
+            "Nothing"
+          ],
+          "correct": "A chocolate cake",
+          "explanation": "チョコレートケーキを<ruby>買<rt>か</rt></ruby>いました。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The cake was expensive.",
+          "answer": "false",
+          "explanation": "ねだんも<ruby>高<rt>たか</rt></ruby>くなかったです。"
+        },
+        {
+          "type": "gap",
+          "sentence": "どれもとてもおいし___でした。",
+          "answers": [
+            "そう"
+          ],
+          "explanation": "おいしそう: looked delicious."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence describes the staff?",
+          "explanation": "<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>もやさしそうでした。",
+          "paragraph": 1,
+          "sentence": 6
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n4-unit-3-review",
@@ -19998,7 +20547,61 @@
         "correct": "なら",
         "explanation": "Advice for a plan: なら."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Diary",
+      "text": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>なしけんの<ruby>日<rt>ひ</rt></ruby>でした。でも、<ruby>朝<rt>あさ</rt></ruby>、<ruby>目<rt>め</rt></ruby>ざましがなっても<ruby>起<rt>お</rt></ruby>きられませんでした。<ruby>母<rt>はは</rt></ruby>が<ruby>起<rt>お</rt></ruby>こしてくれましたが、もう<ruby>八時<rt>はちじ</rt></ruby>でした。<ruby>走<rt>はし</rt></ruby>っても、<ruby>九時<rt>くじ</rt></ruby>のしけんには<ruby>間<rt>ま</rt></ruby>にあわないと<ruby>思<rt>おも</rt></ruby>いました。でも、あきらめないで<ruby>駅<rt>えき</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>りました。<ruby>電車<rt>でんしゃ</rt></ruby>のドアが<ruby>開<rt>ひら</rt></ruby>いていて、すぐのれました。しけんにはぎりぎり<ruby>間<rt>ま</rt></ruby>にあいました。いくらねむくても、<ruby>明日<rt>あした</rt></ruby>からは<ruby>早<rt>はや</rt></ruby>くねます。",
+      "translation": "Today was the day of an important exam. But this morning, even though my alarm went off, I couldn't get up. My mother woke me, but it was already eight. I thought that even if I ran, I wouldn't make the nine o'clock exam. But I didn't give up and ran to the station. The train doors were open and I got on straight away. I made the exam just in time. However sleepy I am, from tomorrow I'll go to bed early.",
+      "questions": [
+        {
+          "prompt": "Why did the writer wake up late?",
+          "options": [
+            "The alarm didn't ring.",
+            "The alarm rang, but they didn't get up.",
+            "They were ill.",
+            "Their mother forgot to wake them."
+          ],
+          "correct": "The alarm rang, but they didn't get up.",
+          "explanation": "<ruby>目<rt>め</rt></ruby>ざましがなっても<ruby>起<rt>お</rt></ruby>きられませんでした。"
+        },
+        {
+          "prompt": "Who woke the writer up?",
+          "options": [
+            "Their father",
+            "A friend",
+            "Their mother",
+            "The alarm"
+          ],
+          "correct": "Their mother",
+          "explanation": "<ruby>母<rt>はは</rt></ruby>が<ruby>起<rt>お</rt></ruby>こしてくれました。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer was late for the exam.",
+          "answer": "false",
+          "explanation": "ぎりぎり<ruby>間<rt>ま</rt></ruby>にあいました: just in time."
+        },
+        {
+          "type": "gap",
+          "sentence": "でも、___ないで<ruby>駅<rt>えき</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>りました。",
+          "answers": [
+            "あきらめ"
+          ],
+          "explanation": "あきらめないで: without giving up."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these in order.",
+          "steps": [
+            "The alarm went off",
+            "The writer's mother woke them",
+            "The writer ran to the station",
+            "The writer got on the train"
+          ],
+          "explanation": "<ruby>目<rt>め</rt></ruby>ざまし → <ruby>母<rt>はは</rt></ruby> → <ruby>駅<rt>えき</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>りました → のれました."
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n4-unit-4-review",
@@ -21994,7 +22597,57 @@
         "correct": "<ruby>海<rt>うみ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>こうと<ruby>思<rt>おも</rt></ruby>っています。",
         "explanation": "Volitional + と<ruby>思<rt>おも</rt></ruby>っています."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Blog post",
+      "text": "わたしは<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。<ruby>起<rt>お</rt></ruby>きたあとで、シャワーをあびます。<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べるまえに、はをみがきます。<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>行<rt>い</rt></ruby>くまえに、ニュースを<ruby>読<rt>よ</rt></ruby>みます。<ruby>月曜日<rt>げつようび</rt></ruby>から<ruby>金曜日<rt>きんようび</rt></ruby>まで、<ruby>夕方<rt>ゆうがた</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>まで<ruby>働<rt>はたら</rt></ruby>きます。<ruby>家<rt>いえ</rt></ruby>にかえったあとで、<ruby>夕<rt>ゆう</rt></ruby>ごはんをつくります。<ruby>日曜日<rt>にちようび</rt></ruby>は、つぎの<ruby>週<rt>しゅう</rt></ruby>のじゅんびをします。ねるまえに、かんじの<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>をれんしゅうします。",
+      "translation": "I get up at six every morning. After I get up, I take a shower. Before I eat breakfast, I brush my teeth. Before I go to work, I read the news. From Monday to Friday I work until six in the evening. After I get home, I make dinner. On Sundays I get ready for the next week. Before I go to bed, I practise writing kanji.",
+      "questions": [
+        {
+          "prompt": "What does the writer do right after getting up?",
+          "options": [
+            "Eats breakfast",
+            "Takes a shower",
+            "Reads the news",
+            "Brushes their teeth"
+          ],
+          "correct": "Takes a shower",
+          "explanation": "<ruby>起<rt>お</rt></ruby>きたあとで、シャワーをあびます。"
+        },
+        {
+          "prompt": "What does the writer do on Sundays?",
+          "options": [
+            "Works until six",
+            "Goes out for dinner",
+            "Gets ready for the next week",
+            "Studies all day"
+          ],
+          "correct": "Gets ready for the next week",
+          "explanation": "<ruby>日曜日<rt>にちようび</rt></ruby>は、つぎの<ruby>週<rt>しゅう</rt></ruby>のじゅんびをします。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer eats dinner at a restaurant.",
+          "answer": "false",
+          "explanation": "<ruby>夕<rt>ゆう</rt></ruby>ごはんをつくります: they make it."
+        },
+        {
+          "type": "gap",
+          "sentence": "<ruby>日曜日<rt>にちようび</rt></ruby>は、つぎの<ruby>週<rt>しゅう</rt></ruby>の___をします。",
+          "answers": [
+            "じゅんび"
+          ],
+          "explanation": "じゅんび: preparation."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence says when the writer reads the news?",
+          "explanation": "<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>行<rt>い</rt></ruby>くまえに、ニュースを<ruby>読<rt>よ</rt></ruby>みます。",
+          "paragraph": 1,
+          "sentence": 4
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n4-unit-5-review",
@@ -24014,7 +24667,57 @@
         "correct": "あります",
         "explanation": "Transitive + てある."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Blog post",
+      "text": "<ruby>去年<rt>きょねん</rt></ruby>のお<ruby>正月<rt>しょうがつ</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>たくさん<ruby>食<rt>た</rt></ruby>べて、ぜんぜん<ruby>運動<rt>うんどう</rt></ruby>しませんでした。そして、<ruby>体重<rt>たいじゅう</rt></ruby>が<ruby>三<rt>さん</rt></ruby>キロも<ruby>重<rt>おも</rt></ruby>くなりました。それで、<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>三十分<rt>さんじゅっぷん</rt></ruby><ruby>歩<rt>ある</rt></ruby>きはじめました。ばんごはんも<ruby>少<rt>すく</rt></ruby>なくしました。<ruby>三<rt>さん</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>たって、<ruby>体<rt>からだ</rt></ruby>がかるくなって、<ruby>体重<rt>たいじゅう</rt></ruby>も<ruby>前<rt>まえ</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じになりました。かみもみじかくしました。<ruby>友<rt>とも</rt></ruby>だちは「きゅうにやせたね。げんきになったね」と<ruby>言<rt>い</rt></ruby>いました。",
+      "translation": "Last New Year, I ate a lot every day and didn't exercise at all. As a result, I got three whole kilos heavier. So I started walking for thirty minutes every morning. I made my dinners smaller, too. Three months later, my body felt lighter and my weight was the same as before. I cut my hair short as well. My friend said, \"You've suddenly got thinner. You look healthy!\"",
+      "questions": [
+        {
+          "prompt": "Why did the writer put on weight?",
+          "options": [
+            "They stopped walking.",
+            "They ate a lot and didn't exercise.",
+            "They were ill.",
+            "They ate late at night."
+          ],
+          "correct": "They ate a lot and didn't exercise.",
+          "explanation": "たくさん<ruby>食<rt>た</rt></ruby>べて、ぜんぜん<ruby>運動<rt>うんどう</rt></ruby>しませんでした。"
+        },
+        {
+          "prompt": "How much weight did the writer put on?",
+          "options": [
+            "Five kilos",
+            "One kilo",
+            "Three kilos",
+            "Ten kilos"
+          ],
+          "correct": "Three kilos",
+          "explanation": "<ruby>体重<rt>たいじゅう</rt></ruby>が<ruby>三<rt>さん</rt></ruby>キロも<ruby>重<rt>おも</rt></ruby>くなりました。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer started running every morning.",
+          "answer": "false",
+          "explanation": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>三十分<rt>さんじゅっぷん</rt></ruby><ruby>歩<rt>ある</rt></ruby>きはじめました: walking."
+        },
+        {
+          "type": "gap",
+          "sentence": "かみも___しました。",
+          "answers": [
+            "みじかく"
+          ],
+          "explanation": "みじかくしました: cut it short."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence says the writer's weight went back to normal?",
+          "explanation": "<ruby>体重<rt>たいじゅう</rt></ruby>も<ruby>前<rt>まえ</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じになりました。",
+          "paragraph": 1,
+          "sentence": 5
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n4-unit-6-review",
@@ -26018,7 +26721,56 @@
         "correct": "<ruby>電気<rt>でんき</rt></ruby>がきえています。るすのようです。",
         "explanation": "ようです: your own judgement."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Email",
+      "text": "やまださん\nおつかれさまです。<ruby>今度<rt>こんど</rt></ruby>のかいぎのレポートですが、しめきりは<ruby>金曜日<rt>きんようび</rt></ruby>です。みんなのレポートを<ruby>集<rt>あつ</rt></ruby>めて、<ruby>送<rt>おく</rt></ruby>ってください。レポートは<ruby>二<rt>に</rt></ruby>ページ<ruby>以上<rt>いじょう</rt></ruby>、<ruby>五<rt>ご</rt></ruby>ページ<ruby>以下<rt>いか</rt></ruby>でおねがいします。<ruby>以前<rt>いぜん</rt></ruby><ruby>送<rt>おく</rt></ruby>ったしりょうは<ruby>古<rt>ふる</rt></ruby>いので、つかわないでください。<ruby>新<rt>あたら</rt></ruby>しいしりょうはきのう<ruby>送<rt>おく</rt></ruby>ったので、もうとどいているはずです。もしとどいていなかったら、もう<ruby>一度<rt>いちど</rt></ruby><ruby>送<rt>おく</rt></ruby>ります。かいぎには<ruby>十人<rt>じゅうにん</rt></ruby>ぐらい<ruby>集<rt>あつ</rt></ruby>まるそうです。よろしくおねがいします。\nたなか",
+      "translation": "Yamada, thanks for your hard work. About the reports for the next meeting: the deadline is Friday. Please collect everyone's reports and send them to me. Reports should be at least two pages and no more than five. The materials I sent before are out of date, so please don't use them. I sent the new materials yesterday, so they should have arrived by now. If they haven't, I'll send them again. I hear about ten people will come to the meeting. Thank you. Tanaka",
+      "questions": [
+        {
+          "prompt": "When is the deadline for the reports?",
+          "options": [
+            "Monday",
+            "Friday",
+            "Tomorrow",
+            "The day of the meeting"
+          ],
+          "correct": "Friday",
+          "explanation": "しめきりは<ruby>金曜日<rt>きんようび</rt></ruby>です。"
+        },
+        {
+          "prompt": "How long should a report be?",
+          "options": [
+            "Under two pages",
+            "At least five pages",
+            "Two to five pages",
+            "Exactly ten pages"
+          ],
+          "correct": "Two to five pages",
+          "explanation": "<ruby>二<rt>に</rt></ruby>ページ<ruby>以上<rt>いじょう</rt></ruby>、<ruby>五<rt>ご</rt></ruby>ページ<ruby>以下<rt>いか</rt></ruby>."
+        },
+        {
+          "type": "true-false",
+          "statement": "Tanaka will definitely send the materials again.",
+          "answer": "false",
+          "explanation": "Only if they haven't arrived: もしとどいていなかったら."
+        },
+        {
+          "type": "gap",
+          "sentence": "<ruby>新<rt>あたら</rt></ruby>しいしりょうはきのう<ruby>送<rt>おく</rt></ruby>ったので、もうとどいている___です。",
+          "answers": [
+            "はず"
+          ],
+          "explanation": "はず: should (Tanaka expects it)."
+        },
+        {
+          "type": "true-false",
+          "statement": "About ten people will come to the meeting.",
+          "answer": "true",
+          "explanation": "<ruby>十人<rt>じゅうにん</rt></ruby>ぐらい<ruby>集<rt>あつ</rt></ruby>まるそうです。"
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n4-unit-7-review",
@@ -27999,7 +28751,61 @@
         "correct": "<ruby>言<rt>い</rt></ruby>われる",
         "explanation": "う → われる."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Notice",
+      "text": "<ruby>研究室<rt>けんきゅうしつ</rt></ruby>のみなさんへ\n<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>から、となりのたてもので<ruby>工事<rt>こうじ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります。<ruby>工事<rt>こうじ</rt></ruby>は<ruby>二週間<rt>にしゅうかん</rt></ruby>ぐらいつづくよていです。<ruby>音<rt>おと</rt></ruby>がうるさいかもしれません。その<ruby>間<rt>あいだ</rt></ruby>、かいぎのばしょをさんがいのかいぎしつにかえます。じっけんをする<ruby>人<rt>ひと</rt></ruby>は、<ruby>工場<rt>こうじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>にたのんで、<ruby>工事<rt>こうじ</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてもらってください。また、<ruby>研究室<rt>けんきゅうしつ</rt></ruby>ではしずかにしてほしいです。このことを<ruby>学生<rt>がくせい</rt></ruby>のみなさんにもつたえてほしいです。\nきむら",
+      "translation": "To everyone in the lab: from next Monday, construction work will start in the building next door. It's planned to last about two weeks. It may be noisy. During that time, meetings will move to the meeting room on the third floor. If you're doing an experiment, please ask the factory staff to tell you the work times. Also, I'd like you to keep quiet in the lab. I'd like you to pass this on to the students too. Kimura",
+      "questions": [
+        {
+          "prompt": "What will start next Monday?",
+          "options": [
+            "A new experiment",
+            "Construction work next door",
+            "A meeting",
+            "The students' holiday"
+          ],
+          "correct": "Construction work next door",
+          "explanation": "となりのたてもので<ruby>工事<rt>こうじ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります。"
+        },
+        {
+          "prompt": "How long will it last?",
+          "options": [
+            "About two days",
+            "About a month",
+            "About two weeks",
+            "One week"
+          ],
+          "correct": "About two weeks",
+          "explanation": "<ruby>二週間<rt>にしゅうかん</rt></ruby>ぐらいつづくよていです。"
+        },
+        {
+          "prompt": "Where will meetings be held?",
+          "options": [
+            "In the lab",
+            "In the factory",
+            "In the building next door",
+            "In a meeting room on the third floor"
+          ],
+          "correct": "In a meeting room on the third floor",
+          "explanation": "かいぎのばしょをさんがいのかいぎしつにかえます。"
+        },
+        {
+          "type": "gap",
+          "sentence": "<ruby>研究室<rt>けんきゅうしつ</rt></ruby>では___にしてほしいです。",
+          "answers": [
+            "しずか"
+          ],
+          "explanation": "しずかにしてほしい: I want you to keep quiet."
+        },
+        {
+          "type": "true-false",
+          "statement": "Kimura wants the notice passed on to the students.",
+          "answer": "true",
+          "explanation": "<ruby>学生<rt>がくせい</rt></ruby>のみなさんにもつたえてほしいです。"
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n4-unit-8-review",
@@ -30005,7 +30811,57 @@
         "correct": "なさる",
         "explanation": "する → なさる."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Diary",
+      "text": "せっかくおきなわに<ruby>来<rt>き</rt></ruby>たのに、<ruby>台風<rt>たいふう</rt></ruby>で<ruby>三日間<rt>みっかかん</rt></ruby>ずっと<ruby>雨<rt>あめ</rt></ruby>でした。<ruby>海<rt>うみ</rt></ruby>でおよぐよていでしたが、<ruby>無理<rt>むり</rt></ruby>でした。とてもがっかりしました。ホテルの<ruby>人<rt>ひと</rt></ruby>が、<ruby>無料<rt>むりょう</rt></ruby>で<ruby>水族館<rt>すいぞくかん</rt></ruby>のチケットをくれました。<ruby>水族館<rt>すいぞくかん</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きくて、<ruby>一回<rt>いっかい</rt></ruby>ではぜんぶ<ruby>回<rt>まわ</rt></ruby>れませんでした。<ruby>雨<rt>あめ</rt></ruby>なのに、<ruby>人<rt>ひと</rt></ruby>がたくさんいました。<ruby>帰<rt>かえ</rt></ruby>る<ruby>日<rt>ひ</rt></ruby>は、きゅうにいい<ruby>天気<rt>てんき</rt></ruby>になりました。ざんねんでしたが、<ruby>来年<rt>らいねん</rt></ruby>もう<ruby>一回<rt>いっかい</rt></ruby><ruby>来<rt>き</rt></ruby>たいです。",
+      "translation": "I'd made the effort to come to Okinawa, but because of a typhoon it rained for three days straight. I'd planned to swim in the sea, but it was impossible. I was really disappointed. The hotel staff gave me free tickets to the aquarium. The aquarium was big, and I couldn't see it all in one visit. Even though it was raining, there were lots of people. On the day I went home, the weather suddenly turned nice. It was a shame, but I want to come again next year.",
+      "questions": [
+        {
+          "prompt": "Why couldn't the writer swim in the sea?",
+          "options": [
+            "The sea was too cold.",
+            "A typhoon brought days of rain.",
+            "The beach was closed.",
+            "They were ill."
+          ],
+          "correct": "A typhoon brought days of rain.",
+          "explanation": "<ruby>台風<rt>たいふう</rt></ruby>で<ruby>三日間<rt>みっかかん</rt></ruby>ずっと<ruby>雨<rt>あめ</rt></ruby>でした。"
+        },
+        {
+          "prompt": "What did the hotel give the writer?",
+          "options": [
+            "A free room",
+            "An umbrella",
+            "Free aquarium tickets",
+            "A free meal"
+          ],
+          "correct": "Free aquarium tickets",
+          "explanation": "<ruby>無料<rt>むりょう</rt></ruby>で<ruby>水族館<rt>すいぞくかん</rt></ruby>のチケットをくれました。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The aquarium was empty because of the rain.",
+          "answer": "false",
+          "explanation": "<ruby>雨<rt>あめ</rt></ruby>なのに、<ruby>人<rt>ひと</rt></ruby>がたくさんいました。"
+        },
+        {
+          "type": "gap",
+          "sentence": "とても___しました。",
+          "answers": [
+            "がっかり"
+          ],
+          "explanation": "がっかりしました: was disappointed."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence says the weather changed?",
+          "explanation": "<ruby>帰<rt>かえ</rt></ruby>る<ruby>日<rt>ひ</rt></ruby>は、きゅうにいい<ruby>天気<rt>てんき</rt></ruby>になりました。",
+          "paragraph": 1,
+          "sentence": 7
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n4-unit-9-review",
@@ -32016,7 +32872,61 @@
         "correct": "つもり",
         "explanation": "V-る つもりです."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Letter",
+      "text": "<ruby>先生<rt>せんせい</rt></ruby>、おげんきですか。<ruby>大学<rt>だいがく</rt></ruby>を<ruby>卒業<rt>そつぎょう</rt></ruby>して<ruby>以来<rt>いらい</rt></ruby>、ずっとれんらくできなくて、すみません。じつは、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>に<ruby>結婚<rt>けっこん</rt></ruby>して、おおさかに<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しました。それ<ruby>以来<rt>いらい</rt></ruby>、<ruby>毎日<rt>まいにち</rt></ruby>いそがしくすごしています。<ruby>先月<rt>せんげつ</rt></ruby>、ひどいかぜを<ruby>引<rt>ひ</rt></ruby>いて、<ruby>一週間<rt>いっしゅうかん</rt></ruby><ruby>入院<rt>にゅういん</rt></ruby>しましたが、もう<ruby>退院<rt>たいいん</rt></ruby>してげんきです。けんさのけっかも<ruby>問題<rt>もんだい</rt></ruby>ありませんでした。おっとは「ちゃんとなおってからでないと、<ruby>仕事<rt>しごと</rt></ruby>に<ruby>行<rt>い</rt></ruby>ってはだめだ」と<ruby>言<rt>い</rt></ruby>って、しんぱいしてくれます。<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>行<rt>い</rt></ruby>くので、ぜひお<ruby>会<rt>あ</rt></ruby>いしたいです。",
+      "translation": "Dear Professor, how are you? I'm sorry I haven't been in touch ever since I graduated. The truth is, last spring I got married and moved to Osaka. Ever since then I've been busy every day. Last month I caught a bad cold and was in hospital for a week, but I've been discharged and I'm well now. My test results were fine too. My husband worries about me and says I mustn't go to work until I'm properly better. I'm coming to Tokyo next month, so I'd love to see you.",
+      "questions": [
+        {
+          "prompt": "What happened last spring?",
+          "options": [
+            "The writer graduated.",
+            "The writer got married and moved to Osaka.",
+            "The writer went into hospital.",
+            "The writer moved to Tokyo."
+          ],
+          "correct": "The writer got married and moved to Osaka.",
+          "explanation": "<ruby>去年<rt>きょねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>に<ruby>結婚<rt>けっこん</rt></ruby>して、おおさかに<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しました。"
+        },
+        {
+          "prompt": "Why was the writer in hospital?",
+          "options": [
+            "An accident",
+            "Too much work",
+            "A bad cold",
+            "A test"
+          ],
+          "correct": "A bad cold",
+          "explanation": "ひどいかぜを<ruby>引<rt>ひ</rt></ruby>いて、<ruby>一週間<rt>いっしゅうかん</rt></ruby><ruby>入院<rt>にゅういん</rt></ruby>しました。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer is still in hospital.",
+          "answer": "false",
+          "explanation": "もう<ruby>退院<rt>たいいん</rt></ruby>してげんきです。"
+        },
+        {
+          "type": "gap",
+          "sentence": "けんさの___も<ruby>問題<rt>もんだい</rt></ruby>ありませんでした。",
+          "answers": [
+            "けっか"
+          ],
+          "explanation": "けっか: results."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these in the order they happened.",
+          "steps": [
+            "Graduated from university",
+            "Got married",
+            "Went into hospital",
+            "Will visit Tokyo"
+          ],
+          "explanation": "<ruby>卒業<rt>そつぎょう</rt></ruby> → <ruby>去年<rt>きょねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby> → <ruby>先月<rt>せんげつ</rt></ruby> → <ruby>来月<rt>らいげつ</rt></ruby>."
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n3-unit-1-review",
@@ -34028,7 +34938,57 @@
         "correct": "ため",
         "explanation": "A formal cause: ため."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Advice column",
+      "text": "そうだんです。<ruby>会社<rt>かいしゃ</rt></ruby>のせんぱいが、いつも<ruby>自分<rt>じぶん</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>をわたしに<ruby>頼<rt>たの</rt></ruby>みます。<ruby>断<rt>ことわ</rt></ruby>りたいのですが、せんぱいなので、<ruby>断<rt>ことわ</rt></ruby>るわけにはいきません。<ruby>先週<rt>せんしゅう</rt></ruby>も、<ruby>友<rt>とも</rt></ruby>だちと<ruby>約束<rt>やくそく</rt></ruby>があったのに、ざんぎょうをしなければなりませんでした。どうすればいいでしょうか。\nせんぱいがあなたに<ruby>頼<rt>たよ</rt></ruby>るのは、あなたをしんらいしているからでしょう。でも、<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>引<rt>ひ</rt></ruby>きうけるわけにはいきません。あなたにも<ruby>自分<rt>じぶん</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>と<ruby>責任<rt>せきにん</rt></ruby>があります。<ruby>友<rt>とも</rt></ruby>だちとの<ruby>約束<rt>やくそく</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ることも<ruby>大切<rt>たいせつ</rt></ruby>です。「<ruby>今日<rt>きょう</rt></ruby>はできませんが、<ruby>明日<rt>あした</rt></ruby>ならできます」と<ruby>言<rt>い</rt></ruby>ってみてはどうでしょうか。ていねいに<ruby>話<rt>はな</rt></ruby>せば、せんぱいがおこるわけがありません。",
+      "translation": "I need advice. A senior colleague at work always asks me to do his work. I want to say no, but as he's my senior, I can't just refuse. Last week, too, I had plans with a friend but had to work overtime. What should I do? Your senior relies on you probably because he trusts you. But you can't just take on everything. You have your own work and responsibilities. Keeping your promises to friends matters too. Why not try saying, \"I can't today, but I can tomorrow\"? If you speak politely, there's no way he'll get angry.",
+      "questions": [
+        {
+          "prompt": "What is the writer's problem?",
+          "options": [
+            "Their friends cancel plans.",
+            "A senior colleague keeps giving them his work.",
+            "Their boss is angry with them.",
+            "They don't have enough work."
+          ],
+          "correct": "A senior colleague keeps giving them his work.",
+          "explanation": "せんぱいが、いつも<ruby>自分<rt>じぶん</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>をわたしに<ruby>頼<rt>たの</rt></ruby>みます。"
+        },
+        {
+          "prompt": "Why does the senior rely on the writer, according to the answer?",
+          "options": [
+            "He is lazy.",
+            "He is ill.",
+            "He trusts the writer.",
+            "He doesn't like the writer."
+          ],
+          "correct": "He trusts the writer.",
+          "explanation": "あなたをしんらいしているからでしょう。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The adviser says the writer should do all the work.",
+          "answer": "false",
+          "explanation": "<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>引<rt>ひ</rt></ruby>きうけるわけにはいきません。"
+        },
+        {
+          "type": "gap",
+          "sentence": "___に<ruby>話<rt>はな</rt></ruby>せば、せんぱいがおこるわけがありません。",
+          "answers": [
+            "ていねい"
+          ],
+          "explanation": "ていねいに: politely."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence suggests what the writer could say?",
+          "explanation": "「<ruby>今日<rt>きょう</rt></ruby>はできませんが、<ruby>明日<rt>あした</rt></ruby>ならできます」と<ruby>言<rt>い</rt></ruby>ってみては.",
+          "paragraph": 2,
+          "sentence": 5
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n3-unit-2-review",
@@ -36036,7 +36996,61 @@
         "correct": "<ruby>書<rt>か</rt></ruby>かせる",
         "explanation": "Group 1: V-a + せる."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Essay",
+      "text": "<ruby>高校<rt>こうこう</rt></ruby>のとき、わたしはテニス<ruby>部<rt>ぶ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っていました。<ruby>一年生<rt>いちねんせい</rt></ruby>のときは、<ruby>先輩<rt>せんぱい</rt></ruby>にいろいろなことをさせられました。<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>に<ruby>来<rt>こ</rt></ruby>させられて、コートの<ruby>掃除<rt>そうじ</rt></ruby>をさせられました。<ruby>練習<rt>れんしゅう</rt></ruby>のあとは、ボールを<ruby>片付<rt>かたづ</rt></ruby>けさせられました。<ruby>一時間<rt>いちじかん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>待<rt>ま</rt></ruby>たされることもありました。そのときは、いやいややっていました。でも、<ruby>二年生<rt>にねんせい</rt></ruby>になって<ruby>後輩<rt>こうはい</rt></ruby>ができたとき、<ruby>気<rt>き</rt></ruby>が<ruby>付<rt>つ</rt></ruby>きました。<ruby>掃除<rt>そうじ</rt></ruby>や<ruby>片付<rt>かたづ</rt></ruby>けをしたおかげで、どうぐを<ruby>大切<rt>たいせつ</rt></ruby>にすることを<ruby>学<rt>まな</rt></ruby>んだのです。<ruby>今<rt>いま</rt></ruby>は、あのぶかつのけいけんにかんしゃしています。",
+      "translation": "In high school I was in the tennis club. In my first year, the older students made me do all sorts of things. I was made to come at seven every morning and clean the court. After practice, I was made to put the balls away. Sometimes I was kept waiting for over an hour. At the time, I did it all reluctantly. But in my second year, when I had juniors of my own, I realised something. Thanks to all that cleaning and tidying, I had learned to take care of my equipment. Now I'm grateful for my time in that club.",
+      "questions": [
+        {
+          "prompt": "What time did the writer have to arrive in the mornings?",
+          "options": [
+            "Six o'clock",
+            "Seven o'clock",
+            "Eight o'clock",
+            "Nine o'clock"
+          ],
+          "correct": "Seven o'clock",
+          "explanation": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>に<ruby>来<rt>こ</rt></ruby>させられて."
+        },
+        {
+          "prompt": "What did the writer realise later?",
+          "options": [
+            "Their seniors were unkind.",
+            "Tennis was not for them.",
+            "They had learned to take care of their equipment.",
+            "Cleaning was a waste of time."
+          ],
+          "correct": "They had learned to take care of their equipment.",
+          "explanation": "どうぐを<ruby>大切<rt>たいせつ</rt></ruby>にすることを<ruby>学<rt>まな</rt></ruby>んだのです。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer enjoyed the cleaning at the time.",
+          "answer": "false",
+          "explanation": "いやいややっていました: reluctantly."
+        },
+        {
+          "type": "gap",
+          "sentence": "そのときは、___やっていました。",
+          "answers": [
+            "いやいや"
+          ],
+          "explanation": "いやいや: reluctantly."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these in order.",
+          "steps": [
+            "Joined the tennis club",
+            "Was made to clean the court",
+            "Had juniors of their own",
+            "Realised what they had learned"
+          ],
+          "explanation": "<ruby>一年生<rt>いちねんせい</rt></ruby> → <ruby>掃除<rt>そうじ</rt></ruby> → <ruby>二年生<rt>にねんせい</rt></ruby> → <ruby>気<rt>き</rt></ruby>が<ruby>付<rt>つ</rt></ruby>きました."
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n3-unit-3-review",
@@ -38046,7 +39060,60 @@
         "correct": "ほど",
         "explanation": "The more: ば〜ほど."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "News article",
+      "text": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>市<rt>し</rt></ruby>の<ruby>高校<rt>こうこう</rt></ruby>やきゅう<ruby>大会<rt>たいかい</rt></ruby>の<ruby>決勝<rt>けっしょう</rt></ruby>しあいがありました。<ruby>去年<rt>きょねん</rt></ruby><ruby>一回<rt>いっかい</rt></ruby>も<ruby>勝<rt>か</rt></ruby>てなかった<ruby>北高校<rt>きたこうこう</rt></ruby>が、<ruby>強<rt>つよ</rt></ruby>いチームに<ruby>三<rt>さん</rt></ruby><ruby>対<rt>たい</rt></ruby><ruby>二<rt>に</rt></ruby>で<ruby>勝<rt>か</rt></ruby>ちました。<ruby>北高校<rt>きたこうこう</rt></ruby>には、<ruby>去年<rt>きょねん</rt></ruby>は<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>九人<rt>きゅうにん</rt></ruby>さえいませんでした。でも、<ruby>今年<rt>ことし</rt></ruby>はやきゅう<ruby>部<rt>ぶ</rt></ruby>だけでなく、<ruby>水泳部<rt>すいえいぶ</rt></ruby>やサッカー<ruby>部<rt>ぶ</rt></ruby>のせいともさんかしてくれました。かんとくは「<ruby>勝<rt>か</rt></ruby>っても<ruby>負<rt>ま</rt></ruby>けても、みんなで<ruby>楽<rt>たの</rt></ruby>しむことが<ruby>大切<rt>たいせつ</rt></ruby>だ」と<ruby>話<rt>はな</rt></ruby>しました。<ruby>選手<rt>せんしゅ</rt></ruby>たちは、<ruby>来週<rt>らいしゅう</rt></ruby>みんなで<ruby>遊園地<rt>ゆうえんち</rt></ruby>に<ruby>遊<rt>あそ</rt></ruby>びに<ruby>行<rt>い</rt></ruby>くそうです。",
+      "translation": "Yesterday the final of the city's high school baseball tournament took place. Kita High School, which didn't win a single game last year, beat a strong team 3–2. Last year Kita High didn't even have nine players. But this year, not only the baseball club but students from the swimming and football clubs joined in. The coach said, \"Win or lose, what matters is enjoying it together.\" The players are apparently going to an amusement park together next week.",
+      "questions": [
+        {
+          "prompt": "What was the score of the final?",
+          "options": [
+            "2–1",
+            "3–2",
+            "9–3",
+            "3–3"
+          ],
+          "correct": "3–2",
+          "explanation": "<ruby>三<rt>さん</rt></ruby><ruby>対<rt>たい</rt></ruby><ruby>二<rt>に</rt></ruby>で<ruby>勝<rt>か</rt></ruby>ちました。"
+        },
+        {
+          "prompt": "Who joined the team this year?",
+          "options": [
+            "Only baseball club members",
+            "Teachers",
+            "Students from other clubs as well",
+            "Players from another school"
+          ],
+          "correct": "Students from other clubs as well",
+          "explanation": "やきゅう<ruby>部<rt>ぶ</rt></ruby>だけでなく、<ruby>水泳部<rt>すいえいぶ</rt></ruby>やサッカー<ruby>部<rt>ぶ</rt></ruby>のせいとも."
+        },
+        {
+          "type": "true-false",
+          "statement": "Last year the team didn't even have nine players.",
+          "answer": "true",
+          "explanation": "<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>九人<rt>きゅうにん</rt></ruby>さえいませんでした。"
+        },
+        {
+          "prompt": "Where will the players go next week?",
+          "options": [
+            "An amusement park",
+            "A swimming pool",
+            "Another tournament",
+            "A football match"
+          ],
+          "correct": "An amusement park",
+          "explanation": "<ruby>遊園地<rt>ゆうえんち</rt></ruby>に<ruby>遊<rt>あそ</rt></ruby>びに<ruby>行<rt>い</rt></ruby>くそうです。"
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence gives the coach's view?",
+          "explanation": "<ruby>勝<rt>か</rt></ruby>っても<ruby>負<rt>ま</rt></ruby>けても、みんなで<ruby>楽<rt>たの</rt></ruby>しむことが<ruby>大切<rt>たいせつ</rt></ruby>だ.",
+          "paragraph": 1,
+          "sentence": 5
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n3-unit-4-review",
@@ -40054,7 +41121,55 @@
         "correct": "ばかり",
         "explanation": "Nothing but: てばかりいる."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Magazine article",
+      "text": "「もったいない」という<ruby>言葉<rt>ことば</rt></ruby>を<ruby>知<rt>し</rt></ruby>っていますか。もったいないというのは、まだ<ruby>使<rt>つか</rt></ruby>えるものをむだにするのはざんねんだ、という<ruby>意味<rt>いみ</rt></ruby>です。ケニアのワンガリ・マータイさんは、この<ruby>言葉<rt>ことば</rt></ruby>を<ruby>世界<rt>せかい</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>めました。ある<ruby>記事<rt>きじ</rt></ruby>によると、マータイさんは<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たときにこの<ruby>単語<rt>たんご</rt></ruby>に<ruby>出会<rt>であ</rt></ruby>い、とても<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>ったそうです。<ruby>今<rt>いま</rt></ruby>では、かんきょうを<ruby>大切<rt>たいせつ</rt></ruby>にする<ruby>心<rt>こころ</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>す<ruby>言葉<rt>ことば</rt></ruby>として、<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>使<rt>つか</rt></ruby>われています。わたしも<ruby>日記<rt>にっき</rt></ruby>に、<ruby>毎日<rt>まいにち</rt></ruby><ruby>一<rt>ひと</rt></ruby>つ「もったいない」ことを<ruby>書<rt>か</rt></ruby>くようにしています。",
+      "translation": "Do you know the word mottainai? Mottainai means that it's a shame to waste something that can still be used. Wangari Maathai of Kenya spread this word around the world. According to one article, she came across the word when she visited Japan and liked it very much. Now it's used all over the world as a word that shows care for the environment. I make a point of writing one mottainai thing in my diary every day, too.",
+      "questions": [
+        {
+          "prompt": "What does もったいない mean?",
+          "options": [
+            "It's important to buy new things.",
+            "It's a shame to waste something still usable.",
+            "It's polite to say thank you.",
+            "It's too expensive."
+          ],
+          "correct": "It's a shame to waste something still usable.",
+          "explanation": "まだ<ruby>使<rt>つか</rt></ruby>えるものをむだにするのはざんねんだ、という<ruby>意味<rt>いみ</rt></ruby>です。"
+        },
+        {
+          "prompt": "Who spread the word around the world?",
+          "options": [
+            "A Japanese teacher",
+            "The writer",
+            "Wangari Maathai",
+            "A magazine"
+          ],
+          "correct": "Wangari Maathai",
+          "explanation": "ワンガリ・マータイさんは、この<ruby>言葉<rt>ことば</rt></ruby>を<ruby>世界<rt>せかい</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>めました。"
+        },
+        {
+          "type": "true-false",
+          "statement": "Maathai first heard the word in Kenya.",
+          "answer": "false",
+          "explanation": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たときにこの<ruby>単語<rt>たんご</rt></ruby>に<ruby>出会<rt>であ</rt></ruby>い: she met it in Japan."
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer writes one もったいない thing in a diary every day.",
+          "answer": "true",
+          "explanation": "<ruby>日記<rt>にっき</rt></ruby>に、<ruby>毎日<rt>まいにち</rt></ruby><ruby>一<rt>ひと</rt></ruby>つ「もったいない」ことを<ruby>書<rt>か</rt></ruby>く."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence explains what the word means?",
+          "explanation": "もったいないというのは、〜という<ruby>意味<rt>いみ</rt></ruby>です。",
+          "paragraph": 1,
+          "sentence": 2
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n3-unit-5-review",
@@ -42064,7 +43179,55 @@
         "correct": "おそれ",
         "explanation": "There is a risk: おそれがある."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Opinion column",
+      "text": "<ruby>百年後<rt>ひゃくねんご</rt></ruby>の<ruby>未来<rt>みらい</rt></ruby>を<ruby>想像<rt>そうぞう</rt></ruby>してみよう。ロボットが<ruby>家事<rt>かじ</rt></ruby>をして、<ruby>車<rt>くるま</rt></ruby>は<ruby>空<rt>そら</rt></ruby>を<ruby>飛<rt>と</rt></ruby>んでいるかもしれない。むかしの<ruby>人<rt>ひと</rt></ruby>が<ruby>不可能<rt>ふかのう</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>っていたことが、<ruby>今<rt>いま</rt></ruby>では<ruby>可能<rt>かのう</rt></ruby>になっている。だから、<ruby>今<rt>いま</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>も、きっとじつげんするに<ruby>違<rt>ちが</rt></ruby>いない。しかし、わたしには<ruby>一<rt>ひと</rt></ruby>つ<ruby>疑問<rt>ぎもん</rt></ruby>がある。ぎじゅつがすすめば、<ruby>人間<rt>にんげん</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>幸<rt>しあわ</rt></ruby>せになるのだろうか。きかいに<ruby>頼<rt>たよ</rt></ruby>ってばかりいると、<ruby>考<rt>かんが</rt></ruby>えるのうりょくがよわくなるのではないだろうか。<ruby>理想<rt>りそう</rt></ruby>の<ruby>未来<rt>みらい</rt></ruby>とは、べんりなだけでなく、<ruby>人<rt>ひと</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>で<ruby>考<rt>かんが</rt></ruby>えられる<ruby>世界<rt>せかい</rt></ruby>なのではないだろうか。",
+      "translation": "Let's imagine the future a hundred years from now. Robots may do the housework, and cars may fly through the sky. Things people once thought impossible are possible today. So today's predictions will surely come true too. But I have one doubt. If technology advances, will people really become happier? If we rely on machines all the time, won't our ability to think grow weaker? Isn't the ideal future one that is not only convenient, but where people can still think for themselves?",
+      "questions": [
+        {
+          "prompt": "What might cars do in the future, according to the writer?",
+          "options": [
+            "Drive themselves only at night",
+            "Fly through the sky",
+            "Disappear",
+            "Become cheaper"
+          ],
+          "correct": "Fly through the sky",
+          "explanation": "<ruby>車<rt>くるま</rt></ruby>は<ruby>空<rt>そら</rt></ruby>を<ruby>飛<rt>と</rt></ruby>んでいるかもしれない。"
+        },
+        {
+          "prompt": "What is the writer's worry?",
+          "options": [
+            "Robots will be too expensive.",
+            "Technology will stop advancing.",
+            "Relying on machines may weaken our ability to think.",
+            "Cars will be dangerous."
+          ],
+          "correct": "Relying on machines may weaken our ability to think.",
+          "explanation": "<ruby>考<rt>かんが</rt></ruby>えるのうりょくがよわくなるのではないだろうか。"
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer thinks technology always makes people happy.",
+          "answer": "false",
+          "explanation": "<ruby>人間<rt>にんげん</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>幸<rt>しあわ</rt></ruby>せになるのだろうか: the writer doubts it."
+        },
+        {
+          "type": "true-false",
+          "statement": "The writer works as a scientist.",
+          "answer": "not given",
+          "explanation": "The column never says what the writer does."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence describes the writer's ideal future?",
+          "explanation": "<ruby>理想<rt>りそう</rt></ruby>の<ruby>未来<rt>みらい</rt></ruby>とは、〜<ruby>世界<rt>せかい</rt></ruby>なのではないだろうか。",
+          "paragraph": 1,
+          "sentence": 8
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n3-unit-6-review",
@@ -44075,7 +45238,55 @@
         "correct": "と",
         "explanation": "I hope: 〜といいな."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "Chat messages",
+      "text": "<ruby>母<rt>はは</rt></ruby>：<ruby>今日<rt>きょう</rt></ruby>はおそくなるね。ばんごはんはれいぞうこにあるから、<ruby>温<rt>あたた</rt></ruby>めて<ruby>食<rt>た</rt></ruby>べていいよ。\nたろう：ありがとう。でも、<ruby>宿題<rt>しゅくだい</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いから、<ruby>先<rt>さき</rt></ruby>にやらなくちゃ。\n<ruby>母<rt>はは</rt></ruby>：えらいね。<ruby>食<rt>た</rt></ruby>べたら、お<ruby>皿<rt>さら</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>ってね。\nたろう：うん。ゴミは？\n<ruby>母<rt>はは</rt></ruby>：<ruby>明日<rt>あした</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby><ruby>出<rt>だ</rt></ruby>さなきゃいけないから、げんかんにおいておいて。あ、<ruby>雨<rt>あめ</rt></ruby>がふりそうだから、<ruby>窓<rt>まど</rt></ruby>を<ruby>閉<rt>し</rt></ruby>めてね。\nたろう：もう<ruby>閉<rt>し</rt></ruby>めたよ。\n<ruby>母<rt>はは</rt></ruby>：ありがとう。<ruby>夜<rt>よる</rt></ruby>おそくまでゲームしちゃだめだよ。\nたろう：はいはい。",
+      "translation": "Mum: I'll be late today. Dinner's in the fridge, so you can heat it up and eat. Taro: Thanks. But I've got loads of homework, so I need to do that first. Mum: Good for you. When you've eaten, wash the plates, OK? Taro: Yeah. What about the rubbish? Mum: It has to go out tomorrow morning, so leave it by the front door. Oh, it looks like rain, so close the windows. Taro: I already have. Mum: Thanks. And no games until late at night. Taro: Yes, yes.",
+      "questions": [
+        {
+          "prompt": "Where is Taro's dinner?",
+          "options": [
+            "On the table",
+            "In the fridge",
+            "At a restaurant",
+            "Mum will bring it"
+          ],
+          "correct": "In the fridge",
+          "explanation": "ばんごはんはれいぞうこにある."
+        },
+        {
+          "prompt": "What will Taro do first?",
+          "options": [
+            "Eat dinner",
+            "Wash the plates",
+            "His homework",
+            "Play games"
+          ],
+          "correct": "His homework",
+          "explanation": "<ruby>宿題<rt>しゅくだい</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いから、<ruby>先<rt>さき</rt></ruby>にやらなくちゃ。"
+        },
+        {
+          "type": "true-false",
+          "statement": "Taro had already closed the windows.",
+          "answer": "true",
+          "explanation": "もう<ruby>閉<rt>し</rt></ruby>めたよ。"
+        },
+        {
+          "type": "true-false",
+          "statement": "Mum says Taro may play games late.",
+          "answer": "false",
+          "explanation": "<ruby>夜<rt>よる</rt></ruby>おそくまでゲームしちゃだめだよ。"
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which message says where to put the rubbish?",
+          "explanation": "げんかんにおいておいて: leave it by the front door.",
+          "paragraph": 5,
+          "sentence": 1
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n3-unit-7-review",
@@ -46082,7 +47293,60 @@
         "correct": "にしては",
         "explanation": "For a first try: にしては."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "News article",
+      "text": "<ruby>先週<rt>せんしゅう</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>にもかかわらず、しみんマラソンに<ruby>三千人<rt>さんぜんにん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>しました。<ruby>今年<rt>ことし</rt></ruby>は、<ruby>十<rt>じゅっ</rt></ruby>キロのコースに<ruby>加<rt>くわ</rt></ruby>えて、<ruby>子<rt>こ</rt></ruby>どものための<ruby>三<rt>さん</rt></ruby>キロのコースもできました。<ruby>優勝<rt>ゆうしょう</rt></ruby>したのは、<ruby>会社員<rt>かいしゃいん</rt></ruby>の<ruby>山本<rt>やまもと</rt></ruby>さんです。<ruby>山本<rt>やまもと</rt></ruby>さんは<ruby>毎日<rt>まいにち</rt></ruby><ruby>残業<rt>ざんぎょう</rt></ruby>があるにもかかわらず、<ruby>朝<rt>あさ</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて<ruby>練習<rt>れんしゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けてきました。「<ruby>走<rt>はし</rt></ruby>っても<ruby>走<rt>はし</rt></ruby>ってもはやくならないじきもありましたが、<ruby>努力<rt>どりょく</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けた<ruby>結果<rt>けっか</rt></ruby>です」と<ruby>話<rt>はな</rt></ruby>しました。<ruby>賞<rt>しょう</rt></ruby>として、じもとの<ruby>果物<rt>くだもの</rt></ruby>が<ruby>一年分<rt>いちねんぶん</rt></ruby>おくられました。<ruby>最後<rt>さいご</rt></ruby>まで<ruby>会場<rt>かいじょう</rt></ruby>に<ruby>残<rt>のこ</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>大<rt>おお</rt></ruby>きなはくしゅを<ruby>送<rt>おく</rt></ruby>りました。",
+      "translation": "Last Sunday, despite the rain, more than three thousand people took part in the city marathon. This year, as well as the ten-kilometre course, there was a new three-kilometre course for children. The winner was Yamamoto, an office worker. Despite working overtime every day, Yamamoto kept training, getting up at five every morning. \"There were times when however much I ran, I didn't get faster, but this is the result of keeping up the effort,\" Yamamoto said. As a prize, Yamamoto received a year's supply of local fruit. The people who stayed at the venue until the end gave a big round of applause.",
+      "questions": [
+        {
+          "prompt": "How many people took part?",
+          "options": [
+            "About 300",
+            "More than 3,000",
+            "Exactly 1,000",
+            "Fewer than 3,000"
+          ],
+          "correct": "More than 3,000",
+          "explanation": "<ruby>三千人<rt>さんぜんにん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>しました。"
+        },
+        {
+          "prompt": "What was new this year?",
+          "options": [
+            "A ten-kilometre course",
+            "A night race",
+            "A three-kilometre course for children",
+            "A prize of money"
+          ],
+          "correct": "A three-kilometre course for children",
+          "explanation": "<ruby>子<rt>こ</rt></ruby>どものための<ruby>三<rt>さん</rt></ruby>キロのコースもできました。"
+        },
+        {
+          "prompt": "What did the winner receive?",
+          "options": [
+            "A new pair of shoes",
+            "A trip abroad",
+            "Some money",
+            "A year's supply of local fruit"
+          ],
+          "correct": "A year's supply of local fruit",
+          "explanation": "<ruby>賞<rt>しょう</rt></ruby>として、じもとの<ruby>果物<rt>くだもの</rt></ruby>が<ruby>一年分<rt>いちねんぶん</rt></ruby>."
+        },
+        {
+          "type": "true-false",
+          "statement": "Yamamoto is a professional runner.",
+          "answer": "false",
+          "explanation": "<ruby>会社員<rt>かいしゃいん</rt></ruby>: an office worker."
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence shows Yamamoto trained despite being busy?",
+          "explanation": "<ruby>残業<rt>ざんぎょう</rt></ruby>があるにもかかわらず、<ruby>朝<rt>あさ</rt></ruby><ruby>五時<rt>ごじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて<ruby>練習<rt>れんしゅう</rt></ruby>.",
+          "paragraph": 1,
+          "sentence": 4
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n3-unit-8-review",
@@ -48088,7 +49352,60 @@
         "correct": "いただき",
         "explanation": "Humbly do: させていただく."
       }
-    ]
+    ],
+    "reading": {
+      "genre": "News article",
+      "text": "<ruby>政府<rt>せいふ</rt></ruby>は<ruby>昨日<rt>きのう</rt></ruby>、<ruby>去年<rt>きょねん</rt></ruby><ruby>日本<rt>にほん</rt></ruby>をおとずれた<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>観光客<rt>かんこうきゃく</rt></ruby>が、その<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>とし</rt></ruby>より<ruby>大<rt>おお</rt></ruby>きく<ruby>増<rt>ふ</rt></ruby>えたと<ruby>発表<rt>はっぴょう</rt></ruby>した。<ruby>円<rt>えん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなったことから、<ruby>日本<rt>にほん</rt></ruby>への<ruby>旅行<rt>りょこう</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなったためとされる。<ruby>首都<rt>しゅと</rt></ruby><ruby>東京<rt>とうきょう</rt></ruby>だけでなく、<ruby>地方<rt>ちほう</rt></ruby>をおとずれる<ruby>人<rt>ひと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>く、<ruby>地方<rt>ちほう</rt></ruby>の<ruby>経済<rt>けいざい</rt></ruby>にとってよいニュースである。<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>観光地<rt>かんこうち</rt></ruby>では、ごみや<ruby>交通<rt>こうつう</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えている。<ruby>首相<rt>しゅしょう</rt></ruby>は<ruby>記者会見<rt>きしゃかいけん</rt></ruby>で「<ruby>観光客<rt>かんこうきゃく</rt></ruby>と<ruby>住民<rt>じゅうみん</rt></ruby>が<ruby>気持<rt>きも</rt></ruby>ちよくすごせるよう、じもととそうだんしながらたいさくをすすめたい」とのべた。",
+      "translation": "The government announced yesterday that the number of foreign tourists who visited Japan last year rose sharply compared with the year before. This is said to be because the weaker yen made travel to Japan cheaper. Many visitors go not only to the capital, Tokyo, but also to the regions, which is good news for regional economies. On the other hand, problems with rubbish and traffic are increasing at tourist spots. At a press conference, the prime minister said, \"We want to take measures, in consultation with local communities, so that both tourists and residents can be comfortable.\"",
+      "questions": [
+        {
+          "prompt": "What did the government announce?",
+          "options": [
+            "Fewer tourists came last year.",
+            "Many more foreign tourists visited last year.",
+            "Travel to Japan became more expensive.",
+            "Tokyo will limit tourists."
+          ],
+          "correct": "Many more foreign tourists visited last year.",
+          "explanation": "<ruby>外国人<rt>がいこくじん</rt></ruby><ruby>観光客<rt>かんこうきゃく</rt></ruby>が〜<ruby>大<rt>おお</rt></ruby>きく<ruby>増<rt>ふ</rt></ruby>えたと<ruby>発表<rt>はっぴょう</rt></ruby>した。"
+        },
+        {
+          "prompt": "Why did the number rise, according to the article?",
+          "options": [
+            "New airports opened.",
+            "Hotels became free.",
+            "The weaker yen made travel cheaper.",
+            "The weather was good."
+          ],
+          "correct": "The weaker yen made travel cheaper.",
+          "explanation": "<ruby>円<rt>えん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなったことから."
+        },
+        {
+          "type": "true-false",
+          "statement": "Only Tokyo has more visitors.",
+          "answer": "false",
+          "explanation": "<ruby>首都<rt>しゅと</rt></ruby><ruby>東京<rt>とうきょう</rt></ruby>だけでなく、<ruby>地方<rt>ちほう</rt></ruby>をおとずれる<ruby>人<rt>ひと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>く."
+        },
+        {
+          "prompt": "What problems are increasing at tourist spots?",
+          "options": [
+            "Rubbish and traffic",
+            "Crime and noise",
+            "Prices and taxes",
+            "Weather and floods"
+          ],
+          "correct": "Rubbish and traffic",
+          "explanation": "ごみや<ruby>交通<rt>こうつう</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えている。"
+        },
+        {
+          "type": "evidence",
+          "prompt": "Which sentence reports the prime minister's words?",
+          "explanation": "<ruby>首相<rt>しゅしょう</rt></ruby>は<ruby>記者会見<rt>きしゃかいけん</rt></ruby>で〜とのべた。",
+          "paragraph": 1,
+          "sentence": 5
+        }
+      ]
+    }
   },
   {
     "id": "japanese-n3-unit-9-review",

@@ -341,6 +341,18 @@ const lessons = [
       ["回", "turn, times", [["回る", "まわる", "to turn"], ["一回", "いっかい", "once"]], "A box going round inside a box: turning."],
       ["台", "stand, counter for machines", [["台風", "たいふう", "typhoon"], ["一台", "いちだい", "one (machine)"]], "A mouth (口) on a raised platform (ム): a stand."],
     ],
+    reading: {
+      genre: "Diary",
+      text: "せっかく沖縄{おきなわ}に来{き}たのに、台風{たいふう}で三日間{みっかかん}ずっと雨{あめ}でした。海{うみ}で泳{およ}ぐ予定{よてい}でしたが、無理{むり}でした。とてもがっかりしました。ホテルの人{ひと}が、無料{むりょう}で水族館{すいぞくかん}のチケットをくれました。水族館{すいぞくかん}は大{おお}きくて、一回{いっかい}では全部{ぜんぶ}回{まわ}れませんでした。雨{あめ}なのに、人{ひと}がたくさんいました。帰{かえ}る日{ひ}は、きゅうにいい天気{てんき}になりました。ざんねんでしたが、来年{らいねん}もう一回{いっかい}来{き}たいです。",
+      en: "I'd made the effort to come to Okinawa, but because of a typhoon it rained for three days straight. I'd planned to swim in the sea, but it was impossible. I was really disappointed. The hotel staff gave me free tickets to the aquarium. The aquarium was big, and I couldn't see it all in one visit. Even though it was raining, there were lots of people. On the day I went home, the weather suddenly turned nice. It was a shame, but I want to come again next year.",
+      questions: [
+        ["Why couldn't the writer swim in the sea?", "A typhoon brought days of rain.", ["The sea was too cold.", "The beach was closed.", "They were ill."], "台風{たいふう}で三日間{みっかかん}ずっと雨{あめ}でした。"],
+        ["What did the hotel give the writer?", "Free aquarium tickets", ["A free room", "An umbrella", "A free meal"], "無料{むりょう}で水族館{すいぞくかん}のチケットをくれました。"],
+        { type: "true-false", statement: "The aquarium was empty because of the rain.", answer: "false", explanation: "雨{あめ}なのに、人{ひと}がたくさんいました。" },
+        { type: "gap", sentence: "とても___しました。", answers: ["がっかり"], explanation: "がっかりしました: was disappointed." },
+        { type: "evidence", prompt: "Which sentence says the weather changed?", find: "いい天気{てんき}になりました", explanation: "帰{かえ}る日{ひ}は、きゅうにいい天気{てんき}になりました。" },
+      ],
+    },
     practice: [
       ["Review: complete このペンは書{か}き＿＿です。 (easy)", "やすい", ["にくい", "すぎ", "たい"], "Easy to: やすい."],
       ["Complete: たくさん勉強{べんきょう}した＿＿、試験{しけん}におちました。", "のに", ["ので", "ために", "ながら"], "Even though: のに."],

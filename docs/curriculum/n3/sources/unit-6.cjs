@@ -351,6 +351,18 @@ const lessons = [
       ["可", "possible", [["可能", "かのう", "possible"], ["不可能", "ふかのう", "impossible"]], "A mouth (口) saying \"yes, you can\"."],
       ["能", "ability", [["可能", "かのう", "possible"], ["能力", "のうりょく", "ability"]], "A bear with strong legs: able to do things."],
     ],
+    reading: {
+      genre: "Opinion column",
+      text: "百年後{ひゃくねんご}の未来{みらい}を想像{そうぞう}してみよう。ロボットが家事{かじ}をして、車{くるま}は空{そら}を飛{と}んでいるかもしれない。昔{むかし}の人{ひと}が不可能{ふかのう}だと思{おも}っていたことが、今{いま}では可能{かのう}になっている。だから、今{いま}の予想{よそう}も、きっと実現{じつげん}するに違{ちが}いない。しかし、わたしには一{ひと}つ疑問{ぎもん}がある。技術{ぎじゅつ}が進{すす}めば、人間{にんげん}は本当{ほんとう}に幸{しあわ}せになるのだろうか。機械{きかい}に頼{たよ}ってばかりいると、考{かんが}えるのうりょくが弱{よわ}くなるのではないだろうか。理想{りそう}の未来{みらい}とは、便利{べんり}なだけでなく、人{ひと}が自分{じぶん}で考{かんが}えられる世界{せかい}なのではないだろうか。",
+      en: "Let's imagine the future a hundred years from now. Robots may do the housework, and cars may fly through the sky. Things people once thought impossible are possible today. So today's predictions will surely come true too. But I have one doubt. If technology advances, will people really become happier? If we rely on machines all the time, won't our ability to think grow weaker? Isn't the ideal future one that is not only convenient, but where people can still think for themselves?",
+      questions: [
+        ["What might cars do in the future, according to the writer?", "Fly through the sky", ["Drive themselves only at night", "Disappear", "Become cheaper"], "車{くるま}は空{そら}を飛{と}んでいるかもしれない。"],
+        ["What is the writer's worry?", "Relying on machines may weaken our ability to think.", ["Robots will be too expensive.", "Technology will stop advancing.", "Cars will be dangerous."], "考{かんが}えるのうりょくが弱{よわ}くなるのではないだろうか。"],
+        { type: "true-false", statement: "The writer thinks technology always makes people happy.", answer: "false", explanation: "人間{にんげん}は本当{ほんとう}に幸{しあわ}せになるのだろうか: the writer doubts it." },
+        { type: "true-false", statement: "The writer works as a scientist.", answer: "not given", explanation: "The column never says what the writer does." },
+        { type: "evidence", prompt: "Which sentence describes the writer's ideal future?", find: "理想{りそう}", explanation: "理想{りそう}の未来{みらい}とは、〜世界{せかい}なのではないだろうか。" },
+      ],
+    },
     practice: [
       ["Review: complete 冬{ふゆ}は風邪{かぜ}をひき＿＿です。", "がち", ["っぽい", "気味{ぎみ}", "おそれ"], "Tend to: がちだ."],
       ["Complete: 明日{あした}は晴{は}れる＿＿。 (I wonder)", "だろうか", ["に違{ちが}いない", "おそれがある", "がちだ"], "I wonder: だろうか."],

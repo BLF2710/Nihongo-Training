@@ -6,7 +6,8 @@ they're tested and fixed.
 
 ## Japanese: Reading (`/reading`)
 
-Added 2026-12-04. All 22 review passages (N5 Units 6–9, N4, N3) are open from the start and use the same question
+Added 2026-12-04. All 48 passages (two per unit: N5 Units 4–9, N4, N3; the second, added 2026-12-08, is on
+each unit's fifth lesson) are open from the start and use the same question
 cards as English reading: the old multiple-choice questions plus true / false / not given, gap, order and "find the
 sentence".
 
@@ -24,7 +25,7 @@ sentence".
 
 ## Japanese: Listen & answer (`/listen-and-answer`)
 
-Added 2026-12-04. 27 scripts (one per unit, N5–N3), read aloud with browser voices; linked from Japanese Listening.
+Added 2026-12-04. 54 scripts (two per unit, N5–N3; the second added 2026-12-08), read aloud with browser voices; linked from Japanese Listening.
 Same player as the English page. Background: [ENGLISH-LISTENING-AUDIO.md](ENGLISH-LISTENING-AUDIO.md).
 
 - [ ] **Voices in Edge.** A two-person conversation (e.g. N4 Unit 1, "Why Was Lee Absent?"): Mai and Ken should get

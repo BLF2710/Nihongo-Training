@@ -339,6 +339,18 @@ const lessons = [
       ["赤", "red", [["赤い", "あかい", "red"], ["赤ちゃん", "あかちゃん", "baby"]], "Earth (土) over a fire: glowing red."],
       ["青", "blue, green", [["青い", "あおい", "blue"], ["青空", "あおぞら", "blue sky"]], "New shoots (生) over the moon (月): fresh blue-green."],
     ],
+    reading: {
+      genre: "Blog post",
+      text: "きのう、駅{えき}の前{まえ}に新{あたら}しいケーキやさんができました。店{みせ}のまどに、赤{あか}いいちごのケーキや、きいろいレモンのケーキがならんでいました。どれもとてもおいしそうでした。わたしはチョコレートケーキを買{か}いました。少{すこ}しあまかったですが、味{あじ}はとてもよかったです。店{みせ}の人{ひと}もやさしそうでした。それに、ねだんも高{たか}くなかったです。こんどは友{とも}だちといっしょに行{い}きたいです。",
+      en: "Yesterday a new cake shop opened in front of the station. In the shop window there were red strawberry cakes and yellow lemon cakes. They all looked delicious. I bought a chocolate cake. It was a little sweet, but it tasted very good. The staff looked kind, too. Besides, it wasn't expensive. Next time I want to go with a friend.",
+      questions: [
+        ["Where is the new shop?", "In front of the station", ["Next to the school", "Near the writer's home", "Inside the station"], "駅{えき}の前{まえ}に新{あたら}しいケーキやさんができました。"],
+        ["What did the writer buy?", "A chocolate cake", ["A strawberry cake", "A lemon cake", "Nothing"], "チョコレートケーキを買{か}いました。"],
+        { type: "true-false", statement: "The cake was expensive.", answer: "false", explanation: "ねだんも高{たか}くなかったです。" },
+        { type: "gap", sentence: "どれもとてもおいし___でした。", answers: ["そう"], explanation: "おいしそう: looked delicious." },
+        { type: "evidence", prompt: "Which sentence describes the staff?", find: "やさしそう", explanation: "店{みせ}の人{ひと}もやさしそうでした。" },
+      ],
+    },
     practice: [
       ["Review: complete 安{やす}い＿＿、おいしいし、よく行{い}きます。", "し", ["から", "が", "て"], "Listing reasons: 〜し、〜し."],
       ["Complete: このケーキはおいし＿＿ですね。 (looks delicious)", "そう", ["よう", "らしい", "みたい"], "Looks: stem + そう."],

@@ -290,10 +290,54 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Blog post",
+    "text_jp": "わたしの まちは ちいさいです。でも、とても べんりです。えきの ちかくに コンビニと ぎんこうが あります。ゆうびんきょくも あります。ほんやは えきの まえに あります。ちいさい ほんやですが、ほんが たくさん あります。びょういんは すこし とおいです。まちは しずかです。そして、ひとは しんせつです。わたしは この まちが すきです。",
+    "en_translation": "My town is small. But it's very convenient. Near the station there's a convenience store and a bank. There's also a post office. The bookshop is in front of the station. It's a small bookshop, but it has a lot of books. The hospital is a little far. The town is quiet. And the people are kind. I like this town.",
+    "questions": [
+      {
+        "prompt": "What is the writer's town like?",
+        "options": [
+          "Big and lively",
+          "Small but convenient",
+          "Small and inconvenient",
+          "Big but quiet"
+        ],
+        "correct": "Small but convenient",
+        "explanation": "ちいさいです。でも、とても べんりです。"
+      },
+      {
+        "prompt": "What is a little far away?",
+        "options": [
+          "The bank",
+          "The bookshop",
+          "The hospital",
+          "The station"
+        ],
+        "correct": "The hospital",
+        "explanation": "びょういんは すこし とおいです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "There is a post office in the town.",
+        "answer": "true",
+        "explanation": "ゆうびんきょくも あります。"
+      },
+      {
+        "type": "gap",
+        "sentence": "ほんやは えきの ___に あります。",
+        "answers": [
+          "まえ"
+        ],
+        "explanation": "えきの まえ: in front of the station."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence describes the people?",
+        "explanation": "ひとは しんせつです: the people are kind.",
+        "paragraph": 1,
+        "sentence": 9
+      }
+    ]
   },
   "practice": [
     {

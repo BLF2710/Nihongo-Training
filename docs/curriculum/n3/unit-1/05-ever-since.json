@@ -390,10 +390,58 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Letter",
+    "text_jp": "<ruby>先生<rt>せんせい</rt></ruby>、おげんきですか。<ruby>大学<rt>だいがく</rt></ruby>を<ruby>卒業<rt>そつぎょう</rt></ruby>して<ruby>以来<rt>いらい</rt></ruby>、ずっとれんらくできなくて、すみません。じつは、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>に<ruby>結婚<rt>けっこん</rt></ruby>して、おおさかに<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しました。それ<ruby>以来<rt>いらい</rt></ruby>、<ruby>毎日<rt>まいにち</rt></ruby>いそがしくすごしています。<ruby>先月<rt>せんげつ</rt></ruby>、ひどいかぜを<ruby>引<rt>ひ</rt></ruby>いて、<ruby>一週間<rt>いっしゅうかん</rt></ruby><ruby>入院<rt>にゅういん</rt></ruby>しましたが、もう<ruby>退院<rt>たいいん</rt></ruby>してげんきです。けんさのけっかも<ruby>問題<rt>もんだい</rt></ruby>ありませんでした。おっとは「ちゃんとなおってからでないと、<ruby>仕事<rt>しごと</rt></ruby>に<ruby>行<rt>い</rt></ruby>ってはだめだ」と<ruby>言<rt>い</rt></ruby>って、しんぱいしてくれます。<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>行<rt>い</rt></ruby>くので、ぜひお<ruby>会<rt>あ</rt></ruby>いしたいです。",
+    "en_translation": "Dear Professor, how are you? I'm sorry I haven't been in touch ever since I graduated. The truth is, last spring I got married and moved to Osaka. Ever since then I've been busy every day. Last month I caught a bad cold and was in hospital for a week, but I've been discharged and I'm well now. My test results were fine too. My husband worries about me and says I mustn't go to work until I'm properly better. I'm coming to Tokyo next month, so I'd love to see you.",
+    "questions": [
+      {
+        "prompt": "What happened last spring?",
+        "options": [
+          "The writer graduated.",
+          "The writer got married and moved to Osaka.",
+          "The writer went into hospital.",
+          "The writer moved to Tokyo."
+        ],
+        "correct": "The writer got married and moved to Osaka.",
+        "explanation": "<ruby>去年<rt>きょねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>に<ruby>結婚<rt>けっこん</rt></ruby>して、おおさかに<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しました。"
+      },
+      {
+        "prompt": "Why was the writer in hospital?",
+        "options": [
+          "An accident",
+          "Too much work",
+          "A bad cold",
+          "A test"
+        ],
+        "correct": "A bad cold",
+        "explanation": "ひどいかぜを<ruby>引<rt>ひ</rt></ruby>いて、<ruby>一週間<rt>いっしゅうかん</rt></ruby><ruby>入院<rt>にゅういん</rt></ruby>しました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer is still in hospital.",
+        "answer": "false",
+        "explanation": "もう<ruby>退院<rt>たいいん</rt></ruby>してげんきです。"
+      },
+      {
+        "type": "gap",
+        "sentence": "けんさの___も<ruby>問題<rt>もんだい</rt></ruby>ありませんでした。",
+        "answers": [
+          "けっか"
+        ],
+        "explanation": "けっか: results."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these in the order they happened.",
+        "steps": [
+          "Graduated from university",
+          "Got married",
+          "Went into hospital",
+          "Will visit Tokyo"
+        ],
+        "explanation": "<ruby>卒業<rt>そつぎょう</rt></ruby> → <ruby>去年<rt>きょねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby> → <ruby>先月<rt>せんげつ</rt></ruby> → <ruby>来月<rt>らいげつ</rt></ruby>."
+      }
+    ]
   },
   "practice": [
     {

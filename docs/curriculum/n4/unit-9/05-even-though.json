@@ -305,10 +305,54 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Diary",
+    "text_jp": "せっかくおきなわに<ruby>来<rt>き</rt></ruby>たのに、<ruby>台風<rt>たいふう</rt></ruby>で<ruby>三日間<rt>みっかかん</rt></ruby>ずっと<ruby>雨<rt>あめ</rt></ruby>でした。<ruby>海<rt>うみ</rt></ruby>でおよぐよていでしたが、<ruby>無理<rt>むり</rt></ruby>でした。とてもがっかりしました。ホテルの<ruby>人<rt>ひと</rt></ruby>が、<ruby>無料<rt>むりょう</rt></ruby>で<ruby>水族館<rt>すいぞくかん</rt></ruby>のチケットをくれました。<ruby>水族館<rt>すいぞくかん</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きくて、<ruby>一回<rt>いっかい</rt></ruby>ではぜんぶ<ruby>回<rt>まわ</rt></ruby>れませんでした。<ruby>雨<rt>あめ</rt></ruby>なのに、<ruby>人<rt>ひと</rt></ruby>がたくさんいました。<ruby>帰<rt>かえ</rt></ruby>る<ruby>日<rt>ひ</rt></ruby>は、きゅうにいい<ruby>天気<rt>てんき</rt></ruby>になりました。ざんねんでしたが、<ruby>来年<rt>らいねん</rt></ruby>もう<ruby>一回<rt>いっかい</rt></ruby><ruby>来<rt>き</rt></ruby>たいです。",
+    "en_translation": "I'd made the effort to come to Okinawa, but because of a typhoon it rained for three days straight. I'd planned to swim in the sea, but it was impossible. I was really disappointed. The hotel staff gave me free tickets to the aquarium. The aquarium was big, and I couldn't see it all in one visit. Even though it was raining, there were lots of people. On the day I went home, the weather suddenly turned nice. It was a shame, but I want to come again next year.",
+    "questions": [
+      {
+        "prompt": "Why couldn't the writer swim in the sea?",
+        "options": [
+          "The sea was too cold.",
+          "A typhoon brought days of rain.",
+          "The beach was closed.",
+          "They were ill."
+        ],
+        "correct": "A typhoon brought days of rain.",
+        "explanation": "<ruby>台風<rt>たいふう</rt></ruby>で<ruby>三日間<rt>みっかかん</rt></ruby>ずっと<ruby>雨<rt>あめ</rt></ruby>でした。"
+      },
+      {
+        "prompt": "What did the hotel give the writer?",
+        "options": [
+          "A free room",
+          "An umbrella",
+          "Free aquarium tickets",
+          "A free meal"
+        ],
+        "correct": "Free aquarium tickets",
+        "explanation": "<ruby>無料<rt>むりょう</rt></ruby>で<ruby>水族館<rt>すいぞくかん</rt></ruby>のチケットをくれました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The aquarium was empty because of the rain.",
+        "answer": "false",
+        "explanation": "<ruby>雨<rt>あめ</rt></ruby>なのに、<ruby>人<rt>ひと</rt></ruby>がたくさんいました。"
+      },
+      {
+        "type": "gap",
+        "sentence": "とても___しました。",
+        "answers": [
+          "がっかり"
+        ],
+        "explanation": "がっかりしました: was disappointed."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence says the weather changed?",
+        "explanation": "<ruby>帰<rt>かえ</rt></ruby>る<ruby>日<rt>ひ</rt></ruby>は、きゅうにいい<ruby>天気<rt>てんき</rt></ruby>になりました。",
+        "paragraph": 1,
+        "sentence": 7
+      }
+    ]
   },
   "practice": [
     {

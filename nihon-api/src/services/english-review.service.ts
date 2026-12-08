@@ -18,7 +18,7 @@ import { recordLearningActivity } from "./streak.service";
 const FILE_LESSONS = englishLessons as unknown as readonly ReviewLesson[];
 
 /** The course's English lessons, each with its published edit (if valid) in place of the file's content. */
-async function currentLessons(): Promise<readonly ReviewLesson[]> {
+export async function currentLessons(): Promise<readonly ReviewLesson[]> {
   const { lessons: edits } = await listPublishedEdits();
   const editOf = new Map(edits.map(row => [row.lesson_id, row.published]));
   return FILE_LESSONS.map(lesson => {

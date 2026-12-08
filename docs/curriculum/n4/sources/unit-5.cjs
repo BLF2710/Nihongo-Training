@@ -339,6 +339,18 @@ const lessons = [
       ["方", "direction, person, way", [["夕方", "ゆうがた", "early evening"], ["読み方", "よみかた", "how to read"]], "A boat with two hulls pointing one way: a direction, a way."],
       ["曜", "day of the week", [["曜日", "ようび", "day of the week"], ["日曜日", "にちようび", "Sunday"]], "Sun (日) and a bird spreading its wings (翟): the days that fly by."],
     ],
+    reading: {
+      genre: "Blog post",
+      text: "わたしは毎朝{まいあさ}六時{ろくじ}に起{お}きます。起{お}きたあとで、シャワーをあびます。朝{あさ}ごはんを食{た}べるまえに、はをみがきます。会社{かいしゃ}に行{い}くまえに、ニュースを読{よ}みます。月曜日{げつようび}から金曜日{きんようび}まで、夕方{ゆうがた}六時{ろくじ}まで働{はたら}きます。家{いえ}に帰{かえ}ったあとで、夕{ゆう}ごはんを作{つく}ります。日曜日{にちようび}は、次{つぎ}の週{しゅう}のじゅんびをします。ねるまえに、漢字{かんじ}の書{か}き方{かた}を練習{れんしゅう}します。",
+      en: "I get up at six every morning. After I get up, I take a shower. Before I eat breakfast, I brush my teeth. Before I go to work, I read the news. From Monday to Friday I work until six in the evening. After I get home, I make dinner. On Sundays I get ready for the next week. Before I go to bed, I practise writing kanji.",
+      questions: [
+        ["What does the writer do right after getting up?", "Takes a shower", ["Eats breakfast", "Reads the news", "Brushes their teeth"], "起{お}きたあとで、シャワーをあびます。"],
+        ["What does the writer do on Sundays?", "Gets ready for the next week", ["Works until six", "Goes out for dinner", "Studies all day"], "日曜日{にちようび}は、次{つぎ}の週{しゅう}のじゅんびをします。"],
+        { type: "true-false", statement: "The writer eats dinner at a restaurant.", answer: "false", explanation: "夕{ゆう}ごはんを作{つく}ります: they make it." },
+        { type: "gap", sentence: "日曜日{にちようび}は、次{つぎ}の週{しゅう}の___をします。", answers: ["じゅんび"], explanation: "じゅんび: preparation." },
+        { type: "evidence", prompt: "Which sentence says when the writer reads the news?", find: "ニュース", explanation: "会社{かいしゃ}に行{い}くまえに、ニュースを読{よ}みます。" },
+      ],
+    },
     practice: [
       ["Review: complete けんこう＿＿ために、運動{うんどう}しています。", "の", ["な", "に", "を"], "N の ために."],
       ["Complete: ねる＿＿、はをみがきます。", "まえに", ["あとで", "ために", "から"], "Before: V-る まえに."],

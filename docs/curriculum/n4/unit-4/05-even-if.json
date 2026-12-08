@@ -315,10 +315,58 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Diary",
+    "text_jp": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>なしけんの<ruby>日<rt>ひ</rt></ruby>でした。でも、<ruby>朝<rt>あさ</rt></ruby>、<ruby>目<rt>め</rt></ruby>ざましがなっても<ruby>起<rt>お</rt></ruby>きられませんでした。<ruby>母<rt>はは</rt></ruby>が<ruby>起<rt>お</rt></ruby>こしてくれましたが、もう<ruby>八時<rt>はちじ</rt></ruby>でした。<ruby>走<rt>はし</rt></ruby>っても、<ruby>九時<rt>くじ</rt></ruby>のしけんには<ruby>間<rt>ま</rt></ruby>にあわないと<ruby>思<rt>おも</rt></ruby>いました。でも、あきらめないで<ruby>駅<rt>えき</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>りました。<ruby>電車<rt>でんしゃ</rt></ruby>のドアが<ruby>開<rt>ひら</rt></ruby>いていて、すぐのれました。しけんにはぎりぎり<ruby>間<rt>ま</rt></ruby>にあいました。いくらねむくても、<ruby>明日<rt>あした</rt></ruby>からは<ruby>早<rt>はや</rt></ruby>くねます。",
+    "en_translation": "Today was the day of an important exam. But this morning, even though my alarm went off, I couldn't get up. My mother woke me, but it was already eight. I thought that even if I ran, I wouldn't make the nine o'clock exam. But I didn't give up and ran to the station. The train doors were open and I got on straight away. I made the exam just in time. However sleepy I am, from tomorrow I'll go to bed early.",
+    "questions": [
+      {
+        "prompt": "Why did the writer wake up late?",
+        "options": [
+          "The alarm didn't ring.",
+          "The alarm rang, but they didn't get up.",
+          "They were ill.",
+          "Their mother forgot to wake them."
+        ],
+        "correct": "The alarm rang, but they didn't get up.",
+        "explanation": "<ruby>目<rt>め</rt></ruby>ざましがなっても<ruby>起<rt>お</rt></ruby>きられませんでした。"
+      },
+      {
+        "prompt": "Who woke the writer up?",
+        "options": [
+          "Their father",
+          "A friend",
+          "Their mother",
+          "The alarm"
+        ],
+        "correct": "Their mother",
+        "explanation": "<ruby>母<rt>はは</rt></ruby>が<ruby>起<rt>お</rt></ruby>こしてくれました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer was late for the exam.",
+        "answer": "false",
+        "explanation": "ぎりぎり<ruby>間<rt>ま</rt></ruby>にあいました: just in time."
+      },
+      {
+        "type": "gap",
+        "sentence": "でも、___ないで<ruby>駅<rt>えき</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>りました。",
+        "answers": [
+          "あきらめ"
+        ],
+        "explanation": "あきらめないで: without giving up."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these in order.",
+        "steps": [
+          "The alarm went off",
+          "The writer's mother woke them",
+          "The writer ran to the station",
+          "The writer got on the train"
+        ],
+        "explanation": "<ruby>目<rt>め</rt></ruby>ざまし → <ruby>母<rt>はは</rt></ruby> → <ruby>駅<rt>えき</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>りました → のれました."
+      }
+    ]
   },
   "practice": [
     {

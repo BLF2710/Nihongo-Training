@@ -345,6 +345,18 @@ const lessons = [
       ["夜", "night", [["夜", "よる", "night"], ["今夜", "こんや", "tonight"]], "A person under a roof as the evening (夕) comes: night."],
       ["風", "wind", [["風", "かぜ", "wind"], ["台風", "たいふう", "typhoon"]], "Wind swirling inside a billowing sail (几)."],
     ],
+    reading: {
+      genre: "Weather forecast",
+      text: "明日{あした}の天気{てんき}よほうです。東京{とうきょう}は、朝{あさ}はくもるでしょう。昼{ひる}ごろから雨{あめ}がふるかもしれません。夜{よる}は風{かぜ}がつよくなるでしょう。出{で}かける人{ひと}は、かさを持{も}っていってください。あさっては一日中{いちにちじゅう}はれるでしょう。週末{しゅうまつ}は暑{あつ}くなると思{おも}います。",
+      en: "Here is tomorrow's weather forecast. In Tokyo it will probably be cloudy in the morning. It may rain from around midday. At night the wind will probably get strong. If you're going out, please take an umbrella. The day after tomorrow it will probably be sunny all day. I think it will get hot at the weekend.",
+      questions: [
+        ["What will tomorrow morning be like?", "Cloudy", ["Sunny", "Rainy", "Windy"], "朝{あさ}はくもるでしょう。"],
+        ["When might it start to rain?", "From around midday", ["In the morning", "At night", "The day after tomorrow"], "昼{ひる}ごろから雨{あめ}がふるかもしれません。"],
+        { type: "true-false", statement: "Strong winds are expected tomorrow night.", answer: "true", explanation: "夜{よる}は風{かぜ}がつよくなるでしょう。" },
+        { type: "gap", sentence: "あさっては一日中{いちにちじゅう}___でしょう。", answers: ["はれる"], explanation: "はれるでしょう: it will probably be sunny." },
+        { type: "evidence", prompt: "Which sentence gives advice to people going out?", find: "かさを", explanation: "かさを持{も}っていってください: take an umbrella." },
+      ],
+    },
     practice: [
       ["Review: complete 明日{あした}はテスト＿＿んです。", "な", ["だ", "の", "です"], "After a noun, だ becomes な before んです."],
       ["What does 天気{てんき}よほう mean?", "weather forecast", ["rain", "wind", "cloudy weather"], "天気{てんき}よほう is a weather forecast."],

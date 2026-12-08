@@ -351,6 +351,18 @@ const lessons = [
       ["勝", "win", [["勝つ", "かつ", "to win"], ["勝負", "しょうぶ", "contest"]], "Strength (力) and both arms raised: victory."],
       ["球", "ball", [["野球", "やきゅう", "baseball"], ["地球", "ちきゅう", "the Earth"]], "A jewel (王) as round as you could ask for (求): a ball."],
     ],
+    reading: {
+      genre: "News article",
+      text: "昨日{きのう}、市{し}の高校{こうこう}やきゅう大会{たいかい}の決勝{けっしょう}しあいがありました。去年{きょねん}一回{いっかい}も勝{か}てなかった北高校{きたこうこう}が、強{つよ}いチームに三{さん}対{たい}二{に}で勝{か}ちました。北高校{きたこうこう}には、去年{きょねん}は選手{せんしゅ}が九人{きゅうにん}さえいませんでした。でも、今年{ことし}はやきゅう部{ぶ}だけでなく、水泳部{すいえいぶ}やサッカー部{ぶ}の生徒{せいと}も参加{さんか}してくれました。監督{かんとく}は「勝{か}っても負{ま}けても、みんなで楽{たの}しむことが大切{たいせつ}だ」と話{はな}しました。選手{せんしゅ}たちは、来週{らいしゅう}みんなで遊園地{ゆうえんち}に遊{あそ}びに行{い}くそうです。",
+      en: "Yesterday the final of the city's high school baseball tournament took place. Kita High School, which didn't win a single game last year, beat a strong team 3–2. Last year Kita High didn't even have nine players. But this year, not only the baseball club but students from the swimming and football clubs joined in. The coach said, \"Win or lose, what matters is enjoying it together.\" The players are apparently going to an amusement park together next week.",
+      questions: [
+        ["What was the score of the final?", "3–2", ["2–1", "9–3", "3–3"], "三{さん}対{たい}二{に}で勝{か}ちました。"],
+        ["Who joined the team this year?", "Students from other clubs as well", ["Only baseball club members", "Teachers", "Players from another school"], "やきゅう部{ぶ}だけでなく、水泳部{すいえいぶ}やサッカー部{ぶ}の生徒{せいと}も."],
+        { type: "true-false", statement: "Last year the team didn't even have nine players.", answer: "true", explanation: "選手{せんしゅ}が九人{きゅうにん}さえいませんでした。" },
+        ["Where will the players go next week?", "An amusement park", ["A swimming pool", "Another tournament", "A football match"], "遊園地{ゆうえんち}に遊{あそ}びに行{い}くそうです。"],
+        { type: "evidence", prompt: "Which sentence gives the coach's view?", find: "監督{かんとく}は", explanation: "勝{か}っても負{ま}けても、みんなで楽{たの}しむことが大切{たいせつ}だ." },
+      ],
+    },
     practice: [
       ["Review: complete 去年{きょねん}に＿＿、今年{ことし}は暑{あつ}いです。", "比{くら}べて", ["対{たい}して", "ついて", "とって"], "Compared with: に比{くら}べて."],
       ["Complete: 英語{えいご}だけで＿＿、中国語{ちゅうごくご}も話{はな}せます。", "なく", ["ない", "あって", "いて"], "Not only: だけでなく."],

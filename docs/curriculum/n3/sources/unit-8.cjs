@@ -351,6 +351,18 @@ const lessons = [
       ["賞", "prize", [["賞", "しょう", "prize"], ["賞品", "しょうひん", "prize item"]], "Money (貝) given under a roof for an honour: a prize."],
       ["残", "remain", [["残る", "のこる", "to remain"], ["残業", "ざんぎょう", "overtime"]], "Bones (歹) left after a battle with spears (戋): what remains."],
     ],
+    reading: {
+      genre: "News article",
+      text: "先週{せんしゅう}の日曜日{にちようび}、雨{あめ}にもかかわらず、市民{しみん}マラソンに三千人{さんぜんにん}以上{いじょう}が参加{さんか}しました。今年{ことし}は、十{じゅっ}キロのコースに加{くわ}えて、子{こ}どものための三{さん}キロのコースもできました。優勝{ゆうしょう}したのは、会社員{かいしゃいん}の山本{やまもと}さんです。山本{やまもと}さんは毎日{まいにち}残業{ざんぎょう}があるにもかかわらず、朝{あさ}五時{ごじ}に起{お}きて練習{れんしゅう}を続{つづ}けてきました。「走{はし}っても走{はし}っても速{はや}くならない時期{じき}もありましたが、努力{どりょく}を続{つづ}けた結果{けっか}です」と話{はな}しました。賞{しょう}として、地元{じもと}の果物{くだもの}が一年分{いちねんぶん}おくられました。最後{さいご}まで会場{かいじょう}に残{のこ}った人{ひと}たちは、大{おお}きな拍手{はくしゅ}を送{おく}りました。",
+      en: "Last Sunday, despite the rain, more than three thousand people took part in the city marathon. This year, as well as the ten-kilometre course, there was a new three-kilometre course for children. The winner was Yamamoto, an office worker. Despite working overtime every day, Yamamoto kept training, getting up at five every morning. \"There were times when however much I ran, I didn't get faster, but this is the result of keeping up the effort,\" Yamamoto said. As a prize, Yamamoto received a year's supply of local fruit. The people who stayed at the venue until the end gave a big round of applause.",
+      questions: [
+        ["How many people took part?", "More than 3,000", ["About 300", "Exactly 1,000", "Fewer than 3,000"], "三千人{さんぜんにん}以上{いじょう}が参加{さんか}しました。"],
+        ["What was new this year?", "A three-kilometre course for children", ["A ten-kilometre course", "A night race", "A prize of money"], "子{こ}どものための三{さん}キロのコースもできました。"],
+        ["What did the winner receive?", "A year's supply of local fruit", ["A new pair of shoes", "A trip abroad", "Some money"], "賞{しょう}として、地元{じもと}の果物{くだもの}が一年分{いちねんぶん}."],
+        { type: "true-false", statement: "Yamamoto is a professional runner.", answer: "false", explanation: "会社員{かいしゃいん}: an office worker." },
+        { type: "evidence", prompt: "Which sentence shows Yamamoto trained despite being busy?", find: "朝{あさ}五時{ごじ}", explanation: "残業{ざんぎょう}があるにもかかわらず、朝{あさ}五時{ごじ}に起{お}きて練習{れんしゅう}." },
+      ],
+    },
     practice: [
       ["Review: complete スマホは便利{べんり}な＿＿、目{め}に悪{わる}いです。", "反面{はんめん}", ["わりに", "くせに", "かわりに"], "On the other hand: 反面{はんめん}."],
       ["Complete: 雨{あめ}に＿＿、たくさんの人{ひと}が参加{さんか}しました。", "もかかわらず", ["かわって", "しては", "とって"], "Despite: にもかかわらず."],

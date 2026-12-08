@@ -1,0 +1,127 @@
+// Academic & Study listening practice: per unit, a script written for the course on the unit's theme (a welcome
+// talk for new students, a lecture on fair tests, a student and a librarian, a podcast on opportunity cost), read
+// aloud on the site in a browser voice per speaker. Written as people speak, not as they write.
+import type { StageListening } from "../../../../scripts/english-course/listening.ts";
+
+export const listening: StageListening = {
+  level: "ACADEMIC",
+  scripts: [
+    {
+      unit: 1, key: "welcome-week", title: "Welcome to Your Course", kind: "announcement",
+      setting: "You will hear a lecturer welcoming new students to a business degree during their first week at university.",
+      speakers: [{ name: "Lecturer", voice: "female" }],
+      lines: [
+        { speaker: "Lecturer", text: "Good morning, everyone, and welcome to the university. I'm Dr Ellis, and I'll be your course leader for the next three years. I know this week is busy, so I'll keep this short and practical." },
+        { speaker: "Lecturer", text: "This is your [[induction]] week, which means there are no real classes yet. Instead, you'll get your student cards, set up your email and meet your personal tutor. Please check your timetable online; your tutor meeting is on it." },
+        { speaker: "Lecturer", text: "From next Monday, teaching starts properly. Each module has two kinds of class. A [[lecture]] is a talk for the whole year group, around two hundred of you, in the big hall. You listen and take notes, and the slides go online afterwards. A [[seminar]] is a small group of about fifteen, where you discuss the reading and ask questions. Seminars are where most of the learning happens, so please do the reading before you come." },
+        { speaker: "Lecturer", text: "Something that surprises many international students is how much study is independent. You'll have about twelve hours of classes a week, but we expect around twenty-five more hours of reading and writing on your own. Nobody will check that you've done it, until the essay arrives." },
+        { speaker: "Lecturer", text: "Speaking of essays: every assignment has a [[deadline]], and they're strict. Work handed in late loses marks, unless you have a serious reason, such as illness, and you apply before the deadline, not after." },
+        { speaker: "Lecturer", text: "Finally, if you're struggling, with the work, with money, or just with being far from home, please talk to someone. Your tutor, the student support team in the library building, or me. Asking for help early is a sign of a good student, not a weak one." },
+        { speaker: "Lecturer", text: "Right. Go and enjoy the welcome fair this afternoon, and I'll see you all on Monday at nine." },
+      ],
+      glossary: [
+        { word: "induction", ipa: "/ɪnˈdʌkʃn/", partOfSpeech: "noun", vietnamese: "tuần định hướng", definition: "an introduction to a new job, course or organisation" },
+        { word: "lecture", ipa: "/ˈlektʃə/", partOfSpeech: "noun", vietnamese: "bài giảng", definition: "a talk on a subject given to a large group of students" },
+        { word: "seminar", ipa: "/ˈsemɪnɑː/", partOfSpeech: "noun", vietnamese: "buổi thảo luận nhóm", definition: "a class in which a small group of students discuss a subject with a teacher" },
+        { word: "deadline", ipa: "/ˈdedlaɪn/", partOfSpeech: "noun", vietnamese: "hạn nộp", definition: "a time or day by which something must be finished" },
+      ],
+      questions: [
+        { type: "true-false", statement: "There are real classes during induction week.", answer: "false", explanation: "\"There are no real classes yet.\"" },
+        { type: "choice", prompt: "How many students are in a seminar?", options: ["About fifteen", "About two hundred", "About twenty-five"], correct: "About fifteen", explanation: "\"A seminar is a small group of about fifteen.\"" },
+        { type: "gap", sentence: "Students should study on their own for around ___ more hours a week.", answers: ["twenty-five"], explanation: "\"We expect around twenty-five more hours of reading and writing on your own.\"" },
+        { type: "choice", prompt: "When must a student apply for more time on an essay?", options: ["Before the deadline", "After the deadline", "At the end of the year"], correct: "Before the deadline", explanation: "\"You apply before the deadline, not after.\"" },
+        { type: "true-false", statement: "The student support team is in the library building.", answer: "true", explanation: "\"The student support team in the library building.\"" },
+      ],
+      summaryVi: "Tiến sĩ Ellis chào đón sinh viên năm nhất trong tuần định hướng: chưa có lớp học, sinh viên nhận thẻ, cài email và gặp giáo viên hướng dẫn. Từ thứ Hai, mỗi môn có bài giảng cho khoảng hai trăm người và buổi thảo luận nhóm khoảng mười lăm người. Ngoài mười hai giờ trên lớp, sinh viên cần tự học khoảng hai mươi lăm giờ mỗi tuần. Hạn nộp bài rất nghiêm; xin gia hạn phải làm trước hạn. Nếu gặp khó khăn, hãy tìm người giúp sớm.",
+    },
+    {
+      unit: 2, key: "fair-test", title: "Does Music Help Plants Grow?", kind: "talk",
+      setting: "You will hear part of an introductory science lecture about how to design a fair experiment.",
+      speakers: [{ name: "Lecturer", voice: "male" }],
+      lines: [
+        { speaker: "Lecturer", text: "Let's start today with a question my daughter asked me: does music help plants grow? It sounds like a silly question, but it's a perfect way to see how scientists actually work." },
+        { speaker: "Lecturer", text: "The first step is to turn the question into a [[hypothesis]]: a clear statement we can test. For example: 'Tomato plants that hear music for three hours a day will grow taller than plants that don't.' Notice how specific that is. Which plants, how much music, and what we'll measure." },
+        { speaker: "Lecturer", text: "Next, we think about the [[variable]] we're testing. Here, it's the music. Everything else must stay the same: the same kind of seeds, the same soil, the same amount of water and light. If one group of plants sits by a sunny window and the other doesn't, we won't know whether the music or the sunlight made the difference." },
+        { speaker: "Lecturer", text: "That's why we need a [[control group]]: plants that are treated in exactly the same way, except that they don't hear any music. Without it, we have nothing to compare our results with." },
+        { speaker: "Lecturer", text: "How many plants? One in each group is far too few. Plants vary naturally, just like people. So we'd want at least twenty in each group, and we'd measure them all at the same time each week for, say, six weeks." },
+        { speaker: "Lecturer", text: "When my daughter and I actually tried this, at a much smaller scale, the music plants were about two centimetres taller on average. Does that prove music helps? Not really. The difference was small, and with only ten plants in each group, it could easily be chance." },
+        { speaker: "Lecturer", text: "And that's the most important point of today. A single experiment rarely proves anything. Scientists look for [[evidence]] that is repeated, by different people in different places, before they believe a result. So, music and plants? The honest answer is: we'd need more research." },
+      ],
+      glossary: [
+        { word: "hypothesis", ipa: "/haɪˈpɒθəsɪs/", partOfSpeech: "noun", vietnamese: "giả thuyết", definition: "an idea that explains something and can be tested by experiments" },
+        { word: "variable", ipa: "/ˈveəriəbl/", partOfSpeech: "noun", vietnamese: "biến số", definition: "something in an experiment that can change or be changed" },
+        { word: "control group", ipa: "/kənˈtrəʊl ɡruːp/", partOfSpeech: "noun", vietnamese: "nhóm đối chứng", definition: "a group in an experiment that is not changed, so others can be compared with it" },
+        { word: "evidence", ipa: "/ˈevɪdəns/", partOfSpeech: "noun", vietnamese: "bằng chứng", definition: "facts or information that show whether something is true" },
+      ],
+      questions: [
+        { type: "choice", prompt: "What does the hypothesis in the lecture say?", options: ["Plants that hear music will grow taller.", "Music is bad for plants.", "Tomatoes need more light."], correct: "Plants that hear music will grow taller.", explanation: "\"Tomato plants that hear music… will grow taller.\"" },
+        { type: "true-false", statement: "In a fair test, only the music should be different between the groups.", answer: "true", explanation: "\"Everything else must stay the same.\"" },
+        { type: "gap", sentence: "We'd want at least ___ plants in each group.", answers: ["twenty"], explanation: "\"We'd want at least twenty in each group.\"" },
+        { type: "choice", prompt: "Why didn't the home experiment prove anything?", options: ["The difference was small and there were few plants.", "The plants died.", "They forgot the control group."], correct: "The difference was small and there were few plants.", explanation: "\"The difference was small, and with only ten plants in each group, it could easily be chance.\"" },
+        { type: "true-false", statement: "The lecturer's daughter is studying science at university.", answer: "not given", explanation: "We only hear that she asked the question and helped with the experiment." },
+      ],
+      summaryVi: "Bài giảng dùng câu hỏi \"nhạc có giúp cây lớn nhanh hơn không?\" để giải thích cách làm thí nghiệm công bằng: đặt giả thuyết cụ thể, chỉ thay đổi một biến số (âm nhạc), giữ mọi thứ khác như nhau và có nhóm đối chứng không nghe nhạc. Cần nhiều cây, ít nhất hai mươi cây mỗi nhóm. Thí nghiệm nhỏ ở nhà cho cây nghe nhạc cao hơn khoảng hai xăng-ti-mét nhưng chưa chứng minh được gì; khoa học cần bằng chứng được lặp lại.",
+    },
+    {
+      unit: 3, key: "library-sources", title: "Finding Good Sources", kind: "conversation",
+      setting: "You will hear Ngoc, a first-year student, asking a librarian for help with her essay.",
+      speakers: [{ name: "Ngoc", voice: "female" }, { name: "Librarian", voice: "male" }],
+      lines: [
+        { speaker: "Ngoc", text: "Hi, I hope you can help. I'm writing an essay on fast fashion and the environment, and I'm not sure where to find good information." },
+        { speaker: "Librarian", text: "Of course. Where have you looked so far?" },
+        { speaker: "Ngoc", text: "Mostly websites. I found a really interesting blog, but my tutor said it wasn't a good [[source]]." },
+        { speaker: "Librarian", text: "Ah, yes. A blog can be a good place to get ideas, but for an essay you need sources that are [[reliable]]. Ask yourself: who wrote it, what do they know about the subject, and where does their information come from? A blog by a clothing company, for example, might not tell the whole story." },
+        { speaker: "Ngoc", text: "That makes sense. So where should I look?" },
+        { speaker: "Librarian", text: "Start with the library search page. If you type 'fast fashion' and tick the box that says 'peer-reviewed', you'll only see articles that other experts have checked. There are also reports from organisations like the United Nations, which are useful for statistics." },
+        { speaker: "Ngoc", text: "Can I just copy the useful sentences into my essay?" },
+        { speaker: "Librarian", text: "Only if you put them in quotation marks and give a [[reference]]: the author, the year and where it was published. Otherwise it's [[plagiarism]], even if you didn't mean it. The university takes that very seriously." },
+        { speaker: "Ngoc", text: "What if I write the idea in my own words?" },
+        { speaker: "Librarian", text: "That's usually better, but you still need to give the reference, because the idea isn't yours. A good rule is: if you learned it from somewhere, say where." },
+        { speaker: "Ngoc", text: "OK. And how many sources should I use?" },
+        { speaker: "Librarian", text: "For a two-thousand-word essay, your tutor will probably expect around eight to twelve. Quality matters more than numbers, though. There's a free workshop on referencing every Wednesday at two, here on the ground floor, if you'd like to come." },
+        { speaker: "Ngoc", text: "Great, I'll be there. Thank you so much." },
+      ],
+      glossary: [
+        { word: "source", ipa: "/sɔːs/", partOfSpeech: "noun", vietnamese: "nguồn tài liệu", definition: "a book, article or person that gives you information" },
+        { word: "reliable", ipa: "/rɪˈlaɪəbl/", partOfSpeech: "adjective", vietnamese: "đáng tin cậy", definition: "that you can trust to be correct" },
+        { word: "reference", ipa: "/ˈrefrəns/", partOfSpeech: "noun", vietnamese: "trích dẫn nguồn", definition: "a note saying where a piece of information comes from" },
+        { word: "plagiarism", ipa: "/ˈpleɪdʒərɪzəm/", partOfSpeech: "noun", vietnamese: "đạo văn", definition: "using someone else's words or ideas as if they were your own" },
+      ],
+      questions: [
+        { type: "choice", prompt: "What is Ngoc's essay about?", options: ["Fast fashion and the environment", "The history of clothing", "Online shopping"], correct: "Fast fashion and the environment", explanation: "\"An essay on fast fashion and the environment.\"" },
+        { type: "true-false", statement: "The librarian says blogs are useless.", answer: "false", explanation: "\"A blog can be a good place to get ideas.\"" },
+        { type: "gap", sentence: "Ticking the ___ box shows only articles that experts have checked.", answers: ["peer-reviewed"], explanation: "\"Tick the box that says 'peer-reviewed'.\"" },
+        { type: "true-false", statement: "Ideas written in your own words still need a reference.", answer: "true", explanation: "\"You still need to give the reference, because the idea isn't yours.\"" },
+        { type: "choice", prompt: "When is the free referencing workshop?", options: ["Every Wednesday at two", "Every Monday at nine", "Once a month"], correct: "Every Wednesday at two", explanation: "\"Every Wednesday at two, here on the ground floor.\"" },
+      ],
+      summaryVi: "Ngọc, sinh viên năm nhất, hỏi thủ thư cách tìm tài liệu cho bài luận về thời trang nhanh và môi trường. Thủ thư giải thích nguồn đáng tin cậy là gì, khuyên tìm bài báo đã được chuyên gia thẩm định trên trang thư viện và báo cáo của các tổ chức như Liên Hợp Quốc. Chép câu phải để trong ngoặc kép và ghi nguồn, kể cả khi viết lại bằng lời mình, nếu không là đạo văn. Bài hai nghìn từ thường cần tám đến mười hai nguồn.",
+    },
+    {
+      unit: 4, key: "opportunity-cost", title: "The Price of Choosing", kind: "talk",
+      setting: "You will hear part of a podcast that explains one big idea from economics.",
+      speakers: [{ name: "Presenter", voice: "female" }],
+      lines: [
+        { speaker: "Presenter", text: "Hello, and welcome to Big Ideas in Ten Minutes. Today's idea comes from economics, and once you understand it, you'll see it everywhere. It's called [[opportunity cost]]." },
+        { speaker: "Presenter", text: "Here's the basic problem that every [[economist]] starts with. Time, money and resources are [[scarce]]: there's never enough of them for everything we want. So every time we choose one thing, we give up something else. The opportunity cost of a choice is the best thing you didn't choose." },
+        { speaker: "Presenter", text: "Let's make that real. Imagine it's Saturday, and you've got four free hours. You could work a shift at the café and earn forty pounds, or you could go to the beach with friends. If you choose the beach, it isn't free, even if you don't spend a penny. It costs you forty pounds you could have earned." },
+        { speaker: "Presenter", text: "Or think about university. The obvious cost is the fees. But economists would add something else: the money you could have earned in a full-time job during those three years. For some people, that's a bigger cost than the fees." },
+        { speaker: "Presenter", text: "Governments face the same [[trade-off]], just with bigger numbers. Money spent on a new motorway can't also be spent on hospitals or schools. That doesn't mean the motorway is a bad idea. It means the real question isn't 'Is this good?' but 'Is this the best use of what we have?'" },
+        { speaker: "Presenter", text: "Now, one common mistake. Opportunity cost isn't the total of everything you gave up. It's only the single best alternative. If your choices were the café, the beach or tidying your room, and you went to the beach, the cost is the café shift, not the café shift plus a tidy room." },
+        { speaker: "Presenter", text: "So, next time you make a decision, try asking: what am I really giving up? You might still make the same choice, but you'll make it with your eyes open. That's all for today. Next week: why we're so bad at predicting what will make us happy." },
+      ],
+      glossary: [
+        { word: "opportunity cost", ipa: "/ˌɒpəˈtjuːnəti kɒst/", partOfSpeech: "noun", vietnamese: "chi phí cơ hội", definition: "the value of the best thing you give up when you choose something else" },
+        { word: "economist", ipa: "/ɪˈkɒnəmɪst/", partOfSpeech: "noun", vietnamese: "nhà kinh tế học", definition: "a person who studies how money, trade and resources work" },
+        { word: "scarce", ipa: "/skeəs/", partOfSpeech: "adjective", vietnamese: "khan hiếm", definition: "not available in large enough amounts" },
+        { word: "trade-off", ipa: "/ˈtreɪd ɒf/", partOfSpeech: "noun", vietnamese: "sự đánh đổi", definition: "a situation where you accept losing one thing to get another" },
+      ],
+      questions: [
+        { type: "choice", prompt: "What is the opportunity cost of a choice?", options: ["The best thing you didn't choose", "The money you spend", "Everything you gave up"], correct: "The best thing you didn't choose", explanation: "\"The opportunity cost of a choice is the best thing you didn't choose.\"" },
+        { type: "gap", sentence: "A shift at the café would earn ___ pounds.", answers: ["forty"], explanation: "\"Work a shift at the café and earn forty pounds.\"" },
+        { type: "true-false", statement: "The presenter says a new motorway is a bad idea.", answer: "false", explanation: "\"That doesn't mean the motorway is a bad idea.\"" },
+        { type: "choice", prompt: "What does an economist add to the cost of university?", options: ["The money you could have earned working", "The cost of books", "The price of a flat"], correct: "The money you could have earned working", explanation: "\"The money you could have earned in a full-time job during those three years.\"" },
+      ],
+      summaryVi: "Một podcast giải thích khái niệm chi phí cơ hội trong kinh tế học: vì thời gian, tiền bạc và tài nguyên đều khan hiếm, mỗi lựa chọn đều phải từ bỏ một thứ khác, và chi phí cơ hội là phương án tốt nhất bị bỏ qua. Ví dụ: đi biển thay vì làm ca ở quán cà phê mất bốn mươi bảng; học đại học còn mất khoản lương có thể kiếm được. Chính phủ cũng phải đánh đổi. Lưu ý: chỉ tính phương án tốt nhất, không cộng tất cả.",
+    },
+  ],
+};

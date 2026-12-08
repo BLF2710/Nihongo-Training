@@ -345,6 +345,18 @@ const lessons = [
       ["早", "early", [["早い", "はやい", "early"], ["早く", "はやく", "early, quickly"]], "The sun (日) just above the horizon: early in the day."],
       ["心", "heart", [["心", "こころ", "heart"], ["安心", "あんしん", "relief"]], "A heart, drawn with its beating chambers."],
     ],
+    reading: {
+      genre: "Advice column",
+      text: "さいきん、体{からだ}のちょうしがよくないです。毎晩{まいばん}おそくまで仕事{しごと}をして、朝{あさ}はいつもねむいです。何{なに}をしたほうがいいですか。（会社員{かいしゃいん}、三十{さんじゅう}さい）\nむりをしないほうがいいですよ。夜{よる}は早{はや}くねたほうがいいです。おさけはあまり飲{の}まないほうがいいでしょう。毎日{まいにち}少{すこ}しうんどうしたほうがいいです。歩{ある}くのもいいですよ。体{からだ}に気{き}をつけてください。",
+      en: "Recently I haven't been feeling well. Every night I work until late, and I'm always sleepy in the morning. What should I do? (Office worker, 30) You shouldn't push yourself too hard. You should go to bed early. It's probably better not to drink much alcohol. You should do a little exercise every day. Walking is good, too. Please look after yourself.",
+      questions: [
+        ["What is the reader's problem?", "They feel unwell and are always sleepy.", ["They can't find a job.", "They can't sleep at all.", "They have no time to eat."], "体{からだ}のちょうしがよくないです。朝{あさ}はいつもねむいです。"],
+        ["What does the adviser say about alcohol?", "Don't drink much.", ["Drink a little every night.", "Drink only at weekends.", "It doesn't say."], "おさけはあまり飲{の}まないほうがいいでしょう。"],
+        { type: "true-false", statement: "The reader is a student.", answer: "false", explanation: "会社員{かいしゃいん}: an office worker." },
+        { type: "gap", sentence: "___をしないほうがいいですよ。", answers: ["むり"], explanation: "むりをしない: don't push yourself." },
+        { type: "evidence", prompt: "Which sentence recommends exercise?", find: "うんどう", explanation: "毎日{まいにち}少{すこ}しうんどうしたほうがいいです。" },
+      ],
+    },
     practice: [
       ["Review: which is the softer way to say ちょっと待{ま}ってください?", "ちょっと待{ま}ってくれませんか。", ["ちょっと待{ま}ってあげませんか。", "ちょっと待{ま}ちませんか。", "ちょっと待{ま}ってもらいませんか。"], "てくれませんか is a polite request."],
       ["What does 安心{あんしん}する mean?", "to feel relieved", ["to worry", "to be careful", "to feel well"], "安心{あんしん}する: to feel relieved."],

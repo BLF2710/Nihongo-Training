@@ -351,6 +351,18 @@ const lessons = [
       ["守", "protect", [["守る", "まもる", "to protect"], ["留守", "るす", "being out"]], "A hand (寸) under a roof (宀): guarding the house."],
       ["頼", "request; rely", [["頼む", "たのむ", "to ask"], ["頼る", "たよる", "to rely on"]], "A bundle (束) carried on a head (頁): something you rely on."],
     ],
+    reading: {
+      genre: "Advice column",
+      text: "相談{そうだん}です。会社{かいしゃ}の先輩{せんぱい}が、いつも自分{じぶん}の仕事{しごと}をわたしに頼{たの}みます。断{ことわ}りたいのですが、先輩{せんぱい}なので、断{ことわ}るわけにはいきません。先週{せんしゅう}も、友{とも}だちと約束{やくそく}があったのに、残業{ざんぎょう}をしなければなりませんでした。どうすればいいでしょうか。\n先輩{せんぱい}があなたに頼{たよ}るのは、あなたをしんらいしているからでしょう。でも、全部{ぜんぶ}引{ひ}き受{う}けるわけにはいきません。あなたにも自分{じぶん}の仕事{しごと}と責任{せきにん}があります。友{とも}だちとの約束{やくそく}を守{まも}ることも大切{たいせつ}です。「今日{きょう}はできませんが、明日{あした}ならできます」と言{い}ってみてはどうでしょうか。ていねいに話{はな}せば、先輩{せんぱい}が怒{おこ}るわけがありません。",
+      en: "I need advice. A senior colleague at work always asks me to do his work. I want to say no, but as he's my senior, I can't just refuse. Last week, too, I had plans with a friend but had to work overtime. What should I do? Your senior relies on you probably because he trusts you. But you can't just take on everything. You have your own work and responsibilities. Keeping your promises to friends matters too. Why not try saying, \"I can't today, but I can tomorrow\"? If you speak politely, there's no way he'll get angry.",
+      questions: [
+        ["What is the writer's problem?", "A senior colleague keeps giving them his work.", ["Their friends cancel plans.", "Their boss is angry with them.", "They don't have enough work."], "先輩{せんぱい}が、いつも自分{じぶん}の仕事{しごと}をわたしに頼{たの}みます。"],
+        ["Why does the senior rely on the writer, according to the answer?", "He trusts the writer.", ["He is lazy.", "He is ill.", "He doesn't like the writer."], "あなたをしんらいしているからでしょう。"],
+        { type: "true-false", statement: "The adviser says the writer should do all the work.", answer: "false", explanation: "全部{ぜんぶ}引{ひ}き受{う}けるわけにはいきません。" },
+        { type: "gap", sentence: "___に話{はな}せば、先輩{せんぱい}が怒{おこ}るわけがありません。", answers: ["ていねい"], explanation: "ていねいに: politely." },
+        { type: "evidence", prompt: "Which sentence suggests what the writer could say?", find: "明日{あした}ならできます", explanation: "「今日{きょう}はできませんが、明日{あした}ならできます」と言{い}ってみては." },
+      ],
+    },
     practice: [
       ["Review: complete 高{たか}いものがいいとは＿＿。", "限{かぎ}りません", ["わけです", "はずです", "ためです"], "Not always: とは限{かぎ}らない."],
       ["Complete: 約束{やくそく}したから、行{い}かない＿＿。", "わけにはいきません", ["わけがありません", "はずです", "ことができます"], "Have no choice but to: V-ない わけにはいかない."],

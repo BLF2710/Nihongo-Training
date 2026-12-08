@@ -27,12 +27,12 @@ const tail = String.raw`    const ana = 'learner', uid = async name => (await cl
     assert.equal((await call('GET', '/speaking-tests?level=N3')).status, 401);
     assert.equal((await call('GET', '/speaking-tests?level=N5', { as: ana })).status, 404, 'N5 keeps speaking practice');
     const locked = await call('GET', '/speaking-tests?level=N3', { as: 'ben' });
-    assert.deepEqual([locked.status, locked.data.open, locked.data.tasks.length], [200, false, 4]); assert.match(locked.data.lockedReason, /N3/);
+    assert.deepEqual([locked.status, locked.data.open, locked.data.tasks.length], [200, false, 12]); assert.match(locked.data.lockedReason, /N3/);
     assert.equal((await submit('n3-my-town', { audio: wav(1) }, 'ben')).status, 403, 'not reached N3 yet');
     await client.query('UPDATE users SET all_lessons_unlocked = TRUE WHERE id = $1', [await uid('learner')]);
     const list = (await call('GET', '/speaking-tests?level=N3', { as: ana })).data;
     assert.deepEqual([list.open, list.jfLevel, list.delivery, list.contentGrading, list.dailyLimit, list.usedToday], [true, 'B1', 'azure', true, 30, 0]);
-    assert.deepEqual(list.tasks.map(t => t.kind).sort(), ['interaction', 'production', 'production', 'read_aloud']);
+    assert.deepEqual(list.tasks.map(t => t.kind).sort(), [...Array(4).fill('interaction'), ...Array(5).fill('production'), ...Array(3).fill('read_aloud')]);
     assert.match(list.tasks.find(t => t.kind === 'read_aloud').passage.ruby, /<ruby>/);
     assert.equal((await submit('nope', { audio: wav(1) })).status, 404);
 
@@ -89,7 +89,7 @@ const tail = String.raw`    const ana = 'learner', uid = async name => (await cl
 
     // ---- Without the AI: free answers refused (not saved), read-aloud still works
     const noAi = (await call('GET', '/st-no-ai?level=N3', { as: ana })).data;
-    assert.equal(noAi.contentGrading, false); assert.deepEqual(noAi.tasks.filter(t => t.available).map(t => t.kind), ['read_aloud']);
+    assert.equal(noAi.contentGrading, false); assert.deepEqual(noAi.tasks.filter(t => t.available).map(t => t.kind), ['read_aloud', 'read_aloud', 'read_aloud']);
     const n = await saved(); azure.next = assessed('x', 80, 80);
     assert.equal((await submit('n3-my-town', { audio: wav(1) }, ana, '/st-no-ai')).status, 503); assert.equal(await saved(), n);
     azure.next = assessed('x', 80, 80, 80);

@@ -309,10 +309,58 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Notice",
+    "text_jp": "<ruby>研究室<rt>けんきゅうしつ</rt></ruby>のみなさんへ\n<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>から、となりのたてもので<ruby>工事<rt>こうじ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります。<ruby>工事<rt>こうじ</rt></ruby>は<ruby>二週間<rt>にしゅうかん</rt></ruby>ぐらいつづくよていです。<ruby>音<rt>おと</rt></ruby>がうるさいかもしれません。その<ruby>間<rt>あいだ</rt></ruby>、かいぎのばしょをさんがいのかいぎしつにかえます。じっけんをする<ruby>人<rt>ひと</rt></ruby>は、<ruby>工場<rt>こうじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>にたのんで、<ruby>工事<rt>こうじ</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてもらってください。また、<ruby>研究室<rt>けんきゅうしつ</rt></ruby>ではしずかにしてほしいです。このことを<ruby>学生<rt>がくせい</rt></ruby>のみなさんにもつたえてほしいです。\nきむら",
+    "en_translation": "To everyone in the lab: from next Monday, construction work will start in the building next door. It's planned to last about two weeks. It may be noisy. During that time, meetings will move to the meeting room on the third floor. If you're doing an experiment, please ask the factory staff to tell you the work times. Also, I'd like you to keep quiet in the lab. I'd like you to pass this on to the students too. Kimura",
+    "questions": [
+      {
+        "prompt": "What will start next Monday?",
+        "options": [
+          "A new experiment",
+          "Construction work next door",
+          "A meeting",
+          "The students' holiday"
+        ],
+        "correct": "Construction work next door",
+        "explanation": "となりのたてもので<ruby>工事<rt>こうじ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります。"
+      },
+      {
+        "prompt": "How long will it last?",
+        "options": [
+          "About two days",
+          "About a month",
+          "About two weeks",
+          "One week"
+        ],
+        "correct": "About two weeks",
+        "explanation": "<ruby>二週間<rt>にしゅうかん</rt></ruby>ぐらいつづくよていです。"
+      },
+      {
+        "prompt": "Where will meetings be held?",
+        "options": [
+          "In the lab",
+          "In the factory",
+          "In the building next door",
+          "In a meeting room on the third floor"
+        ],
+        "correct": "In a meeting room on the third floor",
+        "explanation": "かいぎのばしょをさんがいのかいぎしつにかえます。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>研究室<rt>けんきゅうしつ</rt></ruby>では___にしてほしいです。",
+        "answers": [
+          "しずか"
+        ],
+        "explanation": "しずかにしてほしい: I want you to keep quiet."
+      },
+      {
+        "type": "true-false",
+        "statement": "Kimura wants the notice passed on to the students.",
+        "answer": "true",
+        "explanation": "<ruby>学生<rt>がくせい</rt></ruby>のみなさんにもつたえてほしいです。"
+      }
+    ]
   },
   "practice": [
     {

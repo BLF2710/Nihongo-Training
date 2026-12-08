@@ -353,10 +353,54 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Blog post",
+    "text_jp": "わたしの まちに スーパーが ふたつ あります。「やまだ」と 「はなまる」です。やまだは はなまるより おおきいです。でも、はなまるは やまだより やすいです。わたしは はなまるの ほうが すきです。はなまるの パンは この まちで いちばん おいしいです。はなまるは よる はちじまでです。やまだは よる じゅうじまでです。",
+    "en_translation": "There are two supermarkets in my town: Yamada and Hanamaru. Yamada is bigger than Hanamaru. But Hanamaru is cheaper than Yamada. I prefer Hanamaru. Hanamaru's bread is the tastiest in this town. Hanamaru is open until 8 p.m. Yamada is open until 10 p.m.",
+    "questions": [
+      {
+        "prompt": "Which supermarket is bigger?",
+        "options": [
+          "Hanamaru",
+          "Yamada",
+          "They are the same size",
+          "Neither of them"
+        ],
+        "correct": "Yamada",
+        "explanation": "やまだは はなまるより おおきいです。"
+      },
+      {
+        "prompt": "Which supermarket does the writer prefer?",
+        "options": [
+          "Yamada",
+          "Neither of them",
+          "Hanamaru",
+          "Both of them"
+        ],
+        "correct": "Hanamaru",
+        "explanation": "はなまるの ほうが すきです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Yamada is open later than Hanamaru.",
+        "answer": "true",
+        "explanation": "はなまるは はちじまで, やまだは じゅうじまで."
+      },
+      {
+        "type": "gap",
+        "sentence": "はなまるの パンは この まちで ___ おいしいです。",
+        "answers": [
+          "いちばん"
+        ],
+        "explanation": "いちばん: the most."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence says which shop is cheaper?",
+        "explanation": "はなまるは やまだより やすいです。",
+        "paragraph": 1,
+        "sentence": 4
+      }
+    ]
   },
   "practice": [
     {

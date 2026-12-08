@@ -340,6 +340,18 @@ const lessons = [
       ["切", "cut", [["切る", "きる", "to cut"], ["大切", "たいせつ", "important"]], "A knife (刀) cutting seven (七) times."],
       ["起", "rise, wake", [["起きる", "おきる", "to get up"], ["起こす", "おこす", "to wake someone"]], "Running (走) off as soon as you are up (己)."],
     ],
+    reading: {
+      genre: "Diary",
+      text: "今日{きょう}は大切{たいせつ}なしけんの日{ひ}でした。でも、朝{あさ}、目{め}ざましがなっても起{お}きられませんでした。母{はは}が起{お}こしてくれましたが、もう八時{はちじ}でした。走{はし}っても、九時{くじ}のしけんには間{ま}に合{あ}わないと思{おも}いました。でも、あきらめないで駅{えき}まで走{はし}りました。電車{でんしゃ}のドアが開{ひら}いていて、すぐ乗{の}れました。しけんにはぎりぎり間{ま}に合{あ}いました。いくらねむくても、明日{あした}からは早{はや}くねます。",
+      en: "Today was the day of an important exam. But this morning, even though my alarm went off, I couldn't get up. My mother woke me, but it was already eight. I thought that even if I ran, I wouldn't make the nine o'clock exam. But I didn't give up and ran to the station. The train doors were open and I got on straight away. I made the exam just in time. However sleepy I am, from tomorrow I'll go to bed early.",
+      questions: [
+        ["Why did the writer wake up late?", "The alarm rang, but they didn't get up.", ["The alarm didn't ring.", "They were ill.", "Their mother forgot to wake them."], "目{め}ざましがなっても起{お}きられませんでした。"],
+        ["Who woke the writer up?", "Their mother", ["Their father", "A friend", "The alarm"], "母{はは}が起{お}こしてくれました。"],
+        { type: "true-false", statement: "The writer was late for the exam.", answer: "false", explanation: "ぎりぎり間{ま}に合{あ}いました: just in time." },
+        { type: "gap", sentence: "でも、___ないで駅{えき}まで走{はし}りました。", answers: ["あきらめ"], explanation: "あきらめないで: without giving up." },
+        { type: "order", prompt: "Put these in order.", steps: ["The alarm went off", "The writer's mother woke them", "The writer ran to the station", "The writer got on the train"], explanation: "目{め}ざまし → 母{はは} → 駅{えき}まで走{はし}りました → 乗{の}れました." },
+      ],
+    },
     practice: [
       ["Review: A: すしが食{た}べたいです。 B: すし＿＿、あの店{みせ}がいいですよ。", "なら", ["は", "でも", "と"], "Picking up a topic: なら."],
       ["Make the ても form of 行{い}く.", "行{い}っても", ["行{い}きても", "行{い}くても", "行{い}けても"], "て-form 行{い}って + も."],

@@ -292,10 +292,54 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Blog post",
+    "text_jp": "わたしは<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。<ruby>起<rt>お</rt></ruby>きたあとで、シャワーをあびます。<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べるまえに、はをみがきます。<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>行<rt>い</rt></ruby>くまえに、ニュースを<ruby>読<rt>よ</rt></ruby>みます。<ruby>月曜日<rt>げつようび</rt></ruby>から<ruby>金曜日<rt>きんようび</rt></ruby>まで、<ruby>夕方<rt>ゆうがた</rt></ruby><ruby>六時<rt>ろくじ</rt></ruby>まで<ruby>働<rt>はたら</rt></ruby>きます。<ruby>家<rt>いえ</rt></ruby>にかえったあとで、<ruby>夕<rt>ゆう</rt></ruby>ごはんをつくります。<ruby>日曜日<rt>にちようび</rt></ruby>は、つぎの<ruby>週<rt>しゅう</rt></ruby>のじゅんびをします。ねるまえに、かんじの<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>をれんしゅうします。",
+    "en_translation": "I get up at six every morning. After I get up, I take a shower. Before I eat breakfast, I brush my teeth. Before I go to work, I read the news. From Monday to Friday I work until six in the evening. After I get home, I make dinner. On Sundays I get ready for the next week. Before I go to bed, I practise writing kanji.",
+    "questions": [
+      {
+        "prompt": "What does the writer do right after getting up?",
+        "options": [
+          "Eats breakfast",
+          "Takes a shower",
+          "Reads the news",
+          "Brushes their teeth"
+        ],
+        "correct": "Takes a shower",
+        "explanation": "<ruby>起<rt>お</rt></ruby>きたあとで、シャワーをあびます。"
+      },
+      {
+        "prompt": "What does the writer do on Sundays?",
+        "options": [
+          "Works until six",
+          "Goes out for dinner",
+          "Gets ready for the next week",
+          "Studies all day"
+        ],
+        "correct": "Gets ready for the next week",
+        "explanation": "<ruby>日曜日<rt>にちようび</rt></ruby>は、つぎの<ruby>週<rt>しゅう</rt></ruby>のじゅんびをします。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer eats dinner at a restaurant.",
+        "answer": "false",
+        "explanation": "<ruby>夕<rt>ゆう</rt></ruby>ごはんをつくります: they make it."
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>日曜日<rt>にちようび</rt></ruby>は、つぎの<ruby>週<rt>しゅう</rt></ruby>の___をします。",
+        "answers": [
+          "じゅんび"
+        ],
+        "explanation": "じゅんび: preparation."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence says when the writer reads the news?",
+        "explanation": "<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>行<rt>い</rt></ruby>くまえに、ニュースを<ruby>読<rt>よ</rt></ruby>みます。",
+        "paragraph": 1,
+        "sentence": 4
+      }
+    ]
   },
   "practice": [
     {

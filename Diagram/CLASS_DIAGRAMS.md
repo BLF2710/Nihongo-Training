@@ -21,6 +21,11 @@ extension in VS Code, then redraw in Visual Paradigm. Tick them off as you draw.
 5. [ ] **E5 Community:** [`E5-community.puml`](class/E5-community.puml): Friendship, FriendChallenge, Block, Conversation, ConversationMember, Message, Notification, LearnerReport
 6. [ ] **E6 Kana Wilds and the traveller** (added 2026-11-17): [`E6-kana-wilds-and-traveller.puml`](class/E6-kana-wilds-and-traveller.puml): CollectedKana (`moji_collection`), ChallengerWin (`wild_challenger_wins`), Challenger «rule», TravellerLook (`traveller_looks`)
 
+Checked again 2026-12-08: no new tables since then. Two values to add if E2/E3 are already drawn: **CourseLevel** now
+also has A2, B1, B2, C1 (English mock exams are saved in the same MockExamResult), and **PracticeKind** has `review`
+(an English review round). English course content is the same «content» Unit and Lesson (English ids, IPA and a
+Vietnamese meaning in the vocabulary); the Word Arcade's rounds are GameScore rows (`word_match`, `word_scramble`).
+
 Not drawn (technical): `rate_limit_windows`, `sign_in_nonces` (shown as stores in D4), `quiz_answer_receipts`.
 
 ## Design class diagrams

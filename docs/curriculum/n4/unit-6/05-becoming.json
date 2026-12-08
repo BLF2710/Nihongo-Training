@@ -303,10 +303,54 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Blog post",
+    "text_jp": "<ruby>去年<rt>きょねん</rt></ruby>のお<ruby>正月<rt>しょうがつ</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>たくさん<ruby>食<rt>た</rt></ruby>べて、ぜんぜん<ruby>運動<rt>うんどう</rt></ruby>しませんでした。そして、<ruby>体重<rt>たいじゅう</rt></ruby>が<ruby>三<rt>さん</rt></ruby>キロも<ruby>重<rt>おも</rt></ruby>くなりました。それで、<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>三十分<rt>さんじゅっぷん</rt></ruby><ruby>歩<rt>ある</rt></ruby>きはじめました。ばんごはんも<ruby>少<rt>すく</rt></ruby>なくしました。<ruby>三<rt>さん</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>たって、<ruby>体<rt>からだ</rt></ruby>がかるくなって、<ruby>体重<rt>たいじゅう</rt></ruby>も<ruby>前<rt>まえ</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じになりました。かみもみじかくしました。<ruby>友<rt>とも</rt></ruby>だちは「きゅうにやせたね。げんきになったね」と<ruby>言<rt>い</rt></ruby>いました。",
+    "en_translation": "Last New Year, I ate a lot every day and didn't exercise at all. As a result, I got three whole kilos heavier. So I started walking for thirty minutes every morning. I made my dinners smaller, too. Three months later, my body felt lighter and my weight was the same as before. I cut my hair short as well. My friend said, \"You've suddenly got thinner. You look healthy!\"",
+    "questions": [
+      {
+        "prompt": "Why did the writer put on weight?",
+        "options": [
+          "They stopped walking.",
+          "They ate a lot and didn't exercise.",
+          "They were ill.",
+          "They ate late at night."
+        ],
+        "correct": "They ate a lot and didn't exercise.",
+        "explanation": "たくさん<ruby>食<rt>た</rt></ruby>べて、ぜんぜん<ruby>運動<rt>うんどう</rt></ruby>しませんでした。"
+      },
+      {
+        "prompt": "How much weight did the writer put on?",
+        "options": [
+          "Five kilos",
+          "One kilo",
+          "Three kilos",
+          "Ten kilos"
+        ],
+        "correct": "Three kilos",
+        "explanation": "<ruby>体重<rt>たいじゅう</rt></ruby>が<ruby>三<rt>さん</rt></ruby>キロも<ruby>重<rt>おも</rt></ruby>くなりました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer started running every morning.",
+        "answer": "false",
+        "explanation": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>三十分<rt>さんじゅっぷん</rt></ruby><ruby>歩<rt>ある</rt></ruby>きはじめました: walking."
+      },
+      {
+        "type": "gap",
+        "sentence": "かみも___しました。",
+        "answers": [
+          "みじかく"
+        ],
+        "explanation": "みじかくしました: cut it short."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence says the writer's weight went back to normal?",
+        "explanation": "<ruby>体重<rt>たいじゅう</rt></ruby>も<ruby>前<rt>まえ</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じになりました。",
+        "paragraph": 1,
+        "sentence": 5
+      }
+    ]
   },
   "practice": [
     {

@@ -1,0 +1,88 @@
+' 21. Play the Word Arcade (Word Match or Word Scramble)
+' Use case: Play the Word Arcade «include» Play Word Match / Play Word Scramble (Learn English) · Actor: Learner
+'
+' Design patterns:
+'   - Repository: game-score.repository.ts; the course's words come from the lesson files with their published edits
+'     (currentLessons(), the same words the lessons show)
+'   - Facade: rewardActivity() awards the game XP (and any level-up or achievement) in one call
+'   - Idempotency: a round is saved once per sessionId (INSERT … ON CONFLICT (user_id, session_id) DO NOTHING)
+'   - Validation at the boundary: the level must be a level (a2–c1), a topic track or "all" → 400
+' The game itself runs in the browser (the clock, scoring, combos); the server only serves the words and keeps the
+' final score.
+' Lifelines use BCE stereotypes: «boundary» screens, «control» use-case logic, «entity» stored data; the database keeps
+' its own symbol.
+@startuml 21 Play the Word Arcade
+title 21. Play the Word Arcade
+autonumber
+skinparam sequenceMessageAlign left
+skinparam responseMessageBelowArrow true
+
+actor Learner
+boundary "Web app\n(Word Arcade)" as Web
+control "English controller" as Ctrl
+control "English game\nservice" as Svc
+entity "Course words\n(lesson files + edits)" as Words
+control "Gamification service" as Game
+entity "Repository" as Repo
+database "Database" as DB
+
+note over Web, Ctrl : «Chain of responsibility»: headers → CORS → (optional) authenticate → controller\n«Decorator»: action() wraps every controller (error handling)
+
+Learner -> Web : Open the Word Arcade (the tavern on the English Isle)
+Web -> Web : show the lobby: the two games, words from the learner's level, 60 s
+Learner -> Web : Choose a game, where the words come from and the time, then Start
+
+alt Word Match
+  Web -> Ctrl : GET /api/english/games/match?level=b1&count=6
+  Ctrl -> Svc : buildWordMatchGame(level, 6)
+else Word Scramble
+  Web -> Ctrl : GET /api/english/games/scramble?level=b1&count=10
+  Ctrl -> Svc : buildWordScrambleGame(level, 10)
+end
+Svc -> Svc : isArcadeLevel(level)?
+alt unknown level
+  Svc --> Web : 400 "Choose a level (a2, b1, b2, c1), a topic track … or all."
+  Web -> Web : show "The words could not be loaded", stay in the lobby
+end
+Svc -> Words : currentLessons()
+Words -> DB : SELECT published lesson edits
+Words --> Svc : the lessons as learners see them
+Svc -> Svc : the level's words, draw some at random\n(Scramble: single words only, letters shuffled, Vietnamese meaning as the hint)
+Svc --> Ctrl : pairs / questions
+Ctrl --> Web : words
+Web -> Web : new session id, count down 3 – 2 – 1
+
+loop until the time runs out (or, in Word Scramble, every word is done)
+  alt Word Match
+    Learner -> Web : Choose a word, then a meaning
+    Web -> Web : right pair → points, combo + 1, the pair stays ticked;\nwrong → combo back to 0\nall six matched → +500, +15 s and new words (GET /api/english/games/match again)
+  else Word Scramble
+    Learner -> Web : Tap or type the letters (Backspace takes one back), or Show the Vietnamese, or Skip
+    Web -> Web : right word → points, streak + 1, +8 s, next word;\nskip → streak back to 0
+  end
+end
+opt Quit
+  Learner -> Web : Quit
+  Web -> Web : back to the lobby (nothing saved)
+end
+
+Web -> Web : show the results (score, accuracy, best combo or streak)
+Web -> Ctrl : POST /api/english/games/score { gameType, sessionId, score, accuracy, difficulty, timeTakenSeconds }
+Ctrl -> Svc : recordGameResult(userId?, result)
+alt a guest
+  Svc --> Ctrl : not recorded
+else signed in
+  Svc -> Repo : insertGameScore()
+  Repo -> DB : INSERT INTO user_game_scores … ON CONFLICT (user_id, session_id) DO NOTHING
+  alt already saved for this session
+    Svc --> Ctrl : not recorded again
+  else new
+    Svc -> Game : rewardActivity(userId, "game", "game-score:<id>")
+    note right of Game : «Facade»\nXP, level-up and\nachievements in one call
+    Game --> Svc : reward
+    Svc --> Ctrl : recorded, reward
+  end
+end
+Ctrl --> Web : result
+Learner -> Web : Play again / Choose another game
+@enduml

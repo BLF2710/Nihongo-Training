@@ -1,6 +1,6 @@
 # Use case diagram checklist (DATN.vpp)
 
-Compared on 2026-10-28 with what the Lingora app actually does, updated 2026-10-29 (achievements page, mistake notebook for kana and kanji, Particle Drop, daily review deck) and 2026-11-17 (checked against DATN.vpp; Kana Wilds and the walkable world, traveller wardrobe, Island Errands, guest practice). Tick items off as you update the diagrams in Visual Paradigm.
+Compared on 2026-10-28 with what the Lingora app actually does, updated 2026-10-29 (achievements page, mistake notebook for kana and kanji, Particle Drop, daily review deck) and 2026-11-17 (checked against DATN.vpp; Kana Wilds and the walkable world, traveller wardrobe, Island Errands, guest practice) and 2026-12-08 (the English course, the Katakana island, the Vietnamese interface, Japanese listen-and-answer). Tick items off as you update the diagrams in Visual Paradigm.
 
 - **Add**: the app has it, the diagram doesn't.
 - **Remove / rename**: the diagram has it, the app doesn't (or calls it something else).
@@ -33,7 +33,9 @@ Has: Change avatar, Change bio, Change language, Change name, View profile.
 - [✅] Add **Manage account visibility** (only me / friends / all learners / Preview how other see)
 - [✅ ] Add **Set daily goal and learning goal**
 - [✅] Add **Choose course level** (N5 / N4)
+  - [ ] Widen it: Japanese N5–N1 and English A2–C1, each language keeping its own level
 - [✅] Add **Link / unlink Google account** (Settings → Account & security; connect **Google**)
+- [ ] Add **Choose interface language** (English or Vietnamese, from the top bar; English pages first)
 - [ ] Add **Customize traveller** (`/traveller`, linked from the profile: kimono, skin, sash, hair, hat, what they carry, cheeks; seen on the island map, the village, the wild paths and in battles). Sequence diagram 18
 
 ## 4. Learn Japanese (Learner)
@@ -44,6 +46,8 @@ Has: Browse lessons, Take a lesson, Learn Hiragana, Learn Katakana, Learn Kanji,
 - [✅] Add **Practice listening**
 - [✅] Add **Practice speaking**
 - [✅] Add **Study kanji flashcards** (with «include» or «extend» **Add kanji to flashcards**)
+- [ ] Add **Listen and answer** (`/listen-and-answer`: two scripts per unit from N5 to N3, with questions), «extend» of **Practice listening** or beside it
+- [ ] Add **Browse the loanword market** (the Katakana island, `/katakana/loanwords`: katakana loanwords by theme, with a quiz), «extend» of **Learn Katakana**
 - [ ] Add **Add kanji to daily review** («extend» of **Learn Kanji**: the button on a kanji's page)
 
 ## 5. Practice (Learner) — biggest gap
@@ -93,6 +97,7 @@ Has: View users list, Search users, View user details, Edit user accounts, Delet
 Has: View learning content, Manage lessons, Manage units, Manage vocabulary, Manage grammar, Manage alphabets (Hiragana, Katakana), Manage Kanji, Manage quizzes, Manage games.
 
 - [✅] Add **Turn features on / off** (content availability)
+- [ ] Note on **Manage lessons**: the lesson editor now edits English lessons too (a Japanese / English switch); no new use case needed, only the wording
 - [✅] Add **Manage review question bank** (add, edit, hide, delete questions)
 - [✅] Turn **Manage lessons** into the lesson editor: «include» **Edit draft**, **Preview**, **Publish**, **Restore original**, **Export published edits**
 - [✅] Remove or merge **Manage vocabulary** and **Manage grammar** into **Manage lessons** (they are edited inside lessons)
@@ -107,9 +112,29 @@ Has: View system status, Manage system settings, Manage announcements, Manage us
 - [✅] Remove **Manage learning settings** (nothing matches it), or say what it means
 - [✅] Fix wording: "Manage users roles" → **Manage user roles**
 
-## 11. Learn English (Learner)
+## 11. Learn English (Learner) — now needs its own diagram
 
-On the overall diagram only (no detailed diagram). Nothing missing: the English game section exists, and its statistics are in "View statistics".
+Until 2026-11-17 the English side was only the Word Arcade, so it sat on the overall diagram alone. A full English
+course has been built since then (docs/ENGLISH.md), for Vietnamese learners: levels A2, B1, B2 and C1, then six topic
+tracks (IT, business, academic, everyday life, the Earth, society) that open once C1 is done. It mirrors
+**Learn Japanese** and **Practice**, so the diagram can copy their shape.
+
+- [ ] Create the diagram **Learn English (Learner)** with the actor **Learner**
+- [ ] **Take an English lesson** (vocabulary with IPA and the Vietnamese meaning, grammar, conversation, practice)
+- [ ] **Choose a topic track** (only after C1's units are done)
+- [ ] **View vocabulary reference** and **View grammar reference** (the grammar explained in English, with a
+  «extend» **Show the Vietnamese explanation**)
+- [ ] **Study English flashcards**
+- [ ] **Read passages** (English reading)
+- [ ] **Practice listening** and **Listen and answer** (a longer script with questions, one per unit)
+- [ ] **Practice English speaking** (pronunciation checked by **Azure Speech**, see section 13). Sequence diagram 20
+- [ ] **Review English** (a review round; wrong answers go to the mistake notebook)
+- [ ] **Take English mock exam** (A2–C1; results saved, like the Japanese one)
+- [ ] **Play the Word Arcade** with «include» or «extend» **Play Word Match** and **Play Word Scramble** (words from
+  the chosen level or track; the score is saved). This is the old "English game section". Sequence diagram 21
+- [ ] **View English statistics** stays in section 7 (already there)
+- [ ] **Walk the English Isle** (the English learner's home page: its buildings open the tools above). Either here or
+  as part of **Walk the world** in section 15
 
 ## 12. Manage community (Admin) → becomes "Friends & communicate (Learner)"
 
@@ -136,7 +161,7 @@ Draw these on the right of the use cases that use them.
 
 - [ ] **Google** — Sign in with Google (extends Log in and Register account), Link / unlink Google account
 - [–] ~~**Email service**~~ — left out by choice (Forgot password and Confirm email address stay without a secondary actor)
-- [ ] **Azure Speech** — Take speaking test (pronunciation and fluency)
+- [ ] **Azure Speech** — Take speaking test (pronunciation and fluency), Practice English speaking
 - [ ] **Anthropic (Claude)** — Chat with the study assistant, Take speaking test (content grading)
 
 Kana Wilds (section 15) has no secondary actor: everything runs in the browser and the Lingora API.
@@ -155,6 +180,7 @@ The kana battle-and-catch game in the walkable world (docs/WORLD.md, docs/KANA-B
 - [ ] Create the diagram **Play Kana Wilds (Learner)** with the actor **Learner**
 - [ ] **Choose a starter kana** (once: か, さ or た, plus the five vowels)
 - [ ] **Walk the world** (village square, wild paths, islands; each island's buildings open its pages)
+  - [ ] «extend» **Sail to another island** (`/sail/:to`: the ferry between the Japanese islands, the Katakana island and the English Isle)
 - [ ] **Battle a wild kana** «extend» **Walk the world** (stepping onto tall grass or rough water)
   - [ ] «include» **Defend against an attack** (read the kana or word the enemy attacks with)
   - [ ] **Catch a kana** «extend» **Battle a wild kana** (trace its strokes once it is at or below 60% HP)

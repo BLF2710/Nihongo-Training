@@ -360,6 +360,17 @@ const lessons = [
       ["けん", "じゃあね。", "マイ", "うん、じゃあね。"],
     ],
     kanji: [],
+    reading: {
+      genre: "Chat messages",
+      text: "ゆき：けん、もう しゅくだい した？\nけん：ううん、まだ。ゆきは？\nゆき：うん、きのう した。むずかしかったよ。\nけん：ほんとう？じゃあ、あとで いっしょに しない？\nゆき：いいよ。ろくじに としょかんは どう？\nけん：うん。ありがとう。ゆきは すごいね。\nゆき：じゃあね。",
+      en: "Yuki: Ken, have you done the homework yet? Ken: No, not yet. You? Yuki: Yes, I did it yesterday. It was hard. Ken: Really? Then shall we do it together later? Yuki: OK. How about the library at six? Ken: Yeah. Thanks. You're amazing, Yuki. Yuki: See you.",
+      questions: [
+        ["Has Ken done his homework?", "Not yet", ["Yes, yesterday", "Yes, this morning", "He has no homework"], "ううん、まだ。"],
+        ["Where will they meet?", "At the library", ["At school", "At Ken's house", "At a café"], "ろくじに としょかんは どう？"],
+        { type: "true-false", statement: "Yuki found the homework easy.", answer: "false", explanation: "むずかしかったよ: it was hard." },
+        { type: "gap", sentence: "ろくじに ___は どう？", answers: ["としょかん"], explanation: "としょかん: the library." },
+      ],
+    },
     practice: [
       ["Review: choose the た-form of のります.", "のった", ["のりた", "のんだ", "のいた"], "のって → のった."],
       ["What does まだ mean?", "not yet", ["already", "later", "really"], "まだ is not yet. もう is already."],

@@ -356,6 +356,18 @@ const lessons = [
       ["口", "mouth, opening", [["入口", "いりぐち", "entrance"], ["出口", "でぐち", "exit"]], "An open mouth, or any opening."],
       ["外", "outside", [["外", "そと", "outside"], ["外国", "がいこく", "foreign country"]], "Evening (夕) and a mark: stepping outside at dusk."],
     ],
+    reading: {
+      genre: "Blog post",
+      text: "わたしの まちに スーパーが ふたつ あります。「やまだ」と 「はなまる」です。やまだは はなまるより おおきいです。でも、はなまるは やまだより やすいです。わたしは はなまるの ほうが すきです。はなまるの パンは この まちで いちばん おいしいです。はなまるは よる はちじまでです。やまだは よる じゅうじまでです。",
+      en: "There are two supermarkets in my town: Yamada and Hanamaru. Yamada is bigger than Hanamaru. But Hanamaru is cheaper than Yamada. I prefer Hanamaru. Hanamaru's bread is the tastiest in this town. Hanamaru is open until 8 p.m. Yamada is open until 10 p.m.",
+      questions: [
+        ["Which supermarket is bigger?", "Yamada", ["Hanamaru", "They are the same size", "Neither of them"], "やまだは はなまるより おおきいです。"],
+        ["Which supermarket does the writer prefer?", "Hanamaru", ["Yamada", "Neither of them", "Both of them"], "はなまるの ほうが すきです。"],
+        { type: "true-false", statement: "Yamada is open later than Hanamaru.", answer: "true", explanation: "はなまるは はちじまで, やまだは じゅうじまで." },
+        { type: "gap", sentence: "はなまるの パンは この まちで ___ おいしいです。", answers: ["いちばん"], explanation: "いちばん: the most." },
+        { type: "evidence", prompt: "Which sentence says which shop is cheaper?", find: "やすいです", explanation: "はなまるは やまだより やすいです。" },
+      ],
+    },
     practice: [
       ["Review: complete くつの うりばは ___ ですか。 — さんがいです。", "なんがい", ["いくら", "なんにん", "どれ"], "なんがい asks which floor."],
       ["What does でぐち mean?", "exit", ["entrance", "outside", "stairs"], "でぐち is the exit. いりぐち is the entrance."],

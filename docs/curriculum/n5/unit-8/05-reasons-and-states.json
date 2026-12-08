@@ -262,10 +262,53 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Self-introduction",
+    "text_jp": "たなかさんの おねえさんは けっこんしています。おおさかに すんでいます。ぎんこうで はたらいています。まいにち とても いそがしいです。きのう、おねえさんは びょうきでしたから、かいしゃを やすみました。たなかさんは おねえさんに でんわしました。きょうは げんきです。",
+    "en_translation": "Tanaka's older sister is married. She lives in Osaka. She works at a bank. She is very busy every day. Yesterday she was ill, so she took the day off work. Tanaka phoned his sister. Today she is well.",
+    "questions": [
+      {
+        "prompt": "Where does Tanaka's sister live?",
+        "options": [
+          "Tokyo",
+          "Osaka",
+          "Kyoto",
+          "Nagoya"
+        ],
+        "correct": "Osaka",
+        "explanation": "おおさかに すんでいます。"
+      },
+      {
+        "prompt": "Why didn't she go to work yesterday?",
+        "options": [
+          "She was busy.",
+          "She was sleepy.",
+          "She was ill.",
+          "It was a holiday."
+        ],
+        "correct": "She was ill.",
+        "explanation": "びょうきでしたから、かいしゃを やすみました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Tanaka's sister is married.",
+        "answer": "true",
+        "explanation": "おねえさんは けっこんしています。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Tanaka visited his sister in Osaka.",
+        "answer": "false",
+        "explanation": "でんわしました: he phoned her."
+      },
+      {
+        "type": "gap",
+        "sentence": "おねえさんは ぎんこうで ___。",
+        "answers": [
+          "はたらいています"
+        ],
+        "explanation": "ぎんこうで はたらいています: she works at a bank."
+      }
+    ]
   },
   "practice": [
     {

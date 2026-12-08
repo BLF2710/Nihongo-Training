@@ -100,6 +100,6 @@ Ideas, roughly from small to large:
 Speaking test: what's needed to use it fully
 --------------------------------------------
 [ ] Calibrate: a teacher grades 30–50 real answers per level, compare with the AI and Azure, adjust weights, descriptors and thresholds (GRADING.md section 10)
-[ ] Tasks for N3–N1 are a starter set (4 / 3 / 2); write more, ideally linked to real JF Can-dos
+[ ] Speaking test tasks: N3 has 12 (one per unit theme, 2026-12-08); N2 and N1 are a starter set (3 / 2); write more, ideally linked to real JF Can-dos
 [ ] N3 opens only when every N5 and N4 unit is complete (or an admin unlocks all lessons for a learner)
 [ ] Writing grading (GRADING.md section 5) isn't built yet

@@ -379,10 +379,52 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Magazine article",
+    "text_jp": "「もったいない」という<ruby>言葉<rt>ことば</rt></ruby>を<ruby>知<rt>し</rt></ruby>っていますか。もったいないというのは、まだ<ruby>使<rt>つか</rt></ruby>えるものをむだにするのはざんねんだ、という<ruby>意味<rt>いみ</rt></ruby>です。ケニアのワンガリ・マータイさんは、この<ruby>言葉<rt>ことば</rt></ruby>を<ruby>世界<rt>せかい</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>めました。ある<ruby>記事<rt>きじ</rt></ruby>によると、マータイさんは<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たときにこの<ruby>単語<rt>たんご</rt></ruby>に<ruby>出会<rt>であ</rt></ruby>い、とても<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>ったそうです。<ruby>今<rt>いま</rt></ruby>では、かんきょうを<ruby>大切<rt>たいせつ</rt></ruby>にする<ruby>心<rt>こころ</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>す<ruby>言葉<rt>ことば</rt></ruby>として、<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>使<rt>つか</rt></ruby>われています。わたしも<ruby>日記<rt>にっき</rt></ruby>に、<ruby>毎日<rt>まいにち</rt></ruby><ruby>一<rt>ひと</rt></ruby>つ「もったいない」ことを<ruby>書<rt>か</rt></ruby>くようにしています。",
+    "en_translation": "Do you know the word mottainai? Mottainai means that it's a shame to waste something that can still be used. Wangari Maathai of Kenya spread this word around the world. According to one article, she came across the word when she visited Japan and liked it very much. Now it's used all over the world as a word that shows care for the environment. I make a point of writing one mottainai thing in my diary every day, too.",
+    "questions": [
+      {
+        "prompt": "What does もったいない mean?",
+        "options": [
+          "It's important to buy new things.",
+          "It's a shame to waste something still usable.",
+          "It's polite to say thank you.",
+          "It's too expensive."
+        ],
+        "correct": "It's a shame to waste something still usable.",
+        "explanation": "まだ<ruby>使<rt>つか</rt></ruby>えるものをむだにするのはざんねんだ、という<ruby>意味<rt>いみ</rt></ruby>です。"
+      },
+      {
+        "prompt": "Who spread the word around the world?",
+        "options": [
+          "A Japanese teacher",
+          "The writer",
+          "Wangari Maathai",
+          "A magazine"
+        ],
+        "correct": "Wangari Maathai",
+        "explanation": "ワンガリ・マータイさんは、この<ruby>言葉<rt>ことば</rt></ruby>を<ruby>世界<rt>せかい</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>めました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Maathai first heard the word in Kenya.",
+        "answer": "false",
+        "explanation": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たときにこの<ruby>単語<rt>たんご</rt></ruby>に<ruby>出会<rt>であ</rt></ruby>い: she met it in Japan."
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer writes one もったいない thing in a diary every day.",
+        "answer": "true",
+        "explanation": "<ruby>日記<rt>にっき</rt></ruby>に、<ruby>毎日<rt>まいにち</rt></ruby><ruby>一<rt>ひと</rt></ruby>つ「もったいない」ことを<ruby>書<rt>か</rt></ruby>く."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence explains what the word means?",
+        "explanation": "もったいないというのは、〜という<ruby>意味<rt>いみ</rt></ruby>です。",
+        "paragraph": 1,
+        "sentence": 2
+      }
+    ]
   },
   "practice": [
     {

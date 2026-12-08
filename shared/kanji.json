@@ -20475,6 +20475,50 @@
       ]
     },
     {
+      "lessonId": "japanese-n5-unit-5-what-did-you-do",
+      "introducedKanji": [
+        "kanji-4f55",
+        "kanji-5e74",
+        "kanji-805e"
+      ]
+    },
+    {
+      "lessonId": "japanese-n5-unit-5-how-was-it",
+      "introducedKanji": [
+        "kanji-5929",
+        "kanji-6c17",
+        "kanji-96e8"
+      ]
+    },
+    {
+      "lessonId": "japanese-n5-unit-5-where-with-how",
+      "introducedKanji": [
+        "kanji-53cb",
+        "kanji-4f1a",
+        "kanji-793e"
+      ]
+    },
+    {
+      "lessonId": "japanese-n5-unit-5-dates-and-birthdays",
+      "introducedKanji": [
+        "kanji-4e00",
+        "kanji-4e8c",
+        "kanji-4e09",
+        "kanji-56db",
+        "kanji-4e94"
+      ]
+    },
+    {
+      "lessonId": "japanese-n5-unit-5-invitations",
+      "introducedKanji": [
+        "kanji-516d",
+        "kanji-4e03",
+        "kanji-516b",
+        "kanji-4e5d",
+        "kanji-5341"
+      ]
+    },
+    {
       "lessonId": "japanese-n5-unit-6-i-adjectives",
       "introducedKanji": [
         "kanji-5927",
@@ -20616,50 +20660,6 @@
       "lessonId": "japanese-n5-unit-9-please-dont",
       "introducedKanji": [
         "kanji-9053"
-      ]
-    },
-    {
-      "lessonId": "japanese-n5-unit-5-what-did-you-do",
-      "introducedKanji": [
-        "kanji-4f55",
-        "kanji-5e74",
-        "kanji-805e"
-      ]
-    },
-    {
-      "lessonId": "japanese-n5-unit-5-how-was-it",
-      "introducedKanji": [
-        "kanji-5929",
-        "kanji-6c17",
-        "kanji-96e8"
-      ]
-    },
-    {
-      "lessonId": "japanese-n5-unit-5-where-with-how",
-      "introducedKanji": [
-        "kanji-53cb",
-        "kanji-4f1a",
-        "kanji-793e"
-      ]
-    },
-    {
-      "lessonId": "japanese-n5-unit-5-dates-and-birthdays",
-      "introducedKanji": [
-        "kanji-4e00",
-        "kanji-4e8c",
-        "kanji-4e09",
-        "kanji-56db",
-        "kanji-4e94"
-      ]
-    },
-    {
-      "lessonId": "japanese-n5-unit-5-invitations",
-      "introducedKanji": [
-        "kanji-516d",
-        "kanji-4e03",
-        "kanji-516b",
-        "kanji-4e5d",
-        "kanji-5341"
       ]
     },
     {

@@ -350,6 +350,18 @@ const lessons = [
       ["九", "nine", [["九月", "くがつ", "September"], ["九時", "くじ", "nine o'clock"]], "Almost ten: a hooked stroke."],
       ["十", "ten", [["十分", "じゅっぷん", "ten minutes"], ["二十日", "はつか", "the 20th"]], "A cross: ten."],
     ],
+    reading: {
+      genre: "Message",
+      text: "ゆきさん、こんにちは。けんです。どようびは ひまですか。えきの ちかくに えいがかんが あります。いっしょに えいがを みませんか。それから、カフェで しょくじを しましょう。ごご いちじに えきで あいませんか。にちようびは しごとですから、どようびが いいです。",
+      en: "Hi Yuki, it's Ken. Are you free on Saturday? There's a cinema near the station. Would you like to see a film together? After that, let's have a meal at a café. Shall we meet at the station at 1 p.m.? I'm working on Sunday, so Saturday is good for me.",
+      questions: [
+        ["What does Ken invite Yuki to do?", "See a film", ["Study together", "Go shopping", "Cook at home"], "いっしょに えいがを みませんか。"],
+        ["Where does Ken want to meet?", "At the station", ["At the cinema", "At the café", "At Ken's house"], "えきで あいませんか。"],
+        { type: "true-false", statement: "Ken is free on Sunday.", answer: "false", explanation: "にちようびは しごとです: he works on Sunday." },
+        { type: "gap", sentence: "ごご ___に えきで あいませんか。", answers: ["いちじ"], explanation: "ごご いちじ: 1 p.m." },
+        { type: "evidence", prompt: "Which sentence suggests having a meal?", find: "しょくじを しましょう", explanation: "カフェで しょくじを しましょう: let's eat at a café." },
+      ],
+    },
     practice: [
       ["Review: how do you say the 2nd of the month?", "ふつか", ["はつか", "ににち", "みっか"], "The 2nd is ふつか."],
       ["What does ひま mean?", "free, not busy", ["busy", "a pity", "together"], "ひまです means I am free."],
@@ -393,6 +405,18 @@ const lessons = [
       ["マイ", "プレゼントを かいます。いっしょに デパートに いきませんか。", "さくら", "いいですね。いつ いきましょうか。"],
       ["マイ", "きんようびは ひまですか。", "さくら", "すみません、きんようびは ちょっと…。どようびは どうですか。"],
     ],
+    reading: {
+      genre: "Diary",
+      text: "しがつ とおかは わたしの たんじょうびでした。あさ、くにの ははと でんわで はなしました。ひるは ともだちと レストランで ひるごはんを たべました。ごごは ひとりで としょかんに いきました。いい てんきでした。よる、ともだちが うちに きました。いっしょに ケーキを たべました。いい いちにちでした。",
+      en: "10 April was my birthday. In the morning I talked to my mother back home on the phone. At midday I had lunch at a restaurant with a friend. In the afternoon I went to the library on my own. It was nice weather. In the evening my friends came to my home. We ate cake together. It was a good day.",
+      questions: [
+        ["When is the writer's birthday?", "10 April", ["4 October", "1 April", "14 April"], "しがつ とおか: the tenth of April."],
+        ["How did the writer talk to their mother?", "By phone", ["In person", "By letter", "By email"], "でんわで はなしました。"],
+        { type: "true-false", statement: "The writer went to the library alone.", answer: "true", explanation: "ひとりで としょかんに いきました。" },
+        { type: "gap", sentence: "ひるは ともだちと レストランで ___を たべました。", answers: ["ひるごはん"], explanation: "ひるごはん: lunch." },
+        { type: "order", prompt: "Put the writer's day in order.", steps: ["Talked to their mother", "Had lunch at a restaurant", "Went to the library", "Ate cake with friends"], explanation: "あさ → ひる → ごご → よる." },
+      ],
+    },
     practice: [
       ["Complete: きのう ともだち ___ えいがを みました。", "と", ["で", "に", "を"], "と after a person means together with."],
       ["Choose the past negative of いきます.", "いきませんでした", ["いきません", "いきじゃなかったです", "いきませんました"], "ません becomes ませんでした."],

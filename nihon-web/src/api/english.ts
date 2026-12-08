@@ -1,11 +1,15 @@
 import api from "./axios";
+import type { EnglishCourseLevel } from "../lib/courseLevel";
+
+/** A level or topic track as the course's ids carry it (`a2`, `it`), or every one of them. */
+export type ArcadeLevel = "all" | Lowercase<EnglishCourseLevel>;
 
 export type MatchPair = {
   id: number;
   word: string;
   definition: string;
   category: string;
-  difficulty: string;
+  level: string;
 };
 
 export type ScrambleQuestion = {
@@ -14,9 +18,10 @@ export type ScrambleQuestion = {
   scrambledLetters: string[];
   originalWord: string;
   definition: string;
-  hint?: string;
+  /** The word's Vietnamese meaning. */
+  hint: string;
   category: string;
-  difficulty: string;
+  level: string;
 };
 
 export type GameScore = {
@@ -28,12 +33,12 @@ export type GameScore = {
   timeTakenSeconds: number;
 };
 
-export async function fetchMatchPairs(difficulty: string, count: number) {
-  return (await api.get<{ pairs: MatchPair[] }>("/english/games/match", { params: { difficulty, count } })).data.pairs;
+export async function fetchMatchPairs(level: ArcadeLevel, count: number) {
+  return (await api.get<{ pairs: MatchPair[] }>("/english/games/match", { params: { level, count } })).data.pairs;
 }
 
-export async function fetchScrambleQuestions(count: number) {
-  return (await api.get<{ questions: ScrambleQuestion[] }>("/english/games/scramble", { params: { count } })).data.questions;
+export async function fetchScrambleQuestions(level: ArcadeLevel, count: number) {
+  return (await api.get<{ questions: ScrambleQuestion[] }>("/english/games/scramble", { params: { level, count } })).data.questions;
 }
 
 export async function submitGameScore(score: GameScore) {

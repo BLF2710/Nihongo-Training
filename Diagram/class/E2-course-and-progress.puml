@@ -113,6 +113,10 @@ enum CourseLevel <<enumeration>> {
   N3
   N2
   N1
+  A2
+  B1
+  B2
+  C1
 }
 enum DeliverySource <<enumeration>> {
   azure

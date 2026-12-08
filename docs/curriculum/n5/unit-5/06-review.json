@@ -146,10 +146,58 @@
   ],
   "introduced_kanji": [],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Diary",
+    "text_jp": "しがつ とおかは わたしの たんじょうびでした。あさ、くにの ははと でんわで はなしました。ひるは ともだちと レストランで ひるごはんを たべました。ごごは ひとりで としょかんに いきました。いい てんきでした。よる、ともだちが うちに きました。いっしょに ケーキを たべました。いい いちにちでした。",
+    "en_translation": "10 April was my birthday. In the morning I talked to my mother back home on the phone. At midday I had lunch at a restaurant with a friend. In the afternoon I went to the library on my own. It was nice weather. In the evening my friends came to my home. We ate cake together. It was a good day.",
+    "questions": [
+      {
+        "prompt": "When is the writer's birthday?",
+        "options": [
+          "4 October",
+          "10 April",
+          "1 April",
+          "14 April"
+        ],
+        "correct": "10 April",
+        "explanation": "しがつ とおか: the tenth of April."
+      },
+      {
+        "prompt": "How did the writer talk to their mother?",
+        "options": [
+          "In person",
+          "By letter",
+          "By phone",
+          "By email"
+        ],
+        "correct": "By phone",
+        "explanation": "でんわで はなしました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer went to the library alone.",
+        "answer": "true",
+        "explanation": "ひとりで としょかんに いきました。"
+      },
+      {
+        "type": "gap",
+        "sentence": "ひるは ともだちと レストランで ___を たべました。",
+        "answers": [
+          "ひるごはん"
+        ],
+        "explanation": "ひるごはん: lunch."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the writer's day in order.",
+        "steps": [
+          "Talked to their mother",
+          "Had lunch at a restaurant",
+          "Went to the library",
+          "Ate cake with friends"
+        ],
+        "explanation": "あさ → ひる → ごご → よる."
+      }
+    ]
   },
   "practice": [
     {

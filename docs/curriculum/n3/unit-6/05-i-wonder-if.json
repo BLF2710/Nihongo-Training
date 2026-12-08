@@ -385,10 +385,52 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Opinion column",
+    "text_jp": "<ruby>百年後<rt>ひゃくねんご</rt></ruby>の<ruby>未来<rt>みらい</rt></ruby>を<ruby>想像<rt>そうぞう</rt></ruby>してみよう。ロボットが<ruby>家事<rt>かじ</rt></ruby>をして、<ruby>車<rt>くるま</rt></ruby>は<ruby>空<rt>そら</rt></ruby>を<ruby>飛<rt>と</rt></ruby>んでいるかもしれない。むかしの<ruby>人<rt>ひと</rt></ruby>が<ruby>不可能<rt>ふかのう</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>っていたことが、<ruby>今<rt>いま</rt></ruby>では<ruby>可能<rt>かのう</rt></ruby>になっている。だから、<ruby>今<rt>いま</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>も、きっとじつげんするに<ruby>違<rt>ちが</rt></ruby>いない。しかし、わたしには<ruby>一<rt>ひと</rt></ruby>つ<ruby>疑問<rt>ぎもん</rt></ruby>がある。ぎじゅつがすすめば、<ruby>人間<rt>にんげん</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>幸<rt>しあわ</rt></ruby>せになるのだろうか。きかいに<ruby>頼<rt>たよ</rt></ruby>ってばかりいると、<ruby>考<rt>かんが</rt></ruby>えるのうりょくがよわくなるのではないだろうか。<ruby>理想<rt>りそう</rt></ruby>の<ruby>未来<rt>みらい</rt></ruby>とは、べんりなだけでなく、<ruby>人<rt>ひと</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>で<ruby>考<rt>かんが</rt></ruby>えられる<ruby>世界<rt>せかい</rt></ruby>なのではないだろうか。",
+    "en_translation": "Let's imagine the future a hundred years from now. Robots may do the housework, and cars may fly through the sky. Things people once thought impossible are possible today. So today's predictions will surely come true too. But I have one doubt. If technology advances, will people really become happier? If we rely on machines all the time, won't our ability to think grow weaker? Isn't the ideal future one that is not only convenient, but where people can still think for themselves?",
+    "questions": [
+      {
+        "prompt": "What might cars do in the future, according to the writer?",
+        "options": [
+          "Drive themselves only at night",
+          "Fly through the sky",
+          "Disappear",
+          "Become cheaper"
+        ],
+        "correct": "Fly through the sky",
+        "explanation": "<ruby>車<rt>くるま</rt></ruby>は<ruby>空<rt>そら</rt></ruby>を<ruby>飛<rt>と</rt></ruby>んでいるかもしれない。"
+      },
+      {
+        "prompt": "What is the writer's worry?",
+        "options": [
+          "Robots will be too expensive.",
+          "Technology will stop advancing.",
+          "Relying on machines may weaken our ability to think.",
+          "Cars will be dangerous."
+        ],
+        "correct": "Relying on machines may weaken our ability to think.",
+        "explanation": "<ruby>考<rt>かんが</rt></ruby>えるのうりょくがよわくなるのではないだろうか。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer thinks technology always makes people happy.",
+        "answer": "false",
+        "explanation": "<ruby>人間<rt>にんげん</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>幸<rt>しあわ</rt></ruby>せになるのだろうか: the writer doubts it."
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer works as a scientist.",
+        "answer": "not given",
+        "explanation": "The column never says what the writer does."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence describes the writer's ideal future?",
+        "explanation": "<ruby>理想<rt>りそう</rt></ruby>の<ruby>未来<rt>みらい</rt></ruby>とは、〜<ruby>世界<rt>せかい</rt></ruby>なのではないだろうか。",
+        "paragraph": 1,
+        "sentence": 8
+      }
+    ]
   },
   "practice": [
     {

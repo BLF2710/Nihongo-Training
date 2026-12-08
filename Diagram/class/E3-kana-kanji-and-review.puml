@@ -137,6 +137,7 @@ enum PracticeKind <<enumeration>> {
   particles
   errands
   battle
+  review
 }
 
 User "1" -- "0..*" HiraganaProgress

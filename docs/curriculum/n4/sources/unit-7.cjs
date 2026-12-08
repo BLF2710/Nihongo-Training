@@ -341,6 +341,18 @@ const lessons = [
       ["度", "degree, times", [["今度", "こんど", "next time"], ["一度", "いちど", "once"]], "A hand (又) measuring under a roof (广): degrees and times."],
       ["集", "gather", [["集める", "あつめる", "to collect"], ["集まる", "あつまる", "to gather"]], "Birds (隹) gathering on a tree (木)."],
     ],
+    reading: {
+      genre: "Email",
+      text: "山田{やまだ}さん\nおつかれさまです。今度{こんど}の会議{かいぎ}のレポートですが、しめきりは金曜日{きんようび}です。みんなのレポートを集{あつ}めて、送{おく}ってください。レポートは二{に}ページ以上{いじょう}、五{ご}ページ以下{いか}でお願{ねが}いします。以前{いぜん}送{おく}った資料{しりょう}は古{ふる}いので、使{つか}わないでください。新{あたら}しい資料{しりょう}はきのう送{おく}ったので、もうとどいているはずです。もしとどいていなかったら、もう一度{いちど}送{おく}ります。会議{かいぎ}には十人{じゅうにん}ぐらい集{あつ}まるそうです。よろしくお願{ねが}いします。\n田中{たなか}",
+      en: "Yamada, thanks for your hard work. About the reports for the next meeting: the deadline is Friday. Please collect everyone's reports and send them to me. Reports should be at least two pages and no more than five. The materials I sent before are out of date, so please don't use them. I sent the new materials yesterday, so they should have arrived by now. If they haven't, I'll send them again. I hear about ten people will come to the meeting. Thank you. Tanaka",
+      questions: [
+        ["When is the deadline for the reports?", "Friday", ["Monday", "Tomorrow", "The day of the meeting"], "しめきりは金曜日{きんようび}です。"],
+        ["How long should a report be?", "Two to five pages", ["Under two pages", "At least five pages", "Exactly ten pages"], "二{に}ページ以上{いじょう}、五{ご}ページ以下{いか}."],
+        { type: "true-false", statement: "Tanaka will definitely send the materials again.", answer: "false", explanation: "Only if they haven't arrived: もしとどいていなかったら." },
+        { type: "gap", sentence: "新{あたら}しい資料{しりょう}はきのう送{おく}ったので、もうとどいている___です。", answers: ["はず"], explanation: "はず: should (Tanaka expects it)." },
+        { type: "true-false", statement: "About ten people will come to the meeting.", answer: "true", explanation: "十人{じゅうにん}ぐらい集{あつ}まるそうです。" },
+      ],
+    },
     practice: [
       ["Review: complete ゆめ＿＿話{はなし}ですね。", "みたいな", ["みたいに", "のみたいな", "みたいだ"], "Before a noun: みたいな."],
       ["Complete: にもつは明日{あした}とどく＿＿です。 (should)", "はず", ["つもり", "よう", "そう"], "Expectation: はずです."],

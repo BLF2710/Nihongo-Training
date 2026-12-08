@@ -326,10 +326,54 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Blog post",
+    "text_jp": "きのう、<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しいケーキやさんができました。<ruby>店<rt>みせ</rt></ruby>のまどに、<ruby>赤<rt>あか</rt></ruby>いいちごのケーキや、きいろいレモンのケーキがならんでいました。どれもとてもおいしそうでした。わたしはチョコレートケーキを<ruby>買<rt>か</rt></ruby>いました。<ruby>少<rt>すこ</rt></ruby>しあまかったですが、<ruby>味<rt>あじ</rt></ruby>はとてもよかったです。<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>もやさしそうでした。それに、ねだんも<ruby>高<rt>たか</rt></ruby>くなかったです。こんどは<ruby>友<rt>とも</rt></ruby>だちといっしょに<ruby>行<rt>い</rt></ruby>きたいです。",
+    "en_translation": "Yesterday a new cake shop opened in front of the station. In the shop window there were red strawberry cakes and yellow lemon cakes. They all looked delicious. I bought a chocolate cake. It was a little sweet, but it tasted very good. The staff looked kind, too. Besides, it wasn't expensive. Next time I want to go with a friend.",
+    "questions": [
+      {
+        "prompt": "Where is the new shop?",
+        "options": [
+          "Next to the school",
+          "In front of the station",
+          "Near the writer's home",
+          "Inside the station"
+        ],
+        "correct": "In front of the station",
+        "explanation": "<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しいケーキやさんができました。"
+      },
+      {
+        "prompt": "What did the writer buy?",
+        "options": [
+          "A strawberry cake",
+          "A lemon cake",
+          "A chocolate cake",
+          "Nothing"
+        ],
+        "correct": "A chocolate cake",
+        "explanation": "チョコレートケーキを<ruby>買<rt>か</rt></ruby>いました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The cake was expensive.",
+        "answer": "false",
+        "explanation": "ねだんも<ruby>高<rt>たか</rt></ruby>くなかったです。"
+      },
+      {
+        "type": "gap",
+        "sentence": "どれもとてもおいし___でした。",
+        "answers": [
+          "そう"
+        ],
+        "explanation": "おいしそう: looked delicious."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence describes the staff?",
+        "explanation": "<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>もやさしそうでした。",
+        "paragraph": 1,
+        "sentence": 6
+      }
+    ]
   },
   "practice": [
     {

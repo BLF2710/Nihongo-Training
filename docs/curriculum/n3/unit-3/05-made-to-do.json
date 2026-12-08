@@ -389,10 +389,58 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Essay",
+    "text_jp": "<ruby>高校<rt>こうこう</rt></ruby>のとき、わたしはテニス<ruby>部<rt>ぶ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っていました。<ruby>一年生<rt>いちねんせい</rt></ruby>のときは、<ruby>先輩<rt>せんぱい</rt></ruby>にいろいろなことをさせられました。<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>に<ruby>来<rt>こ</rt></ruby>させられて、コートの<ruby>掃除<rt>そうじ</rt></ruby>をさせられました。<ruby>練習<rt>れんしゅう</rt></ruby>のあとは、ボールを<ruby>片付<rt>かたづ</rt></ruby>けさせられました。<ruby>一時間<rt>いちじかん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>待<rt>ま</rt></ruby>たされることもありました。そのときは、いやいややっていました。でも、<ruby>二年生<rt>にねんせい</rt></ruby>になって<ruby>後輩<rt>こうはい</rt></ruby>ができたとき、<ruby>気<rt>き</rt></ruby>が<ruby>付<rt>つ</rt></ruby>きました。<ruby>掃除<rt>そうじ</rt></ruby>や<ruby>片付<rt>かたづ</rt></ruby>けをしたおかげで、どうぐを<ruby>大切<rt>たいせつ</rt></ruby>にすることを<ruby>学<rt>まな</rt></ruby>んだのです。<ruby>今<rt>いま</rt></ruby>は、あのぶかつのけいけんにかんしゃしています。",
+    "en_translation": "In high school I was in the tennis club. In my first year, the older students made me do all sorts of things. I was made to come at seven every morning and clean the court. After practice, I was made to put the balls away. Sometimes I was kept waiting for over an hour. At the time, I did it all reluctantly. But in my second year, when I had juniors of my own, I realised something. Thanks to all that cleaning and tidying, I had learned to take care of my equipment. Now I'm grateful for my time in that club.",
+    "questions": [
+      {
+        "prompt": "What time did the writer have to arrive in the mornings?",
+        "options": [
+          "Six o'clock",
+          "Seven o'clock",
+          "Eight o'clock",
+          "Nine o'clock"
+        ],
+        "correct": "Seven o'clock",
+        "explanation": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>七時<rt>しちじ</rt></ruby>に<ruby>来<rt>こ</rt></ruby>させられて."
+      },
+      {
+        "prompt": "What did the writer realise later?",
+        "options": [
+          "Their seniors were unkind.",
+          "Tennis was not for them.",
+          "They had learned to take care of their equipment.",
+          "Cleaning was a waste of time."
+        ],
+        "correct": "They had learned to take care of their equipment.",
+        "explanation": "どうぐを<ruby>大切<rt>たいせつ</rt></ruby>にすることを<ruby>学<rt>まな</rt></ruby>んだのです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer enjoyed the cleaning at the time.",
+        "answer": "false",
+        "explanation": "いやいややっていました: reluctantly."
+      },
+      {
+        "type": "gap",
+        "sentence": "そのときは、___やっていました。",
+        "answers": [
+          "いやいや"
+        ],
+        "explanation": "いやいや: reluctantly."
+      },
+      {
+        "type": "order",
+        "prompt": "Put these in order.",
+        "steps": [
+          "Joined the tennis club",
+          "Was made to clean the court",
+          "Had juniors of their own",
+          "Realised what they had learned"
+        ],
+        "explanation": "<ruby>一年生<rt>いちねんせい</rt></ruby> → <ruby>掃除<rt>そうじ</rt></ruby> → <ruby>二年生<rt>にねんせい</rt></ruby> → <ruby>気<rt>き</rt></ruby>が<ruby>付<rt>つ</rt></ruby>きました."
+      }
+    ]
   },
   "practice": [
     {

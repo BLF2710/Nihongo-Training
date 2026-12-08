@@ -385,10 +385,54 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Advice column",
+    "text_jp": "そうだんです。<ruby>会社<rt>かいしゃ</rt></ruby>のせんぱいが、いつも<ruby>自分<rt>じぶん</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>をわたしに<ruby>頼<rt>たの</rt></ruby>みます。<ruby>断<rt>ことわ</rt></ruby>りたいのですが、せんぱいなので、<ruby>断<rt>ことわ</rt></ruby>るわけにはいきません。<ruby>先週<rt>せんしゅう</rt></ruby>も、<ruby>友<rt>とも</rt></ruby>だちと<ruby>約束<rt>やくそく</rt></ruby>があったのに、ざんぎょうをしなければなりませんでした。どうすればいいでしょうか。\nせんぱいがあなたに<ruby>頼<rt>たよ</rt></ruby>るのは、あなたをしんらいしているからでしょう。でも、<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>引<rt>ひ</rt></ruby>きうけるわけにはいきません。あなたにも<ruby>自分<rt>じぶん</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>と<ruby>責任<rt>せきにん</rt></ruby>があります。<ruby>友<rt>とも</rt></ruby>だちとの<ruby>約束<rt>やくそく</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ることも<ruby>大切<rt>たいせつ</rt></ruby>です。「<ruby>今日<rt>きょう</rt></ruby>はできませんが、<ruby>明日<rt>あした</rt></ruby>ならできます」と<ruby>言<rt>い</rt></ruby>ってみてはどうでしょうか。ていねいに<ruby>話<rt>はな</rt></ruby>せば、せんぱいがおこるわけがありません。",
+    "en_translation": "I need advice. A senior colleague at work always asks me to do his work. I want to say no, but as he's my senior, I can't just refuse. Last week, too, I had plans with a friend but had to work overtime. What should I do? Your senior relies on you probably because he trusts you. But you can't just take on everything. You have your own work and responsibilities. Keeping your promises to friends matters too. Why not try saying, \"I can't today, but I can tomorrow\"? If you speak politely, there's no way he'll get angry.",
+    "questions": [
+      {
+        "prompt": "What is the writer's problem?",
+        "options": [
+          "Their friends cancel plans.",
+          "A senior colleague keeps giving them his work.",
+          "Their boss is angry with them.",
+          "They don't have enough work."
+        ],
+        "correct": "A senior colleague keeps giving them his work.",
+        "explanation": "せんぱいが、いつも<ruby>自分<rt>じぶん</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>をわたしに<ruby>頼<rt>たの</rt></ruby>みます。"
+      },
+      {
+        "prompt": "Why does the senior rely on the writer, according to the answer?",
+        "options": [
+          "He is lazy.",
+          "He is ill.",
+          "He trusts the writer.",
+          "He doesn't like the writer."
+        ],
+        "correct": "He trusts the writer.",
+        "explanation": "あなたをしんらいしているからでしょう。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The adviser says the writer should do all the work.",
+        "answer": "false",
+        "explanation": "<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>引<rt>ひ</rt></ruby>きうけるわけにはいきません。"
+      },
+      {
+        "type": "gap",
+        "sentence": "___に<ruby>話<rt>はな</rt></ruby>せば、せんぱいがおこるわけがありません。",
+        "answers": [
+          "ていねい"
+        ],
+        "explanation": "ていねいに: politely."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence suggests what the writer could say?",
+        "explanation": "「<ruby>今日<rt>きょう</rt></ruby>はできませんが、<ruby>明日<rt>あした</rt></ruby>ならできます」と<ruby>言<rt>い</rt></ruby>ってみては.",
+        "paragraph": 2,
+        "sentence": 5
+      }
+    ]
   },
   "practice": [
     {

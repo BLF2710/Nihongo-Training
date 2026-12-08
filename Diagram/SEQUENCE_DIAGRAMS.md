@@ -4,7 +4,7 @@
 to, the participants (left to right), and the main messages taken from the actual code. Tick them off as you draw.
 
 **PlantUML versions:** every diagram below has a ready file in [`sequence/`](sequence/) (`01-register-account.puml` …
-`12-edit-and-publish-lesson.puml`, plus the extras `13`–`19`). Each file lists its design patterns at the top and marks them in the diagram
+`12-edit-and-publish-lesson.puml`, plus the extras `13`–`21`). Each file lists its design patterns at the top and marks them in the diagram
 (`«Unit of work»`, `«Observer»`, `«Adapter»` …). Preview them with the PlantUML extension in VS Code, then redraw in
 Visual Paradigm.
 
@@ -309,3 +309,35 @@ These cover the Manage users, Manage system and View statistics use cases, which
 2. Start → clock and Fuji trail → answer → Finish (or time runs out) → score shown at once
 3. `POST /api/mock-exam/:level/results` → 404 / 400 / 403 not reached / 429 → graded on the server → result,
    practice session, mistakes and streak day in one transaction → XP (+ pass bonus once per level)
+
+---
+
+### Added 2026-12-08: the English course
+16–19 still cover everything built up to 2026-11-17. Since then the English course arrived (use case checklist,
+section 11); these two show it.
+
+## 20. [ ] Practice English speaking
+**Use case:** Practice English speaking (Learn English) · **Actor:** Learner · **Secondary:** Azure Speech
+**Participants:** Learner *(actor)*, Web app (speaking practice) *(boundary)*, English pronunciation controller *(control)*, English pronunciation service *(control)*, «interface» PronunciationAssessor *(control)*, Azure Speech *(boundary)*, Activity controller + practice service *(control)*, Repository *(entity)*, Database *(database)*
+**File:** [`20-practice-english-speaking.puml`](sequence/20-practice-english-speaking.puml)
+**Patterns:** Adapter (the same `PronunciationAssessor` as diagram 7, in British English), Dependency injection, Strategy (web: Azure, the browser's recognition, or none), validation at the boundary
+
+1. Open → `GET /api/english-pronunciation` → Azure available? → the page picks how speech is checked («Strategy»)
+2. `loop` each sentence: record a WAV → `alt` Azure: `POST /api/english-pronunciation/assessments` → 503 / 400 /
+   429 (100 a day) → Azure scores it through the adapter → `alt` nothing heard, `else` scores, passed (accuracy ≥ 60,
+   completeness ≥ 80) and the words to work on; `else` the browser's own recognition
+3. Nothing is stored per sentence; the finished round → `POST /api/activity/practice { kind: "speaking" }` → practice
+   session and streak day
+
+## 21. [ ] Play the Word Arcade
+**Use case:** Play the Word Arcade «include» Play Word Match / Play Word Scramble (Learn English) · **Actor:** Learner
+**Participants:** Learner *(actor)*, Web app (Word Arcade) *(boundary)*, English controller *(control)*, English game service *(control)*, Course words (lesson files + edits) *(entity)*, Gamification service *(control)*, Repository *(entity)*, Database *(database)*
+**File:** [`21-play-word-arcade.puml`](sequence/21-play-word-arcade.puml)
+**Patterns:** Repository, Facade (`rewardActivity()`), idempotent save (once per session id), validation at the boundary
+
+1. Lobby → choose the game, where the words come from and the time → `GET /api/english/games/match` (or `/scramble`)
+   → 400 for an unknown level → the course's words as the lessons show them (published edits included), drawn at random
+2. Countdown → `loop` the game runs in the browser (combos and streaks, +500 / +15 s for a cleared board, +8 s per
+   spelled word); `opt` Quit → nothing saved
+3. Results → `POST /api/english/games/score` → `alt` guest: not recorded; `else` `INSERT … ON CONFLICT DO NOTHING`
+   (once per session) → game XP through the Facade

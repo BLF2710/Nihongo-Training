@@ -1,8 +1,12 @@
-import { ENGLISH_VOCABULARY } from "../data/english-vocabulary";
+import { arcadeWords, drawWords, isArcadeLevel, isScrambleWord, scrambleLetters } from "../learning/arcadeWords";
 import { insertGameScore } from "../repositories/game-score.repository";
+import { HttpError } from "../utils/http-error";
+import { currentLessons } from "./english-review.service";
 import { rewardActivity } from "./gamification.service";
 import type { Reward } from "./gamification.service";
 
+// The English Arcade: Word Match and Word Scramble use the course's own words, from the level or topic track the
+// learner picks (or all of them), as the lessons show them (published edits included).
 
 export type GameResult = {
   gameType?: string;
@@ -13,54 +17,28 @@ export type GameResult = {
   sessionId?: unknown;
 };
 
-const randomOrder = () => 0.5 - Math.random();
+const LEVEL_HINT = "Choose a level (a2, b1, b2, c1), a topic track (it, business, academic, life, earth, society) or all.";
 
-export function buildWordMatchGame(difficulty: string, count: number) {
-  let wordPool = [...ENGLISH_VOCABULARY];
-  if (difficulty !== "all") {
-    wordPool = wordPool.filter((w) => w.difficulty === difficulty);
-  }
-
-  // Shuffle and pick
-  const shuffled = wordPool.sort(randomOrder);
-  const selected = shuffled.slice(0, Math.min(count, shuffled.length));
-
-  return {
-    pairs: selected.map((item) => ({
-      id: item.id,
-      word: item.word,
-      definition: item.definition,
-      category: item.category,
-      difficulty: item.difficulty
-    }))
-  };
+async function wordsOf(level: unknown) {
+  if (!isArcadeLevel(level)) throw new HttpError(400, LEVEL_HINT);
+  return arcadeWords(await currentLessons(), level);
 }
 
-export function buildWordScrambleGame(count: number) {
-  const shuffled = [...ENGLISH_VOCABULARY].sort(randomOrder);
-  const selected = shuffled.slice(0, count);
+/** Word Match: `count` words of the level with their definitions. */
+export async function buildWordMatchGame(level: unknown, count: number) {
+  const words = drawWords(await wordsOf(level), count, Math.random);
+  return { pairs: words.map(({ id, word, definition, category, level: wordLevel }) => ({ id, word, definition, category, level: wordLevel })) };
+}
 
-  const questions = selected.map((item) => {
-    const letters = item.word.toUpperCase().split("");
-    // Scramble letters until it differs from original
-    let scrambled = [...letters].sort(randomOrder).join("");
-    while (scrambled === item.word.toUpperCase() && letters.length > 1) {
-      scrambled = [...letters].sort(randomOrder).join("");
-    }
-
-    return {
-      id: item.id,
-      wordLength: item.word.length,
-      scrambledLetters: scrambled.split(""),
-      originalWord: item.word,
-      definition: item.definition,
-      hint: item.hint,
-      category: item.category,
-      difficulty: item.difficulty
-    };
-  });
-
-  return { questions };
+/** Word Scramble: `count` single words of the level, their letters shuffled; the hint is the Vietnamese meaning. */
+export async function buildWordScrambleGame(level: unknown, count: number) {
+  const words = drawWords((await wordsOf(level)).filter(isScrambleWord), count, Math.random);
+  return {
+    questions: words.map(({ id, word, definition, vietnamese, category, level: wordLevel }) => ({
+      id, wordLength: word.length, scrambledLetters: scrambleLetters(word, Math.random), originalWord: word,
+      definition, hint: vietnamese, category, level: wordLevel,
+    })),
+  };
 }
 
 /** Saves a signed-in player's result once per session and rewards it; guests are never recorded. */

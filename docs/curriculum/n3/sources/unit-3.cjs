@@ -351,6 +351,18 @@ const lessons = [
       ["掃", "sweep", [["掃除", "そうじ", "cleaning"], ["掃除機", "そうじき", "vacuum cleaner"]], "A hand (扌) holding a broom (帚)."],
       ["除", "remove", [["掃除", "そうじ", "cleaning"], ["除く", "のぞく", "to remove"]], "Clearing the rest (余) away from the hill (阝)."],
     ],
+    reading: {
+      genre: "Essay",
+      text: "高校{こうこう}のとき、わたしはテニス部{ぶ}に入{はい}っていました。一年生{いちねんせい}のときは、先輩{せんぱい}にいろいろなことをさせられました。毎朝{まいあさ}七時{しちじ}に来{こ}させられて、コートの掃除{そうじ}をさせられました。練習{れんしゅう}のあとは、ボールを片付{かたづ}けさせられました。一時間{いちじかん}以上{いじょう}待{ま}たされることもありました。そのときは、いやいややっていました。でも、二年生{にねんせい}になって後輩{こうはい}ができたとき、気{き}が付{つ}きました。掃除{そうじ}や片付{かたづ}けをしたおかげで、道具{どうぐ}を大切{たいせつ}にすることを学{まな}んだのです。今{いま}は、あのぶかつの経験{けいけん}に感謝{かんしゃ}しています。",
+      en: "In high school I was in the tennis club. In my first year, the older students made me do all sorts of things. I was made to come at seven every morning and clean the court. After practice, I was made to put the balls away. Sometimes I was kept waiting for over an hour. At the time, I did it all reluctantly. But in my second year, when I had juniors of my own, I realised something. Thanks to all that cleaning and tidying, I had learned to take care of my equipment. Now I'm grateful for my time in that club.",
+      questions: [
+        ["What time did the writer have to arrive in the mornings?", "Seven o'clock", ["Six o'clock", "Eight o'clock", "Nine o'clock"], "毎朝{まいあさ}七時{しちじ}に来{こ}させられて."],
+        ["What did the writer realise later?", "They had learned to take care of their equipment.", ["Their seniors were unkind.", "Tennis was not for them.", "Cleaning was a waste of time."], "道具{どうぐ}を大切{たいせつ}にすることを学{まな}んだのです。"],
+        { type: "true-false", statement: "The writer enjoyed the cleaning at the time.", answer: "false", explanation: "いやいややっていました: reluctantly." },
+        { type: "gap", sentence: "そのときは、___やっていました。", answers: ["いやいや"], explanation: "いやいや: reluctantly." },
+        { type: "order", prompt: "Put these in order.", steps: ["Joined the tennis club", "Was made to clean the court", "Had juniors of their own", "Realised what they had learned"], explanation: "一年生{いちねんせい} → 掃除{そうじ} → 二年生{にねんせい} → 気{き}が付{つ}きました." },
+      ],
+    },
     practice: [
       ["Review: complete 約束{やくそく}は守{まも}る＿＿です。", "べき", ["よう", "ため", "わけ"], "Should: べきだ."],
       ["What is the causative-passive of 食{た}べる?", "食{た}べさせられる", ["食{た}べられる", "食{た}べさせる", "食{た}べさせれる"], "Group 2: させられる."],

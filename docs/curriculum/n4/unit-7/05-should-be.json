@@ -300,10 +300,53 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Email",
+    "text_jp": "やまださん\nおつかれさまです。<ruby>今度<rt>こんど</rt></ruby>のかいぎのレポートですが、しめきりは<ruby>金曜日<rt>きんようび</rt></ruby>です。みんなのレポートを<ruby>集<rt>あつ</rt></ruby>めて、<ruby>送<rt>おく</rt></ruby>ってください。レポートは<ruby>二<rt>に</rt></ruby>ページ<ruby>以上<rt>いじょう</rt></ruby>、<ruby>五<rt>ご</rt></ruby>ページ<ruby>以下<rt>いか</rt></ruby>でおねがいします。<ruby>以前<rt>いぜん</rt></ruby><ruby>送<rt>おく</rt></ruby>ったしりょうは<ruby>古<rt>ふる</rt></ruby>いので、つかわないでください。<ruby>新<rt>あたら</rt></ruby>しいしりょうはきのう<ruby>送<rt>おく</rt></ruby>ったので、もうとどいているはずです。もしとどいていなかったら、もう<ruby>一度<rt>いちど</rt></ruby><ruby>送<rt>おく</rt></ruby>ります。かいぎには<ruby>十人<rt>じゅうにん</rt></ruby>ぐらい<ruby>集<rt>あつ</rt></ruby>まるそうです。よろしくおねがいします。\nたなか",
+    "en_translation": "Yamada, thanks for your hard work. About the reports for the next meeting: the deadline is Friday. Please collect everyone's reports and send them to me. Reports should be at least two pages and no more than five. The materials I sent before are out of date, so please don't use them. I sent the new materials yesterday, so they should have arrived by now. If they haven't, I'll send them again. I hear about ten people will come to the meeting. Thank you. Tanaka",
+    "questions": [
+      {
+        "prompt": "When is the deadline for the reports?",
+        "options": [
+          "Monday",
+          "Friday",
+          "Tomorrow",
+          "The day of the meeting"
+        ],
+        "correct": "Friday",
+        "explanation": "しめきりは<ruby>金曜日<rt>きんようび</rt></ruby>です。"
+      },
+      {
+        "prompt": "How long should a report be?",
+        "options": [
+          "Under two pages",
+          "At least five pages",
+          "Two to five pages",
+          "Exactly ten pages"
+        ],
+        "correct": "Two to five pages",
+        "explanation": "<ruby>二<rt>に</rt></ruby>ページ<ruby>以上<rt>いじょう</rt></ruby>、<ruby>五<rt>ご</rt></ruby>ページ<ruby>以下<rt>いか</rt></ruby>."
+      },
+      {
+        "type": "true-false",
+        "statement": "Tanaka will definitely send the materials again.",
+        "answer": "false",
+        "explanation": "Only if they haven't arrived: もしとどいていなかったら."
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>新<rt>あたら</rt></ruby>しいしりょうはきのう<ruby>送<rt>おく</rt></ruby>ったので、もうとどいている___です。",
+        "answers": [
+          "はず"
+        ],
+        "explanation": "はず: should (Tanaka expects it)."
+      },
+      {
+        "type": "true-false",
+        "statement": "About ten people will come to the meeting.",
+        "answer": "true",
+        "explanation": "<ruby>十人<rt>じゅうにん</rt></ruby>ぐらい<ruby>集<rt>あつ</rt></ruby>まるそうです。"
+      }
+    ]
   },
   "practice": [
     {

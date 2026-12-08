@@ -344,6 +344,18 @@ const lessons = [
       ["正", "correct", [["正しい", "ただしい", "correct"], ["お正月", "おしょうがつ", "New Year"]], "One (一) line where the foot stops (止): exactly right."],
       ["同", "same", [["同じ", "おなじ", "the same"], ["同時", "どうじ", "at the same time"]], "One (一) mouth (口) under one cover: all the same."],
     ],
+    reading: {
+      genre: "Blog post",
+      text: "去年{きょねん}のお正月{しょうがつ}は、毎日{まいにち}たくさん食{た}べて、ぜんぜん運動{うんどう}しませんでした。そして、体重{たいじゅう}が三{さん}キロも重{おも}くなりました。それで、毎朝{まいあさ}三十分{さんじゅっぷん}歩{ある}きはじめました。晩{ばん}ごはんも少{すく}なくしました。三{さん}か月{げつ}たって、体{からだ}がかるくなって、体重{たいじゅう}も前{まえ}と同{おな}じになりました。かみもみじかくしました。友{とも}だちは「きゅうにやせたね。元気{げんき}になったね」と言{い}いました。",
+      en: "Last New Year, I ate a lot every day and didn't exercise at all. As a result, I got three whole kilos heavier. So I started walking for thirty minutes every morning. I made my dinners smaller, too. Three months later, my body felt lighter and my weight was the same as before. I cut my hair short as well. My friend said, \"You've suddenly got thinner. You look healthy!\"",
+      questions: [
+        ["Why did the writer put on weight?", "They ate a lot and didn't exercise.", ["They stopped walking.", "They were ill.", "They ate late at night."], "たくさん食{た}べて、ぜんぜん運動{うんどう}しませんでした。"],
+        ["How much weight did the writer put on?", "Three kilos", ["Five kilos", "One kilo", "Ten kilos"], "体重{たいじゅう}が三{さん}キロも重{おも}くなりました。"],
+        { type: "true-false", statement: "The writer started running every morning.", answer: "false", explanation: "毎朝{まいあさ}三十分{さんじゅっぷん}歩{ある}きはじめました: walking." },
+        { type: "gap", sentence: "かみも___しました。", answers: ["みじかく"], explanation: "みじかくしました: cut it short." },
+        { type: "evidence", prompt: "Which sentence says the writer's weight went back to normal?", find: "同{おな}じ", explanation: "体重{たいじゅう}も前{まえ}と同{おな}じになりました。" },
+      ],
+    },
     practice: [
       ["Review: complete まどがしまっ＿＿。 (is closed)", "ています", ["てあります", "ておきます", "てみます"], "Intransitive + ている: a state."],
       ["Complete: さむ＿＿なりましたね。", "く", ["に", "な", "で"], "い-adjective: くなる."],

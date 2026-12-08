@@ -381,10 +381,57 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "News article",
+    "text_jp": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>市<rt>し</rt></ruby>の<ruby>高校<rt>こうこう</rt></ruby>やきゅう<ruby>大会<rt>たいかい</rt></ruby>の<ruby>決勝<rt>けっしょう</rt></ruby>しあいがありました。<ruby>去年<rt>きょねん</rt></ruby><ruby>一回<rt>いっかい</rt></ruby>も<ruby>勝<rt>か</rt></ruby>てなかった<ruby>北高校<rt>きたこうこう</rt></ruby>が、<ruby>強<rt>つよ</rt></ruby>いチームに<ruby>三<rt>さん</rt></ruby><ruby>対<rt>たい</rt></ruby><ruby>二<rt>に</rt></ruby>で<ruby>勝<rt>か</rt></ruby>ちました。<ruby>北高校<rt>きたこうこう</rt></ruby>には、<ruby>去年<rt>きょねん</rt></ruby>は<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>九人<rt>きゅうにん</rt></ruby>さえいませんでした。でも、<ruby>今年<rt>ことし</rt></ruby>はやきゅう<ruby>部<rt>ぶ</rt></ruby>だけでなく、<ruby>水泳部<rt>すいえいぶ</rt></ruby>やサッカー<ruby>部<rt>ぶ</rt></ruby>のせいともさんかしてくれました。かんとくは「<ruby>勝<rt>か</rt></ruby>っても<ruby>負<rt>ま</rt></ruby>けても、みんなで<ruby>楽<rt>たの</rt></ruby>しむことが<ruby>大切<rt>たいせつ</rt></ruby>だ」と<ruby>話<rt>はな</rt></ruby>しました。<ruby>選手<rt>せんしゅ</rt></ruby>たちは、<ruby>来週<rt>らいしゅう</rt></ruby>みんなで<ruby>遊園地<rt>ゆうえんち</rt></ruby>に<ruby>遊<rt>あそ</rt></ruby>びに<ruby>行<rt>い</rt></ruby>くそうです。",
+    "en_translation": "Yesterday the final of the city's high school baseball tournament took place. Kita High School, which didn't win a single game last year, beat a strong team 3–2. Last year Kita High didn't even have nine players. But this year, not only the baseball club but students from the swimming and football clubs joined in. The coach said, \"Win or lose, what matters is enjoying it together.\" The players are apparently going to an amusement park together next week.",
+    "questions": [
+      {
+        "prompt": "What was the score of the final?",
+        "options": [
+          "2–1",
+          "3–2",
+          "9–3",
+          "3–3"
+        ],
+        "correct": "3–2",
+        "explanation": "<ruby>三<rt>さん</rt></ruby><ruby>対<rt>たい</rt></ruby><ruby>二<rt>に</rt></ruby>で<ruby>勝<rt>か</rt></ruby>ちました。"
+      },
+      {
+        "prompt": "Who joined the team this year?",
+        "options": [
+          "Only baseball club members",
+          "Teachers",
+          "Students from other clubs as well",
+          "Players from another school"
+        ],
+        "correct": "Students from other clubs as well",
+        "explanation": "やきゅう<ruby>部<rt>ぶ</rt></ruby>だけでなく、<ruby>水泳部<rt>すいえいぶ</rt></ruby>やサッカー<ruby>部<rt>ぶ</rt></ruby>のせいとも."
+      },
+      {
+        "type": "true-false",
+        "statement": "Last year the team didn't even have nine players.",
+        "answer": "true",
+        "explanation": "<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>九人<rt>きゅうにん</rt></ruby>さえいませんでした。"
+      },
+      {
+        "prompt": "Where will the players go next week?",
+        "options": [
+          "An amusement park",
+          "A swimming pool",
+          "Another tournament",
+          "A football match"
+        ],
+        "correct": "An amusement park",
+        "explanation": "<ruby>遊園地<rt>ゆうえんち</rt></ruby>に<ruby>遊<rt>あそ</rt></ruby>びに<ruby>行<rt>い</rt></ruby>くそうです。"
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence gives the coach's view?",
+        "explanation": "<ruby>勝<rt>か</rt></ruby>っても<ruby>負<rt>ま</rt></ruby>けても、みんなで<ruby>楽<rt>たの</rt></ruby>しむことが<ruby>大切<rt>たいせつ</rt></ruby>だ.",
+        "paragraph": 1,
+        "sentence": 5
+      }
+    ]
   },
   "practice": [
     {

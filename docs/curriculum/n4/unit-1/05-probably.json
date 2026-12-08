@@ -320,10 +320,54 @@
     }
   ],
   "reading": {
-    "genre": "",
-    "text_jp": "",
-    "en_translation": "",
-    "questions": []
+    "genre": "Weather forecast",
+    "text_jp": "<ruby>明日<rt>あした</rt></ruby>の<ruby>天気<rt>てんき</rt></ruby>よほうです。とうきょうは、<ruby>朝<rt>あさ</rt></ruby>はくもるでしょう。<ruby>昼<rt>ひる</rt></ruby>ごろから<ruby>雨<rt>あめ</rt></ruby>がふるかもしれません。<ruby>夜<rt>よる</rt></ruby>は<ruby>風<rt>かぜ</rt></ruby>がつよくなるでしょう。<ruby>出<rt>で</rt></ruby>かける<ruby>人<rt>ひと</rt></ruby>は、かさをもっていってください。あさっては<ruby>一日中<rt>いちにちじゅう</rt></ruby>はれるでしょう。しゅうまつはあつくなると<ruby>思<rt>おも</rt></ruby>います。",
+    "en_translation": "Here is tomorrow's weather forecast. In Tokyo it will probably be cloudy in the morning. It may rain from around midday. At night the wind will probably get strong. If you're going out, please take an umbrella. The day after tomorrow it will probably be sunny all day. I think it will get hot at the weekend.",
+    "questions": [
+      {
+        "prompt": "What will tomorrow morning be like?",
+        "options": [
+          "Sunny",
+          "Cloudy",
+          "Rainy",
+          "Windy"
+        ],
+        "correct": "Cloudy",
+        "explanation": "<ruby>朝<rt>あさ</rt></ruby>はくもるでしょう。"
+      },
+      {
+        "prompt": "When might it start to rain?",
+        "options": [
+          "In the morning",
+          "At night",
+          "From around midday",
+          "The day after tomorrow"
+        ],
+        "correct": "From around midday",
+        "explanation": "<ruby>昼<rt>ひる</rt></ruby>ごろから<ruby>雨<rt>あめ</rt></ruby>がふるかもしれません。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Strong winds are expected tomorrow night.",
+        "answer": "true",
+        "explanation": "<ruby>夜<rt>よる</rt></ruby>は<ruby>風<rt>かぜ</rt></ruby>がつよくなるでしょう。"
+      },
+      {
+        "type": "gap",
+        "sentence": "あさっては<ruby>一日中<rt>いちにちじゅう</rt></ruby>___でしょう。",
+        "answers": [
+          "はれる"
+        ],
+        "explanation": "はれるでしょう: it will probably be sunny."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence gives advice to people going out?",
+        "explanation": "かさをもっていってください: take an umbrella.",
+        "paragraph": 1,
+        "sentence": 5
+      }
+    ]
   },
   "practice": [
     {
