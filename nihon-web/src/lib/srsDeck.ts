@@ -1,7 +1,7 @@
 import type { SrsItem } from "../api/srs";
 import { introducedKanji, KANJI, kanjiLevel } from "../data/kanji";
 import type { VocabularyItem } from "../data/studyReference";
-import { JAPANESE_STUDY_UNITS } from "../data/japaneseStudyUnits";
+import { JAPANESE_WORD_UNITS } from "../data/japaneseStudyUnits";
 import { toPlain } from "./furigana";
 
 /** What a review card shows: the prompt side, and the answer revealed after thinking. */
@@ -9,7 +9,7 @@ export type DeckCard = {
   item: SrsItem; front: string; frontLang: "ja"; reading?: string; answer: string; details: string[]; source: string; audioText: string;
 };
 
-const LESSONS = JAPANESE_STUDY_UNITS.flatMap(unit => unit.lessons.map(lesson => ({ ...lesson, unitNumber: unit.number })));
+const LESSONS = JAPANESE_WORD_UNITS.flatMap(unit => unit.lessons.map(lesson => ({ ...lesson, unitNumber: unit.number })));
 const WORDS = new Map<string, { word: VocabularyItem; source: string }>(LESSONS.flatMap(lesson =>
   lesson.vocabulary.map(word => [word.id, { word, source: `Unit ${lesson.unitNumber} · ${lesson.title}` }] as const)));
 const KANJI_BY_ID = new Map(KANJI.map(kanji => [kanji.id, kanji]));

@@ -1,5 +1,7 @@
-import { N5_LESSONS } from "./japaneseN5Lessons";
-import { JAPANESE_STUDY_UNITS } from "./japaneseStudyUnits";
+import { cachedByKey } from "./cachedByKey";
+import { loadJapaneseLessons } from "./importedCourse";
+import type { LessonSummary } from "./japaneseN5Lessons";
+import { studyUnitsOf } from "./japaneseStudyUnits";
 import { toPlain } from "../lib/furigana";
 
 // Speaking and Listening material for one unit. This is the whole contract the practice screens
@@ -12,9 +14,9 @@ export type SkillUnit = { unitId: string; number: number; title: string; vocabul
 const uniqueBy = <T>(items: T[], key: (item: T) => string) => [...new Map(items.map(item => [key(item), item])).values()];
 
 // Material is projected from the lessons a learner has already completed, not copied into a second catalog.
-export const JAPANESE_SKILL_UNITS: SkillUnit[] = JAPANESE_STUDY_UNITS.map(unit => {
+const skillUnitsOf = (level: string, levelLessons: readonly LessonSummary[]): SkillUnit[] => studyUnitsOf(level, levelLessons).map(unit => {
   // Unit numbers restart at each level, so lessons are matched by unit id.
-  const lessons = N5_LESSONS.filter(lesson => (lesson.unitId ?? `japanese-n5-unit-${lesson.unitNumber ?? 1}`) === unit.id);
+  const lessons = levelLessons.filter(lesson => lesson.unitId === unit.id);
   return {
     unitId: unit.id, number: unit.number, title: unit.title,
     // Affixes such as 〜じん are not words that can be said or recognised on their own.
@@ -43,4 +45,6 @@ export function mergeSkillUnits(units: SkillUnit[], title: string): SkillUnit {
   };
 }
 
-export const getSkillUnit = (unitId: string) => JAPANESE_SKILL_UNITS.find(unit => unit.unitId === unitId);
+/** A level's practice material by unit id; the same promise every time (for React's `use`). */
+export const loadJapaneseSkillUnits = cachedByKey(async (level): Promise<ReadonlyMap<string, SkillUnit>> =>
+  new Map(skillUnitsOf(level, await loadJapaneseLessons(level)).map(unit => [unit.unitId, unit])));

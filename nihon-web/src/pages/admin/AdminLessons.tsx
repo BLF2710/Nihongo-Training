@@ -1,8 +1,9 @@
-import { lazy, Suspense, useMemo, useState } from 'react';
+import { lazy, Suspense, use, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { fetchLessonEditExport } from '../../api/lessonEdits';
 import type { LessonEditStatus } from '../../api/lessonEdits';
-import { N5_LESSONS } from '../../data/japaneseN5Lessons';
+import { loadAllJapaneseLessons } from '../../data/importedCourse';
+import type { LessonSummary } from '../../data/japaneseN5Lessons';
 import { originalLessonSummary } from '../../data/lessonEdits';
 import { toPlain } from '../../lib/furigana';
 import AdminLessonEditor from './AdminLessonEditor';
@@ -13,17 +14,16 @@ import { LessonCourseSwitch } from './LessonCourseSwitch';
 // The English course is large and only some administrators edit it, so its lessons load when they are chosen.
 const AdminEnglishLessons = lazy(() => import('./AdminEnglishLessons'));
 
-const levelOf = (lesson: (typeof N5_LESSONS)[number]) => lesson.level ?? 'N5';
-const unitKey = (lesson: (typeof N5_LESSONS)[number]) => `${levelOf(lesson)} Unit ${lesson.unitNumber ?? 1}`;
-// N5 first, then N4 … N1, as the course runs.
-const LEVELS = [...new Set(N5_LESSONS.map(levelOf))].sort().reverse();
+const levelOf = (lesson: LessonSummary) => lesson.level ?? 'N5';
+const unitKey = (lesson: LessonSummary) => `${levelOf(lesson)} Unit ${lesson.unitNumber ?? 1}`;
+const loadingCourse = <section className={card}><p role="status">Loading the course…</p></section>;
 
 /** Every course lesson with its edit state; choosing one opens the editor. */
 export default function AdminLessons() {
   const [params] = useSearchParams();
   const lessonId = params.get('lesson');
   if (isEnglishCourseChosen(params)) return <Suspense fallback={<section className={card}><p role="status">Loading the English course…</p></section>}><AdminEnglishLessons /></Suspense>;
-  return lessonId ? <AdminLessonEditor key={lessonId} lessonId={lessonId} /> : <LessonList />;
+  return <Suspense fallback={loadingCourse}>{lessonId ? <AdminLessonEditor key={lessonId} lessonId={lessonId} /> : <LessonList />}</Suspense>;
 }
 
 /** Downloads every published edit as a file for scripts/course-import/apply-lesson-edits.mjs. */
@@ -37,21 +37,24 @@ async function downloadExport() {
 }
 
 function LessonList() {
+  const lessons = use(loadAllJapaneseLessons());
+  // N5 first, then N4 … N1, as the course runs.
+  const levels = useMemo(() => [...new Set(lessons.map(levelOf))].sort().reverse(), [lessons]);
   const edits = useAdminData<{ edits: LessonEditStatus[] }>('/admin/lessons/edits');
   const [params, setParams] = useSearchParams();
   // Kept in the address, so it survives opening a lesson and coming back.
-  const level = LEVELS.find(item => item === params.get('level')) ?? 'all';
+  const level = levels.find(item => item === params.get('level')) ?? 'all';
   const [search, setSearch] = useState('');
   const [exportError, setExportError] = useState('');
   const publishedCount = edits.data?.edits.filter(edit => edit.isPublished).length ?? 0;
   const status = useMemo(() => new Map((edits.data?.edits ?? []).map(edit => [edit.lessonId, edit])), [edits.data]);
   const units = useMemo(() => {
     const words = search.trim().toLowerCase();
-    const matches = N5_LESSONS.filter(lesson => level === 'all' || levelOf(lesson) === level).filter(lesson => !words || `${lesson.id} ${toPlain(originalLessonSummary(lesson).title ?? lesson.title)} ${unitKey(lesson)}`.toLowerCase().includes(words));
+    const matches = lessons.filter(lesson => level === 'all' || levelOf(lesson) === level).filter(lesson => !words || `${lesson.id} ${toPlain(originalLessonSummary(lesson).title ?? lesson.title)} ${unitKey(lesson)}`.toLowerCase().includes(words));
     const byUnit = new Map<string, typeof matches>();
     for (const lesson of matches) byUnit.set(unitKey(lesson), [...(byUnit.get(unitKey(lesson)) ?? []), lesson]);
     return [...byUnit];
-  }, [search, level]);
+  }, [lessons, search, level]);
   return <section className={card} aria-labelledby="lessons-heading">
     <LessonCourseSwitch />
     <h2 id="lessons-heading" className="mt-3 text-xl font-black">Lesson editor</h2>
@@ -63,8 +66,8 @@ function LessonList() {
     </div>}
     <div className="mt-4 flex flex-wrap items-end gap-4">
       <label className="block min-w-48 max-w-sm flex-1 text-sm font-semibold">Find a lesson<input className={input} type="search" value={search} onChange={event => setSearch(event.target.value)} placeholder="Title, unit or id" /></label>
-      <div role="group" aria-label="Level" className="flex rounded-xl bg-gray-100 p-1">{['all', ...LEVELS].map(value => {
-        const count = value === 'all' ? N5_LESSONS.length : N5_LESSONS.filter(lesson => levelOf(lesson) === value).length;
+      <div role="group" aria-label="Level" className="flex rounded-xl bg-gray-100 p-1">{['all', ...levels].map(value => {
+        const count = value === 'all' ? lessons.length : lessons.filter(lesson => levelOf(lesson) === value).length;
         return <button key={value} type="button" aria-pressed={level === value} onClick={() => setParams(value === 'all' ? {} : { level: value })}
           className={`rounded-lg px-3 py-1.5 text-sm font-bold transition ${level === value ? 'bg-white text-gray-900 shadow-sm' : 'text-gray-600 hover:text-gray-900'}`}>
           {value === 'all' ? 'All' : value} <span className="text-xs font-semibold text-gray-400">{count}</span></button>;

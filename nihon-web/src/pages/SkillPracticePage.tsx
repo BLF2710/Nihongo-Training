@@ -1,12 +1,12 @@
 import { GuideNote } from "../components/cast/GuideNote";
-import { useEffect, useRef, useState } from "react";
+import { use, useEffect, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import ListeningExerciseCard from "../components/ListeningExerciseCard";
 import SpeakingExerciseCard from "../components/SpeakingExerciseCard";
 import { fetchUnits } from "../api/units";
 import type { CourseUnit } from "../api/units";
-import { getSkillUnit } from "../data/japaneseSkillPractice";
+import { loadJapaneseSkillUnits } from "../data/japaneseSkillPractice";
 import { recordPractice } from "../api/activity";
 import LevelSwitch from "../components/LevelSwitch";
 import { inLevel, useShownLevel } from "../lib/courseLevel";
@@ -49,6 +49,9 @@ export default function SkillPracticePage({ skill }: { skill: Skill }) {
   const { title, intro, further } = COPY[skill];
   // Only units with practice material are offered; a unit opens here at the same moment its lessons open.
   const level = useShownLevel(params.get("unit"));
+  // The level's practice material; the page's loading screen shows while it loads.
+  const skillUnits = use(loadJapaneseSkillUnits(level));
+  const getSkillUnit = (unitId: string) => skillUnits.get(unitId);
   const course = (units ?? []).filter(unit => inLevel(level)(unit) && !unit.isPlaceholder && getSkillUnit(unit.id));
   const cleared = course.filter(unit => unit.allowed);
   const selected = cleared.find(unit => unit.id === params.get("unit")) ?? cleared[0];

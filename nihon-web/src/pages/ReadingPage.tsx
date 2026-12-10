@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { use, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { recordPractice } from "../api/activity";
 import { GuideNote } from "../components/cast/GuideNote";
@@ -8,9 +8,9 @@ import { japaneseReadingLanguage } from "../components/readingQuestions/japanese
 import { ReadingQuestionDeck } from "../components/readingQuestions/ReadingQuestionDeck";
 import RubyText from "../components/RubyText";
 import { IslandBoard } from "../components/theme/IslandBoard";
-import { JAPANESE_READINGS } from "../data/japaneseReading";
+import { loadJapaneseReadings } from "../data/japaneseReading";
 import type { UnitReading } from "../data/japaneseReading";
-import { inLevel, useShownLevel } from "../lib/courseLevel";
+import { unitIdOf, useShownLevel } from "../lib/courseLevel";
 import { ReadingLanguageContext } from "../lib/readingLanguage";
 import type { ReadingResult } from "../lib/readingQuestions";
 
@@ -26,9 +26,12 @@ const primary = `rounded-xl bg-emerald-600 px-4 py-2 font-bold text-white hover:
 
 export default function ReadingPage() {
   const [params, setParams] = useSearchParams();
-  const passage = JAPANESE_READINGS.find(item => item.id === params.get(PASSAGE_PARAM));
-  const level = useShownLevel(passage?.unitId);
-  const passages = useMemo(() => JAPANESE_READINGS.filter(item => inLevel(level)({ id: item.unitId })), [level]);
+  // A passage's id starts with its lesson's id, which names the unit and so the level. Only that level is loaded; after
+  // a change of level the page keeps showing the previous one until the new level has loaded.
+  const passageId = params.get(PASSAGE_PARAM);
+  const level = useDeferredValue(useShownLevel(passageId && unitIdOf(passageId)));
+  const passages = use(loadJapaneseReadings(level));
+  const passage = passages.find(item => item.id === passageId);
   const open = (id: string | null) => setParams(previous => {
     const next = new URLSearchParams(previous);
     if (id) next.set(PASSAGE_PARAM, id); else next.delete(PASSAGE_PARAM);

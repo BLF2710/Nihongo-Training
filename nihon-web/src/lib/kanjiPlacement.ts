@@ -1,13 +1,13 @@
 import { introducingLessons, KANJI } from "../data/kanji";
-import { JAPANESE_STUDY_UNITS } from "../data/japaneseStudyUnits";
+import { IMPORTED_UNITS, type ImportedUnit } from "../data/importedUnits";
 import { levelOfId, unitIdOf } from "./courseLevel";
 
-type Placement = { level: string | null; unit: (typeof JAPANESE_STUDY_UNITS)[number] | undefined };
+type Placement = { level: string | null; unit: ImportedUnit | undefined };
 
 // A kanji belongs to the level and unit of the first lesson that introduces it.
 export const KANJI_PLACEMENT = new Map<string, Placement>(KANJI.map(item => {
   const lessonId = introducingLessons(item.id)[0];
-  const unit = JAPANESE_STUDY_UNITS.find(candidate => candidate.id === (lessonId && unitIdOf(lessonId)));
+  const unit = IMPORTED_UNITS.find(candidate => candidate.id === (lessonId && unitIdOf(lessonId)));
   return [item.id, { level: lessonId ? levelOfId(lessonId) : null, unit }];
 }));
 

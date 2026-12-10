@@ -1,14 +1,12 @@
 // Unit review screen and the admin question bank, with fixture APIs, a recorded synthesiser and a scripted recogniser.
 const ROOT = (() => { const { existsSync } = require('node:fs'), { dirname, join } = require('node:path'); let dir = __dirname; while (!existsSync(join(dir, 'nihon-api'))) dir = dirname(dir); return dir; })();
 const assert = require('node:assert/strict');
-const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
-const ts = require(ROOT + '/nihon-web/node_modules/typescript');
 const base = process.argv[2], shots = process.argv[3];
-const cache = new Map();
-function load(f) { if (f.endsWith('.json')) return JSON.parse(fs.readFileSync(f, 'utf8')); if (cache.has(f)) return cache.get(f); const out = ts.transpileModule(fs.readFileSync(f, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true } }).outputText; const exports = {}; cache.set(f, exports);
-  vm.runInNewContext(out, { exports, console, require: n => load(['', '.ts', '.tsx'].map(e => path.resolve(path.dirname(f), n + e)).find(fs.existsSync)) }); return exports; }
-const unit1 = load(ROOT + '/nihon-web/src/data/japaneseSkillPractice.ts').getSkillUnit('japanese-n5-unit-1');
+// Unit 1's real practice material, loaded the way the page loads it (its level, N5).
+const { createWebModuleLoader } = require(ROOT + '/nihon-web/scripts/webModules.cjs');
+const n5SkillUnits = createWebModuleLoader()(ROOT + '/nihon-web/src/data/japaneseSkillPractice.ts').loadJapaneseSkillUnits('N5');
+let unit1;
 const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base64url')}.fixture`;
 const U1 = 'japanese-n5-unit-1';
 // Server-side truth for the fixture questions.
@@ -20,6 +18,7 @@ const keyed = [
 ];
 const present = ({ key, explanation, ...question }) => question;
 (async () => {
+  unit1 = (await n5SkillUnits).get('japanese-n5-unit-1');
   const browser = await chromium.launch({ headless: true, executablePath: process.env.BROWSER_EXECUTABLE });
   try {
     const context = await browser.newContext({ viewport: { width: 1366, height: 900 } });

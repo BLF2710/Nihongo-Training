@@ -2,7 +2,7 @@
 // applied when the course loads (src/data/lessonEdits.ts). Run with --experimental-strip-types (see package.json).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { applyPublishedLessonEdits, originalLessonSummary, publishedLessonVocabulary, publishedLessonBody, receivePublishedLessonEdits } from "../src/data/lessonEdits.ts";
+import { applyPublishedLessonEdits, originalLessonSummary, publishedOutlineEdit, publishedLessonBody, receivePublishedLessonEdits } from "../src/data/lessonEdits.ts";
 
 const lesson = (id, title) => ({ id, unitId: "u1", title, vocabulary: [{ word: "本" }] });
 const editedBody = { objectives: ["Read a sign"], concept: { title: "Signs", text: "", examples: [] }, practice: [], challenge: [] };
@@ -32,7 +32,8 @@ test("the original summary is still available after the edit", () => {
   assert.equal(originalLessonSummary(lessons[1]).title, "Untouched");
 });
 
-test("a published vocabulary edit can be read without loading the course", () => {
-  assert.deepEqual(publishedLessonVocabulary("u1-3"), editedVocabulary);
-  assert.equal(publishedLessonVocabulary("u1-1"), undefined);
+test("a published title or vocabulary edit can be read without loading the course", () => {
+  assert.deepEqual(publishedOutlineEdit("u1-3"), { vocabulary: editedVocabulary });
+  assert.deepEqual(publishedOutlineEdit("u1-1"), { title: "Edited title" });
+  assert.deepEqual(publishedOutlineEdit("u1-2"), {});
 });

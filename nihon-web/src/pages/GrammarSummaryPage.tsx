@@ -1,10 +1,10 @@
 import { GuideNote } from "../components/cast/GuideNote";
-import { useState } from "react";
+import { use, useDeferredValue, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import RubyText from "../components/RubyText";
-import { JAPANESE_STUDY_UNITS } from "../data/japaneseStudyUnits";
-import { COURSE_LEVELS, isCourseLevel, levelOfId, useCourseLevel } from "../lib/courseLevel";
+import { loadJapaneseStudyUnits } from "../data/japaneseStudyUnits";
+import { COURSE_LEVELS, isCourseLevel, useCourseLevel } from "../lib/courseLevel";
 import { toPlain } from "../lib/furigana";
 import { IslandBoard, SHEET } from "../components/theme/IslandBoard";
 
@@ -15,9 +15,10 @@ export default function GrammarSummaryPage() {
   const [params, setParams] = useSearchParams();
   const current = useCourseLevel();
   const requested = params.get("level");
-  const level = isCourseLevel(requested) ? requested : current;
+  // After a change of level the page keeps showing the previous one until the new level has loaded.
+  const level = useDeferredValue(isCourseLevel(requested) ? requested : current);
   const [search, setSearch] = useState("");
-  const units = JAPANESE_STUDY_UNITS.filter(unit => levelOfId(unit.id) === level);
+  const units = use(loadJapaneseStudyUnits(level));
   const matches = (text: string) => normalize(text).includes(normalize(search.trim()));
   const visible = units.map(unit => ({
     unit,

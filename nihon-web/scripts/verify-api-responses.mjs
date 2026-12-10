@@ -5,6 +5,7 @@ import { test } from "node:test";
 import { z } from "zod";
 import { InvalidResponseError, maybe, numeric, parseResponse } from "../src/api/responses.ts";
 import { notificationPageSchema } from "../src/api/notificationSchemas.ts";
+import { kanjiProgressResponseSchema } from "../src/api/kanjiSchemas.ts";
 
 const unitSchema = z.object({ number: numeric, title: z.string(), assessmentId: maybe(z.string()), lessons: z.array(z.string()) });
 
@@ -44,4 +45,11 @@ test("a notification sent with no data reads as having none, not as broken", () 
 
 test("an empty notifications response is a typed error, so the bell shows a message instead of crashing", () => {
   assert.throws(() => parseResponse(notificationPageSchema, {}, "/notifications"), InvalidResponseError);
+});
+
+// Regression: the dashboard read `progress` without checking it and stopped drawing when it was missing.
+test("kanji progress without its list is an InvalidResponseError, not a crash later", () => {
+  assert.throws(() => parseResponse(kanjiProgressResponseSchema, {}, "/kanji/progress"), InvalidResponseError);
+  const row = { kanjiId: "kanji-65e5", correctCount: "4", wrongCount: 0, total: 4, accuracy: 100, status: "mastered", lastPracticedAt: null };
+  assert.equal(parseResponse(kanjiProgressResponseSchema, { progress: [row] }, "/kanji/progress").progress[0].correctCount, 4);
 });

@@ -1,7 +1,7 @@
 import { Reaction } from "../components/cast/GuideNote";
 import { GuideNote } from "../components/cast/GuideNote";
 import RubyText from "../components/RubyText";
-import { useEffect, useState } from "react";
+import { use, useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import ListeningExerciseCard from "../components/ListeningExerciseCard";
@@ -12,7 +12,7 @@ import { apiErrorMessage } from "../api/errors";
 import { fetchLevelReviewQuestions, fetchReviewQuestions } from "../api/review";
 import { fetchUnits } from "../api/units";
 import type { CourseUnit } from "../api/units";
-import { getSkillUnit, mergeSkillUnits } from "../data/japaneseSkillPractice";
+import { loadJapaneseSkillUnits, mergeSkillUnits } from "../data/japaneseSkillPractice";
 import { COURSE_LEVELS, inLevel, isCourseLevel, levelOfId, useShownLevel } from "../lib/courseLevel";
 import LevelSwitch from "../components/LevelSwitch";
 import { buildReviewSession } from "../lib/reviewSession";
@@ -47,6 +47,9 @@ export default function UnitReviewPage() {
   const requestedLevel = /^level:(.+)$/.exec(params.get("unit") ?? "")?.[1];
   const shownLevel = useShownLevel(params.get("unit"));
   const level = isCourseLevel(requestedLevel) ? requestedLevel : shownLevel;
+  // The level's practice material; the page's loading screen shows while it loads.
+  const skillUnits = use(loadJapaneseSkillUnits(level));
+  const getSkillUnit = (unitId: string) => skillUnits.get(unitId);
   const course = (units ?? []).filter(unit => inLevel(level)(unit) && !unit.isPlaceholder && getSkillUnit(unit.id));
   const reached = course.filter(unit => unit.allowed);
   const selected = reached.find(unit => unit.id === params.get("unit")) ?? reached[0];

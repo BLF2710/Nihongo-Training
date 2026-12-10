@@ -1,43 +1,21 @@
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { dirname, resolve } from 'node:path';
+import { resolve } from 'node:path';
 import { createRequire } from 'node:module';
-import { runInNewContext } from 'node:vm';
 import ts from 'typescript';
 
 // Check the reference against the actual lessons and render both page variants
 // with the real components. No requests or progress writes are needed.
 const require = createRequire(import.meta.url);
-const cache = new Map();
-function load(filename) {
-  if (cache.has(filename)) return cache.get(filename);
-  // Vite's import.meta.env doesn't exist in CommonJS: an empty one gives the app's development defaults.
-  const source = readFileSync(filename, 'utf8').replace(/import\.meta\.env/g, 'globalThis.__viteEnv');
-  if (filename.endsWith('.json')) return JSON.parse(source);
-  // Stylesheets only matter in the browser.
-  if (filename.endsWith('.css')) return {};
-  const compiled = ts.transpileModule(source, { compilerOptions: {
-    module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022,
-    jsx: ts.JsxEmit.ReactJSX, esModuleInterop: true,
-  } }).outputText;
-  const exports = {};
-  cache.set(filename, exports);
-  runInNewContext(compiled, {
-    exports, localStorage: { getItem: () => null }, console, globalThis: { __viteEnv: {} },
-    require: name => {
-      if (!name.startsWith('.')) return require(name);
-      const target = ['', '.ts', '.tsx'].map(extension => resolve(dirname(filename), `${name}${extension}`)).find(existsSync);
-      assert.ok(target, `Missing local module ${name}`);
-      return load(target);
-    },
-  });
-  return exports;
-}
+const { createWebModuleLoader } = require('./webModules.cjs');
+const load = createWebModuleLoader();
 const root = fileURLToPath(new URL('../', import.meta.url));
-const { JAPANESE_STUDY_UNITS } = load(resolve(root, 'src/data/japaneseStudyUnits.ts'));
-const { N5_LESSONS } = load(resolve(root, 'src/data/japaneseN5Lessons.ts'));
-const unit = JAPANESE_STUDY_UNITS[0];
+const { loadJapaneseStudyUnits } = load(resolve(root, 'src/data/japaneseStudyUnits.ts'));
+const { loadJapaneseLessons } = load(resolve(root, 'src/data/importedCourse.ts'));
+const n5Units = await loadJapaneseStudyUnits('N5');
+const n5Lessons = await loadJapaneseLessons('N5');
+const unit = n5Units[0];
 assert.equal(unit.id, 'japanese-n5-unit-1');
 assert.equal(unit.lessons.map(l => l.number).join(','), '1,2,3,4,5,6');
 const vocabularyCount = unit.lessons.reduce((sum, l) => sum + l.vocabulary.length, 0);
@@ -57,7 +35,7 @@ assert.equal(sourceGreetings.length, unit.lessons[0].vocabulary.length);
 assert.deepEqual(unit.lessons[0].vocabulary.map(word => word.japanese), sourceGreetings.map(([japanese]) => japanese));
 const ids = new Set();
 for (const lesson of unit.lessons) {
-  const source = N5_LESSONS.find(l => l.id === lesson.id);
+  const source = n5Lessons.find(l => l.id === lesson.id);
   assert.ok(source);
   assert.equal(lesson.title, source.title);
   assert.equal(lesson.href, `/lessons/japanese/${source.slug}`);
@@ -84,10 +62,10 @@ const React = require('react');
 const { renderToStaticMarkup } = require('react-dom/server');
 const { MemoryRouter } = require('react-router-dom');
 const { LanguageProvider } = load(resolve(root, 'src/context/LanguageProvider.tsx'));
-const { default: Page } = load(resolve(root, 'src/pages/StudyReferencePage.tsx'));
+const { StudyReference } = load(resolve(root, 'src/pages/StudyReferencePage.tsx'));
 for (const kind of ['vocabulary', 'grammar']) {
   const html = renderToStaticMarkup(React.createElement(MemoryRouter, {},
-    React.createElement(LanguageProvider, {}, React.createElement(Page, { kind, unit }))));
+    React.createElement(LanguageProvider, {}, React.createElement(StudyReference, { kind, level: 'N5', units: n5Units }))));
   assert.ok(html.includes(`Unit 1 ${kind}`));
   assert.equal((html.match(/<article/g) ?? []).length, kind === 'vocabulary' ? vocabularyCount : grammarCount);
   assert.equal((html.match(/aria-pressed=/g) ?? []).length, unit.lessons.filter(l => l[kind].length).length + 1 + (kind === 'vocabulary' ? 2 : 0));

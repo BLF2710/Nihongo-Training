@@ -5,7 +5,7 @@ import Navbar from "../components/Navbar";
 import { KanjiAttribution } from "../components/KanjiReferences";
 import { KanjiDetail } from "../components/KanjiDetail";
 import { KANJI } from "../data/kanji";
-import { JAPANESE_STUDY_UNITS } from "../data/japaneseStudyUnits";
+import { IMPORTED_UNITS } from "../data/importedUnits";
 import { fetchKanjiProgress } from "../api/kanji";
 import type { KanjiProgress } from "../api/kanji";
 import { COURSE_LEVELS, isCourseLevel, levelOfId, useCourseLevel } from "../lib/courseLevel";
@@ -34,7 +34,7 @@ export default function KanjiPage() {
   const courseLevel = useCourseLevel();
   const requestedLevel = params.get("level");
   const level = requestedLevel === "all" || isCourseLevel(requestedLevel) ? requestedLevel : courseLevel;
-  const levelUnits = JAPANESE_STUDY_UNITS.filter(unit => levelOfId(unit.id) === level && KANJI.some(item => placement.get(item.id)?.unit?.id === unit.id));
+  const levelUnits = IMPORTED_UNITS.filter(unit => levelOfId(unit.id) === level && KANJI.some(item => placement.get(item.id)?.unit?.id === unit.id));
   const unitId = levelUnits.find(unit => unit.id === params.get("unit"))?.id ?? "all";
   const inScope = (id: string) => isInKanjiScope(id, level, unitId);
   const scoped = KANJI.filter(item => inScope(item.id));

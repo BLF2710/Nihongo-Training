@@ -1,7 +1,7 @@
-import { useCallback, useState } from 'react';
+import { use, useCallback, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import type { EditableLesson } from '../../api/lessonEdits';
-import { N5_LESSONS } from '../../data/japaneseN5Lessons';
+import { japaneseLevelOfLesson, loadJapaneseLessons } from '../../data/importedCourse';
 import type { LessonSummary } from '../../data/japaneseN5Lessons';
 import { loadOriginalLessonBody } from '../../data/lessonBodies';
 import { originalLessonSummary } from '../../data/lessonEdits';
@@ -25,7 +25,8 @@ export default function AdminLessonEditor({ lessonId }: { lessonId: string }) {
   // Back to the list with the same level filter.
   const level = useSearchParams()[0].get('level');
   const backToList = level ? `/admin/content/lessons?level=${encodeURIComponent(level)}` : '/admin/content/lessons';
-  const summary = N5_LESSONS.find(lesson => lesson.id === lessonId);
+  // Only the lesson's level is loaded (the list's "Loading the course…" shows meanwhile).
+  const summary = use(loadJapaneseLessons(japaneseLevelOfLesson(lessonId))).find(lesson => lesson.id === lessonId);
   const load = useCallback(() => summary ? loadOriginal(summary) : Promise.reject(new Error('Lesson not found.')), [summary]);
   const workflow = useLessonEditWorkflow<EditableLesson>(lessonId, summary ? load : null);
   const [showPreview, setShowPreview] = useState(false);

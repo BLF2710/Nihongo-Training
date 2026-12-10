@@ -1,4 +1,4 @@
-import { COURSE_VOCABULARY } from "../../data/courseVocabulary";
+import { COURSE_VOCABULARY } from "../../data/courseOutline";
 import { isTileKana } from "./gojuon";
 import { collectBattleWords } from "./words";
 

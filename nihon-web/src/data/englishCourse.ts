@@ -1,6 +1,7 @@
 import { ENGLISH_LEVEL_LOADERS } from "virtual:english-course-levels";
 import units from "../../../shared/course/english/units.json";
 import type { EnglishLesson, EnglishUnit } from "../../../shared/course/english/schema.ts";
+import { cachedByKey } from "./cachedByKey";
 import { withPublishedEnglishEdit } from "./englishLessonEdits";
 
 // The English course's lessons and units, written by scripts/import-english-course.ts, which validates every lesson
@@ -14,31 +15,17 @@ const LEVEL_OF_LESSON = new Map(ENGLISH_UNITS.flatMap(unit => unit.lessonIds.map
 /** The level or topic track a lesson belongs to, if the course has the lesson. */
 export const englishLevelOfLesson = (lessonId: string): string | undefined => LEVEL_OF_LESSON.get(lessonId);
 
-const NO_LESSONS: Promise<readonly EnglishLesson[]> = Promise.resolve([]);
-const fileLessonsByLevel = new Map<string, Promise<readonly EnglishLesson[]>>();
-const lessonsByLevel = new Map<string, Promise<readonly EnglishLesson[]>>();
-
-// A failed load is forgotten, so the next attempt (a retry, another visit) tries again.
-function cached(cache: Map<string, Promise<readonly EnglishLesson[]>>, key: string, load: () => Promise<readonly EnglishLesson[]>) {
-  const known = cache.get(key);
-  if (known) return known;
-  const loading = load();
-  cache.set(key, loading);
-  loading.catch(() => cache.delete(key));
-  return loading;
-}
+const NO_LESSONS: readonly EnglishLesson[] = [];
 
 /** A level's lessons as they are in the course files, before any edit published from the admin area. */
-export function loadEnglishFileLessons(level: string): Promise<readonly EnglishLesson[]> {
+export const loadEnglishFileLessons = cachedByKey(async (level): Promise<readonly EnglishLesson[]> => {
   const loader = ENGLISH_LEVEL_LOADERS[level];
-  if (!loader) return NO_LESSONS;
-  return cached(fileLessonsByLevel, level, () => loader().then(module => module.default as EnglishLesson[]));
-}
+  return loader ? (await loader()).default as EnglishLesson[] : NO_LESSONS;
+});
 
 /** A level's lessons as learners see them, with published edits. */
-export function loadEnglishLessons(level: string): Promise<readonly EnglishLesson[]> {
-  return cached(lessonsByLevel, level, () => loadEnglishFileLessons(level).then(lessons => lessons.map(withPublishedEnglishEdit)));
-}
+export const loadEnglishLessons = cachedByKey(async (level): Promise<readonly EnglishLesson[]> =>
+  (await loadEnglishFileLessons(level)).map(withPublishedEnglishEdit));
 
 /** Every lesson of the levels the given lessons belong to, as learners see them. */
 export async function loadEnglishLessonsOf(lessonIds: Iterable<string>): Promise<EnglishLesson[]> {
@@ -46,13 +33,7 @@ export async function loadEnglishLessonsOf(lessonIds: Iterable<string>): Promise
   return (await Promise.all([...levels].map(loadEnglishLessons))).flat();
 }
 
-let allFileLessons: Promise<readonly EnglishLesson[]> | undefined;
+const loadEveryLevel = cachedByKey(async () => (await Promise.all(Object.keys(ENGLISH_LEVEL_LOADERS).map(loadEnglishFileLessons))).flat());
 
 /** The whole course as it is in the course files, in file order (the lesson editor). */
-export function loadAllEnglishFileLessons(): Promise<readonly EnglishLesson[]> {
-  if (allFileLessons) return allFileLessons;
-  const loading = Promise.all(Object.keys(ENGLISH_LEVEL_LOADERS).map(loadEnglishFileLessons)).then(levels => levels.flat());
-  allFileLessons = loading;
-  loading.catch(() => { if (allFileLessons === loading) allFileLessons = undefined; });
-  return loading;
-}
+export const loadAllEnglishFileLessons = (): Promise<readonly EnglishLesson[]> => loadEveryLevel("all");

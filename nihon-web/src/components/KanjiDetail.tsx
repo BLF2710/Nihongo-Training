@@ -9,7 +9,7 @@ import KanjiReviewButton from "./KanjiReviewButton";
 import { KanjiAttribution } from "./KanjiReferences";
 import { toPlain } from "../lib/furigana";
 import { introducingLessons, vocabularyKanjiForm, type Kanji } from "../data/kanji";
-import { JAPANESE_STUDY_UNITS } from "../data/japaneseStudyUnits";
+import { JAPANESE_WORD_UNITS } from "../data/japaneseStudyUnits";
 
 // The stroke data is loaded once the page is up, so the Draw tab is ready when it is opened.
 const loadKanjiStrokes = () => import("./KanjiStrokes").then(module => ({ default: module.KanjiStrokes }));
@@ -19,7 +19,7 @@ const KanjiStrokes = lazy(loadKanjiStrokes);
 type StudyMode = "card" | "draw" | "write" | "words";
 const STUDY_MODES: readonly StudyMode[] = ["card", "draw", "write", "words"];
 const STUDY_MODE_LABELS: Record<StudyMode, StudyModeLabel> = { card: { short: "Card", full: "🃏 Flashcard" }, draw: { short: "Draw", full: "✏ How to Draw" }, write: { short: "Write", full: "✍ Write It!" }, words: { short: "Words", full: "📚 Words" } };
-const lessons = JAPANESE_STUDY_UNITS.flatMap(unit => unit.lessons.map(lesson => ({ ...lesson, unitId: unit.id, unitNumber: unit.number })));
+const lessons = JAPANESE_WORD_UNITS.flatMap(unit => unit.lessons.map(lesson => ({ ...lesson, unitId: unit.id, unitNumber: unit.number })));
 const panel = "rounded-3xl border border-gray-200 bg-white p-4 shadow-sm sm:p-6";
 
 type Props = { kanji: Kanji; sequence: readonly Kanji[]; masteryLabel?: string; onStep: (kanjiId: string) => void };

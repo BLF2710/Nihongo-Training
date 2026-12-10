@@ -1,9 +1,9 @@
 import { KANJI, KANJI_FORMS } from "./kanji";
-import { JAPANESE_STUDY_UNITS } from "./japaneseStudyUnits";
+import { JAPANESE_WORD_UNITS } from "./japaneseStudyUnits";
 import type { StudyCard } from "../components/VocabularyFlashcard";
 
 // Join the existing vocabulary, never maintain another word/meaning catalog.
-const vocabulary = JAPANESE_STUDY_UNITS.flatMap(unit => unit.lessons.flatMap(lesson => lesson.vocabulary));
+const vocabulary = JAPANESE_WORD_UNITS.flatMap(unit => unit.lessons.flatMap(lesson => lesson.vocabulary));
 export function kanjiExamples(kanjiId: string) {
   return KANJI_FORMS.filter(form => form.kanjiIds.includes(kanjiId)).flatMap(form => {
     const word = vocabulary.find(item => form.vocabularyIds.includes(item.id));

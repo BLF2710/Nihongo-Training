@@ -1,15 +1,15 @@
 import api from "./axios";
-export type KanjiProgress = {
-  kanjiId: string; correctCount: number; wrongCount: number; total: number; accuracy: number;
-  status: "untested" | "learning" | "mastered"; lastPracticedAt: string | null;
-};
+import { kanjiProgressResponseSchema, type KanjiProgress } from "./kanjiSchemas";
+import { parseResponse } from "./responses";
+export type { KanjiProgress };
 export type KanjiQuestion = {
   id: string; kanjiId: string; character: string; kind: "meaning" | "reading" | "vocabulary";
   display: string; prompt: string; options: string[];
 };
 export type KanjiAnswer = { correct: boolean; correctAnswer: string; progress: KanjiProgress };
 export async function fetchKanjiProgress(signal?: AbortSignal) {
-  return (await api.get<{ progress: KanjiProgress[] }>("/kanji/progress", { signal })).data.progress;
+  const { data } = await api.get<unknown>("/kanji/progress", { signal });
+  return parseResponse(kanjiProgressResponseSchema, data, "/kanji/progress").progress;
 }
 export async function startKanjiPractice(size: number, kanjiId?: string) {
   return (await api.post<{ questions: KanjiQuestion[] }>("/kanji/practice", { size, kanjiId })).data.questions;

@@ -40,8 +40,11 @@ export function applyPublishedLessonEdits(lessons: readonly LessonSummary[]) {
 /** The published lesson-page content of an edited lesson, if it has been edited. */
 export const publishedLessonBody = (lessonId: string): LessonBody | undefined => bodyOverrides.get(lessonId);
 
-/** A lesson's published vocabulary, if an edit changed it. Readable before the course loads (data/courseVocabulary.ts). */
-export const publishedLessonVocabulary = (lessonId: string): LessonSummary["vocabulary"] | undefined => received.get(lessonId)?.vocabulary;
+/** The title and words of a lesson's published edit, if it has one. Readable before the course loads (data/courseOutline.ts). */
+export function publishedOutlineEdit(lessonId: string): Partial<Pick<LessonSummary, "title" | "vocabulary">> {
+  const content = received.get(lessonId);
+  return content ? pick(content, ["title", "vocabulary"]) : {};
+}
 
 /** A lesson's summary fields as they are in the course files, before any published edit. */
 export function originalLessonSummary(lesson: LessonSummary): Partial<LessonSummary> {

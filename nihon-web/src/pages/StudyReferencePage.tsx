@@ -1,23 +1,32 @@
 import { GuideNote } from "../components/cast/GuideNote";
-import { useState } from "react";
+import { use, useDeferredValue, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import { GrammarCard, VocabularyCard } from "../components/StudyReferenceCards";
 import VocabularyFlashcards from "../components/VocabularyFlashcard";
 import type { StudyUnit } from "../data/studyReference";
-import { JAPANESE_STUDY_UNITS } from "../data/japaneseStudyUnits";
+import { loadJapaneseStudyUnits } from "../data/japaneseStudyUnits";
 import { KanjiAttribution } from "../components/KanjiReferences";
 import LevelSwitch from "../components/LevelSwitch";
-import { inLevel, useShownLevel } from "../lib/courseLevel";
+import { useShownLevel } from "../lib/courseLevel";
 import type { CourseLevel } from "../lib/courseLevel";
 import { IslandBoard, SHEET } from "../components/theme/IslandBoard";
 
-export default function StudyReferencePage({ kind, unit: defaultUnit = JAPANESE_STUDY_UNITS[0] }: { kind: "vocabulary" | "grammar"; unit?: StudyUnit }) {
+type Kind = "vocabulary" | "grammar";
+
+/** The vocabulary or grammar reference of the level shown; suspends while that level's lessons load. */
+export default function StudyReferencePage({ kind }: { kind: Kind }) {
+  const [params] = useSearchParams();
+  // Unit numbers restart at each level, so the unit list shows one level at a time. After a change of level the page
+  // keeps showing the previous one until the new level has loaded.
+  const level = useDeferredValue(useShownLevel(params.get("unit")));
+  return <StudyReference kind={kind} level={level} units={use(loadJapaneseStudyUnits(level))} />;
+}
+
+/** One level's reference: the unit named in the address (`?unit=`), or the level's first unit. */
+export function StudyReference({ kind, level, units }: { kind: Kind; level: CourseLevel; units: StudyUnit[] }) {
   const [params, setParams] = useSearchParams();
-  // Unit numbers restart at each level, so the unit list shows one level at a time.
-  const level = useShownLevel(params.get("unit"));
-  const units = JAPANESE_STUDY_UNITS.filter(inLevel(level));
-  const unit = units.find(item => item.id === params.get("unit")) ?? (defaultUnit && inLevel(level)(defaultUnit) ? defaultUnit : units[0]);
+  const unit = units.find(item => item.id === params.get("unit")) ?? units[0];
   if (!unit) return <NoUnits kind={kind} level={level} />;
   return <StudyReferenceContent key={`${kind}:${unit.id}`} kind={kind} unit={unit} level={level} units={units}
     initialLesson={params.get("lesson") ?? "all"} onUnitChange={id => setParams({ unit: id })} />;

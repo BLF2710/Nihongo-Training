@@ -1,13 +1,14 @@
 import RubyText from "../components/RubyText";
 import { useActivity, useActivityState, useActivityTitle } from "../context/ActivityContext";
-import { useEffect, useMemo, useState } from "react";
+import { use, useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import { LessonKanji } from "../components/KanjiReferences";
 import { checkLessonAccess, completeLesson, completionCelebration } from "../api/lessons";
 import { recordLessonChallenge } from "../api/mistakes";
 import { getUserName } from "../lib/authStorage";
-import { N5_LESSONS, type N5Lesson, type Question } from "../data/japaneseN5Lessons";
+import { japaneseLevelOfLesson, loadJapaneseLessons } from "../data/importedCourse";
+import type { N5Lesson, Question } from "../data/japaneseN5Lessons";
 import { useLessonBody } from "../lib/lessonBody";
 import { GuideNote, Portrait } from "../components/cast/GuideNote";
 
@@ -18,7 +19,10 @@ export default function JapaneseN5LessonPage() {
 }
 
 function LessonSession() {
-  const { lessonSlug } = useParams(); const summary = N5_LESSONS.find((item) => item.slug === lessonSlug);
+  // A lesson's id is its slug with the course in front (japanese-n5-unit-1-hello); only its level is loaded, and the
+  // page's loading screen shows meanwhile.
+  const { lessonSlug } = useParams();
+  const summary = use(loadJapaneseLessons(lessonSlug && japaneseLevelOfLesson(`japanese-${lessonSlug}`))).find((item) => item.slug === lessonSlug);
   useActivityTitle(summary?.title ?? "Japanese lesson");
   const lessonBody = useLessonBody(summary);
   const [access, setAccess] = useState<"checking" | "allowed" | "locked">("checking");
@@ -34,7 +38,7 @@ function LessonSteps({ lesson }: { lesson: N5Lesson }) {
   const session = useActivity();
   const unitNumber = lesson.unitNumber ?? 1;
   const unitId = lesson.unitId ?? `japanese-n5-unit-${unitNumber}`;
-  const lessonNumber = lesson.lessonNumber ?? N5_LESSONS.findIndex((item) => item.id === lesson.id) + 2;
+  const lessonNumber = lesson.lessonNumber ?? 1;
   const storageKey = `lesson-${lesson.slug}-${getUserName() || "guest"}`;
   const [step, setStep] = useActivityState("step", 0); const [practice, setPractice] = useActivityState<Record<number, string>>("practice", {}); const [challenge, setChallenge] = useActivityState<Record<number, string>>("challenge", {}); const [score, setScore] = useActivityState<number | null>("score", null); const [notice, setNotice] = useState(""); const [error, setError] = useState("");
   const challengeScore = useMemo(() => Math.round((lesson.challenge.filter((item, index) => challenge[index] === item.correct).length / lesson.challenge.length) * 100), [challenge, lesson]);

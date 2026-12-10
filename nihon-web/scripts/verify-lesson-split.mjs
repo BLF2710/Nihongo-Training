@@ -6,42 +6,49 @@ import { dirname, resolve } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { build } from "vite";
-import { CourseLessonFormatError, LESSON_BODY_FIELDS, lessonVocabulary, splitLessons } from "../build-tools/courseLessonSplit.ts";
+import { CourseLessonFormatError, LESSON_BODY_FIELDS, lessonOutline, splitLessons } from "../build-tools/courseLessonSplit.ts";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const courseLessons = JSON.parse(readFileSync(resolve(root, "../shared/course/lessons.json"), "utf8"));
 const body = name => ({ objectives: [`${name} goal`], concept: { title: name, text: "", examples: [] }, practice: [], challenge: [] });
 
-test("keeps everything but the lesson-page fields in the summaries", () => {
-  const { summaries } = splitLessons([{ id: "a-1", unitId: "a", title: "First", vocabulary: [], ...body("a-1") }]);
-  assert.deepEqual(summaries, [{ id: "a-1", unitId: "a", title: "First", vocabulary: [] }]);
+const stored = (id, level, extra = {}) => ({ id, unitId: id.split("-")[0], level, slug: id, lessonNumber: 1, title: id, vocabulary: [], ...extra });
+
+test("keeps everything but the lesson-page fields in the summaries, grouped by level", () => {
+  const { summariesByLevel } = splitLessons([stored("a-1", "N5", body("a-1")), stored("b-1", "N4", body("b-1")), stored("a-2", "N5", body("a-2"))]);
+  assert.deepEqual([...summariesByLevel.keys()], ["N5", "N4"]);
+  assert.deepEqual(summariesByLevel.get("N5"), [stored("a-1", "N5"), stored("a-2", "N5")]);
 });
 
 test("groups the lesson-page fields by unit and lesson id", () => {
-  const { bodiesByUnit } = splitLessons([{ id: "a-1", unitId: "a", ...body("a-1") }, { id: "a-2", unitId: "a", ...body("a-2") }, { id: "b-1", unitId: "b", ...body("b-1") }]);
+  const { bodiesByUnit } = splitLessons([stored("a-1", "N5", body("a-1")), stored("a-2", "N5", body("a-2")), stored("b-1", "N4", body("b-1"))]);
   assert.deepEqual(Object.fromEntries(bodiesByUnit), { a: { "a-1": body("a-1"), "a-2": body("a-2") }, b: { "b-1": body("b-1") } });
 });
 
-test("rejects a lesson without a unit", () => {
-  assert.throws(() => splitLessons([{ id: "a-1" }]), CourseLessonFormatError);
+test("rejects a lesson without a unit or a level", () => {
+  assert.throws(() => splitLessons([{ id: "a-1", level: "N5" }]), CourseLessonFormatError);
+  assert.throws(() => splitLessons([{ id: "a-1", unitId: "a" }]), CourseLessonFormatError);
 });
 
 test("leaves no lesson-page field in the real course summaries", () => {
-  const { summaries } = splitLessons(courseLessons);
+  const summaries = [...splitLessons(courseLessons).summariesByLevel.values()].flat();
+  assert.equal(summaries.length, courseLessons.length);
   assert.equal(summaries.filter(summary => LESSON_BODY_FIELDS.some(field => field in summary)).length, 0);
 });
 
-test("keeps each lesson's vocabulary by lesson id", () => {
+test("the outline keeps each lesson's place, title and words, and nothing else", () => {
   const vocabulary = [["ほん", "hon", "book"]];
-  assert.deepEqual(lessonVocabulary([{ id: "a-1", unitId: "a", vocabulary }, { id: "a-2", unitId: "a" }]), { "a-1": vocabulary, "a-2": [] });
+  assert.deepEqual(lessonOutline([stored("a-1", "N5", { vocabulary, grammar: [], ...body("a-1") })]),
+    [{ id: "a-1", slug: "a-1", unitId: "a", lessonNumber: 1, title: "a-1", vocabulary }]);
 });
 
-test("rejects a malformed vocabulary entry", () => {
-  assert.throws(() => lessonVocabulary([{ id: "a-1", unitId: "a", vocabulary: [["ほん", "hon"]] }]), CourseLessonFormatError);
+test("the outline rejects a malformed vocabulary entry or a lesson without a title", () => {
+  assert.throws(() => lessonOutline([stored("a-1", "N5", { vocabulary: [["ほん", "hon"]] })]), CourseLessonFormatError);
+  assert.throws(() => lessonOutline([stored("a-1", "N5", { title: undefined })]), CourseLessonFormatError);
 });
 
-test("the real course vocabulary passes the check", () => {
-  assert.equal(Object.keys(lessonVocabulary(courseLessons)).length, courseLessons.length);
+test("the real course passes the outline check", () => {
+  assert.equal(lessonOutline(courseLessons).length, courseLessons.length);
 });
 
 // One production build, shared by the bundle checks below.
@@ -69,15 +76,20 @@ test("the code loaded at startup has no course content; titles load with the cou
   assert.ok(chunks.some(chunk => chunk.name === lesson.unitId && chunk.code.includes(explanation)), "the unit chunk has it");
 });
 
-test("the dashboard, the village and the Kana Wilds pages don't download the course summaries", async () => {
+test("no page downloads Japanese lesson summaries up front; each level has a chunk of its own", async () => {
   const chunks = await buildChunks();
-  const course = chunks.find(chunk => chunk.name === "importedCourse");
-  assert.ok(course, "the course data has its own chunk");
-  for (const page of ["DashboardPage", "VillagePage", "IslandScenePage", "KanaWildsPage", "WildRoutePage"]) {
+  // A grammar explanation is only in the summaries (not in the outline).
+  const explanationOf = level => JSON.stringify(courseLessons.find(lesson => lesson.level === level && lesson.grammar?.length).grammar[0].explanation).slice(1, -1);
+  const [n5, n1] = [explanationOf("N5"), explanationOf("N1")];
+  const pages = ["DashboardPage", "VillagePage", "IslandScenePage", "KanaWildsPage", "KanjiPage", "KanjiFlashcardsPage", "SrsReviewPage",
+    "SrsDeckPage", "JapaneseN5LessonPage", "GrammarSummaryPage", "StudyReferencePage", "ReadingPage", "SkillPracticePage", "UnitReviewPage", "AdminPage"];
+  for (const page of pages) {
     const loaded = staticallyLoaded(chunks, chunks.find(chunk => chunk.name === page));
     assert.ok(loaded.size > 0, `${page} is in the build`);
-    assert.ok(!loaded.has(course.fileName), `${page} does not load the course data`);
+    const code = [...loaded.values()].map(chunk => chunk.code).join(" ");
+    assert.ok(!code.includes(n5) && !code.includes(n1), `${page} does not load lesson summaries up front`);
   }
+  assert.ok(chunks.some(chunk => chunk.code.includes(n1) && !chunk.code.includes(n5)), "N1 has a chunk of its own");
 });
 
 test("an English study page downloads its own level's lessons, not the whole English course", async () => {

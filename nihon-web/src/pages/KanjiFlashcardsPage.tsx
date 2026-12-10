@@ -5,7 +5,7 @@ import Navbar from "../components/Navbar";
 import { KanjiAttribution } from "../components/KanjiReferences";
 import KanjiFlashcards from "../components/KanjiFlashcards";
 import { KANJI } from "../data/kanji";
-import { JAPANESE_STUDY_UNITS } from "../data/japaneseStudyUnits";
+import { IMPORTED_UNITS } from "../data/importedUnits";
 import { isCourseLevel, useCourseLevel } from "../lib/courseLevel";
 import { useKanjiFlashcards } from "../lib/kanjiFlashcards";
 import { isInKanjiScope } from "../lib/kanjiPlacement";
@@ -19,7 +19,7 @@ export default function KanjiFlashcardsPage() {
   const courseLevel = useCourseLevel();
   const requestedLevel = params.get("level");
   const level = requestedLevel === "all" || isCourseLevel(requestedLevel) ? requestedLevel : courseLevel;
-  const unit = JAPANESE_STUDY_UNITS.find(item => item.id === params.get("unit"));
+  const unit = IMPORTED_UNITS.find(item => item.id === params.get("unit"));
   const setIds = KANJI.filter(kanji => isInKanjiScope(kanji.id, level, unit?.id ?? "all")).map(kanji => kanji.id);
   const setLabel = level === "all" ? "All kanji" : unit ? `${level} Unit ${unit.number}` : `${level} kanji`;
   const { kanjiIds, error, isSaving, remove } = useKanjiFlashcards();
