@@ -1,6 +1,6 @@
 import { fetchPublishedLessonEdits } from "../api/lessonEdits";
 import type { PublishedLessonEdits } from "../api/lessonEdits";
-import { applyPublishedLessonEdits } from "../data/lessonEdits";
+import { receivePublishedLessonEdits } from "../data/lessonEdits";
 
 const CACHE_KEY = "published-lesson-edits-v1";
 // The site waits this long for lesson updates before it starts with the last copy it saw (or none).
@@ -35,10 +35,10 @@ export async function loadStartupLessonEdits() {
     const edits: unknown = await fetchPublishedLessonEdits(controller.signal);
     if (!isPublishedLessonEdits(edits)) throw new TypeError("Unexpected lesson updates response.");
     writeCache(edits);
-    applyPublishedLessonEdits(edits);
+    receivePublishedLessonEdits(edits);
   } catch (failure) {
     console.warn("Lesson updates could not be loaded; using the last copy.", failure);
     const cached = readCache();
-    if (cached) applyPublishedLessonEdits(cached);
+    if (cached) receivePublishedLessonEdits(cached);
   } finally { window.clearTimeout(timer); }
 }

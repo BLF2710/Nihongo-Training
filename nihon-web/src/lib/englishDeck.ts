@@ -1,6 +1,6 @@
 import { enrollSrsItems } from "../api/srs";
 import type { CourseUnit } from "../api/units";
-import { ENGLISH_LESSONS } from "../data/englishCourse";
+import { loadEnglishLessonsOf } from "../data/englishCourse";
 import { getUserHandle } from "./authStorage";
 import { englishDeckItemIds } from "./englishStudy";
 
@@ -19,7 +19,7 @@ export async function syncEnglishDeck(units: readonly CourseUnit[]): Promise<num
   let synced: string | null = null;
   try { synced = localStorage.getItem(syncedKey()); } catch { /* treated as never synced */ }
   if (!completed.size || synced === fingerprint) return 0;
-  const items = englishDeckItemIds(ENGLISH_LESSONS, completed).map(itemId => ({ itemType: "vocabulary" as const, itemId }));
+  const items = englishDeckItemIds(await loadEnglishLessonsOf(completed), completed).map(itemId => ({ itemType: "vocabulary" as const, itemId }));
   const added = await enrollSrsItems(items);
   try { localStorage.setItem(syncedKey(), fingerprint); } catch { /* the next visit sends the deck again */ }
   return added;

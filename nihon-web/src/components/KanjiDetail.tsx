@@ -1,9 +1,8 @@
-import { useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { KanjiCard } from "./KanjiCard";
 import { kanjiPlacementLabel } from "../lib/kanjiPlacement";
 import { StudyModePanel, StudyModeTabs, type StudyModeLabel } from "./StudyModeTabs";
-import KanaStrokeOrder from "./KanaStrokeOrder";
 import KanaWritingCanvas from "./KanaWritingCanvas";
 import KanjiFlashcardButton from "./KanjiFlashcardButton";
 import KanjiReviewButton from "./KanjiReviewButton";
@@ -11,7 +10,10 @@ import { KanjiAttribution } from "./KanjiReferences";
 import { toPlain } from "../lib/furigana";
 import { introducingLessons, vocabularyKanjiForm, type Kanji } from "../data/kanji";
 import { JAPANESE_STUDY_UNITS } from "../data/japaneseStudyUnits";
-import strokeData from "../data/kanjiStrokes.json";
+
+// The stroke data is loaded once the page is up, so the Draw tab is ready when it is opened.
+const loadKanjiStrokes = () => import("./KanjiStrokes").then(module => ({ default: module.KanjiStrokes }));
+const KanjiStrokes = lazy(loadKanjiStrokes);
 
 // The flashcard, drawing, writing and course words share one spot, so the page stays on a single screen; the chosen mode carries over to the next kanji.
 type StudyMode = "card" | "draw" | "write" | "words";
@@ -24,13 +26,15 @@ type Props = { kanji: Kanji; sequence: readonly Kanji[]; masteryLabel?: string; 
 
 export function KanjiDetail({ kanji, sequence, masteryLabel, onStep }: Props) {
   const [mode, setMode] = useState<StudyMode>("card");
+  // A failed early load is not shown here: the Draw tab loads it again and reports the failure itself.
+  useEffect(() => { loadKanjiStrokes().catch(() => undefined); }, []);
   const index = sequence.findIndex(item => item.id === kanji.id);
   // The chrome variables leave room for the navbar, tabs, step row and the add-to-study buttons around the card and the square widgets.
   return <div className="mx-auto w-full max-w-xl [--card-chrome:23rem] [--widget-chrome:35rem] max-sm:[--card-chrome:29rem] max-sm:[--widget-chrome:37rem]">
     <StudyModeTabs modes={STUDY_MODES} labels={STUDY_MODE_LABELS} selected={mode} onSelect={setMode} />
     <StudyModePanel mode={mode}>
       {mode === "card" && <KanjiCard key={kanji.id} kanji={kanji} caption={`${index + 1} of ${sequence.length} • ${kanjiPlacementLabel(kanji.id)}`} masteryLabel={masteryLabel} heading="h1" />}
-      {mode === "draw" && <section aria-label={`How to draw ${kanji.character}`} className={panel}><KanaStrokeOrder key={kanji.id} character={kanji.character} paths={strokeData.paths} /></section>}
+      {mode === "draw" && <section aria-label={`How to draw ${kanji.character}`} className={panel}><Suspense fallback={<p role="status" className="text-gray-500">Loading strokes…</p>}><KanjiStrokes key={kanji.id} character={kanji.character} /></Suspense></section>}
       {mode === "write" && <section aria-label={`Write ${kanji.character}`} className={panel}><p className="mb-3 text-sm text-gray-500">Use a mouse, finger, or stylus. This canvas does not claim to grade handwriting.</p><KanaWritingCanvas key={kanji.id} character={kanji.character} /></section>}
       {mode === "words" && <KanjiWords kanji={kanji} />}
     </StudyModePanel>

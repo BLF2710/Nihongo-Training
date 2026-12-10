@@ -1,6 +1,8 @@
 // The English course's import rules (scripts/english-course) and its levels on the site (lib/courseLevel.ts).
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
+import { EnglishCourseFormatError, englishLessonsByLevel } from "../build-tools/englishCourseSplit.ts";
 import { americanSpellingsIn } from "../../scripts/english-course/britishSpelling.ts";
 import { buildEnglishCourse } from "../../scripts/english-course/build.ts";
 import { lessonErrors, MIN_MARKED_TERMS, questionErrors, readingErrors, unitErrors } from "../../scripts/english-course/validate.ts";
@@ -337,4 +339,20 @@ test("a listening gap answer must be something the speakers say", () => {
 test("built listening scripts carry their unit, level and an id made of both", () => {
   const [first] = buildListening(a2Listening);
   assert.deepEqual([first.id, first.unitId, first.level], ["english-a2-unit-1-listening-new-flatmate", "english-a2-unit-1", "A2"]);
+});
+
+test("the web build groups the English lessons by level, keeping file order", () => {
+  const lessons = [{ id: "a", level: "A2" }, { id: "b", level: "B1" }, { id: "c", level: "A2" }];
+  assert.deepEqual([...englishLessonsByLevel(lessons)], [["A2", [lessons[0], lessons[2]]], ["B1", [lessons[1]]]]);
+  assert.throws(() => englishLessonsByLevel([{ id: "a" }]), EnglishCourseFormatError);
+});
+
+test("every English lesson in the course files has a level and a unit that lists it", () => {
+  const read = name => JSON.parse(readFileSync(new URL(`../../shared/course/english/${name}.json`, import.meta.url), "utf8"));
+  const lessons = read("lessons"), units = read("units");
+  const levelOfLesson = new Map(units.flatMap(unit => unit.lessonIds.map(id => [id, unit.level])));
+  const byLevel = englishLessonsByLevel(lessons);
+  assert.equal([...byLevel.values()].flat().length, lessons.length);
+  // The site finds a lesson's level through its unit (data/englishCourse.ts) and a lesson by "english-" + its slug.
+  assert.deepEqual(lessons.filter(lesson => levelOfLesson.get(lesson.id) !== lesson.level || lesson.id !== `english-${lesson.slug}`).map(lesson => lesson.id), []);
 });

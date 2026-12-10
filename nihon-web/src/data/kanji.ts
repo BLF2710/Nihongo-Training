@@ -20,3 +20,16 @@ export function kanjiLevel(kanjiId: string): string | null {
   const lessonId = introducingLessons(kanjiId)[0];
   return lessonId ? /^japanese-(n[1-5])-/.exec(lessonId)?.[1].toUpperCase() ?? null : null;
 }
+
+/** The ids of the kanji each course level introduces ("N5" → […]). */
+export function kanjiIdsByLevel(): Map<string, string[]> {
+  const byLevel = new Map<string, string[]>();
+  for (const item of KANJI) {
+    const level = kanjiLevel(item.id);
+    if (!level) continue;
+    const ids = byLevel.get(level) ?? [];
+    ids.push(item.id);
+    byLevel.set(level, ids);
+  }
+  return byLevel;
+}

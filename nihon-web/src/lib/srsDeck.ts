@@ -1,10 +1,7 @@
-import { enrollSrsItems } from "../api/srs";
 import type { SrsItem } from "../api/srs";
-import type { CourseUnit } from "../api/units";
 import { introducedKanji, KANJI, kanjiLevel } from "../data/kanji";
 import type { VocabularyItem } from "../data/studyReference";
 import { JAPANESE_STUDY_UNITS } from "../data/japaneseStudyUnits";
-import { getUserHandle } from "./authStorage";
 import { toPlain } from "./furigana";
 
 /** What a review card shows: the prompt side, and the answer revealed after thinking. */
@@ -38,22 +35,4 @@ export function describeCard(item: SrsItem): DeckCard | undefined {
   const readings = [kanji.onyomi.length ? `On: ${kanji.onyomi.join("、")}` : "", kanji.kunyomi.length ? `Kun: ${kanji.kunyomi.join("、")}` : ""].filter(Boolean);
   const level = kanjiLevel(kanji.id);
   return { item, front: kanji.character, frontLang: "ja", answer: kanji.meanings.join(", "), details: readings, source: level ? `Kanji · ${level}` : "Kanji", audioText: kanji.character };
-}
-
-const completedLessonIds = (units: CourseUnit[]) => new Set(units.flatMap(unit => unit.lessons.filter(lesson => lesson.completed).map(lesson => lesson.id)));
-const syncedKey = () => `srs-deck:${getUserHandle() ?? ""}`;
-
-/**
- * Adds the words and Kanji of every completed lesson to the review deck. Sent again only when the set of
- * completed lessons changes (remembered in this browser; the server ignores cards it already has).
- */
-export async function syncDeck(units: CourseUnit[]): Promise<number> {
-  const completed = completedLessonIds(units);
-  const fingerprint = [...completed].sort().join(",");
-  let synced: string | null = null;
-  try { synced = localStorage.getItem(syncedKey()); } catch { /* treated as never synced */ }
-  if (!completed.size || synced === fingerprint) return 0;
-  const added = await enrollSrsItems(deckItemsFor(completed));
-  try { localStorage.setItem(syncedKey(), fingerprint); } catch { /* the next visit sends the deck again */ }
-  return added;
 }

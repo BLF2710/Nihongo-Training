@@ -10,7 +10,6 @@ import { fetchUnits } from "../api/units";
 import type { CourseUnit } from "../api/units";
 import { fetchKanjiProgress } from "../api/kanji";
 import type { KanjiProgress } from "../api/kanji";
-import { KANJI, kanjiLevel } from "../data/kanji";
 import { activityProgress, parseSession, sessionSnapshot, subscribeSession } from "../lib/activitySession";
 import { COURSE_LEVELS, inLevel, useCourseLevel } from "../lib/courseLevel";
 import { useInboxSummary } from "../lib/inbox";
@@ -89,7 +88,7 @@ export default function JapaneseDashboard() {
   const inbox = useInboxSummary();
   const [units, setUnits] = useState<CourseUnit[] | null>(null);
   const [profile, setProfile] = useState<Profile | null>(null);
-  const [kanji, setKanji] = useState<KanjiProgress[] | null>(null);
+  const [kanji, setKanji] = useState<{ progress: KanjiProgress[]; idsByLevel: ReadonlyMap<string, readonly string[]> } | null>(null);
   const [courseError, setCourseError] = useState(false);
   const [profileError, setProfileError] = useState(false);
   const [retry, setRetry] = useState(0);
@@ -99,7 +98,9 @@ export default function JapaneseDashboard() {
     fetchUnits(controller.signal).then(data => { setUnits(data); setCourseError(false); }).catch(() => { if (!controller.signal.aborted) setCourseError(true); });
     fetchProfile(controller.signal).then(data => { setProfile(data); setProfileError(false); syncTimeZone(data.time_zone ?? null); }).catch(() => { if (!controller.signal.aborted) setProfileError(true); });
     // Kanji progress only adds a statistic, so a failure just leaves that tile out.
-    fetchKanjiProgress(controller.signal).then(setKanji).catch(() => { /* optional */ });
+    // The kanji list is loaded with the progress it is compared with, so it stays out of the dashboard's own code.
+    Promise.all([fetchKanjiProgress(controller.signal), import("../data/kanji")])
+      .then(([progress, catalog]) => setKanji({ progress, idsByLevel: catalog.kanjiIdsByLevel() })).catch(() => { /* optional */ });
     return () => controller.abort();
   }, [retry]);
 
@@ -112,8 +113,8 @@ export default function JapaneseDashboard() {
   const total = course.reduce((sum, unit) => sum + unit.totalLessons, 0);
   const allComplete = course.length > 0 && course.every(unit => unit.completed);
   const focusUnit = nextUnit ?? [...course].reverse().find(unit => unit.allowed);
-  const levelKanji = KANJI.filter(item => kanjiLevel(item.id) === level).map(item => item.id);
-  const kanjiMastered = kanji?.filter(item => item.status === "mastered" && levelKanji.includes(item.kanjiId)).length ?? null;
+  const levelKanji = kanji?.idsByLevel.get(level) ?? [];
+  const kanjiMastered = kanji?.progress.filter(item => item.status === "mastered" && levelKanji.includes(item.kanjiId)).length ?? null;
   const now = new Date();
   const hello = greeting(now);
   const name = profile ? profile.display_name || profile.username : null;

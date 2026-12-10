@@ -7,11 +7,15 @@ import { normalizePath, type Plugin } from "vite";
 export const LESSON_BODY_FIELDS = ["objectives", "concept", "practice", "challenge"] as const;
 
 export const LESSON_BODIES_MODULE = "virtual:course-lesson-bodies";
+// Each lesson's vocabulary on its own, for code that needs the words of the whole course but nothing else
+// (the Kana Wilds game), so it does not download the summaries.
+export const LESSON_VOCABULARY_MODULE = "virtual:course-vocabulary";
 const UNIT_BODY_PREFIX = "virtual:course-lesson-body/";
 const RESOLVED_PREFIX = "\0";
 
 type StoredLesson = { id: string; unitId: string } & Record<string, unknown>;
 export type LessonBodies = Record<string, Record<string, unknown>>;
+export type VocabularyEntry = [japanese: string, romaji: string, meaning: string];
 export type SplitLessons = { summaries: Record<string, unknown>[]; bodiesByUnit: Map<string, LessonBodies> };
 
 export class CourseLessonFormatError extends Error {}
@@ -36,6 +40,19 @@ export function splitLessons(lessons: unknown): SplitLessons {
   return { summaries, bodiesByUnit };
 }
 
+const isVocabularyEntry = (value: unknown): value is VocabularyEntry =>
+  Array.isArray(value) && value.length === 3 && value.every(part => typeof part === "string");
+
+/** Each lesson's vocabulary by lesson id, checked so the web code can rely on its shape. */
+export function lessonVocabulary(lessons: unknown): Record<string, VocabularyEntry[]> {
+  if (!Array.isArray(lessons)) throw new CourseLessonFormatError("lessons.json is not a list");
+  return Object.fromEntries(lessons.map(toStoredLesson).map(lesson => {
+    const { vocabulary = [] } = lesson;
+    if (!Array.isArray(vocabulary) || !vocabulary.every(isVocabularyEntry)) throw new CourseLessonFormatError(`lesson ${lesson.id} has a malformed vocabulary list`);
+    return [lesson.id, vocabulary];
+  }));
+}
+
 function bodyLoadersModule(unitIds: string[]): string {
   const entries = unitIds.map(unitId => `  ${JSON.stringify(unitId)}: () => import(${JSON.stringify(UNIT_BODY_PREFIX + unitId)}),`);
   return `export const LESSON_BODY_LOADERS = {\n${entries.join("\n")}\n};\n`;
@@ -43,12 +60,14 @@ function bodyLoadersModule(unitIds: string[]): string {
 
 export function courseLessonSplit(lessonsFile: string): Plugin {
   const lessonsId = normalizePath(lessonsFile);
-  const read = () => splitLessons(JSON.parse(readFileSync(lessonsFile, "utf8")));
+  const readJson = (): unknown => JSON.parse(readFileSync(lessonsFile, "utf8"));
+  const read = () => splitLessons(readJson());
+  const isVirtual = (source: string) => source === LESSON_BODIES_MODULE || source === LESSON_VOCABULARY_MODULE || source.startsWith(UNIT_BODY_PREFIX);
   return {
     name: "course-lesson-split",
     enforce: "pre",
     resolveId(source) {
-      return source === LESSON_BODIES_MODULE || source.startsWith(UNIT_BODY_PREFIX) ? RESOLVED_PREFIX + source : null;
+      return isVirtual(source) ? RESOLVED_PREFIX + source : null;
     },
     load(id) {
       if (id.split("?")[0] === lessonsId) {
@@ -57,6 +76,7 @@ export function courseLessonSplit(lessonsFile: string): Plugin {
       }
       if (!id.startsWith(RESOLVED_PREFIX)) return null;
       const source = id.slice(RESOLVED_PREFIX.length);
+      if (source === LESSON_VOCABULARY_MODULE) { this.addWatchFile(lessonsFile); return `export const LESSON_VOCABULARY = ${JSON.stringify(lessonVocabulary(readJson()))};\n`; }
       if (source === LESSON_BODIES_MODULE) { this.addWatchFile(lessonsFile); return bodyLoadersModule([...read().bodiesByUnit.keys()]); }
       if (!source.startsWith(UNIT_BODY_PREFIX)) return null;
       this.addWatchFile(lessonsFile);

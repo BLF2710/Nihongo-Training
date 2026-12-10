@@ -5,7 +5,7 @@ import { fetchSrsSummary } from "../api/srs";
 import type { SrsSummary } from "../api/srs";
 import type { CourseUnit } from "../api/units";
 import { useDailyGoal } from "../lib/dailyGoal";
-import { syncDeck } from "../lib/srsDeck";
+import { syncDeck } from "../lib/srsDeckSync";
 
 const SECONDS_PER_MINUTE = 60;
 const focus = "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-600";

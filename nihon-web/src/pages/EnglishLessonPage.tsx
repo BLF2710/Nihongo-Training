@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { use, useEffect, useMemo, useState } from "react";
 import { useParams } from "react-router-dom";
 import type { EnglishLesson, Question } from "../../../shared/course/english/schema.ts";
 import Navbar from "../components/Navbar";
@@ -15,7 +15,7 @@ import { useLessonMessages } from "../i18n/lesson/catalogs";
 import type { LessonStepId } from "../i18n/lesson/en";
 import { recordLessonChallenge } from "../api/mistakes";
 import { useActivity, useActivityState, useActivityTitle } from "../context/ActivityContext";
-import { ENGLISH_LESSONS } from "../data/englishCourse";
+import { englishLevelOfLesson, loadEnglishLessons } from "../data/englishCourse";
 import { englishStageName } from "../lib/courseLevel";
 
 // An English lesson (/lessons/english/:lessonSlug): the same steps as a Japanese one, but explaining English in
@@ -41,8 +41,16 @@ function Notice({ title, body }: { title: string; body: string }) {
   </div></main></div>;
 }
 
+// An English lesson's id is its slug with the course in front (english-a2-unit-1-introductions).
+const NO_LESSONS: Promise<readonly EnglishLesson[]> = Promise.resolve([]);
+const lessonsAround = (slug: string | undefined) => {
+  const level = slug ? englishLevelOfLesson(`english-${slug}`) : undefined;
+  return level ? loadEnglishLessons(level) : NO_LESSONS;
+};
+
 function LessonSession({ slug }: { slug: string | undefined }) {
-  const lesson = ENGLISH_LESSONS.find(item => item.slug === slug);
+  // Suspends while the lesson's level loads (the page's loading screen shows).
+  const lesson = use(lessonsAround(slug)).find(item => item.slug === slug);
   useActivityTitle(lesson?.title ?? "English lesson");
   const [access, setAccess] = useState<Access>("checking");
   const { page: text } = useLessonMessages().text;

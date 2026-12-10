@@ -8,7 +8,7 @@ import { inLevel, useCourseLevel } from "../courseLevel";
 import { useDailyGoal } from "../dailyGoal";
 import { useInboxSummary } from "../inbox";
 import { nextCourseStep } from "../islandMap";
-import { syncDeck } from "../srsDeck";
+import { syncDeck } from "../srsDeckSync";
 import type { VillageLiveData } from "./villageNews";
 
 const earnedToday = (gamification: Gamification, source: Gamification["today"]["activities"][number]["source"]) =>

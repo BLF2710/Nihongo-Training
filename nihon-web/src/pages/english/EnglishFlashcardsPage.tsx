@@ -9,7 +9,7 @@ import { EmptyNotice, EnglishStudyFrame, focusRing } from "../../components/engl
 import { SRS_GRADES } from "../../components/srs/srsGrades";
 import { useActivityTitle } from "../../context/ActivityContext";
 import { useStudyMessages } from "../../i18n/study/catalogs";
-import { ENGLISH_LESSONS } from "../../data/englishCourse";
+import { loadEnglishLessonsOf } from "../../data/englishCourse";
 import { syncEnglishDeck } from "../../lib/englishDeck";
 import { studyWordsOf } from "../../lib/englishStudy";
 import type { StudyWord } from "../../lib/englishStudy";
@@ -19,7 +19,6 @@ import { intervalOf } from "../../lib/srsIntervals";
 // The English flashcards (/english/flashcards): the words of completed English lessons come back just before they
 // would be forgotten. The deck is the learner's English deck on the server; Japanese cards are never shown here.
 const primary = `rounded-xl bg-emerald-600 px-5 py-2.5 font-bold text-white hover:bg-emerald-700 disabled:opacity-50 ${focusRing}`;
-const WORDS_BY_ID = new Map(studyWordsOf(ENGLISH_LESSONS).map(word => [word.id, word]));
 
 type QueuedWord = { queued: SrsQueueCard; word: StudyWord };
 type Session = { cards: QueuedWord[]; position: number; reviewed: number; forgotten: number };
@@ -27,7 +26,10 @@ type Session = { cards: QueuedWord[]; position: number; reviewed: number; forgot
 async function loadSession(signal: AbortSignal): Promise<Session> {
   await syncEnglishDeck(await fetchUnits(signal));
   const { cards } = await fetchSrsQueue(signal, { course: "english" });
-  const known = cards.flatMap(queued => { const word = WORDS_BY_ID.get(queued.itemId); return word ? [{ queued, word }] : []; });
+  // Only the levels the due cards come from are loaded; a card's id is its lesson id and the word (englishWordId).
+  const lessons = await loadEnglishLessonsOf(cards.map(queued => queued.itemId.split(":")[0]));
+  const wordsById = new Map(studyWordsOf(lessons).map(word => [word.id, word]));
+  const known = cards.flatMap(queued => { const word = wordsById.get(queued.itemId); return word ? [{ queued, word }] : []; });
   return { cards: known, position: 0, reviewed: 0, forgotten: 0 };
 }
 

@@ -1,9 +1,9 @@
-import { useCallback, useMemo, useState } from 'react';
+import { use, useCallback, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ENGLISH_STAGES } from '../../../../shared/course/english/schema.ts';
 import type { EnglishLesson } from '../../../../shared/course/english/schema.ts';
 import type { LessonEditStatus } from '../../api/lessonEdits';
-import { ENGLISH_COURSE_FILE_LESSONS, ENGLISH_UNITS } from '../../data/englishCourse';
+import { ENGLISH_UNITS, loadAllEnglishFileLessons } from '../../data/englishCourse';
 import { editableEnglishLesson } from '../../data/englishLessonEdits';
 import type { EditableEnglishLesson } from '../../data/englishLessonEdits';
 import { button, card, input, useAdminData } from './adminData';
@@ -26,23 +26,24 @@ export default function AdminEnglishLessons() {
   return lessonId ? <EnglishLessonEditor key={lessonId} lessonId={lessonId} /> : <EnglishLessonList />;
 }
 
-// The levels, and the topic tracks that have lessons yet.
-const SHOWN_STAGES = ENGLISH_STAGES.filter(stage => ENGLISH_COURSE_FILE_LESSONS.some(lesson => lesson.level === stage));
-
 function EnglishLessonList() {
+  // The whole course as it is in the files; suspends while it loads ("Loading the English course…" in AdminLessons).
+  const fileLessons = use(loadAllEnglishFileLessons());
+  // The levels, and the topic tracks that have lessons yet.
+  const shownStages = useMemo(() => ENGLISH_STAGES.filter(stage => fileLessons.some(lesson => lesson.level === stage)), [fileLessons]);
   const edits = useAdminData<{ edits: LessonEditStatus[] }>('/admin/lessons/edits');
   const [params, setParams] = useSearchParams();
-  const level = SHOWN_STAGES.find(item => item === params.get('level')) ?? 'all';
+  const level = shownStages.find(item => item === params.get('level')) ?? 'all';
   const [search, setSearch] = useState('');
   const status = useMemo(() => new Map((edits.data?.edits ?? []).map(edit => [edit.lessonId, edit])), [edits.data]);
   const units = useMemo(() => {
     const words = search.trim().toLowerCase();
-    const matches = ENGLISH_COURSE_FILE_LESSONS.filter(lesson => level === 'all' || lesson.level === level)
+    const matches = fileLessons.filter(lesson => level === 'all' || lesson.level === level)
       .filter(lesson => !words || `${lesson.id} ${lesson.title} ${lesson.titleVi} ${unitKey(lesson)}`.toLowerCase().includes(words));
     const byUnit = new Map<string, EnglishLesson[]>();
     for (const lesson of matches) byUnit.set(unitKey(lesson), [...(byUnit.get(unitKey(lesson)) ?? []), lesson]);
     return [...byUnit];
-  }, [search, level]);
+  }, [fileLessons, search, level]);
   const chooseLevel = (value: string) => setParams(value === 'all' ? { course: 'english' } : { course: 'english', level: value });
   return <section className={card} aria-labelledby="english-lessons-heading">
     <LessonCourseSwitch />
@@ -50,7 +51,7 @@ function EnglishLessonList() {
     <p className="text-sm text-gray-600">Edit an English lesson's reading (in a topic track), words, grammar, examples, conversation and questions. The same rules as the course files apply: IPA between slashes, every sentence in English and Vietnamese, three or four options a question. Changes are saved as a draft and reach learners when you publish them.</p>
     <div className="mt-4 flex flex-wrap items-end gap-4">
       <label className="block min-w-48 max-w-sm flex-1 text-sm font-semibold">Find a lesson<input className={input} type="search" value={search} onChange={event => setSearch(event.target.value)} placeholder="Title, unit or id" /></label>
-      <div role="group" aria-label="Level" className="flex rounded-xl bg-gray-100 p-1">{['all', ...SHOWN_STAGES].map(value =>
+      <div role="group" aria-label="Level" className="flex rounded-xl bg-gray-100 p-1">{['all', ...shownStages].map(value =>
         <button key={value} type="button" aria-pressed={level === value} onClick={() => chooseLevel(value)}
           className={`rounded-lg px-3 py-1.5 text-sm font-bold transition ${level === value ? 'bg-white text-gray-900 shadow-sm' : 'text-gray-600 hover:text-gray-900'}`}>{value === 'all' ? 'All' : value}</button>)}
       </div>
@@ -75,7 +76,7 @@ function EnglishLessonList() {
 function EnglishLessonEditor({ lessonId }: { lessonId: string }) {
   const level = useSearchParams()[0].get('level');
   const backToList = level ? `${LIST_PATH}&level=${encodeURIComponent(level)}` : LIST_PATH;
-  const lesson = ENGLISH_COURSE_FILE_LESSONS.find(item => item.id === lessonId);
+  const lesson = use(loadAllEnglishFileLessons()).find(item => item.id === lessonId);
   const load = useCallback(() => lesson ? Promise.resolve(editableEnglishLesson(lesson)) : Promise.reject(new Error('Lesson not found.')), [lesson]);
   const workflow = useLessonEditWorkflow<EditableEnglishLesson>(lessonId, lesson ? load : null);
   const [showPreview, setShowPreview] = useState(false);
