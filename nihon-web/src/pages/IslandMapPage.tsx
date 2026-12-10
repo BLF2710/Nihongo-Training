@@ -3,7 +3,11 @@ import { forwardRef, useCallback, useEffect, useMemo, useRef, useState } from "r
 import type { ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import Navbar from "../components/Navbar";
-import { IslandLand, IslandWater } from "../components/islandMap/IslandArt";
+import { IslandLand, IslandWater, ISLAND_VIEW_BOX } from "../components/islandMap/IslandArt";
+import { JapaneseLegendDrawing } from "../components/islandMap/JapaneseLegendArt";
+import { JapaneseLegendCard, JAPANESE_LEGEND_CARD_ID } from "../components/islandMap/JapaneseLegendCard";
+import { JAPANESE_LEGEND_LABELS, JAPANESE_LEGENDS, LEGEND_DRAWING_SCALE } from "../data/world/japaneseLegends";
+import type { JapaneseLegend, JapaneseLegendId } from "../data/world/japaneseLegends";
 import { HomeSummary, IslandPanel, ISLAND_PANEL_ID } from "../components/islandMap/IslandPanel";
 import type { HomeStats } from "../components/islandMap/IslandPanel";
 import { BridgeReflections, Bridges } from "../components/islandMap/Bridges";
@@ -38,6 +42,8 @@ const CAMERA_ZOOM = 1.7;
 const CAMERA_TARGET_LANDSCAPE = { x: 0.33, y: 0.5 };
 const CAMERA_TARGET_PORTRAIT = { x: 0.5, y: 0.27 };
 const focus = "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--vermilion)]";
+// The island drawings' view box, which legends are placed in.
+const [VIEW_X, VIEW_Y, VIEW_WIDTH, VIEW_HEIGHT] = ISLAND_VIEW_BOX.split(" ").map(Number);
 
 /** The island to open the map on: the one a wild path was left towards (router state `{ island }`), if any. */
 function arrivalIsland(state: unknown): IslandId | null {
@@ -55,6 +61,8 @@ export default function IslandMapPage() {
   const location = useLocation();
   const [selectedId, setSelectedId] = useState<IslandId | null>(() => arrivalIsland(location.state));
   const [isLetterOpen, setIsLetterOpen] = useState(false);
+  const [legendId, setLegendId] = useState<JapaneseLegendId | null>(null);
+  const legendRefs = useRef(new Map<JapaneseLegendId, HTMLButtonElement>());
   const emailReminder = useEmailReminder();
   const pigeonRef = useRef<HTMLButtonElement>(null);
   const seaRef = useRef<HTMLElement>(null);
@@ -135,7 +143,8 @@ export default function IslandMapPage() {
   const isPigeonPreview = import.meta.env.DEV && new URLSearchParams(window.location.search).get("preview") === "pigeon";
   const previewEmail = isPigeonPreview && profile.status === "ready" ? profile.value.email ?? "your email address" : null;
   const letterEmail = previewEmail ?? (emailReminder.isDismissed ? null : unconfirmedEmail);
-  const openLetter = () => { setSelectedId(null); setIsLetterOpen(current => !current); };
+  const openLetter = () => { setSelectedId(null); setLegendId(null); setIsLetterOpen(current => !current); };
+  const chooseLegend = (id: JapaneseLegendId) => { setSelectedId(null); setIsLetterOpen(false); setLegendId(current => current === id ? null : id); };
   const unreadMessages = inbox?.direct ?? 0;
   const hasMail = letterEmail !== null || unreadMessages > 0;
   const putLetterOff = () => { emailReminder.dismiss(); setIsLetterOpen(false); islandRefs.current.get("home")?.focus(); };
@@ -144,15 +153,17 @@ export default function IslandMapPage() {
     const id = selectedId;
     setSelectedId(null);
     setIsLetterOpen(false);
+    setLegendId(null);
     if (id) islandRefs.current.get(id)?.focus();
+    else if (legendId) legendRefs.current.get(legendId)?.focus();
     else pigeonRef.current?.focus();
-  }, [selectedId]);
+  }, [selectedId, legendId]);
   useEffect(() => {
-    if (!selectedId && !isLetterOpen) return;
+    if (!selectedId && !isLetterOpen && !legendId) return;
     const onKey = (event: KeyboardEvent) => { if (event.key === "Escape") close(); };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [selectedId, isLetterOpen, close]);
+  }, [selectedId, isLetterOpen, legendId, close]);
 
   const isOpen = (id: IslandId) => islandState(id, progress).status === "open";
   // The pigeon tours the open islands; its route (and so its flight) only changes when progress does.
@@ -164,9 +175,12 @@ export default function IslandMapPage() {
   const bridgeDirectionsOf = (id: IslandId) => bridgeDirectionsById[id];
 
   const selected = ISLANDS.find(island => island.id === selectedId) ?? null;
+  const legend = JAPANESE_LEGENDS.find(item => item.id === legendId) ?? null;
+  // The camera comes to the chosen island, or to the island of the chosen legend.
+  const cameraIsland = selected?.id ?? legend?.island ?? null;
   const cameraTarget = isPortrait ? CAMERA_TARGET_PORTRAIT : CAMERA_TARGET_LANDSCAPE;
-  const camera = selected ? cameraTransform(layout.placements[selected.id], cameraTarget, CAMERA_ZOOM) : "none";
-  const focus = selected ? layout.placements[selected.id] : null;
+  const camera = cameraIsland ? cameraTransform(layout.placements[cameraIsland], cameraTarget, CAMERA_ZOOM) : "none";
+  const focus = cameraIsland ? layout.placements[cameraIsland] : null;
 
   return <div className="flex h-dvh flex-col bg-gray-50 text-gray-900"><Navbar />
     <main ref={seaRef} data-time={mapTime.timeOfDay} className="island-map island-sea relative min-h-0 flex-1 overflow-hidden">
@@ -175,7 +189,7 @@ export default function IslandMapPage() {
       <MapHud streak={homeStats?.streak ?? null} level={homeStats?.level ?? null} hasProgressError={units.status === "failed"}
         crossingSlider={<CrossingSlider here="japanese" bound={bound} onSail={sail} />} />
       <div className={`absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 ${arrivalClass}`} style={{ width: stage.width, height: stage.height }}>
-        <div className="island-camera absolute inset-0" style={{ transform: camera }} onClick={event => { if (event.target === event.currentTarget) setSelectedId(null); }}>
+        <div className="island-camera absolute inset-0" style={{ transform: camera }} onClick={event => { if (event.target === event.currentTarget) { setSelectedId(null); setLegendId(null); } }}>
           <MapScenery layout={layout} stage={stage} />
           {ISLANDS.map(island => <Placed key={island.id} layout={layout} place={layout.placements[island.id]} layer={MAP_LAYER.water}><IslandWater id={island.id} /></Placed>)}
           <BridgeReflections layout={layout} />
@@ -187,7 +201,7 @@ export default function IslandMapPage() {
               const layer = islandLayer(layout, island);
               return <Placed key={island.id} as="li" layout={layout} place={layout.placements[island.id]} layer={layer} isInteractive>
                 <button type="button" ref={element => { if (element) islandRefs.current.set(island.id, element); else islandRefs.current.delete(island.id); }}
-                  onClick={() => { setIsLetterOpen(false); setSelectedId(current => current === island.id ? null : island.id); }}
+                  onClick={() => { setIsLetterOpen(false); setLegendId(null); setSelectedId(current => current === island.id ? null : island.id); }}
                   aria-label={`${island.name}${isFogged ? " · in fog" : ""}${badgeOf(island.id) ? `, ${badgeOf(island.id)}` : ""}`}
                   aria-expanded={selectedId === island.id} aria-controls={ISLAND_PANEL_ID}
                   className={`group relative block w-full rounded-3xl ${focus}`}>
@@ -200,6 +214,14 @@ export default function IslandMapPage() {
           </ul>
           <WildPathMarkers layout={layout} />
           <div className="pointer-events-none absolute inset-0" style={{ zIndex: MAP_LAYER.traveller }}><MapTraveller layout={layout} stage={stage} destination={selectedId} /></div>
+          <ul aria-label={JAPANESE_LEGEND_LABELS.list}>
+            {JAPANESE_LEGENDS.filter(item => isOpen(item.island)).map(item => <Placed key={item.id} as="li" layout={layout} place={layout.placements[item.island]} layer={MAP_LAYER.legends}>
+              <div className="relative" style={{ aspectRatio: `${VIEW_WIDTH} / ${VIEW_HEIGHT}` }}>
+                <LegendButton legend={item} isSelected={legendId === item.id} onChoose={() => chooseLegend(item.id)}
+                  buttonRef={element => { if (element) legendRefs.current.set(item.id, element); else legendRefs.current.delete(item.id); }} />
+              </div>
+            </Placed>)}
+          </ul>
           <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ zIndex: MAP_LAYER.labels }}>
             {ISLANDS.map(island => <IslandLabel key={island.id} layout={layout} id={island.id} isFogged={!isOpen(island.id)} badge={badgeOf(island.id)} />)}
           </div>
@@ -210,9 +232,27 @@ export default function IslandMapPage() {
       {selected && <IslandPanel island={selected} state={islandState(selected.id, progress)} nextStep={nextStep} growth={growthOf(selected.id)}
         growthPreview={import.meta.env.DEV ? { stage: growthPreview[selected.id] ?? null, onPreview: stage => previewGrowth(selected.id, stage) } : undefined}
         notes={notes} onClose={close}>{panelExtras[selected.id]}</IslandPanel>}
+      {legend && <JapaneseLegendCard key={legend.id} legend={legend} onClose={close} />}
       {isLetterOpen && hasMail && <LetterPanel email={letterEmail} unreadMessages={unreadMessages} onLater={putLetterOff} onClose={close} />}
     </main>
   </div>;
+}
+
+type LegendButtonProps = { legend: JapaneseLegend; isSelected: boolean; buttonRef: (element: HTMLButtonElement | null) => void; onChoose: () => void };
+
+/** A legend drawn on its island, placed in the island drawing's units, with a twinkle above it to say it can be
+ *  opened; its name shows on hover. */
+function LegendButton({ legend, isSelected, buttonRef, onChoose }: LegendButtonProps) {
+  const box = {
+    left: `${((legend.at.x - VIEW_X) / VIEW_WIDTH) * 100}%`, top: `${((legend.at.y - VIEW_Y) / VIEW_HEIGHT) * 100}%`,
+    width: `${((legend.width * LEGEND_DRAWING_SCALE) / VIEW_WIDTH) * 100}%`, height: `${((legend.height * LEGEND_DRAWING_SCALE) / VIEW_HEIGHT) * 100}%`,
+  };
+  return <button type="button" ref={buttonRef} onClick={onChoose} aria-expanded={isSelected} aria-controls={JAPANESE_LEGEND_CARD_ID} aria-label={legend.name}
+    className={`island-legend group pointer-events-auto absolute block -translate-x-1/2 -translate-y-full rounded-md ${focus}`} style={box}>
+    <JapaneseLegendDrawing legend={legend} />
+    <svg aria-hidden="true" viewBox="-6 -6 12 12" className="island-legend-twinkle absolute -top-2.5 left-1/2 w-2.5"><path d="M0,-6 L1.5,-1.5 L6,0 L1.5,1.5 L0,6 L-1.5,1.5 L-6,0 L-1.5,-1.5 Z" fill="var(--gold)" stroke="var(--ink)" strokeWidth="0.8" /></svg>
+    <span aria-hidden="true" className="pointer-events-none absolute left-1/2 top-full z-10 mt-1 hidden -translate-x-1/2 whitespace-nowrap rounded-md border-2 border-[var(--ink)] bg-[var(--paper)] px-2 py-0.5 text-xs font-bold text-[var(--ink)] shadow-sm group-hover:block group-focus-visible:block">{legend.name}</span>
+  </button>;
 }
 
 type MapHudProps = { streak: number | null; level: number | null; hasProgressError: boolean; crossingSlider: ReactNode };

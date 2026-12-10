@@ -2,12 +2,13 @@
 // Run with --experimental-strip-types (see package.json).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { backdropCamera, BRIDGED_ISLANDS, cameraTransform, climbProgress, courseProgress, islandForPage, islandState, ISLANDS, LANDSCAPE_LAYOUT, layoutFor, nextCourseStep, PORTRAIT_LAYOUT } from "../src/lib/islandMap.ts";
+import { backdropCamera, BRIDGED_ISLANDS, cameraTransform, climbProgress, courseProgress, islandForPage, islandState, ISLAND_COASTS, ISLANDS, LANDSCAPE_LAYOUT, layoutFor, nextCourseStep, PORTRAIT_LAYOUT } from "../src/lib/islandMap.ts";
 
 import { parseMapTimeSetting, timeOfDayAt, timeOfDayFor } from "../src/lib/timeOfDay.ts";
 import { islandGrowth, sessionsOf, spreadStage, GAME_KINDS } from "../src/lib/islandGrowth.ts";
 import { parseGrowthMemory } from "../src/lib/islandGrowthMemory.ts";
 import { pagodaFinialTop } from "../src/lib/pagoda.ts";
+import { JAPANESE_LEGENDS } from "../src/data/world/japaneseLegends.ts";
 import { flightSchedule, PIGEON_PERCHES, pigeonTour, tourLegs, tourOrder } from "../src/lib/pigeonFlight.ts";
 const progress = (completedLessons, completedUnits = 0) => ({ completedLessons, completedUnits });
 const openIds = p => ISLANDS.filter(island => islandState(island.id, p).status === "open").map(island => island.id);
@@ -301,4 +302,25 @@ test("lessons, games, skill practice, chats and pages in the middle of something
 test("remembered growth keeps only well-formed islands", () => {
   const raw = JSON.stringify({ lessons: { stage: 2, trackStages: [2] }, practice: { stage: "x", trackStages: [] }, review: { stage: 1 } });
   assert.deepEqual([parseGrowthMemory(raw), parseGrowthMemory("not json"), parseGrowthMemory(null)], [{ lessons: { stage: 2, trackStages: [2] } }, {}, {}]);
+});
+
+// A legend on land stands well inside its island's coast (the beach and grass); one in the water is past it.
+const ON_LAND = 0.9;
+const coastReach = ({ island, at }) => (at.x / ISLAND_COASTS[island].radiusX) ** 2 + (at.y / ISLAND_COASTS[island].radiusY) ** 2;
+
+test("each legend stands on its island's land, or in the water just off it", () => {
+  for (const legend of JAPANESE_LEGENDS) {
+    assert.ok(ISLANDS.some(island => island.id === legend.island), legend.id);
+    const reach = coastReach(legend);
+    assert.ok(legend.ground === "land" ? reach < ON_LAND : reach > 1, `${legend.id} at ${reach.toFixed(2)} of its coast`);
+  }
+});
+
+test("each legend has its story and Japanese words from it", () => {
+  assert.equal(new Set(JAPANESE_LEGENDS.map(legend => legend.id)).size, JAPANESE_LEGENDS.length);
+  for (const legend of JAPANESE_LEGENDS) {
+    assert.ok(legend.story.length > 0, legend.id);
+    assert.ok(legend.words.length >= 2, legend.id);
+    for (const word of legend.words) assert.ok(word.ja && word.kana && word.en, `${legend.id}: ${word.ja}`);
+  }
 });

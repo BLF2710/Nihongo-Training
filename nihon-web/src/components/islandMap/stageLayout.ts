@@ -24,7 +24,7 @@ export function stageSize(space: Size, layout: Pick<MapLayout, "aspect">): Size 
 
 // Islands are drawn in depth order: water first, then land further back, bridges, Home, nearer land, and labels on top.
 // A bridge is over the island behind Home it leads to and under Home, and over Home and under an island in front.
-export const MAP_LAYER = { water: 1, boat: 2, landBehind: 3, bridgesBehind: 4, home: 5, bridgesFront: 6, landFront: 7, traveller: 8, labels: 9, pigeon: 10 } as const;
+export const MAP_LAYER = { water: 1, boat: 2, landBehind: 3, bridgesBehind: 4, home: 5, bridgesFront: 6, landFront: 7, traveller: 8, legends: 9, labels: 10, pigeon: 11 } as const;
 
 /** The depth layer an island's land is drawn in. */
 export function islandLayer(layout: MapLayout, island: Island): number {

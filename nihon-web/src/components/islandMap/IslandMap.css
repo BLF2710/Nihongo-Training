@@ -291,7 +291,28 @@
 @keyframes traveller-step { from { rotate: -24deg; } to { rotate: 24deg; } }
 @keyframes traveller-arrive { from { translate: -2.5rem 0; opacity: 0; } 20% { opacity: 1; } to { translate: 0 0; opacity: 1; } }
 
+/* Legends on the islands (data/world/japaneseLegends): a lift on hover, a twinkle to say they open, and small motions. */
+.island-legend .island-legend-art { transition: transform 200ms ease, filter 200ms ease; transform-origin: 50% 100%; }
+.island-legend:hover .island-legend-art, .island-legend[aria-expanded="true"] .island-legend-art { transform: translateY(-6%) scale(1.12); filter: brightness(1.08); }
+.island-legend-twinkle { transform: translateX(-50%); animation: island-legend-twinkle 3s ease-in-out infinite; }
+li:nth-child(odd) > * > .island-legend .island-legend-twinkle { animation-delay: -1.5s; }
+@keyframes island-legend-twinkle { 0%, 100% { opacity: 0.35; transform: translateX(-50%) scale(0.8); } 50% { opacity: 1; transform: translateX(-50%) scale(1.15); } }
+.island-legend-bob { animation: island-legend-bob 3.2s ease-in-out infinite; }
+@keyframes island-legend-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(1.2px); } }
+.island-legend-ripple { transform-box: fill-box; transform-origin: center; animation: island-legend-ripple 3.2s ease-out infinite; }
+@keyframes island-legend-ripple { from { opacity: 0.7; transform: scale(0.8); } to { opacity: 0; transform: scale(1.2); } }
+.island-legend-glow, .island-legend-glint { animation: island-legend-glow 2.6s ease-in-out infinite; }
+@keyframes island-legend-glow { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.8; } }
+.island-legend-pound { transform-box: fill-box; transform-origin: 0% 0%; animation: island-legend-pound 1.4s ease-in-out infinite; }
+@keyframes island-legend-pound { 0%, 100% { transform: rotate(-14deg); } 55% { transform: rotate(4deg); } }
+.island-legend-steam { animation: island-legend-steam 2.8s ease-in-out infinite; }
+@keyframes island-legend-steam { 0%, 100% { opacity: 0; transform: translateY(1px); } 50% { opacity: 0.9; transform: translateY(-1px); } }
+.island-legend-sway { transform-box: fill-box; transform-origin: 50% 0%; animation: island-legend-sway 2.4s ease-in-out infinite alternate; }
+@keyframes island-legend-sway { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
+
 @media (prefers-reduced-motion: reduce) {
+  .island-legend-twinkle, .island-legend-bob, .island-legend-ripple, .island-legend-glow, .island-legend-glint, .island-legend-pound, .island-legend-steam, .island-legend-sway { transform-box: fill-box; transform-origin: 50% 0%; animation: none; }
+  .island-legend .island-legend-art { transition: none; }
   .island-mist, [data-time] .island-lantern-glow, [data-time] .scenery-lantern, [data-time] .island-lighthouse-beam, .scenery-sun-streak, .scenery-morning-mist, .island-bell-swing, .island-steam, .island-ema, .island-lantern-lit, .island-checkpoint-next, .sea-layer, .sea-sheen, .island-foam,
   .island-petal-fall, .island-chime, .island-firework, .scenery-cloud-shadow, .scenery-sun-rays, .scenery-sun-glitter, .scenery-boat, .scenery-boat-art, .scenery-fish, .scenery-flock, .scenery-crane, .scenery-crane-shadow, .scenery-wing, .island-mail-bubble,
   .traveller-leg, .traveller-arrive { animation: none; }
