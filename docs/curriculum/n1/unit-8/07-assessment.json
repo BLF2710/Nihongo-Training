@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n1-unit-8-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "ni-terashite",
+      "prompt": "Complete: <ruby>法律<rt>ほうりつ</rt></ruby>に＿＿<ruby>判断<rt>はんだん</rt></ruby>する。",
+      "options": [
+        "そくした",
+        "てらして",
+        "ならでは",
+        "おいて"
+      ],
+      "correctIndex": 1,
+      "explanation": "In light of: に<ruby>照<rt>て</rt></ruby>らして."
+    },
+    {
+      "id": "ni-sokushite",
+      "prompt": "Complete: <ruby>事実<rt>じじつ</rt></ruby>に＿＿<ruby>報告<rt>ほうこく</rt></ruby>してください。",
+      "options": [
+        "てらして",
+        "かぎって",
+        "かこつけて",
+        "そくして"
+      ],
+      "correctIndex": 3,
+      "explanation": "In accordance with: にそくして."
+    },
+    {
+      "id": "ikan-de",
+      "prompt": "Complete: <ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>＿＿、<ruby>進学<rt>しんがく</rt></ruby>できるかどうかが<ruby>決<rt>き</rt></ruby>まる。",
+      "options": [
+        "いかんで",
+        "にてらして",
+        "にそくして",
+        "をおいて"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depending on: いかんで."
+    },
+    {
+      "id": "ikan-ni-kakawarazu",
+      "prompt": "Complete: <ruby>理由<rt>りゆう</rt></ruby>のいかんに＿＿、<ruby>遅刻<rt>ちこく</rt></ruby>は<ruby>認<rt>みと</rt></ruby>めない。",
+      "options": [
+        "よって",
+        "そくして",
+        "かかわらず",
+        "てらして"
+      ],
+      "correctIndex": 2,
+      "explanation": "Regardless of: いかんにかかわらず."
+    },
+    {
+      "id": "ikan-meaning",
+      "prompt": "What does いかん mean?",
+      "options": [
+        "why",
+        "when",
+        "where",
+        "how (formal どう)"
+      ],
+      "correctIndex": 3,
+      "explanation": "いかん is formal どう."
+    },
+    {
+      "id": "fumaete",
+      "prompt": "Complete: <ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を＿＿、<ruby>新<rt>あたら</rt></ruby>しい<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てた。",
+      "options": [
+        "いかんで",
+        "ふまえて",
+        "てらして",
+        "もって"
+      ],
+      "correctIndex": 1,
+      "explanation": "Based on: をふまえて."
+    },
+    {
+      "id": "zentei-ni",
+      "prompt": "Complete: <ruby>結婚<rt>けっこん</rt></ruby>を＿＿に<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>ってください。",
+      "options": [
+        "ぜんてい",
+        "ふまえ",
+        "いかん",
+        "てらし"
+      ],
+      "correctIndex": 0,
+      "explanation": "On the premise of: を<ruby>前提<rt>ぜんてい</rt></ruby>に."
+    },
+    {
+      "id": "monotomo-sezu",
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>大<rt>おお</rt></ruby>けがを＿＿、<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。",
+      "options": [
+        "よそに",
+        "ふまえて",
+        "ものともせず",
+        "てらして"
+      ],
+      "correctIndex": 2,
+      "explanation": "In spite of: をものともせず."
+    },
+    {
+      "id": "yoso-ni",
+      "prompt": "Complete: <ruby>親<rt>おや</rt></ruby>の<ruby>心配<rt>しんぱい</rt></ruby>を＿＿、<ruby>彼<rt>かれ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>旅<rt>たび</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。",
+      "options": [
+        "ものともせず",
+        "よそに",
+        "ふまえて",
+        "ぜんていに"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ignoring: をよそに."
+    },
+    {
+      "id": "motte-sureba",
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>の<ruby>技術<rt>ぎじゅつ</rt></ruby>をもって＿＿、この<ruby>建物<rt>たてもの</rt></ruby>も<ruby>直<rt>なお</rt></ruby>せるだろう。",
+      "options": [
+        "しても",
+        "よそに",
+        "ふまえて",
+        "すれば"
+      ],
+      "correctIndex": 3,
+      "explanation": "With: をもってすれば."
+    },
+    {
+      "id": "motte-shitemo",
+      "prompt": "Complete: <ruby>最新<rt>さいしん</rt></ruby>の<ruby>科学<rt>かがく</rt></ruby>をもって＿＿、<ruby>地震<rt>じしん</rt></ruby>は<ruby>予測<rt>よそく</rt></ruby>できない。",
+      "options": [
+        "すれば",
+        "いかんで",
+        "しても",
+        "そくして"
+      ],
+      "correctIndex": 2,
+      "explanation": "Even with: をもってしても."
+    },
+    {
+      "id": "vocab-kokuseki",
+      "prompt": "Which word means \"nationality\"?",
+      "options": [
+        "<ruby>国籍<rt>こくせき</rt></ruby>",
+        "<ruby>同盟<rt>どうめい</rt></ruby>",
+        "<ruby>団体<rt>だんたい</rt></ruby>",
+        "<ruby>一般<rt>いっぱん</rt></ruby>"
+      ],
+      "correctIndex": 0,
+      "explanation": "<ruby>国籍<rt>こくせき</rt></ruby>: nationality."
+    },
+    {
+      "id": "vocab-kouho",
+      "prompt": "Which word means \"candidate\"?",
+      "options": [
+        "<ruby>仮定<rt>かてい</rt></ruby>",
+        "<ruby>整理<rt>せいり</rt></ruby>",
+        "<ruby>基本<rt>きほん</rt></ruby>",
+        "<ruby>候補<rt>こうほ</rt></ruby>"
+      ],
+      "correctIndex": 3,
+      "explanation": "<ruby>候補<rt>こうほ</rt></ruby>: candidate."
+    },
+    {
+      "id": "kanji-kippu",
+      "prompt": "How is 切符⁠ read?",
+      "options": [
+        "きりふ",
+        "きっぷ",
+        "せっぷ",
+        "きふ"
+      ],
+      "correctIndex": 1,
+      "explanation": "切符⁠ is read きっぷ."
+    },
+    {
+      "id": "kanji-kenchiku",
+      "prompt": "How is 建築⁠ read?",
+      "options": [
+        "けんしく",
+        "けんじく",
+        "けんちく",
+        "けんちょく"
+      ],
+      "correctIndex": 2,
+      "explanation": "建築⁠ is read けんちく."
+    }
+  ]
+}

@@ -11,16 +11,15 @@ import { englishTrackOf } from "../learning/englishStages";
 
 // Content added by the importers: scripts/import-course.mjs (Japanese) and scripts/import-english-course.ts
 // (English). Only units an importer marked as published are served: for Japanese those with all six lessons and
-// their assessment, in an unbroken chain after the built-in units; for English those whose source passed. Each
+// their assessment, in an unbroken chain from N5 Unit 1; for English those whose source passed. Each
 // course is its own chain: an English unit never waits on a Japanese one.
 type ImportedUnit = { id: string; level: string; number: number; sequence: number; title: string; description: string; lessonIds: string[]; assessmentId: string; published: boolean };
 type ImportedLesson = { id: string; slug: string; title: string; unitId: string };
-type Course = { name: string; units: ImportedUnit[]; lessons: ImportedLesson[]; firstPreviousUnitId?: string };
+type Course = { name: string; units: ImportedUnit[]; lessons: ImportedLesson[] };
 
-const LAST_BUILT_IN_UNIT_ID = "japanese-n5-unit-3";
 const liveUnitsOf = (units: unknown) => (units as ImportedUnit[]).filter(unit => unit.published).sort((a, b) => a.sequence - b.sequence);
 const COURSES: Course[] = [
-  { name: "Japanese", units: liveUnitsOf(importedUnits), lessons: importedLessons as unknown as ImportedLesson[], firstPreviousUnitId: LAST_BUILT_IN_UNIT_ID },
+  { name: "Japanese", units: liveUnitsOf(importedUnits), lessons: importedLessons as unknown as ImportedLesson[] },
   { name: "English", units: liveUnitsOf(importedEnglishUnits), lessons: importedEnglishLessons as unknown as ImportedLesson[] },
 ];
 
@@ -37,7 +36,7 @@ function lessonsOf({ name, units, lessons }: Course): LessonDefinition[] {
 
 /** The unit a unit waits on: the one before it in its chain. The levels are one chain; each English topic track is a
  *  chain of its own, starting after the levels' last unit (C1's), so the tracks are open in any order. */
-export function previousUnitIdOf(units: readonly { id: string }[], index: number, firstPreviousUnitId?: string): string | undefined {
+export function previousUnitIdOf(units: readonly { id: string }[], index: number): string | undefined {
   const unit = units[index];
   if (!unit) return undefined;
   const track = englishTrackOf(unit.id);
@@ -45,13 +44,13 @@ export function previousUnitIdOf(units: readonly { id: string }[], index: number
   const inChain = before.filter(item => englishTrackOf(item.id) === track);
   const levelUnits = before.filter(item => englishTrackOf(item.id) === null);
   const previous = inChain[inChain.length - 1] ?? (track ? levelUnits[levelUnits.length - 1] : undefined);
-  return previous?.id ?? firstPreviousUnitId;
+  return previous?.id;
 }
 
 // Unit access is by completing the previous unit of the same course; level requirements are not set for imported units.
-function unitsOf({ units, firstPreviousUnitId }: Course): UnitDefinition[] {
+function unitsOf({ units }: Course): UnitDefinition[] {
   return units.map((unit, index) => {
-    const previousUnitId = previousUnitIdOf(units, index, firstPreviousUnitId);
+    const previousUnitId = previousUnitIdOf(units, index);
     return {
       id: unit.id, number: unit.number, title: unit.title, description: unit.description, requiredLevel: 1,
       ...(previousUnitId ? { previousUnitId } : {}),

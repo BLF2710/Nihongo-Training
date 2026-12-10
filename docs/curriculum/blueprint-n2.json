@@ -1,0 +1,1198 @@
+{
+  "blueprint_version": 1,
+  "stage": "0",
+  "part": "N2 (part 4 of 6)",
+  "status": "written without the user's review, at their request",
+  "level": "N2",
+  "defaults": {
+    "unit_shape": "5 content lessons + 1 review lesson + 1 assessment (15 questions, pass at 12/15), as in N3",
+    "script": "Every kanji is written with furigana (<ruby>). Kanji already taught are used in kanji; words whose kanji are not yet taught stay in kana. Sentences are written without word spaces.",
+    "romaji": "No romaji, as in N3.",
+    "verbs": "Vocabulary lists verbs in the dictionary form.",
+    "required_xp_level": "Left null: units unlock by completing the previous unit."
+  },
+  "units": [
+    {
+      "unit_id": "japanese-n2-unit-1",
+      "level": "N2",
+      "unit_number": 1,
+      "sequence": 28,
+      "title": "Change & Progress",
+      "title_jp": "へんかと すすみかた",
+      "description": "Say what happens straight after something else, how one change follows another, and when things turned.",
+      "can_do": [
+        "I can say I will do something as soon as something else happens.",
+        "I can say something happened no sooner than something else did.",
+        "I can say something changes along with something else.",
+        "I can say a change keeps going in one direction.",
+        "I can name the event that changed things."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n2-unit-1-as-soon-as",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "As Soon As It's Ready",
+          "title_jp": "〜しだい",
+          "grammar": [
+            "V-stem + 次第 (as soon as)",
+            "V-る か V-ない かの うちに (the instant)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "私",
+            "娘",
+            "孫",
+            "児",
+            "童",
+            "祖"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-1-no-sooner",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "No Sooner Had It Started",
+          "title_jp": "〜かと おもうと",
+          "grammar": [
+            "V-た かと 思うと / 思ったら",
+            "V-る が 早いか (literary, recognise)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "化",
+            "消",
+            "流",
+            "浮",
+            "散",
+            "更"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-1-along-with",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "Along With the Years",
+          "title_jp": "〜に つれて・〜と ともに",
+          "grammar": [
+            "V-る / N に つれて・に したがって",
+            "N / V-る と ともに",
+            "N に ともなって"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "仲",
+            "互",
+            "信",
+            "合",
+            "和",
+            "好"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-1-more-and-more",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "More and More",
+          "title_jp": "〜いっぽうだ・〜つつ ある",
+          "grammar": [
+            "V-る 一方だ (keeps getting)",
+            "V-stem + つつ ある (is in the process of)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "活",
+            "満",
+            "程",
+            "積",
+            "緒",
+            "欲"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-1-turning-point",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "The Turning Point",
+          "title_jp": "〜を きっかけに",
+          "grammar": [
+            "N を きっかけに / が きっかけで",
+            "N を 境に (from that point on)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "状",
+            "易",
+            "難",
+            "非",
+            "否",
+            "良"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-1-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 1 Review",
+          "title_jp": "ユニット1の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n2-unit-2",
+      "level": "N2",
+      "unit_number": 2,
+      "sequence": 29,
+      "title": "Conditions & Assumptions",
+      "title_jp": "じょうけんと かてい",
+      "description": "Imagine what would follow if something were true, set conditions, and say what holds whatever happens.",
+      "can_do": [
+        "I can say what would follow if something were true.",
+        "I can say something holds as long as, or unless, a condition is met.",
+        "I can say even if something happens, it changes nothing.",
+        "I can say a result depends on something.",
+        "I can say something only happens once a condition is met."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n2-unit-2-supposing",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "Supposing That…",
+          "title_jp": "〜と したら・〜と すれば",
+          "grammar": [
+            "plain form + と したら / と すれば / と すると",
+            "仮に 〜と しても (even supposing)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "内",
+            "所",
+            "居",
+            "元",
+            "列",
+            "囲"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-2-unless",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "Unless It Rains",
+          "title_jp": "〜ない かぎり",
+          "grammar": [
+            "V-ない かぎり (unless)",
+            "〜かぎり (as long as) / 〜かぎりでは (as far as)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "得",
+            "収",
+            "支",
+            "備",
+            "具",
+            "余"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-2-even-if",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "Even If I Hurry",
+          "title_jp": "〜た ところで",
+          "grammar": [
+            "V-た ところで (it is no use even if)",
+            "〜たって / 〜だって (casual: even if)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "取",
+            "拾",
+            "探",
+            "捕",
+            "抱",
+            "招"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-2-depending-on",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "It Depends on You",
+          "title_jp": "〜しだいだ・〜に よっては",
+          "grammar": [
+            "N 次第だ / N 次第で (depends on)",
+            "N に よっては (in some cases)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "位",
+            "置",
+            "横",
+            "側",
+            "底",
+            "向"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-2-only-once",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "Not Until You Try",
+          "title_jp": "〜て はじめて",
+          "grammar": [
+            "V-て はじめて (only after)",
+            "V-ない ことには (unless … first)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "感",
+            "念",
+            "息",
+            "笑",
+            "忙",
+            "慣"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-2-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 2 Review",
+          "title_jp": "ユニット2の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n2-unit-3",
+      "level": "N2",
+      "unit_number": 3,
+      "sequence": 30,
+      "title": "Reasons & Feelings",
+      "title_jp": "りゆうと きもち",
+      "description": "Give reasons with feeling: now that, because of one unlucky thing, as you would expect, out of too much, and what you cannot help doing.",
+      "can_do": [
+        "I can say what I must do now that something is the case.",
+        "I can say one small thing caused a bad result.",
+        "I can say something is as good as you would expect.",
+        "I can say someone did something out of too much feeling.",
+        "I can say I cannot help doing something."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n2-unit-3-now-that",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "Now That You're Here",
+          "title_jp": "〜いじょう・〜からには",
+          "grammar": [
+            "plain form + 以上(は) (now that, since)",
+            "plain form + からには / 上は"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "労",
+            "勤",
+            "役",
+            "課",
+            "管",
+            "委"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-3-just-because",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "Just Because I Said It",
+          "title_jp": "〜ばかりに・〜だけに",
+          "grammar": [
+            "plain form + ばかりに (just because, sadly)",
+            "plain form + だけに (all the more because)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "喜",
+            "悲",
+            "苦",
+            "困",
+            "怖",
+            "恥"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-3-as-expected",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "Just What You'd Expect",
+          "title_jp": "〜だけ あって",
+          "grammar": [
+            "N / plain form + だけ あって (as you would expect)",
+            "〜だけの ことは ある"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "偉",
+            "賛",
+            "許",
+            "適",
+            "精",
+            "勇"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-3-too-much",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "Out of Worry",
+          "title_jp": "〜あまり",
+          "grammar": [
+            "N の / V-た あまり (out of too much)",
+            "あまりの N に (so … that)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "鼻",
+            "髪",
+            "背",
+            "胃",
+            "血",
+            "皮"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-3-cant-help",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "I Couldn't Help Laughing",
+          "title_jp": "〜ずには いられない",
+          "grammar": [
+            "V-ない stem + ずには いられない",
+            "V-ない ではいられない"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "吸",
+            "吹",
+            "毒",
+            "効",
+            "軽",
+            "副"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-3-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 3 Review",
+          "title_jp": "ユニット3の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n2-unit-4",
+      "level": "N2",
+      "unit_number": 4,
+      "sequence": 31,
+      "title": "Degree & Limits",
+      "title_jp": "ていどと げんど",
+      "description": "Say something is merely or exactly so, that a feeling is unbearable, not only one thing but more, far from it, and where limits lie.",
+      "can_do": [
+        "I can say something is no more than, or nothing other than, something.",
+        "I can say a feeling is unbearable.",
+        "I can say \"not only … but also\" in a formal way.",
+        "I can say something is far from the case.",
+        "I can say \"only in this case\" and \"not only in this case\"."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n2-unit-4-merely",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "It's Merely a Rumour",
+          "title_jp": "〜に すぎない",
+          "grammar": [
+            "N / plain form + に すぎない (merely)",
+            "N に ほかならない (nothing other than)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "件",
+            "処",
+            "偶",
+            "突",
+            "雑",
+            "極"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-4-unbearably",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "I Miss Him So Much",
+          "title_jp": "〜て たまらない",
+          "grammar": [
+            "V-て / adj-くて たまらない",
+            "〜て ならない / 〜て しょうがない"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "牛",
+            "馬",
+            "猫",
+            "羽",
+            "毛",
+            "鳴"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-4-not-only",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "Not Only Cheap",
+          "title_jp": "〜ばかりか・〜のみならず",
+          "grammar": [
+            "plain form + ばかりか (not only)",
+            "N / plain form + のみならず (formal)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "米",
+            "麦",
+            "菜",
+            "塩",
+            "粉",
+            "酒"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-4-far-from",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "Far From Relaxing",
+          "title_jp": "〜どころか",
+          "grammar": [
+            "N / plain form + どころか (far from)",
+            "N / V-る どころでは ない (in no state to)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "資",
+            "財",
+            "貨",
+            "貯",
+            "栄",
+            "富"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-4-only-this-time",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "Only This Time",
+          "title_jp": "〜に かぎって・〜に かぎらず",
+          "grammar": [
+            "N に 限って (only, just when)",
+            "N に 限らず (not only)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "昔",
+            "末",
+            "暮",
+            "刻",
+            "久",
+            "再"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-4-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 4 Review",
+          "title_jp": "ユニット4の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n2-unit-5",
+      "level": "N2",
+      "unit_number": 5,
+      "sequence": 32,
+      "title": "Viewpoints & Standards",
+      "title_jp": "たちばと きじゅん",
+      "description": "Judge from a point of view, compare against what you would expect, base work on sources, set conditions aside, and respond to demand.",
+      "can_do": [
+        "I can judge something from a point of view.",
+        "I can say something is surprising for what it is.",
+        "I can say what something is based on.",
+        "I can say something holds regardless of differences.",
+        "I can say something changes in response to something."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n2-unit-5-judging-from",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "Judging From the Look of It",
+          "title_jp": "〜から いうと・〜から して",
+          "grammar": [
+            "N から 言うと / から 見ると (from the point of view of)",
+            "N から して (judging from; even)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "科",
+            "械",
+            "機",
+            "術",
+            "構",
+            "型"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-5-for-a",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "Good, for a Beginner",
+          "title_jp": "〜に しては・〜わりに",
+          "grammar": [
+            "N / plain form + に しては (for)",
+            "N の / plain form + わりに (considering)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "師",
+            "徒",
+            "才",
+            "曲",
+            "形",
+            "黄"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-5-based-on",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "Based on a True Story",
+          "title_jp": "〜に もとづいて",
+          "grammar": [
+            "N に 基づいて / に 基づく N",
+            "N を もとに (して) / N に 沿って"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "録",
+            "訓",
+            "識",
+            "覚",
+            "談",
+            "訪"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-5-regardless",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "Regardless of Age",
+          "title_jp": "〜を とわず",
+          "grammar": [
+            "N を 問わず (regardless of)",
+            "N に かかわらず / N も かまわず"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "競",
+            "陸",
+            "勢",
+            "順",
+            "券",
+            "改"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-5-in-response",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "In Response to Your Request",
+          "title_jp": "〜に おうじて",
+          "grammar": [
+            "N に 応じて (according to)",
+            "N に こたえて (in response to a wish)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "権",
+            "制",
+            "判",
+            "官",
+            "臣",
+            "省"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-5-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 5 Review",
+          "title_jp": "ユニット5の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n2-unit-6",
+      "level": "N2",
+      "unit_number": 6,
+      "sequence": 33,
+      "title": "Tendencies & Risks",
+      "title_jp": "けいこうと きけん",
+      "description": "Say what tends to happen, warn of risks, decline politely, say there is no other way, and describe things as if they were something else.",
+      "can_do": [
+        "I can say something tends to happen.",
+        "I can warn that something could cause harm.",
+        "I can say politely that I cannot do something.",
+        "I can say I have no choice but to do something.",
+        "I can describe something as if it were about to happen."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n2-unit-6-tend-to",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "We Tend to Forget",
+          "title_jp": "〜がちだ",
+          "grammar": [
+            "N / V-stem + がちだ (tend to)",
+            "〜傾向が ある (there is a tendency)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "氷",
+            "湯",
+            "浴",
+            "清",
+            "浅",
+            "深"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-6-risk-of",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "There's a Risk of Fire",
+          "title_jp": "〜おそれが ある・〜かねない",
+          "grammar": [
+            "N の / V-る おそれが ある (formal risk)",
+            "V-stem + かねない (could well)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "炭",
+            "油",
+            "灯",
+            "焼",
+            "照",
+            "煙"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-6-unable-to",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "I'm Afraid We Can't",
+          "title_jp": "〜かねる・〜ようが ない",
+          "grammar": [
+            "V-stem + かねる (polite: cannot)",
+            "V-stem + ようが ない (there is no way to)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "荷",
+            "庫",
+            "材",
+            "包",
+            "帯",
+            "衣"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-6-no-choice",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "We Had No Choice",
+          "title_jp": "〜ざるを えない",
+          "grammar": [
+            "V-ない stem + ざるを 得ない (する → せざるを 得ない)",
+            "V-る ほか(は) ない / より ほか ない"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "軍",
+            "兵",
+            "争",
+            "破",
+            "倒",
+            "殺"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-6-as-if",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "As If About to Cry",
+          "title_jp": "〜んばかりに・〜かのようだ",
+          "grammar": [
+            "V-ない stem + んばかりに (as if about to)",
+            "plain form + かのようだ / かのように (as if)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "演",
+            "舞",
+            "芸",
+            "章",
+            "刊",
+            "刷"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-6-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 6 Review",
+          "title_jp": "ユニット6の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n2-unit-7",
+      "level": "N2",
+      "unit_number": 7,
+      "sequence": 34,
+      "title": "Contrasts & Concessions",
+      "title_jp": "たいひと じょうほ",
+      "description": "Say something is true even though something else is, accept one thing whatever the case, weigh two sides, and stress the obvious and the extreme.",
+      "can_do": [
+        "I can say something is true although it seems it shouldn't be.",
+        "I can say \"whichever it is\" and \"even granting that\".",
+        "I can describe the other side of something.",
+        "I can say something is true, not to mention something else.",
+        "I can say even the most basic thing was not possible."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n2-unit-7-although",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "Although I Planted Them",
+          "title_jp": "〜ものの・〜くせに",
+          "grammar": [
+            "plain form + ものの (although)",
+            "N の / plain form + くせに (critical: even though)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "植",
+            "根",
+            "緑",
+            "種",
+            "産",
+            "育"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-7-whichever",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "Whichever It Is",
+          "title_jp": "〜に しても・〜に せよ",
+          "grammar": [
+            "N / plain form + に しても / に せよ / に しろ",
+            "〜に しても 〜に しても (whether … or …)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "祝",
+            "神",
+            "仏",
+            "御",
+            "寄",
+            "座"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-7-other-side",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "On the Other Side",
+          "title_jp": "〜はんめん・〜に はんして",
+          "grammar": [
+            "plain form + 反面 (on the other hand)",
+            "N に 反して (contrary to)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "亡",
+            "供",
+            "候",
+            "与",
+            "貧",
+            "過"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-7-not-to-mention",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "Not to Mention",
+          "title_jp": "〜は もとより",
+          "grammar": [
+            "N は もちろん (of course)",
+            "N は もとより (not to mention, formal)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "竹",
+            "糸",
+            "石",
+            "玉",
+            "貝",
+            "板"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-7-not-even",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "Not Even Water",
+          "title_jp": "〜すら・〜でさえ",
+          "grammar": [
+            "N (+ particle) すら (even)",
+            "N で さえ (even, of a person or group)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "陽",
+            "固",
+            "希",
+            "漁",
+            "象",
+            "完"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-7-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 7 Review",
+          "title_jp": "ユニット7の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n2-unit-8",
+      "level": "N2",
+      "unit_number": 8,
+      "sequence": 35,
+      "title": "Formal Expressions",
+      "title_jp": "あらたまった ひょうげん",
+      "description": "Use the formal expressions of reports and notices: over an issue, over a period, in addition to, on behalf of, and on the occasion of.",
+      "can_do": [
+        "I can say what a dispute is about and what someone is best at.",
+        "I can say how long or how widely something lasts or spreads.",
+        "I can add one point to another formally.",
+        "I can say someone acts on behalf of someone else.",
+        "I can understand formal notices."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n2-unit-8-over-an-issue",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "Arguing Over Numbers",
+          "title_jp": "〜を めぐって・〜に かけては",
+          "grammar": [
+            "N を めぐって / を めぐる N (over, concerning)",
+            "N に かけては (when it comes to)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "角",
+            "線",
+            "短",
+            "秒",
+            "倍",
+            "算"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-8-throughout",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "Across the Whole Region",
+          "title_jp": "〜に わたって",
+          "grammar": [
+            "N に わたって / に わたる N (over, across)",
+            "N から N に かけて (from … to)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "県",
+            "区",
+            "州",
+            "央",
+            "辺",
+            "周"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-8-in-addition",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "In Addition to That",
+          "title_jp": "〜に くわえて・〜うえに",
+          "grammar": [
+            "N に 加えて (in addition to)",
+            "N の / plain form + うえ(に) (on top of)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "船",
+            "航",
+            "路",
+            "途",
+            "橋",
+            "輪"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-8-on-behalf",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "On Behalf of Everyone",
+          "title_jp": "〜に かわって",
+          "grammar": [
+            "N に 代わって / に 代わり (instead of, on behalf of)",
+            "N を 代表して"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "迎",
+            "追",
+            "速",
+            "連",
+            "進",
+            "遠"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-8-notices",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "Notice to All Customers",
+          "title_jp": "〜を もって・〜に さいして",
+          "grammar": [
+            "N を もって (as of; by means of)",
+            "N に 際して (on the occasion of) / N に つき (because of, per)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "億",
+            "兆",
+            "個",
+            "各",
+            "等",
+            "幾"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-8-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 8 Review",
+          "title_jp": "ユニット8の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n2-unit-9",
+      "level": "N2",
+      "unit_number": 9,
+      "sequence": 36,
+      "title": "Memories, News & Wishes",
+      "title_jp": "おもいでと つたえききと ねがい",
+      "description": "Look back on how things used to be, pass on what you heard, wish things had gone differently, give firm advice, and say what you hope for.",
+      "can_do": [
+        "I can say what I used to do and what moves me.",
+        "I can pass on what I heard or was told.",
+        "I can say what I would do if only I could.",
+        "I can give firm advice and say something is not necessary.",
+        "I can say what I really hope will happen."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n2-unit-9-used-to",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "We Used to Play in the Fields",
+          "title_jp": "〜ものだ",
+          "grammar": [
+            "V-た ものだ (used to, nostalgia)",
+            "plain form + ものだ (that is how things are) / ものが ある"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "田",
+            "野",
+            "林",
+            "森",
+            "草",
+            "虫"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-9-i-heard",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "I Heard the Lake Froze",
+          "title_jp": "〜とか・〜との ことだ",
+          "grammar": [
+            "plain form + とか (I heard, vaguely)",
+            "plain form + との ことだ / と いう ことだ (I was told)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "池",
+            "湖",
+            "岸",
+            "岩",
+            "谷",
+            "坂"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-9-if-only",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "If Only I Could",
+          "title_jp": "〜ものなら",
+          "grammar": [
+            "V-potential + ものなら (if I could)",
+            "V-volitional + ものなら (if you dare)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "渡",
+            "込",
+            "抜",
+            "掛",
+            "折",
+            "登"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-9-you-should",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "You Should Rest",
+          "title_jp": "〜ことだ・〜ことは ない",
+          "grammar": [
+            "V-る / V-ない ことだ (advice)",
+            "V-る ことは ない (no need to)",
+            "〜ことに (surprisingly, to my …)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "宅",
+            "庭",
+            "戸",
+            "門",
+            "柱",
+            "階"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-9-i-hope",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "I Hope It Comes True",
+          "title_jp": "〜たい ものだ",
+          "grammar": [
+            "V-たい ものだ (I really wish)",
+            "V-ない ものか / ものだろうか (is there no way to)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "箱",
+            "杯",
+            "靴",
+            "札",
+            "筆",
+            "丸"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n2-unit-9-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 9 Review",
+          "title_jp": "ユニット9の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    }
+  ],
+  "kanji_index": {
+    "new_in_n2": 270,
+    "course_total_at_end": 790,
+    "target_note": "Common study lists put about 1,000 kanji at the end of N2; this course reaches about 790 with six new kanji per content lesson. It first fills in common kanji N5–N3 left out (田, 私, 内, 合, 取…). JLPT publishes no official kanji list."
+  },
+  "deviations_and_assumptions": [
+    "N2 Unit 1 follows N3 Unit 9 in the unlock chain (sequence 28).",
+    "Grammar N3 already covers (〜わけだ, 〜に ちがいない, 〜に たいして, 〜を とおして, 〜一方で, 〜さえ) is reused, not taught again.",
+    "Written without the user's review: a native speaker should check the content before learners rely on it."
+  ]
+}

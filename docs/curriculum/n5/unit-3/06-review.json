@@ -1,0 +1,284 @@
+{
+  "id": "japanese-n5-unit-3-review",
+  "slug": "n5-unit-3-review",
+  "unit": "Japanese N5 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 3 Review",
+  "title_jp": "ユニット3の ふくしゅう",
+  "objectives": [
+    "I can order a meal, describe my home, and locate people and things.",
+    "Choose, check and ask for things",
+    "Locate people with います and things with あります"
+  ],
+  "vocabulary": [
+    [
+      "おねがいします",
+      "onegaishimasu",
+      "please (a polite request)"
+    ],
+    [
+      "ください",
+      "kudasai",
+      "please give me"
+    ],
+    [
+      "にします",
+      "ni shimasu",
+      "decide on"
+    ],
+    [
+      "あります",
+      "arimasu",
+      "there is / are (things)"
+    ],
+    [
+      "います",
+      "imasu",
+      "is / are present (people and animals)"
+    ],
+    [
+      "ありません",
+      "arimasen",
+      "there is not / there are not"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Putting Unit 3 together",
+    "text": "In a restaurant: choose (N に します), check (N は ありますか), then ask (N を ください / おねがいします). These are three different jobs.\n\nFor where things are: the place comes before に. Things are あります, people are います, and の + position makes it exact. ありません and いません say something or someone is not there.",
+    "examples": [
+      "カレーに します。カレー、ひとつ おねがいします。",
+      "ともだちは しょくどうに います。",
+      "かばんは いすの したに あります。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "カレーに します。カレー、ひとつ おねがいします。",
+      "I'll have curry. One curry, please."
+    ],
+    [
+      "ともだちは しょくどうに います。",
+      "My friend is in the cafeteria."
+    ],
+    [
+      "かばんは いすの したに あります。",
+      "The bag is under the chair."
+    ],
+    [
+      "ジュースは ありません。",
+      "There is no juice."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "たなかさんは どこですか。",
+      "アン",
+      "しょくどうに います。"
+    ],
+    [
+      "けん",
+      "しょくどうは どこですか。",
+      "アン",
+      "あそこです。"
+    ],
+    [
+      "マリア",
+      "なにに しますか。",
+      "さくら",
+      "うどんに します。"
+    ],
+    [
+      "さくら",
+      "すみません、うどん、ふたつ ください。",
+      "みせの ひと",
+      "はい。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "My day",
+    "text_jp": "わたしの いえには へやが みっつ あります。だいどころに テーブルが あります。ベッドは わたしの へやに あります。つくえは ありません。\nいま、わたしと ともだちは レストランに います。メニューに カレーと うどんが あります。ジュースは ありません。わたしは カレーに します。ともだちは うどんに します。\nすみません。カレー、ひとつと うどん、ひとつ おねがいします。",
+    "en_translation": "My home has three rooms. There is a table in the kitchen. The bed is in my room. There is no desk.\nRight now my friend and I are at a restaurant. There is curry and udon on the menu. There is no juice. I'll have curry. My friend will have udon.\nExcuse me. One curry and one udon, please.",
+    "questions": [
+      {
+        "prompt": "How many rooms does the writer's home have?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "One"
+        ],
+        "correct": "Three",
+        "explanation": "へやが みっつ あります。"
+      },
+      {
+        "prompt": "What does the writer choose?",
+        "options": [
+          "Udon",
+          "Juice",
+          "Curry",
+          "Cake"
+        ],
+        "correct": "Curry",
+        "explanation": "わたしは カレーに します。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The restaurant has juice.",
+        "answer": "false",
+        "explanation": "ジュースは ありません。"
+      },
+      {
+        "type": "gap",
+        "sentence": "ともだちは ___に します。",
+        "answers": [
+          "うどん"
+        ],
+        "explanation": "ともだちは うどんに します。"
+      },
+      {
+        "type": "order",
+        "prompt": "Put what happens at the restaurant in order.",
+        "steps": [
+          "They see curry and udon on the menu",
+          "They each choose a dish",
+          "They order one curry and one udon"
+        ],
+        "explanation": "メニュー → にします → おねがいします."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Order two curries.",
+      "options": [
+        "カレー、ひとつ ください。",
+        "カレーが すきです。",
+        "カレー、ふたつ ください。",
+        "カレーは ありません。"
+      ],
+      "correct": "カレー、ふたつ ください。",
+      "explanation": "ふたつ counts two; ください asks for them."
+    },
+    {
+      "prompt": "Ask whether coffee is available.",
+      "options": [
+        "コーヒーは いますか。",
+        "コーヒーに すんでいますか。",
+        "コーヒーは だれですか。",
+        "コーヒーは ありますか。"
+      ],
+      "correct": "コーヒーは ありますか。",
+      "explanation": "A thing takes ありますか, not いますか."
+    },
+    {
+      "prompt": "Read: へやが よっつ あります。",
+      "options": [
+        "There are four rooms.",
+        "There are three rooms.",
+        "There are four students.",
+        "There are no rooms."
+      ],
+      "correct": "There are four rooms.",
+      "explanation": "よっつ counts four."
+    },
+    {
+      "prompt": "Complete: せんせいは しょくどうに ___。",
+      "options": [
+        "あります",
+        "います",
+        "ください",
+        "にします"
+      ],
+      "correct": "います",
+      "explanation": "The teacher is a person: います."
+    },
+    {
+      "prompt": "Choose: under the table.",
+      "options": [
+        "テーブルの うえ",
+        "テーブルの なか",
+        "テーブルの した",
+        "テーブルの うしろ"
+      ],
+      "correct": "テーブルの した",
+      "explanation": "した is under."
+    },
+    {
+      "prompt": "Which question asks where a person is?",
+      "options": [
+        "なにに しますか。",
+        "なんさいですか。",
+        "だれのですか。",
+        "どこに いますか。"
+      ],
+      "correct": "どこに いますか。",
+      "explanation": "どこに いますか is about a person's place."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which means I'll have tea, when choosing drinks?",
+      "options": [
+        "おちゃに します。",
+        "おちゃは ありますか。",
+        "おちゃが すきです。",
+        "おちゃを のみません。"
+      ],
+      "correct": "おちゃに します。",
+      "explanation": "にします makes a choice."
+    },
+    {
+      "prompt": "Choose a polite request for a menu.",
+      "options": [
+        "メニューを たべます。",
+        "メニューを ください。",
+        "メニューが います。",
+        "メニューに すんでいます。"
+      ],
+      "correct": "メニューを ください。",
+      "explanation": "ください asks for a thing."
+    },
+    {
+      "prompt": "Read: ともだちは きょうしつに いません。 What do you know?",
+      "options": [
+        "The friend is at home.",
+        "The friend is in the classroom.",
+        "The friend is not in the classroom.",
+        "The classroom has no chairs."
+      ],
+      "correct": "The friend is not in the classroom.",
+      "explanation": "It only says where the friend is not."
+    },
+    {
+      "prompt": "Choose: The pen is on the desk.",
+      "options": [
+        "ペンは つくえの うえに います。",
+        "ペンは つくえの したに あります。",
+        "ペンを つくえが あります。",
+        "ペンは つくえの うえに あります。"
+      ],
+      "correct": "ペンは つくえの うえに あります。",
+      "explanation": "A thing takes あります; うえに is on top."
+    },
+    {
+      "prompt": "Read: しょくどうに ともだちが います。ともだちは カレーに します。かばんは いすの したに あります。 Which summary matches?",
+      "options": [
+        "A friend in the cafeteria chooses curry; the bag is under the chair.",
+        "A teacher chooses udon in the classroom.",
+        "A friend chooses tea; the bag is on the chair.",
+        "Nobody is in the cafeteria."
+      ],
+      "correct": "A friend in the cafeteria chooses curry; the bag is under the chair.",
+      "explanation": "Put the three facts together."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

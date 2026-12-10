@@ -1,0 +1,601 @@
+{
+  "id": "japanese-n1-unit-5-cannot-hold-back",
+  "slug": "n1-unit-5-cannot-hold-back",
+  "unit": "Japanese N1 Unit 5",
+  "unit_number": 5,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "I Can't Hold Back My Anger",
+  "title_jp": "〜を きんじえない",
+  "objectives": [
+    "I can say I cannot hold back a feeling.",
+    "Say \"cannot help feeling\" with N + を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない",
+    "Say \"will not get away with not doing\" with V-ない + ではすまない",
+    "Talk about the martial arts, swords, bows, arrows, shooting, enemies, violence and disorder"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>武士<rt>ぶし</rt></ruby>",
+      "",
+      "samurai"
+    ],
+    [
+      "<ruby>武道<rt>ぶどう</rt></ruby>",
+      "",
+      "martial arts"
+    ],
+    [
+      "<ruby>刀<rt>かたな</rt></ruby>",
+      "",
+      "sword"
+    ],
+    [
+      "<ruby>弓<rt>ゆみ</rt></ruby>",
+      "",
+      "bow"
+    ],
+    [
+      "<ruby>矢印<rt>やじるし</rt></ruby>",
+      "",
+      "arrow (sign)"
+    ],
+    [
+      "<ruby>注射<rt>ちゅうしゃ</rt></ruby>",
+      "",
+      "injection"
+    ],
+    [
+      "<ruby>敵<rt>てき</rt></ruby>",
+      "",
+      "enemy"
+    ],
+    [
+      "<ruby>暴力<rt>ぼうりょく</rt></ruby>",
+      "",
+      "violence"
+    ],
+    [
+      "<ruby>混乱<rt>こんらん</rt></ruby>",
+      "",
+      "confusion (+ する)"
+    ],
+    [
+      "<ruby>乱<rt>みだ</rt></ruby>れる",
+      "",
+      "to be in disorder"
+    ],
+    [
+      "〜を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない",
+      "",
+      "cannot help feeling"
+    ],
+    [
+      "〜ないではすまない",
+      "",
+      "will have to, can't get away without"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "武士",
+      "word_reading": "ぶし"
+    },
+    {
+      "word_japanese": "武道",
+      "word_reading": "ぶどう"
+    },
+    {
+      "word_japanese": "刀",
+      "word_reading": "かたな"
+    },
+    {
+      "word_japanese": "弓",
+      "word_reading": "ゆみ"
+    },
+    {
+      "word_japanese": "矢印",
+      "word_reading": "やじるし"
+    },
+    {
+      "word_japanese": "注射",
+      "word_reading": "ちゅうしゃ"
+    },
+    {
+      "word_japanese": "敵",
+      "word_reading": "てき"
+    },
+    {
+      "word_japanese": "暴力",
+      "word_reading": "ぼうりょく"
+    },
+    {
+      "word_japanese": "混乱",
+      "word_reading": "こんらん"
+    },
+    {
+      "word_japanese": "乱れる",
+      "word_reading": "みだれる"
+    }
+  ],
+  "concept": {
+    "title": "Feelings and duties",
+    "text": "N + を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない says a feeling rises up that one cannot stop (formal, written):\n<ruby>事故<rt>じこ</rt></ruby>の<ruby>知<rt>し</rt></ruby>らせに、おどろきを<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない。 I cannot help feeling shocked at the news of the accident.\nCommon nouns: <ruby>怒<rt>いか</rt></ruby>り, <ruby>涙<rt>なみだ</rt></ruby>, <ruby>同情<rt>どうじょう</rt></ruby>, おどろき.\n\nV-ない + ではすまない says one will not get away without doing something, because of the situation:\n<ruby>人<rt>ひと</rt></ruby>を<ruby>傷<rt>きず</rt></ruby>つけたのだから、<ruby>謝<rt>あやま</rt></ruby>らないではすまない。 You hurt someone, so you'll have to apologise.\nIt is the same as ずにはすまない.",
+    "examples": [
+      "<ruby>子<rt>こ</rt></ruby>どもへの<ruby>暴力<rt>ぼうりょく</rt></ruby>には、<ruby>怒<rt>いか</rt></ruby>りを<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない。",
+      "これだけ<ruby>迷惑<rt>めいわく</rt></ruby>をかけたら、べんしょうしないではすまないだろう。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Cannot help feeling: 〜を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない",
+      "pattern": "N (feeling) + を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない",
+      "explanation": "A strong feeling one cannot hold back.",
+      "examples": [
+        {
+          "japanese": "<ruby>事故<rt>じこ</rt></ruby>の<ruby>知<rt>し</rt></ruby>らせに、おどろきを<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない。",
+          "romaji": "",
+          "meaning": "I cannot help feeling shocked at the news of the accident."
+        },
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもへの<ruby>暴力<rt>ぼうりょく</rt></ruby>には、<ruby>怒<rt>いか</rt></ruby>りを<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない。",
+          "romaji": "",
+          "meaning": "I cannot hold back my anger at violence against children."
+        },
+        {
+          "japanese": "<ruby>家<rt>いえ</rt></ruby>を<ruby>失<rt>うしな</rt></ruby>ったひとびとに、<ruby>同情<rt>どうじょう</rt></ruby>を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない。",
+          "romaji": "",
+          "meaning": "I can't help feeling sympathy for the people who lost their homes."
+        },
+        {
+          "japanese": "その<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>涙<rt>なみだ</rt></ruby>を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>なかった。",
+          "romaji": "",
+          "meaning": "Hearing that story, I couldn't hold back my tears."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Will have to: 〜ないではすまない",
+      "pattern": "V-ない + ではすまない / ずにはすまない",
+      "explanation": "The situation won't let you avoid it.",
+      "examples": [
+        {
+          "japanese": "<ruby>人<rt>ひと</rt></ruby>を<ruby>傷<rt>きず</rt></ruby>つけたのだから、<ruby>謝<rt>あやま</rt></ruby>らないではすまない。",
+          "romaji": "",
+          "meaning": "You hurt someone, so you'll have to apologise."
+        },
+        {
+          "japanese": "これだけ<ruby>迷惑<rt>めいわく</rt></ruby>をかけたら、べんしょうしないではすまないだろう。",
+          "romaji": "",
+          "meaning": "After causing so much trouble, you'll probably have to pay for the damage."
+        },
+        {
+          "japanese": "<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>混乱<rt>こんらん</rt></ruby>した<ruby>責任<rt>せきにん</rt></ruby>は、<ruby>社長<rt>しゃちょう</rt></ruby>が<ruby>取<rt>と</rt></ruby>らないではすまない。",
+          "romaji": "",
+          "meaning": "The president will have to take responsibility for the chaos in the company."
+        },
+        {
+          "japanese": "<ruby>約束<rt>やくそく</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>った<ruby>以上<rt>いじょう</rt></ruby>、<ruby>説明<rt>せつめい</rt></ruby>せずにはすまない。",
+          "romaji": "",
+          "meaning": "Since you broke your promise, you can't get away without explaining."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>昔<rt>むかし</rt></ruby>、<ruby>武士<rt>ぶし</rt></ruby>は<ruby>刀<rt>かたな</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていた。",
+      "Samurai used to carry swords."
+    ],
+    [
+      "<ruby>弓道<rt>きゅうどう</rt></ruby>では、<ruby>弓<rt>ゆみ</rt></ruby>で<ruby>矢<rt>や</rt></ruby>を<ruby>射<rt>い</rt></ruby>る。",
+      "In kyudo you shoot arrows with a bow."
+    ],
+    [
+      "<ruby>矢印<rt>やじるし</rt></ruby>の<ruby>方向<rt>ほうこう</rt></ruby>に<ruby>進<rt>すす</rt></ruby>んでください。",
+      "Please go in the direction of the arrow."
+    ],
+    [
+      "<ruby>大雪<rt>おおゆき</rt></ruby>で<ruby>電車<rt>でんしゃ</rt></ruby>のダイヤが<ruby>乱<rt>みだ</rt></ruby>れた。",
+      "Heavy snow threw the train timetable into disorder."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>昨日<rt>きのう</rt></ruby>のニュース、<ruby>見<rt>み</rt></ruby>た？",
+      "ゆき",
+      "うん。あんなひどい<ruby>暴力<rt>ぼうりょく</rt></ruby>には、<ruby>怒<rt>いか</rt></ruby>りを<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ないよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>部長<rt>ぶちょう</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>書類<rt>しょるい</rt></ruby>をなくしてしまいました。",
+      "たなか",
+      "それは、すぐ<ruby>謝<rt>あやま</rt></ruby>らないではすみませんね。"
+    ],
+    [
+      "マイ",
+      "<ruby>注射<rt>ちゅうしゃ</rt></ruby>、<ruby>苦手<rt>にがて</rt></ruby>なんだ。",
+      "リー",
+      "でも、<ruby>受<rt>う</rt></ruby>けないではすまないよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "武",
+      "onyomi": [
+        "ブ",
+        "ム"
+      ],
+      "kunyomi": [
+        "たけ",
+        "たけ.し"
+      ],
+      "meaning_en": "military",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "武士",
+          "reading": "ぶし",
+          "en": "samurai"
+        },
+        {
+          "word": "武道",
+          "reading": "ぶどう",
+          "en": "martial arts"
+        }
+      ],
+      "mnemonic": "Stopping (止) a spear (戈)."
+    },
+    {
+      "char": "刀",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "かたな",
+        "そり"
+      ],
+      "meaning_en": "sword",
+      "stroke_count": 2,
+      "example_words": [
+        {
+          "word": "刀",
+          "reading": "かたな",
+          "en": "sword"
+        },
+        {
+          "word": "日本刀",
+          "reading": "にほんとう",
+          "en": "Japanese sword"
+        }
+      ],
+      "mnemonic": "A curved blade."
+    },
+    {
+      "char": "弓",
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "ゆみ"
+      ],
+      "meaning_en": "bow",
+      "stroke_count": 3,
+      "example_words": [
+        {
+          "word": "弓",
+          "reading": "ゆみ",
+          "en": "bow"
+        },
+        {
+          "word": "弓道",
+          "reading": "きゅうどう",
+          "en": "Japanese archery"
+        }
+      ],
+      "mnemonic": "The shape of a drawn bow."
+    },
+    {
+      "char": "矢",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "や"
+      ],
+      "meaning_en": "arrow",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "矢",
+          "reading": "や",
+          "en": "arrow"
+        },
+        {
+          "word": "矢印",
+          "reading": "やじるし",
+          "en": "arrow (sign)"
+        }
+      ],
+      "mnemonic": "An arrow with feathers at the end."
+    },
+    {
+      "char": "射",
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "い.る",
+        "さ.す",
+        "う.つ"
+      ],
+      "meaning_en": "shoot",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "射る",
+          "reading": "いる",
+          "en": "to shoot (an arrow)"
+        },
+        {
+          "word": "注射",
+          "reading": "ちゅうしゃ",
+          "en": "injection"
+        }
+      ],
+      "mnemonic": "A body (身) with a hand (寸) releasing a shot."
+    },
+    {
+      "char": "敵",
+      "onyomi": [
+        "テキ"
+      ],
+      "kunyomi": [
+        "かたき",
+        "あだ",
+        "かな.う"
+      ],
+      "meaning_en": "enemy",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "敵",
+          "reading": "てき",
+          "en": "enemy"
+        },
+        {
+          "word": "無敵",
+          "reading": "むてき",
+          "en": "invincible"
+        }
+      ],
+      "mnemonic": "Striking (攵) at the root (啇) of the other side."
+    },
+    {
+      "char": "暴",
+      "onyomi": [
+        "ボウ",
+        "バク"
+      ],
+      "kunyomi": [
+        "あば.く",
+        "あば.れる"
+      ],
+      "meaning_en": "violent",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "暴力",
+          "reading": "ぼうりょく",
+          "en": "violence"
+        },
+        {
+          "word": "乱暴",
+          "reading": "らんぼう",
+          "en": "rough"
+        }
+      ],
+      "mnemonic": "The sun (日) beating down on everything exposed."
+    },
+    {
+      "char": "乱",
+      "onyomi": [
+        "ラン",
+        "ロン"
+      ],
+      "kunyomi": [
+        "みだ.れる",
+        "みだ.る",
+        "みだ.す",
+        "みだ",
+        "おさ.める",
+        "わた.る"
+      ],
+      "meaning_en": "disorder",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "混乱",
+          "reading": "こんらん",
+          "en": "confusion"
+        },
+        {
+          "word": "乱れる",
+          "reading": "みだれる",
+          "en": "to be in disorder"
+        }
+      ],
+      "mnemonic": "Tangled threads pulled apart by a hook (乚)."
+    }
+  ],
+  "reading": {
+    "genre": "Newspaper editorial",
+    "text_jp": "【<ruby>社説<rt>しゃせつ</rt></ruby>】<ruby>政治家<rt>せいじか</rt></ruby>たる<ruby>者<rt>もの</rt></ruby>の<ruby>責任<rt>せきにん</rt></ruby>\n<ruby>先週<rt>せんしゅう</rt></ruby>、ある<ruby>大臣<rt>だいじん</rt></ruby>が<ruby>会議<rt>かいぎ</rt></ruby>で<ruby>職員<rt>しょくいん</rt></ruby>に<ruby>乱暴<rt>らんぼう</rt></ruby>な<ruby>言葉<rt>ことば</rt></ruby>を<ruby>使<rt>つか</rt></ruby>ったことが<ruby>明<rt>あき</rt></ruby>らかになった。<ruby>大臣<rt>だいじん</rt></ruby>ともあろう<ruby>人<rt>ひと</rt></ruby>が、<ruby>立場<rt>たちば</rt></ruby>の<ruby>弱<rt>よわ</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>を<ruby>怒鳴<rt>どな</rt></ruby>るとは、おどろきを<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない。\n<ruby>言<rt>い</rt></ruby>うまでもなく、<ruby>言葉<rt>ことば</rt></ruby>の<ruby>暴力<rt>ぼうりょく</rt></ruby>も<ruby>暴力<rt>ぼうりょく</rt></ruby>である。<ruby>大臣<rt>だいじん</rt></ruby>は「<ruby>指導<rt>しどう</rt></ruby>のつもりだった」と<ruby>話<rt>はな</rt></ruby>しているが、それは<ruby>大臣<rt>だいじん</rt></ruby>らしからぬ<ruby>言<rt>い</rt></ruby>いわけだ。\n<ruby>国民<rt>こくみん</rt></ruby>の<ruby>信頼<rt>しんらい</rt></ruby>に<ruby>値<rt>あたい</rt></ruby>する<ruby>政治<rt>せいじ</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>うためには、まず<ruby>自分<rt>じぶん</rt></ruby>の<ruby>行動<rt>こうどう</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>すべきだ。<ruby>今回<rt>こんかい</rt></ruby>の<ruby>件<rt>けん</rt></ruby>について、<ruby>大臣<rt>だいじん</rt></ruby>は<ruby>国民<rt>こくみん</rt></ruby>にきちんと<ruby>説明<rt>せつめい</rt></ruby>しないではすまないだろう。",
+    "en_translation": "[Editorial] The responsibility of a politician\nLast week it came to light that a minister had used abusive language towards staff in a meeting. We cannot help being shocked that a minister, of all people, would shout at people in a weak position.\nIt goes without saying that verbal violence is also violence. The minister says, \"I meant it as guidance,\" but that is an excuse unworthy of a minister.\nTo run a government worthy of the public's trust, he should first re-examine his own behaviour. The minister will surely have to explain this matter properly to the public.",
+    "questions": [
+      {
+        "prompt": "What did the minister do?",
+        "options": [
+          "He resigned.",
+          "He used abusive language towards staff.",
+          "He won an election.",
+          "He praised his staff."
+        ],
+        "correct": "He used abusive language towards staff.",
+        "explanation": "<ruby>職員<rt>しょくいん</rt></ruby>に<ruby>乱暴<rt>らんぼう</rt></ruby>な<ruby>言葉<rt>ことば</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った。"
+      },
+      {
+        "prompt": "What does the editorial think of the minister's explanation?",
+        "options": [
+          "It is perfectly reasonable.",
+          "It is a good apology.",
+          "It is an excuse unworthy of a minister.",
+          "It is not mentioned."
+        ],
+        "correct": "It is an excuse unworthy of a minister.",
+        "explanation": "<ruby>大臣<rt>だいじん</rt></ruby>らしからぬ<ruby>言<rt>い</rt></ruby>いわけだ。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer thinks words cannot be violence.",
+        "answer": "false",
+        "explanation": "<ruby>言葉<rt>ことば</rt></ruby>の<ruby>暴力<rt>ぼうりょく</rt></ruby>も<ruby>暴力<rt>ぼうりょく</rt></ruby>である。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer believes the minister will have to explain himself.",
+        "answer": "true",
+        "explanation": "<ruby>説明<rt>せつめい</rt></ruby>しないではすまないだろう。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>大臣<rt>だいじん</rt></ruby>とも___<ruby>人<rt>ひと</rt></ruby>が、<ruby>立場<rt>たちば</rt></ruby>の<ruby>弱<rt>よわ</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>を<ruby>怒鳴<rt>どな</rt></ruby>るとは。",
+        "answers": [
+          "あろう"
+        ],
+        "explanation": "ともあろう: someone of such standing."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>事故<rt>じこ</rt></ruby>の<ruby>知<rt>し</rt></ruby>らせに、おどろきを＿＿。",
+      "options": [
+        "ないではすまない",
+        "きんじえない",
+        "までもない",
+        "ふさわしい"
+      ],
+      "correct": "きんじえない",
+      "explanation": "Cannot help feeling: を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない."
+    },
+    {
+      "prompt": "Complete: <ruby>人<rt>ひと</rt></ruby>を<ruby>傷<rt>きず</rt></ruby>つけたのだから、<ruby>謝<rt>あやま</rt></ruby>らないでは＿＿。",
+      "options": [
+        "いられない",
+        "おかない",
+        "すまない",
+        "ならない"
+      ],
+      "correct": "すまない",
+      "explanation": "Will have to: ないではすまない."
+    },
+    {
+      "prompt": "Which noun fits を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない?",
+      "options": [
+        "<ruby>約束<rt>やくそく</rt></ruby>",
+        "<ruby>選挙<rt>せんきょ</rt></ruby>",
+        "<ruby>矢印<rt>やじるし</rt></ruby>",
+        "<ruby>怒<rt>いか</rt></ruby>り"
+      ],
+      "correct": "<ruby>怒<rt>いか</rt></ruby>り",
+      "explanation": "It takes a feeling noun."
+    },
+    {
+      "prompt": "Which word means \"violence\"?",
+      "options": [
+        "<ruby>暴力<rt>ぼうりょく</rt></ruby>",
+        "<ruby>混乱<rt>こんらん</rt></ruby>",
+        "<ruby>武道<rt>ぶどう</rt></ruby>",
+        "<ruby>敵<rt>てき</rt></ruby>"
+      ],
+      "correct": "<ruby>暴力<rt>ぼうりょく</rt></ruby>",
+      "explanation": "<ruby>暴力<rt>ぼうりょく</rt></ruby>: violence."
+    },
+    {
+      "prompt": "How is 注射⁠ read?",
+      "options": [
+        "ちゅうや",
+        "ちゅうしゃ",
+        "しゅうしゃ",
+        "ちゅうい"
+      ],
+      "correct": "ちゅうしゃ",
+      "explanation": "注射⁠ is read ちゅうしゃ."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>教師<rt>きょうし</rt></ruby>＿＿<ruby>者<rt>もの</rt></ruby>、<ruby>手本<rt>てほん</rt></ruby>でなければならない。",
+      "options": [
+        "ともあろう",
+        "らしからぬ",
+        "たる",
+        "までもない"
+      ],
+      "correct": "たる",
+      "explanation": "One who is: たる."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: その<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>涙<rt>なみだ</rt></ruby>を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>なかった。",
+      "options": [
+        "The story made me laugh.",
+        "I didn't listen to the story.",
+        "I told a sad story.",
+        "Hearing that story, I couldn't hold back tears."
+      ],
+      "correct": "Hearing that story, I couldn't hold back tears.",
+      "explanation": "を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない: cannot help."
+    },
+    {
+      "prompt": "Which word means \"enemy\"?",
+      "options": [
+        "<ruby>敵<rt>てき</rt></ruby>",
+        "<ruby>刀<rt>かたな</rt></ruby>",
+        "<ruby>弓<rt>ゆみ</rt></ruby>",
+        "<ruby>武士<rt>ぶし</rt></ruby>"
+      ],
+      "correct": "<ruby>敵<rt>てき</rt></ruby>",
+      "explanation": "<ruby>敵<rt>てき</rt></ruby>: enemy."
+    },
+    {
+      "prompt": "Read: <ruby>約束<rt>やくそく</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>った<ruby>以上<rt>いじょう</rt></ruby>、<ruby>説明<rt>せつめい</rt></ruby>せずにはすまない。",
+      "options": [
+        "You kept your promise.",
+        "Having broken the promise, you'll have to explain.",
+        "No explanation is needed.",
+        "Promises can be broken freely."
+      ],
+      "correct": "Having broken the promise, you'll have to explain.",
+      "explanation": "ずにはすまない: will have to."
+    },
+    {
+      "prompt": "Read: <ruby>大雪<rt>おおゆき</rt></ruby>で<ruby>電車<rt>でんしゃ</rt></ruby>のダイヤが<ruby>乱<rt>みだ</rt></ruby>れた。",
+      "options": [
+        "The trains ran on time in the snow.",
+        "The trains were cancelled for a holiday.",
+        "Heavy snow disrupted the train timetable.",
+        "It didn't snow."
+      ],
+      "correct": "Heavy snow disrupted the train timetable.",
+      "explanation": "<ruby>乱<rt>みだ</rt></ruby>れる: to be in disorder."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-5-in-a-position"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

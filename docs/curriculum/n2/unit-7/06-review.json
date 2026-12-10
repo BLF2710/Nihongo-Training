@@ -1,0 +1,290 @@
+{
+  "id": "japanese-n2-unit-7-review",
+  "slug": "n2-unit-7-review",
+  "unit": "Japanese N2 Unit 7",
+  "unit_number": 7,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 7 Review",
+  "title_jp": "ユニット7の ふくしゅう",
+  "objectives": [
+    "I can weigh two sides and stress the obvious and the extreme.",
+    "Choose between ものの, くせに, にしても, <ruby>反面<rt>はんめん</rt></ruby>, はもとより and すら",
+    "Read a product review"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>植物<rt>しょくぶつ</rt></ruby>",
+      "",
+      "plant"
+    ],
+    [
+      "<ruby>種類<rt>しゅるい</rt></ruby>",
+      "",
+      "kind, type"
+    ],
+    [
+      "お<ruby>土産<rt>みやげ</rt></ruby>",
+      "",
+      "souvenir"
+    ],
+    [
+      "<ruby>神社<rt>じんじゃ</rt></ruby>",
+      "",
+      "Shinto shrine"
+    ],
+    [
+      "<ruby>座席<rt>ざせき</rt></ruby>",
+      "",
+      "seat"
+    ],
+    [
+      "<ruby>気候<rt>きこう</rt></ruby>",
+      "",
+      "climate"
+    ],
+    [
+      "<ruby>過去<rt>かこ</rt></ruby>",
+      "",
+      "the past"
+    ],
+    [
+      "<ruby>竹<rt>たけ</rt></ruby>",
+      "",
+      "bamboo"
+    ],
+    [
+      "<ruby>印象<rt>いんしょう</rt></ruby>",
+      "",
+      "impression"
+    ],
+    [
+      "<ruby>完成<rt>かんせい</rt></ruby>",
+      "",
+      "completion (+ する: to be completed)"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 7 together",
+    "text": "Contrasts and concessions:\n・ものの: although; くせに: (critical) even though\n・にしても / にせよ / にしろ: even granting that, whether … or …\n・<ruby>反面<rt>はんめん</rt></ruby>: on the other hand; に<ruby>反<rt>はん</rt></ruby>して: contrary to\n・はもちろん / はもとより: not to mention\n・すら / でさえ: even (the most basic)",
+    "examples": [
+      "<ruby>便利<rt>べんり</rt></ruby>な<ruby>反面<rt>はんめん</rt></ruby>、<ruby>高<rt>たか</rt></ruby>い。",
+      "<ruby>先生<rt>せんせい</rt></ruby>でさえ<ruby>分<rt>わ</rt></ruby>からない。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "この<ruby>神社<rt>じんじゃ</rt></ruby>は<ruby>過去<rt>かこ</rt></ruby>に<ruby>何度<rt>なんど</rt></ruby>も<ruby>建<rt>た</rt></ruby>て<ruby>直<rt>なお</rt></ruby>された。",
+      "This shrine has been rebuilt many times in the past."
+    ],
+    [
+      "<ruby>竹<rt>たけ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ったお<ruby>土産<rt>みやげ</rt></ruby>を<ruby>買<rt>か</rt></ruby>った。",
+      "I bought a souvenir made of bamboo."
+    ],
+    [
+      "あたたかい<ruby>気候<rt>きこう</rt></ruby>なので、いろいろな<ruby>種類<rt>しゅるい</rt></ruby>の<ruby>植物<rt>しょくぶつ</rt></ruby>が<ruby>育<rt>そだ</rt></ruby>つ。",
+      "The climate is warm, so many kinds of plants grow."
+    ],
+    [
+      "<ruby>新<rt>あたら</rt></ruby>しいホールは<ruby>完成<rt>かんせい</rt></ruby>したものの、<ruby>座席<rt>ざせき</rt></ruby>がまだ<ruby>足<rt>た</rt></ruby>りない。",
+      "The new hall is finished, but there still aren't enough seats."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>映画<rt>えいが</rt></ruby>、どうだった？",
+      "ゆき",
+      "<ruby>映像<rt>えいぞう</rt></ruby>はきれいな<ruby>反面<rt>はんめん</rt></ruby>、<ruby>話<rt>はなし</rt></ruby>がちょっと<ruby>長<rt>なが</rt></ruby>かったかな。"
+    ],
+    [
+      "アナ",
+      "このお<ruby>土産<rt>みやげ</rt></ruby>、<ruby>人気<rt>にんき</rt></ruby>ですか。",
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "はい、<ruby>日本人<rt>にほんじん</rt></ruby>はもとより、<ruby>海外<rt>かいがい</rt></ruby>のお<ruby>客様<rt>きゃくさま</rt></ruby>にも<ruby>人気<rt>にんき</rt></ruby>です。"
+    ],
+    [
+      "マイ",
+      "<ruby>弟<rt>おとうと</rt></ruby>、<ruby>料理<rt>りょうり</rt></ruby>できる？",
+      "リー",
+      "ううん、お<ruby>湯<rt>ゆ</rt></ruby>すらわかせないくせに、もんくばかり<ruby>言<rt>い</rt></ruby>うんだ。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Product review",
+    "text_jp": "★★★☆☆ <ruby>竹<rt>たけ</rt></ruby>のべんとうばこ\n<ruby>旅行<rt>りょこう</rt></ruby>のお<ruby>土産<rt>みやげ</rt></ruby>にと<ruby>思<rt>おも</rt></ruby>って<ruby>買<rt>か</rt></ruby>いました。<ruby>見<rt>み</rt></ruby>た<ruby>目<rt>め</rt></ruby>はもちろん、<ruby>竹<rt>たけ</rt></ruby>のいいかおりもして、だいいち<ruby>印象<rt>いんしょう</rt></ruby>はとてもよかったです。\nしかし、<ruby>使<rt>つか</rt></ruby>ってみると<ruby>問題<rt>もんだい</rt></ruby>もありました。<ruby>軽<rt>かる</rt></ruby>くて<ruby>持<rt>も</rt></ruby>ち<ruby>運<rt>はこ</rt></ruby>びやすい<ruby>反面<rt>はんめん</rt></ruby>、ふたが<ruby>固<rt>かた</rt></ruby>くて、<ruby>子<rt>こ</rt></ruby>どもでさえ<ruby>開<rt>あ</rt></ruby>けにくいようです。<ruby>電子<rt>でんし</rt></ruby>レンジすら<ruby>使<rt>つか</rt></ruby>えないのも<ruby>残念<rt>ざんねん</rt></ruby>です。\n<ruby>説明書<rt>せつめいしょ</rt></ruby>には「<ruby>洗<rt>あら</rt></ruby>いやすい」と<ruby>書<rt>か</rt></ruby>いてあったものの、<ruby>実際<rt>じっさい</rt></ruby>は<ruby>細<rt>ほそ</rt></ruby>い<ruby>部分<rt>ぶぶん</rt></ruby>が<ruby>洗<rt>あら</rt></ruby>いにくかったです。いずれにしても、かざるにはいい<ruby>品<rt>しな</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>います。",
+    "en_translation": "★★★☆☆ Bamboo lunch box\nI bought it as a travel souvenir. The look, of course, and the nice bamboo smell gave a very good first impression.\nBut when I used it, there were problems. It's light and easy to carry, but the lid is so stiff that even children seem to find it hard to open. It's also a pity you can't even use it in a microwave.\nThe instructions said it was easy to wash, but in fact the narrow parts were hard to clean. Either way, I think it's a nice thing to display.",
+    "questions": [
+      {
+        "prompt": "Why did the writer buy the box?",
+        "options": [
+          "For a child's lunch",
+          "As a travel souvenir",
+          "As a birthday present",
+          "To sell it"
+        ],
+        "correct": "As a travel souvenir",
+        "explanation": "<ruby>旅行<rt>りょこう</rt></ruby>のお<ruby>土産<rt>みやげ</rt></ruby>にと<ruby>思<rt>おも</rt></ruby>って<ruby>買<rt>か</rt></ruby>いました。"
+      },
+      {
+        "prompt": "What was the problem with the lid?",
+        "options": [
+          "It was too light",
+          "It broke easily",
+          "It was hard to open",
+          "It smelled bad"
+        ],
+        "correct": "It was hard to open",
+        "explanation": "ふたが<ruby>固<rt>かた</rt></ruby>くて、<ruby>子<rt>こ</rt></ruby>どもでさえ<ruby>開<rt>あ</rt></ruby>けにくい。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The box can be used in a microwave.",
+        "answer": "false",
+        "explanation": "<ruby>電子<rt>でんし</rt></ruby>レンジすら<ruby>使<rt>つか</rt></ruby>えない。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>軽<rt>かる</rt></ruby>くて<ruby>持<rt>も</rt></ruby>ち<ruby>運<rt>はこ</rt></ruby>びやすい___、ふたが<ruby>固<rt>かた</rt></ruby>くて…",
+        "answers": [
+          "反面⁠",
+          "はんめん"
+        ],
+        "explanation": "<ruby>反面<rt>はんめん</rt></ruby>: on the other hand."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence gives the writer's final opinion?",
+        "explanation": "いずれにしても、かざるにはいい<ruby>品<rt>しな</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>います。",
+        "paragraph": 4,
+        "sentence": 2
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>種<rt>たね</rt></ruby>を<ruby>植<rt>う</rt></ruby>えた＿＿、めが<ruby>出<rt>で</rt></ruby>ない。",
+      "options": [
+        "すら",
+        "<ruby>反面<rt>はんめん</rt></ruby>",
+        "ものの",
+        "もとより"
+      ],
+      "correct": "ものの",
+      "explanation": "Although: ものの."
+    },
+    {
+      "prompt": "Complete: じょうだんに＿＿、<ruby>言<rt>い</rt></ruby>い<ruby>過<rt>す</rt></ruby>ぎだ。",
+      "options": [
+        "<ruby>反<rt>はん</rt></ruby>して",
+        "すら",
+        "くせに",
+        "しても"
+      ],
+      "correct": "しても",
+      "explanation": "Even granting that: にしても."
+    },
+    {
+      "prompt": "Complete: スマホは<ruby>便利<rt>べんり</rt></ruby>な＿＿、<ruby>時間<rt>じかん</rt></ruby>を<ruby>取<rt>と</rt></ruby>られる。",
+      "options": [
+        "<ruby>反面<rt>はんめん</rt></ruby>",
+        "くせに",
+        "すら",
+        "もとより"
+      ],
+      "correct": "<ruby>反面<rt>はんめん</rt></ruby>",
+      "explanation": "On the other hand: <ruby>反面<rt>はんめん</rt></ruby>."
+    },
+    {
+      "prompt": "Complete: <ruby>日本<rt>にほん</rt></ruby>は＿＿、<ruby>海外<rt>かいがい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>がある。",
+      "options": [
+        "すら",
+        "もとより",
+        "ものの",
+        "<ruby>反面<rt>はんめん</rt></ruby>"
+      ],
+      "correct": "もとより",
+      "explanation": "Not to mention: はもとより."
+    },
+    {
+      "prompt": "Complete: <ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>水<rt>みず</rt></ruby>＿＿<ruby>飲<rt>の</rt></ruby>めなかった。",
+      "options": [
+        "もとより",
+        "<ruby>反面<rt>はんめん</rt></ruby>",
+        "すら",
+        "くせに"
+      ],
+      "correct": "すら",
+      "explanation": "Even: すら."
+    },
+    {
+      "prompt": "Which word means \"impression\"?",
+      "options": [
+        "<ruby>気候<rt>きこう</rt></ruby>",
+        "<ruby>過去<rt>かこ</rt></ruby>",
+        "<ruby>種類<rt>しゅるい</rt></ruby>",
+        "<ruby>印象<rt>いんしょう</rt></ruby>"
+      ],
+      "correct": "<ruby>印象<rt>いんしょう</rt></ruby>",
+      "explanation": "<ruby>印象<rt>いんしょう</rt></ruby>: impression."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which sentence criticises someone?",
+      "options": [
+        "<ruby>知<rt>し</rt></ruby>っているくせに、<ruby>教<rt>おし</rt></ruby>えてくれない。",
+        "<ruby>知<rt>し</rt></ruby>っているものの、うまく<ruby>説明<rt>せつめい</rt></ruby>できない。",
+        "<ruby>知<rt>し</rt></ruby>っているにしても、<ruby>確認<rt>かくにん</rt></ruby>しよう。",
+        "<ruby>知<rt>し</rt></ruby>っている<ruby>反面<rt>はんめん</rt></ruby>、<ruby>分<rt>わ</rt></ruby>からないこともある。"
+      ],
+      "correct": "<ruby>知<rt>し</rt></ruby>っているくせに、<ruby>教<rt>おし</rt></ruby>えてくれない。",
+      "explanation": "くせに carries criticism."
+    },
+    {
+      "prompt": "Read: <ruby>予想<rt>よそう</rt></ruby>に<ruby>反<rt>はん</rt></ruby>して、<ruby>試合<rt>しあい</rt></ruby>に<ruby>負<rt>ま</rt></ruby>けた。",
+      "options": [
+        "We lost, as expected.",
+        "Against expectations, we lost.",
+        "We won easily.",
+        "There was no match."
+      ],
+      "correct": "Against expectations, we lost.",
+      "explanation": "に<ruby>反<rt>はん</rt></ruby>して: contrary to."
+    },
+    {
+      "prompt": "Which word means \"seat\"?",
+      "options": [
+        "<ruby>神社<rt>じんじゃ</rt></ruby>",
+        "<ruby>竹<rt>たけ</rt></ruby>",
+        "<ruby>座席<rt>ざせき</rt></ruby>",
+        "<ruby>植物<rt>しょくぶつ</rt></ruby>"
+      ],
+      "correct": "<ruby>座席<rt>ざせき</rt></ruby>",
+      "explanation": "<ruby>座席<rt>ざせき</rt></ruby>: seat."
+    },
+    {
+      "prompt": "Read: <ruby>先生<rt>せんせい</rt></ruby>でさえ、この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>解<rt>と</rt></ruby>けなかった。",
+      "options": [
+        "The teacher solved it easily.",
+        "Only the teacher could solve it.",
+        "The teacher wrote the problem.",
+        "Even the teacher couldn't solve this."
+      ],
+      "correct": "Even the teacher couldn't solve this.",
+      "explanation": "でさえ: even."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-7-although",
+    "japanese-n2-unit-7-whichever",
+    "japanese-n2-unit-7-other-side",
+    "japanese-n2-unit-7-not-to-mention",
+    "japanese-n2-unit-7-not-even"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

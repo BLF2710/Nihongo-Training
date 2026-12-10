@@ -1,0 +1,311 @@
+{
+  "id": "japanese-n5-unit-1-introductions",
+  "slug": "n5-unit-1-introductions",
+  "unit": "Japanese N5 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Introducing Yourself",
+  "title_jp": "じこしょうかい",
+  "objectives": [
+    "I can introduce myself and ask someone's name.",
+    "Say your name politely with は and です",
+    "Ask someone's name",
+    "Use はじめまして and よろしくおねがいします"
+  ],
+  "vocabulary": [
+    [
+      "わたし",
+      "watashi",
+      "I / me"
+    ],
+    [
+      "なまえ",
+      "namae",
+      "name"
+    ],
+    [
+      "なん",
+      "nan",
+      "what"
+    ],
+    [
+      "よろしくおねがいします",
+      "yoroshiku onegaishimasu",
+      "nice to meet you"
+    ],
+    [
+      "はじめまして",
+      "hajimemashite",
+      "how do you do (first meeting)"
+    ],
+    [
+      "あなた",
+      "anata",
+      "you"
+    ],
+    [
+      "〜さん",
+      "-san",
+      "Mr / Ms (after a name)"
+    ],
+    [
+      "こちらこそ",
+      "kochira koso",
+      "likewise / the pleasure is mine"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "A simple polite introduction",
+    "text": "In わたしは ___ です, は marks what you are talking about. It is pronounced wa here. です politely finishes the sentence.\n\nA first meeting usually goes: はじめまして → わたしは (name) です → よろしくおねがいします. The other person may answer こちらこそ, よろしくおねがいします.",
+    "examples": [
+      "わたしは たなかです。— I am Tanaka.",
+      "なまえは なんですか。— What is your name?",
+      "はじめまして。よろしくおねがいします。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Introduce yourself with は and です",
+      "pattern": "A は B です。",
+      "explanation": "Start with who or what you are talking about, add は, then say their name or what they are. です politely finishes this kind of statement.",
+      "examples": [
+        {
+          "japanese": "わたしは たなかです。",
+          "romaji": "Watashi wa Tanaka desu.",
+          "meaning": "I am Tanaka."
+        },
+        {
+          "japanese": "わたしは マリアです。",
+          "romaji": "Watashi wa Maria desu.",
+          "meaning": "I am Maria."
+        },
+        {
+          "japanese": "なまえは けんです。",
+          "romaji": "Namae wa Ken desu.",
+          "meaning": "My name is Ken."
+        },
+        {
+          "japanese": "はじめまして。わたしは アンです。",
+          "romaji": "Hajimemashite. Watashi wa An desu.",
+          "meaning": "How do you do? I am Anh."
+        }
+      ],
+      "notes": [
+        "The topic particle は is written ha but pronounced wa.",
+        "Never add さん to your own name: さん is for other people."
+      ]
+    },
+    {
+      "title": "Ask someone's name",
+      "pattern": "なまえは なんですか。",
+      "explanation": "なまえ means name and なん means what. Adding か after です makes the sentence a question. When you know the name, use it with さん instead of saying あなた.",
+      "examples": [
+        {
+          "japanese": "なまえは なんですか。",
+          "romaji": "Namae wa nan desu ka.",
+          "meaning": "What is your name?"
+        },
+        {
+          "japanese": "おなまえは なんですか。",
+          "romaji": "Onamae wa nan desu ka.",
+          "meaning": "What is your name? (more polite)"
+        },
+        {
+          "japanese": "たなかさんですか。",
+          "romaji": "Tanaka-san desu ka.",
+          "meaning": "Are you Ms Tanaka?"
+        },
+        {
+          "japanese": "こちらこそ、よろしくおねがいします。",
+          "romaji": "Kochira koso, yoroshiku onegaishimasu.",
+          "meaning": "Likewise, nice to meet you."
+        }
+      ],
+      "notes": [
+        "お before なまえ makes it more polite when asking about someone else's name.",
+        "あなた can sound too direct; Japanese speakers prefer the person's name."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "わたしは さくらです。",
+      "I am Sakura."
+    ],
+    [
+      "なまえは なんですか。",
+      "What is your name?"
+    ],
+    [
+      "はじめまして。よろしくおねがいします。",
+      "How do you do? Nice to meet you."
+    ],
+    [
+      "こちらこそ、よろしくおねがいします。",
+      "Likewise, nice to meet you."
+    ]
+  ],
+  "dialogue": [
+    [
+      "たなか",
+      "こんにちは。なまえは なんですか。",
+      "マリア",
+      "わたしは マリアです。よろしくおねがいします。"
+    ],
+    [
+      "けん",
+      "はじめまして。わたしは けんです。",
+      "アン",
+      "はじめまして。アンです。"
+    ],
+    [
+      "アン",
+      "よろしくおねがいします。",
+      "けん",
+      "こちらこそ、よろしくおねがいします。"
+    ],
+    [
+      "さくら",
+      "たなかさんですか。",
+      "たなか",
+      "はい、たなかです。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "What does わたし mean?",
+      "options": [
+        "name",
+        "where",
+        "I / me",
+        "teacher"
+      ],
+      "correct": "I / me",
+      "explanation": "わたし is a polite, everyday word for I."
+    },
+    {
+      "prompt": "Complete: わたしは たなか ___。",
+      "options": [
+        "か",
+        "から",
+        "ほん",
+        "です"
+      ],
+      "correct": "です",
+      "explanation": "Use です to politely say who you are."
+    },
+    {
+      "prompt": "Translate: なまえは なんですか。",
+      "options": [
+        "What is your name?",
+        "Where are you from?",
+        "Are you a teacher?",
+        "How old are you?"
+      ],
+      "correct": "What is your name?",
+      "explanation": "なまえ is name and なん is what."
+    },
+    {
+      "prompt": "You meet someone for the first time. What do you say first?",
+      "options": [
+        "またね。",
+        "はじめまして。",
+        "こちらこそ。",
+        "すみません。"
+      ],
+      "correct": "はじめまして。",
+      "explanation": "はじめまして is only for a first meeting."
+    },
+    {
+      "prompt": "Choose the polite self-introduction.",
+      "options": [
+        "わたしは ゆきか。",
+        "わたしは ゆきさんです。",
+        "わたしは ゆきです。",
+        "ゆきから きました。"
+      ],
+      "correct": "わたしは ゆきです。",
+      "explanation": "The pattern is わたしは + name + です, without さん on your own name."
+    },
+    {
+      "prompt": "Someone says よろしくおねがいします to you. Which reply fits?",
+      "options": [
+        "はじめまして。",
+        "またね。",
+        "ありがとう。",
+        "こちらこそ、よろしくおねがいします。"
+      ],
+      "correct": "こちらこそ、よろしくおねがいします。",
+      "explanation": "こちらこそ means likewise."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "What does です do here: わたしは けんです。",
+      "options": [
+        "Politely ends the sentence",
+        "Means where",
+        "Means no",
+        "Makes it plural"
+      ],
+      "correct": "Politely ends the sentence",
+      "explanation": "です is a polite sentence ending."
+    },
+    {
+      "prompt": "Which asks: What is your name?",
+      "options": [
+        "どこから きましたか。",
+        "なまえは なんですか。",
+        "これは なんですか。",
+        "なんさいですか。"
+      ],
+      "correct": "なまえは なんですか。",
+      "explanation": "Use なまえ (name), なん (what) and ですか."
+    },
+    {
+      "prompt": "Complete: わたし ___ アンです。",
+      "options": [
+        "か",
+        "から",
+        "は",
+        "を"
+      ],
+      "correct": "は",
+      "explanation": "は introduces what the sentence is about."
+    },
+    {
+      "prompt": "When do you use さん?",
+      "options": [
+        "After your own name",
+        "At the end of a question",
+        "Before a greeting",
+        "After another person's name"
+      ],
+      "correct": "After another person's name",
+      "explanation": "さん is a polite title for other people."
+    },
+    {
+      "prompt": "Translate: I am Tanaka. Nice to meet you.",
+      "options": [
+        "わたしは たなかです。よろしくおねがいします。",
+        "たなかは なんですか。",
+        "わたしは たなかから きました。",
+        "これは たなかですか。"
+      ],
+      "correct": "わたしは たなかです。よろしくおねがいします。",
+      "explanation": "Use the self-introduction pattern, then the polite phrase."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

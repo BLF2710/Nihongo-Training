@@ -1,0 +1,547 @@
+{
+  "id": "japanese-n1-unit-8-depending-on",
+  "slug": "n1-unit-8-depending-on",
+  "unit": "Japanese N1 Unit 8",
+  "unit_number": 8,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Depending on the Result",
+  "title_jp": "〜いかんで",
+  "objectives": [
+    "I can say a result depends entirely on something.",
+    "Say \"depending on\" with N (の) いかんで / いかんによって",
+    "Say \"regardless of\" with N のいかんにかかわらず",
+    "Talk about pressure, explosions, burning, steam, devices, zero, tickets and scale"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>気圧<rt>きあつ</rt></ruby>",
+      "",
+      "air pressure"
+    ],
+    [
+      "<ruby>圧力<rt>あつりょく</rt></ruby>",
+      "",
+      "pressure"
+    ],
+    [
+      "<ruby>爆発<rt>ばくはつ</rt></ruby>",
+      "",
+      "explosion (+ する)"
+    ],
+    [
+      "<ruby>燃<rt>も</rt></ruby>える",
+      "",
+      "to burn"
+    ],
+    [
+      "<ruby>燃料<rt>ねんりょう</rt></ruby>",
+      "",
+      "fuel"
+    ],
+    [
+      "<ruby>汽車<rt>きしゃ</rt></ruby>",
+      "",
+      "steam train"
+    ],
+    [
+      "<ruby>楽器<rt>がっき</rt></ruby>",
+      "",
+      "musical instrument"
+    ],
+    [
+      "<ruby>零下<rt>れいか</rt></ruby>",
+      "",
+      "below zero"
+    ],
+    [
+      "<ruby>切符<rt>きっぷ</rt></ruby>",
+      "",
+      "ticket"
+    ],
+    [
+      "<ruby>規模<rt>きぼ</rt></ruby>",
+      "",
+      "scale"
+    ],
+    [
+      "〜いかんで",
+      "",
+      "depending on"
+    ],
+    [
+      "〜いかんにかかわらず",
+      "",
+      "regardless of"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "気圧",
+      "word_reading": "きあつ"
+    },
+    {
+      "word_japanese": "圧力",
+      "word_reading": "あつりょく"
+    },
+    {
+      "word_japanese": "爆発",
+      "word_reading": "ばくはつ"
+    },
+    {
+      "word_japanese": "燃える",
+      "word_reading": "もえる"
+    },
+    {
+      "word_japanese": "燃料",
+      "word_reading": "ねんりょう"
+    },
+    {
+      "word_japanese": "汽車",
+      "word_reading": "きしゃ"
+    },
+    {
+      "word_japanese": "楽器",
+      "word_reading": "がっき"
+    },
+    {
+      "word_japanese": "零下",
+      "word_reading": "れいか"
+    },
+    {
+      "word_japanese": "切符",
+      "word_reading": "きっぷ"
+    },
+    {
+      "word_japanese": "規模",
+      "word_reading": "きぼ"
+    }
+  ],
+  "concept": {
+    "title": "Depending on",
+    "text": "N (の) いかんで / いかんによって says a result depends entirely on N:\n<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>いかんで、<ruby>進学<rt>しんがく</rt></ruby>できるかどうかが<ruby>決<rt>き</rt></ruby>まる。 Whether you can go on to the next school depends on your exam results.\nいかん is a formal word for \"how\" (どう).\n\nN のいかんにかかわらず / いかんを<ruby>問<rt>と</rt></ruby>わず says N makes no difference:\n<ruby>理由<rt>りゆう</rt></ruby>のいかんにかかわらず、<ruby>遅刻<rt>ちこく</rt></ruby>は<ruby>認<rt>みと</rt></ruby>めない。 Lateness is not accepted, whatever the reason.",
+    "examples": [
+      "<ruby>天候<rt>てんこう</rt></ruby>いかんによっては、<ruby>試合<rt>しあい</rt></ruby>を<ruby>中止<rt>ちゅうし</rt></ruby>します。",
+      "<ruby>国籍<rt>こくせき</rt></ruby>のいかんを<ruby>問<rt>と</rt></ruby>わず、だれでも<ruby>応募<rt>おうぼ</rt></ruby>できる。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Depending on: 〜いかんで / いかんによって",
+      "pattern": "N (の) + いかんで / いかんによって (は)",
+      "explanation": "Everything turns on N.",
+      "examples": [
+        {
+          "japanese": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>いかんで、<ruby>進学<rt>しんがく</rt></ruby>できるかどうかが<ruby>決<rt>き</rt></ruby>まる。",
+          "romaji": "",
+          "meaning": "Whether you go on to the next school depends on your exam results."
+        },
+        {
+          "japanese": "<ruby>天候<rt>てんこう</rt></ruby>いかんによっては、<ruby>試合<rt>しあい</rt></ruby>を<ruby>中止<rt>ちゅうし</rt></ruby>します。",
+          "romaji": "",
+          "meaning": "Depending on the weather, the match may be cancelled."
+        },
+        {
+          "japanese": "<ruby>燃料<rt>ねんりょう</rt></ruby>の<ruby>価格<rt>かかく</rt></ruby>いかんで、うんちんが<ruby>変<rt>か</rt></ruby>わる。",
+          "romaji": "",
+          "meaning": "Fares change depending on fuel prices."
+        },
+        {
+          "japanese": "<ruby>君<rt>きみ</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>いかんだ。",
+          "romaji": "",
+          "meaning": "It all depends on your effort."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Regardless of: 〜のいかんにかかわらず",
+      "pattern": "N + のいかんにかかわらず / のいかんを<ruby>問<rt>と</rt></ruby>わず",
+      "explanation": "N makes no difference.",
+      "examples": [
+        {
+          "japanese": "<ruby>理由<rt>りゆう</rt></ruby>のいかんにかかわらず、<ruby>遅刻<rt>ちこく</rt></ruby>は<ruby>認<rt>みと</rt></ruby>めない。",
+          "romaji": "",
+          "meaning": "Lateness is not accepted, whatever the reason."
+        },
+        {
+          "japanese": "<ruby>国籍<rt>こくせき</rt></ruby>のいかんを<ruby>問<rt>と</rt></ruby>わず、だれでも<ruby>応募<rt>おうぼ</rt></ruby>できる。",
+          "romaji": "",
+          "meaning": "Anyone can apply, regardless of nationality."
+        },
+        {
+          "japanese": "<ruby>規模<rt>きぼ</rt></ruby>のいかんにかかわらず、すべての<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>同<rt>おな</rt></ruby>じ<ruby>規則<rt>きそく</rt></ruby>が<ruby>適用<rt>てきよう</rt></ruby>される。",
+          "romaji": "",
+          "meaning": "The same rules apply to all companies, whatever their size."
+        },
+        {
+          "japanese": "<ruby>結果<rt>けっか</rt></ruby>のいかんにかかわらず、<ruby>参加<rt>さんか</rt></ruby>したことに<ruby>意味<rt>いみ</rt></ruby>がある。",
+          "romaji": "",
+          "meaning": "Whatever the result, taking part has meaning."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>台風<rt>たいふう</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づいて、<ruby>気圧<rt>きあつ</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がった。",
+      "The air pressure fell as the typhoon approached."
+    ],
+    [
+      "<ruby>工場<rt>こうじょう</rt></ruby>でガスが<ruby>爆発<rt>ばくはつ</rt></ruby>した。",
+      "Gas exploded at the factory."
+    ],
+    [
+      "<ruby>何<rt>なに</rt></ruby>か<ruby>楽器<rt>がっき</rt></ruby>をひけますか。",
+      "Can you play any musical instruments?"
+    ],
+    [
+      "<ruby>今朝<rt>けさ</rt></ruby>は<ruby>零下<rt>れいか</rt></ruby><ruby>五度<rt>ごど</rt></ruby>まで<ruby>下<rt>さ</rt></ruby>がった。",
+      "It went down to five below zero this morning."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>明日<rt>あした</rt></ruby>の<ruby>花火<rt>はなび</rt></ruby><ruby>大会<rt>たいかい</rt></ruby>、やるかな。",
+      "ゆき",
+      "<ruby>天気<rt>てんき</rt></ruby>いかんによっては<ruby>中止<rt>ちゅうし</rt></ruby>だって。"
+    ],
+    [
+      "アナ",
+      "このしょうがくきん、<ruby>留学生<rt>りゅうがくせい</rt></ruby>も<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>めますか。",
+      "たなか",
+      "はい、<ruby>国籍<rt>こくせき</rt></ruby>のいかんを<ruby>問<rt>と</rt></ruby>わず、だれでも<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>めます。"
+    ],
+    [
+      "マイ",
+      "<ruby>昔<rt>むかし</rt></ruby>は<ruby>汽車<rt>きしゃ</rt></ruby>の<ruby>切符<rt>きっぷ</rt></ruby>も<ruby>紙<rt>かみ</rt></ruby>だったんだよね。",
+      "リー",
+      "うん、<ruby>今<rt>いま</rt></ruby>はカードだけど。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "圧",
+      "onyomi": [
+        "アツ",
+        "エン",
+        "オウ"
+      ],
+      "kunyomi": [
+        "お.す",
+        "へ.す",
+        "おさ.える",
+        "お.さえる"
+      ],
+      "meaning_en": "pressure",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "気圧",
+          "reading": "きあつ",
+          "en": "air pressure"
+        },
+        {
+          "word": "圧力",
+          "reading": "あつりょく",
+          "en": "pressure"
+        }
+      ],
+      "mnemonic": "Earth (土) pressed down by a cliff (厂)."
+    },
+    {
+      "char": "爆",
+      "onyomi": [
+        "バク"
+      ],
+      "kunyomi": [
+        "は.ぜる"
+      ],
+      "meaning_en": "explode",
+      "stroke_count": 19,
+      "example_words": [
+        {
+          "word": "爆発",
+          "reading": "ばくはつ",
+          "en": "explosion"
+        },
+        {
+          "word": "原爆",
+          "reading": "げんばく",
+          "en": "atomic bomb"
+        }
+      ],
+      "mnemonic": "Fire (火) that bursts out (暴)."
+    },
+    {
+      "char": "燃",
+      "onyomi": [
+        "ネン"
+      ],
+      "kunyomi": [
+        "も.える",
+        "も.やす",
+        "も.す"
+      ],
+      "meaning_en": "burn",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "燃える",
+          "reading": "もえる",
+          "en": "to burn"
+        },
+        {
+          "word": "燃料",
+          "reading": "ねんりょう",
+          "en": "fuel"
+        }
+      ],
+      "mnemonic": "Fire (火) that is truly (然) alight."
+    },
+    {
+      "char": "汽",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "steam",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "汽車",
+          "reading": "きしゃ",
+          "en": "steam train"
+        },
+        {
+          "word": "汽船",
+          "reading": "きせん",
+          "en": "steamship"
+        }
+      ],
+      "mnemonic": "Water (氵) turned into air (气)."
+    },
+    {
+      "char": "器",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "うつわ"
+      ],
+      "meaning_en": "vessel, device",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "器",
+          "reading": "うつわ",
+          "en": "vessel"
+        },
+        {
+          "word": "楽器",
+          "reading": "がっき",
+          "en": "musical instrument"
+        }
+      ],
+      "mnemonic": "Four mouths (口) around a dog (犬): dishes."
+    },
+    {
+      "char": "零",
+      "onyomi": [
+        "レイ"
+      ],
+      "kunyomi": [
+        "ぜろ",
+        "こぼ.す",
+        "こぼ.れる"
+      ],
+      "meaning_en": "zero",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "零下",
+          "reading": "れいか",
+          "en": "below zero"
+        },
+        {
+          "word": "零点",
+          "reading": "れいてん",
+          "en": "zero points"
+        }
+      ],
+      "mnemonic": "Rain (雨) falling in order (令): drops down to nothing."
+    },
+    {
+      "char": "符",
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "token, ticket",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "切符",
+          "reading": "きっぷ",
+          "en": "ticket"
+        },
+        {
+          "word": "符号",
+          "reading": "ふごう",
+          "en": "sign, code"
+        }
+      ],
+      "mnemonic": "Bamboo (竹) tallies handed (付) over."
+    },
+    {
+      "char": "模",
+      "onyomi": [
+        "モ",
+        "ボ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "model, pattern",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "規模",
+          "reading": "きぼ",
+          "en": "scale"
+        },
+        {
+          "word": "模型",
+          "reading": "もけい",
+          "en": "model"
+        }
+      ],
+      "mnemonic": "Wood (木) shaped like the evening (莫) shadow."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>＿＿、<ruby>進学<rt>しんがく</rt></ruby>できるかどうかが<ruby>決<rt>き</rt></ruby>まる。",
+      "options": [
+        "にてらして",
+        "にそくして",
+        "いかんで",
+        "をおいて"
+      ],
+      "correct": "いかんで",
+      "explanation": "Depending on: いかんで."
+    },
+    {
+      "prompt": "Complete: <ruby>理由<rt>りゆう</rt></ruby>のいかんに＿＿、<ruby>遅刻<rt>ちこく</rt></ruby>は<ruby>認<rt>みと</rt></ruby>めない。",
+      "options": [
+        "よって",
+        "そくして",
+        "てらして",
+        "かかわらず"
+      ],
+      "correct": "かかわらず",
+      "explanation": "Regardless of: いかんにかかわらず."
+    },
+    {
+      "prompt": "What does いかん mean?",
+      "options": [
+        "how (formal どう)",
+        "why",
+        "when",
+        "where"
+      ],
+      "correct": "how (formal どう)",
+      "explanation": "いかん is formal どう."
+    },
+    {
+      "prompt": "Which word means \"fuel\"?",
+      "options": [
+        "<ruby>気圧<rt>きあつ</rt></ruby>",
+        "<ruby>燃料<rt>ねんりょう</rt></ruby>",
+        "<ruby>楽器<rt>がっき</rt></ruby>",
+        "<ruby>規模<rt>きぼ</rt></ruby>"
+      ],
+      "correct": "<ruby>燃料<rt>ねんりょう</rt></ruby>",
+      "explanation": "<ruby>燃料<rt>ねんりょう</rt></ruby>: fuel."
+    },
+    {
+      "prompt": "How is 切符⁠ read?",
+      "options": [
+        "きりふ",
+        "せっぷ",
+        "きっぷ",
+        "きふ"
+      ],
+      "correct": "きっぷ",
+      "explanation": "切符⁠ is read きっぷ."
+    },
+    {
+      "prompt": "Review (lesson 1): complete <ruby>法律<rt>ほうりつ</rt></ruby>に＿＿<ruby>判断<rt>はんだん</rt></ruby>する。",
+      "options": [
+        "いかんで",
+        "そくした",
+        "おいて",
+        "てらして"
+      ],
+      "correct": "てらして",
+      "explanation": "In light of: に<ruby>照<rt>て</rt></ruby>らして."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>天候<rt>てんこう</rt></ruby>いかんによっては、<ruby>試合<rt>しあい</rt></ruby>を<ruby>中止<rt>ちゅうし</rt></ruby>します。",
+      "options": [
+        "The match may be cancelled depending on the weather.",
+        "The match goes ahead in any weather.",
+        "The match was cancelled yesterday.",
+        "The weather is always good."
+      ],
+      "correct": "The match may be cancelled depending on the weather.",
+      "explanation": "いかんによっては: depending on."
+    },
+    {
+      "prompt": "Which word means \"explosion\"?",
+      "options": [
+        "<ruby>圧力<rt>あつりょく</rt></ruby>",
+        "<ruby>爆発<rt>ばくはつ</rt></ruby>",
+        "<ruby>零下<rt>れいか</rt></ruby>",
+        "<ruby>汽車<rt>きしゃ</rt></ruby>"
+      ],
+      "correct": "<ruby>爆発<rt>ばくはつ</rt></ruby>",
+      "explanation": "<ruby>爆発<rt>ばくはつ</rt></ruby>: explosion."
+    },
+    {
+      "prompt": "Read: <ruby>国籍<rt>こくせき</rt></ruby>のいかんを<ruby>問<rt>と</rt></ruby>わず、だれでも<ruby>応募<rt>おうぼ</rt></ruby>できる。",
+      "options": [
+        "Only Japanese citizens can apply.",
+        "Nobody can apply.",
+        "Anyone can apply, whatever their nationality.",
+        "You need two nationalities."
+      ],
+      "correct": "Anyone can apply, whatever their nationality.",
+      "explanation": "いかんを<ruby>問<rt>と</rt></ruby>わず: regardless of."
+    },
+    {
+      "prompt": "Read: <ruby>今朝<rt>けさ</rt></ruby>は<ruby>零下<rt>れいか</rt></ruby><ruby>五度<rt>ごど</rt></ruby>まで<ruby>下<rt>さ</rt></ruby>がった。",
+      "options": [
+        "It was five degrees warm.",
+        "It was very hot this morning.",
+        "It snowed five centimetres.",
+        "It fell to five below zero this morning."
+      ],
+      "correct": "It fell to five below zero this morning.",
+      "explanation": "<ruby>零下<rt>れいか</rt></ruby>: below zero."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-8-in-light-of"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

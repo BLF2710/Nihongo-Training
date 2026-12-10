@@ -1,0 +1,289 @@
+{
+  "id": "japanese-n2-unit-9-review",
+  "slug": "n2-unit-9-review",
+  "unit": "Japanese N2 Unit 9",
+  "unit_number": 9,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 9 Review",
+  "title_jp": "ユニット9の ふくしゅう",
+  "objectives": [
+    "I can look back, pass on news and say what I hope for.",
+    "Choose between たものだ, とか, とのことだ, ものなら, ことだ and たいものだ",
+    "Read an email from a friend"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>田<rt>た</rt></ruby>んぼ",
+      "",
+      "rice field"
+    ],
+    [
+      "<ruby>森<rt>もり</rt></ruby>",
+      "",
+      "forest"
+    ],
+    [
+      "<ruby>湖<rt>みずうみ</rt></ruby>",
+      "",
+      "lake"
+    ],
+    [
+      "<ruby>坂道<rt>さかみち</rt></ruby>",
+      "",
+      "sloping road, hill"
+    ],
+    [
+      "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む",
+      "",
+      "to apply"
+    ],
+    [
+      "<ruby>登山<rt>とざん</rt></ruby>",
+      "",
+      "mountain climbing"
+    ],
+    [
+      "<ruby>自宅<rt>じたく</rt></ruby>",
+      "",
+      "one's home"
+    ],
+    [
+      "<ruby>庭<rt>にわ</rt></ruby>",
+      "",
+      "garden"
+    ],
+    [
+      "<ruby>靴<rt>くつ</rt></ruby>",
+      "",
+      "shoes"
+    ],
+    [
+      "<ruby>箱<rt>はこ</rt></ruby>",
+      "",
+      "box"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 9 together",
+    "text": "Memories, news and wishes:\n・V-たものだ: used to; ものだ: how things are; ものがある: something moving\n・とか: I heard (vague); とのことだ: I was told\n・V-potential ものなら: if only I could; V-volitional ものなら: if you dare\n・ことだ: you should; ことはない: no need to; ことに: to my …\n・たいものだ: I really wish; ないものか: is there no way",
+    "examples": [
+      "<ruby>子<rt>こ</rt></ruby>どものころ、よく<ruby>森<rt>もり</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>んだものだ。",
+      "いつか<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>登山<rt>とざん</rt></ruby>したいものだ。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>昔<rt>むかし</rt></ruby>は<ruby>自宅<rt>じたく</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>田<rt>た</rt></ruby>んぼが<ruby>広<rt>ひろ</rt></ruby>がっていた。",
+      "Rice fields used to stretch out in front of our home."
+    ],
+    [
+      "<ruby>湖<rt>みずうみ</rt></ruby>までの<ruby>坂道<rt>さかみち</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったより<ruby>長<rt>なが</rt></ruby>かった。",
+      "The hill road to the lake was longer than I thought."
+    ],
+    [
+      "<ruby>登山<rt>とざん</rt></ruby><ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>んで、<ruby>新<rt>あたら</rt></ruby>しい<ruby>靴<rt>くつ</rt></ruby>を<ruby>買<rt>か</rt></ruby>った。",
+      "I signed up for a climbing class and bought new shoes."
+    ],
+    [
+      "<ruby>庭<rt>にわ</rt></ruby>で<ruby>見<rt>み</rt></ruby>つけた<ruby>古<rt>ふる</rt></ruby>い<ruby>箱<rt>はこ</rt></ruby>に、<ruby>祖父<rt>そふ</rt></ruby>の<ruby>手紙<rt>てがみ</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っていた。",
+      "In an old box I found in the garden were my grandfather's letters."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "すずきさん、<ruby>留学<rt>りゅうがく</rt></ruby>するとか。",
+      "ゆき",
+      "うん、<ruby>本人<rt>ほんにん</rt></ruby>から<ruby>聞<rt>き</rt></ruby>いたよ。<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>に<ruby>行<rt>い</rt></ruby>くとのことだった。"
+    ],
+    [
+      "アナ",
+      "<ruby>私<rt>わたし</rt></ruby>も<ruby>行<rt>い</rt></ruby>けるものなら、<ruby>海外<rt>かいがい</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>したいです。",
+      "たなか",
+      "それなら、まずしょうがくきんを<ruby>調<rt>しら</rt></ruby>べることですね。"
+    ],
+    [
+      "マイ",
+      "<ruby>試験<rt>しけん</rt></ruby>に<ruby>落<rt>お</rt></ruby>ちたらどうしよう。",
+      "リー",
+      "そんなに<ruby>心配<rt>しんぱい</rt></ruby>することはないよ。たくさん<ruby>勉強<rt>べんきょう</rt></ruby>したんだから。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Email from a friend",
+    "text_jp": "<ruby>件名<rt>けんめい</rt></ruby>：お<ruby>元気<rt>げんき</rt></ruby>ですか\nけんさん、お<ruby>久<rt>ひさ</rt></ruby>しぶりです。こちらは<ruby>毎日<rt>まいにち</rt></ruby><ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っています。<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>によると、<ruby>今年<rt>ことし</rt></ruby>は<ruby>湖<rt>みずうみ</rt></ruby>が<ruby>全部<rt>ぜんぶ</rt></ruby>こおったとのことです。<ruby>子<rt>こ</rt></ruby>どものころは、よくこおった<ruby>湖<rt>みずうみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>いたものですが、<ruby>今<rt>いま</rt></ruby>はとても<ruby>危<rt>あぶ</rt></ruby>ないそうです。\nところで、<ruby>春<rt>はる</rt></ruby>に<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>登山<rt>とざん</rt></ruby>に<ruby>行<rt>い</rt></ruby>きませんか。<ruby>私<rt>わたし</rt></ruby>はもう<ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>みました。<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>の<ruby>坂道<rt>さかみち</rt></ruby>はきついので、いい<ruby>靴<rt>くつ</rt></ruby>を<ruby>買<rt>か</rt></ruby>っておくことです。\n<ruby>来<rt>こ</rt></ruby>られるものなら、ぜひ<ruby>来<rt>き</rt></ruby>てください。<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>会<rt>あ</rt></ruby>って、ゆっくり<ruby>話<rt>はな</rt></ruby>したいものです。\nゆき",
+    "en_translation": "Subject: How are you?\nKen, it's been a long time. It's snowing here every day. According to the neighbours, the whole lake froze this year. As kids we used to walk on the frozen lake, but apparently it's very dangerous now.\nBy the way, would you like to go climbing with me in spring? I've already signed up for a class. The hill road near the top is tough, so you should buy good shoes in advance.\nIf you can make it, please come. I'd really love to see you after so long and have a good chat.\nYuki",
+    "questions": [
+      {
+        "prompt": "What did the neighbours say?",
+        "options": [
+          "The lake dried up",
+          "The whole lake froze",
+          "It hasn't snowed",
+          "The class is full"
+        ],
+        "correct": "The whole lake froze",
+        "explanation": "<ruby>湖<rt>みずうみ</rt></ruby>が<ruby>全部<rt>ぜんぶ</rt></ruby>こおったとのことです。"
+      },
+      {
+        "prompt": "What does Yuki advise Ken to do?",
+        "options": [
+          "Walk on the lake",
+          "Cancel the trip",
+          "Buy good shoes in advance",
+          "Start a class"
+        ],
+        "correct": "Buy good shoes in advance",
+        "explanation": "いい<ruby>靴<rt>くつ</rt></ruby>を<ruby>買<rt>か</rt></ruby>っておくことです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Yuki has already signed up for the climbing class.",
+        "answer": "true",
+        "explanation": "<ruby>私<rt>わたし</rt></ruby>はもう<ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>みました。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>子<rt>こ</rt></ruby>どものころは、よくこおった<ruby>湖<rt>みずうみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>いた___ですが…",
+        "answers": [
+          "もの"
+        ],
+        "explanation": "たものだ: used to."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows Yuki's wish to meet?",
+        "explanation": "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>会<rt>あ</rt></ruby>って、ゆっくり<ruby>話<rt>はな</rt></ruby>したいものです。",
+        "paragraph": 4,
+        "sentence": 2
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どものころ、よく<ruby>遊<rt>あそ</rt></ruby>んだ＿＿。",
+      "options": [
+        "ことだ",
+        "とか",
+        "ものだ",
+        "ものなら"
+      ],
+      "correct": "ものだ",
+      "explanation": "Used to: V-たものだ."
+    },
+    {
+      "prompt": "Complete: <ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おく</rt></ruby>れる＿＿です。",
+      "options": [
+        "ものなら",
+        "もの",
+        "ことに",
+        "とのこと"
+      ],
+      "correct": "とのこと",
+      "explanation": "I was told: とのことです."
+    },
+    {
+      "prompt": "Complete: できる＿＿、もう<ruby>一度<rt>いちど</rt></ruby><ruby>若<rt>わか</rt></ruby>くなりたい。",
+      "options": [
+        "ものなら",
+        "ことだ",
+        "とか",
+        "ことに"
+      ],
+      "correct": "ものなら",
+      "explanation": "If only I could: ものなら."
+    },
+    {
+      "prompt": "Complete: <ruby>風邪<rt>かぜ</rt></ruby>を<ruby>早<rt>はや</rt></ruby>く<ruby>治<rt>なお</rt></ruby>したいなら、よく<ruby>寝<rt>ね</rt></ruby>る＿＿。",
+      "options": [
+        "ものだ",
+        "ことだ",
+        "ことはない",
+        "とか"
+      ],
+      "correct": "ことだ",
+      "explanation": "Advice: ことだ."
+    },
+    {
+      "prompt": "Complete: いつか<ruby>世界<rt>せかい</rt></ruby>を<ruby>旅行<rt>りょこう</rt></ruby>し＿＿。",
+      "options": [
+        "たものだ",
+        "ることだ",
+        "たいものだ",
+        "ないことだ"
+      ],
+      "correct": "たいものだ",
+      "explanation": "A deep wish: たいものだ."
+    },
+    {
+      "prompt": "Which word means \"to apply\"?",
+      "options": [
+        "<ruby>登山<rt>とざん</rt></ruby>",
+        "<ruby>自宅<rt>じたく</rt></ruby>",
+        "<ruby>坂道<rt>さかみち</rt></ruby>",
+        "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む"
+      ],
+      "correct": "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む",
+      "explanation": "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む: to apply."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>授業<rt>じゅぎょう</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れようものなら、<ruby>先生<rt>せんせい</rt></ruby>にひどく<ruby>怒<rt>おこ</rt></ruby>られる。",
+      "options": [
+        "If you're late, the teacher will be furious.",
+        "The teacher is often late.",
+        "Being late is fine.",
+        "The teacher praises latecomers."
+      ],
+      "correct": "If you're late, the teacher will be furious.",
+      "explanation": "ようものなら: if you dare."
+    },
+    {
+      "prompt": "Read: <ruby>山田<rt>やまだ</rt></ruby>さん、<ruby>来月<rt>らいげつ</rt></ruby><ruby>結婚<rt>けっこん</rt></ruby>するとか。",
+      "options": [
+        "Yamada got married last month.",
+        "I heard Yamada's getting married next month.",
+        "Yamada will never marry.",
+        "I'm marrying Yamada."
+      ],
+      "correct": "I heard Yamada's getting married next month.",
+      "explanation": "とか: I heard (vague)."
+    },
+    {
+      "prompt": "Which word means \"lake\"?",
+      "options": [
+        "<ruby>森<rt>もり</rt></ruby>",
+        "<ruby>田<rt>た</rt></ruby>んぼ",
+        "<ruby>湖<rt>みずうみ</rt></ruby>",
+        "<ruby>庭<rt>にわ</rt></ruby>"
+      ],
+      "correct": "<ruby>湖<rt>みずうみ</rt></ruby>",
+      "explanation": "<ruby>湖<rt>みずうみ</rt></ruby>: lake."
+    },
+    {
+      "prompt": "Read: おどろいたことに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>家<rt>いえ</rt></ruby>を<ruby>建<rt>た</rt></ruby>てた。",
+      "options": [
+        "He was surprised to build a house.",
+        "He asked me to build a house.",
+        "Nobody was surprised.",
+        "To my surprise, he built the house alone."
+      ],
+      "correct": "To my surprise, he built the house alone.",
+      "explanation": "ことに: to my surprise."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-9-used-to",
+    "japanese-n2-unit-9-i-heard",
+    "japanese-n2-unit-9-if-only",
+    "japanese-n2-unit-9-you-should",
+    "japanese-n2-unit-9-i-hope"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

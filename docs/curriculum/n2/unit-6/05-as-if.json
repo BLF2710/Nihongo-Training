@@ -1,0 +1,538 @@
+{
+  "id": "japanese-n2-unit-6-as-if",
+  "slug": "n2-unit-6-as-if",
+  "unit": "Japanese N2 Unit 6",
+  "unit_number": 6,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "As If About to Cry",
+  "title_jp": "〜んばかりに・〜かのようだ",
+  "objectives": [
+    "I can describe something as if it were about to happen.",
+    "Say \"as if about to\" with V-ない stem + んばかりに",
+    "Say \"as if\" with plain form + かのようだ",
+    "Talk about performances, dance, the arts, chapters and printing"
+  ],
+  "vocabulary": [
+    [
+      "えんぎ",
+      "",
+      "acting, performance"
+    ],
+    [
+      "<ruby>出演<rt>しゅつえん</rt></ruby>",
+      "",
+      "appearance (on stage, TV) (+ する)"
+    ],
+    [
+      "<ruby>舞台<rt>ぶたい</rt></ruby>",
+      "",
+      "stage"
+    ],
+    [
+      "お<ruby>見舞<rt>みま</rt></ruby>い",
+      "",
+      "visiting someone who is ill"
+    ],
+    [
+      "<ruby>芸術<rt>げいじゅつ</rt></ruby>",
+      "",
+      "art"
+    ],
+    [
+      "<ruby>芸能人<rt>げいのうじん</rt></ruby>",
+      "",
+      "entertainer, celebrity"
+    ],
+    [
+      "<ruby>文章<rt>ぶんしょう</rt></ruby>",
+      "",
+      "writing, text"
+    ],
+    [
+      "<ruby>朝刊<rt>ちょうかん</rt></ruby>",
+      "",
+      "morning newspaper"
+    ],
+    [
+      "<ruby>印刷<rt>いんさつ</rt></ruby>",
+      "",
+      "printing (+ する)"
+    ],
+    [
+      "〜んばかりに",
+      "",
+      "as if about to"
+    ],
+    [
+      "〜かのようだ",
+      "",
+      "as if"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "演技",
+      "word_reading": "えんぎ"
+    },
+    {
+      "word_japanese": "出演",
+      "word_reading": "しゅつえん"
+    },
+    {
+      "word_japanese": "舞台",
+      "word_reading": "ぶたい"
+    },
+    {
+      "word_japanese": "お見舞い",
+      "word_reading": "おみまい"
+    },
+    {
+      "word_japanese": "芸術",
+      "word_reading": "げいじゅつ"
+    },
+    {
+      "word_japanese": "芸能人",
+      "word_reading": "げいのうじん"
+    },
+    {
+      "word_japanese": "文章",
+      "word_reading": "ぶんしょう"
+    },
+    {
+      "word_japanese": "朝刊",
+      "word_reading": "ちょうかん"
+    },
+    {
+      "word_japanese": "印刷",
+      "word_reading": "いんさつ"
+    }
+  ],
+  "concept": {
+    "title": "As if",
+    "text": "V-ない stem + んばかりに says someone looked as if they were just about to do something. It is written, vivid language:\n<ruby>彼女<rt>かのじょ</rt></ruby>はなき<ruby>出<rt>だ</rt></ruby>さんばかりの<ruby>顔<rt>かお</rt></ruby>をしていた。 She looked as if she was about to burst into tears.\nする becomes せんばかり. Before a noun: んばかりの N.\n\nPlain form + かのようだ / かのように compares a situation to something it isn't:\nまるで<ruby>夏<rt>なつ</rt></ruby>が<ruby>来<rt>き</rt></ruby>たかのような<ruby>暑<rt>あつ</rt></ruby>さだ。 It's so hot, it's as if summer has come.",
+    "examples": [
+      "<ruby>客<rt>きゃく</rt></ruby>は「<ruby>早<rt>はや</rt></ruby>くしろ」と<ruby>言<rt>い</rt></ruby>わんばかりに<ruby>時計<rt>とけい</rt></ruby>を<ruby>見<rt>み</rt></ruby>た。",
+      "<ruby>何<rt>なに</rt></ruby>もなかったかのように、<ruby>彼<rt>かれ</rt></ruby>は<ruby>笑<rt>わら</rt></ruby>った。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "As if about to: 〜んばかりに",
+      "pattern": "V-ない stem + んばかりに / んばかりの N (する → せんばかり)",
+      "explanation": "Describes another person's look or behaviour, not your own.",
+      "examples": [
+        {
+          "japanese": "<ruby>彼女<rt>かのじょ</rt></ruby>はなき<ruby>出<rt>だ</rt></ruby>さんばかりの<ruby>顔<rt>かお</rt></ruby>をしていた。",
+          "romaji": "",
+          "meaning": "She looked as if she was about to burst into tears."
+        },
+        {
+          "japanese": "<ruby>客<rt>きゃく</rt></ruby>は「<ruby>早<rt>はや</rt></ruby>くしろ」と<ruby>言<rt>い</rt></ruby>わんばかりに<ruby>時計<rt>とけい</rt></ruby>を<ruby>見<rt>み</rt></ruby>た。",
+          "romaji": "",
+          "meaning": "The customer looked at the clock as if to say \"Hurry up\"."
+        },
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもは<ruby>飛<rt>と</rt></ruby>び<ruby>上<rt>あ</rt></ruby>がらんばかりに<ruby>喜<rt>よろこ</rt></ruby>んだ。",
+          "romaji": "",
+          "meaning": "The child was so happy he almost jumped for joy."
+        },
+        {
+          "japanese": "<ruby>舞台<rt>ぶたい</rt></ruby>が<ruby>終<rt>お</rt></ruby>わると、<ruby>割<rt>わ</rt></ruby>れんばかりのはくしゅが<ruby>起<rt>お</rt></ruby>こった。",
+          "romaji": "",
+          "meaning": "When the play ended there was thunderous applause."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "As if: 〜かのようだ / 〜かのように",
+      "pattern": "plain form + かのようだ / かのように / かのような N",
+      "explanation": "The thing is not true, but it looks or feels that way. Often with まるで.",
+      "examples": [
+        {
+          "japanese": "まるで<ruby>夏<rt>なつ</rt></ruby>が<ruby>来<rt>き</rt></ruby>たかのような<ruby>暑<rt>あつ</rt></ruby>さだ。",
+          "romaji": "",
+          "meaning": "It's so hot, it's as if summer has come."
+        },
+        {
+          "japanese": "<ruby>何<rt>なに</rt></ruby>もなかったかのように、<ruby>彼<rt>かれ</rt></ruby>は<ruby>笑<rt>わら</rt></ruby>った。",
+          "romaji": "",
+          "meaning": "He laughed as if nothing had happened."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>のえんぎは、<ruby>本当<rt>ほんとう</rt></ruby>にその<ruby>人<rt>ひと</rt></ruby>であるかのようだった。",
+          "romaji": "",
+          "meaning": "His acting was as if he really were that person."
+        },
+        {
+          "japanese": "その<ruby>芸術<rt>げいじゅつ</rt></ruby><ruby>作品<rt>さくひん</rt></ruby>は、まるで<ruby>生<rt>い</rt></ruby>きているかのように<ruby>見<rt>み</rt></ruby>える。",
+          "romaji": "",
+          "meaning": "That work of art looks as if it were alive."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "あの<ruby>芸能人<rt>げいのうじん</rt></ruby>は<ruby>来週<rt>らいしゅう</rt></ruby>のドラマに<ruby>出演<rt>しゅつえん</rt></ruby>する。",
+      "That celebrity is appearing in next week's drama."
+    ],
+    [
+      "<ruby>友<rt>とも</rt></ruby>だちが<ruby>入院<rt>にゅういん</rt></ruby>したので、お<ruby>見舞<rt>みま</rt></ruby>いに<ruby>行<rt>い</rt></ruby>った。",
+      "My friend was in hospital, so I went to visit."
+    ],
+    [
+      "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>朝刊<rt>ちょうかん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでから<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>行<rt>い</rt></ruby>く。",
+      "Every morning I read the morning paper before going to work."
+    ],
+    [
+      "この<ruby>文章<rt>ぶんしょう</rt></ruby>をじゅうまい<ruby>印刷<rt>いんさつ</rt></ruby>してください。",
+      "Please print ten copies of this text."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>舞台<rt>ぶたい</rt></ruby>、どうだった？",
+      "ゆき",
+      "すごかったよ。<ruby>最後<rt>さいご</rt></ruby>は<ruby>割<rt>わ</rt></ruby>れんばかりのはくしゅだった。"
+    ],
+    [
+      "アナ",
+      "あのはいゆうのえんぎ、<ruby>上手<rt>じょうず</rt></ruby>ですね。",
+      "たなか",
+      "ええ、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>怒<rt>おこ</rt></ruby>っているかのようでした。"
+    ],
+    [
+      "マイ",
+      "<ruby>店長<rt>てんちょう</rt></ruby>、<ruby>怒<rt>おこ</rt></ruby>ってた？",
+      "リー",
+      "<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わなかったけど、「<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>れ」と<ruby>言<rt>い</rt></ruby>わんばかりの<ruby>顔<rt>かお</rt></ruby>だったよ。"
+    ],
+    [
+      "けん",
+      "このポスター、どこで<ruby>印刷<rt>いんさつ</rt></ruby>したの？",
+      "ゆき",
+      "<ruby>駅前<rt>えきまえ</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>。まるで<ruby>本物<rt>ほんもの</rt></ruby>の<ruby>芸術<rt>げいじゅつ</rt></ruby>みたいでしょう？"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "演",
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "perform",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "演技",
+          "reading": "えんぎ",
+          "en": "acting"
+        },
+        {
+          "word": "出演",
+          "reading": "しゅつえん",
+          "en": "appearance"
+        }
+      ],
+      "mnemonic": "Water (氵) flowing as a show unfolds."
+    },
+    {
+      "char": "舞",
+      "onyomi": [
+        "ブ"
+      ],
+      "kunyomi": [
+        "ま.う",
+        "-ま.う",
+        "まい"
+      ],
+      "meaning_en": "dance",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "舞台",
+          "reading": "ぶたい",
+          "en": "stage"
+        },
+        {
+          "word": "お見舞い",
+          "reading": "おみまい",
+          "en": "sick visit"
+        }
+      ],
+      "mnemonic": "Feet stepping apart (舛) under a dancer's sleeves."
+    },
+    {
+      "char": "芸",
+      "onyomi": [
+        "ゲイ",
+        "ウン"
+      ],
+      "kunyomi": [
+        "う.える",
+        "のり",
+        "わざ"
+      ],
+      "meaning_en": "art, skill",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "芸術",
+          "reading": "げいじゅつ",
+          "en": "art"
+        },
+        {
+          "word": "芸能人",
+          "reading": "げいのうじん",
+          "en": "entertainer"
+        }
+      ],
+      "mnemonic": "Planting grass (艹) with skill."
+    },
+    {
+      "char": "章",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "chapter; badge",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "文章",
+          "reading": "ぶんしょう",
+          "en": "writing"
+        },
+        {
+          "word": "第一章",
+          "reading": "だいいっしょう",
+          "en": "chapter one"
+        }
+      ],
+      "mnemonic": "Music (音) up to the tenth (十) bar: a section."
+    },
+    {
+      "char": "刊",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "publish",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "朝刊",
+          "reading": "ちょうかん",
+          "en": "morning paper"
+        },
+        {
+          "word": "夕刊",
+          "reading": "ゆうかん",
+          "en": "evening paper"
+        }
+      ],
+      "mnemonic": "Carving (刂) a block (干) for print."
+    },
+    {
+      "char": "刷",
+      "onyomi": [
+        "サツ"
+      ],
+      "kunyomi": [
+        "す.る",
+        "-ず.り",
+        "-ずり",
+        "は.く"
+      ],
+      "meaning_en": "print",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "印刷",
+          "reading": "いんさつ",
+          "en": "printing"
+        },
+        {
+          "word": "刷る",
+          "reading": "する",
+          "en": "to print"
+        }
+      ],
+      "mnemonic": "A brush pressed down with a knife (刂) edge."
+    }
+  ],
+  "reading": {
+    "genre": "Theatre review",
+    "text_jp": "<ruby>先週<rt>せんしゅう</rt></ruby>、<ruby>市民<rt>しみん</rt></ruby><ruby>会館<rt>かいかん</rt></ruby>で<ruby>高校生<rt>こうこうせい</rt></ruby>のえんげきを<ruby>見<rt>み</rt></ruby>た。<ruby>初<rt>はじ</rt></ruby>めての<ruby>舞台<rt>ぶたい</rt></ruby>だと<ruby>聞<rt>き</rt></ruby>いていたので、あまり<ruby>期待<rt>きたい</rt></ruby>していなかった。\nしかし、まくが<ruby>上<rt>あ</rt></ruby>がると、その<ruby>考<rt>かんが</rt></ruby>えはすぐに<ruby>変<rt>か</rt></ruby>わった。<ruby>主人公<rt>しゅじんこう</rt></ruby>の<ruby>母親<rt>ははおや</rt></ruby>を<ruby>演<rt>えん</rt></ruby>じた<ruby>女子<rt>じょし</rt></ruby><ruby>生徒<rt>せいと</rt></ruby>は、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>子<rt>こ</rt></ruby>どもを<ruby>失<rt>うしな</rt></ruby>ったかのように、<ruby>静<rt>しず</rt></ruby>かにないていた。<ruby>客席<rt>きゃくせき</rt></ruby>からも、なき<ruby>出<rt>だ</rt></ruby>さんばかりの<ruby>声<rt>こえ</rt></ruby>が<ruby>聞<rt>き</rt></ruby>こえた。\n<ruby>最後<rt>さいご</rt></ruby>の<ruby>場面<rt>ばめん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わると、<ruby>割<rt>わ</rt></ruby>れんばかりのはくしゅが<ruby>起<rt>お</rt></ruby>こった。えんぎの<ruby>芸術<rt>げいじゅつ</rt></ruby>に、ねんれいは<ruby>関係<rt>かんけい</rt></ruby>ないと<ruby>感<rt>かん</rt></ruby>じた<ruby>夜<rt>よる</rt></ruby>だった。",
+    "en_translation": "Last week I saw a play by high-school students at the civic hall. I'd heard it was their first time on stage, so I didn't expect much.\nBut once the curtain rose, I quickly changed my mind. The girl who played the hero's mother cried quietly, as if she had really lost her child. From the audience too, you could hear people on the verge of tears.\nWhen the last scene ended, there was thunderous applause. It was a night that made me feel age has nothing to do with the art of acting.",
+    "questions": [
+      {
+        "prompt": "What did the writer expect before the play?",
+        "options": [
+          "A professional show",
+          "Not much",
+          "A comedy",
+          "A very long play"
+        ],
+        "correct": "Not much",
+        "explanation": "あまり<ruby>期待<rt>きたい</rt></ruby>していなかった。"
+      },
+      {
+        "prompt": "How did the girl playing the mother act?",
+        "options": [
+          "As if she were laughing",
+          "As if she had forgotten her lines",
+          "As if she had really lost her child",
+          "As if she were the audience"
+        ],
+        "correct": "As if she had really lost her child",
+        "explanation": "<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>子<rt>こ</rt></ruby>どもを<ruby>失<rt>うしな</rt></ruby>ったかのように。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The audience was silent at the end.",
+        "answer": "false",
+        "explanation": "<ruby>割<rt>わ</rt></ruby>れんばかりのはくしゅが<ruby>起<rt>お</rt></ruby>こった。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>子<rt>こ</rt></ruby>どもを<ruby>失<rt>うしな</rt></ruby>った___、<ruby>静<rt>しず</rt></ruby>かにないていた。",
+        "answers": [
+          "かのように"
+        ],
+        "explanation": "かのように: as if."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence gives the writer's final thought?",
+        "explanation": "えんぎの<ruby>芸術<rt>げいじゅつ</rt></ruby>に、ねんれいは<ruby>関係<rt>かんけい</rt></ruby>ないと<ruby>感<rt>かん</rt></ruby>じた<ruby>夜<rt>よる</rt></ruby>だった。",
+        "paragraph": 3,
+        "sentence": 2
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>彼女<rt>かのじょ</rt></ruby>はなき<ruby>出<rt>だ</rt></ruby>さん＿＿の<ruby>顔<rt>かお</rt></ruby>をしていた。",
+      "options": [
+        "ほか",
+        "ばかり",
+        "がち",
+        "おそれ"
+      ],
+      "correct": "ばかり",
+      "explanation": "As if about to: んばかりの."
+    },
+    {
+      "prompt": "Complete: <ruby>何<rt>なに</rt></ruby>もなかった＿＿、<ruby>彼<rt>かれ</rt></ruby>は<ruby>笑<rt>わら</rt></ruby>った。",
+      "options": [
+        "かねない",
+        "ざるを<ruby>得<rt>え</rt></ruby>ず",
+        "かのように",
+        "がちに"
+      ],
+      "correct": "かのように",
+      "explanation": "As if: かのように."
+    },
+    {
+      "prompt": "What is the んばかり form of <ruby>言<rt>い</rt></ruby>う?",
+      "options": [
+        "<ruby>言<rt>い</rt></ruby>いんばかり",
+        "<ruby>言<rt>い</rt></ruby>うんばかり",
+        "<ruby>言<rt>い</rt></ruby>えんばかり",
+        "<ruby>言<rt>い</rt></ruby>わんばかり"
+      ],
+      "correct": "<ruby>言<rt>い</rt></ruby>わんばかり",
+      "explanation": "V-ない stem + んばかり: <ruby>言<rt>い</rt></ruby>わ + んばかり."
+    },
+    {
+      "prompt": "Which word means \"stage\"?",
+      "options": [
+        "<ruby>舞台<rt>ぶたい</rt></ruby>",
+        "えんぎ",
+        "<ruby>芸術<rt>げいじゅつ</rt></ruby>",
+        "<ruby>文章<rt>ぶんしょう</rt></ruby>"
+      ],
+      "correct": "<ruby>舞台<rt>ぶたい</rt></ruby>",
+      "explanation": "<ruby>舞台<rt>ぶたい</rt></ruby>: stage."
+    },
+    {
+      "prompt": "How is 朝刊⁠ read?",
+      "options": [
+        "あさかん",
+        "ちょうかん",
+        "ちょうけん",
+        "あさがん"
+      ],
+      "correct": "ちょうかん",
+      "explanation": "朝刊⁠ is read ちょうかん."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>雨<rt>あめ</rt></ruby>がひどいので、<ruby>中止<rt>ちゅうし</rt></ruby>せ＿＿。",
+      "options": [
+        "んばかりだ",
+        "かのようだ",
+        "ざるを<ruby>得<rt>え</rt></ruby>ない",
+        "がちだ"
+      ],
+      "correct": "ざるを<ruby>得<rt>え</rt></ruby>ない",
+      "explanation": "No choice but to: せざるを<ruby>得<rt>え</rt></ruby>ない."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: まるで<ruby>夏<rt>なつ</rt></ruby>が<ruby>来<rt>き</rt></ruby>たかのような<ruby>暑<rt>あつ</rt></ruby>さだ。",
+      "options": [
+        "Summer has come early.",
+        "Summer isn't hot this year.",
+        "It's cold for summer.",
+        "It's as hot as if summer had come."
+      ],
+      "correct": "It's as hot as if summer had come.",
+      "explanation": "かのような: as if."
+    },
+    {
+      "prompt": "Which word means \"visiting someone who is ill\"?",
+      "options": [
+        "お<ruby>見舞<rt>みま</rt></ruby>い",
+        "<ruby>出演<rt>しゅつえん</rt></ruby>",
+        "<ruby>印刷<rt>いんさつ</rt></ruby>",
+        "<ruby>朝刊<rt>ちょうかん</rt></ruby>"
+      ],
+      "correct": "お<ruby>見舞<rt>みま</rt></ruby>い",
+      "explanation": "お<ruby>見舞<rt>みま</rt></ruby>い: sick visit."
+    },
+    {
+      "prompt": "Read: <ruby>子<rt>こ</rt></ruby>どもは<ruby>飛<rt>と</rt></ruby>び<ruby>上<rt>あ</rt></ruby>がらんばかりに<ruby>喜<rt>よろこ</rt></ruby>んだ。",
+      "options": [
+        "The child jumped and got hurt.",
+        "The child was so happy he almost jumped.",
+        "The child was not happy.",
+        "The child couldn't jump."
+      ],
+      "correct": "The child was so happy he almost jumped.",
+      "explanation": "んばかりに: as if about to."
+    },
+    {
+      "prompt": "Read: この<ruby>文章<rt>ぶんしょう</rt></ruby>をじゅうまい<ruby>印刷<rt>いんさつ</rt></ruby>してください。",
+      "options": [
+        "Please write ten sentences.",
+        "Please read ten pages.",
+        "Please print ten copies of this text.",
+        "Please print it on ten colours."
+      ],
+      "correct": "Please print ten copies of this text.",
+      "explanation": "<ruby>印刷<rt>いんさつ</rt></ruby>: printing."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-6-no-choice"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

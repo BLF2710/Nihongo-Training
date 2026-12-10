@@ -1,0 +1,554 @@
+{
+  "id": "japanese-n1-unit-5-worth-it",
+  "slug": "n1-unit-5-worth-it",
+  "unit": "Japanese N1 Unit 5",
+  "unit_number": 5,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "Worth Seeing",
+  "title_jp": "〜に あたいする",
+  "objectives": [
+    "I can say something is worth doing.",
+    "Say \"worth\" with V-る / N + に<ruby>値<rt>あたい</rt></ruby>する",
+    "Say \"enough to, worthy of\" with V-る / N + に<ruby>足<rt>た</rt></ruby>る",
+    "Talk about wealth, treasure, storehouses, rice bales, fertiliser, interest and ripeness"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>豊<rt>ゆた</rt></ruby>か",
+      "",
+      "rich, abundant"
+    ],
+    [
+      "<ruby>豊作<rt>ほうさく</rt></ruby>",
+      "",
+      "good harvest"
+    ],
+    [
+      "<ruby>宝<rt>たから</rt></ruby>",
+      "",
+      "treasure"
+    ],
+    [
+      "<ruby>国宝<rt>こくほう</rt></ruby>",
+      "",
+      "national treasure"
+    ],
+    [
+      "<ruby>蔵<rt>くら</rt></ruby>",
+      "",
+      "storehouse"
+    ],
+    [
+      "<ruby>倉庫<rt>そうこ</rt></ruby>",
+      "",
+      "warehouse"
+    ],
+    [
+      "<ruby>土俵<rt>どひょう</rt></ruby>",
+      "",
+      "sumo ring"
+    ],
+    [
+      "<ruby>肥料<rt>ひりょう</rt></ruby>",
+      "",
+      "fertiliser"
+    ],
+    [
+      "<ruby>興味<rt>きょうみ</rt></ruby>",
+      "",
+      "interest"
+    ],
+    [
+      "<ruby>成熟<rt>せいじゅく</rt></ruby>",
+      "",
+      "maturity (+ する)"
+    ],
+    [
+      "〜に<ruby>値<rt>あたい</rt></ruby>する",
+      "",
+      "worth"
+    ],
+    [
+      "〜に<ruby>足<rt>た</rt></ruby>る",
+      "",
+      "enough to, worthy of"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "豊か",
+      "word_reading": "ゆたか"
+    },
+    {
+      "word_japanese": "豊作",
+      "word_reading": "ほうさく"
+    },
+    {
+      "word_japanese": "宝",
+      "word_reading": "たから"
+    },
+    {
+      "word_japanese": "国宝",
+      "word_reading": "こくほう"
+    },
+    {
+      "word_japanese": "蔵",
+      "word_reading": "くら"
+    },
+    {
+      "word_japanese": "倉庫",
+      "word_reading": "そうこ"
+    },
+    {
+      "word_japanese": "土俵",
+      "word_reading": "どひょう"
+    },
+    {
+      "word_japanese": "肥料",
+      "word_reading": "ひりょう"
+    },
+    {
+      "word_japanese": "興味",
+      "word_reading": "きょうみ"
+    },
+    {
+      "word_japanese": "成熟",
+      "word_reading": "せいじゅく"
+    }
+  ],
+  "concept": {
+    "title": "Worth it",
+    "text": "V-る / N + に<ruby>値<rt>あたい</rt></ruby>する says something deserves an action or feeling:\nこの<ruby>映画<rt>えいが</rt></ruby>は<ruby>一見<rt>いっけん</rt></ruby>に<ruby>値<rt>あたい</rt></ruby>する。 This film is worth seeing.\nCommon partners: <ruby>尊敬<rt>そんけい</rt></ruby>, <ruby>注目<rt>ちゅうもく</rt></ruby>, <ruby>読<rt>よ</rt></ruby>む, <ruby>見<rt>み</rt></ruby>る.\n\nV-る / N + に<ruby>足<rt>た</rt></ruby>る says something is good enough to be trusted or satisfied with:\n<ruby>彼<rt>かれ</rt></ruby>は<ruby>信頼<rt>しんらい</rt></ruby>するに<ruby>足<rt>た</rt></ruby>る<ruby>人物<rt>じんぶつ</rt></ruby>だ。 He is a person worthy of trust.\nIn the negative it is often に<ruby>足<rt>た</rt></ruby>りない: <ruby>取<rt>と</rt></ruby>るに<ruby>足<rt>た</rt></ruby>りない (not worth bothering about).",
+    "examples": [
+      "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>は<ruby>尊敬<rt>そんけい</rt></ruby>に<ruby>値<rt>あたい</rt></ruby>する。",
+      "そんな<ruby>取<rt>と</rt></ruby>るに<ruby>足<rt>た</rt></ruby>りないことで<ruby>悩<rt>なや</rt></ruby>むな。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Worth: 〜に<ruby>値<rt>あたい</rt></ruby>する",
+      "pattern": "V-る / N + に<ruby>値<rt>あたい</rt></ruby>する",
+      "explanation": "Something deserves to be done or felt.",
+      "examples": [
+        {
+          "japanese": "この<ruby>映画<rt>えいが</rt></ruby>は<ruby>一見<rt>いっけん</rt></ruby>に<ruby>値<rt>あたい</rt></ruby>する。",
+          "romaji": "",
+          "meaning": "This film is worth seeing."
+        },
+        {
+          "japanese": "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>は<ruby>尊敬<rt>そんけい</rt></ruby>に<ruby>値<rt>あたい</rt></ruby>する。",
+          "romaji": "",
+          "meaning": "Her effort deserves respect."
+        },
+        {
+          "japanese": "この<ruby>寺<rt>てら</rt></ruby>の<ruby>仏像<rt>ぶつぞう</rt></ruby>は<ruby>国宝<rt>こくほう</rt></ruby>で、<ruby>見<rt>み</rt></ruby>るに<ruby>値<rt>あたい</rt></ruby>する。",
+          "romaji": "",
+          "meaning": "The Buddha statue in this temple is a national treasure and worth seeing."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>は、けんとうに<ruby>値<rt>あたい</rt></ruby>しない。",
+          "romaji": "",
+          "meaning": "His opinion isn't worth considering."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Enough to, worthy of: 〜に<ruby>足<rt>た</rt></ruby>る",
+      "pattern": "V-る / N + に<ruby>足<rt>た</rt></ruby>る",
+      "explanation": "Good enough to trust, be satisfied with, and so on.",
+      "examples": [
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>信頼<rt>しんらい</rt></ruby>するに<ruby>足<rt>た</rt></ruby>る<ruby>人物<rt>じんぶつ</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "He is a person worthy of trust."
+        },
+        {
+          "japanese": "そんな<ruby>取<rt>と</rt></ruby>るに<ruby>足<rt>た</rt></ruby>りないことで<ruby>悩<rt>なや</rt></ruby>むな。",
+          "romaji": "",
+          "meaning": "Don't worry about such a trivial thing."
+        },
+        {
+          "japanese": "<ruby>満足<rt>まんぞく</rt></ruby>するに<ruby>足<rt>た</rt></ruby>る<ruby>結果<rt>けっか</rt></ruby>が<ruby>出<rt>で</rt></ruby>た。",
+          "romaji": "",
+          "meaning": "We got results good enough to be satisfied with."
+        },
+        {
+          "japanese": "その<ruby>話<rt>はなし</rt></ruby>は、<ruby>信<rt>しん</rt></ruby>じるに<ruby>足<rt>た</rt></ruby>るしょうこがない。",
+          "romaji": "",
+          "meaning": "There is no evidence good enough to believe that story."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "この<ruby>地方<rt>ちほう</rt></ruby>は<ruby>自然<rt>しぜん</rt></ruby>が<ruby>豊<rt>ゆた</rt></ruby>かだ。",
+      "This region is rich in nature."
+    ],
+    [
+      "<ruby>今年<rt>ことし</rt></ruby>は<ruby>米<rt>こめ</rt></ruby>が<ruby>豊作<rt>ほうさく</rt></ruby>だった。",
+      "There was a good rice harvest this year."
+    ],
+    [
+      "<ruby>古<rt>ふる</rt></ruby>い<ruby>蔵<rt>くら</rt></ruby>から、<ruby>家<rt>いえ</rt></ruby>の<ruby>宝<rt>たから</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかった。",
+      "A family treasure was found in an old storehouse."
+    ],
+    [
+      "<ruby>子<rt>こ</rt></ruby>どもは<ruby>何<rt>なん</rt></ruby>にでも<ruby>興味<rt>きょうみ</rt></ruby>を<ruby>持<rt>も</rt></ruby>つ。",
+      "Children are interested in everything."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>美術館<rt>びじゅつかん</rt></ruby>、<ruby>行<rt>い</rt></ruby>く<ruby>価値<rt>かち</rt></ruby>ある？",
+      "ゆき",
+      "うん、<ruby>国宝<rt>こくほう</rt></ruby>が<ruby>三<rt>みっ</rt></ruby>つもあって、<ruby>一見<rt>いっけん</rt></ruby>に<ruby>値<rt>あたい</rt></ruby>するよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>新<rt>あたら</rt></ruby>しいリーダーはどんな<ruby>人<rt>ひと</rt></ruby>ですか。",
+      "たなか",
+      "<ruby>信頼<rt>しんらい</rt></ruby>するに<ruby>足<rt>た</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>ですよ。"
+    ],
+    [
+      "マイ",
+      "はたけにどんな<ruby>肥料<rt>ひりょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>ってるの？",
+      "リー",
+      "<ruby>自然<rt>しぜん</rt></ruby>の<ruby>素材<rt>そざい</rt></ruby>だけで<ruby>作<rt>つく</rt></ruby>ったものだよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "豊",
+      "onyomi": [
+        "ホウ",
+        "ブ"
+      ],
+      "kunyomi": [
+        "ゆた.か",
+        "とよ"
+      ],
+      "meaning_en": "abundant",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "豊か",
+          "reading": "ゆたか",
+          "en": "rich"
+        },
+        {
+          "word": "豊作",
+          "reading": "ほうさく",
+          "en": "good harvest"
+        }
+      ],
+      "mnemonic": "A tall food stand (豆) heaped with plenty."
+    },
+    {
+      "char": "宝",
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [
+        "たから"
+      ],
+      "meaning_en": "treasure",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "宝",
+          "reading": "たから",
+          "en": "treasure"
+        },
+        {
+          "word": "国宝",
+          "reading": "こくほう",
+          "en": "national treasure"
+        }
+      ],
+      "mnemonic": "A jewel (玉) under a roof (宀)."
+    },
+    {
+      "char": "蔵",
+      "onyomi": [
+        "ゾウ",
+        "ソウ"
+      ],
+      "kunyomi": [
+        "くら",
+        "おさ.める",
+        "かく.れる"
+      ],
+      "meaning_en": "storehouse",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "蔵",
+          "reading": "くら",
+          "en": "storehouse"
+        },
+        {
+          "word": "土蔵",
+          "reading": "どぞう",
+          "en": "earthen storehouse"
+        }
+      ],
+      "mnemonic": "Grass (艹) hiding a guarded store."
+    },
+    {
+      "char": "倉",
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "くら"
+      ],
+      "meaning_en": "warehouse",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "倉",
+          "reading": "くら",
+          "en": "storehouse"
+        },
+        {
+          "word": "倉庫",
+          "reading": "そうこ",
+          "en": "warehouse"
+        }
+      ],
+      "mnemonic": "A roof (人) over a door and a mouth (口): a granary."
+    },
+    {
+      "char": "俵",
+      "onyomi": [
+        "ヒョウ"
+      ],
+      "kunyomi": [
+        "たわら"
+      ],
+      "meaning_en": "rice bale",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "俵",
+          "reading": "たわら",
+          "en": "rice bale"
+        },
+        {
+          "word": "土俵",
+          "reading": "どひょう",
+          "en": "sumo ring"
+        }
+      ],
+      "mnemonic": "A person (亻) carrying a bale on their back (表)."
+    },
+    {
+      "char": "肥",
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "こ.える",
+        "こえ",
+        "こ.やす",
+        "こ.やし",
+        "ふと.る"
+      ],
+      "meaning_en": "fertile; fat",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "肥料",
+          "reading": "ひりょう",
+          "en": "fertiliser"
+        },
+        {
+          "word": "肥える",
+          "reading": "こえる",
+          "en": "to grow fertile"
+        }
+      ],
+      "mnemonic": "Flesh (月) swelling like a snake (巴)."
+    },
+    {
+      "char": "興",
+      "onyomi": [
+        "コウ",
+        "キョウ"
+      ],
+      "kunyomi": [
+        "おこ.る",
+        "おこ.す"
+      ],
+      "meaning_en": "interest; rise",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "興味",
+          "reading": "きょうみ",
+          "en": "interest"
+        },
+        {
+          "word": "興奮",
+          "reading": "こうふん",
+          "en": "excitement"
+        }
+      ],
+      "mnemonic": "Many hands lifting something together."
+    },
+    {
+      "char": "熟",
+      "onyomi": [
+        "ジュク"
+      ],
+      "kunyomi": [
+        "う.れる"
+      ],
+      "meaning_en": "ripe",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "成熟",
+          "reading": "せいじゅく",
+          "en": "maturity"
+        },
+        {
+          "word": "半熟",
+          "reading": "はんじゅく",
+          "en": "soft-boiled"
+        }
+      ],
+      "mnemonic": "Cooked over a fire (灬) until ready (孰)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: この<ruby>映画<rt>えいが</rt></ruby>は<ruby>一見<rt>いっけん</rt></ruby>に＿＿。",
+      "options": [
+        "たりない",
+        "あたいする",
+        "かぎる",
+        "すぎない"
+      ],
+      "correct": "あたいする",
+      "explanation": "Worth: に<ruby>値<rt>あたい</rt></ruby>する."
+    },
+    {
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>信頼<rt>しんらい</rt></ruby>するに＿＿<ruby>人物<rt>じんぶつ</rt></ruby>だ。",
+      "options": [
+        "あたい",
+        "かぎる",
+        "たる",
+        "すぎる"
+      ],
+      "correct": "たる",
+      "explanation": "Worthy of: に<ruby>足<rt>た</rt></ruby>る."
+    },
+    {
+      "prompt": "What does <ruby>取<rt>と</rt></ruby>るに<ruby>足<rt>た</rt></ruby>りない mean?",
+      "options": [
+        "very important",
+        "easy to take",
+        "impossible to reach",
+        "trivial, not worth bothering about"
+      ],
+      "correct": "trivial, not worth bothering about",
+      "explanation": "<ruby>取<rt>と</rt></ruby>るに<ruby>足<rt>た</rt></ruby>りない: trivial."
+    },
+    {
+      "prompt": "Which word means \"national treasure\"?",
+      "options": [
+        "<ruby>国宝<rt>こくほう</rt></ruby>",
+        "<ruby>倉庫<rt>そうこ</rt></ruby>",
+        "<ruby>豊作<rt>ほうさく</rt></ruby>",
+        "<ruby>土俵<rt>どひょう</rt></ruby>"
+      ],
+      "correct": "<ruby>国宝<rt>こくほう</rt></ruby>",
+      "explanation": "<ruby>国宝<rt>こくほう</rt></ruby>: national treasure."
+    },
+    {
+      "prompt": "How is 興味⁠ read?",
+      "options": [
+        "こうみ",
+        "きょうみ",
+        "きょみ",
+        "きょうあじ"
+      ],
+      "correct": "きょうみ",
+      "explanation": "興味⁠ is read きょうみ."
+    },
+    {
+      "prompt": "Review (Unit 4): complete <ruby>連休<rt>れんきゅう</rt></ruby>と＿＿、<ruby>駅<rt>えき</rt></ruby>は<ruby>混<rt>こ</rt></ruby>んでいた。",
+      "options": [
+        "あたいして",
+        "たって",
+        "あって",
+        "あれば"
+      ],
+      "correct": "あって",
+      "explanation": "Because it is: とあって."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>は<ruby>尊敬<rt>そんけい</rt></ruby>に<ruby>値<rt>あたい</rt></ruby>する。",
+      "options": [
+        "She respects other people's effort.",
+        "She made no effort.",
+        "Her effort was wasted.",
+        "Her effort deserves respect."
+      ],
+      "correct": "Her effort deserves respect.",
+      "explanation": "に<ruby>値<rt>あたい</rt></ruby>する: worth."
+    },
+    {
+      "prompt": "Which word means \"fertiliser\"?",
+      "options": [
+        "<ruby>肥料<rt>ひりょう</rt></ruby>",
+        "<ruby>成熟<rt>せいじゅく</rt></ruby>",
+        "<ruby>興味<rt>きょうみ</rt></ruby>",
+        "<ruby>宝<rt>たから</rt></ruby>"
+      ],
+      "correct": "<ruby>肥料<rt>ひりょう</rt></ruby>",
+      "explanation": "<ruby>肥料<rt>ひりょう</rt></ruby>: fertiliser."
+    },
+    {
+      "prompt": "Read: その<ruby>話<rt>はなし</rt></ruby>は、<ruby>信<rt>しん</rt></ruby>じるに<ruby>足<rt>た</rt></ruby>るしょうこがない。",
+      "options": [
+        "The story is definitely true.",
+        "There's no evidence good enough to believe the story.",
+        "There is plenty of evidence.",
+        "Nobody told the story."
+      ],
+      "correct": "There's no evidence good enough to believe the story.",
+      "explanation": "に<ruby>足<rt>た</rt></ruby>る: enough to."
+    },
+    {
+      "prompt": "Read: <ruby>今年<rt>ことし</rt></ruby>は<ruby>米<rt>こめ</rt></ruby>が<ruby>豊作<rt>ほうさく</rt></ruby>だった。",
+      "options": [
+        "The rice harvest failed this year.",
+        "Rice was expensive this year.",
+        "There was a good rice harvest this year.",
+        "No rice was planted this year."
+      ],
+      "correct": "There was a good rice harvest this year.",
+      "explanation": "<ruby>豊作<rt>ほうさく</rt></ruby>: good harvest."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-4-as-an-excuse"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

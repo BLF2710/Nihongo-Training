@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n2-unit-1-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "shidai",
+      "prompt": "Complete: <ruby>結果<rt>けっか</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かり＿＿、ごれんらくします。",
+      "options": [
+        "とたん",
+        "しだい",
+        "<ruby>一方<rt>いっぽう</rt></ruby>",
+        "かと<ruby>思<rt>おも</rt></ruby>うと"
+      ],
+      "correctIndex": 1,
+      "explanation": "A plan, as soon as: V-stem + しだい."
+    },
+    {
+      "id": "shidai-past",
+      "prompt": "Which sentence is wrong?",
+      "options": [
+        "<ruby>家<rt>いえ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きしだい、<ruby>電話<rt>でんわ</rt></ruby>します。",
+        "じゅんびができしだい、<ruby>始<rt>はじ</rt></ruby>めます。",
+        "<ruby>雨<rt>あめ</rt></ruby>がやみしだい、<ruby>出発<rt>しゅっぱつ</rt></ruby>しましょう。",
+        "<ruby>家<rt>いえ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きしだい、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った。"
+      ],
+      "correctIndex": 3,
+      "explanation": "しだい is not used for past events."
+    },
+    {
+      "id": "ka-nai-ka",
+      "prompt": "What does ベルがなるかならないかのうちに mean?",
+      "options": [
+        "the instant the bell rang",
+        "whether or not the bell rang",
+        "long before the bell rang",
+        "because the bell didn't ring"
+      ],
+      "correctIndex": 0,
+      "explanation": "か〜ないかのうちに: at almost the same moment."
+    },
+    {
+      "id": "ka-to-omou",
+      "prompt": "Complete: <ruby>空<rt>そら</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>くなった＿＿、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+      "options": [
+        "しだい",
+        "<ruby>一方<rt>いっぽう</rt></ruby>だ",
+        "かと<ruby>思<rt>おも</rt></ruby>うと",
+        "をきっかけに"
+      ],
+      "correctIndex": 2,
+      "explanation": "No sooner than: かと<ruby>思<rt>おも</rt></ruby>うと."
+    },
+    {
+      "id": "ga-hayai-ka",
+      "prompt": "What does <ruby>授業<rt>じゅぎょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わるが<ruby>早<rt>はや</rt></ruby>いか mean?",
+      "options": [
+        "before the lesson ended",
+        "if the lesson ends early",
+        "although the lesson was short",
+        "the moment the lesson ended"
+      ],
+      "correctIndex": 3,
+      "explanation": "が<ruby>早<rt>はや</rt></ruby>いか: the moment (literary)."
+    },
+    {
+      "id": "ni-tsurete",
+      "prompt": "Complete: <ruby>年<rt>とし</rt></ruby>をとる＿＿、<ruby>好<rt>この</rt></ruby>みも<ruby>変<rt>か</rt></ruby>わる。",
+      "options": [
+        "しだい",
+        "につれて",
+        "が<ruby>早<rt>はや</rt></ruby>いか",
+        "をさかいに"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gradual change: につれて."
+    },
+    {
+      "id": "to-tomo-ni",
+      "prompt": "What does <ruby>仲間<rt>なかま</rt></ruby>とともに mean?",
+      "options": [
+        "together with my friends",
+        "instead of my friends",
+        "as soon as my friends come",
+        "without my friends"
+      ],
+      "correctIndex": 0,
+      "explanation": "とともに: together with."
+    },
+    {
+      "id": "ni-tomonatte",
+      "prompt": "Read: <ruby>工事<rt>こうじ</rt></ruby>にともない、この<ruby>道<rt>みち</rt></ruby>は<ruby>通<rt>とお</rt></ruby>れません。 What does it say?",
+      "options": [
+        "The works are over.",
+        "The road is open.",
+        "The road is closed because of the works.",
+        "Walk to the works."
+      ],
+      "correctIndex": 2,
+      "explanation": "にともない: with, because of."
+    },
+    {
+      "id": "ippou-da",
+      "prompt": "Complete: ぶっかは<ruby>上<rt>あ</rt></ruby>がる＿＿だ。",
+      "options": [
+        "しだい",
+        "<ruby>一方<rt>いっぽう</rt></ruby>",
+        "つつ",
+        "きっかけ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Keeps rising: <ruby>一方<rt>いっぽう</rt></ruby>だ."
+    },
+    {
+      "id": "tsutsu-aru",
+      "prompt": "Complete: <ruby>台風<rt>たいふう</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づき＿＿。",
+      "options": [
+        "<ruby>一方<rt>いっぽう</rt></ruby>だ",
+        "しだいだ",
+        "とともにある",
+        "つつある"
+      ],
+      "correctIndex": 3,
+      "explanation": "Under way: つつある."
+    },
+    {
+      "id": "kikkake",
+      "prompt": "Complete: <ruby>留学<rt>りゅうがく</rt></ruby>を＿＿に、<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた。",
+      "options": [
+        "しだい",
+        "<ruby>一方<rt>いっぽう</rt></ruby>",
+        "きっかけ",
+        "とたん"
+      ],
+      "correctIndex": 2,
+      "explanation": "The trigger: をきっかけに."
+    },
+    {
+      "id": "sakai",
+      "prompt": "Read: <ruby>結婚<rt>けっこん</rt></ruby>をさかいに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>変<rt>か</rt></ruby>わった。 When did he change?",
+      "options": [
+        "From the time he married",
+        "Before he married",
+        "Because he couldn't marry",
+        "Long after he divorced"
+      ],
+      "correctIndex": 0,
+      "explanation": "をさかいに: from that point on."
+    },
+    {
+      "id": "vocab-jishin",
+      "prompt": "Which word means \"confidence\"?",
+      "options": [
+        "<ruby>自然<rt>しぜん</rt></ruby>",
+        "<ruby>自由<rt>じゆう</rt></ruby>",
+        "<ruby>自分<rt>じぶん</rt></ruby>",
+        "<ruby>自信<rt>じしん</rt></ruby>"
+      ],
+      "correctIndex": 3,
+      "explanation": "<ruby>自信<rt>じしん</rt></ruby>: confidence."
+    },
+    {
+      "id": "kanji-ryuukou",
+      "prompt": "How is 流行⁠ read?",
+      "options": [
+        "るこう",
+        "りゅうこう",
+        "りゅうぎょう",
+        "ながこう"
+      ],
+      "correctIndex": 1,
+      "explanation": "流行⁠ is read りゅうこう."
+    },
+    {
+      "id": "kanji-sofu",
+      "prompt": "How is 祖父⁠ read?",
+      "options": [
+        "そうふ",
+        "そぶ",
+        "そふ",
+        "そちち"
+      ],
+      "correctIndex": 2,
+      "explanation": "祖父⁠ is read そふ."
+    }
+  ]
+}

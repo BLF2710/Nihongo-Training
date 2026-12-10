@@ -1,0 +1,289 @@
+{
+  "id": "japanese-n1-unit-3-review",
+  "slug": "n1-unit-3-review",
+  "unit": "Japanese N1 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 3 Review",
+  "title_jp": "ユニット3の ふくしゅう",
+  "objectives": [
+    "I can set conditions and assumptions.",
+    "Choose between とあれば, なくしては, ないことには, ようが and ものとする",
+    "Read a disaster-preparation article"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>年齢<rt>ねんれい</rt></ruby>",
+      "",
+      "age"
+    ],
+    [
+      "<ruby>依頼<rt>いらい</rt></ruby>",
+      "",
+      "request (+ する)"
+    ],
+    [
+      "<ruby>災害<rt>さいがい</rt></ruby>",
+      "",
+      "disaster"
+    ],
+    [
+      "<ruby>予防<rt>よぼう</rt></ruby>",
+      "",
+      "prevention (+ する)"
+    ],
+    [
+      "<ruby>保険<rt>ほけん</rt></ruby>",
+      "",
+      "insurance"
+    ],
+    [
+      "<ruby>調査<rt>ちょうさ</rt></ruby>",
+      "",
+      "survey, investigation (+ する)"
+    ],
+    [
+      "<ruby>予測<rt>よそく</rt></ruby>",
+      "",
+      "forecast, prediction (+ する)"
+    ],
+    [
+      "<ruby>法律<rt>ほうりつ</rt></ruby>",
+      "",
+      "law"
+    ],
+    [
+      "<ruby>提出<rt>ていしゅつ</rt></ruby>",
+      "",
+      "submission (+ する)"
+    ],
+    [
+      "<ruby>上司<rt>じょうし</rt></ruby>",
+      "",
+      "boss, superior"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 3 together",
+    "text": "Conditions and assumptions:\n・とあれば: if it's for; とあっては: if it comes to that\n・なくしては / なしには: impossible without; なしに: without doing\n・ないことには: not until\n・ようが / ようと: whatever; ようが〜まいが: whether or not\n・ものとする: shall be taken as; ものと<ruby>思<rt>おも</rt></ruby>われる: it is thought that",
+    "examples": [
+      "<ruby>協力<rt>きょうりょく</rt></ruby>なくしては、できない。",
+      "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ろうと、<ruby>行<rt>い</rt></ruby>く。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>上司<rt>じょうし</rt></ruby>の<ruby>依頼<rt>いらい</rt></ruby>で、<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>報告書<rt>ほうこくしょ</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>した。",
+      "At my boss's request, I submitted the survey report."
+    ],
+    [
+      "<ruby>災害<rt>さいがい</rt></ruby>の<ruby>予防<rt>よぼう</rt></ruby>には、<ruby>正確<rt>せいかく</rt></ruby>な<ruby>予測<rt>よそく</rt></ruby>が<ruby>欠<rt>か</rt></ruby>かせない。",
+      "Accurate forecasting is essential for disaster prevention."
+    ],
+    [
+      "<ruby>年齢<rt>ねんれい</rt></ruby>にかかわらず、<ruby>保険<rt>ほけん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ることができる。",
+      "You can take out insurance regardless of age."
+    ],
+    [
+      "<ruby>新<rt>あたら</rt></ruby>しい<ruby>法律<rt>ほうりつ</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まるものと<ruby>見<rt>み</rt></ruby>られる。",
+      "The new law is expected to take effect next year."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "そのプロジェクト、<ruby>引<rt>ひ</rt></ruby>き<ruby>受<rt>う</rt></ruby>けるの？",
+      "ゆき",
+      "<ruby>恩人<rt>おんじん</rt></ruby>の<ruby>頼<rt>たの</rt></ruby>みとあれば、<ruby>断<rt>ことわ</rt></ruby>れないよ。"
+    ],
+    [
+      "アナ",
+      "この<ruby>計画<rt>けいかく</rt></ruby>、うまくいくでしょうか。",
+      "たなか",
+      "やってみないことには<ruby>分<rt>わ</rt></ruby>かりませんが、<ruby>皆<rt>みな</rt></ruby>さんの<ruby>協力<rt>きょうりょく</rt></ruby>なくしては<ruby>無理<rt>むり</rt></ruby>ですね。"
+    ],
+    [
+      "マイ",
+      "<ruby>明日<rt>あした</rt></ruby>のイベント、<ruby>雨<rt>あめ</rt></ruby>でもやるの？",
+      "リー",
+      "うん、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ろうが<ruby>降<rt>ふ</rt></ruby>るまいが、やるって。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Newspaper article",
+    "text_jp": "<ruby>大<rt>おお</rt></ruby>きな<ruby>地震<rt>じしん</rt></ruby>がいつ<ruby>起<rt>お</rt></ruby>きるかは、せんもんかでも<ruby>正確<rt>せいかく</rt></ruby>に<ruby>予測<rt>よそく</rt></ruby>できない。しかし、<ruby>準備<rt>じゅんび</rt></ruby>なくしては、ひがいを<ruby>小<rt>ちい</rt></ruby>さくすることはできない。\n<ruby>市<rt>し</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>った<ruby>調査<rt>ちょうさ</rt></ruby>によると、<ruby>水<rt>みず</rt></ruby>や<ruby>食料<rt>しょくりょう</rt></ruby>を<ruby>用意<rt>ようい</rt></ruby>している<ruby>家庭<rt>かてい</rt></ruby>は<ruby>半分<rt>はんぶん</rt></ruby><ruby>以下<rt>いか</rt></ruby>だった。「<ruby>自分<rt>じぶん</rt></ruby>はだいじょうぶだ」と<ruby>考<rt>かんが</rt></ruby>える<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いものと<ruby>見<rt>み</rt></ruby>られる。\nせんもんかは「<ruby>実際<rt>じっさい</rt></ruby>にひなんの<ruby>道<rt>みち</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>いてみないことには、<ruby>本当<rt>ほんとう</rt></ruby>の<ruby>危険<rt>きけん</rt></ruby>は<ruby>分<rt>わ</rt></ruby>からない」と<ruby>話<rt>はな</rt></ruby>す。<ruby>年齢<rt>ねんれい</rt></ruby>が<ruby>若<rt>わか</rt></ruby>かろうが、<ruby>一人<rt>ひとり</rt></ruby><ruby>一人<rt>ひとり</rt></ruby>が<ruby>準備<rt>じゅんび</rt></ruby>することが<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+    "en_translation": "Even experts cannot predict exactly when a big earthquake will happen. But without preparation, damage cannot be reduced.\nAccording to a survey by the city, fewer than half of households had prepared water and food. It is thought that many people believe \"I'll be fine.\"\nAn expert says, \"You won't know the real dangers until you actually walk your evacuation route.\" However young you may be, it is important for every individual to prepare.",
+    "questions": [
+      {
+        "prompt": "What can't even experts do?",
+        "options": [
+          "Reduce damage",
+          "Predict exactly when an earthquake will happen",
+          "Prepare food",
+          "Walk evacuation routes"
+        ],
+        "correct": "Predict exactly when an earthquake will happen",
+        "explanation": "せんもんかでも<ruby>正確<rt>せいかく</rt></ruby>に<ruby>予測<rt>よそく</rt></ruby>できない。"
+      },
+      {
+        "prompt": "What did the survey find?",
+        "options": [
+          "Most households were well prepared.",
+          "Nobody had water.",
+          "Fewer than half of households had supplies.",
+          "Everyone had walked the route."
+        ],
+        "correct": "Fewer than half of households had supplies.",
+        "explanation": "<ruby>用意<rt>ようい</rt></ruby>している<ruby>家庭<rt>かてい</rt></ruby>は<ruby>半分<rt>はんぶん</rt></ruby><ruby>以下<rt>いか</rt></ruby>だった。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The article says young people don't need to prepare.",
+        "answer": "false",
+        "explanation": "<ruby>年齢<rt>ねんれい</rt></ruby>が<ruby>若<rt>わか</rt></ruby>かろうが、<ruby>一人<rt>ひとり</rt></ruby><ruby>一人<rt>ひとり</rt></ruby>が<ruby>準備<rt>じゅんび</rt></ruby>することが<ruby>大切<rt>たいせつ</rt></ruby>だ。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>準備<rt>じゅんび</rt></ruby>___、ひがいを<ruby>小<rt>ちい</rt></ruby>さくすることはできない。",
+        "answers": [
+          "なくしては"
+        ],
+        "explanation": "なくしては: without."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence gives the expert's advice?",
+        "explanation": "<ruby>実際<rt>じっさい</rt></ruby>にひなんの<ruby>道<rt>みち</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>いてみないことには、<ruby>本当<rt>ほんとう</rt></ruby>の<ruby>危険<rt>きけん</rt></ruby>は<ruby>分<rt>わ</rt></ruby>からない。",
+        "paragraph": 3,
+        "sentence": 1
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どものためと＿＿、<ruby>何<rt>なん</rt></ruby>でもする。",
+      "options": [
+        "あっては",
+        "しては",
+        "あれば",
+        "すれば"
+      ],
+      "correct": "あれば",
+      "explanation": "If it's for: とあれば."
+    },
+    {
+      "prompt": "Complete: <ruby>協力<rt>きょうりょく</rt></ruby>＿＿、<ruby>成功<rt>せいこう</rt></ruby>できなかった。",
+      "options": [
+        "ないことには",
+        "とあれば",
+        "ようが",
+        "なくしては"
+      ],
+      "correct": "なくしては",
+      "explanation": "Without: なくしては."
+    },
+    {
+      "prompt": "Complete: <ruby>使<rt>つか</rt></ruby>ってみない＿＿、<ruby>分<rt>わ</rt></ruby>からない。",
+      "options": [
+        "ことには",
+        "なくしては",
+        "ものとする",
+        "ようが"
+      ],
+      "correct": "ことには",
+      "explanation": "Not until: ないことには."
+    },
+    {
+      "prompt": "Complete: <ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ろう＿＿、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>われる。",
+      "options": [
+        "ば",
+        "と",
+        "なら",
+        "たら"
+      ],
+      "correct": "と",
+      "explanation": "Even if: ようと."
+    },
+    {
+      "prompt": "Complete: れんらくがない<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>出席<rt>しゅっせき</rt></ruby>する＿＿。",
+      "options": [
+        "ことにします",
+        "ようがします",
+        "ものとします",
+        "とあります"
+      ],
+      "correct": "ものとします",
+      "explanation": "Shall be taken as: ものとする."
+    },
+    {
+      "prompt": "Which word means \"forecast\"?",
+      "options": [
+        "<ruby>予防<rt>よぼう</rt></ruby>",
+        "<ruby>調査<rt>ちょうさ</rt></ruby>",
+        "<ruby>提出<rt>ていしゅつ</rt></ruby>",
+        "<ruby>予測<rt>よそく</rt></ruby>"
+      ],
+      "correct": "<ruby>予測<rt>よそく</rt></ruby>",
+      "explanation": "<ruby>予測<rt>よそく</rt></ruby>: forecast."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>先生<rt>せんせい</rt></ruby>に<ruby>頼<rt>たの</rt></ruby>まれたとあっては、<ruby>断<rt>ことわ</rt></ruby>れない。",
+      "options": [
+        "When the teacher asks, I can't refuse.",
+        "I asked the teacher for help.",
+        "I refused the teacher.",
+        "The teacher refused me."
+      ],
+      "correct": "When the teacher asks, I can't refuse.",
+      "explanation": "とあっては: given that."
+    },
+    {
+      "prompt": "Read: <ruby>予約<rt>よやく</rt></ruby>なしに<ruby>来<rt>き</rt></ruby>ても、<ruby>入<rt>はい</rt></ruby>れません。",
+      "options": [
+        "You don't need to book.",
+        "You can't get in without a booking.",
+        "Booking is free.",
+        "You can come in any time."
+      ],
+      "correct": "You can't get in without a booking.",
+      "explanation": "なしに: without."
+    },
+    {
+      "prompt": "Which word means \"insurance\"?",
+      "options": [
+        "<ruby>法律<rt>ほうりつ</rt></ruby>",
+        "<ruby>災害<rt>さいがい</rt></ruby>",
+        "<ruby>保険<rt>ほけん</rt></ruby>",
+        "<ruby>上司<rt>じょうし</rt></ruby>"
+      ],
+      "correct": "<ruby>保険<rt>ほけん</rt></ruby>",
+      "explanation": "<ruby>保険<rt>ほけん</rt></ruby>: insurance."
+    },
+    {
+      "prompt": "Read: <ruby>犯人<rt>はんにん</rt></ruby>は<ruby>窓<rt>まど</rt></ruby>から<ruby>入<rt>はい</rt></ruby>ったものと<ruby>思<rt>おも</rt></ruby>われる。",
+      "options": [
+        "The culprit was seen at the door.",
+        "The window was locked.",
+        "There was no culprit.",
+        "The culprit probably came in through the window."
+      ],
+      "correct": "The culprit probably came in through the window.",
+      "explanation": "ものと<ruby>思<rt>おも</rt></ruby>われる: it is thought."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-3-if-its-for",
+    "japanese-n1-unit-3-without",
+    "japanese-n1-unit-3-unless",
+    "japanese-n1-unit-3-whatever",
+    "japanese-n1-unit-3-taken-as"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

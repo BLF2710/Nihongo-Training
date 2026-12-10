@@ -1,0 +1,551 @@
+{
+  "id": "japanese-n2-unit-2-only-once",
+  "slug": "n2-unit-2-only-once",
+  "unit": "Japanese N2 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "Not Until You Try",
+  "title_jp": "〜て はじめて",
+  "objectives": [
+    "I can say something only happens once a condition is met.",
+    "Say \"only after\" with V-て はじめて",
+    "Say \"unless … first\" with V-ない ことには",
+    "Talk about feelings, laughter, being busy and getting used to things"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>感<rt>かん</rt></ruby>じる",
+      "",
+      "to feel"
+    ],
+    [
+      "<ruby>感動<rt>かんどう</rt></ruby>",
+      "",
+      "being moved (+ する: to be moved)"
+    ],
+    [
+      "<ruby>残念<rt>ざんねん</rt></ruby>",
+      "",
+      "a pity, disappointing"
+    ],
+    [
+      "<ruby>記念<rt>きねん</rt></ruby>",
+      "",
+      "commemoration, souvenir (+ する)"
+    ],
+    [
+      "<ruby>息<rt>いき</rt></ruby>",
+      "",
+      "breath"
+    ],
+    [
+      "<ruby>休息<rt>きゅうそく</rt></ruby>",
+      "",
+      "rest (+ する: to rest)"
+    ],
+    [
+      "<ruby>笑<rt>わら</rt></ruby>う",
+      "",
+      "to laugh, smile"
+    ],
+    [
+      "<ruby>笑顔<rt>えがお</rt></ruby>",
+      "",
+      "smiling face, smile"
+    ],
+    [
+      "<ruby>忙<rt>いそが</rt></ruby>しい",
+      "",
+      "busy"
+    ],
+    [
+      "<ruby>慣<rt>な</rt></ruby>れる",
+      "",
+      "to get used to"
+    ],
+    [
+      "<ruby>習慣<rt>しゅうかん</rt></ruby>",
+      "",
+      "habit, custom"
+    ],
+    [
+      "〜てはじめて",
+      "",
+      "not until, only after"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "感じる",
+      "word_reading": "かんじる"
+    },
+    {
+      "word_japanese": "感動",
+      "word_reading": "かんどう"
+    },
+    {
+      "word_japanese": "残念",
+      "word_reading": "ざんねん"
+    },
+    {
+      "word_japanese": "記念",
+      "word_reading": "きねん"
+    },
+    {
+      "word_japanese": "息",
+      "word_reading": "いき"
+    },
+    {
+      "word_japanese": "休息",
+      "word_reading": "きゅうそく"
+    },
+    {
+      "word_japanese": "笑う",
+      "word_reading": "わらう"
+    },
+    {
+      "word_japanese": "笑顔",
+      "word_reading": "えがお"
+    },
+    {
+      "word_japanese": "忙しい",
+      "word_reading": "いそがしい"
+    },
+    {
+      "word_japanese": "慣れる",
+      "word_reading": "なれる"
+    },
+    {
+      "word_japanese": "習慣",
+      "word_reading": "しゅうかん"
+    }
+  ],
+  "concept": {
+    "title": "Only after",
+    "text": "V-て はじめて says you only realised or could do something after an experience:\n<ruby>病気<rt>びょうき</rt></ruby>になってはじめて、<ruby>健康<rt>けんこう</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>さが<ruby>分<rt>わ</rt></ruby>かった。 Only when I got ill did I see how precious health is.\n\nV-ない ことには says you cannot judge or go on unless you first do something:\n<ruby>食<rt>た</rt></ruby>べてみないことには、おいしいかどうか<ruby>分<rt>わ</rt></ruby>からない。 You can't tell if it's good until you taste it.",
+    "examples": [
+      "<ruby>親<rt>おや</rt></ruby>になってはじめて、<ruby>親<rt>おや</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちが<ruby>分<rt>わ</rt></ruby>かる。",
+      "<ruby>実際<rt>じっさい</rt></ruby>に<ruby>会<rt>あ</rt></ruby>わないことには、どんな<ruby>人<rt>ひと</rt></ruby>か<ruby>分<rt>わ</rt></ruby>からない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Only after: V-て はじめて",
+      "pattern": "V-て + はじめて、〜 (realised / became able)",
+      "explanation": "Before the experience you did not know or could not do it. The second half is often <ruby>分<rt>わ</rt></ruby>かる, <ruby>気<rt>き</rt></ruby>づく or <ruby>知<rt>し</rt></ruby>る.",
+      "examples": [
+        {
+          "japanese": "<ruby>病気<rt>びょうき</rt></ruby>になってはじめて、<ruby>健康<rt>けんこう</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>さが<ruby>分<rt>わ</rt></ruby>かった。",
+          "romaji": "",
+          "meaning": "Only when I got ill did I realise how important health is."
+        },
+        {
+          "japanese": "<ruby>親<rt>おや</rt></ruby>になってはじめて、<ruby>親<rt>おや</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちが<ruby>分<rt>わ</rt></ruby>かる。",
+          "romaji": "",
+          "meaning": "You only understand your parents once you are a parent."
+        },
+        {
+          "japanese": "<ruby>一人<rt>ひとり</rt></ruby>でくらしてはじめて、<ruby>母<rt>はは</rt></ruby>の<ruby>忙<rt>いそが</rt></ruby>しさを<ruby>知<rt>し</rt></ruby>った。",
+          "romaji": "",
+          "meaning": "Living alone, I learned for the first time how busy my mother had been."
+        },
+        {
+          "japanese": "<ruby>実際<rt>じっさい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>ってみてはじめて、その<ruby>便利<rt>べんり</rt></ruby>さに<ruby>気<rt>き</rt></ruby>づいた。",
+          "romaji": "",
+          "meaning": "I only noticed how handy it was once I actually used it."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Unless … first: V-ない ことには",
+      "pattern": "V-ない + ことには、〜ない",
+      "explanation": "The second half is negative: nothing can move forward until the first step is taken.",
+      "examples": [
+        {
+          "japanese": "<ruby>食<rt>た</rt></ruby>べてみないことには、おいしいかどうか<ruby>分<rt>わ</rt></ruby>からない。",
+          "romaji": "",
+          "meaning": "You can't tell whether it's good until you try it."
+        },
+        {
+          "japanese": "<ruby>仕事<rt>しごと</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れないことには、<ruby>楽<rt>たの</rt></ruby>しくならない。",
+          "romaji": "",
+          "meaning": "Work won't be fun until you get used to it."
+        },
+        {
+          "japanese": "<ruby>本人<rt>ほんにん</rt></ruby>に<ruby>聞<rt>き</rt></ruby>かないことには、<ruby>本当<rt>ほんとう</rt></ruby>のことは<ruby>分<rt>わ</rt></ruby>からない。",
+          "romaji": "",
+          "meaning": "We won't know the truth unless we ask him."
+        },
+        {
+          "japanese": "<ruby>実際<rt>じっさい</rt></ruby>に<ruby>会<rt>あ</rt></ruby>わないことには、どんな<ruby>人<rt>ひと</rt></ruby>か<ruby>分<rt>わ</rt></ruby>からない。",
+          "romaji": "",
+          "meaning": "You can't tell what someone is like until you meet them."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "その<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、とても<ruby>感動<rt>かんどう</rt></ruby>した。",
+      "I was deeply moved by that film."
+    ],
+    [
+      "<ruby>旅行<rt>りょこう</rt></ruby>の<ruby>記念<rt>きねん</rt></ruby>に<ruby>写真<rt>しゃしん</rt></ruby>をとった。",
+      "We took a photo to remember the trip."
+    ],
+    [
+      "<ruby>急<rt>いそ</rt></ruby>いで<ruby>走<rt>はし</rt></ruby>ったので、<ruby>息<rt>いき</rt></ruby>がくるしい。",
+      "I ran so fast that I'm out of breath."
+    ],
+    [
+      "<ruby>日本<rt>にほん</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>にも、だんだん<ruby>慣<rt>な</rt></ruby>れてきた。",
+      "I'm gradually getting used to life in Japan."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あのレストラン、おいしいかな。",
+      "ゆき",
+      "<ruby>行<rt>い</rt></ruby>ってみないことには、<ruby>分<rt>わ</rt></ruby>からないよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>日本<rt>にほん</rt></ruby>の<ruby>習慣<rt>しゅうかん</rt></ruby>には、もう<ruby>慣<rt>な</rt></ruby>れましたか。",
+      "リー",
+      "はい。でも、<ruby>住<rt>す</rt></ruby>んでみてはじめて<ruby>分<rt>わ</rt></ruby>かったこともたくさんあります。"
+    ],
+    [
+      "マイ",
+      "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>忙<rt>いそが</rt></ruby>しそうだね。",
+      "けん",
+      "うん。<ruby>休息<rt>きゅうそく</rt></ruby>する<ruby>時間<rt>じかん</rt></ruby>もないよ。"
+    ],
+    [
+      "たなか",
+      "パーティーに<ruby>来<rt>こ</rt></ruby>られなくて<ruby>残念<rt>ざんねん</rt></ruby>でした。",
+      "アナ",
+      "ええ。でも、みんなの<ruby>笑顔<rt>えがお</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、<ruby>私<rt>わたし</rt></ruby>も<ruby>笑<rt>わら</rt></ruby>いました。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "感",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "feeling",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "感じる",
+          "reading": "かんじる",
+          "en": "to feel"
+        },
+        {
+          "word": "感動",
+          "reading": "かんどう",
+          "en": "being moved"
+        }
+      ],
+      "mnemonic": "Everything (咸) that touches the heart (心)."
+    },
+    {
+      "char": "念",
+      "onyomi": [
+        "ネン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "thought",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "残念",
+          "reading": "ざんねん",
+          "en": "a pity"
+        },
+        {
+          "word": "記念",
+          "reading": "きねん",
+          "en": "commemoration"
+        }
+      ],
+      "mnemonic": "Now (今) held in the heart (心): a thought you keep."
+    },
+    {
+      "char": "息",
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "いき"
+      ],
+      "meaning_en": "breath",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "息",
+          "reading": "いき",
+          "en": "breath"
+        },
+        {
+          "word": "休息",
+          "reading": "きゅうそく",
+          "en": "rest"
+        }
+      ],
+      "mnemonic": "Air through the nose (自) from the heart (心)."
+    },
+    {
+      "char": "笑",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "わら.う",
+        "え.む"
+      ],
+      "meaning_en": "laugh",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "笑う",
+          "reading": "わらう",
+          "en": "to laugh"
+        },
+        {
+          "word": "笑顔",
+          "reading": "えがお",
+          "en": "smile"
+        }
+      ],
+      "mnemonic": "Bamboo (竹) bending like a person shaking with laughter."
+    },
+    {
+      "char": "忙",
+      "onyomi": [
+        "ボウ",
+        "モウ"
+      ],
+      "kunyomi": [
+        "いそが.しい",
+        "せわ.しい",
+        "おそ.れる",
+        "うれえるさま"
+      ],
+      "meaning_en": "busy",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "忙しい",
+          "reading": "いそがしい",
+          "en": "busy"
+        },
+        {
+          "word": "多忙",
+          "reading": "たぼう",
+          "en": "very busy"
+        }
+      ],
+      "mnemonic": "A heart (忄) that has lost (亡) itself: too busy."
+    },
+    {
+      "char": "慣",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "な.れる",
+        "な.らす"
+      ],
+      "meaning_en": "get used to",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "慣れる",
+          "reading": "なれる",
+          "en": "to get used to"
+        },
+        {
+          "word": "習慣",
+          "reading": "しゅうかん",
+          "en": "habit"
+        }
+      ],
+      "mnemonic": "A heart (忄) running through the same thing (貫) again and again."
+    }
+  ],
+  "reading": {
+    "genre": "Column",
+    "text_jp": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>て<ruby>三年<rt>さんねん</rt></ruby>になります。<ruby>来<rt>く</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>は、<ruby>本<rt>ほん</rt></ruby>やインターネットで<ruby>日本<rt>にほん</rt></ruby>の<ruby>習慣<rt>しゅうかん</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しました。でも、<ruby>実際<rt>じっさい</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでみてはじめて<ruby>分<rt>わ</rt></ruby>かったことがたくさんあります。\nたとえば、<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>がとても<ruby>静<rt>しず</rt></ruby>かなこと。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>友達<rt>ともだち</rt></ruby>と<ruby>大<rt>おお</rt></ruby>きな<ruby>声<rt>こえ</rt></ruby>で<ruby>笑<rt>わら</rt></ruby>って、まわりの<ruby>人<rt>ひと</rt></ruby>に<ruby>見<rt>み</rt></ruby>られました。<ruby>今<rt>いま</rt></ruby>ではすっかり<ruby>慣<rt>な</rt></ruby>れました。\n<ruby>日本語<rt>にほんご</rt></ruby>も<ruby>同<rt>おな</rt></ruby>じです。きょうかしょの<ruby>会話<rt>かいわ</rt></ruby>と<ruby>本当<rt>ほんとう</rt></ruby>の<ruby>会話<rt>かいわ</rt></ruby>はかなり<ruby>違<rt>ちが</rt></ruby>います。<ruby>毎日<rt>まいにち</rt></ruby><ruby>使<rt>つか</rt></ruby>ってみないことには、<ruby>上手<rt>じょうず</rt></ruby>にはならないと<ruby>感<rt>かん</rt></ruby>じています。",
+    "en_translation": "I have been in Japan for three years. Before I came, I studied Japanese customs from books and the internet. But there were many things I only understood once I actually lived here.\nFor example, how quiet it is on trains. At first I laughed loudly with my friends, and people around us stared. Now I am completely used to it.\nJapanese is the same. Textbook conversations and real ones are quite different. I feel that you won't improve unless you use it every day.",
+    "questions": [
+      {
+        "prompt": "How did the writer learn about Japan before coming?",
+        "options": [
+          "From Japanese friends",
+          "From books and the internet",
+          "From a language school in Japan",
+          "From TV dramas"
+        ],
+        "correct": "From books and the internet",
+        "explanation": "<ruby>本<rt>ほん</rt></ruby>やインターネットで<ruby>日本<rt>にほん</rt></ruby>の<ruby>習慣<rt>しゅうかん</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しました。"
+      },
+      {
+        "prompt": "What happened on the train at first?",
+        "options": [
+          "The writer got lost.",
+          "The train was very noisy.",
+          "People stared because the writer laughed loudly.",
+          "Nobody spoke to the writer."
+        ],
+        "correct": "People stared because the writer laughed loudly.",
+        "explanation": "<ruby>大<rt>おお</rt></ruby>きな<ruby>声<rt>こえ</rt></ruby>で<ruby>笑<rt>わら</rt></ruby>って、まわりの<ruby>人<rt>ひと</rt></ruby>に<ruby>見<rt>み</rt></ruby>られました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer is still not used to quiet trains.",
+        "answer": "false",
+        "explanation": "<ruby>今<rt>いま</rt></ruby>ではすっかり<ruby>慣<rt>な</rt></ruby>れました。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>実際<rt>じっさい</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでみて___<ruby>分<rt>わ</rt></ruby>かったことがたくさんあります。",
+        "answers": [
+          "はじめて"
+        ],
+        "explanation": "てはじめて: only after."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence says daily use is needed to improve?",
+        "explanation": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>使<rt>つか</rt></ruby>ってみないことには、<ruby>上手<rt>じょうず</rt></ruby>にはならないと<ruby>感<rt>かん</rt></ruby>じています。",
+        "paragraph": 3,
+        "sentence": 3
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>病気<rt>びょうき</rt></ruby>になって＿＿、<ruby>健康<rt>けんこう</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>さが<ruby>分<rt>わ</rt></ruby>かった。",
+      "options": [
+        "ところで",
+        "はじめて",
+        "かぎり",
+        "しだい"
+      ],
+      "correct": "はじめて",
+      "explanation": "Only after: てはじめて."
+    },
+    {
+      "prompt": "Complete: <ruby>食<rt>た</rt></ruby>べてみない＿＿、おいしいかどうか<ruby>分<rt>わ</rt></ruby>からない。",
+      "options": [
+        "かぎりでは",
+        "ところで",
+        "ことには",
+        "としたら"
+      ],
+      "correct": "ことには",
+      "explanation": "Unless … first: ないことには."
+    },
+    {
+      "prompt": "What kind of ending follows ないことには?",
+      "options": [
+        "A command",
+        "A past success",
+        "A wish",
+        "A negative one: <ruby>分<rt>わ</rt></ruby>からない, できない"
+      ],
+      "correct": "A negative one: <ruby>分<rt>わ</rt></ruby>からない, できない",
+      "explanation": "ないことには leads to a negative."
+    },
+    {
+      "prompt": "Which word means \"habit, custom\"?",
+      "options": [
+        "<ruby>習慣<rt>しゅうかん</rt></ruby>",
+        "<ruby>記念<rt>きねん</rt></ruby>",
+        "<ruby>感動<rt>かんどう</rt></ruby>",
+        "<ruby>休息<rt>きゅうそく</rt></ruby>"
+      ],
+      "correct": "<ruby>習慣<rt>しゅうかん</rt></ruby>",
+      "explanation": "<ruby>習慣<rt>しゅうかん</rt></ruby>: habit."
+    },
+    {
+      "prompt": "How is 笑顔⁠ read?",
+      "options": [
+        "しょうがん",
+        "えがお",
+        "わらいがお",
+        "えがん"
+      ],
+      "correct": "えがお",
+      "explanation": "笑顔⁠ is read えがお."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>結果<rt>けっか</rt></ruby>はあなたの<ruby>努力<rt>どりょく</rt></ruby>＿＿です。",
+      "options": [
+        "ところ",
+        "かぎり",
+        "しだい",
+        "はじめて"
+      ],
+      "correct": "しだい",
+      "explanation": "Depends on: しだい."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>一人<rt>ひとり</rt></ruby>でくらしてはじめて、<ruby>母<rt>はは</rt></ruby>の<ruby>忙<rt>いそが</rt></ruby>しさを<ruby>知<rt>し</rt></ruby>った。",
+      "options": [
+        "My mother was busy, so I lived alone.",
+        "I knew my mother was busy before I left home.",
+        "My mother lives alone and is busy.",
+        "I only realised how busy my mother was after living alone."
+      ],
+      "correct": "I only realised how busy my mother was after living alone.",
+      "explanation": "てはじめて: only after."
+    },
+    {
+      "prompt": "Which word means \"a pity\"?",
+      "options": [
+        "<ruby>残念<rt>ざんねん</rt></ruby>",
+        "<ruby>記念<rt>きねん</rt></ruby>",
+        "<ruby>感動<rt>かんどう</rt></ruby>",
+        "<ruby>習慣<rt>しゅうかん</rt></ruby>"
+      ],
+      "correct": "<ruby>残念<rt>ざんねん</rt></ruby>",
+      "explanation": "<ruby>残念<rt>ざんねん</rt></ruby>: disappointing."
+    },
+    {
+      "prompt": "Read: <ruby>急<rt>いそ</rt></ruby>いで<ruby>走<rt>はし</rt></ruby>ったので、<ruby>息<rt>いき</rt></ruby>がくるしい。",
+      "options": [
+        "I ran slowly to rest.",
+        "I ran so fast that I'm out of breath.",
+        "I couldn't run because of my breathing.",
+        "I hurried to the hospital."
+      ],
+      "correct": "I ran so fast that I'm out of breath.",
+      "explanation": "<ruby>息<rt>いき</rt></ruby>: breath."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>会<rt>あ</rt></ruby>ってみないことには、いい<ruby>人<rt>ひと</rt></ruby>だった。",
+        "<ruby>会<rt>あ</rt></ruby>ってみないことには、<ruby>会<rt>あ</rt></ruby>いましょう。",
+        "<ruby>会<rt>あ</rt></ruby>ってみないことには、どんな<ruby>人<rt>ひと</rt></ruby>か<ruby>分<rt>わ</rt></ruby>からない。",
+        "<ruby>会<rt>あ</rt></ruby>ってみないことには、うれしい。"
+      ],
+      "correct": "<ruby>会<rt>あ</rt></ruby>ってみないことには、どんな<ruby>人<rt>ひと</rt></ruby>か<ruby>分<rt>わ</rt></ruby>からない。",
+      "explanation": "ないことには needs a negative ending."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-2-depending-on"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

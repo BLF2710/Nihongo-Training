@@ -1,0 +1,313 @@
+{
+  "id": "japanese-n5-unit-3-ordering",
+  "slug": "n5-unit-3-ordering",
+  "unit": "Japanese N5 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "Ordering Food",
+  "title_jp": "ちゅうもん",
+  "objectives": [
+    "I can politely order simple food and drinks.",
+    "Order with おねがいします and ください",
+    "Order one or two portions"
+  ],
+  "vocabulary": [
+    [
+      "レストラン",
+      "resutoran",
+      "restaurant"
+    ],
+    [
+      "みせ",
+      "mise",
+      "shop / restaurant"
+    ],
+    [
+      "メニュー",
+      "menyuu",
+      "menu"
+    ],
+    [
+      "カレー",
+      "karee",
+      "curry"
+    ],
+    [
+      "うどん",
+      "udon",
+      "udon noodles"
+    ],
+    [
+      "おねがいします",
+      "onegaishimasu",
+      "please (a polite request)"
+    ],
+    [
+      "ください",
+      "kudasai",
+      "please give me"
+    ],
+    [
+      "ひとつ",
+      "hitotsu",
+      "one item / portion"
+    ],
+    [
+      "ふたつ",
+      "futatsu",
+      "two items / portions"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Ordering politely",
+    "text": "Name the item, then say おねがいします or ください. With ください, を can mark the item; in short orders it is often left out.\n\nAdd ひとつ (one) or ふたつ (two) after the item to say how many.",
+    "examples": [
+      "うどん、おねがいします。— Udon, please.",
+      "みずを ください。— Water, please.",
+      "カレー、ふたつ おねがいします。— Two curries, please."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Order politely",
+      "pattern": "N、おねがいします。 / N を ください。",
+      "explanation": "Name the item, then say おねがいします or ください. These patterns ask for something; they do not say you are eating it.",
+      "examples": [
+        {
+          "japanese": "うどん、おねがいします。",
+          "romaji": "Udon, onegaishimasu.",
+          "meaning": "Udon, please."
+        },
+        {
+          "japanese": "みずを ください。",
+          "romaji": "Mizu o kudasai.",
+          "meaning": "Water, please."
+        },
+        {
+          "japanese": "メニューを ください。",
+          "romaji": "Menyuu o kudasai.",
+          "meaning": "The menu, please."
+        },
+        {
+          "japanese": "おちゃ、おねがいします。",
+          "romaji": "Ocha, onegaishimasu.",
+          "meaning": "Tea, please."
+        }
+      ],
+      "notes": [
+        "おねがいします sounds a little softer than ください."
+      ]
+    },
+    {
+      "title": "Order one or two portions",
+      "pattern": "N、ひとつ / ふたつ ください。",
+      "explanation": "Use ひとつ for one and ふたつ for two in simple orders. These general counts are different from ages; other counters come later.",
+      "examples": [
+        {
+          "japanese": "カレー、ふたつ おねがいします。",
+          "romaji": "Karee, futatsu onegaishimasu.",
+          "meaning": "Two curries, please."
+        },
+        {
+          "japanese": "うどん、ひとつ ください。",
+          "romaji": "Udon, hitotsu kudasai.",
+          "meaning": "One udon, please."
+        },
+        {
+          "japanese": "コーヒー、ひとつ おねがいします。",
+          "romaji": "Koohii, hitotsu onegaishimasu.",
+          "meaning": "One coffee, please."
+        },
+        {
+          "japanese": "カレー、ひとつと うどん、ひとつ ください。",
+          "romaji": "Karee, hitotsu to udon, hitotsu kudasai.",
+          "meaning": "One curry and one udon, please."
+        }
+      ],
+      "notes": [
+        "The number comes after the item: カレー、ふたつ."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "すみません、メニューを ください。",
+      "Excuse me, the menu please."
+    ],
+    [
+      "カレー、ひとつ おねがいします。",
+      "One curry, please."
+    ],
+    [
+      "この みせの うどんが すきです。",
+      "I like this restaurant's udon."
+    ],
+    [
+      "みず、ふたつ ください。",
+      "Two waters, please."
+    ]
+  ],
+  "dialogue": [
+    [
+      "アン",
+      "すみません、メニューを ください。",
+      "みせの ひと",
+      "はい、どうぞ。"
+    ],
+    [
+      "アン",
+      "カレー、ひとつ おねがいします。",
+      "みせの ひと",
+      "はい、カレー、ひとつですね。"
+    ],
+    [
+      "けん",
+      "うどん、ふたつ ください。",
+      "みせの ひと",
+      "はい。"
+    ],
+    [
+      "マリア",
+      "みずを ください。",
+      "みせの ひと",
+      "はい、どうぞ。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Which word means menu?",
+      "options": [
+        "みせ",
+        "メニュー",
+        "いえ",
+        "かぞく"
+      ],
+      "correct": "メニュー",
+      "explanation": "メニュー is a menu."
+    },
+    {
+      "prompt": "Choose a polite request for water.",
+      "options": [
+        "みずを たべます。",
+        "みずに すんでいます。",
+        "みずを ください。",
+        "みずの かぞくです。"
+      ],
+      "correct": "みずを ください。",
+      "explanation": "N を ください asks for an item."
+    },
+    {
+      "prompt": "How many portions is ふたつ?",
+      "options": [
+        "One",
+        "Three",
+        "Ten",
+        "Two"
+      ],
+      "correct": "Two",
+      "explanation": "ふたつ is the general count for two items."
+    },
+    {
+      "prompt": "Complete: カレー、ひとつ ___。 (a request)",
+      "options": [
+        "おねがいします",
+        "すんでいます",
+        "たべません",
+        "すきですか"
+      ],
+      "correct": "おねがいします",
+      "explanation": "おねがいします turns the item into a polite order."
+    },
+    {
+      "prompt": "Translate: うどんを ください。",
+      "options": [
+        "I do not eat udon.",
+        "Udon, please.",
+        "Where is the udon?",
+        "Whose udon is this?"
+      ],
+      "correct": "Udon, please.",
+      "explanation": "ください requests an item."
+    },
+    {
+      "prompt": "Where does the number go in an order?",
+      "options": [
+        "Before the item: ひとつ、カレー only",
+        "After ください",
+        "After the item: カレー、ひとつ",
+        "At the start of the sentence with は"
+      ],
+      "correct": "After the item: カレー、ひとつ",
+      "explanation": "Item, then the count, then the request."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which means restaurant?",
+      "options": [
+        "メニュー",
+        "かばん",
+        "まち",
+        "レストラン"
+      ],
+      "correct": "レストラン",
+      "explanation": "レストラン is restaurant."
+    },
+    {
+      "prompt": "Read: カレー、ひとつ おねがいします。",
+      "options": [
+        "One curry, please.",
+        "Two curries, please.",
+        "I like curry.",
+        "I do not eat curry."
+      ],
+      "correct": "One curry, please.",
+      "explanation": "ひとつ asks for one portion."
+    },
+    {
+      "prompt": "Complete: みず ___ ください。",
+      "options": [
+        "に",
+        "を",
+        "が",
+        "から"
+      ],
+      "correct": "を",
+      "explanation": "を marks what you ask for before ください."
+    },
+    {
+      "prompt": "You need a menu. Choose a request, not a statement.",
+      "options": [
+        "メニューです。",
+        "メニューが すきです。",
+        "メニューを ください。",
+        "メニューは たなかさんのです。"
+      ],
+      "correct": "メニューを ください。",
+      "explanation": "ください asks for the menu."
+    },
+    {
+      "prompt": "Order two udon politely.",
+      "options": [
+        "うどん、ひとつ おねがいします。",
+        "うどん、ふたつ すんでいます。",
+        "うどんは あまり たべません。",
+        "うどん、ふたつ おねがいします。"
+      ],
+      "correct": "うどん、ふたつ おねがいします。",
+      "explanation": "Use the food plus ふたつ and a polite request."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n2-unit-9-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "ta-mono-da",
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どものころ、よく<ruby>田<rt>た</rt></ruby>んぼで<ruby>遊<rt>あそ</rt></ruby>んだ＿＿。",
+      "options": [
+        "ことだ",
+        "ものだ",
+        "とか",
+        "ものなら"
+      ],
+      "correctIndex": 1,
+      "explanation": "Used to (fondly): V-たものだ."
+    },
+    {
+      "id": "mono-da",
+      "prompt": "Read: <ruby>人<rt>ひと</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちは<ruby>変<rt>か</rt></ruby>わるものだ。",
+      "options": [
+        "People must not change their feelings.",
+        "I changed someone's feelings.",
+        "Feelings never change.",
+        "People's feelings naturally change."
+      ],
+      "correctIndex": 3,
+      "explanation": "ものだ: how things are."
+    },
+    {
+      "id": "mono-ga-aru",
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>の<ruby>歌<rt>うた</rt></ruby>には<ruby>心<rt>こころ</rt></ruby>にひびく＿＿。",
+      "options": [
+        "ものがある",
+        "ものだ",
+        "ことだ",
+        "とか"
+      ],
+      "correctIndex": 0,
+      "explanation": "Something moves you: ものがある."
+    },
+    {
+      "id": "toka",
+      "prompt": "Complete: <ruby>山田<rt>やまだ</rt></ruby>さん、<ruby>来月<rt>らいげつ</rt></ruby><ruby>結婚<rt>けっこん</rt></ruby>する＿＿。",
+      "options": [
+        "ものだ",
+        "ことだ",
+        "とか",
+        "ものなら"
+      ],
+      "correctIndex": 2,
+      "explanation": "I heard (vague): とか."
+    },
+    {
+      "id": "to-no-koto",
+      "prompt": "Complete: <ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おく</rt></ruby>れる＿＿です。",
+      "options": [
+        "ものの",
+        "とか",
+        "こと",
+        "とのこと"
+      ],
+      "correctIndex": 3,
+      "explanation": "I was told: とのことです."
+    },
+    {
+      "id": "polite-message",
+      "prompt": "Which is the most polite way to pass on a message?",
+      "options": [
+        "<ruby>遅<rt>おく</rt></ruby>れるとか。",
+        "<ruby>遅<rt>おく</rt></ruby>れるとのことです。",
+        "<ruby>遅<rt>おく</rt></ruby>れるって。",
+        "<ruby>遅<rt>おく</rt></ruby>れるものだ。"
+      ],
+      "correctIndex": 1,
+      "explanation": "とのことです: polite message."
+    },
+    {
+      "id": "mononara-wish",
+      "prompt": "Complete: できる＿＿、もう<ruby>一度<rt>いちど</rt></ruby><ruby>若<rt>わか</rt></ruby>くなりたい。",
+      "options": [
+        "ものなら",
+        "ものだ",
+        "とか",
+        "ことに"
+      ],
+      "correctIndex": 0,
+      "explanation": "If only I could: V-potential + ものなら."
+    },
+    {
+      "id": "mononara-dare",
+      "prompt": "Read: あの<ruby>店<rt>みせ</rt></ruby>でもんくを<ruby>言<rt>い</rt></ruby>おうものなら、<ruby>二度<rt>にど</rt></ruby>と<ruby>入<rt>はい</rt></ruby>れない。",
+      "options": [
+        "You can complain there freely.",
+        "The shop complained about me.",
+        "Complain there and you'll never get back in.",
+        "I said nothing and was let in."
+      ],
+      "correctIndex": 2,
+      "explanation": "ようものなら: if you dare."
+    },
+    {
+      "id": "koto-da",
+      "prompt": "Complete: <ruby>上手<rt>じょうず</rt></ruby>になりたければ、<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>する＿＿。",
+      "options": [
+        "ものだ",
+        "ことだ",
+        "ことはない",
+        "とか"
+      ],
+      "correctIndex": 1,
+      "explanation": "Advice: ことだ."
+    },
+    {
+      "id": "koto-wa-nai",
+      "prompt": "Complete: そんなに<ruby>心配<rt>しんぱい</rt></ruby>する＿＿よ。",
+      "options": [
+        "ことだ",
+        "ものなら",
+        "とのことだ",
+        "ことはない"
+      ],
+      "correctIndex": 3,
+      "explanation": "No need to: ことはない."
+    },
+    {
+      "id": "koto-ni",
+      "prompt": "Complete: おどろいた＿＿、<ruby>彼<rt>かれ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>家<rt>いえ</rt></ruby>を<ruby>建<rt>た</rt></ruby>てた。",
+      "options": [
+        "ものの",
+        "とか",
+        "ことに",
+        "ことだ"
+      ],
+      "correctIndex": 2,
+      "explanation": "To my surprise: ことに."
+    },
+    {
+      "id": "tai-mono-da",
+      "prompt": "Complete: いつか<ruby>世界<rt>せかい</rt></ruby>を<ruby>旅行<rt>りょこう</rt></ruby>し＿＿。",
+      "options": [
+        "たいものだ",
+        "たものだ",
+        "ないものか",
+        "ることだ"
+      ],
+      "correctIndex": 0,
+      "explanation": "A deep wish: たいものだ."
+    },
+    {
+      "id": "nai-mono-ka",
+      "prompt": "Read: もっと<ruby>安<rt>やす</rt></ruby>く<ruby>旅行<rt>りょこう</rt></ruby>できないものだろうか。",
+      "options": [
+        "Travel is cheap enough.",
+        "I can't travel at all.",
+        "I travelled cheaply last year.",
+        "Isn't there a way to travel more cheaply?"
+      ],
+      "correctIndex": 3,
+      "explanation": "ないものだろうか: is there no way."
+    },
+    {
+      "id": "vocab-moushikomu",
+      "prompt": "Which word means \"to apply\"?",
+      "options": [
+        "<ruby>込<rt>こ</rt></ruby>む",
+        "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む",
+        "<ruby>渡<rt>わた</rt></ruby>す",
+        "<ruby>掛<rt>か</rt></ruby>ける"
+      ],
+      "correctIndex": 1,
+      "explanation": "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む: to apply."
+    },
+    {
+      "id": "kanji-tozan",
+      "prompt": "How is 登山⁠ read?",
+      "options": [
+        "とうさん",
+        "のぼりやま",
+        "とざん",
+        "とやま"
+      ],
+      "correctIndex": 2,
+      "explanation": "登山⁠ is read とざん."
+    }
+  ]
+}

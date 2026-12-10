@@ -1,0 +1,372 @@
+{
+  "id": "japanese-n5-unit-1-numbers-age",
+  "slug": "n5-unit-1-numbers-age",
+  "unit": "Japanese N5 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "Numbers & Age",
+  "title_jp": "かずと とし",
+  "objectives": [
+    "I can count to ten and say how old I am.",
+    "Recognise 1–10",
+    "Ask and say age with なんさい and さい"
+  ],
+  "vocabulary": [
+    [
+      "いち",
+      "ichi",
+      "one"
+    ],
+    [
+      "に",
+      "ni",
+      "two"
+    ],
+    [
+      "さん",
+      "san",
+      "three"
+    ],
+    [
+      "よん",
+      "yon",
+      "four"
+    ],
+    [
+      "ご",
+      "go",
+      "five"
+    ],
+    [
+      "ろく",
+      "roku",
+      "six"
+    ],
+    [
+      "なな",
+      "nana",
+      "seven"
+    ],
+    [
+      "はち",
+      "hachi",
+      "eight"
+    ],
+    [
+      "きゅう",
+      "kyuu",
+      "nine"
+    ],
+    [
+      "じゅう",
+      "juu",
+      "ten"
+    ],
+    [
+      "なんさい",
+      "nansai",
+      "how old"
+    ],
+    [
+      "さい",
+      "sai",
+      "years old"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Asking age",
+    "text": "Use なんさいですか to ask How old are you? To answer, add さい after the number: 20さいです.\n\nNumbers above ten are built from these: 11 is じゅういち, 20 is にじゅう. Some readings change before さい (8さい is はっさい, 10さい is じゅっさい), and the number is usually written in digits.",
+    "examples": [
+      "なんさいですか。— How old are you?",
+      "わたしは 20さいです。— I am 20 years old.",
+      "1 いち・2 に・3 さん … 10 じゅう"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Numbers one to ten",
+      "pattern": "いち・に・さん・よん・ご・ろく・なな・はち・きゅう・じゅう",
+      "explanation": "These are the basic numbers. 4 and 7 also have the readings し and しち, and 9 can be く, but よん, なな and きゅう are the safest when you count.",
+      "examples": [
+        {
+          "japanese": "いち、に、さん。",
+          "romaji": "Ichi, ni, san.",
+          "meaning": "One, two, three."
+        },
+        {
+          "japanese": "よん、ご、ろく。",
+          "romaji": "Yon, go, roku.",
+          "meaning": "Four, five, six."
+        },
+        {
+          "japanese": "なな、はち、きゅう、じゅう。",
+          "romaji": "Nana, hachi, kyuu, juu.",
+          "meaning": "Seven, eight, nine, ten."
+        },
+        {
+          "japanese": "じゅういち。",
+          "romaji": "Juuichi.",
+          "meaning": "Eleven."
+        }
+      ],
+      "notes": [
+        "Above ten, put the numbers together: じゅう + いち = 11, に + じゅう = 20."
+      ]
+    },
+    {
+      "title": "Asking and saying age",
+      "pattern": "なんさいですか。 / Number + さいです。",
+      "explanation": "なんさい asks how many years old. Answer with the number plus さい and です.",
+      "examples": [
+        {
+          "japanese": "なんさいですか。",
+          "romaji": "Nansai desu ka.",
+          "meaning": "How old are you?"
+        },
+        {
+          "japanese": "わたしは 20さいです。",
+          "romaji": "Watashi wa nijussai desu.",
+          "meaning": "I am 20 years old."
+        },
+        {
+          "japanese": "けんさんは 19さいです。",
+          "romaji": "Ken-san wa juukyuu-sai desu.",
+          "meaning": "Ken is 19."
+        },
+        {
+          "japanese": "マリアさんは なんさいですか。",
+          "romaji": "Maria-san wa nansai desu ka.",
+          "meaning": "How old is Maria?"
+        }
+      ],
+      "notes": [
+        "Asking an adult's age can feel personal; it is common among students.",
+        "Twenty years old also has a special word, はたち."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "わたしは 8さいです。",
+      "I am eight years old."
+    ],
+    [
+      "10さいです。",
+      "(I am) ten years old."
+    ],
+    [
+      "アンさんは 18さいです。",
+      "Anh is eighteen."
+    ],
+    [
+      "なんさいですか。",
+      "How old are you?"
+    ]
+  ],
+  "dialogue": [
+    [
+      "さくら",
+      "なんさいですか。",
+      "マリア",
+      "わたしは 20さいです。"
+    ],
+    [
+      "マリア",
+      "さくらさんは？",
+      "さくら",
+      "19さいです。"
+    ],
+    [
+      "けん",
+      "いち、に、さん…。",
+      "アン",
+      "よん、ご、ろく！"
+    ],
+    [
+      "たなか",
+      "アンさんは 18さいですか。",
+      "アン",
+      "はい、そうです。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Self-introductions",
+    "text_jp": "はじめまして。わたしは マリアです。アメリカから きました。アメリカじんです。20さいです。よろしくおねがいします。\nはじめまして。わたしは ミンです。ベトナムから きました。ベトナムじんです。わたしは 18さいです。よろしくおねがいします。",
+    "en_translation": "How do you do? I am Maria. I came from the United States. I am American. I am 20. Nice to meet you.\nHow do you do? I am Minh. I came from Vietnam. I am Vietnamese. I am 18. Nice to meet you.",
+    "questions": [
+      {
+        "prompt": "Where did Maria come from?",
+        "options": [
+          "Vietnam",
+          "The United States",
+          "Japan",
+          "Korea"
+        ],
+        "correct": "The United States",
+        "explanation": "アメリカから きました。"
+      },
+      {
+        "prompt": "How old is Minh?",
+        "options": [
+          "20",
+          "8",
+          "18",
+          "10"
+        ],
+        "correct": "18",
+        "explanation": "わたしは 18さいです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Minh is Japanese.",
+        "answer": "false",
+        "explanation": "ミンさんは ベトナムじんです。"
+      },
+      {
+        "type": "gap",
+        "sentence": "マリアさんは ___から きました。",
+        "answers": [
+          "アメリカ"
+        ],
+        "explanation": "マリア: アメリカから きました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Maria and Minh are the same age.",
+        "answer": "false",
+        "explanation": "マリア is 20 and ミン is 18."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "What is 7 in Japanese?",
+      "options": [
+        "はち",
+        "なな",
+        "よん",
+        "きゅう"
+      ],
+      "correct": "なな",
+      "explanation": "なな is seven."
+    },
+    {
+      "prompt": "What does なんさい mean?",
+      "options": [
+        "what name",
+        "where from",
+        "how old",
+        "what is this"
+      ],
+      "correct": "how old",
+      "explanation": "さい means years old."
+    },
+    {
+      "prompt": "Complete: わたしは 10 ___ です。",
+      "options": [
+        "から",
+        "じん",
+        "か",
+        "さい"
+      ],
+      "correct": "さい",
+      "explanation": "Number + さい gives an age."
+    },
+    {
+      "prompt": "Translate: How old are you?",
+      "options": [
+        "なんさいですか。",
+        "なまえは なんですか。",
+        "どこから きましたか。",
+        "これは なんですか。"
+      ],
+      "correct": "なんさいですか。",
+      "explanation": "なんさい asks age."
+    },
+    {
+      "prompt": "Which number is きゅう?",
+      "options": [
+        "6",
+        "9",
+        "4",
+        "10"
+      ],
+      "correct": "9",
+      "explanation": "きゅう is nine."
+    },
+    {
+      "prompt": "What is じゅういち?",
+      "options": [
+        "10",
+        "12",
+        "11",
+        "21"
+      ],
+      "correct": "11",
+      "explanation": "じゅう + いち = 11."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "What is 10 in Japanese?",
+      "options": [
+        "じん",
+        "じょ",
+        "じゅ",
+        "じゅう"
+      ],
+      "correct": "じゅう",
+      "explanation": "じゅう is ten."
+    },
+    {
+      "prompt": "Complete: なんさい ___。",
+      "options": [
+        "ですか",
+        "です",
+        "から",
+        "は"
+      ],
+      "correct": "ですか",
+      "explanation": "Ask politely with ですか."
+    },
+    {
+      "prompt": "Translate: I am 20 years old.",
+      "options": [
+        "わたしは 20じんです。",
+        "わたしは 20さいです。",
+        "20さいですか。",
+        "なんさい 20です。"
+      ],
+      "correct": "わたしは 20さいです。",
+      "explanation": "Use the わたしは … です pattern with さい."
+    },
+    {
+      "prompt": "A friend says わたしは 8さいです. How old are they?",
+      "options": [
+        "18",
+        "80",
+        "8",
+        "10"
+      ],
+      "correct": "8",
+      "explanation": "The numeral 8 is shown; はっさい is eight years old."
+    },
+    {
+      "prompt": "Which reply fits なんさいですか。",
+      "options": [
+        "わたしは にほんです。",
+        "これは ほんです。",
+        "いいえ、なまえです。",
+        "わたしは 10さいです。"
+      ],
+      "correct": "わたしは 10さいです。",
+      "explanation": "Reply with an age + さいです."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

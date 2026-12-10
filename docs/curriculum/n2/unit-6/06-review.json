@@ -1,0 +1,289 @@
+{
+  "id": "japanese-n2-unit-6-review",
+  "slug": "n2-unit-6-review",
+  "unit": "Japanese N2 Unit 6",
+  "unit_number": 6,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 6 Review",
+  "title_jp": "ユニット6の ふくしゅう",
+  "objectives": [
+    "I can talk about tendencies, risks and things I can't avoid.",
+    "Choose between がちだ, おそれがある, かねない, かねる, ざるを<ruby>得<rt>え</rt></ruby>ない and かのようだ",
+    "Read a safety notice"
+  ],
+  "vocabulary": [
+    [
+      "お<ruby>湯<rt>ゆ</rt></ruby>",
+      "",
+      "hot water"
+    ],
+    [
+      "<ruby>深夜<rt>しんや</rt></ruby>",
+      "",
+      "late at night"
+    ],
+    [
+      "<ruby>油断<rt>ゆだん</rt></ruby>",
+      "",
+      "carelessness (+ する: to let your guard down)"
+    ],
+    [
+      "<ruby>煙<rt>けむり</rt></ruby>",
+      "",
+      "smoke"
+    ],
+    [
+      "<ruby>灯油<rt>とうゆ</rt></ruby>",
+      "",
+      "kerosene, paraffin"
+    ],
+    [
+      "<ruby>荷物<rt>にもつ</rt></ruby>",
+      "",
+      "luggage, baggage"
+    ],
+    [
+      "<ruby>材料<rt>ざいりょう</rt></ruby>",
+      "",
+      "ingredients, materials"
+    ],
+    [
+      "<ruby>倒<rt>たお</rt></ruby>れる",
+      "",
+      "to fall over, collapse"
+    ],
+    [
+      "<ruby>面倒<rt>めんどう</rt></ruby>",
+      "",
+      "trouble, bother; troublesome"
+    ],
+    [
+      "<ruby>舞台<rt>ぶたい</rt></ruby>",
+      "",
+      "stage"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 6 together",
+    "text": "Tendencies, risks and no way out:\n・がちだ / けいこうがある: tend to\n・おそれがある: formal risk; かねない: could well\n・かねる: (polite) cannot; ようがない: no way to\n・ざるを<ruby>得<rt>え</rt></ruby>ない / ほかない: have no choice but to\n・んばかりに / かのようだ: as if (about to)\nWatch out: かねる = cannot, かねない = might.",
+    "examples": [
+      "<ruby>油断<rt>ゆだん</rt></ruby>すると、けがをしかねない。",
+      "<ruby>台風<rt>たいふう</rt></ruby>なので、<ruby>中止<rt>ちゅうし</rt></ruby>せざるを<ruby>得<rt>え</rt></ruby>ない。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>深夜<rt>しんや</rt></ruby>まで<ruby>灯油<rt>とうゆ</rt></ruby>のストーブをつけがちだ。",
+      "In winter people tend to keep the kerosene heater on late into the night."
+    ],
+    [
+      "<ruby>煙<rt>けむり</rt></ruby>が<ruby>出<rt>で</rt></ruby>たら、<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>持<rt>も</rt></ruby>たずに<ruby>逃<rt>に</rt></ruby>げてください。",
+      "If you see smoke, escape without your luggage."
+    ],
+    [
+      "<ruby>材料<rt>ざいりょう</rt></ruby>が<ruby>足<rt>た</rt></ruby>りなくて、<ruby>作<rt>つく</rt></ruby>りようがない。",
+      "There aren't enough ingredients, so there's no way to make it."
+    ],
+    [
+      "<ruby>面倒<rt>めんどう</rt></ruby>でも、お<ruby>湯<rt>ゆ</rt></ruby>は<ruby>毎回<rt>まいかい</rt></ruby><ruby>消<rt>け</rt></ruby>さざるを<ruby>得<rt>え</rt></ruby>ない。",
+      "It's a bother, but you have to turn the hot water off every time."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>台風<rt>たいふう</rt></ruby>、<ruby>来<rt>く</rt></ruby>るかな。",
+      "ゆき",
+      "ニュースで<ruby>上陸<rt>じょうりく</rt></ruby>するおそれがあるって<ruby>言<rt>い</rt></ruby>ってたよ。"
+    ],
+    [
+      "<ruby>客<rt>きゃく</rt></ruby>",
+      "この<ruby>荷物<rt>にもつ</rt></ruby>、ここに<ruby>置<rt>お</rt></ruby>いてもいいですか。",
+      "<ruby>駅員<rt>えきいん</rt></ruby>",
+      "<ruby>申<rt>もう</rt></ruby>しわけございません、おあずかりしかねます。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>役者<rt>やくしゃ</rt></ruby>、<ruby>舞台<rt>ぶたい</rt></ruby>で<ruby>倒<rt>たお</rt></ruby>れたかと<ruby>思<rt>おも</rt></ruby>った。",
+      "リー",
+      "<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>倒<rt>たお</rt></ruby>れたかのようなえんぎだったね。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Safety notice",
+    "text_jp": "【<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>火事<rt>かじ</rt></ruby>にご<ruby>注意<rt>ちゅうい</rt></ruby>ください】ひかり<ruby>町<rt>まち</rt></ruby>しょうぼう\n<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>空気<rt>くうき</rt></ruby>がかんそうし、<ruby>火事<rt>かじ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるけいこうがあります。<ruby>特<rt>とく</rt></ruby>に<ruby>深夜<rt>しんや</rt></ruby>は、<ruby>灯油<rt>とうゆ</rt></ruby>のストーブをつけたまま<ruby>寝<rt>ね</rt></ruby>てしまいがちです。<ruby>少<rt>すこ</rt></ruby>しの<ruby>油断<rt>ゆだん</rt></ruby>が、<ruby>大<rt>おお</rt></ruby>きな<ruby>火事<rt>かじ</rt></ruby>につながりかねません。\nもし<ruby>煙<rt>けむり</rt></ruby>が<ruby>出<rt>で</rt></ruby>たら、<ruby>荷物<rt>にもつ</rt></ruby>は<ruby>持<rt>も</rt></ruby>たずに、すぐに<ruby>外<rt>そと</rt></ruby>へ<ruby>逃<rt>に</rt></ruby>げてください。<ruby>煙<rt>けむり</rt></ruby>を<ruby>吸<rt>す</rt></ruby>うと、<ruby>倒<rt>たお</rt></ruby>れるおそれがあります。\nなお、ストーブのしゅうりについてのご<ruby>相談<rt>そうだん</rt></ruby>には、しょうぼうではお<ruby>答<rt>こた</rt></ruby>えしかねます。お<ruby>店<rt>みせ</rt></ruby>にお<ruby>問<rt>と</rt></ruby>い<ruby>合<rt>あ</rt></ruby>わせください。",
+    "en_translation": "[Beware of fires in winter] Hikari Town Fire Department\nIn winter the air is dry and fires tend to increase. Late at night especially, people tend to fall asleep with the kerosene heater on. A moment's carelessness could easily lead to a big fire.\nIf you see smoke, don't take your belongings: get outside at once. If you breathe in smoke, you may collapse.\nPlease note that the fire department cannot answer questions about repairing heaters. Please ask the shop.",
+    "questions": [
+      {
+        "prompt": "Why do fires increase in winter?",
+        "options": [
+          "People cook more",
+          "The air is dry",
+          "There are more storms",
+          "The days are longer"
+        ],
+        "correct": "The air is dry",
+        "explanation": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>空気<rt>くうき</rt></ruby>がかんそうし、<ruby>火事<rt>かじ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるけいこうがあります。"
+      },
+      {
+        "prompt": "What should you do if you see smoke?",
+        "options": [
+          "Collect your luggage first",
+          "Open the windows and wait",
+          "Get out at once without your things",
+          "Call the shop"
+        ],
+        "correct": "Get out at once without your things",
+        "explanation": "<ruby>荷物<rt>にもつ</rt></ruby>は<ruby>持<rt>も</rt></ruby>たずに、すぐに<ruby>外<rt>そと</rt></ruby>へ<ruby>逃<rt>に</rt></ruby>げてください。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The fire department will help you repair your heater.",
+        "answer": "false",
+        "explanation": "しょうぼうではお<ruby>答<rt>こた</rt></ruby>えしかねます。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>少<rt>すこ</rt></ruby>しの<ruby>油断<rt>ゆだん</rt></ruby>が、<ruby>大<rt>おお</rt></ruby>きな<ruby>火事<rt>かじ</rt></ruby>につながり___。",
+        "answers": [
+          "かねません"
+        ],
+        "explanation": "かねない: could well."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence warns about breathing in smoke?",
+        "explanation": "<ruby>煙<rt>けむり</rt></ruby>を<ruby>吸<rt>す</rt></ruby>うと、<ruby>倒<rt>たお</rt></ruby>れるおそれがあります。",
+        "paragraph": 3,
+        "sentence": 2
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>人<rt>ひと</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は<ruby>忘<rt>わす</rt></ruby>れ＿＿だ。",
+      "options": [
+        "かねない",
+        "ほかない",
+        "がち",
+        "かねる"
+      ],
+      "correct": "がち",
+      "explanation": "Tend to: がちだ."
+    },
+    {
+      "prompt": "Complete: <ruby>台風<rt>たいふう</rt></ruby>が<ruby>上陸<rt>じょうりく</rt></ruby>する＿＿がある。",
+      "options": [
+        "がち",
+        "ほか",
+        "よう",
+        "おそれ"
+      ],
+      "correct": "おそれ",
+      "explanation": "Formal risk: おそれがある."
+    },
+    {
+      "prompt": "Which means \"might well forget\"?",
+      "options": [
+        "<ruby>忘<rt>わす</rt></ruby>れかねない",
+        "<ruby>忘<rt>わす</rt></ruby>れかねる",
+        "<ruby>忘<rt>わす</rt></ruby>れざるを<ruby>得<rt>え</rt></ruby>ない",
+        "<ruby>忘<rt>わす</rt></ruby>れようがない"
+      ],
+      "correct": "<ruby>忘<rt>わす</rt></ruby>れかねない",
+      "explanation": "かねない: might well."
+    },
+    {
+      "prompt": "Complete: その<ruby>質問<rt>しつもん</rt></ruby>にはお<ruby>答<rt>こた</rt></ruby>えし＿＿。",
+      "options": [
+        "かねません",
+        "かねます",
+        "がちです",
+        "ざるを<ruby>得<rt>え</rt></ruby>ません"
+      ],
+      "correct": "かねます",
+      "explanation": "Polite cannot: かねます."
+    },
+    {
+      "prompt": "Complete: <ruby>電車<rt>でんしゃ</rt></ruby>がないから、<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>る＿＿。",
+      "options": [
+        "かねない",
+        "がちだ",
+        "ほかない",
+        "おそれがある"
+      ],
+      "correct": "ほかない",
+      "explanation": "All I can do: ほかない."
+    },
+    {
+      "prompt": "Which word means \"stage\"?",
+      "options": [
+        "<ruby>荷物<rt>にもつ</rt></ruby>",
+        "<ruby>材料<rt>ざいりょう</rt></ruby>",
+        "<ruby>灯油<rt>とうゆ</rt></ruby>",
+        "<ruby>舞台<rt>ぶたい</rt></ruby>"
+      ],
+      "correct": "<ruby>舞台<rt>ぶたい</rt></ruby>",
+      "explanation": "<ruby>舞台<rt>ぶたい</rt></ruby>: stage."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>何<rt>なに</rt></ruby>もなかったかのように、<ruby>彼<rt>かれ</rt></ruby>は<ruby>笑<rt>わら</rt></ruby>った。",
+      "options": [
+        "He laughed as if nothing had happened.",
+        "He didn't laugh because something happened.",
+        "Nothing made him laugh.",
+        "He laughed until something happened."
+      ],
+      "correct": "He laughed as if nothing had happened.",
+      "explanation": "かのように: as if."
+    },
+    {
+      "prompt": "Read: れんらくさきが<ruby>分<rt>わ</rt></ruby>からないので、れんらくのしようがない。",
+      "options": [
+        "I contacted them easily.",
+        "Without their details, there's no way to contact them.",
+        "They don't want to be contacted.",
+        "I know their details."
+      ],
+      "correct": "Without their details, there's no way to contact them.",
+      "explanation": "ようがない: no way to."
+    },
+    {
+      "prompt": "Which word means \"carelessness\"?",
+      "options": [
+        "<ruby>面倒<rt>めんどう</rt></ruby>",
+        "<ruby>深夜<rt>しんや</rt></ruby>",
+        "<ruby>油断<rt>ゆだん</rt></ruby>",
+        "<ruby>煙<rt>けむり</rt></ruby>"
+      ],
+      "correct": "<ruby>油断<rt>ゆだん</rt></ruby>",
+      "explanation": "<ruby>油断<rt>ゆだん</rt></ruby>: letting your guard down."
+    },
+    {
+      "prompt": "Read: じょうしの<ruby>命令<rt>めいれい</rt></ruby>だから、<ruby>行<rt>い</rt></ruby>かざるを<ruby>得<rt>え</rt></ruby>ない。",
+      "options": [
+        "I refuse to go.",
+        "My boss can't go.",
+        "I want to go very much.",
+        "It's an order, so I have to go."
+      ],
+      "correct": "It's an order, so I have to go.",
+      "explanation": "ざるを<ruby>得<rt>え</rt></ruby>ない: no choice but to."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-6-tend-to",
+    "japanese-n2-unit-6-risk-of",
+    "japanese-n2-unit-6-unable-to",
+    "japanese-n2-unit-6-no-choice",
+    "japanese-n2-unit-6-as-if"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

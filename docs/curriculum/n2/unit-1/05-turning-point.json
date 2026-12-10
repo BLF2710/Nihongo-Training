@@ -1,0 +1,541 @@
+{
+  "id": "japanese-n2-unit-1-turning-point",
+  "slug": "n2-unit-1-turning-point",
+  "unit": "Japanese N2 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "The Turning Point",
+  "title_jp": "〜を きっかけに",
+  "objectives": [
+    "I can name the event that changed things.",
+    "Name what started something with 〜をきっかけに / 〜がきっかけで",
+    "Mark a clear before and after with 〜をさかいに",
+    "Talk about easy and difficult, good and bad"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>現状<rt>げんじょう</rt></ruby>",
+      "",
+      "the present situation"
+    ],
+    [
+      "<ruby>易<rt>やさ</rt></ruby>しい",
+      "",
+      "easy, simple"
+    ],
+    [
+      "<ruby>難<rt>むずか</rt></ruby>しい",
+      "",
+      "difficult"
+    ],
+    [
+      "<ruby>非常<rt>ひじょう</rt></ruby>に",
+      "",
+      "extremely"
+    ],
+    [
+      "<ruby>非常口<rt>ひじょうぐち</rt></ruby>",
+      "",
+      "emergency exit"
+    ],
+    [
+      "<ruby>否定<rt>ひてい</rt></ruby>",
+      "",
+      "denial (+ する: to deny)"
+    ],
+    [
+      "<ruby>良<rt>よ</rt></ruby>い",
+      "",
+      "good (written form of いい)"
+    ],
+    [
+      "<ruby>不良品<rt>ふりょうひん</rt></ruby>",
+      "",
+      "defective product"
+    ],
+    [
+      "きっかけ",
+      "",
+      "trigger, opportunity, start"
+    ],
+    [
+      "〜をさかいに",
+      "",
+      "from (that point) on"
+    ],
+    [
+      "<ruby>見直<rt>みなお</rt></ruby>す",
+      "",
+      "to look at again, rethink"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "現状",
+      "word_reading": "げんじょう"
+    },
+    {
+      "word_japanese": "易しい",
+      "word_reading": "やさしい"
+    },
+    {
+      "word_japanese": "難しい",
+      "word_reading": "むずかしい"
+    },
+    {
+      "word_japanese": "非常に",
+      "word_reading": "ひじょうに"
+    },
+    {
+      "word_japanese": "非常口",
+      "word_reading": "ひじょうぐち"
+    },
+    {
+      "word_japanese": "否定",
+      "word_reading": "ひてい"
+    },
+    {
+      "word_japanese": "良い",
+      "word_reading": "よい"
+    },
+    {
+      "word_japanese": "不良品",
+      "word_reading": "ふりょうひん"
+    }
+  ],
+  "concept": {
+    "title": "What changed things",
+    "text": "N を きっかけに (or N が きっかけで) names the event that started something:\n<ruby>留学<rt>りゅうがく</rt></ruby>をきっかけに、<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた。 Studying abroad got me into cooking.\n\nN を さかいに draws a line: before that point one way, after it another.\n<ruby>結婚<rt>けっこん</rt></ruby>をさかいに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>変<rt>か</rt></ruby>わった。 He changed from the day he married.",
+    "examples": [
+      "<ruby>病気<rt>びょうき</rt></ruby>をきっかけに、<ruby>生活<rt>せいかつ</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>した。",
+      "<ruby>四月<rt>しがつ</rt></ruby>をさかいに、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "What started it: 〜をきっかけに",
+      "pattern": "N を きっかけに / N が きっかけで / V-た のを きっかけに",
+      "explanation": "The event is the start or trigger of something new, often good.",
+      "examples": [
+        {
+          "japanese": "<ruby>留学<rt>りゅうがく</rt></ruby>をきっかけに、<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた。",
+          "romaji": "",
+          "meaning": "Studying abroad was what got me cooking."
+        },
+        {
+          "japanese": "いっさつの<ruby>本<rt>ほん</rt></ruby>がきっかけで、<ruby>医者<rt>いしゃ</rt></ruby>になろうと<ruby>決<rt>き</rt></ruby>めた。",
+          "romaji": "",
+          "meaning": "A single book made me decide to become a doctor."
+        },
+        {
+          "japanese": "<ruby>病気<rt>びょうき</rt></ruby>をきっかけに、<ruby>生活<rt>せいかつ</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "Falling ill made me rethink the way I live."
+        },
+        {
+          "japanese": "<ruby>友達<rt>ともだち</rt></ruby>の<ruby>一言<rt>ひとこと</rt></ruby>がきっかけで、<ruby>仲直<rt>なかなお</rt></ruby>りできた。",
+          "romaji": "",
+          "meaning": "A word from a friend helped us make up."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "From that point on: 〜をさかいに",
+      "pattern": "N を さかいに (して)",
+      "explanation": "A date or event divides before and after. The second half describes a clear change.",
+      "examples": [
+        {
+          "japanese": "<ruby>結婚<rt>けっこん</rt></ruby>をさかいに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>変<rt>か</rt></ruby>わった。",
+          "romaji": "",
+          "meaning": "He changed from the day he married."
+        },
+        {
+          "japanese": "<ruby>四月<rt>しがつ</rt></ruby>をさかいに、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる。",
+          "romaji": "",
+          "meaning": "Prices go up from April."
+        },
+        {
+          "japanese": "あの<ruby>事故<rt>じこ</rt></ruby>をさかいに、<ruby>車<rt>くるま</rt></ruby>の<ruby>運転<rt>うんてん</rt></ruby>をやめた。",
+          "romaji": "",
+          "meaning": "I gave up driving after that accident."
+        },
+        {
+          "japanese": "<ruby>三十歳<rt>さんじゅっさい</rt></ruby>をさかいに、<ruby>体力<rt>たいりょく</rt></ruby>が<ruby>落<rt>お</rt></ruby>ち<ruby>始<rt>はじ</rt></ruby>めた。",
+          "romaji": "",
+          "meaning": "My stamina started to drop from the age of thirty."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>易<rt>やさ</rt></ruby>しそうで、<ruby>実<rt>じつ</rt></ruby>は<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>難<rt>むずか</rt></ruby>しい。",
+      "This problem looks easy but is actually extremely hard."
+    ],
+    [
+      "<ruby>火事<rt>かじ</rt></ruby>のときは、<ruby>非常口<rt>ひじょうぐち</rt></ruby>から<ruby>出<rt>で</rt></ruby>てください。",
+      "In a fire, please leave by the emergency exit."
+    ],
+    [
+      "<ruby>社長<rt>しゃちょう</rt></ruby>はそのうわさを<ruby>否定<rt>ひてい</rt></ruby>した。",
+      "The company president denied the rumour."
+    ],
+    [
+      "<ruby>現状<rt>げんじょう</rt></ruby>に<ruby>満足<rt>まんぞく</rt></ruby>してはいけない。",
+      "We must not be satisfied with the way things are."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>料理<rt>りょうり</rt></ruby>、<ruby>上手<rt>じょうず</rt></ruby>だね。いつから？",
+      "ゆき",
+      "<ruby>留学<rt>りゅうがく</rt></ruby>をきっかけに<ruby>始<rt>はじ</rt></ruby>めたんだ。"
+    ],
+    [
+      "<ruby>客<rt>きゃく</rt></ruby>",
+      "このパソコン、すぐ<ruby>止<rt>と</rt></ruby>まるんです。",
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "<ruby>申<rt>もう</rt></ruby>しわけございません。<ruby>不良品<rt>ふりょうひん</rt></ruby>かもしれません。おとりかえします。"
+    ],
+    [
+      "アナ",
+      "あの<ruby>映画<rt>えいが</rt></ruby>、どうでしたか。",
+      "たなか",
+      "<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>良<rt>よ</rt></ruby>かったです。"
+    ],
+    [
+      "マイ",
+      "けんさん、<ruby>最近<rt>さいきん</rt></ruby><ruby>変<rt>か</rt></ruby>わったね。",
+      "リー",
+      "うん、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>入院<rt>にゅういん</rt></ruby>をさかいに、たばこをやめたんだって。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "状",
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "condition; letter",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "現状",
+          "reading": "げんじょう",
+          "en": "present situation"
+        },
+        {
+          "word": "招待状",
+          "reading": "しょうたいじょう",
+          "en": "invitation card"
+        }
+      ],
+      "mnemonic": "A dog (犬) whose shape (爿) shows its condition."
+    },
+    {
+      "char": "易",
+      "onyomi": [
+        "エキ",
+        "イ"
+      ],
+      "kunyomi": [
+        "やさ.しい",
+        "やす.い"
+      ],
+      "meaning_en": "easy; trade",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "易しい",
+          "reading": "やさしい",
+          "en": "easy"
+        },
+        {
+          "word": "貿易",
+          "reading": "ぼうえき",
+          "en": "trade"
+        }
+      ],
+      "mnemonic": "A lizard that changes easily in the sun (日)."
+    },
+    {
+      "char": "難",
+      "onyomi": [
+        "ナン"
+      ],
+      "kunyomi": [
+        "かた.い",
+        "-がた.い",
+        "むずか.しい",
+        "むづか.しい",
+        "むつか.しい",
+        "-にく.い"
+      ],
+      "meaning_en": "difficult",
+      "stroke_count": 18,
+      "example_words": [
+        {
+          "word": "難しい",
+          "reading": "むずかしい",
+          "en": "difficult"
+        },
+        {
+          "word": "困難",
+          "reading": "こんなん",
+          "en": "hardship"
+        }
+      ],
+      "mnemonic": "A bird (隹) caught in a hard place."
+    },
+    {
+      "char": "非",
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "あら.ず"
+      ],
+      "meaning_en": "not; un-",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "非常に",
+          "reading": "ひじょうに",
+          "en": "extremely"
+        },
+        {
+          "word": "非常口",
+          "reading": "ひじょうぐち",
+          "en": "emergency exit"
+        }
+      ],
+      "mnemonic": "Two wings pointing away from each other: against."
+    },
+    {
+      "char": "否",
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "いな",
+        "いや"
+      ],
+      "meaning_en": "no, deny",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "否定",
+          "reading": "ひてい",
+          "en": "denial"
+        },
+        {
+          "word": "賛否",
+          "reading": "さんぴ",
+          "en": "for and against"
+        }
+      ],
+      "mnemonic": "A mouth (口) saying \"not\" (不)."
+    },
+    {
+      "char": "良",
+      "onyomi": [
+        "リョウ"
+      ],
+      "kunyomi": [
+        "よ.い",
+        "-よ.い",
+        "い.い",
+        "-い.い"
+      ],
+      "meaning_en": "good",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "良い",
+          "reading": "よい",
+          "en": "good"
+        },
+        {
+          "word": "不良品",
+          "reading": "ふりょうひん",
+          "en": "defective product"
+        }
+      ],
+      "mnemonic": "Grain sifted until only the good is left."
+    }
+  ],
+  "reading": {
+    "genre": "Blog post",
+    "text_jp": "<ruby>私<rt>わたし</rt></ruby>の<ruby>祖父<rt>そふ</rt></ruby>は、<ruby>七十歳<rt>ななじゅっさい</rt></ruby>の<ruby>時<rt>とき</rt></ruby>に<ruby>病気<rt>びょうき</rt></ruby>で<ruby>入院<rt>にゅういん</rt></ruby>しました。それまでは<ruby>毎日<rt>まいにち</rt></ruby>おさけを<ruby>飲<rt>の</rt></ruby>み、<ruby>運動<rt>うんどう</rt></ruby>は<ruby>全然<rt>ぜんぜん</rt></ruby>しませんでした。\nしかし、<ruby>入院<rt>にゅういん</rt></ruby>をきっかけに、<ruby>祖父<rt>そふ</rt></ruby>は<ruby>生活<rt>せいかつ</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>しました。<ruby>退院<rt>たいいん</rt></ruby>した<ruby>日<rt>ひ</rt></ruby>をさかいに、おさけをやめ、<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>散歩<rt>さんぽ</rt></ruby>をするようになったのです。\n<ruby>始<rt>はじ</rt></ruby>めは「<ruby>難<rt>むずか</rt></ruby>しい」と<ruby>言<rt>い</rt></ruby>っていましたが、<ruby>歩<rt>ある</rt></ruby>くきょりはのびる<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>今<rt>いま</rt></ruby>では<ruby>孫<rt>まご</rt></ruby>の<ruby>私<rt>わたし</rt></ruby>よりげんきです。",
+    "en_translation": "My grandfather went into hospital with an illness when he was seventy. Until then he drank every day and never exercised.\nBut his stay in hospital made him rethink the way he lived. From the day he came out, he gave up drinking and started taking a walk every morning.\nAt first he said it was hard, but the distance he walks keeps getting longer, and now he is fitter than me, his grandchild.",
+    "questions": [
+      {
+        "prompt": "What happened when the grandfather was seventy?",
+        "options": [
+          "He stopped walking.",
+          "He went into hospital.",
+          "He moved house.",
+          "He started drinking."
+        ],
+        "correct": "He went into hospital.",
+        "explanation": "<ruby>七十歳<rt>ななじゅっさい</rt></ruby>の<ruby>時<rt>とき</rt></ruby>に<ruby>病気<rt>びょうき</rt></ruby>で<ruby>入院<rt>にゅういん</rt></ruby>しました。"
+      },
+      {
+        "prompt": "What did he start doing after leaving hospital?",
+        "options": [
+          "Drinking every day",
+          "Swimming",
+          "Walking every morning",
+          "Cooking"
+        ],
+        "correct": "Walking every morning",
+        "explanation": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>散歩<rt>さんぽ</rt></ruby>をするようになったのです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The grandfather found the change easy from the start.",
+        "answer": "false",
+        "explanation": "<ruby>始<rt>はじ</rt></ruby>めは「<ruby>難<rt>むずか</rt></ruby>しい」と<ruby>言<rt>い</rt></ruby>っていました。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>入院<rt>にゅういん</rt></ruby>を___に、<ruby>祖父<rt>そふ</rt></ruby>は<ruby>生活<rt>せいかつ</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>しました。",
+        "answers": [
+          "きっかけ"
+        ],
+        "explanation": "<ruby>入院<rt>にゅういん</rt></ruby>をきっかけに: his stay in hospital started the change."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence says he is now fitter than the writer?",
+        "explanation": "<ruby>今<rt>いま</rt></ruby>では<ruby>孫<rt>まご</rt></ruby>の<ruby>私<rt>わたし</rt></ruby>よりげんきです。",
+        "paragraph": 3,
+        "sentence": 1
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>留学<rt>りゅうがく</rt></ruby>を＿＿に、<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた。",
+      "options": [
+        "しだい",
+        "きっかけ",
+        "<ruby>一方<rt>いっぽう</rt></ruby>",
+        "とたん"
+      ],
+      "correct": "きっかけ",
+      "explanation": "What started it: をきっかけに."
+    },
+    {
+      "prompt": "Complete: <ruby>四月<rt>しがつ</rt></ruby>を＿＿に、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる。",
+      "options": [
+        "しだい",
+        "ともに",
+        "さかい",
+        "つれ"
+      ],
+      "correct": "さかい",
+      "explanation": "A clear before and after: をさかいに."
+    },
+    {
+      "prompt": "Which word means \"emergency exit\"?",
+      "options": [
+        "<ruby>入口<rt>いりぐち</rt></ruby>",
+        "<ruby>出口<rt>でぐち</rt></ruby>",
+        "かいさつぐち",
+        "<ruby>非常口<rt>ひじょうぐち</rt></ruby>"
+      ],
+      "correct": "<ruby>非常口<rt>ひじょうぐち</rt></ruby>",
+      "explanation": "<ruby>非常口<rt>ひじょうぐち</rt></ruby>: emergency exit."
+    },
+    {
+      "prompt": "How is 否定⁠ read?",
+      "options": [
+        "ひてい",
+        "ふてい",
+        "ひじょう",
+        "いなてい"
+      ],
+      "correct": "ひてい",
+      "explanation": "否定⁠ is read ひてい."
+    },
+    {
+      "prompt": "What does <ruby>現状<rt>げんじょう</rt></ruby>に<ruby>満足<rt>まんぞく</rt></ruby>してはいけない mean?",
+      "options": [
+        "We are happy with the present situation.",
+        "We must not be satisfied with how things are.",
+        "The situation cannot be changed.",
+        "We don't know the present situation."
+      ],
+      "correct": "We must not be satisfied with how things are.",
+      "explanation": "<ruby>現状<rt>げんじょう</rt></ruby>: the present situation."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>雪<rt>ゆき</rt></ruby>は<ruby>積<rt>つ</rt></ruby>もる＿＿だ。",
+      "options": [
+        "つつ",
+        "しだい",
+        "<ruby>一方<rt>いっぽう</rt></ruby>",
+        "きっかけ"
+      ],
+      "correct": "<ruby>一方<rt>いっぽう</rt></ruby>",
+      "explanation": "Keeps piling up: <ruby>一方<rt>いっぽう</rt></ruby>だ."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>結婚<rt>けっこん</rt></ruby>をさかいに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>変<rt>か</rt></ruby>わった。 When did he change?",
+      "options": [
+        "Just before he married",
+        "Because he couldn't marry",
+        "Long after he divorced",
+        "From the time he married"
+      ],
+      "correct": "From the time he married",
+      "explanation": "をさかいに: from that point on."
+    },
+    {
+      "prompt": "Which sentence uses きっかけ naturally?",
+      "options": [
+        "いっさつの<ruby>本<rt>ほん</rt></ruby>がきっかけで、<ruby>医者<rt>いしゃ</rt></ruby>になった。",
+        "いっさつの<ruby>本<rt>ほん</rt></ruby>がきっかけで、<ruby>毎日<rt>まいにち</rt></ruby><ruby>寝<rt>ね</rt></ruby>る。",
+        "<ruby>本<rt>ほん</rt></ruby>をきっかけしだい<ruby>読<rt>よ</rt></ruby>む。",
+        "<ruby>本<rt>ほん</rt></ruby>がきっかけかと<ruby>思<rt>おも</rt></ruby>うと<ruby>読<rt>よ</rt></ruby>んだ。"
+      ],
+      "correct": "いっさつの<ruby>本<rt>ほん</rt></ruby>がきっかけで、<ruby>医者<rt>いしゃ</rt></ruby>になった。",
+      "explanation": "きっかけ names what started something."
+    },
+    {
+      "prompt": "Which word means \"defective product\"?",
+      "options": [
+        "<ruby>不満<rt>ふまん</rt></ruby>",
+        "<ruby>不良品<rt>ふりょうひん</rt></ruby>",
+        "<ruby>非常<rt>ひじょう</rt></ruby>",
+        "<ruby>現状<rt>げんじょう</rt></ruby>"
+      ],
+      "correct": "<ruby>不良品<rt>ふりょうひん</rt></ruby>",
+      "explanation": "<ruby>不良品<rt>ふりょうひん</rt></ruby>: a faulty item."
+    },
+    {
+      "prompt": "Read: この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>易<rt>やさ</rt></ruby>しそうで、<ruby>実<rt>じつ</rt></ruby>は<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>難<rt>むずか</rt></ruby>しい。",
+      "options": [
+        "It is easy and quick.",
+        "It looked hard but was easy.",
+        "It looks easy but is really very hard.",
+        "Nobody can solve it."
+      ],
+      "correct": "It looks easy but is really very hard.",
+      "explanation": "<ruby>易<rt>やさ</rt></ruby>しそう: looks easy; <ruby>実<rt>じつ</rt></ruby>は: in fact."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-1-more-and-more"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

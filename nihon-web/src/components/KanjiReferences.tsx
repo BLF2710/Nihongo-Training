@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { lazy, Suspense, useState } from "react";
 import type { Kanji } from "../data/kanji";
 import { introducedKanji, KANJI, KANJI_SOURCE, vocabularyKanjiForm } from "../data/kanji";
-import type { VocabularyItem } from "../data/japaneseUnit1Reference";
+import type { VocabularyItem } from "../data/studyReference";
 const LessonKanjiDialog = lazy(() => import("./LessonKanjiDialog"));
 
 export function KanjiAttribution() {

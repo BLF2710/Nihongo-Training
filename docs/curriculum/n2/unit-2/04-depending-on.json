@@ -1,0 +1,516 @@
+{
+  "id": "japanese-n2-unit-2-depending-on",
+  "slug": "n2-unit-2-depending-on",
+  "unit": "Japanese N2 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "It Depends on You",
+  "title_jp": "〜しだいだ・〜に よっては",
+  "objectives": [
+    "I can say a result depends on something.",
+    "Say \"it depends on\" with N しだいだ / しだいで",
+    "Say \"in some cases\" with N によっては",
+    "Talk about position, sides, direction and the bottom of things"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>位置<rt>いち</rt></ruby>",
+      "",
+      "position, location"
+    ],
+    [
+      "<ruby>一位<rt>いちい</rt></ruby>",
+      "",
+      "first place"
+    ],
+    [
+      "<ruby>置<rt>お</rt></ruby>く",
+      "",
+      "to put, place"
+    ],
+    [
+      "<ruby>物置<rt>ものおき</rt></ruby>",
+      "",
+      "storeroom, shed"
+    ],
+    [
+      "<ruby>横<rt>よこ</rt></ruby>",
+      "",
+      "side; horizontal"
+    ],
+    [
+      "<ruby>側<rt>がわ</rt></ruby>",
+      "",
+      "side"
+    ],
+    [
+      "<ruby>両側<rt>りょうがわ</rt></ruby>",
+      "",
+      "both sides"
+    ],
+    [
+      "<ruby>底<rt>そこ</rt></ruby>",
+      "",
+      "bottom"
+    ],
+    [
+      "<ruby>方向<rt>ほうこう</rt></ruby>",
+      "",
+      "direction"
+    ],
+    [
+      "<ruby>向<rt>む</rt></ruby>く",
+      "",
+      "to face, turn towards; to suit"
+    ],
+    [
+      "〜しだいだ",
+      "",
+      "depends on"
+    ],
+    [
+      "〜によっては",
+      "",
+      "in some cases, depending on"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "位置",
+      "word_reading": "いち"
+    },
+    {
+      "word_japanese": "一位",
+      "word_reading": "いちい"
+    },
+    {
+      "word_japanese": "置く",
+      "word_reading": "おく"
+    },
+    {
+      "word_japanese": "物置",
+      "word_reading": "ものおき"
+    },
+    {
+      "word_japanese": "横",
+      "word_reading": "よこ"
+    },
+    {
+      "word_japanese": "側",
+      "word_reading": "がわ"
+    },
+    {
+      "word_japanese": "両側",
+      "word_reading": "りょうがわ"
+    },
+    {
+      "word_japanese": "底",
+      "word_reading": "そこ"
+    },
+    {
+      "word_japanese": "方向",
+      "word_reading": "ほうこう"
+    },
+    {
+      "word_japanese": "向く",
+      "word_reading": "むく"
+    }
+  ],
+  "concept": {
+    "title": "It depends",
+    "text": "After a noun, しだい means \"depends on\" (not \"as soon as\"):\n<ruby>行<rt>い</rt></ruby>くかどうかは<ruby>天気<rt>てんき</rt></ruby>しだいだ。 Whether we go depends on the weather.\nやり<ruby>方<rt>かた</rt></ruby>しだいで、<ruby>結果<rt>けっか</rt></ruby>は<ruby>変<rt>か</rt></ruby>わる。 The result changes with how you do it.\n\nN によっては picks out some cases among many:\n<ruby>店<rt>みせ</rt></ruby>によっては、<ruby>日曜日<rt>にちようび</rt></ruby>が<ruby>休<rt>やす</rt></ruby>みだ。 Some shops close on Sundays.",
+    "examples": [
+      "<ruby>結果<rt>けっか</rt></ruby>はあなたの<ruby>努力<rt>どりょく</rt></ruby>しだいです。",
+      "<ruby>場合<rt>ばあい</rt></ruby>によっては、<ruby>予定<rt>よてい</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>します。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Depends on: N しだいだ / N しだいで",
+      "pattern": "N + しだいだ / しだいで / しだいでは",
+      "explanation": "The thing before しだい decides the outcome. Compare V-stem + しだい (as soon as) in Unit 1.",
+      "examples": [
+        {
+          "japanese": "<ruby>行<rt>い</rt></ruby>くかどうかは<ruby>天気<rt>てんき</rt></ruby>しだいだ。",
+          "romaji": "",
+          "meaning": "Whether we go depends on the weather."
+        },
+        {
+          "japanese": "<ruby>結果<rt>けっか</rt></ruby>はあなたの<ruby>努力<rt>どりょく</rt></ruby>しだいです。",
+          "romaji": "",
+          "meaning": "The result depends on your effort."
+        },
+        {
+          "japanese": "やり<ruby>方<rt>かた</rt></ruby>しだいで、<ruby>仕事<rt>しごと</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>終<rt>お</rt></ruby>わる。",
+          "romaji": "",
+          "meaning": "Depending on how you do it, the work can be finished quickly."
+        },
+        {
+          "japanese": "<ruby>値段<rt>ねだん</rt></ruby>しだいでは、<ruby>買<rt>か</rt></ruby>ってもいい。",
+          "romaji": "",
+          "meaning": "Depending on the price, I might buy it."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "In some cases: N によっては",
+      "pattern": "N + によっては",
+      "explanation": "Among the different cases, some are like this. It is narrower than N によって (varies with).",
+      "examples": [
+        {
+          "japanese": "<ruby>店<rt>みせ</rt></ruby>によっては、<ruby>日曜日<rt>にちようび</rt></ruby>が<ruby>休<rt>やす</rt></ruby>みのところもある。",
+          "romaji": "",
+          "meaning": "Some shops are closed on Sundays."
+        },
+        {
+          "japanese": "<ruby>人<rt>ひと</rt></ruby>によっては、この<ruby>味<rt>あじ</rt></ruby>をにがてだとかんじる。",
+          "romaji": "",
+          "meaning": "Some people don't like this taste."
+        },
+        {
+          "japanese": "<ruby>場合<rt>ばあい</rt></ruby>によっては、<ruby>予定<rt>よてい</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>します。",
+          "romaji": "",
+          "meaning": "In some cases we will change the schedule."
+        },
+        {
+          "japanese": "<ruby>国<rt>くに</rt></ruby>によっては、<ruby>車<rt>くるま</rt></ruby>は<ruby>左側<rt>ひだりがわ</rt></ruby>を<ruby>走<rt>はし</rt></ruby>る。",
+          "romaji": "",
+          "meaning": "In some countries, cars drive on the left."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>地図<rt>ちず</rt></ruby>で<ruby>今<rt>いま</rt></ruby>の<ruby>位置<rt>いち</rt></ruby>を<ruby>確<rt>たし</rt></ruby>かめた。",
+      "I checked where we were on the map."
+    ],
+    [
+      "<ruby>使<rt>つか</rt></ruby>わない<ruby>物<rt>もの</rt></ruby>は<ruby>物置<rt>ものおき</rt></ruby>に<ruby>置<rt>お</rt></ruby>いてください。",
+      "Please put things you don't use in the storeroom."
+    ],
+    [
+      "<ruby>道<rt>みち</rt></ruby>の<ruby>両側<rt>りょうがわ</rt></ruby>に<ruby>店<rt>みせ</rt></ruby>がならんでいる。",
+      "There are shops on both sides of the street."
+    ],
+    [
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>心<rt>こころ</rt></ruby>の<ruby>底<rt>そこ</rt></ruby>からよろこんでいた。",
+      "He was happy from the bottom of his heart."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>明日<rt>あした</rt></ruby>のピクニック、<ruby>行<rt>い</rt></ruby>ける？",
+      "ゆき",
+      "<ruby>天気<rt>てんき</rt></ruby>しだいだね。<ruby>雨<rt>あめ</rt></ruby>なら<ruby>中止<rt>ちゅうし</rt></ruby>。"
+    ],
+    [
+      "アナ",
+      "このかばん、ここに<ruby>置<rt>お</rt></ruby>いてもいいですか。",
+      "たなか",
+      "はい。いすの<ruby>横<rt>よこ</rt></ruby>に<ruby>置<rt>お</rt></ruby>いてください。"
+    ],
+    [
+      "マイ",
+      "<ruby>駅<rt>えき</rt></ruby>はどっちの<ruby>方向<rt>ほうこう</rt></ruby>？",
+      "リー",
+      "あっちだよ。<ruby>道<rt>みち</rt></ruby>の<ruby>向<rt>む</rt></ruby>こう<ruby>側<rt>がわ</rt></ruby>。"
+    ],
+    [
+      "<ruby>客<rt>きゃく</rt></ruby>",
+      "この<ruby>割引<rt>わりびき</rt></ruby>、どの<ruby>店<rt>みせ</rt></ruby>でも<ruby>使<rt>つか</rt></ruby>えますか。",
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "<ruby>店<rt>みせ</rt></ruby>によっては<ruby>使<rt>つか</rt></ruby>えないこともございます。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "位",
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [
+        "くらい",
+        "ぐらい"
+      ],
+      "meaning_en": "rank; position",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "位置",
+          "reading": "いち",
+          "en": "position"
+        },
+        {
+          "word": "一位",
+          "reading": "いちい",
+          "en": "first place"
+        }
+      ],
+      "mnemonic": "A person (亻) standing (立) in their place."
+    },
+    {
+      "char": "置",
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "お.く",
+        "-お.き"
+      ],
+      "meaning_en": "put",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "置く",
+          "reading": "おく",
+          "en": "to put"
+        },
+        {
+          "word": "物置",
+          "reading": "ものおき",
+          "en": "storeroom"
+        }
+      ],
+      "mnemonic": "A net (罒) set straight (直) in place."
+    },
+    {
+      "char": "横",
+      "onyomi": [
+        "オウ"
+      ],
+      "kunyomi": [
+        "よこ"
+      ],
+      "meaning_en": "side",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "横",
+          "reading": "よこ",
+          "en": "side"
+        },
+        {
+          "word": "横断",
+          "reading": "おうだん",
+          "en": "crossing"
+        }
+      ],
+      "mnemonic": "A tree (木) lying sideways."
+    },
+    {
+      "char": "側",
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "かわ",
+        "がわ",
+        "そば"
+      ],
+      "meaning_en": "side",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "側",
+          "reading": "がわ",
+          "en": "side"
+        },
+        {
+          "word": "両側",
+          "reading": "りょうがわ",
+          "en": "both sides"
+        }
+      ],
+      "mnemonic": "A person (亻) standing at the edge of the rule (則)."
+    },
+    {
+      "char": "底",
+      "onyomi": [
+        "テイ"
+      ],
+      "kunyomi": [
+        "そこ"
+      ],
+      "meaning_en": "bottom",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "底",
+          "reading": "そこ",
+          "en": "bottom"
+        },
+        {
+          "word": "海底",
+          "reading": "かいてい",
+          "en": "seabed"
+        }
+      ],
+      "mnemonic": "The lowest point under a roof (广)."
+    },
+    {
+      "char": "向",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "む.く",
+        "む.い",
+        "-む.き",
+        "む.ける",
+        "-む.け",
+        "む.かう",
+        "む.かい",
+        "む.こう",
+        "む.こう-",
+        "むこ",
+        "むか.い"
+      ],
+      "meaning_en": "face towards",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "向く",
+          "reading": "むく",
+          "en": "to face"
+        },
+        {
+          "word": "方向",
+          "reading": "ほうこう",
+          "en": "direction"
+        }
+      ],
+      "mnemonic": "A window in a house facing out."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>行<rt>い</rt></ruby>くかどうかは<ruby>天気<rt>てんき</rt></ruby>＿＿だ。",
+      "options": [
+        "しだい",
+        "かぎり",
+        "ところで",
+        "<ruby>一方<rt>いっぽう</rt></ruby>"
+      ],
+      "correct": "しだい",
+      "explanation": "Depends on: N しだいだ."
+    },
+    {
+      "prompt": "Complete: <ruby>店<rt>みせ</rt></ruby>＿＿、<ruby>日曜日<rt>にちようび</rt></ruby>が<ruby>休<rt>やす</rt></ruby>みだ。",
+      "options": [
+        "しだいに",
+        "によっては",
+        "としたら",
+        "かぎりでは"
+      ],
+      "correct": "によっては",
+      "explanation": "Some cases: によっては."
+    },
+    {
+      "prompt": "Which しだい means \"depends on\"?",
+      "options": [
+        "<ruby>分<rt>わ</rt></ruby>かりしだいれんらくする。",
+        "<ruby>着<rt>つ</rt></ruby>きしだい<ruby>電話<rt>でんわ</rt></ruby>する。",
+        "<ruby>結果<rt>けっか</rt></ruby>は<ruby>努力<rt>どりょく</rt></ruby>しだいだ。",
+        "<ruby>決<rt>き</rt></ruby>まりしだい<ruby>知<rt>し</rt></ruby>らせる。"
+      ],
+      "correct": "<ruby>結果<rt>けっか</rt></ruby>は<ruby>努力<rt>どりょく</rt></ruby>しだいだ。",
+      "explanation": "After a noun: depends on. After a verb stem: as soon as."
+    },
+    {
+      "prompt": "Which word means \"direction\"?",
+      "options": [
+        "<ruby>位置<rt>いち</rt></ruby>",
+        "<ruby>両側<rt>りょうがわ</rt></ruby>",
+        "<ruby>物置<rt>ものおき</rt></ruby>",
+        "<ruby>方向<rt>ほうこう</rt></ruby>"
+      ],
+      "correct": "<ruby>方向<rt>ほうこう</rt></ruby>",
+      "explanation": "<ruby>方向<rt>ほうこう</rt></ruby>: direction."
+    },
+    {
+      "prompt": "How is 両側⁠ read?",
+      "options": [
+        "りょうがわ",
+        "りょうそく",
+        "りょうかわ",
+        "ふたがわ"
+      ],
+      "correct": "りょうがわ",
+      "explanation": "両側⁠ is read りょうがわ."
+    },
+    {
+      "prompt": "Review (lesson 3): complete <ruby>今<rt>いま</rt></ruby>から<ruby>急<rt>いそ</rt></ruby>いだ＿＿、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない。",
+      "options": [
+        "しだいで",
+        "ところで",
+        "によっては",
+        "かぎり"
+      ],
+      "correct": "ところで",
+      "explanation": "No use even if: たところで."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>値段<rt>ねだん</rt></ruby>しだいでは、<ruby>買<rt>か</rt></ruby>ってもいい。",
+      "options": [
+        "I'll buy it as soon as the price drops.",
+        "I'll buy it whatever the price.",
+        "I might buy it, depending on the price.",
+        "I won't buy it because of the price."
+      ],
+      "correct": "I might buy it, depending on the price.",
+      "explanation": "しだいでは: depending on."
+    },
+    {
+      "prompt": "Which word means \"bottom\"?",
+      "options": [
+        "<ruby>横<rt>よこ</rt></ruby>",
+        "<ruby>側<rt>がわ</rt></ruby>",
+        "<ruby>位<rt>い</rt></ruby>",
+        "<ruby>底<rt>そこ</rt></ruby>"
+      ],
+      "correct": "<ruby>底<rt>そこ</rt></ruby>",
+      "explanation": "<ruby>底<rt>そこ</rt></ruby>: bottom."
+    },
+    {
+      "prompt": "Read: <ruby>道<rt>みち</rt></ruby>の<ruby>両側<rt>りょうがわ</rt></ruby>に<ruby>店<rt>みせ</rt></ruby>がならんでいる。",
+      "options": [
+        "There are shops on both sides of the street.",
+        "There is one shop on the street.",
+        "The shops are behind the street.",
+        "The street is between two cities."
+      ],
+      "correct": "There are shops on both sides of the street.",
+      "explanation": "<ruby>両側<rt>りょうがわ</rt></ruby>: both sides."
+    },
+    {
+      "prompt": "Read: <ruby>場合<rt>ばあい</rt></ruby>によっては、<ruby>予定<rt>よてい</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>します。 Will the schedule change?",
+      "options": [
+        "Definitely.",
+        "Possibly, in some cases.",
+        "Never.",
+        "It has already changed."
+      ],
+      "correct": "Possibly, in some cases.",
+      "explanation": "によっては: in some cases."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-1-as-soon-as",
+    "japanese-n2-unit-2-even-if"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

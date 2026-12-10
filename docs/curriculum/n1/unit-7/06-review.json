@@ -1,0 +1,289 @@
+{
+  "id": "japanese-n1-unit-7-review",
+  "slug": "n1-unit-7-review",
+  "unit": "Japanese N1 Unit 7",
+  "unit_number": 7,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 7 Review",
+  "title_jp": "ユニット7の ふくしゅう",
+  "objectives": [
+    "I can emphasise and restrict in formal Japanese.",
+    "Choose between ならでは, にほかならない, たりとも, はおろか and にして",
+    "Read a hot-spring town leaflet"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>和菓子<rt>わがし</rt></ruby>",
+      "",
+      "Japanese sweets"
+    ],
+    [
+      "<ruby>香<rt>かお</rt></ruby>り",
+      "",
+      "scent, aroma"
+    ],
+    [
+      "<ruby>心臓<rt>しんぞう</rt></ruby>",
+      "",
+      "heart"
+    ],
+    [
+      "<ruby>肩<rt>かた</rt></ruby>",
+      "",
+      "shoulder"
+    ],
+    [
+      "<ruby>皮膚<rt>ひふ</rt></ruby>",
+      "",
+      "skin"
+    ],
+    [
+      "<ruby>汗<rt>あせ</rt></ruby>",
+      "",
+      "sweat"
+    ],
+    [
+      "<ruby>温泉<rt>おんせん</rt></ruby>",
+      "",
+      "hot spring"
+    ],
+    [
+      "<ruby>湾<rt>わん</rt></ruby>",
+      "",
+      "bay"
+    ],
+    [
+      "<ruby>砂<rt>すな</rt></ruby>",
+      "",
+      "sand"
+    ],
+    [
+      "<ruby>掘<rt>ほ</rt></ruby>る",
+      "",
+      "to dig"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 7 together",
+    "text": "Emphasis and restriction:\n・ならでは: unique to; をおいて: other than\n・にほかならない: nothing other than\n・たりとも: not even one\n・はおろか: let alone; もさることながら: not only, but also\n・にして: only at, even for; にして<ruby>初<rt>はじ</rt></ruby>めて: not until",
+    "examples": [
+      "<ruby>京都<rt>きょうと</rt></ruby>ならではの<ruby>味<rt>あじ</rt></ruby>。",
+      "<ruby>一日<rt>いちにち</rt></ruby>たりとも<ruby>休<rt>やす</rt></ruby>まない。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>温泉<rt>おんせん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ると、<ruby>肩<rt>かた</rt></ruby>のこりが<ruby>取<rt>と</rt></ruby>れる。",
+      "A hot spring bath eases stiff shoulders."
+    ],
+    [
+      "<ruby>和菓子<rt>わがし</rt></ruby>のいい<ruby>香<rt>かお</rt></ruby>りがする。",
+      "There's a lovely smell of Japanese sweets."
+    ],
+    [
+      "<ruby>暑<rt>あつ</rt></ruby>くて、<ruby>汗<rt>あせ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まらない。",
+      "It's so hot that I can't stop sweating."
+    ],
+    [
+      "<ruby>子<rt>こ</rt></ruby>どもたちが<ruby>湾<rt>わん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くで<ruby>砂<rt>すな</rt></ruby>を<ruby>掘<rt>ほ</rt></ruby>って<ruby>遊<rt>あそ</rt></ruby>んでいる。",
+      "The children are digging in the sand near the bay."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "このお<ruby>菓子<rt>かし</rt></ruby>、どこで<ruby>買<rt>か</rt></ruby>ったの？",
+      "ゆき",
+      "かなざわだよ。かなざわならではの<ruby>味<rt>あじ</rt></ruby>なんだ。"
+    ],
+    [
+      "アナ",
+      "このチームが<ruby>優勝<rt>ゆうしょう</rt></ruby>できた<ruby>理由<rt>りゆう</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか。",
+      "たなか",
+      "<ruby>選手<rt>せんしゅ</rt></ruby><ruby>一人<rt>ひとり</rt></ruby><ruby>一人<rt>ひとり</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>にほかなりません。"
+    ],
+    [
+      "マイ",
+      "スキーできる？",
+      "リー",
+      "すべることはおろか、<ruby>雪<rt>ゆき</rt></ruby>を<ruby>見<rt>み</rt></ruby>たこともないよ。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Tourist leaflet",
+    "text_jp": "【ようこそ、しおかぜ<ruby>温泉<rt>おんせん</rt></ruby>へ】\n<ruby>湾<rt>わん</rt></ruby>に<ruby>沈<rt>しず</rt></ruby>む<ruby>夕日<rt>ゆうひ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ながら<ruby>入<rt>はい</rt></ruby>るろてんぶろは、この<ruby>町<rt>まち</rt></ruby>ならではの<ruby>楽<rt>たの</rt></ruby>しみです。\nお<ruby>湯<rt>ゆ</rt></ruby>には<ruby>海<rt>うみ</rt></ruby>の<ruby>鉱物<rt>こうぶつ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>く<ruby>含<rt>ふく</rt></ruby>まれ、<ruby>肩<rt>かた</rt></ruby>や<ruby>腰<rt>こし</rt></ruby>の<ruby>痛<rt>いた</rt></ruby>み、<ruby>皮膚<rt>ひふ</rt></ruby>の<ruby>悩<rt>なや</rt></ruby>みによいと<ruby>言<rt>い</rt></ruby>われています。\n<ruby>景色<rt>けしき</rt></ruby>もさることながら、<ruby>名物<rt>めいぶつ</rt></ruby>の<ruby>和菓子<rt>わがし</rt></ruby>「<ruby>潮<rt>しお</rt></ruby>まんじゅう」もぜひお<ruby>試<rt>ため</rt></ruby>しください。<ruby>百年前<rt>ひゃくねんまえ</rt></ruby>から、<ruby>一日<rt>いちにち</rt></ruby>たりとも<ruby>休<rt>やす</rt></ruby>まずに<ruby>手作<rt>てづく</rt></ruby>りしているしにせの<ruby>味<rt>あじ</rt></ruby>です。\n※<ruby>満潮<rt>まんちょう</rt></ruby>の<ruby>時<rt>とき</rt></ruby>は、<ruby>海<rt>うみ</rt></ruby>ぞいの<ruby>道<rt>みち</rt></ruby>が<ruby>水<rt>みず</rt></ruby>に<ruby>沈<rt>しず</rt></ruby>みます。<ruby>散歩<rt>さんぽ</rt></ruby>の<ruby>際<rt>さい</rt></ruby>はご<ruby>注意<rt>ちゅうい</rt></ruby>ください。",
+    "en_translation": "[Welcome to Shiokaze Hot Springs]\nBathing in the open-air bath while watching the sun set over the bay is a pleasure only this town can offer.\nThe water is rich in minerals from the sea and is said to be good for shoulder and back pain and skin problems.\nThe scenery is lovely, but please also try our famous Japanese sweet, the \"tide bun\". It is the taste of an old shop that has handmade it for a hundred years without a single day off.\n*At high tide, the seaside road goes under water. Please take care when walking.",
+    "questions": [
+      {
+        "prompt": "What is the town's unique pleasure?",
+        "options": [
+          "Skiing in the mountains",
+          "An open-air bath with a sunset view over the bay",
+          "A large shopping centre",
+          "Swimming with dolphins"
+        ],
+        "correct": "An open-air bath with a sunset view over the bay",
+        "explanation": "<ruby>湾<rt>わん</rt></ruby>に<ruby>沈<rt>しず</rt></ruby>む<ruby>夕日<rt>ゆうひ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ながら<ruby>入<rt>はい</rt></ruby>るろてんぶろは、この<ruby>町<rt>まち</rt></ruby>ならではの<ruby>楽<rt>たの</rt></ruby>しみ。"
+      },
+      {
+        "prompt": "What is the water said to be good for?",
+        "options": [
+          "Eye problems",
+          "Headaches",
+          "Shoulder and back pain and skin problems",
+          "Weight loss"
+        ],
+        "correct": "Shoulder and back pain and skin problems",
+        "explanation": "<ruby>肩<rt>かた</rt></ruby>や<ruby>腰<rt>こし</rt></ruby>の<ruby>痛<rt>いた</rt></ruby>み、<ruby>皮膚<rt>ひふ</rt></ruby>の<ruby>悩<rt>なや</rt></ruby>みによい。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The sweet shop sometimes closes for a day.",
+        "answer": "false",
+        "explanation": "<ruby>一日<rt>いちにち</rt></ruby>たりとも<ruby>休<rt>やす</rt></ruby>まずに<ruby>手作<rt>てづく</rt></ruby>りしている。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>景色<rt>けしき</rt></ruby>も___、<ruby>名物<rt>めいぶつ</rt></ruby>の<ruby>和菓子<rt>わがし</rt></ruby>もぜひお<ruby>試<rt>ため</rt></ruby>しください。",
+        "answers": [
+          "さることながら"
+        ],
+        "explanation": "もさることながら: not only, but also."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which phrase warns about the seaside road?",
+        "explanation": "<ruby>満潮<rt>まんちょう</rt></ruby>の<ruby>時<rt>とき</rt></ruby>は、<ruby>海<rt>うみ</rt></ruby>ぞいの<ruby>道<rt>みち</rt></ruby>が<ruby>水<rt>みず</rt></ruby>に<ruby>沈<rt>しず</rt></ruby>みます。",
+        "paragraph": 5,
+        "sentence": 1
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>京都<rt>きょうと</rt></ruby>＿＿の<ruby>和菓子<rt>わがし</rt></ruby>だ。",
+      "options": [
+        "にして",
+        "たりとも",
+        "ならでは",
+        "おろか"
+      ],
+      "correct": "ならでは",
+      "explanation": "Unique to: ならでは."
+    },
+    {
+      "prompt": "Complete: <ruby>努力<rt>どりょく</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>に＿＿。",
+      "options": [
+        "ならでは",
+        "おろか",
+        "にして",
+        "ほかならない"
+      ],
+      "correct": "ほかならない",
+      "explanation": "Nothing other than: にほかならない."
+    },
+    {
+      "prompt": "Complete: <ruby>一円<rt>いちえん</rt></ruby>＿＿むだにできない。",
+      "options": [
+        "たりとも",
+        "ならでは",
+        "にして",
+        "さることながら"
+      ],
+      "correct": "たりとも",
+      "explanation": "Not even one: たりとも."
+    },
+    {
+      "prompt": "Complete: <ruby>漢字<rt>かんじ</rt></ruby>は＿＿、ひらがなも<ruby>書<rt>か</rt></ruby>けない。",
+      "options": [
+        "ならでは",
+        "おろか",
+        "にして",
+        "たりとも"
+      ],
+      "correct": "おろか",
+      "explanation": "Let alone: はおろか."
+    },
+    {
+      "prompt": "Complete: <ruby>八十歳<rt>はちじゅっさい</rt></ruby>＿＿<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入<rt>はい</rt></ruby>った。",
+      "options": [
+        "ならでは",
+        "おろか",
+        "にして",
+        "たりとも"
+      ],
+      "correct": "にして",
+      "explanation": "At the age of: にして."
+    },
+    {
+      "prompt": "Which word means \"heart\"?",
+      "options": [
+        "<ruby>皮膚<rt>ひふ</rt></ruby>",
+        "<ruby>肩<rt>かた</rt></ruby>",
+        "<ruby>汗<rt>あせ</rt></ruby>",
+        "<ruby>心臓<rt>しんぞう</rt></ruby>"
+      ],
+      "correct": "<ruby>心臓<rt>しんぞう</rt></ruby>",
+      "explanation": "<ruby>心臓<rt>しんぞう</rt></ruby>: heart."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: この<ruby>仕事<rt>しごと</rt></ruby>を<ruby>任<rt>まか</rt></ruby>せられるのは、<ruby>彼<rt>かれ</rt></ruby>をおいて<ruby>他<rt>ほか</rt></ruby>にいない。",
+      "options": [
+        "He's the only one we can trust with this job.",
+        "Anyone can do this job.",
+        "He doesn't want this job.",
+        "We trust everyone but him."
+      ],
+      "correct": "He's the only one we can trust with this job.",
+      "explanation": "をおいて: other than."
+    },
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>が<ruby>勝<rt>か</rt></ruby>てたのは、<ruby>練習<rt>れんしゅう</rt></ruby>したからにほかならない。",
+      "options": [
+        "He won by luck.",
+        "He won precisely because he practised.",
+        "He didn't practise.",
+        "He lost despite practising."
+      ],
+      "correct": "He won precisely because he practised.",
+      "explanation": "からにほかならない."
+    },
+    {
+      "prompt": "Which word means \"hot spring\"?",
+      "options": [
+        "<ruby>湾<rt>わん</rt></ruby>",
+        "<ruby>砂<rt>すな</rt></ruby>",
+        "<ruby>温泉<rt>おんせん</rt></ruby>",
+        "<ruby>香<rt>かお</rt></ruby>り"
+      ],
+      "correct": "<ruby>温泉<rt>おんせん</rt></ruby>",
+      "explanation": "<ruby>温泉<rt>おんせん</rt></ruby>: hot spring."
+    },
+    {
+      "prompt": "Read: <ruby>四十歳<rt>よんじゅっさい</rt></ruby>にして<ruby>初<rt>はじ</rt></ruby>めて、<ruby>親<rt>おや</rt></ruby>の<ruby>苦労<rt>くろう</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かった。",
+      "options": [
+        "I always understood my parents.",
+        "My parents are forty.",
+        "I never understood my parents.",
+        "Not until forty did I understand my parents' hardship."
+      ],
+      "correct": "Not until forty did I understand my parents' hardship.",
+      "explanation": "にして<ruby>初<rt>はじ</rt></ruby>めて: not until."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-7-only-here",
+    "japanese-n1-unit-7-nothing-but",
+    "japanese-n1-unit-7-not-a-single",
+    "japanese-n1-unit-7-let-alone",
+    "japanese-n1-unit-7-only-at"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

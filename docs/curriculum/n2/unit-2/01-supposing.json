@@ -1,0 +1,512 @@
+{
+  "id": "japanese-n2-unit-2-supposing",
+  "slug": "n2-unit-2-supposing",
+  "unit": "Japanese N2 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "Supposing That…",
+  "title_jp": "〜と したら・〜と すれば",
+  "objectives": [
+    "I can say what would follow if something were true.",
+    "Imagine a situation with 〜としたら / 〜とすれば / 〜とすると",
+    "Say \"even supposing\" with かりに〜としても",
+    "Talk about places, addresses, content and queues"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>内容<rt>ないよう</rt></ruby>",
+      "",
+      "content(s)"
+    ],
+    [
+      "<ruby>案内<rt>あんない</rt></ruby>",
+      "",
+      "guidance, showing around (+ する: to guide)"
+    ],
+    [
+      "<ruby>場所<rt>ばしょ</rt></ruby>",
+      "",
+      "place"
+    ],
+    [
+      "<ruby>住所<rt>じゅうしょ</rt></ruby>",
+      "",
+      "address"
+    ],
+    [
+      "<ruby>居間<rt>いま</rt></ruby>",
+      "",
+      "living room"
+    ],
+    [
+      "<ruby>地元<rt>じもと</rt></ruby>",
+      "",
+      "local area, hometown"
+    ],
+    [
+      "<ruby>元<rt>もと</rt></ruby>",
+      "",
+      "origin; former (<ruby>元<rt>もと</rt></ruby>の: original)"
+    ],
+    [
+      "<ruby>列<rt>れつ</rt></ruby>",
+      "",
+      "line, row"
+    ],
+    [
+      "<ruby>行列<rt>ぎょうれつ</rt></ruby>",
+      "",
+      "queue (+ する: to queue)"
+    ],
+    [
+      "<ruby>囲<rt>かこ</rt></ruby>む",
+      "",
+      "to surround"
+    ],
+    [
+      "〜としたら / 〜とすれば",
+      "",
+      "supposing that, if"
+    ],
+    [
+      "かりに",
+      "",
+      "supposing, for argument's sake"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "内容",
+      "word_reading": "ないよう"
+    },
+    {
+      "word_japanese": "案内",
+      "word_reading": "あんない"
+    },
+    {
+      "word_japanese": "場所",
+      "word_reading": "ばしょ"
+    },
+    {
+      "word_japanese": "住所",
+      "word_reading": "じゅうしょ"
+    },
+    {
+      "word_japanese": "居間",
+      "word_reading": "いま"
+    },
+    {
+      "word_japanese": "地元",
+      "word_reading": "じもと"
+    },
+    {
+      "word_japanese": "元",
+      "word_reading": "もと"
+    },
+    {
+      "word_japanese": "列",
+      "word_reading": "れつ"
+    },
+    {
+      "word_japanese": "行列",
+      "word_reading": "ぎょうれつ"
+    },
+    {
+      "word_japanese": "囲む",
+      "word_reading": "かこむ"
+    }
+  ],
+  "concept": {
+    "title": "Supposing",
+    "text": "Plain form + としたら, とすれば or とすると imagines a situation and says what would follow:\nいちおくえんあるとしたら、<ruby>何<rt>なに</rt></ruby>をしますか。 If you had a hundred million yen, what would you do?\n\nThey also take up what someone just said: そうだとすれば… If that's so, then…\n\nかりに 〜としても says the result stays the same even if the situation were true.",
+    "examples": [
+      "この<ruby>行列<rt>ぎょうれつ</rt></ruby>にならぶとすると、<ruby>一時間<rt>いちじかん</rt></ruby>はかかりそうだ。",
+      "かりに<ruby>失敗<rt>しっぱい</rt></ruby>したとしても、こうかいはしない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Supposing: 〜としたら / 〜とすれば / 〜とすると",
+      "pattern": "plain form + としたら / とすれば / とすると",
+      "explanation": "Imagine a situation, often unlikely, and say what would follow. The three are almost the same; としたら is the most conversational.",
+      "examples": [
+        {
+          "japanese": "いちおくえんあるとしたら、<ruby>何<rt>なに</rt></ruby>に<ruby>使<rt>つか</rt></ruby>いますか。",
+          "romaji": "",
+          "meaning": "If you had a hundred million yen, what would you spend it on?"
+        },
+        {
+          "japanese": "<ruby>地元<rt>じもと</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るとすれば、どんな<ruby>仕事<rt>しごと</rt></ruby>がしたいですか。",
+          "romaji": "",
+          "meaning": "If you went back home, what kind of work would you want?"
+        },
+        {
+          "japanese": "この<ruby>行列<rt>ぎょうれつ</rt></ruby>にならぶとすると、<ruby>一時間<rt>いちじかん</rt></ruby>はかかりそうだ。",
+          "romaji": "",
+          "meaning": "If we queue here, it'll take at least an hour."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>が<ruby>本当<rt>ほんとう</rt></ruby>だとしたら、<ruby>大変<rt>たいへん</rt></ruby>なことだ。",
+          "romaji": "",
+          "meaning": "If what he says is true, it's serious."
+        }
+      ],
+      "notes": [
+        "Nouns and な-adjectives take だ: <ruby>本当<rt>ほんとう</rt></ruby>だとしたら."
+      ]
+    },
+    {
+      "title": "Even supposing: かりに〜としても",
+      "pattern": "かりに + plain form + としても",
+      "explanation": "Even if the situation were true, the result would not change.",
+      "examples": [
+        {
+          "japanese": "かりに<ruby>失敗<rt>しっぱい</rt></ruby>したとしても、こうかいはしない。",
+          "romaji": "",
+          "meaning": "Even if I failed, I wouldn't regret it."
+        },
+        {
+          "japanese": "かりに<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ったとしても、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>われます。",
+          "romaji": "",
+          "meaning": "Even if it rains, the match will go ahead."
+        },
+        {
+          "japanese": "かりにその<ruby>話<rt>はなし</rt></ruby>が<ruby>本当<rt>ほんとう</rt></ruby>だとしても、<ruby>私<rt>わたし</rt></ruby>は<ruby>信<rt>しん</rt></ruby>じない。",
+          "romaji": "",
+          "meaning": "Even supposing the story were true, I wouldn't believe it."
+        },
+        {
+          "japanese": "かりに<ruby>今<rt>いま</rt></ruby>から<ruby>急<rt>いそ</rt></ruby>いだとしても、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わないだろう。",
+          "romaji": "",
+          "meaning": "Even if we hurried now, we probably wouldn't make it."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "もうしこみしょに<ruby>住所<rt>じゅうしょ</rt></ruby>と<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてください。",
+      "Please write your address and name on the application form."
+    ],
+    [
+      "<ruby>駅<rt>えき</rt></ruby>から<ruby>会場<rt>かいじょう</rt></ruby>までご<ruby>案内<rt>あんない</rt></ruby>します。",
+      "I'll show you the way from the station to the venue."
+    ],
+    [
+      "<ruby>家族<rt>かぞく</rt></ruby>みんなで<ruby>居間<rt>いま</rt></ruby>のテーブルを<ruby>囲<rt>かこ</rt></ruby>んだ。",
+      "The whole family gathered round the table in the living room."
+    ],
+    [
+      "<ruby>使<rt>つか</rt></ruby>った<ruby>物<rt>もの</rt></ruby>は<ruby>元<rt>もと</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>してください。",
+      "Please put things back where they were."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>店<rt>みせ</rt></ruby>、すごい<ruby>行列<rt>ぎょうれつ</rt></ruby>だね。",
+      "ゆき",
+      "<ruby>今<rt>いま</rt></ruby>からならぶとしたら、<ruby>一時間<rt>いちじかん</rt></ruby>は<ruby>待<rt>ま</rt></ruby>つよ。"
+    ],
+    [
+      "アナ",
+      "この<ruby>本<rt>ほん</rt></ruby>、どんな<ruby>内容<rt>ないよう</rt></ruby>ですか。",
+      "たなか",
+      "<ruby>地元<rt>じもと</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>についての<ruby>本<rt>ほん</rt></ruby>です。"
+    ],
+    [
+      "マイ",
+      "もしたからくじが<ruby>当<rt>あ</rt></ruby>たったら、どうする？",
+      "リー",
+      "<ruby>当<rt>あ</rt></ruby>たったとすれば、まず<ruby>家族<rt>かぞく</rt></ruby>と<ruby>旅行<rt>りょこう</rt></ruby>するかな。"
+    ],
+    [
+      "<ruby>客<rt>きゃく</rt></ruby>",
+      "<ruby>会議室<rt>かいぎしつ</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からないんですが。",
+      "<ruby>受付<rt>うけつけ</rt></ruby>",
+      "では、ご<ruby>案内<rt>あんない</rt></ruby>します。こちらへどうぞ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "内",
+      "onyomi": [
+        "ナイ",
+        "ダイ"
+      ],
+      "kunyomi": [
+        "うち"
+      ],
+      "meaning_en": "inside",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "内容",
+          "reading": "ないよう",
+          "en": "content"
+        },
+        {
+          "word": "案内",
+          "reading": "あんない",
+          "en": "guidance"
+        }
+      ],
+      "mnemonic": "Someone stepping in under a roof: inside."
+    },
+    {
+      "char": "所",
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "ところ",
+        "-ところ",
+        "どころ",
+        "とこ"
+      ],
+      "meaning_en": "place",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "場所",
+          "reading": "ばしょ",
+          "en": "place"
+        },
+        {
+          "word": "住所",
+          "reading": "じゅうしょ",
+          "en": "address"
+        }
+      ],
+      "mnemonic": "A door (戸) and an axe (斤): the place where you work."
+    },
+    {
+      "char": "居",
+      "onyomi": [
+        "キョ",
+        "コ"
+      ],
+      "kunyomi": [
+        "い.る",
+        "-い",
+        "お.る"
+      ],
+      "meaning_en": "be, reside",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "居間",
+          "reading": "いま",
+          "en": "living room"
+        },
+        {
+          "word": "住居",
+          "reading": "じゅうきょ",
+          "en": "residence"
+        }
+      ],
+      "mnemonic": "Someone sitting (尸) in an old (古) house: staying."
+    },
+    {
+      "char": "元",
+      "onyomi": [
+        "ゲン",
+        "ガン"
+      ],
+      "kunyomi": [
+        "もと"
+      ],
+      "meaning_en": "origin",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "地元",
+          "reading": "じもと",
+          "en": "hometown"
+        },
+        {
+          "word": "元気",
+          "reading": "げんき",
+          "en": "healthy"
+        }
+      ],
+      "mnemonic": "Two strokes above a person on legs: the head, the start."
+    },
+    {
+      "char": "列",
+      "onyomi": [
+        "レツ",
+        "レ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "row",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "列",
+          "reading": "れつ",
+          "en": "line"
+        },
+        {
+          "word": "行列",
+          "reading": "ぎょうれつ",
+          "en": "queue"
+        }
+      ],
+      "mnemonic": "Things cut (刂) and laid out in a row."
+    },
+    {
+      "char": "囲",
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [
+        "かこ.む",
+        "かこ.う",
+        "かこ.い"
+      ],
+      "meaning_en": "surround",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "囲む",
+          "reading": "かこむ",
+          "en": "to surround"
+        },
+        {
+          "word": "周囲",
+          "reading": "しゅうい",
+          "en": "surroundings"
+        }
+      ],
+      "mnemonic": "A well (井) enclosed in a box (囗)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: いちおくえんある＿＿、<ruby>何<rt>なに</rt></ruby>に<ruby>使<rt>つか</rt></ruby>いますか。",
+      "options": [
+        "しだい",
+        "としたら",
+        "<ruby>一方<rt>いっぽう</rt></ruby>",
+        "とたん"
+      ],
+      "correct": "としたら",
+      "explanation": "Supposing: としたら."
+    },
+    {
+      "prompt": "Complete: その<ruby>話<rt>はなし</rt></ruby>が<ruby>本当<rt>ほんとう</rt></ruby>＿＿としたら、<ruby>大変<rt>たいへん</rt></ruby>だ。",
+      "options": [
+        "な",
+        "の",
+        "だ",
+        "に"
+      ],
+      "correct": "だ",
+      "explanation": "Nouns take だ before としたら."
+    },
+    {
+      "prompt": "What does かりに<ruby>失敗<rt>しっぱい</rt></ruby>したとしても、こうかいはしない mean?",
+      "options": [
+        "If I fail, I'll regret it.",
+        "I failed and regret it.",
+        "I won't try, so I won't fail.",
+        "Even if I failed, I wouldn't regret it."
+      ],
+      "correct": "Even if I failed, I wouldn't regret it.",
+      "explanation": "かりに〜としても: even supposing."
+    },
+    {
+      "prompt": "Which word means \"address\"?",
+      "options": [
+        "<ruby>住所<rt>じゅうしょ</rt></ruby>",
+        "<ruby>場所<rt>ばしょ</rt></ruby>",
+        "<ruby>地元<rt>じもと</rt></ruby>",
+        "<ruby>居間<rt>いま</rt></ruby>"
+      ],
+      "correct": "<ruby>住所<rt>じゅうしょ</rt></ruby>",
+      "explanation": "<ruby>住所<rt>じゅうしょ</rt></ruby>: address."
+    },
+    {
+      "prompt": "How is 行列⁠ read?",
+      "options": [
+        "こうれつ",
+        "ぎょうれつ",
+        "いきれつ",
+        "ぎょうれい"
+      ],
+      "correct": "ぎょうれつ",
+      "explanation": "行列⁠ is read ぎょうれつ."
+    },
+    {
+      "prompt": "Review (Unit 1): complete <ruby>結婚<rt>けっこん</rt></ruby>を＿＿に、<ruby>彼<rt>かれ</rt></ruby>は<ruby>変<rt>か</rt></ruby>わった。",
+      "options": [
+        "しだい",
+        "とも",
+        "さかい",
+        "つれ"
+      ],
+      "correct": "さかい",
+      "explanation": "From that point on: をさかいに."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>地元<rt>じもと</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るとすれば、どんな<ruby>仕事<rt>しごと</rt></ruby>がしたいですか。 What is being asked?",
+      "options": [
+        "When you are going home",
+        "Where your hometown is",
+        "Why you left your job",
+        "What job you would want if you went home"
+      ],
+      "correct": "What job you would want if you went home",
+      "explanation": "とすれば: supposing."
+    },
+    {
+      "prompt": "Which word means \"living room\"?",
+      "options": [
+        "<ruby>居間<rt>いま</rt></ruby>",
+        "いざかや",
+        "<ruby>時間<rt>じかん</rt></ruby>",
+        "<ruby>内容<rt>ないよう</rt></ruby>"
+      ],
+      "correct": "<ruby>居間<rt>いま</rt></ruby>",
+      "explanation": "<ruby>居間<rt>いま</rt></ruby>: living room."
+    },
+    {
+      "prompt": "Read: <ruby>家族<rt>かぞく</rt></ruby>みんなで<ruby>居間<rt>いま</rt></ruby>のテーブルを<ruby>囲<rt>かこ</rt></ruby>んだ。",
+      "options": [
+        "The family bought a new table.",
+        "The family sat round the table in the living room.",
+        "The family left the living room.",
+        "The table was too small for the family."
+      ],
+      "correct": "The family sat round the table in the living room.",
+      "explanation": "<ruby>囲<rt>かこ</rt></ruby>む: to surround."
+    },
+    {
+      "prompt": "Choose the sentence closest to かりに<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ったとしても、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>われます。",
+      "options": [
+        "The match is cancelled if it rains.",
+        "It rained, so the match was held.",
+        "The match will be held even if it rains.",
+        "If it doesn't rain, the match is cancelled."
+      ],
+      "correct": "The match will be held even if it rains.",
+      "explanation": "としても: even if."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-1-turning-point"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

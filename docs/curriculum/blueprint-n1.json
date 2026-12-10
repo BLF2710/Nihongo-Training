@@ -1,0 +1,1280 @@
+{
+  "blueprint_version": 1,
+  "stage": "0",
+  "part": "N1 (part 5 of 6)",
+  "status": "written without the user's review, at their request",
+  "level": "N1",
+  "defaults": {
+    "unit_shape": "5 content lessons + 1 review lesson + 1 assessment (15 questions, pass at 12/15), as in N2",
+    "script": "Every kanji is written with furigana (<ruby>). Kanji already taught are used in kanji; words whose kanji are not yet taught stay in kana. Sentences are written without word spaces.",
+    "romaji": "No romaji, as in N3 and N2.",
+    "verbs": "Vocabulary lists verbs in the dictionary form.",
+    "required_xp_level": "Left null: units unlock by completing the previous unit."
+  },
+  "units": [
+    {
+      "unit_id": "japanese-n1-unit-1",
+      "level": "N1",
+      "unit_number": 1,
+      "sequence": 37,
+      "title": "Moments & Milestones",
+      "title_jp": "ときと ふしめ",
+      "description": "Say what happened the instant something else did, what keeps undoing itself, where a series began and ended, and how far something reached.",
+      "can_do": [
+        "I can say someone reacted the instant something happened.",
+        "I can say something keeps being undone as soon as it is done.",
+        "I can say where a series of events began.",
+        "I can say how far something extends, down to the smallest detail.",
+        "I can announce that something ends as of a given time."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n1-unit-1-the-instant",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "The Instant He Saw It",
+          "title_jp": "〜なり・〜や いなや",
+          "grammar": [
+            "V-る + なり (the instant; same subject)",
+            "V-る + や否や (no sooner than)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "混",
+            "策",
+            "激",
+            "看",
+            "応",
+            "態",
+            "潔",
+            "独"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-1-no-sooner-again",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "Forgotten as Soon as Learned",
+          "title_jp": "〜そばから",
+          "grammar": [
+            "V-る / V-た + そばから (no sooner … than, again and again)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "詞",
+            "誌",
+            "冊",
+            "句",
+            "詩",
+            "典",
+            "簡",
+            "講"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-1-starting-with",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "Starting With Tokyo",
+          "title_jp": "〜を かわきりに",
+          "grammar": [
+            "N を 皮切りに (starting with)",
+            "N を 皮切りとして"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "劇",
+            "奏",
+            "唱",
+            "踊",
+            "笛",
+            "俳",
+            "展",
+            "幕"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-1-down-to",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "Down to the Last Detail",
+          "title_jp": "〜に いたるまで",
+          "grammar": [
+            "N に 至るまで (even down to)",
+            "N に 至って (only when it came to)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "昭",
+            "皇",
+            "后",
+            "殿",
+            "宮",
+            "紀",
+            "墓",
+            "跡"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-1-as-of-today",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "As of Today",
+          "title_jp": "〜を かぎりに",
+          "grammar": [
+            "N を 限りに (as of, for the last time)",
+            "N を 最後に"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "了",
+            "延",
+            "替",
+            "移",
+            "預",
+            "署",
+            "帳",
+            "票"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-1-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 1 Review",
+          "title_jp": "ユニット1の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n1-unit-2",
+      "level": "N1",
+      "unit_number": 2,
+      "sequence": 38,
+      "title": "Limits & Extremes",
+      "title_jp": "げんかいと きょくたん",
+      "description": "Describe things at their extreme: utterly rude, the height of honour, too painful to bear, indescribably cold, and reaching far beyond one place.",
+      "can_do": [
+        "I can say something is utterly unacceptable.",
+        "I can express the very height of a feeling.",
+        "I can say something is too painful to watch or hear.",
+        "I can say something is indescribably so.",
+        "I can say something is not limited to one place or group."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n1-unit-2-utterly",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "Utterly Rude",
+          "title_jp": "〜きわまりない",
+          "grammar": [
+            "な-adj + 極まりない / 極まる (utterly)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "敬",
+            "尊",
+            "謝",
+            "賀",
+            "恩",
+            "拝",
+            "伺",
+            "召"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-2-height-of",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "The Height of Honour",
+          "title_jp": "〜の いたり・〜の きわみ",
+          "grammar": [
+            "N の 至り (the height of)",
+            "N の 極み (the utmost)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "功",
+            "績",
+            "博",
+            "級",
+            "第",
+            "益",
+            "盛",
+            "奮"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-2-unbearable",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "Too Painful to Watch",
+          "title_jp": "〜に たえない",
+          "grammar": [
+            "V-る + に 堪えない (too … to bear)",
+            "N に 堪えない (deep feeling: 感謝に堪えない)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "恋",
+            "憎",
+            "悩",
+            "涙",
+            "泣",
+            "叫",
+            "快",
+            "患"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-2-indescribably",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "Indescribably Cold",
+          "title_jp": "〜と いったら ない",
+          "grammar": [
+            "adj / N + と いったら ない (indescribably)",
+            "〜と いったら ありはしない"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "湿",
+            "乾",
+            "燥",
+            "凍",
+            "沸",
+            "蒸",
+            "暖",
+            "震"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-2-not-just",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "Not Just in Japan",
+          "title_jp": "〜に とどまらず",
+          "grammar": [
+            "N に とどまらず (not limited to)",
+            "N のみならず (not only, formal)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "貿",
+            "輸",
+            "欧",
+            "域",
+            "境",
+            "宇",
+            "宙",
+            "巨"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-2-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 2 Review",
+          "title_jp": "ユニット2の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n1-unit-3",
+      "level": "N1",
+      "unit_number": 3,
+      "sequence": 39,
+      "title": "Conditions & Assumptions",
+      "title_jp": "じょうけんと ぜんてい",
+      "description": "Set conditions and assumptions: if it is for someone, nothing without something, nothing until something, whatever happens, and what is taken as agreed.",
+      "can_do": [
+        "I can say I would do anything if it were for someone.",
+        "I can say something is impossible without something else.",
+        "I can say nothing can happen until something is done.",
+        "I can say something holds whatever happens.",
+        "I can state formal assumptions in rules and contracts."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n1-unit-3-if-its-for",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "If It's for My Family",
+          "title_jp": "〜と あれば",
+          "grammar": [
+            "N / plain form + と あれば (if it's for)",
+            "〜と あっては (if it comes to that)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "姓",
+            "氏",
+            "幼",
+            "齢",
+            "介",
+            "依",
+            "双",
+            "己"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-3-without",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "Not Without Your Help",
+          "title_jp": "〜なくしては",
+          "grammar": [
+            "N なくしては / なしには (without)",
+            "N なしに (without doing)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "護",
+            "衛",
+            "救",
+            "防",
+            "保",
+            "養",
+            "災",
+            "隊"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-3-unless",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "Not Until We Test It",
+          "title_jp": "〜ない ことには",
+          "grammar": [
+            "V-ない + ことには (unless, not until)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "査",
+            "検",
+            "証",
+            "測",
+            "標",
+            "準",
+            "率",
+            "統"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-3-whatever",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "Whatever They Say",
+          "title_jp": "〜ようが・〜ようと",
+          "grammar": [
+            "V-volitional + が / と (whatever, even if)",
+            "〜ようが 〜まいが (whether or not)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "党",
+            "批",
+            "評",
+            "憲",
+            "律",
+            "条",
+            "宣",
+            "義"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-3-taken-as",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "Taken as Agreed",
+          "title_jp": "〜ものと する",
+          "grammar": [
+            "plain form + ものと する (shall be taken as)",
+            "〜ものと 思われる (it is thought that)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "承",
+            "提",
+            "属",
+            "序",
+            "張",
+            "弁",
+            "庁",
+            "司"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-3-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 3 Review",
+          "title_jp": "ユニット3の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n1-unit-4",
+      "level": "N1",
+      "unit_number": 4,
+      "sequence": 40,
+      "title": "Reasons & Circumstances",
+      "title_jp": "りゆうと じじょう",
+      "description": "Give reasons in formal style: because of a special occasion, therefore, only because, since one is in a position, and using something as an excuse.",
+      "can_do": [
+        "I can explain a situation caused by a special occasion.",
+        "I can give a logical reason in formal written style.",
+        "I can say I do something only because I care.",
+        "I can say I must act because of my position.",
+        "I can say someone used a situation as an excuse."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n1-unit-4-because-it-is",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "Because It's the Festival",
+          "title_jp": "〜と あって",
+          "grammar": [
+            "N / plain form + と あって (because it is, as expected)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "群",
+            "旗",
+            "祈",
+            "宗",
+            "聖",
+            "塔",
+            "鏡",
+            "珍"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-4-therefore",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "Therefore It Is",
+          "title_jp": "〜ゆえ(に)",
+          "grammar": [
+            "N (の) / plain form + ゆえ(に) (because, therefore)",
+            "それゆえ (therefore)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "素",
+            "酸",
+            "系",
+            "異",
+            "秘",
+            "密",
+            "源",
+            "推"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-4-only-because",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "Only Because I Care",
+          "title_jp": "〜ばこそ",
+          "grammar": [
+            "V-ば + こそ (precisely because)",
+            "〜からこそ (review)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "志",
+            "徳",
+            "善",
+            "賢",
+            "仁",
+            "忠",
+            "厳",
+            "純"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-4-since-i-said",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "Since I Said I Would",
+          "title_jp": "〜てまえ",
+          "grammar": [
+            "V-た / V-る + 手前 (since, because of one's position)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "雇",
+            "募",
+            "採",
+            "就",
+            "従",
+            "班",
+            "専",
+            "技"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-4-as-an-excuse",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "Using It as an Excuse",
+          "title_jp": "〜に かこつけて",
+          "grammar": [
+            "N に かこつけて (using as an excuse)",
+            "N を いい ことに (taking advantage of)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "税",
+            "額",
+            "銭",
+            "株",
+            "価",
+            "損",
+            "販",
+            "贈"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-4-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 4 Review",
+          "title_jp": "ユニット4の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n1-unit-5",
+      "level": "N1",
+      "unit_number": 5,
+      "sequence": 41,
+      "title": "Evaluation & Attitudes",
+      "title_jp": "ひょうかと たいど",
+      "description": "Judge worth and fitness: worth seeing, not even worth mentioning, unbecoming of someone, expected of someone in a position, and feelings one cannot hold back.",
+      "can_do": [
+        "I can say something is worth doing.",
+        "I can say something goes without saying.",
+        "I can say behaviour is unbecoming of someone.",
+        "I can say what is expected of someone in a position.",
+        "I can say I cannot hold back a feeling."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n1-unit-5-worth-it",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "Worth Seeing",
+          "title_jp": "〜に あたいする",
+          "grammar": [
+            "V-る / N + に 値する (worth)",
+            "V-る / N + に 足る (enough to)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "豊",
+            "宝",
+            "蔵",
+            "倉",
+            "俵",
+            "肥",
+            "興",
+            "熟"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-5-goes-without-saying",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "It Goes Without Saying",
+          "title_jp": "〜までも ない",
+          "grammar": [
+            "V-る + までも ない (no need even to)",
+            "〜までもなく"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "旧",
+            "永",
+            "翌",
+            "昇",
+            "況",
+            "略",
+            "総",
+            "複"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-5-unbecoming",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "Unlike a Teacher",
+          "title_jp": "〜らしからぬ",
+          "grammar": [
+            "N + らしからぬ (unbecoming of)",
+            "N に ふさわしい (befitting)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "布",
+            "綿",
+            "絹",
+            "織",
+            "染",
+            "革",
+            "帽",
+            "装"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-5-in-a-position",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "Someone in Her Position",
+          "title_jp": "〜とも あろう",
+          "grammar": [
+            "N + とも あろう N (someone of such standing)",
+            "N + たる (one who is)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "療",
+            "丁",
+            "士",
+            "挙",
+            "郡",
+            "傷",
+            "創",
+            "我"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-5-cannot-hold-back",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "I Can't Hold Back My Anger",
+          "title_jp": "〜を きんじえない",
+          "grammar": [
+            "N + を 禁じ得ない (cannot help feeling)",
+            "V-ない + ではすまない (will not get away with)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "武",
+            "刀",
+            "弓",
+            "矢",
+            "射",
+            "敵",
+            "暴",
+            "乱"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-5-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 5 Review",
+          "title_jp": "ユニット5の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n1-unit-6",
+      "level": "N1",
+      "unit_number": 6,
+      "sequence": 42,
+      "title": "Manner & Accompaniment",
+      "title_jp": "ようすと つけたし",
+      "description": "Describe how things are done: alongside other work, without ever doing something, in one's own way, covered in something, and as if to say something.",
+      "can_do": [
+        "I can say I do something alongside my main activity.",
+        "I can say something ended without ever happening.",
+        "I can say someone does something in their own way.",
+        "I can say something is covered in or full of something.",
+        "I can describe an action as if it were saying something."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n1-unit-6-alongside",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "Farming Alongside Work",
+          "title_jp": "〜かたわら・〜がてら",
+          "grammar": [
+            "N の / V-る + かたわら (alongside)",
+            "N / V-stem + がてら (while, combining)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "枝",
+            "樹",
+            "松",
+            "梅",
+            "桜",
+            "芽",
+            "枯",
+            "耕"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-6-never-did",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "Never Got to Eat It",
+          "title_jp": "〜ずじまい",
+          "grammar": [
+            "V-ない + ずじまい (ended up never)",
+            "V-る + ことなく (without)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "穀",
+            "粒",
+            "豆",
+            "卵",
+            "乳",
+            "糖",
+            "甘",
+            "辛"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-6-own-way",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "In My Own Way",
+          "title_jp": "〜なりに",
+          "grammar": [
+            "N / plain form + なりに (in one's own way)",
+            "N + ながらに (as it is, while)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "机",
+            "床",
+            "畳",
+            "枚",
+            "棒",
+            "針",
+            "塗",
+            "並"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-6-covered-in",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "Covered in Mud",
+          "title_jp": "〜まみれ・〜ずくめ",
+          "grammar": [
+            "N + まみれ (covered in)",
+            "N + ずくめ (full of, nothing but)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "濯",
+            "汚",
+            "泥",
+            "磨",
+            "詰",
+            "触",
+            "刺",
+            "含"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-6-as-if-to-say",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "As If to Say Hello",
+          "title_jp": "〜と ばかりに",
+          "grammar": [
+            "quote + と ばかりに (as if to say)",
+            "V-る + とも なく (without meaning to)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "羊",
+            "畜",
+            "牧",
+            "飼",
+            "巣",
+            "隻",
+            "匹",
+            "舟"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-6-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 6 Review",
+          "title_jp": "ユニット6の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n1-unit-7",
+      "level": "N1",
+      "unit_number": 7,
+      "sequence": 43,
+      "title": "Emphasis & Restriction",
+      "title_jp": "きょうちょうと げんてい",
+      "description": "Stress that something is unique, nothing but one thing, not even one, let alone another, and only possible at a certain point.",
+      "can_do": [
+        "I can say something is only possible in one place or with one person.",
+        "I can say something is nothing other than something else.",
+        "I can say not even one can be allowed.",
+        "I can say something is impossible, let alone something harder.",
+        "I can say something happened only at a late point."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n1-unit-7-only-here",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "Only in Kyoto",
+          "title_jp": "〜ならでは",
+          "grammar": [
+            "N + ならでは (unique to)",
+            "N を おいて (other than)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "菓",
+            "香",
+            "濃",
+            "薄",
+            "瓶",
+            "缶",
+            "筒",
+            "袋"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-7-nothing-but",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "Nothing But Hard Work",
+          "title_jp": "〜に ほかならない",
+          "grammar": [
+            "N / plain form + に ほかならない (nothing other than)",
+            "〜からに ほかならない"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "胸",
+            "脳",
+            "臓",
+            "骨",
+            "肌",
+            "肩",
+            "腕",
+            "腰"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-7-not-a-single",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "Not a Single Day Off",
+          "title_jp": "〜たりとも",
+          "grammar": [
+            "one + counter + たりとも 〜ない (not even one)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "膚",
+            "脂",
+            "腸",
+            "脈",
+            "眼",
+            "舌",
+            "筋",
+            "汗"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-7-let-alone",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "Let Alone Swimming",
+          "title_jp": "〜は おろか",
+          "grammar": [
+            "N は おろか (let alone)",
+            "N も さることながら (not only … but also)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "泉",
+            "河",
+            "湾",
+            "潮",
+            "沈",
+            "滴",
+            "溶",
+            "液"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-7-only-at",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "Only at Eighty",
+          "title_jp": "〜に して",
+          "grammar": [
+            "N に して (only at, even for)",
+            "N に して 初めて (not until)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "砂",
+            "灰",
+            "鉱",
+            "銅",
+            "磁",
+            "穴",
+            "埋",
+            "掘"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-7-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 7 Review",
+          "title_jp": "ユニット7の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n1-unit-8",
+      "level": "N1",
+      "unit_number": 8,
+      "sequence": 44,
+      "title": "Formal Written Style",
+      "title_jp": "かきことばの ひょうげん",
+      "description": "Read and write formal reports: judged against standards, depending on results, building on premises, in spite of obstacles, and even with the best means.",
+      "can_do": [
+        "I can judge something against a standard or the facts.",
+        "I can say a result depends entirely on something.",
+        "I can say what a plan is based on and takes into account.",
+        "I can say someone acted in spite of difficulties.",
+        "I can say something is possible or impossible even with the best means."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n1-unit-8-in-light-of",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "In Light of the Rules",
+          "title_jp": "〜に てらして",
+          "grammar": [
+            "N に 照らして (in light of)",
+            "N に 即して (in accordance with)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "団",
+            "盟",
+            "派",
+            "籍",
+            "紹",
+            "絡",
+            "肯",
+            "般"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-8-depending-on",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "Depending on the Result",
+          "title_jp": "〜いかんで",
+          "grammar": [
+            "N (の) いかんで / いかんによって (depending on)",
+            "N の いかんに かかわらず (regardless of)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "圧",
+            "爆",
+            "燃",
+            "汽",
+            "器",
+            "零",
+            "符",
+            "模"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-8-building-on",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "Building on the Survey",
+          "title_jp": "〜を ふまえて",
+          "grammar": [
+            "N を 踏まえて (based on, taking into account)",
+            "N を 前提に (on the premise of)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "復",
+            "修",
+            "補",
+            "整",
+            "仮",
+            "基",
+            "幹",
+            "拡"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-8-in-spite-of",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "In Spite of the Storm",
+          "title_jp": "〜を ものとも せず",
+          "grammar": [
+            "N を ものとも せず (in spite of)",
+            "N を よそに (ignoring)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "厚",
+            "硬",
+            "柔",
+            "軟",
+            "鈍",
+            "鋭",
+            "荒",
+            "超"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-8-even-with",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "Even With Modern Science",
+          "title_jp": "〜を もって しても",
+          "grammar": [
+            "N を もって すれば (with)",
+            "N を もって しても (even with)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "築",
+            "造",
+            "設",
+            "層",
+            "幅",
+            "径",
+            "寸",
+            "尺"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-8-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 8 Review",
+          "title_jp": "ユニット8の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    },
+    {
+      "unit_id": "japanese-n1-unit-9",
+      "level": "N1",
+      "unit_number": 9,
+      "sequence": 45,
+      "title": "Conclusions & Regrets",
+      "title_jp": "けつろんと こうかい",
+      "description": "Close an argument and look back: what will surely happen, what one is forced into, that is all, it can't be, and what one wishes had gone differently.",
+      "can_do": [
+        "I can say something will surely have an effect.",
+        "I can say someone was forced to do something.",
+        "I can say that is all there is to it.",
+        "I can say something is surely not the case.",
+        "I can say I wish something had gone differently, and what I hope for."
+      ],
+      "required_xp_level": null,
+      "target_vocab": 60,
+      "lessons": [
+        {
+          "lesson_id": "japanese-n1-unit-9-will-surely",
+          "lesson_number": 1,
+          "is_review": false,
+          "title": "It Will Surely Move You",
+          "title_jp": "〜ずには おかない",
+          "grammar": [
+            "V-ない + ずには おかない (will surely)",
+            "V-ない + ないでは おかない"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "製",
+            "編",
+            "版",
+            "著",
+            "納",
+            "縮",
+            "巻",
+            "縦"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-9-forced-to",
+          "lesson_number": 2,
+          "is_review": false,
+          "title": "Forced to Cancel",
+          "title_jp": "〜を よぎなく される",
+          "grammar": [
+            "N を 余儀なく される (be forced to)",
+            "N を 余儀なく させる (force to)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "接",
+            "挟",
+            "捜",
+            "占",
+            "封",
+            "被",
+            "揮",
+            "操"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-9-thats-all",
+          "lesson_number": 3,
+          "is_review": false,
+          "title": "That's All There Is to It",
+          "title_jp": "〜までだ",
+          "grammar": [
+            "V-る + までだ (will just)",
+            "V-ば + それまでだ (that's the end of it)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "述",
+            "逆",
+            "領",
+            "干",
+            "紅",
+            "裏",
+            "諸",
+            "伸"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-9-surely-not",
+          "lesson_number": 4,
+          "is_review": false,
+          "title": "You're Not a Child",
+          "title_jp": "〜まい・〜では あるまいし",
+          "grammar": [
+            "V-る + まい (surely not; won't)",
+            "N では あるまいし (it's not as if)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "傾",
+            "咲",
+            "喫",
+            "奥",
+            "姿",
+            "垂",
+            "朗",
+            "沿"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-9-if-only-you-had",
+          "lesson_number": 5,
+          "is_review": false,
+          "title": "If Only You Had Told Me",
+          "title_jp": "〜ものを・〜て やまない",
+          "grammar": [
+            "plain form + ものを (if only, regret)",
+            "V-て + やまない (wish deeply)"
+          ],
+          "target_vocab": 10,
+          "kanji": [
+            "駐",
+            "郊",
+            "街",
+            "郵",
+            "隅",
+            "軒",
+            "泊",
+            "往"
+          ]
+        },
+        {
+          "lesson_id": "japanese-n1-unit-9-review",
+          "lesson_number": 6,
+          "is_review": true,
+          "title": "Unit 9 Review",
+          "title_jp": "ユニット9の ふくしゅう",
+          "grammar": [],
+          "target_vocab": 0,
+          "kanji": []
+        }
+      ]
+    }
+  ],
+  "kanji_index": {
+    "new_in_n1": 360,
+    "course_total_at_end": 1150,
+    "target_note": "Common study lists put about 2,000 kanji at the end of N1; this course reaches about 1,150 with eight new kanji per content lesson, covering the rest of the old JLPT 2 list and the school-grade kanji of the old JLPT 1 list. JLPT publishes no official kanji list."
+  },
+  "deviations_and_assumptions": [
+    "N1 Unit 1 follows N2 Unit 9 in the unlock chain (sequence 37).",
+    "Grammar N2 already covers (〜やいなや is extended here; 〜ものなら, 〜ざるを得ない, 〜からこそ) is reused, not taught again as new.",
+    "Written without the user's review: a native speaker should check the content before learners rely on it."
+  ]
+}

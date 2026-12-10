@@ -16,18 +16,14 @@ import { listeningErrors, listeningIdOf } from "./course-import/listeningRules.m
 const require = createRequire(import.meta.url);
 const { finishedListening } = require("./course-import/author.cjs");
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const LEVELS = ["N5", "N4", "N3"];
+const LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 const OUTPUT = join(root, "shared/course/japanese-listening.json");
 const isDryRun = process.argv.includes("--dry-run");
 
-/** Units on the site: the imported ones and the hand-written N5 units (nihon-web/src/data/japaneseN5Lessons.ts and
- *  japaneseN5Units23.ts, which numbers its units instead of writing their ids). */
+/** Units on the site: every unit in the course files (scripts/import-course.mjs). */
 function siteUnitIds() {
   const lessons = JSON.parse(readFileSync(join(root, "shared/course/lessons.json"), "utf8"));
-  const read = name => readFileSync(join(root, "nihon-web/src/data", name), "utf8");
-  const unit1 = [...read("japaneseN5Lessons.ts").matchAll(/"(japanese-n5-unit-\d+)-[a-z0-9-]+"/g)].map(match => match[1]);
-  const units23 = [...read("japaneseN5Units23.ts").matchAll(/"unitNumber": (\d+)/g)].map(match => `japanese-n5-unit-${match[1]}`);
-  return new Set([...lessons.map(lesson => lesson.unitId), ...unit1, ...units23]);
+  return new Set(lessons.map(lesson => lesson.unitId));
 }
 
 function build(level, source) {

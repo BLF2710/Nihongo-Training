@@ -1,0 +1,511 @@
+{
+  "id": "japanese-n2-unit-7-whichever",
+  "slug": "n2-unit-7-whichever",
+  "unit": "Japanese N2 Unit 7",
+  "unit_number": 7,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Whichever It Is",
+  "title_jp": "〜に しても・〜に せよ",
+  "objectives": [
+    "I can say \"whichever it is\" and \"even granting that\".",
+    "Say \"even if, granting that\" with 〜にしても / にせよ / にしろ",
+    "Say \"whether … or …\" with 〜にしても〜にしても",
+    "Talk about celebrations, shrines, temples, stopping by and seats"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>祝<rt>いわ</rt></ruby>う",
+      "",
+      "to celebrate"
+    ],
+    [
+      "お<ruby>祝<rt>いわ</rt></ruby>い",
+      "",
+      "celebration; gift for a celebration"
+    ],
+    [
+      "<ruby>神社<rt>じんじゃ</rt></ruby>",
+      "",
+      "Shinto shrine"
+    ],
+    [
+      "<ruby>神様<rt>かみさま</rt></ruby>",
+      "",
+      "god"
+    ],
+    [
+      "<ruby>仏教<rt>ぶっきょう</rt></ruby>",
+      "",
+      "Buddhism"
+    ],
+    [
+      "<ruby>大仏<rt>だいぶつ</rt></ruby>",
+      "",
+      "great Buddha statue"
+    ],
+    [
+      "<ruby>御飯<rt>ごはん</rt></ruby>",
+      "",
+      "rice; meal"
+    ],
+    [
+      "<ruby>寄<rt>よ</rt></ruby>る",
+      "",
+      "to stop by; to come near"
+    ],
+    [
+      "<ruby>年寄<rt>としよ</rt></ruby>り",
+      "",
+      "elderly person"
+    ],
+    [
+      "<ruby>座席<rt>ざせき</rt></ruby>",
+      "",
+      "seat"
+    ],
+    [
+      "〜にしても",
+      "",
+      "even if, granting that"
+    ],
+    [
+      "〜にせよ / 〜にしろ",
+      "",
+      "even if, whether (written)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "祝う",
+      "word_reading": "いわう"
+    },
+    {
+      "word_japanese": "お祝い",
+      "word_reading": "おいわい"
+    },
+    {
+      "word_japanese": "神社",
+      "word_reading": "じんじゃ"
+    },
+    {
+      "word_japanese": "神様",
+      "word_reading": "かみさま"
+    },
+    {
+      "word_japanese": "仏教",
+      "word_reading": "ぶっきょう"
+    },
+    {
+      "word_japanese": "大仏",
+      "word_reading": "だいぶつ"
+    },
+    {
+      "word_japanese": "御飯",
+      "word_reading": "ごはん"
+    },
+    {
+      "word_japanese": "寄る",
+      "word_reading": "よる"
+    },
+    {
+      "word_japanese": "年寄り",
+      "word_reading": "としより"
+    },
+    {
+      "word_japanese": "座席",
+      "word_reading": "ざせき"
+    }
+  ],
+  "concept": {
+    "title": "Granting that",
+    "text": "N / plain form + にしても accepts the first part, then says something still holds:\nじょうだんにしても、<ruby>言<rt>い</rt></ruby>いすぎだ。 Even as a joke, that's going too far.\nにせよ and にしろ mean the same, more written or firmer.\n\nTwo of them in a row give \"whether … or …\":\n<ruby>行<rt>い</rt></ruby>くにしても<ruby>行<rt>い</rt></ruby>かないにしても、れんらくしてください。\nWith question words it means \"whatever, whoever\": <ruby>何<rt>なに</rt></ruby>をするにしても.",
+    "examples": [
+      "どちらにしても、<ruby>明日<rt>あした</rt></ruby>までに<ruby>決<rt>き</rt></ruby>めなければならない。",
+      "<ruby>理由<rt>りゆう</rt></ruby>は<ruby>何<rt>なん</rt></ruby>にせよ、<ruby>遅刻<rt>ちこく</rt></ruby>はよくない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Even granting that: 〜にしても / にせよ / にしろ",
+      "pattern": "N / plain form + にしても / にせよ / にしろ",
+      "explanation": "Even if the first part is true, the speaker's view stays.",
+      "examples": [
+        {
+          "japanese": "じょうだんにしても、<ruby>言<rt>い</rt></ruby>いすぎだ。",
+          "romaji": "",
+          "meaning": "Even as a joke, that's going too far."
+        },
+        {
+          "japanese": "<ruby>忙<rt>いそが</rt></ruby>しかったにしても、<ruby>電話<rt>でんわ</rt></ruby>ぐらいできたはずだ。",
+          "romaji": "",
+          "meaning": "Even if you were busy, you could at least have called."
+        },
+        {
+          "japanese": "<ruby>理由<rt>りゆう</rt></ruby>は<ruby>何<rt>なん</rt></ruby>にせよ、<ruby>遅刻<rt>ちこく</rt></ruby>はよくない。",
+          "romaji": "",
+          "meaning": "Whatever the reason, being late is not good."
+        },
+        {
+          "japanese": "だれが<ruby>来<rt>く</rt></ruby>るにしろ、じゅんびはしておこう。",
+          "romaji": "",
+          "meaning": "Whoever comes, let's get ready."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Whether … or …: 〜にしても〜にしても",
+      "pattern": "A にしても B にしても / A にせよ B にせよ",
+      "explanation": "Either way, the conclusion is the same.",
+      "examples": [
+        {
+          "japanese": "<ruby>行<rt>い</rt></ruby>くにしても<ruby>行<rt>い</rt></ruby>かないにしても、れんらくしてください。",
+          "romaji": "",
+          "meaning": "Whether you go or not, please let me know."
+        },
+        {
+          "japanese": "<ruby>賛成<rt>さんせい</rt></ruby>にせよ<ruby>反対<rt>はんたい</rt></ruby>にせよ、<ruby>意見<rt>いけん</rt></ruby>を<ruby>言<rt>い</rt></ruby>ってほしい。",
+          "romaji": "",
+          "meaning": "Whether you agree or not, I'd like to hear your opinion."
+        },
+        {
+          "japanese": "<ruby>神社<rt>じんじゃ</rt></ruby>にしてもお<ruby>寺<rt>てら</rt></ruby>にしても、<ruby>京都<rt>きょうと</rt></ruby>にはたくさんある。",
+          "romaji": "",
+          "meaning": "Shrines and temples alike, Kyoto has lots of them."
+        },
+        {
+          "japanese": "<ruby>電車<rt>でんしゃ</rt></ruby>にしろバスにしろ、<ruby>一時間<rt>いちじかん</rt></ruby>はかかる。",
+          "romaji": "",
+          "meaning": "Train or bus, it takes an hour."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>友<rt>とも</rt></ruby>だちのたんじょうびを<ruby>祝<rt>いわ</rt></ruby>った。",
+      "We celebrated my friend's birthday."
+    ],
+    [
+      "お<ruby>正月<rt>しょうがつ</rt></ruby>に<ruby>家族<rt>かぞく</rt></ruby>で<ruby>神社<rt>じんじゃ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>った。",
+      "We went to a shrine as a family at New Year."
+    ],
+    [
+      "ならの<ruby>大仏<rt>だいぶつ</rt></ruby>はとても<ruby>大<rt>おお</rt></ruby>きい。",
+      "The great Buddha in Nara is enormous."
+    ],
+    [
+      "<ruby>電車<rt>でんしゃ</rt></ruby>でお<ruby>年寄<rt>としよ</rt></ruby>りに<ruby>座席<rt>ざせき</rt></ruby>をゆずった。",
+      "I gave my seat to an elderly person on the train."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>明日<rt>あした</rt></ruby>の<ruby>飲<rt>の</rt></ruby>み<ruby>会<rt>かい</rt></ruby>、<ruby>来<rt>く</rt></ruby>る？",
+      "ゆき",
+      "まだ<ruby>分<rt>わ</rt></ruby>からない。<ruby>行<rt>い</rt></ruby>くにしても、<ruby>遅<rt>おそ</rt></ruby>くなるよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>帰<rt>かえ</rt></ruby>りにどこか<ruby>寄<rt>よ</rt></ruby>りますか。",
+      "たなか",
+      "<ruby>神社<rt>じんじゃ</rt></ruby>にしてもお<ruby>店<rt>みせ</rt></ruby>にしても、もう<ruby>閉<rt>し</rt></ruby>まっている<ruby>時間<rt>じかん</rt></ruby>ですね。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>人<rt>ひと</rt></ruby>、じょうだんだって<ruby>言<rt>い</rt></ruby>ってたよ。",
+      "リー",
+      "じょうだんにしても、ひどいよね。"
+    ],
+    [
+      "けん",
+      "お<ruby>祝<rt>いわ</rt></ruby>いに<ruby>何<rt>なに</rt></ruby>をあげよう？",
+      "ゆき",
+      "<ruby>何<rt>なに</rt></ruby>にせよ、<ruby>早<rt>はや</rt></ruby>く<ruby>決<rt>き</rt></ruby>めないと<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わないよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "祝",
+      "onyomi": [
+        "シュク",
+        "シュウ"
+      ],
+      "kunyomi": [
+        "いわ.う"
+      ],
+      "meaning_en": "celebrate",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "祝う",
+          "reading": "いわう",
+          "en": "to celebrate"
+        },
+        {
+          "word": "お祝い",
+          "reading": "おいわい",
+          "en": "celebration"
+        }
+      ],
+      "mnemonic": "Someone kneeling (兄) at an altar (礻) giving thanks."
+    },
+    {
+      "char": "神",
+      "onyomi": [
+        "シン",
+        "ジン"
+      ],
+      "kunyomi": [
+        "かみ",
+        "かん-",
+        "こう-"
+      ],
+      "meaning_en": "god",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "神社",
+          "reading": "じんじゃ",
+          "en": "shrine"
+        },
+        {
+          "word": "神様",
+          "reading": "かみさま",
+          "en": "god"
+        }
+      ],
+      "mnemonic": "Lightning (申) beside an altar (礻)."
+    },
+    {
+      "char": "仏",
+      "onyomi": [
+        "ブツ",
+        "フツ"
+      ],
+      "kunyomi": [
+        "ほとけ"
+      ],
+      "meaning_en": "Buddha",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "仏教",
+          "reading": "ぶっきょう",
+          "en": "Buddhism"
+        },
+        {
+          "word": "大仏",
+          "reading": "だいぶつ",
+          "en": "great Buddha"
+        }
+      ],
+      "mnemonic": "A person (亻) who has left self (厶) behind."
+    },
+    {
+      "char": "御",
+      "onyomi": [
+        "ギョ",
+        "ゴ"
+      ],
+      "kunyomi": [
+        "おん-",
+        "お-",
+        "み-"
+      ],
+      "meaning_en": "honourable",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "御飯",
+          "reading": "ごはん",
+          "en": "meal"
+        },
+        {
+          "word": "御中",
+          "reading": "おんちゅう",
+          "en": "Messrs (on letters)"
+        }
+      ],
+      "mnemonic": "Stepping (彳) carefully to serve."
+    },
+    {
+      "char": "寄",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "よ.る",
+        "-よ.り",
+        "よ.せる"
+      ],
+      "meaning_en": "approach, drop in",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "寄る",
+          "reading": "よる",
+          "en": "to stop by"
+        },
+        {
+          "word": "年寄り",
+          "reading": "としより",
+          "en": "elderly person"
+        }
+      ],
+      "mnemonic": "Coming under a roof (宀) for a strange (奇) visit."
+    },
+    {
+      "char": "座",
+      "onyomi": [
+        "ザ"
+      ],
+      "kunyomi": [
+        "すわ.る"
+      ],
+      "meaning_en": "seat",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "座る",
+          "reading": "すわる",
+          "en": "to sit"
+        },
+        {
+          "word": "座席",
+          "reading": "ざせき",
+          "en": "seat"
+        }
+      ],
+      "mnemonic": "Two people (人人) sitting on the ground (土) under a roof (广)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: じょうだんに＿＿、<ruby>言<rt>い</rt></ruby>いすぎだ。",
+      "options": [
+        "して",
+        "ものの",
+        "しても",
+        "くせに"
+      ],
+      "correct": "しても",
+      "explanation": "Even granting that: にしても."
+    },
+    {
+      "prompt": "Complete: <ruby>理由<rt>りゆう</rt></ruby>は<ruby>何<rt>なん</rt></ruby>に＿＿、<ruby>遅刻<rt>ちこく</rt></ruby>はよくない。",
+      "options": [
+        "しては",
+        "<ruby>限<rt>かぎ</rt></ruby>り",
+        "くせに",
+        "せよ"
+      ],
+      "correct": "せよ",
+      "explanation": "Whatever: <ruby>何<rt>なん</rt></ruby>にせよ."
+    },
+    {
+      "prompt": "Complete: <ruby>行<rt>い</rt></ruby>くにしても<ruby>行<rt>い</rt></ruby>かない＿＿、れんらくしてください。",
+      "options": [
+        "にしても",
+        "ものの",
+        "くせに",
+        "かのように"
+      ],
+      "correct": "にしても",
+      "explanation": "Whether … or …: にしても〜にしても."
+    },
+    {
+      "prompt": "Which word means \"Shinto shrine\"?",
+      "options": [
+        "<ruby>神様<rt>かみさま</rt></ruby>",
+        "<ruby>神社<rt>じんじゃ</rt></ruby>",
+        "<ruby>仏教<rt>ぶっきょう</rt></ruby>",
+        "<ruby>大仏<rt>だいぶつ</rt></ruby>"
+      ],
+      "correct": "<ruby>神社<rt>じんじゃ</rt></ruby>",
+      "explanation": "<ruby>神社<rt>じんじゃ</rt></ruby>: shrine."
+    },
+    {
+      "prompt": "How is 年寄⁠り read?",
+      "options": [
+        "ねんより",
+        "としよせ",
+        "としより",
+        "ねんきり"
+      ],
+      "correct": "としより",
+      "explanation": "年寄⁠り is read としより."
+    },
+    {
+      "prompt": "Review (lesson 1): complete <ruby>知<rt>し</rt></ruby>っている＿＿、<ruby>教<rt>おし</rt></ruby>えてくれない。",
+      "options": [
+        "にしても",
+        "にせよ",
+        "にしろ",
+        "くせに"
+      ],
+      "correct": "くせに",
+      "explanation": "Critical even though: くせに."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>忙<rt>いそが</rt></ruby>しかったにしても、<ruby>電話<rt>でんわ</rt></ruby>ぐらいできたはずだ。",
+      "options": [
+        "Even if you were busy, you could have called.",
+        "You were too busy to call.",
+        "You called because you were busy.",
+        "I was too busy to answer."
+      ],
+      "correct": "Even if you were busy, you could have called.",
+      "explanation": "にしても: even granting that."
+    },
+    {
+      "prompt": "Which word means \"to stop by\"?",
+      "options": [
+        "<ruby>祝<rt>いわ</rt></ruby>う",
+        "<ruby>寄<rt>よ</rt></ruby>る",
+        "<ruby>座<rt>すわ</rt></ruby>る",
+        "<ruby>御飯<rt>ごはん</rt></ruby>"
+      ],
+      "correct": "<ruby>寄<rt>よ</rt></ruby>る",
+      "explanation": "<ruby>寄<rt>よ</rt></ruby>る: to stop by."
+    },
+    {
+      "prompt": "Read: <ruby>電車<rt>でんしゃ</rt></ruby>にしろバスにしろ、<ruby>一時間<rt>いちじかん</rt></ruby>はかかる。",
+      "options": [
+        "The train is an hour faster.",
+        "Only the bus takes an hour.",
+        "Train or bus, it takes an hour.",
+        "Neither train nor bus goes there."
+      ],
+      "correct": "Train or bus, it takes an hour.",
+      "explanation": "AにしろBにしろ: whether A or B."
+    },
+    {
+      "prompt": "Read: <ruby>電車<rt>でんしゃ</rt></ruby>でお<ruby>年寄<rt>としよ</rt></ruby>りに<ruby>座席<rt>ざせき</rt></ruby>をゆずった。",
+      "options": [
+        "An elderly person gave me a seat.",
+        "I sat in an elderly person's seat.",
+        "There were no seats on the train.",
+        "I gave up my seat to an elderly person."
+      ],
+      "correct": "I gave up my seat to an elderly person.",
+      "explanation": "<ruby>座席<rt>ざせき</rt></ruby>: seat; <ruby>年寄<rt>としよ</rt></ruby>り: elderly person."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-7-although"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

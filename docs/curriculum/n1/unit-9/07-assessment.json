@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n1-unit-9-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "zuni-wa-okanai",
+      "prompt": "Complete: この<ruby>映画<rt>えいが</rt></ruby>は<ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>を<ruby>感動<rt>かんどう</rt></ruby>させずには＿＿。",
+      "options": [
+        "いられない",
+        "おかない",
+        "すまない",
+        "ならない"
+      ],
+      "correctIndex": 1,
+      "explanation": "Will surely: ずにはおかない."
+    },
+    {
+      "id": "naide-wa-okanai",
+      "prompt": "Complete: <ruby>犯人<rt>はんにん</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけないでは＿＿。",
+      "options": [
+        "いない",
+        "すまない",
+        "なかった",
+        "おかない"
+      ],
+      "correctIndex": 3,
+      "explanation": "Determination: ないではおかない."
+    },
+    {
+      "id": "yogi-naku-sareru",
+      "prompt": "Complete: <ruby>台風<rt>たいふう</rt></ruby>のため、<ruby>大会<rt>たいかい</rt></ruby>は<ruby>中止<rt>ちゅうし</rt></ruby>をよぎなく＿＿。",
+      "options": [
+        "された",
+        "させた",
+        "した",
+        "なった"
+      ],
+      "correctIndex": 0,
+      "explanation": "Be forced to: をよぎなくされる."
+    },
+    {
+      "id": "yogi-naku-saseru",
+      "prompt": "Complete: <ruby>不況<rt>ふきょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くの<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>倒産<rt>とうさん</rt></ruby>をよぎなく＿＿。",
+      "options": [
+        "された",
+        "なった",
+        "させた",
+        "できた"
+      ],
+      "correctIndex": 2,
+      "explanation": "Force to: をよぎなくさせる."
+    },
+    {
+      "id": "made-da",
+      "prompt": "Complete: バスがなければ、<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>る＿＿。",
+      "options": [
+        "までもない",
+        "ずにはおかない",
+        "ものを",
+        "までだ"
+      ],
+      "correctIndex": 3,
+      "explanation": "I'll just: までだ."
+    },
+    {
+      "id": "sore-made-da",
+      "prompt": "Complete: <ruby>死<rt>し</rt></ruby>んでしまえば＿＿。",
+      "options": [
+        "それほどだ",
+        "それまでだ",
+        "それだけだ",
+        "そればかりだ"
+      ],
+      "correctIndex": 1,
+      "explanation": "That's the end of it: ばそれまでだ."
+    },
+    {
+      "id": "ta-made-da",
+      "prompt": "What does <ruby>思<rt>おも</rt></ruby>ったことを<ruby>述<rt>の</rt></ruby>べたまでです mean?",
+      "options": [
+        "I only said what I thought.",
+        "I won't say what I think.",
+        "I'll say it later.",
+        "I forgot what I thought."
+      ],
+      "correctIndex": 0,
+      "explanation": "V-た + までだ: only did."
+    },
+    {
+      "id": "mai",
+      "prompt": "Complete: もう<ruby>二度<rt>にど</rt></ruby>とあの<ruby>店<rt>みせ</rt></ruby>には<ruby>行<rt>い</rt></ruby>く＿＿。",
+      "options": [
+        "まいし",
+        "ものを",
+        "まい",
+        "までだ"
+      ],
+      "correctIndex": 2,
+      "explanation": "I won't: まい."
+    },
+    {
+      "id": "de-wa-arumaishi",
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どもでは＿＿、<ruby>自分<rt>じぶん</rt></ruby>でやりなさい。",
+      "options": [
+        "あるまい",
+        "あるまいし",
+        "あるものを",
+        "あるまで"
+      ],
+      "correctIndex": 1,
+      "explanation": "It's not as if: ではあるまいし."
+    },
+    {
+      "id": "mono-wo",
+      "prompt": "Complete: <ruby>言<rt>い</rt></ruby>ってくれれば<ruby>手伝<rt>てつだ</rt></ruby>った＿＿。",
+      "options": [
+        "までだ",
+        "まい",
+        "ものとする",
+        "ものを"
+      ],
+      "correctIndex": 3,
+      "explanation": "If only: ものを."
+    },
+    {
+      "id": "te-yamanai",
+      "prompt": "Complete: <ruby>皆様<rt>みなさま</rt></ruby>のご<ruby>健康<rt>けんこう</rt></ruby>を<ruby>願<rt>ねが</rt></ruby>って＿＿。",
+      "options": [
+        "おきません",
+        "すみません",
+        "やみません",
+        "なりません"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wish deeply: てやまない."
+    },
+    {
+      "id": "vocab-chosha",
+      "prompt": "Which word means \"author\"?",
+      "options": [
+        "<ruby>著者<rt>ちょしゃ</rt></ruby>",
+        "<ruby>編集<rt>へんしゅう</rt></ruby>",
+        "<ruby>出版<rt>しゅっぱん</rt></ruby>",
+        "<ruby>製品<rt>せいひん</rt></ruby>"
+      ],
+      "correctIndex": 0,
+      "explanation": "<ruby>著者<rt>ちょしゃ</rt></ruby>: author."
+    },
+    {
+      "id": "vocab-kougai",
+      "prompt": "Which word means \"suburbs\"?",
+      "options": [
+        "<ruby>商店街<rt>しょうてんがい</rt></ruby>",
+        "<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>",
+        "<ruby>往復<rt>おうふく</rt></ruby>",
+        "<ruby>郊外<rt>こうがい</rt></ruby>"
+      ],
+      "correctIndex": 3,
+      "explanation": "<ruby>郊外<rt>こうがい</rt></ruby>: suburbs."
+    },
+    {
+      "id": "kanji-nattoku",
+      "prompt": "How is 納得⁠ read?",
+      "options": [
+        "のうとく",
+        "なっとく",
+        "なとく",
+        "なっどく"
+      ],
+      "correctIndex": 1,
+      "explanation": "納得⁠ is read なっとく."
+    },
+    {
+      "id": "kanji-higai",
+      "prompt": "How is 被害⁠ read?",
+      "options": [
+        "ひかい",
+        "びがい",
+        "ひがい",
+        "ひけい"
+      ],
+      "correctIndex": 2,
+      "explanation": "被害⁠ is read ひがい."
+    }
+  ]
+}

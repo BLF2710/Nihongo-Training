@@ -1,0 +1,506 @@
+{
+  "id": "japanese-n2-unit-9-used-to",
+  "slug": "n2-unit-9-used-to",
+  "unit": "Japanese N2 Unit 9",
+  "unit_number": 9,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "We Used to Play in the Fields",
+  "title_jp": "〜ものだ",
+  "objectives": [
+    "I can say what I used to do and what moves me.",
+    "Look back fondly with V-たものだ",
+    "State how things are with ものだ, and say something moves you with ものがある",
+    "Talk about rice fields, fields, woods, forests, grass and insects"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>田<rt>た</rt></ruby>んぼ",
+      "",
+      "rice field"
+    ],
+    [
+      "<ruby>水田<rt>すいでん</rt></ruby>",
+      "",
+      "paddy field"
+    ],
+    [
+      "<ruby>野菜<rt>やさい</rt></ruby>",
+      "",
+      "vegetable"
+    ],
+    [
+      "<ruby>野原<rt>のはら</rt></ruby>",
+      "",
+      "field, meadow"
+    ],
+    [
+      "<ruby>林<rt>はやし</rt></ruby>",
+      "",
+      "wood, grove"
+    ],
+    [
+      "<ruby>森<rt>もり</rt></ruby>",
+      "",
+      "forest"
+    ],
+    [
+      "<ruby>森林<rt>しんりん</rt></ruby>",
+      "",
+      "forest, woodland"
+    ],
+    [
+      "<ruby>草<rt>くさ</rt></ruby>",
+      "",
+      "grass"
+    ],
+    [
+      "<ruby>草原<rt>そうげん</rt></ruby>",
+      "",
+      "grassland"
+    ],
+    [
+      "<ruby>虫<rt>むし</rt></ruby>",
+      "",
+      "insect, bug"
+    ],
+    [
+      "〜たものだ",
+      "",
+      "used to (fondly)"
+    ],
+    [
+      "〜ものがある",
+      "",
+      "there is something …"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "田んぼ",
+      "word_reading": "たんぼ"
+    },
+    {
+      "word_japanese": "水田",
+      "word_reading": "すいでん"
+    },
+    {
+      "word_japanese": "野菜",
+      "word_reading": "やさい"
+    },
+    {
+      "word_japanese": "野原",
+      "word_reading": "のはら"
+    },
+    {
+      "word_japanese": "林",
+      "word_reading": "はやし"
+    },
+    {
+      "word_japanese": "森",
+      "word_reading": "もり"
+    },
+    {
+      "word_japanese": "森林",
+      "word_reading": "しんりん"
+    },
+    {
+      "word_japanese": "草",
+      "word_reading": "くさ"
+    },
+    {
+      "word_japanese": "草原",
+      "word_reading": "そうげん"
+    },
+    {
+      "word_japanese": "虫",
+      "word_reading": "むし"
+    }
+  ],
+  "concept": {
+    "title": "Looking back",
+    "text": "V-た + ものだ looks back fondly at what you often did:\n<ruby>子<rt>こ</rt></ruby>どものころ、よく<ruby>田<rt>た</rt></ruby>んぼで<ruby>遊<rt>あそ</rt></ruby>んだものだ。 As a child I used to play in the rice fields.\nCompare よく〜した, which is just a fact.\n\nPlain form + ものだ also states how things naturally are, or how people should behave:\n<ruby>時間<rt>じかん</rt></ruby>がたつのは<ruby>早<rt>はや</rt></ruby>いものだ。 Time really flies.\n\nN / plain form + ものがある says something has a quality that moves you:\n<ruby>彼<rt>かれ</rt></ruby>の<ruby>歌<rt>うた</rt></ruby>には<ruby>心<rt>こころ</rt></ruby>にひびくものがある。",
+    "examples": [
+      "<ruby>学生<rt>がくせい</rt></ruby>のころは、<ruby>夜<rt>よる</rt></ruby><ruby>遅<rt>おそ</rt></ruby>くまで<ruby>友<rt>とも</rt></ruby>だちと<ruby>話<rt>はな</rt></ruby>したものだ。",
+      "<ruby>人<rt>ひと</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちは<ruby>変<rt>か</rt></ruby>わるものだ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Used to: 〜たものだ",
+      "pattern": "V-た + ものだ",
+      "explanation": "Fond memories of repeated past actions.",
+      "examples": [
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どものころ、よく<ruby>田<rt>た</rt></ruby>んぼで<ruby>遊<rt>あそ</rt></ruby>んだものだ。",
+          "romaji": "",
+          "meaning": "As a child I used to play in the rice fields."
+        },
+        {
+          "japanese": "<ruby>夏<rt>なつ</rt></ruby>は<ruby>森<rt>もり</rt></ruby>で<ruby>虫<rt>むし</rt></ruby>を<ruby>捕<rt>と</rt></ruby>ったものだ。",
+          "romaji": "",
+          "meaning": "In summer we used to catch insects in the forest."
+        },
+        {
+          "japanese": "<ruby>学生<rt>がくせい</rt></ruby>のころは、<ruby>夜<rt>よる</rt></ruby><ruby>遅<rt>おそ</rt></ruby>くまで<ruby>友<rt>とも</rt></ruby>だちと<ruby>話<rt>はな</rt></ruby>したものだ。",
+          "romaji": "",
+          "meaning": "As students we used to talk with friends late into the night."
+        },
+        {
+          "japanese": "<ruby>昔<rt>むかし</rt></ruby>はこの<ruby>野原<rt>のはら</rt></ruby>で、よくたこを<ruby>上<rt>あ</rt></ruby>げたものだ。",
+          "romaji": "",
+          "meaning": "We used to fly kites in this field."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "That's how it is / something to it: 〜ものだ・〜ものがある",
+      "pattern": "plain form + ものだ; N / plain form + ものがある",
+      "explanation": "ものだ: a general truth or social rule. ものがある: something about it strikes you.",
+      "examples": [
+        {
+          "japanese": "<ruby>時間<rt>じかん</rt></ruby>がたつのは<ruby>早<rt>はや</rt></ruby>いものだ。",
+          "romaji": "",
+          "meaning": "Time really flies."
+        },
+        {
+          "japanese": "<ruby>人<rt>ひと</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちは<ruby>変<rt>か</rt></ruby>わるものだ。",
+          "romaji": "",
+          "meaning": "People's feelings change; that's how it is."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>歌<rt>うた</rt></ruby>には<ruby>心<rt>こころ</rt></ruby>にひびくものがある。",
+          "romaji": "",
+          "meaning": "There's something about his songs that touches the heart."
+        },
+        {
+          "japanese": "この<ruby>草原<rt>そうげん</rt></ruby>の<ruby>景色<rt>けしき</rt></ruby>には、<ruby>言葉<rt>ことば</rt></ruby>にできないものがある。",
+          "romaji": "",
+          "meaning": "This grassland has something words can't describe."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>祖母<rt>そぼ</rt></ruby>のはたけで<ruby>野菜<rt>やさい</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てている。",
+      "We grow vegetables in my grandmother's field."
+    ],
+    [
+      "<ruby>家<rt>いえ</rt></ruby>のうらに<ruby>小<rt>ちい</rt></ruby>さな<ruby>林<rt>はやし</rt></ruby>がある。",
+      "There's a little wood behind the house."
+    ],
+    [
+      "<ruby>日本<rt>にほん</rt></ruby>の<ruby>国土<rt>こくど</rt></ruby>の<ruby>三分<rt>さんぶん</rt></ruby>の<ruby>二<rt>に</rt></ruby>は<ruby>森林<rt>しんりん</rt></ruby>だ。",
+      "Two thirds of Japan's land is forest."
+    ],
+    [
+      "にわの<ruby>草<rt>くさ</rt></ruby>を<ruby>取<rt>と</rt></ruby>るのは<ruby>大変<rt>たいへん</rt></ruby>だ。",
+      "Weeding the garden is hard work."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "この<ruby>辺<rt>へん</rt></ruby>、<ruby>昔<rt>むかし</rt></ruby>は<ruby>田<rt>た</rt></ruby>んぼばかりだったんだって。",
+      "ゆき",
+      "うん、<ruby>祖父<rt>そふ</rt></ruby>もよくここで<ruby>遊<rt>あそ</rt></ruby>んだものだって<ruby>言<rt>い</rt></ruby>ってた。"
+    ],
+    [
+      "アナ",
+      "<ruby>時間<rt>じかん</rt></ruby>がたつのは<ruby>早<rt>はや</rt></ruby>いですね。",
+      "たなか",
+      "<ruby>本当<rt>ほんとう</rt></ruby>に。もう<ruby>一年<rt>いちねん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わるなんて、<ruby>早<rt>はや</rt></ruby>いものですね。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>森<rt>もり</rt></ruby>、<ruby>虫<rt>むし</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いね。",
+      "リー",
+      "<ruby>子<rt>こ</rt></ruby>どものころは、<ruby>毎日<rt>まいにち</rt></ruby><ruby>虫<rt>むし</rt></ruby>を<ruby>捕<rt>と</rt></ruby>りに<ruby>行<rt>い</rt></ruby>ったものだよ。"
+    ],
+    [
+      "けん",
+      "あの<ruby>画家<rt>がか</rt></ruby>の<ruby>絵<rt>え</rt></ruby>、どう<ruby>思<rt>おも</rt></ruby>う？",
+      "ゆき",
+      "<ruby>草原<rt>そうげん</rt></ruby>の<ruby>絵<rt>え</rt></ruby>には、<ruby>心<rt>こころ</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かすものがあるね。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "田",
+      "onyomi": [
+        "デン"
+      ],
+      "kunyomi": [
+        "た"
+      ],
+      "meaning_en": "rice field",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "田んぼ",
+          "reading": "たんぼ",
+          "en": "rice field"
+        },
+        {
+          "word": "水田",
+          "reading": "すいでん",
+          "en": "paddy field"
+        }
+      ],
+      "mnemonic": "A field divided into four plots."
+    },
+    {
+      "char": "野",
+      "onyomi": [
+        "ヤ",
+        "ショ"
+      ],
+      "kunyomi": [
+        "の",
+        "の-"
+      ],
+      "meaning_en": "field, plain",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "野菜",
+          "reading": "やさい",
+          "en": "vegetable"
+        },
+        {
+          "word": "野原",
+          "reading": "のはら",
+          "en": "meadow"
+        }
+      ],
+      "mnemonic": "Land (里) given (予) to farming."
+    },
+    {
+      "char": "林",
+      "onyomi": [
+        "リン"
+      ],
+      "kunyomi": [
+        "はやし"
+      ],
+      "meaning_en": "wood, grove",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "林",
+          "reading": "はやし",
+          "en": "wood"
+        },
+        {
+          "word": "森林",
+          "reading": "しんりん",
+          "en": "forest"
+        }
+      ],
+      "mnemonic": "Two trees (木木): a small wood."
+    },
+    {
+      "char": "森",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "もり"
+      ],
+      "meaning_en": "forest",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "森",
+          "reading": "もり",
+          "en": "forest"
+        },
+        {
+          "word": "森林",
+          "reading": "しんりん",
+          "en": "woodland"
+        }
+      ],
+      "mnemonic": "Three trees (木木木): a forest."
+    },
+    {
+      "char": "草",
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "くさ",
+        "くさ-",
+        "-ぐさ"
+      ],
+      "meaning_en": "grass",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "草",
+          "reading": "くさ",
+          "en": "grass"
+        },
+        {
+          "word": "草原",
+          "reading": "そうげん",
+          "en": "grassland"
+        }
+      ],
+      "mnemonic": "Grass (艹) that springs up early (早)."
+    },
+    {
+      "char": "虫",
+      "onyomi": [
+        "チュウ",
+        "キ"
+      ],
+      "kunyomi": [
+        "むし"
+      ],
+      "meaning_en": "insect",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "虫",
+          "reading": "むし",
+          "en": "insect"
+        },
+        {
+          "word": "弱虫",
+          "reading": "よわむし",
+          "en": "coward"
+        }
+      ],
+      "mnemonic": "A snake or worm with a big head."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どものころ、よく<ruby>田<rt>た</rt></ruby>んぼで<ruby>遊<rt>あそ</rt></ruby>んだ＿＿。",
+      "options": [
+        "ことだ",
+        "ものだ",
+        "とか",
+        "ものなら"
+      ],
+      "correct": "ものだ",
+      "explanation": "Used to (fondly): V-たものだ."
+    },
+    {
+      "prompt": "Complete: <ruby>時間<rt>じかん</rt></ruby>がたつのは<ruby>早<rt>はや</rt></ruby>い＿＿。",
+      "options": [
+        "ものがある",
+        "とのことだ",
+        "ものだ",
+        "ことはない"
+      ],
+      "correct": "ものだ",
+      "explanation": "How things are: ものだ."
+    },
+    {
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>の<ruby>歌<rt>うた</rt></ruby>には<ruby>心<rt>こころ</rt></ruby>にひびく＿＿。",
+      "options": [
+        "ものだ",
+        "ことだ",
+        "とか",
+        "ものがある"
+      ],
+      "correct": "ものがある",
+      "explanation": "Something moves you: ものがある."
+    },
+    {
+      "prompt": "Which word means \"forest, woodland\"?",
+      "options": [
+        "<ruby>森林<rt>しんりん</rt></ruby>",
+        "<ruby>野原<rt>のはら</rt></ruby>",
+        "<ruby>水田<rt>すいでん</rt></ruby>",
+        "<ruby>草原<rt>そうげん</rt></ruby>"
+      ],
+      "correct": "<ruby>森林<rt>しんりん</rt></ruby>",
+      "explanation": "<ruby>森林<rt>しんりん</rt></ruby>: forest."
+    },
+    {
+      "prompt": "How is 野菜⁠ read?",
+      "options": [
+        "のさい",
+        "やさい",
+        "やな",
+        "のな"
+      ],
+      "correct": "やさい",
+      "explanation": "野菜⁠ is read やさい."
+    },
+    {
+      "prompt": "Review (Unit 8): complete <ruby>本日<rt>ほんじつ</rt></ruby>を＿＿<ruby>閉店<rt>へいてん</rt></ruby>いたします。",
+      "options": [
+        "ものだ",
+        "ものがある",
+        "もって",
+        "とか"
+      ],
+      "correct": "もって",
+      "explanation": "As of: をもって."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>夏<rt>なつ</rt></ruby>は<ruby>森<rt>もり</rt></ruby>で<ruby>虫<rt>むし</rt></ruby>を<ruby>捕<rt>と</rt></ruby>ったものだ。",
+      "options": [
+        "We're going to catch insects this summer.",
+        "Insects caught us in the forest.",
+        "We never went to the forest.",
+        "In summer we used to catch insects in the forest."
+      ],
+      "correct": "In summer we used to catch insects in the forest.",
+      "explanation": "V-たものだ: used to."
+    },
+    {
+      "prompt": "Which word means \"grass\"?",
+      "options": [
+        "<ruby>草<rt>くさ</rt></ruby>",
+        "<ruby>虫<rt>むし</rt></ruby>",
+        "<ruby>林<rt>はやし</rt></ruby>",
+        "<ruby>森<rt>もり</rt></ruby>"
+      ],
+      "correct": "<ruby>草<rt>くさ</rt></ruby>",
+      "explanation": "<ruby>草<rt>くさ</rt></ruby>: grass."
+    },
+    {
+      "prompt": "Read: <ruby>人<rt>ひと</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちは<ruby>変<rt>か</rt></ruby>わるものだ。",
+      "options": [
+        "People must not change their feelings.",
+        "People's feelings naturally change.",
+        "I changed someone's feelings.",
+        "Feelings never change."
+      ],
+      "correct": "People's feelings naturally change.",
+      "explanation": "ものだ: how things are."
+    },
+    {
+      "prompt": "Read: <ruby>家<rt>いえ</rt></ruby>のうらに<ruby>小<rt>ちい</rt></ruby>さな<ruby>林<rt>はやし</rt></ruby>がある。",
+      "options": [
+        "There's a big forest in front of the house.",
+        "There's a small field behind the house.",
+        "There's a small wood behind the house.",
+        "The house is in a forest."
+      ],
+      "correct": "There's a small wood behind the house.",
+      "explanation": "<ruby>林<rt>はやし</rt></ruby>: wood."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-8-notices"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

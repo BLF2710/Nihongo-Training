@@ -1,0 +1,508 @@
+{
+  "id": "japanese-n2-unit-4-not-only",
+  "slug": "n2-unit-4-not-only",
+  "unit": "Japanese N2 Unit 4",
+  "unit_number": 4,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "Not Only Cheap",
+  "title_jp": "〜ばかりか・〜のみならず",
+  "objectives": [
+    "I can say \"not only … but also\" in a formal way.",
+    "Add a second, stronger point with 〜ばかりか",
+    "Use the formal 〜のみならず",
+    "Talk about rice, wheat, salt, flour and alcohol"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>米<rt>こめ</rt></ruby>",
+      "",
+      "rice (uncooked)"
+    ],
+    [
+      "<ruby>新米<rt>しんまい</rt></ruby>",
+      "",
+      "new rice; newcomer"
+    ],
+    [
+      "<ruby>麦<rt>むぎ</rt></ruby>",
+      "",
+      "wheat, barley"
+    ],
+    [
+      "<ruby>小麦粉<rt>こむぎこ</rt></ruby>",
+      "",
+      "flour"
+    ],
+    [
+      "<ruby>菜<rt>な</rt></ruby>の<ruby>花<rt>はな</rt></ruby>",
+      "",
+      "rape blossoms"
+    ],
+    [
+      "<ruby>塩<rt>しお</rt></ruby>",
+      "",
+      "salt"
+    ],
+    [
+      "<ruby>粉<rt>こな</rt></ruby>",
+      "",
+      "powder"
+    ],
+    [
+      "<ruby>酒<rt>さけ</rt></ruby>",
+      "",
+      "sake; alcohol"
+    ],
+    [
+      "<ruby>日本酒<rt>にほんしゅ</rt></ruby>",
+      "",
+      "Japanese sake"
+    ],
+    [
+      "<ruby>居酒屋<rt>いざかや</rt></ruby>",
+      "",
+      "izakaya, Japanese pub"
+    ],
+    [
+      "〜ばかりか",
+      "",
+      "not only"
+    ],
+    [
+      "〜のみならず",
+      "",
+      "not only (formal)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "米",
+      "word_reading": "こめ"
+    },
+    {
+      "word_japanese": "新米",
+      "word_reading": "しんまい"
+    },
+    {
+      "word_japanese": "麦",
+      "word_reading": "むぎ"
+    },
+    {
+      "word_japanese": "小麦粉",
+      "word_reading": "こむぎこ"
+    },
+    {
+      "word_japanese": "菜の花",
+      "word_reading": "なのはな"
+    },
+    {
+      "word_japanese": "塩",
+      "word_reading": "しお"
+    },
+    {
+      "word_japanese": "粉",
+      "word_reading": "こな"
+    },
+    {
+      "word_japanese": "酒",
+      "word_reading": "さけ"
+    },
+    {
+      "word_japanese": "日本酒",
+      "word_reading": "にほんしゅ"
+    },
+    {
+      "word_japanese": "居酒屋",
+      "word_reading": "いざかや"
+    }
+  ],
+  "concept": {
+    "title": "Not only … but also",
+    "text": "N / plain form + ばかりか adds a second, often more surprising point, with も:\nこの<ruby>店<rt>みせ</rt></ruby>は<ruby>安<rt>やす</rt></ruby>いばかりか、<ruby>味<rt>あじ</rt></ruby>もいい。 This shop isn't just cheap: the food is good too.\n\nのみならず is the formal, written version:\nこの<ruby>問題<rt>もんだい</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>のみならず、<ruby>世界<rt>せかい</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>だ。\n\nN3's だけでなく is the everyday version.",
+    "examples": [
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>英語<rt>えいご</rt></ruby>ばかりか、<ruby>中国語<rt>ちゅうごくご</rt></ruby>も<ruby>話<rt>はな</rt></ruby>せる。",
+      "<ruby>若者<rt>わかもの</rt></ruby>のみならず、おとしよりにも<ruby>人気<rt>にんき</rt></ruby>がある。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Not only: 〜ばかりか",
+      "pattern": "N / plain form (な-adj な) + ばかりか、〜も",
+      "explanation": "The second point goes further than the first. It can be good or bad.",
+      "examples": [
+        {
+          "japanese": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>安<rt>やす</rt></ruby>いばかりか、<ruby>味<rt>あじ</rt></ruby>もいい。",
+          "romaji": "",
+          "meaning": "This shop isn't just cheap: the food is good as well."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>英語<rt>えいご</rt></ruby>ばかりか、<ruby>中国語<rt>ちゅうごくご</rt></ruby>も<ruby>話<rt>はな</rt></ruby>せる。",
+          "romaji": "",
+          "meaning": "He speaks not only English but Chinese too."
+        },
+        {
+          "japanese": "<ruby>雨<rt>あめ</rt></ruby>ばかりか、<ruby>風<rt>かぜ</rt></ruby>も<ruby>強<rt>つよ</rt></ruby>くなってきた。",
+          "romaji": "",
+          "meaning": "Not only is it raining, the wind is getting stronger too."
+        },
+        {
+          "japanese": "<ruby>宿題<rt>しゅくだい</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れたばかりか、きょうかしょも<ruby>持<rt>も</rt></ruby>ってこなかった。",
+          "romaji": "",
+          "meaning": "He not only forgot his homework but didn't bring his textbook either."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Not only (formal): 〜のみならず",
+      "pattern": "N / plain form + のみならず、〜も",
+      "explanation": "The written version, typical of reports and speeches.",
+      "examples": [
+        {
+          "japanese": "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>のみならず、<ruby>世界<rt>せかい</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "This is not only Japan's problem but the world's."
+        },
+        {
+          "japanese": "<ruby>米<rt>こめ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>のみならず、<ruby>小麦粉<rt>こむぎこ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>も<ruby>上<rt>あ</rt></ruby>がっている。",
+          "romaji": "",
+          "meaning": "Not only rice but flour prices are rising too."
+        },
+        {
+          "japanese": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>歌<rt>うた</rt></ruby>のみならず、ダンスも<ruby>上手<rt>じょうず</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "She is good not only at singing but at dancing too."
+        },
+        {
+          "japanese": "<ruby>若者<rt>わかもの</rt></ruby>のみならず、おとしよりにも<ruby>人気<rt>にんき</rt></ruby>がある。",
+          "romaji": "",
+          "meaning": "It is popular not only with young people but with the elderly too."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>今年<rt>ことし</rt></ruby>の<ruby>新米<rt>しんまい</rt></ruby>はとてもおいしい。",
+      "This year's new rice is delicious."
+    ],
+    [
+      "<ruby>小麦粉<rt>こむぎこ</rt></ruby>と<ruby>塩<rt>しお</rt></ruby>と<ruby>水<rt>みず</rt></ruby>でパンを<ruby>作<rt>つく</rt></ruby>った。",
+      "I made bread from flour, salt and water."
+    ],
+    [
+      "<ruby>春<rt>はる</rt></ruby>になると、<ruby>川<rt>かわ</rt></ruby>のそばに<ruby>菜<rt>な</rt></ruby>の<ruby>花<rt>はな</rt></ruby>がさく。",
+      "In spring, rape blossoms bloom by the river."
+    ],
+    [
+      "<ruby>仕事<rt>しごと</rt></ruby>のあと、どうりょうと<ruby>居酒屋<rt>いざかや</rt></ruby>で<ruby>日本酒<rt>にほんしゅ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んだ。",
+      "After work I drank sake with colleagues at an izakaya."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>居酒屋<rt>いざかや</rt></ruby>、どう？",
+      "ゆき",
+      "<ruby>安<rt>やす</rt></ruby>いばかりか、<ruby>料理<rt>りょうり</rt></ruby>もすごくおいしいよ。"
+    ],
+    [
+      "アナ",
+      "このパン、<ruby>何<rt>なに</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ったんですか。",
+      "たなか",
+      "<ruby>麦<rt>むぎ</rt></ruby>の<ruby>粉<rt>こな</rt></ruby>と、<ruby>少<rt>すこ</rt></ruby>しの<ruby>塩<rt>しお</rt></ruby>だけです。"
+    ],
+    [
+      "<ruby>記者<rt>きしゃ</rt></ruby>",
+      "<ruby>値上<rt>ねあ</rt></ruby>げについてどう<ruby>思<rt>おも</rt></ruby>いますか。",
+      "<ruby>店長<rt>てんちょう</rt></ruby>",
+      "<ruby>米<rt>こめ</rt></ruby>のみならず、<ruby>多<rt>おお</rt></ruby>くの<ruby>食品<rt>しょくひん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなっていて、<ruby>困<rt>こま</rt></ruby>っています。"
+    ],
+    [
+      "マイ",
+      "<ruby>新<rt>あたら</rt></ruby>しい<ruby>部長<rt>ぶちょう</rt></ruby>、どんな<ruby>人<rt>ひと</rt></ruby>？",
+      "リー",
+      "<ruby>仕事<rt>しごと</rt></ruby>ができるばかりか、とても<ruby>優<rt>やさ</rt></ruby>しい<ruby>人<rt>ひと</rt></ruby>だよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "米",
+      "onyomi": [
+        "ベイ",
+        "マイ",
+        "メエトル"
+      ],
+      "kunyomi": [
+        "こめ",
+        "よね"
+      ],
+      "meaning_en": "rice; America",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "米",
+          "reading": "こめ",
+          "en": "rice"
+        },
+        {
+          "word": "新米",
+          "reading": "しんまい",
+          "en": "new rice; newcomer"
+        }
+      ],
+      "mnemonic": "Grains of rice scattered around a stalk."
+    },
+    {
+      "char": "麦",
+      "onyomi": [
+        "バク"
+      ],
+      "kunyomi": [
+        "むぎ"
+      ],
+      "meaning_en": "wheat, barley",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "麦",
+          "reading": "むぎ",
+          "en": "wheat"
+        },
+        {
+          "word": "小麦粉",
+          "reading": "こむぎこ",
+          "en": "flour"
+        }
+      ],
+      "mnemonic": "Ears of grain above a walking foot."
+    },
+    {
+      "char": "菜",
+      "onyomi": [
+        "サイ"
+      ],
+      "kunyomi": [
+        "な"
+      ],
+      "meaning_en": "vegetable, greens",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "野菜",
+          "reading": "やさい",
+          "en": "vegetables"
+        },
+        {
+          "word": "菜の花",
+          "reading": "なのはな",
+          "en": "rape blossoms"
+        }
+      ],
+      "mnemonic": "Plants (艹) picked by hand (采)."
+    },
+    {
+      "char": "塩",
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "しお"
+      ],
+      "meaning_en": "salt",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "塩",
+          "reading": "しお",
+          "en": "salt"
+        },
+        {
+          "word": "食塩",
+          "reading": "しょくえん",
+          "en": "table salt"
+        }
+      ],
+      "mnemonic": "Earth (土) and a dish (皿) of salt from the sea."
+    },
+    {
+      "char": "粉",
+      "onyomi": [
+        "フン"
+      ],
+      "kunyomi": [
+        "デシメートル",
+        "こ",
+        "こな"
+      ],
+      "meaning_en": "powder",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "粉",
+          "reading": "こな",
+          "en": "powder"
+        },
+        {
+          "word": "小麦粉",
+          "reading": "こむぎこ",
+          "en": "flour"
+        }
+      ],
+      "mnemonic": "Rice (米) divided (分) into dust."
+    },
+    {
+      "char": "酒",
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "さけ",
+        "さか-"
+      ],
+      "meaning_en": "alcohol, sake",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "酒",
+          "reading": "さけ",
+          "en": "sake"
+        },
+        {
+          "word": "居酒屋",
+          "reading": "いざかや",
+          "en": "izakaya"
+        }
+      ],
+      "mnemonic": "Liquid (氵) in a jar (酉)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: この<ruby>店<rt>みせ</rt></ruby>は<ruby>安<rt>やす</rt></ruby>い＿＿、<ruby>味<rt>あじ</rt></ruby>もいい。",
+      "options": [
+        "にすぎず",
+        "あまり",
+        "ばかりに",
+        "ばかりか"
+      ],
+      "correct": "ばかりか",
+      "explanation": "Not only: ばかりか."
+    },
+    {
+      "prompt": "Complete: この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>＿＿、<ruby>世界<rt>せかい</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>だ。",
+      "options": [
+        "のみならず",
+        "にすぎず",
+        "どころか",
+        "に<ruby>限<rt>かぎ</rt></ruby>って"
+      ],
+      "correct": "のみならず",
+      "explanation": "Formal not only: のみならず."
+    },
+    {
+      "prompt": "Which particle usually follows the second point?",
+      "options": [
+        "を",
+        "も",
+        "が",
+        "は"
+      ],
+      "correct": "も",
+      "explanation": "ばかりか / のみならず …も."
+    },
+    {
+      "prompt": "Which word means \"flour\"?",
+      "options": [
+        "<ruby>新米<rt>しんまい</rt></ruby>",
+        "<ruby>日本酒<rt>にほんしゅ</rt></ruby>",
+        "<ruby>小麦粉<rt>こむぎこ</rt></ruby>",
+        "<ruby>菜<rt>な</rt></ruby>の<ruby>花<rt>はな</rt></ruby>"
+      ],
+      "correct": "<ruby>小麦粉<rt>こむぎこ</rt></ruby>",
+      "explanation": "<ruby>小麦粉<rt>こむぎこ</rt></ruby>: flour."
+    },
+    {
+      "prompt": "How is 居酒屋⁠ read?",
+      "options": [
+        "いさかや",
+        "きょしゅや",
+        "いざけや",
+        "いざかや"
+      ],
+      "correct": "いざかや",
+      "explanation": "居酒屋⁠ is read いざかや."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>会<rt>あ</rt></ruby>いたくて＿＿。",
+      "options": [
+        "たまらない",
+        "すぎない",
+        "のみならない",
+        "ばかりない"
+      ],
+      "correct": "たまらない",
+      "explanation": "Unbearably: てたまらない."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>宿題<rt>しゅくだい</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れたばかりか、きょうかしょも<ruby>持<rt>も</rt></ruby>ってこなかった。",
+      "options": [
+        "He forgot only his homework.",
+        "He forgot his homework and his textbook as well.",
+        "He brought his textbook instead of homework.",
+        "He remembered both."
+      ],
+      "correct": "He forgot his homework and his textbook as well.",
+      "explanation": "ばかりか …も: not only … but also."
+    },
+    {
+      "prompt": "Which word can mean \"newcomer\"?",
+      "options": [
+        "<ruby>新聞<rt>しんぶん</rt></ruby>",
+        "<ruby>新人<rt>しんじん</rt></ruby>",
+        "<ruby>新米<rt>しんまい</rt></ruby>",
+        "<ruby>新年<rt>しんねん</rt></ruby>"
+      ],
+      "correct": "<ruby>新米<rt>しんまい</rt></ruby>",
+      "explanation": "<ruby>新米<rt>しんまい</rt></ruby>: new rice; a newcomer."
+    },
+    {
+      "prompt": "Which sentence suits a report?",
+      "options": [
+        "<ruby>若者<rt>わかもの</rt></ruby>だけじゃなくて、おとしよりにも<ruby>人気<rt>にんき</rt></ruby>だよ。",
+        "<ruby>若者<rt>わかもの</rt></ruby>ばっかり<ruby>人気<rt>にんき</rt></ruby>なんだ。",
+        "<ruby>若者<rt>わかもの</rt></ruby>にすぎない<ruby>人気<rt>にんき</rt></ruby>だ。",
+        "<ruby>若者<rt>わかもの</rt></ruby>のみならず、こうれいしゃにも<ruby>人気<rt>にんき</rt></ruby>がある。"
+      ],
+      "correct": "<ruby>若者<rt>わかもの</rt></ruby>のみならず、こうれいしゃにも<ruby>人気<rt>にんき</rt></ruby>がある。",
+      "explanation": "のみならず is formal."
+    },
+    {
+      "prompt": "Read: <ruby>小麦粉<rt>こむぎこ</rt></ruby>と<ruby>塩<rt>しお</rt></ruby>と<ruby>水<rt>みず</rt></ruby>でパンを<ruby>作<rt>つく</rt></ruby>った。 What was not used?",
+      "options": [
+        "Sugar",
+        "Flour",
+        "Salt",
+        "Water"
+      ],
+      "correct": "Sugar",
+      "explanation": "<ruby>小麦粉<rt>こむぎこ</rt></ruby>, <ruby>塩<rt>しお</rt></ruby>, <ruby>水<rt>みず</rt></ruby>."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-4-unbearably",
+    "japanese-n3-unit-4-not-only"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

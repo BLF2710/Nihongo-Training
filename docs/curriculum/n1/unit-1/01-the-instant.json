@@ -1,0 +1,570 @@
+{
+  "id": "japanese-n1-unit-1-the-instant",
+  "slug": "n1-unit-1-the-instant",
+  "unit": "Japanese N1 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "The Instant He Saw It",
+  "title_jp": "〜なり・〜や いなや",
+  "objectives": [
+    "I can say someone reacted the instant something happened.",
+    "Say \"the instant\" with V-る + なり",
+    "Say \"no sooner than\" with V-る + や<ruby>否<rt>いな</rt></ruby>や",
+    "Talk about crowds, measures, reactions, attitudes and cleanliness"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>混<rt>ま</rt></ruby>ぜる",
+      "",
+      "to mix"
+    ],
+    [
+      "<ruby>混雑<rt>こんざつ</rt></ruby>",
+      "",
+      "congestion, crowding (+ する)"
+    ],
+    [
+      "<ruby>対策<rt>たいさく</rt></ruby>",
+      "",
+      "countermeasure"
+    ],
+    [
+      "<ruby>政策<rt>せいさく</rt></ruby>",
+      "",
+      "policy"
+    ],
+    [
+      "<ruby>激<rt>はげ</rt></ruby>しい",
+      "",
+      "violent, intense"
+    ],
+    [
+      "<ruby>感激<rt>かんげき</rt></ruby>",
+      "",
+      "being deeply moved (+ する)"
+    ],
+    [
+      "<ruby>看板<rt>かんばん</rt></ruby>",
+      "",
+      "signboard"
+    ],
+    [
+      "<ruby>反応<rt>はんのう</rt></ruby>",
+      "",
+      "reaction (+ する)"
+    ],
+    [
+      "<ruby>態度<rt>たいど</rt></ruby>",
+      "",
+      "attitude, manner"
+    ],
+    [
+      "<ruby>状態<rt>じょうたい</rt></ruby>",
+      "",
+      "condition, state"
+    ],
+    [
+      "<ruby>清潔<rt>せいけつ</rt></ruby>",
+      "",
+      "clean, hygienic"
+    ],
+    [
+      "<ruby>独特<rt>どくとく</rt></ruby>",
+      "",
+      "unique, distinctive"
+    ],
+    [
+      "〜なり",
+      "",
+      "the instant"
+    ],
+    [
+      "〜や<ruby>否<rt>いな</rt></ruby>や",
+      "",
+      "no sooner than"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "混ぜる",
+      "word_reading": "まぜる"
+    },
+    {
+      "word_japanese": "混雑",
+      "word_reading": "こんざつ"
+    },
+    {
+      "word_japanese": "対策",
+      "word_reading": "たいさく"
+    },
+    {
+      "word_japanese": "政策",
+      "word_reading": "せいさく"
+    },
+    {
+      "word_japanese": "激しい",
+      "word_reading": "はげしい"
+    },
+    {
+      "word_japanese": "感激",
+      "word_reading": "かんげき"
+    },
+    {
+      "word_japanese": "看板",
+      "word_reading": "かんばん"
+    },
+    {
+      "word_japanese": "反応",
+      "word_reading": "はんのう"
+    },
+    {
+      "word_japanese": "態度",
+      "word_reading": "たいど"
+    },
+    {
+      "word_japanese": "状態",
+      "word_reading": "じょうたい"
+    },
+    {
+      "word_japanese": "清潔",
+      "word_reading": "せいけつ"
+    },
+    {
+      "word_japanese": "独特",
+      "word_reading": "どくとく"
+    }
+  ],
+  "concept": {
+    "title": "The instant",
+    "text": "V-る + なり says someone did something unexpected the very instant something else happened. Both actions have the same subject, and it is usually not \"I\":\n<ruby>彼<rt>かれ</rt></ruby>は<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>るなり、<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けた。 The instant he came in, he opened the window.\n\nV-る + や<ruby>否<rt>いな</rt></ruby>や (or just や) is written style for \"no sooner than\". The subjects can differ:\nドアが<ruby>開<rt>ひら</rt></ruby>くや<ruby>否<rt>いな</rt></ruby>や、<ruby>子<rt>こ</rt></ruby>どもたちが<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>した。\nNeither is used for your own plans or requests.",
+    "examples": [
+      "<ruby>母<rt>はは</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>るなり、<ruby>娘<rt>むすめ</rt></ruby>はなき<ruby>出<rt>だ</rt></ruby>した。",
+      "ベルが<ruby>鳴<rt>な</rt></ruby>るや<ruby>否<rt>いな</rt></ruby>や、<ruby>学生<rt>がくせい</rt></ruby>は<ruby>教室<rt>きょうしつ</rt></ruby>を<ruby>出<rt>で</rt></ruby>た。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "The instant: 〜なり",
+      "pattern": "V-る + なり",
+      "explanation": "Same subject in both parts; the second action is sudden or surprising.",
+      "examples": [
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>るなり、<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けた。",
+          "romaji": "",
+          "meaning": "The instant he came into the room, he opened the window."
+        },
+        {
+          "japanese": "<ruby>母<rt>はは</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>るなり、<ruby>娘<rt>むすめ</rt></ruby>はなき<ruby>出<rt>だ</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "The moment she saw her mother's face, the girl burst into tears."
+        },
+        {
+          "japanese": "<ruby>父<rt>ちち</rt></ruby>は<ruby>帰<rt>かえ</rt></ruby>るなり、<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わずに<ruby>寝<rt>ね</rt></ruby>てしまった。",
+          "romaji": "",
+          "meaning": "My father went straight to bed the instant he got home, without a word."
+        },
+        {
+          "japanese": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>一口<rt>ひとくち</rt></ruby><ruby>食<rt>た</rt></ruby>べるなり、<ruby>顔<rt>かお</rt></ruby>をしかめた。",
+          "romaji": "",
+          "meaning": "She grimaced the moment she took a bite."
+        }
+      ],
+      "notes": [
+        "Not for your own actions or for commands."
+      ]
+    },
+    {
+      "title": "No sooner than: 〜や<ruby>否<rt>いな</rt></ruby>や",
+      "pattern": "V-る + や<ruby>否<rt>いな</rt></ruby>や / や",
+      "explanation": "Written, formal. The two subjects may differ.",
+      "examples": [
+        {
+          "japanese": "ドアが<ruby>開<rt>ひら</rt></ruby>くや<ruby>否<rt>いな</rt></ruby>や、<ruby>子<rt>こ</rt></ruby>どもたちが<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "No sooner had the door opened than the children rushed out."
+        },
+        {
+          "japanese": "ベルが<ruby>鳴<rt>な</rt></ruby>るや<ruby>否<rt>いな</rt></ruby>や、<ruby>学生<rt>がくせい</rt></ruby>は<ruby>教室<rt>きょうしつ</rt></ruby>を<ruby>出<rt>で</rt></ruby>た。",
+          "romaji": "",
+          "meaning": "The students left the classroom the moment the bell rang."
+        },
+        {
+          "japanese": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>政策<rt>せいさく</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>されるや<ruby>否<rt>いな</rt></ruby>や、<ruby>激<rt>はげ</rt></ruby>しい<ruby>反応<rt>はんのう</rt></ruby>があった。",
+          "romaji": "",
+          "meaning": "No sooner was the new policy announced than there was a fierce reaction."
+        },
+        {
+          "japanese": "<ruby>試合<rt>しあい</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まるや、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "No sooner had the match begun than it started to rain."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>連休<rt>れんきゅう</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>はひどく<ruby>混雑<rt>こんざつ</rt></ruby>していた。",
+      "The station was terribly crowded over the long weekend."
+    ],
+    [
+      "<ruby>市<rt>し</rt></ruby>はじゅうたいの<ruby>対策<rt>たいさく</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えている。",
+      "The city is working on measures against traffic jams."
+    ],
+    [
+      "<ruby>店員<rt>てんいん</rt></ruby>の<ruby>態度<rt>たいど</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くて、がっかりした。",
+      "I was disappointed by the shop assistant's attitude."
+    ],
+    [
+      "<ruby>台所<rt>だいどころ</rt></ruby>はいつも<ruby>清潔<rt>せいけつ</rt></ruby>にしておこう。",
+      "Let's always keep the kitchen clean."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>、どうだった？",
+      "ゆき",
+      "<ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>資料<rt>しりょう</rt></ruby>を<ruby>見<rt>み</rt></ruby>るなり、だまって<ruby>出<rt>で</rt></ruby>て<ruby>行<rt>い</rt></ruby>っちゃったんだ。"
+    ],
+    [
+      "アナ",
+      "<ruby>新<rt>あたら</rt></ruby>しい<ruby>商品<rt>しょうひん</rt></ruby>、<ruby>人気<rt>にんき</rt></ruby>ですか。",
+      "たなか",
+      "ええ、<ruby>発売<rt>はつばい</rt></ruby>されるや<ruby>否<rt>いな</rt></ruby>や、<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れました。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>店<rt>みせ</rt></ruby>の<ruby>看板<rt>かんばん</rt></ruby>、<ruby>独特<rt>どくとく</rt></ruby>だね。",
+      "リー",
+      "うん、<ruby>一度<rt>いちど</rt></ruby><ruby>見<rt>み</rt></ruby>たら<ruby>忘<rt>わす</rt></ruby>れられないよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "混",
+      "onyomi": [
+        "コン"
+      ],
+      "kunyomi": [
+        "ま.じる",
+        "-ま.じり",
+        "ま.ざる",
+        "ま.ぜる",
+        "こ.む"
+      ],
+      "meaning_en": "mix",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "混ぜる",
+          "reading": "まぜる",
+          "en": "to mix"
+        },
+        {
+          "word": "混雑",
+          "reading": "こんざつ",
+          "en": "crowding"
+        }
+      ],
+      "mnemonic": "Water (氵) and things of every kind (昆) stirred together."
+    },
+    {
+      "char": "策",
+      "onyomi": [
+        "サク"
+      ],
+      "kunyomi": [],
+      "meaning_en": "plan, measure",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "対策",
+          "reading": "たいさく",
+          "en": "countermeasure"
+        },
+        {
+          "word": "政策",
+          "reading": "せいさく",
+          "en": "policy"
+        }
+      ],
+      "mnemonic": "A bamboo (竹) whip that steers: a plan."
+    },
+    {
+      "char": "激",
+      "onyomi": [
+        "ゲキ"
+      ],
+      "kunyomi": [
+        "はげ.しい"
+      ],
+      "meaning_en": "violent, intense",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "激しい",
+          "reading": "はげしい",
+          "en": "intense"
+        },
+        {
+          "word": "感激",
+          "reading": "かんげき",
+          "en": "being moved"
+        }
+      ],
+      "mnemonic": "Water (氵) crashing hard against rocks."
+    },
+    {
+      "char": "看",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "み.る"
+      ],
+      "meaning_en": "watch over",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "看板",
+          "reading": "かんばん",
+          "en": "signboard"
+        },
+        {
+          "word": "看病",
+          "reading": "かんびょう",
+          "en": "nursing"
+        }
+      ],
+      "mnemonic": "A hand (手) shading the eyes (目) to look."
+    },
+    {
+      "char": "応",
+      "onyomi": [
+        "オウ",
+        "ヨウ",
+        "-ノウ"
+      ],
+      "kunyomi": [
+        "あた.る",
+        "まさに",
+        "こた.える"
+      ],
+      "meaning_en": "respond",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "反応",
+          "reading": "はんのう",
+          "en": "reaction"
+        },
+        {
+          "word": "応じる",
+          "reading": "おうじる",
+          "en": "to respond"
+        }
+      ],
+      "mnemonic": "A heart (心) under a roof (广) answering a call."
+    },
+    {
+      "char": "態",
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "わざ.と"
+      ],
+      "meaning_en": "condition, attitude",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "態度",
+          "reading": "たいど",
+          "en": "attitude"
+        },
+        {
+          "word": "状態",
+          "reading": "じょうたい",
+          "en": "condition"
+        }
+      ],
+      "mnemonic": "The heart (心) beneath what you are able (能) to show."
+    },
+    {
+      "char": "潔",
+      "onyomi": [
+        "ケツ"
+      ],
+      "kunyomi": [
+        "いさぎよ.い"
+      ],
+      "meaning_en": "pure, clean",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "清潔",
+          "reading": "せいけつ",
+          "en": "clean"
+        },
+        {
+          "word": "潔い",
+          "reading": "いさぎよい",
+          "en": "gracious, manly"
+        }
+      ],
+      "mnemonic": "Water (氵) washing a cut thread clean."
+    },
+    {
+      "char": "独",
+      "onyomi": [
+        "ドク",
+        "トク"
+      ],
+      "kunyomi": [
+        "ひと.り"
+      ],
+      "meaning_en": "alone",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "独特",
+          "reading": "どくとく",
+          "en": "unique"
+        },
+        {
+          "word": "独身",
+          "reading": "どくしん",
+          "en": "single"
+        }
+      ],
+      "mnemonic": "An animal (犭) alone, like an insect (虫)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る＿＿、<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けた。",
+      "options": [
+        "ものの",
+        "なり",
+        "ことに",
+        "とか"
+      ],
+      "correct": "なり",
+      "explanation": "The instant: V-る + なり."
+    },
+    {
+      "prompt": "Complete: ドアが<ruby>開<rt>ひら</rt></ruby>くや＿＿、<ruby>子<rt>こ</rt></ruby>どもたちが<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>した。",
+      "options": [
+        "<ruby>否<rt>いな</rt></ruby>か",
+        "<ruby>否<rt>いな</rt></ruby>に",
+        "<ruby>否<rt>いな</rt></ruby>や",
+        "<ruby>否<rt>いな</rt></ruby>で"
+      ],
+      "correct": "<ruby>否<rt>いな</rt></ruby>や",
+      "explanation": "No sooner than: や<ruby>否<rt>いな</rt></ruby>や."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>私<rt>わたし</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るなり、<ruby>寝<rt>ね</rt></ruby>るつもりだ。",
+        "<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るなり、<ruby>寝<rt>ね</rt></ruby>なさい。",
+        "<ruby>彼<rt>かれ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ったなり、<ruby>寝<rt>ね</rt></ruby>てしまった。",
+        "<ruby>彼<rt>かれ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るなり、<ruby>寝<rt>ね</rt></ruby>てしまった。"
+      ],
+      "correct": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るなり、<ruby>寝<rt>ね</rt></ruby>てしまった。",
+      "explanation": "なり: someone else, a past event, V-る."
+    },
+    {
+      "prompt": "Which word means \"attitude\"?",
+      "options": [
+        "<ruby>態度<rt>たいど</rt></ruby>",
+        "<ruby>状態<rt>じょうたい</rt></ruby>",
+        "<ruby>反応<rt>はんのう</rt></ruby>",
+        "<ruby>対策<rt>たいさく</rt></ruby>"
+      ],
+      "correct": "<ruby>態度<rt>たいど</rt></ruby>",
+      "explanation": "<ruby>態度<rt>たいど</rt></ruby>: attitude."
+    },
+    {
+      "prompt": "How is 清潔⁠ read?",
+      "options": [
+        "きよけつ",
+        "せいけつ",
+        "せいきつ",
+        "しょうけつ"
+      ],
+      "correct": "せいけつ",
+      "explanation": "清潔⁠ is read せいけつ."
+    },
+    {
+      "prompt": "Review (N2): complete いつか<ruby>世界<rt>せかい</rt></ruby>を<ruby>旅行<rt>りょこう</rt></ruby>し＿＿。",
+      "options": [
+        "るなり",
+        "るや<ruby>否<rt>いな</rt></ruby>や",
+        "たいものだ",
+        "たなり"
+      ],
+      "correct": "たいものだ",
+      "explanation": "A deep wish: たいものだ."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>新<rt>あたら</rt></ruby>しい<ruby>政策<rt>せいさく</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>されるや<ruby>否<rt>いな</rt></ruby>や、<ruby>激<rt>はげ</rt></ruby>しい<ruby>反応<rt>はんのう</rt></ruby>があった。",
+      "options": [
+        "The policy was announced after a long debate.",
+        "Nobody reacted to the new policy.",
+        "The reaction came a year later.",
+        "The new policy drew a fierce reaction as soon as it was announced."
+      ],
+      "correct": "The new policy drew a fierce reaction as soon as it was announced.",
+      "explanation": "や<ruby>否<rt>いな</rt></ruby>や: no sooner than."
+    },
+    {
+      "prompt": "Which word means \"countermeasure\"?",
+      "options": [
+        "<ruby>対策<rt>たいさく</rt></ruby>",
+        "<ruby>政策<rt>せいさく</rt></ruby>",
+        "<ruby>看板<rt>かんばん</rt></ruby>",
+        "<ruby>混雑<rt>こんざつ</rt></ruby>"
+      ],
+      "correct": "<ruby>対策<rt>たいさく</rt></ruby>",
+      "explanation": "<ruby>対策<rt>たいさく</rt></ruby>: countermeasure."
+    },
+    {
+      "prompt": "Read: <ruby>母<rt>はは</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>るなり、<ruby>娘<rt>むすめ</rt></ruby>はなき<ruby>出<rt>だ</rt></ruby>した。",
+      "options": [
+        "The mother cried when she saw her daughter.",
+        "The girl burst into tears the moment she saw her mother.",
+        "The girl stopped crying when she saw her mother.",
+        "The girl hid her face from her mother."
+      ],
+      "correct": "The girl burst into tears the moment she saw her mother.",
+      "explanation": "なり: the instant."
+    },
+    {
+      "prompt": "Read: <ruby>連休<rt>れんきゅう</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>はひどく<ruby>混雑<rt>こんざつ</rt></ruby>していた。",
+      "options": [
+        "The station was closed for the holiday.",
+        "The station was empty.",
+        "The station was very crowded over the holiday.",
+        "The station was cleaned for the holiday."
+      ],
+      "correct": "The station was very crowded over the holiday.",
+      "explanation": "<ruby>混雑<rt>こんざつ</rt></ruby>: crowding."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-9-i-hope"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

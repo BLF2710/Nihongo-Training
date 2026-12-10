@@ -1,0 +1,509 @@
+{
+  "id": "japanese-n2-unit-3-now-that",
+  "slug": "n2-unit-3-now-that",
+  "unit": "Japanese N2 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "Now That You're Here",
+  "title_jp": "〜いじょう・〜からには",
+  "objectives": [
+    "I can say what I must do now that something is the case.",
+    "Say \"now that, since\" with 〜<ruby>以上<rt>いじょう</rt></ruby>(は)",
+    "Show resolve with 〜からには / 〜<ruby>上<rt>うえ</rt></ruby>は",
+    "Talk about work, roles, tasks and committees"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>労働<rt>ろうどう</rt></ruby>",
+      "",
+      "labour, work (+ する)"
+    ],
+    [
+      "<ruby>疲労<rt>ひろう</rt></ruby>",
+      "",
+      "fatigue"
+    ],
+    [
+      "<ruby>勤<rt>つと</rt></ruby>める",
+      "",
+      "to work for (a company)"
+    ],
+    [
+      "<ruby>通勤<rt>つうきん</rt></ruby>",
+      "",
+      "commuting (+ する: to commute)"
+    ],
+    [
+      "<ruby>役<rt>やく</rt></ruby>",
+      "",
+      "role, part (<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>つ: to be useful)"
+    ],
+    [
+      "<ruby>役所<rt>やくしょ</rt></ruby>",
+      "",
+      "government office, town hall"
+    ],
+    [
+      "<ruby>課長<rt>かちょう</rt></ruby>",
+      "",
+      "section chief"
+    ],
+    [
+      "<ruby>課題<rt>かだい</rt></ruby>",
+      "",
+      "task, assignment, issue"
+    ],
+    [
+      "<ruby>管理<rt>かんり</rt></ruby>",
+      "",
+      "management (+ する: to manage)"
+    ],
+    [
+      "<ruby>委員<rt>いいん</rt></ruby>",
+      "",
+      "committee member"
+    ],
+    [
+      "〜<ruby>以上<rt>いじょう</rt></ruby>は",
+      "",
+      "now that, since"
+    ],
+    [
+      "〜からには",
+      "",
+      "now that, since (resolve)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "労働",
+      "word_reading": "ろうどう"
+    },
+    {
+      "word_japanese": "疲労",
+      "word_reading": "ひろう"
+    },
+    {
+      "word_japanese": "勤める",
+      "word_reading": "つとめる"
+    },
+    {
+      "word_japanese": "通勤",
+      "word_reading": "つうきん"
+    },
+    {
+      "word_japanese": "役",
+      "word_reading": "やく"
+    },
+    {
+      "word_japanese": "役所",
+      "word_reading": "やくしょ"
+    },
+    {
+      "word_japanese": "課長",
+      "word_reading": "かちょう"
+    },
+    {
+      "word_japanese": "課題",
+      "word_reading": "かだい"
+    },
+    {
+      "word_japanese": "管理",
+      "word_reading": "かんり"
+    },
+    {
+      "word_japanese": "委員",
+      "word_reading": "いいん"
+    }
+  ],
+  "concept": {
+    "title": "Now that",
+    "text": "Plain form + <ruby>以上<rt>いじょう</rt></ruby>(は) or からには says: since this is the situation, here is what must follow. The second half is a duty, a resolve or a strong wish:\n<ruby>約束<rt>やくそく</rt></ruby>した<ruby>以上<rt>いじょう</rt></ruby>、<ruby>守<rt>まも</rt></ruby>らなければならない。 Now that I've promised, I have to keep it.\n<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たからには、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>話<rt>はな</rt></ruby>せるようになりたい。 Since I've come to Japan, I want to be able to speak Japanese.\n\n<ruby>上<rt>うえ</rt></ruby>は is the most formal of the three.",
+    "examples": [
+      "<ruby>委員<rt>いいん</rt></ruby>に<ruby>選<rt>えら</rt></ruby>ばれた<ruby>以上<rt>いじょう</rt></ruby>、<ruby>責任<rt>せきにん</rt></ruby>を<ruby>持<rt>も</rt></ruby>ってやります。",
+      "やると<ruby>決<rt>き</rt></ruby>めたからには、<ruby>最後<rt>さいご</rt></ruby>までがんばる。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Now that: 〜<ruby>以上<rt>いじょう</rt></ruby>(は)",
+      "pattern": "plain form (N / な-adj + である) + <ruby>以上<rt>いじょう</rt></ruby>(は)、〜",
+      "explanation": "The second half is what you must, should or will do because of the situation.",
+      "examples": [
+        {
+          "japanese": "<ruby>約束<rt>やくそく</rt></ruby>した<ruby>以上<rt>いじょう</rt></ruby>、<ruby>守<rt>まも</rt></ruby>らなければならない。",
+          "romaji": "",
+          "meaning": "Now that I've promised, I have to keep my word."
+        },
+        {
+          "japanese": "この<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>勤<rt>つと</rt></ruby>める<ruby>以上<rt>いじょう</rt></ruby>は、<ruby>規則<rt>きそく</rt></ruby>にしたがってください。",
+          "romaji": "",
+          "meaning": "As long as you work for this company, please follow the rules."
+        },
+        {
+          "japanese": "<ruby>委員<rt>いいん</rt></ruby>に<ruby>選<rt>えら</rt></ruby>ばれた<ruby>以上<rt>いじょう</rt></ruby>、<ruby>責任<rt>せきにん</rt></ruby>を<ruby>持<rt>も</rt></ruby>ってやります。",
+          "romaji": "",
+          "meaning": "Now that I've been chosen for the committee, I'll take it seriously."
+        },
+        {
+          "japanese": "<ruby>学生<rt>がくせい</rt></ruby>である<ruby>以上<rt>いじょう</rt></ruby>、<ruby>勉強<rt>べんきょう</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>大切<rt>たいせつ</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "As a student, your studies come first."
+        }
+      ],
+      "notes": [
+        "Nouns take である: <ruby>学生<rt>がくせい</rt></ruby>である<ruby>以上<rt>いじょう</rt></ruby>."
+      ]
+    },
+    {
+      "title": "Resolve: 〜からには / 〜<ruby>上<rt>うえ</rt></ruby>は",
+      "pattern": "plain form + からには / <ruby>上<rt>うえ</rt></ruby>は、〜",
+      "explanation": "Close to <ruby>以上<rt>いじょう</rt></ruby>, with a stronger sense of determination. <ruby>上<rt>うえ</rt></ruby>は is formal.",
+      "examples": [
+        {
+          "japanese": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たからには、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>上手<rt>じょうず</rt></ruby>に<ruby>話<rt>はな</rt></ruby>せるようになりたい。",
+          "romaji": "",
+          "meaning": "Since I've come to Japan, I want to speak Japanese well."
+        },
+        {
+          "japanese": "やると<ruby>決<rt>き</rt></ruby>めたからには、<ruby>最後<rt>さいご</rt></ruby>までがんばる。",
+          "romaji": "",
+          "meaning": "Now that I've decided to do it, I'll see it through."
+        },
+        {
+          "japanese": "<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>るからには、<ruby>勝<rt>か</rt></ruby>ちたい。",
+          "romaji": "",
+          "meaning": "If I'm going to play in the match, I want to win."
+        },
+        {
+          "japanese": "こうなった<ruby>上<rt>うえ</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>正直<rt>しょうじき</rt></ruby>に<ruby>話<rt>はな</rt></ruby>すしかない。",
+          "romaji": "",
+          "meaning": "Now that it has come to this, I have no choice but to tell everything honestly."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>毎日<rt>まいにち</rt></ruby><ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>一時間<rt>いちじかん</rt></ruby>かけて<ruby>通勤<rt>つうきん</rt></ruby>している。",
+      "I commute an hour by train every day."
+    ],
+    [
+      "<ruby>父<rt>ちち</rt></ruby>は<ruby>市<rt>し</rt></ruby>の<ruby>役所<rt>やくしょ</rt></ruby>に<ruby>勤<rt>つと</rt></ruby>めている。",
+      "My father works at the city office."
+    ],
+    [
+      "この<ruby>辞書<rt>じしょ</rt></ruby>はとても<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>つ。",
+      "This dictionary is very useful."
+    ],
+    [
+      "<ruby>長時間<rt>ちょうじかん</rt></ruby>の<ruby>労働<rt>ろうどう</rt></ruby>で、<ruby>疲労<rt>ひろう</rt></ruby>がたまっている。",
+      "Long working hours have left me exhausted."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "マラソン、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>出<rt>で</rt></ruby>るの？",
+      "ゆき",
+      "<ruby>申<rt>もう</rt></ruby>しこんだからには、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>るよ。"
+    ],
+    [
+      "<ruby>課長<rt>かちょう</rt></ruby>",
+      "このプロジェクトの<ruby>管理<rt>かんり</rt></ruby>、お<ruby>願<rt>ねが</rt></ruby>いできるかな。",
+      "アナ",
+      "はい。<ruby>任<rt>まか</rt></ruby>された<ruby>以上<rt>いじょう</rt></ruby>、<ruby>責任<rt>せきにん</rt></ruby>を<ruby>持<rt>も</rt></ruby>ってやります。"
+    ],
+    [
+      "マイ",
+      "<ruby>通勤<rt>つうきん</rt></ruby>、<ruby>大変<rt>たいへん</rt></ruby>？",
+      "リー",
+      "うん、<ruby>片道<rt>かたみち</rt></ruby><ruby>一時間半<rt>いちじかんはん</rt></ruby>。でも、この<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>勤<rt>つと</rt></ruby>める<ruby>以上<rt>いじょう</rt></ruby>、<ruby>仕方<rt>しかた</rt></ruby>ないね。"
+    ],
+    [
+      "たなか",
+      "<ruby>委員<rt>いいん</rt></ruby>になったんだって？",
+      "けん",
+      "うん。<ruby>選<rt>えら</rt></ruby>ばれたからには、がんばるよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "労",
+      "onyomi": [
+        "ロウ"
+      ],
+      "kunyomi": [
+        "ろう.する",
+        "いたわ.る",
+        "いた.ずき",
+        "ねぎら",
+        "つか.れる",
+        "ねぎら.う"
+      ],
+      "meaning_en": "labour",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "労働",
+          "reading": "ろうどう",
+          "en": "labour"
+        },
+        {
+          "word": "苦労",
+          "reading": "くろう",
+          "en": "hardship"
+        }
+      ],
+      "mnemonic": "Strength (力) spent under a hot roof: hard work."
+    },
+    {
+      "char": "勤",
+      "onyomi": [
+        "キン",
+        "ゴン"
+      ],
+      "kunyomi": [
+        "つと.める",
+        "-づと.め",
+        "つと.まる",
+        "いそ.しむ"
+      ],
+      "meaning_en": "work, serve",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "勤める",
+          "reading": "つとめる",
+          "en": "to work for"
+        },
+        {
+          "word": "通勤",
+          "reading": "つうきん",
+          "en": "commuting"
+        }
+      ],
+      "mnemonic": "Strength (力) put in day after day."
+    },
+    {
+      "char": "役",
+      "onyomi": [
+        "ヤク",
+        "エキ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "role, duty",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "役",
+          "reading": "やく",
+          "en": "role"
+        },
+        {
+          "word": "役所",
+          "reading": "やくしょ",
+          "en": "town hall"
+        }
+      ],
+      "mnemonic": "Walking (彳) with a weapon: someone on duty."
+    },
+    {
+      "char": "課",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "section; task",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "課長",
+          "reading": "かちょう",
+          "en": "section chief"
+        },
+        {
+          "word": "課題",
+          "reading": "かだい",
+          "en": "task"
+        }
+      ],
+      "mnemonic": "Words (言) about each fruit (果): set tasks."
+    },
+    {
+      "char": "管",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "くだ"
+      ],
+      "meaning_en": "pipe; manage",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "管理",
+          "reading": "かんり",
+          "en": "management"
+        },
+        {
+          "word": "血管",
+          "reading": "けっかん",
+          "en": "blood vessel"
+        }
+      ],
+      "mnemonic": "A bamboo (竹) pipe that controls the flow."
+    },
+    {
+      "char": "委",
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [
+        "ゆだ.ねる"
+      ],
+      "meaning_en": "entrust",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "委員",
+          "reading": "いいん",
+          "en": "committee member"
+        },
+        {
+          "word": "委員会",
+          "reading": "いいんかい",
+          "en": "committee"
+        }
+      ],
+      "mnemonic": "Grain (禾) handed to a woman (女) to look after."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>約束<rt>やくそく</rt></ruby>した＿＿、<ruby>守<rt>まも</rt></ruby>らなければならない。",
+      "options": [
+        "ばかりに",
+        "<ruby>以上<rt>いじょう</rt></ruby>",
+        "あまり",
+        "しだい"
+      ],
+      "correct": "<ruby>以上<rt>いじょう</rt></ruby>",
+      "explanation": "Now that: <ruby>以上<rt>いじょう</rt></ruby>."
+    },
+    {
+      "prompt": "Complete: <ruby>学生<rt>がくせい</rt></ruby>＿＿<ruby>以上<rt>いじょう</rt></ruby>、<ruby>勉強<rt>べんきょう</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>だ。",
+      "options": [
+        "な",
+        "の",
+        "である",
+        "だった"
+      ],
+      "correct": "である",
+      "explanation": "Nouns take である before <ruby>以上<rt>いじょう</rt></ruby>."
+    },
+    {
+      "prompt": "Which ending fits <ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たからには、＿＿?",
+      "options": [
+        "<ruby>日本語<rt>にほんご</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しかった",
+        "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った",
+        "<ruby>友達<rt>ともだち</rt></ruby>は<ruby>来<rt>こ</rt></ruby>なかった",
+        "<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>話<rt>はな</rt></ruby>せるようになりたい"
+      ],
+      "correct": "<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>話<rt>はな</rt></ruby>せるようになりたい",
+      "explanation": "からには leads to a resolve or wish."
+    },
+    {
+      "prompt": "Which word means \"commuting\"?",
+      "options": [
+        "<ruby>通勤<rt>つうきん</rt></ruby>",
+        "<ruby>労働<rt>ろうどう</rt></ruby>",
+        "<ruby>管理<rt>かんり</rt></ruby>",
+        "<ruby>課題<rt>かだい</rt></ruby>"
+      ],
+      "correct": "<ruby>通勤<rt>つうきん</rt></ruby>",
+      "explanation": "<ruby>通勤<rt>つうきん</rt></ruby>: commuting."
+    },
+    {
+      "prompt": "How is 役所⁠ read?",
+      "options": [
+        "やくじょ",
+        "やくしょ",
+        "えきしょ",
+        "やくどころ"
+      ],
+      "correct": "やくしょ",
+      "explanation": "役所⁠ is read やくしょ."
+    },
+    {
+      "prompt": "Review (Unit 2): complete <ruby>食<rt>た</rt></ruby>べてみない＿＿、<ruby>分<rt>わ</rt></ruby>からない。",
+      "options": [
+        "<ruby>以上<rt>いじょう</rt></ruby>は",
+        "からには",
+        "ことには",
+        "<ruby>上<rt>うえ</rt></ruby>は"
+      ],
+      "correct": "ことには",
+      "explanation": "Unless … first: ないことには."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: こうなった<ruby>上<rt>うえ</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>正直<rt>しょうじき</rt></ruby>に<ruby>話<rt>はな</rt></ruby>すしかない。",
+      "options": [
+        "I'll talk once things are better.",
+        "I told everything, so things got worse.",
+        "I'll never tell anyone.",
+        "Now it's come to this, I must tell everything honestly."
+      ],
+      "correct": "Now it's come to this, I must tell everything honestly.",
+      "explanation": "<ruby>上<rt>うえ</rt></ruby>は: now that (formal)."
+    },
+    {
+      "prompt": "Which word means \"section chief\"?",
+      "options": [
+        "<ruby>課長<rt>かちょう</rt></ruby>",
+        "<ruby>委員<rt>いいん</rt></ruby>",
+        "<ruby>社長<rt>しゃちょう</rt></ruby>",
+        "<ruby>部長<rt>ぶちょう</rt></ruby>"
+      ],
+      "correct": "<ruby>課長<rt>かちょう</rt></ruby>",
+      "explanation": "<ruby>課長<rt>かちょう</rt></ruby>: section chief."
+    },
+    {
+      "prompt": "Read: この<ruby>辞書<rt>じしょ</rt></ruby>はとても<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>つ。",
+      "options": [
+        "This dictionary is very heavy.",
+        "This dictionary is very useful.",
+        "This dictionary is old.",
+        "I can't use this dictionary."
+      ],
+      "correct": "This dictionary is very useful.",
+      "explanation": "<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>つ: to be useful."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>るからには、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った。",
+        "<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>るからには、<ruby>負<rt>ま</rt></ruby>けた。",
+        "<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>るからには、<ruby>勝<rt>か</rt></ruby>ちたい。",
+        "<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>るからには、<ruby>昨日<rt>きのう</rt></ruby>だった。"
+      ],
+      "correct": "<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>るからには、<ruby>勝<rt>か</rt></ruby>ちたい。",
+      "explanation": "からには needs a resolve or wish."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-2-only-once"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

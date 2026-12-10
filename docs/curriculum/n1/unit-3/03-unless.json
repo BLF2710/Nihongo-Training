@@ -1,0 +1,524 @@
+{
+  "id": "japanese-n1-unit-3-unless",
+  "slug": "n1-unit-3-unless",
+  "unit": "Japanese N1 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "Not Until We Test It",
+  "title_jp": "〜ない ことには",
+  "objectives": [
+    "I can say nothing can happen until something is done.",
+    "Say \"unless, not until\" with V-ない + ことには",
+    "Talk about surveys, inspections, proof, measuring, goals, standards and rates"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>調査<rt>ちょうさ</rt></ruby>",
+      "",
+      "survey, investigation (+ する)"
+    ],
+    [
+      "<ruby>検査<rt>けんさ</rt></ruby>",
+      "",
+      "inspection, test (+ する)"
+    ],
+    [
+      "<ruby>点検<rt>てんけん</rt></ruby>",
+      "",
+      "check, inspection (+ する)"
+    ],
+    [
+      "<ruby>証明<rt>しょうめい</rt></ruby>",
+      "",
+      "proof (+ する)"
+    ],
+    [
+      "<ruby>保証<rt>ほしょう</rt></ruby>",
+      "",
+      "guarantee (+ する)"
+    ],
+    [
+      "<ruby>測<rt>はか</rt></ruby>る",
+      "",
+      "to measure"
+    ],
+    [
+      "<ruby>予測<rt>よそく</rt></ruby>",
+      "",
+      "forecast, prediction (+ する)"
+    ],
+    [
+      "<ruby>目標<rt>もくひょう</rt></ruby>",
+      "",
+      "goal, target"
+    ],
+    [
+      "<ruby>標準<rt>ひょうじゅん</rt></ruby>",
+      "",
+      "standard"
+    ],
+    [
+      "<ruby>確率<rt>かくりつ</rt></ruby>",
+      "",
+      "probability"
+    ],
+    [
+      "<ruby>伝統<rt>でんとう</rt></ruby>",
+      "",
+      "tradition"
+    ],
+    [
+      "〜ないことには",
+      "",
+      "unless, not until"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "調査",
+      "word_reading": "ちょうさ"
+    },
+    {
+      "word_japanese": "検査",
+      "word_reading": "けんさ"
+    },
+    {
+      "word_japanese": "点検",
+      "word_reading": "てんけん"
+    },
+    {
+      "word_japanese": "証明",
+      "word_reading": "しょうめい"
+    },
+    {
+      "word_japanese": "保証",
+      "word_reading": "ほしょう"
+    },
+    {
+      "word_japanese": "測る",
+      "word_reading": "はかる"
+    },
+    {
+      "word_japanese": "予測",
+      "word_reading": "よそく"
+    },
+    {
+      "word_japanese": "目標",
+      "word_reading": "もくひょう"
+    },
+    {
+      "word_japanese": "標準",
+      "word_reading": "ひょうじゅん"
+    },
+    {
+      "word_japanese": "確率",
+      "word_reading": "かくりつ"
+    },
+    {
+      "word_japanese": "伝統",
+      "word_reading": "でんとう"
+    }
+  ],
+  "concept": {
+    "title": "Not until",
+    "text": "V-ない + ことには + negative says nothing can be decided or done until a condition is met:\n<ruby>実際<rt>じっさい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>ってみないことには、<ruby>良<rt>よ</rt></ruby>さは<ruby>分<rt>わ</rt></ruby>からない。 You can't tell how good it is until you try it.\nThe second part is a negative or something like <ruby>始<rt>はじ</rt></ruby>まらない, <ruby>分<rt>わ</rt></ruby>からない, <ruby>何<rt>なに</rt></ruby>もできない.\nIt is close to 〜なければ, but stresses that the condition comes first.",
+    "examples": [
+      "<ruby>検査<rt>けんさ</rt></ruby>をしないことには、<ruby>原因<rt>げんいん</rt></ruby>は<ruby>分<rt>わ</rt></ruby>からない。",
+      "<ruby>社長<rt>しゃちょう</rt></ruby>が<ruby>来<rt>こ</rt></ruby>ないことには、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>められない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Unless, not until: 〜ないことには",
+      "pattern": "V-ない / い-adj くない / N でない + ことには + negative",
+      "explanation": "The condition must be met first.",
+      "examples": [
+        {
+          "japanese": "<ruby>実際<rt>じっさい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>ってみないことには、<ruby>良<rt>よ</rt></ruby>さは<ruby>分<rt>わ</rt></ruby>からない。",
+          "romaji": "",
+          "meaning": "You can't tell how good it is until you try it."
+        },
+        {
+          "japanese": "<ruby>検査<rt>けんさ</rt></ruby>をしないことには、<ruby>原因<rt>げんいん</rt></ruby>は<ruby>分<rt>わ</rt></ruby>からない。",
+          "romaji": "",
+          "meaning": "We won't know the cause until we run tests."
+        },
+        {
+          "japanese": "<ruby>社長<rt>しゃちょう</rt></ruby>が<ruby>来<rt>こ</rt></ruby>ないことには、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>められない。",
+          "romaji": "",
+          "meaning": "We can't start the meeting until the president comes."
+        },
+        {
+          "japanese": "<ruby>体<rt>からだ</rt></ruby>がじょうぶでないことには、この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>続<rt>つづ</rt></ruby>けられない。",
+          "romaji": "",
+          "meaning": "Unless you're physically strong, you can't keep doing this job."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>市<rt>し</rt></ruby>は<ruby>住民<rt>じゅうみん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>を<ruby>調査<rt>ちょうさ</rt></ruby>した。",
+      "The city surveyed residents' opinions."
+    ],
+    [
+      "<ruby>車<rt>くるま</rt></ruby>は<ruby>定期的<rt>ていきてき</rt></ruby>に<ruby>点検<rt>てんけん</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>だ。",
+      "Cars need regular inspections."
+    ],
+    [
+      "この<ruby>時計<rt>とけい</rt></ruby>には<ruby>一年<rt>いちねん</rt></ruby>の<ruby>保証<rt>ほしょう</rt></ruby>が<ruby>付<rt>つ</rt></ruby>いている。",
+      "This watch comes with a one-year guarantee."
+    ],
+    [
+      "<ruby>今年<rt>ことし</rt></ruby>の<ruby>目標<rt>もくひょう</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby><ruby>運動<rt>うんどう</rt></ruby>することだ。",
+      "My goal this year is to exercise every day."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "この<ruby>新<rt>あたら</rt></ruby>しい<ruby>薬<rt>くすり</rt></ruby>、<ruby>効<rt>き</rt></ruby>くかな。",
+      "ゆき",
+      "<ruby>飲<rt>の</rt></ruby>んでみないことには、<ruby>分<rt>わ</rt></ruby>からないね。"
+    ],
+    [
+      "アナ",
+      "<ruby>台風<rt>たいふう</rt></ruby>はどこに<ruby>来<rt>く</rt></ruby>ると<ruby>予測<rt>よそく</rt></ruby>されていますか。",
+      "たなか",
+      "まだ<ruby>分<rt>わ</rt></ruby>かりません。<ruby>明日<rt>あした</rt></ruby>にならないことには、<ruby>何<rt>なに</rt></ruby>とも<ruby>言<rt>い</rt></ruby>えないそうです。"
+    ],
+    [
+      "マイ",
+      "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る<ruby>確率<rt>かくりつ</rt></ruby>は？",
+      "リー",
+      "<ruby>七十<rt>ななじゅう</rt></ruby>パーセントだって。かさを<ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>こう。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "査",
+      "onyomi": [
+        "サ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "investigate",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "調査",
+          "reading": "ちょうさ",
+          "en": "survey"
+        },
+        {
+          "word": "検査",
+          "reading": "けんさ",
+          "en": "inspection"
+        }
+      ],
+      "mnemonic": "A tree (木) examined from top to bottom (且)."
+    },
+    {
+      "char": "検",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "しら.べる"
+      ],
+      "meaning_en": "examine",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "検査",
+          "reading": "けんさ",
+          "en": "test"
+        },
+        {
+          "word": "点検",
+          "reading": "てんけん",
+          "en": "check"
+        }
+      ],
+      "mnemonic": "Wood (木) tags all checked together (僉)."
+    },
+    {
+      "char": "証",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "あかし"
+      ],
+      "meaning_en": "proof",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "証明",
+          "reading": "しょうめい",
+          "en": "proof"
+        },
+        {
+          "word": "保証",
+          "reading": "ほしょう",
+          "en": "guarantee"
+        }
+      ],
+      "mnemonic": "Words (言) that are correct (正)."
+    },
+    {
+      "char": "測",
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "はか.る"
+      ],
+      "meaning_en": "measure",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "測る",
+          "reading": "はかる",
+          "en": "to measure"
+        },
+        {
+          "word": "予測",
+          "reading": "よそく",
+          "en": "forecast"
+        }
+      ],
+      "mnemonic": "Water (氵) checked against a rule (則)."
+    },
+    {
+      "char": "標",
+      "onyomi": [
+        "ヒョウ"
+      ],
+      "kunyomi": [
+        "しるべ",
+        "しるし"
+      ],
+      "meaning_en": "mark, sign",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "目標",
+          "reading": "もくひょう",
+          "en": "goal"
+        },
+        {
+          "word": "標準",
+          "reading": "ひょうじゅん",
+          "en": "standard"
+        }
+      ],
+      "mnemonic": "A tree (木) with a sign (票) on it."
+    },
+    {
+      "char": "準",
+      "onyomi": [
+        "ジュン"
+      ],
+      "kunyomi": [
+        "じゅん.じる",
+        "じゅん.ずる",
+        "なぞら.える",
+        "のり",
+        "ひと.しい",
+        "みずもり"
+      ],
+      "meaning_en": "standard; prepare",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "標準",
+          "reading": "ひょうじゅん",
+          "en": "standard"
+        },
+        {
+          "word": "準備",
+          "reading": "じゅんび",
+          "en": "preparation"
+        }
+      ],
+      "mnemonic": "Water (氵) level, checked by a bird (隹) with ten (十) eyes."
+    },
+    {
+      "char": "率",
+      "onyomi": [
+        "ソツ",
+        "リツ",
+        "シュツ"
+      ],
+      "kunyomi": [
+        "ひき.いる"
+      ],
+      "meaning_en": "rate; lead",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "確率",
+          "reading": "かくりつ",
+          "en": "probability"
+        },
+        {
+          "word": "効率",
+          "reading": "こうりつ",
+          "en": "efficiency"
+        }
+      ],
+      "mnemonic": "Threads twisted together in a net: a ratio."
+    },
+    {
+      "char": "統",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "す.べる"
+      ],
+      "meaning_en": "unite",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "伝統",
+          "reading": "でんとう",
+          "en": "tradition"
+        },
+        {
+          "word": "統一",
+          "reading": "とういつ",
+          "en": "unification"
+        }
+      ],
+      "mnemonic": "Threads (糸) gathered into one line (充)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>実際<rt>じっさい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>ってみない＿＿、<ruby>良<rt>よ</rt></ruby>さは<ruby>分<rt>わ</rt></ruby>からない。",
+      "options": [
+        "とあれば",
+        "なくしては",
+        "なしに",
+        "ことには"
+      ],
+      "correct": "ことには",
+      "explanation": "Not until: ないことには."
+    },
+    {
+      "prompt": "Which ending fits <ruby>検査<rt>けんさ</rt></ruby>をしないことには…?",
+      "options": [
+        "<ruby>原因<rt>げんいん</rt></ruby>は<ruby>分<rt>わ</rt></ruby>からない。",
+        "<ruby>原因<rt>げんいん</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かった。",
+        "<ruby>検査<rt>けんさ</rt></ruby>しよう。",
+        "<ruby>原因<rt>げんいん</rt></ruby>はすぐ<ruby>分<rt>わ</rt></ruby>かる。"
+      ],
+      "correct": "<ruby>原因<rt>げんいん</rt></ruby>は<ruby>分<rt>わ</rt></ruby>からない。",
+      "explanation": "ないことには + negative."
+    },
+    {
+      "prompt": "Which word means \"guarantee\"?",
+      "options": [
+        "<ruby>証明<rt>しょうめい</rt></ruby>",
+        "<ruby>保証<rt>ほしょう</rt></ruby>",
+        "<ruby>予測<rt>よそく</rt></ruby>",
+        "<ruby>目標<rt>もくひょう</rt></ruby>"
+      ],
+      "correct": "<ruby>保証<rt>ほしょう</rt></ruby>",
+      "explanation": "<ruby>保証<rt>ほしょう</rt></ruby>: guarantee."
+    },
+    {
+      "prompt": "Which word means \"tradition\"?",
+      "options": [
+        "<ruby>標準<rt>ひょうじゅん</rt></ruby>",
+        "<ruby>確率<rt>かくりつ</rt></ruby>",
+        "<ruby>伝統<rt>でんとう</rt></ruby>",
+        "<ruby>調査<rt>ちょうさ</rt></ruby>"
+      ],
+      "correct": "<ruby>伝統<rt>でんとう</rt></ruby>",
+      "explanation": "<ruby>伝統<rt>でんとう</rt></ruby>: tradition."
+    },
+    {
+      "prompt": "How is 点検⁠ read?",
+      "options": [
+        "てんげん",
+        "てんけい",
+        "でんけん",
+        "てんけん"
+      ],
+      "correct": "てんけん",
+      "explanation": "点検⁠ is read てんけん."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>皆<rt>みな</rt></ruby>さんの<ruby>協力<rt>きょうりょく</rt></ruby>＿＿、<ruby>成功<rt>せいこう</rt></ruby>できなかった。",
+      "options": [
+        "なくしては",
+        "ないことには",
+        "とあれば",
+        "とあっては"
+      ],
+      "correct": "なくしては",
+      "explanation": "Without: なくしては."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>社長<rt>しゃちょう</rt></ruby>が<ruby>来<rt>こ</rt></ruby>ないことには、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>められない。",
+      "options": [
+        "The president started the meeting.",
+        "We can't start until the president comes.",
+        "We'll start without the president.",
+        "The president isn't coming."
+      ],
+      "correct": "We can't start until the president comes.",
+      "explanation": "ないことには: not until."
+    },
+    {
+      "prompt": "Which word means \"to measure\"?",
+      "options": [
+        "<ruby>点検<rt>てんけん</rt></ruby>する",
+        "<ruby>証明<rt>しょうめい</rt></ruby>する",
+        "<ruby>測<rt>はか</rt></ruby>る",
+        "<ruby>調査<rt>ちょうさ</rt></ruby>する"
+      ],
+      "correct": "<ruby>測<rt>はか</rt></ruby>る",
+      "explanation": "<ruby>測<rt>はか</rt></ruby>る: to measure."
+    },
+    {
+      "prompt": "Read: この<ruby>時計<rt>とけい</rt></ruby>には<ruby>一年<rt>いちねん</rt></ruby>の<ruby>保証<rt>ほしょう</rt></ruby>が<ruby>付<rt>つ</rt></ruby>いている。",
+      "options": [
+        "This watch is one year old.",
+        "This watch lasts one year.",
+        "This watch was made a year ago.",
+        "This watch has a one-year guarantee."
+      ],
+      "correct": "This watch has a one-year guarantee.",
+      "explanation": "<ruby>保証<rt>ほしょう</rt></ruby>: guarantee."
+    },
+    {
+      "prompt": "Read: <ruby>今年<rt>ことし</rt></ruby>の<ruby>目標<rt>もくひょう</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby><ruby>運動<rt>うんどう</rt></ruby>することだ。",
+      "options": [
+        "My goal is to exercise every day this year.",
+        "I exercised every day last year.",
+        "I don't like exercise.",
+        "I want to rest this year."
+      ],
+      "correct": "My goal is to exercise every day this year.",
+      "explanation": "<ruby>目標<rt>もくひょう</rt></ruby>: goal."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-3-without"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

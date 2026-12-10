@@ -1,0 +1,376 @@
+{
+  "id": "japanese-n5-unit-2-preferences",
+  "slug": "n5-unit-2-preferences",
+  "unit": "Japanese N5 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Things I Like",
+  "title_jp": "すきな もの",
+  "objectives": [
+    "I can say what food and drinks I like and politely decline something.",
+    "Talk about likes with が すきです",
+    "Say you do not like something, gently"
+  ],
+  "vocabulary": [
+    [
+      "すき",
+      "suki",
+      "liked / favourite"
+    ],
+    [
+      "たべもの",
+      "tabemono",
+      "food"
+    ],
+    [
+      "のみもの",
+      "nomimono",
+      "drink / beverage"
+    ],
+    [
+      "おちゃ",
+      "ocha",
+      "tea"
+    ],
+    [
+      "みず",
+      "mizu",
+      "water"
+    ],
+    [
+      "ごはん",
+      "gohan",
+      "cooked rice / meal"
+    ],
+    [
+      "にく",
+      "niku",
+      "meat"
+    ],
+    [
+      "さかな",
+      "sakana",
+      "fish"
+    ],
+    [
+      "やさい",
+      "yasai",
+      "vegetables"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "水",
+      "word_reading": "みず"
+    },
+    {
+      "word_japanese": "食べ物",
+      "word_reading": "たべもの"
+    }
+  ],
+  "concept": {
+    "title": "Likes and dislikes",
+    "text": "Put が after the thing you like and finish with すきです. To say you do not like it, use は and すきじゃないです.\n\nIn reply to an offer, N は ちょっと… is a gentle way to decline. It does not mean you want a little.",
+    "examples": [
+      "やさいが すきです。— I like vegetables.",
+      "にくは すきじゃないです。— I don't like meat.",
+      "さかなは ちょっと…。— Fish isn't really for me."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Talk about likes",
+      "pattern": "N が すきです。 / N が すきですか。",
+      "explanation": "Put が after the thing you like and finish with すきです. Add か to ask. Unlike English like, すき does not take を.",
+      "examples": [
+        {
+          "japanese": "わたしは やさいが すきです。",
+          "romaji": "Watashi wa yasai ga suki desu.",
+          "meaning": "I like vegetables."
+        },
+        {
+          "japanese": "どんな たべものが すきですか。",
+          "romaji": "Donna tabemono ga suki desu ka.",
+          "meaning": "What kind of food do you like?"
+        },
+        {
+          "japanese": "おちゃが すきです。",
+          "romaji": "Ocha ga suki desu.",
+          "meaning": "I like tea."
+        },
+        {
+          "japanese": "さかなが すきですか。",
+          "romaji": "Sakana ga suki desu ka.",
+          "meaning": "Do you like fish?"
+        }
+      ],
+      "notes": [
+        "どんな means what kind of and comes before a noun."
+      ]
+    },
+    {
+      "title": "Say you do not like something, gently",
+      "pattern": "N は すきじゃないです。 / N は ちょっと…。",
+      "explanation": "すきじゃないです means do not like. は here contrasts one food with others. When someone offers you something, N は ちょっと… declines it softly.",
+      "examples": [
+        {
+          "japanese": "にくは すきじゃないです。",
+          "romaji": "Niku wa suki janai desu.",
+          "meaning": "I do not like meat."
+        },
+        {
+          "japanese": "さかなは ちょっと…。",
+          "romaji": "Sakana wa chotto...",
+          "meaning": "Fish isn't really for me…"
+        },
+        {
+          "japanese": "みずは すきじゃないです。",
+          "romaji": "Mizu wa suki janai desu.",
+          "meaning": "I don't like (plain) water."
+        },
+        {
+          "japanese": "やさいは すきです。にくは ちょっと…。",
+          "romaji": "Yasai wa suki desu. Niku wa chotto...",
+          "meaning": "I like vegetables. Meat, not so much…"
+        }
+      ],
+      "notes": [
+        "ちょっと… with the sentence left unfinished is the polite way; saying the negative outright can sound blunt."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "ははは さかなが すきです。",
+      "My mother likes fish."
+    ],
+    [
+      "どんな のみものが すきですか。",
+      "What kind of drinks do you like?"
+    ],
+    [
+      "ごはんが すきです。",
+      "I like rice."
+    ],
+    [
+      "にくは ちょっと…。",
+      "Meat isn't really for me…"
+    ]
+  ],
+  "dialogue": [
+    [
+      "さくら",
+      "どんな たべものが すきですか。",
+      "アン",
+      "やさいが すきです。"
+    ],
+    [
+      "さくら",
+      "にくは？",
+      "アン",
+      "にくは ちょっと…。"
+    ],
+    [
+      "けん",
+      "どんな のみものが すきですか。",
+      "マリア",
+      "おちゃが すきです。"
+    ],
+    [
+      "マリア",
+      "けんさんは さかなが すきですか。",
+      "けん",
+      "はい、すきです。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "水",
+      "onyomi": [
+        "スイ"
+      ],
+      "kunyomi": [
+        "みず",
+        "みず-"
+      ],
+      "meaning_en": "water",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "水",
+          "reading": "みず",
+          "en": "water"
+        },
+        {
+          "word": "水曜日",
+          "reading": "すいようび",
+          "en": "Wednesday"
+        }
+      ],
+      "mnemonic": "A stream with water splashing to both sides."
+    },
+    {
+      "char": "食",
+      "onyomi": [
+        "ショク",
+        "ジキ"
+      ],
+      "kunyomi": [
+        "く.う",
+        "く.らう",
+        "た.べる",
+        "は.む"
+      ],
+      "meaning_en": "eat, food",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "食べ物",
+          "reading": "たべもの",
+          "en": "food"
+        },
+        {
+          "word": "食堂",
+          "reading": "しょくどう",
+          "en": "dining hall"
+        }
+      ],
+      "mnemonic": "A lid over a bowl of good food."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Which means vegetables?",
+      "options": [
+        "やさい",
+        "にく",
+        "さかな",
+        "みず"
+      ],
+      "correct": "やさい",
+      "explanation": "やさい means vegetables."
+    },
+    {
+      "prompt": "Complete: おちゃ ___ すきです。",
+      "options": [
+        "を",
+        "が",
+        "から",
+        "に"
+      ],
+      "correct": "が",
+      "explanation": "が marks what you like in this pattern."
+    },
+    {
+      "prompt": "Translate: さかなは すきじゃないです。",
+      "options": [
+        "I like fish.",
+        "I do not drink water.",
+        "I do not like fish.",
+        "I like meat."
+      ],
+      "correct": "I do not like fish.",
+      "explanation": "じゃない makes the sentence negative."
+    },
+    {
+      "prompt": "Ask what kind of food someone likes.",
+      "options": [
+        "どこに すんでいますか。",
+        "だれの たべものですか。",
+        "なんさいですか。",
+        "どんな たべものが すきですか。"
+      ],
+      "correct": "どんな たべものが すきですか。",
+      "explanation": "どんな + noun asks what kind."
+    },
+    {
+      "prompt": "You offer fish. Someone says さかなは ちょっと…。 What do they mean?",
+      "options": [
+        "A gentle no to the fish",
+        "A request for a little fish",
+        "A strong love of fish",
+        "A question about whose fish it is"
+      ],
+      "correct": "A gentle no to the fish",
+      "explanation": "Trailing off after ちょっと softens a refusal."
+    },
+    {
+      "prompt": "Which word means meat?",
+      "options": [
+        "さかな",
+        "にく",
+        "ごはん",
+        "やさい"
+      ],
+      "correct": "にく",
+      "explanation": "にく is meat."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which means drink or beverage?",
+      "options": [
+        "たべもの",
+        "かぞく",
+        "のみもの",
+        "ひと"
+      ],
+      "correct": "のみもの",
+      "explanation": "のみもの means a drink."
+    },
+    {
+      "prompt": "Read: ごはんが すきです。",
+      "options": [
+        "I do not like rice.",
+        "I live in Japan.",
+        "Whose rice is this?",
+        "I like rice."
+      ],
+      "correct": "I like rice.",
+      "explanation": "ごはん is cooked rice or a meal."
+    },
+    {
+      "prompt": "Choose: I like tea.",
+      "options": [
+        "おちゃが すきです。",
+        "おちゃを すきです。",
+        "おちゃに すきです。",
+        "おちゃが すきじゃないです。"
+      ],
+      "correct": "おちゃが すきです。",
+      "explanation": "Use が before すきです."
+    },
+    {
+      "prompt": "Reply yes to やさいが すきですか。",
+      "options": [
+        "いいえ、すきです。",
+        "はい、すきです。",
+        "はい、すきじゃないです。",
+        "だれのですか。"
+      ],
+      "correct": "はい、すきです。",
+      "explanation": "When the food is understood, すきです is enough."
+    },
+    {
+      "prompt": "Read: ははは さかなが すきです。わたしは さかなは すきじゃないです。 Who likes fish?",
+      "options": [
+        "The speaker",
+        "Both",
+        "The speaker's mother",
+        "Neither"
+      ],
+      "correct": "The speaker's mother",
+      "explanation": "はは likes it; わたし does not."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

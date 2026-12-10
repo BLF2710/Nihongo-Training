@@ -2,7 +2,7 @@ import { toPlain } from "../lib/furigana";
 import RubyText from "./RubyText";
 import { useState } from "react";
 import type { ReactNode } from "react";
-import type { StudyLesson, VocabularyItem } from "../data/japaneseUnit1Reference";
+import type { StudyLesson, VocabularyItem } from "../data/studyReference";
 import { speakJapanese, supportsJapaneseSpeech } from "../services/japaneseSpeech";
 
 const controlClass = "rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm font-bold text-gray-700 hover:border-emerald-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 disabled:cursor-not-allowed disabled:opacity-40";

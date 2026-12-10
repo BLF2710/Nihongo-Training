@@ -1,0 +1,290 @@
+{
+  "id": "japanese-n2-unit-8-review",
+  "slug": "n2-unit-8-review",
+  "unit": "Japanese N2 Unit 8",
+  "unit_number": 8,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 8 Review",
+  "title_jp": "ユニット8の ふくしゅう",
+  "objectives": [
+    "I can use the formal expressions of reports and notices.",
+    "Choose between をめぐって, にわたって, に<ruby>加<rt>くわ</rt></ruby>えて, に<ruby>代<rt>か</rt></ruby>わって and をもって",
+    "Read a news report"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>予算<rt>よさん</rt></ruby>",
+      "",
+      "budget"
+    ],
+    [
+      "<ruby>計算<rt>けいさん</rt></ruby>",
+      "",
+      "calculation (+ する)"
+    ],
+    [
+      "<ruby>県内<rt>けんない</rt></ruby>",
+      "",
+      "within the prefecture"
+    ],
+    [
+      "<ruby>中央<rt>ちゅうおう</rt></ruby>",
+      "",
+      "centre"
+    ],
+    [
+      "<ruby>道路<rt>どうろ</rt></ruby>",
+      "",
+      "road"
+    ],
+    [
+      "<ruby>途中<rt>とちゅう</rt></ruby>",
+      "",
+      "on the way, midway"
+    ],
+    [
+      "<ruby>橋<rt>はし</rt></ruby>",
+      "",
+      "bridge"
+    ],
+    [
+      "<ruby>速度<rt>そくど</rt></ruby>",
+      "",
+      "speed"
+    ],
+    [
+      "<ruby>各地<rt>かくち</rt></ruby>",
+      "",
+      "every region, various places"
+    ],
+    [
+      "<ruby>個人<rt>こじん</rt></ruby>",
+      "",
+      "individual, personal"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 8 together",
+    "text": "Formal expressions:\n・をめぐって: over an issue; にかけては: when it comes to\n・にわたって: over, throughout; から〜にかけて: from … to\n・に<ruby>加<rt>くわ</rt></ruby>えて / うえに: in addition, on top of\n・に<ruby>代<rt>か</rt></ruby>わって / を<ruby>代表<rt>だいひょう</rt></ruby>して: on behalf of\n・をもって: as of; に<ruby>際<rt>さい</rt></ruby>して: on the occasion of; につき: because of, per",
+    "examples": [
+      "<ruby>三日間<rt>みっかかん</rt></ruby>にわたって<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った。",
+      "<ruby>本日<rt>ほんじつ</rt></ruby>をもって<ruby>閉店<rt>へいてん</rt></ruby>いたします。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>県内<rt>けんない</rt></ruby>の<ruby>道路<rt>どうろ</rt></ruby>の<ruby>予算<rt>よさん</rt></ruby>をめぐって、<ruby>意見<rt>いけん</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かれた。",
+      "Opinions were divided over the prefecture's road budget."
+    ],
+    [
+      "<ruby>町<rt>まち</rt></ruby>の<ruby>中央<rt>ちゅうおう</rt></ruby>にある<ruby>橋<rt>はし</rt></ruby>は、<ruby>百年<rt>ひゃくねん</rt></ruby>にわたって<ruby>使<rt>つか</rt></ruby>われてきた。",
+      "The bridge in the centre of town has been in use for a hundred years."
+    ],
+    [
+      "<ruby>途中<rt>とちゅう</rt></ruby>で<ruby>速度<rt>そくど</rt></ruby>を<ruby>落<rt>お</rt></ruby>としてください。",
+      "Please slow down on the way."
+    ],
+    [
+      "<ruby>全国<rt>ぜんこく</rt></ruby><ruby>各地<rt>かくち</rt></ruby>から、<ruby>個人<rt>こじん</rt></ruby>の<ruby>参加者<rt>さんかしゃ</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まった。",
+      "Individual participants came from all over the country."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "この<ruby>計算<rt>けいさん</rt></ruby>、<ruby>手伝<rt>てつだ</rt></ruby>ってくれる？",
+      "ゆき",
+      "いいよ。<ruby>計算<rt>けいさん</rt></ruby>にかけては<ruby>自信<rt>じしん</rt></ruby>があるから。"
+    ],
+    [
+      "アナ",
+      "<ruby>台風<rt>たいふう</rt></ruby>はどうなりましたか。",
+      "たなか",
+      "<ruby>九州<rt>きゅうしゅう</rt></ruby>から<ruby>本州<rt>ほんしゅう</rt></ruby>にかけて、<ruby>大雨<rt>おおあめ</rt></ruby>に<ruby>加<rt>くわ</rt></ruby>えて<ruby>強<rt>つよ</rt></ruby>い<ruby>風<rt>かぜ</rt></ruby>も<ruby>吹<rt>ふ</rt></ruby>いたそうです。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>店<rt>みせ</rt></ruby>、もう<ruby>開<rt>あ</rt></ruby>いてないの？",
+      "リー",
+      "うん、<ruby>先月<rt>せんげつ</rt></ruby><ruby>末<rt>まつ</rt></ruby>をもって<ruby>閉店<rt>へいてん</rt></ruby>したんだって。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "News report",
+    "text_jp": "<ruby>昨日<rt>きのう</rt></ruby>から<ruby>今日<rt>きょう</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>にかけて、<ruby>台風<rt>たいふう</rt></ruby><ruby>十号<rt>じゅうごう</rt></ruby>が<ruby>県内<rt>けんない</rt></ruby>を<ruby>通過<rt>つうか</rt></ruby>した。<ruby>大雨<rt>おおあめ</rt></ruby>に<ruby>加<rt>くわ</rt></ruby>えて<ruby>強<rt>つよ</rt></ruby>い<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>き、<ruby>県内<rt>けんない</rt></ruby><ruby>各地<rt>かくち</rt></ruby>で<ruby>道路<rt>どうろ</rt></ruby>が<ruby>通行止<rt>つうこうど</rt></ruby>めになった。\n<ruby>特<rt>とく</rt></ruby>に<ruby>中央<rt>ちゅうおう</rt></ruby><ruby>地区<rt>ちく</rt></ruby>では、<ruby>約<rt>やく</rt></ruby><ruby>十<rt>じゅっ</rt></ruby>キロにわたって<ruby>停電<rt>ていでん</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いた。また、<ruby>川<rt>かわ</rt></ruby>にかかる<ruby>古<rt>ふる</rt></ruby>い<ruby>橋<rt>はし</rt></ruby>が<ruby>一部<rt>いちぶ</rt></ruby>こわれ、<ruby>通行<rt>つうこう</rt></ruby>できなくなっている。\n<ruby>橋<rt>はし</rt></ruby>のしゅうりをめぐっては、<ruby>以前<rt>いぜん</rt></ruby>から<ruby>予算<rt>よさん</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないという<ruby>声<rt>こえ</rt></ruby>があった。<ruby>今日<rt>きょう</rt></ruby>の<ruby>会見<rt>かいけん</rt></ruby>では、しゅっちょう<ruby>中<rt>ちゅう</rt></ruby>の<ruby>知事<rt>ちじ</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって<ruby>副<rt>ふく</rt></ruby><ruby>知事<rt>ちじ</rt></ruby>が「できるだけ<ruby>早<rt>はや</rt></ruby>くしゅうりを<ruby>進<rt>すす</rt></ruby>めたい」と<ruby>話<rt>はな</rt></ruby>した。",
+    "en_translation": "From yesterday until this morning, Typhoon No. 10 passed through the prefecture. On top of heavy rain, strong winds blew, and roads were closed in many parts of the prefecture.\nIn the central district especially, a power cut continued across about ten kilometres. In addition, an old bridge over the river was partly damaged and can no longer be crossed.\nThere had long been complaints that the budget for repairing the bridge was not enough. At today's press conference, the deputy governor spoke in place of the governor, who is away on business, and said, \"We want to push ahead with repairs as quickly as possible.\"",
+    "questions": [
+      {
+        "prompt": "When did the typhoon pass?",
+        "options": [
+          "Last week",
+          "From yesterday to this morning",
+          "Only this afternoon",
+          "It hasn't arrived yet"
+        ],
+        "correct": "From yesterday to this morning",
+        "explanation": "<ruby>昨日<rt>きのう</rt></ruby>から<ruby>今日<rt>きょう</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>にかけて。"
+      },
+      {
+        "prompt": "What happened in the central district?",
+        "options": [
+          "A new bridge opened",
+          "A festival was held",
+          "A power cut across about 10 km",
+          "Nothing happened"
+        ],
+        "correct": "A power cut across about 10 km",
+        "explanation": "<ruby>約<rt>やく</rt></ruby><ruby>十<rt>じゅっ</rt></ruby>キロにわたって<ruby>停電<rt>ていでん</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いた。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The governor spoke at the press conference.",
+        "answer": "false",
+        "explanation": "<ruby>知事<rt>ちじ</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって<ruby>副<rt>ふく</rt></ruby><ruby>知事<rt>ちじ</rt></ruby>が<ruby>話<rt>はな</rt></ruby>した。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>大雨<rt>おおあめ</rt></ruby>に___<ruby>強<rt>つよ</rt></ruby>い<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>き…",
+        "answers": [
+          "加⁠えて",
+          "くわえて"
+        ],
+        "explanation": "に<ruby>加<rt>くわ</rt></ruby>えて: in addition to."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence mentions an old complaint about money?",
+        "explanation": "<ruby>橋<rt>はし</rt></ruby>のしゅうりをめぐっては、<ruby>以前<rt>いぜん</rt></ruby>から<ruby>予算<rt>よさん</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないという<ruby>声<rt>こえ</rt></ruby>があった。",
+        "paragraph": 3,
+        "sentence": 1
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>予算<rt>よさん</rt></ruby>を＿＿、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>長引<rt>ながび</rt></ruby>いた。",
+      "options": [
+        "わたって",
+        "<ruby>加<rt>くわ</rt></ruby>えて",
+        "めぐって",
+        "もって"
+      ],
+      "correct": "めぐって",
+      "explanation": "Over an issue: をめぐって."
+    },
+    {
+      "prompt": "Complete: <ruby>三日間<rt>みっかかん</rt></ruby>に＿＿、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われた。",
+      "options": [
+        "めぐって",
+        "<ruby>代<rt>か</rt></ruby>わって",
+        "<ruby>際<rt>さい</rt></ruby>して",
+        "わたって"
+      ],
+      "correct": "わたって",
+      "explanation": "Over a period: にわたって."
+    },
+    {
+      "prompt": "Complete: この<ruby>店<rt>みせ</rt></ruby>は<ruby>安<rt>やす</rt></ruby>い＿＿、おいしい。",
+      "options": [
+        "うえに",
+        "<ruby>反面<rt>はんめん</rt></ruby>",
+        "につき",
+        "をもって"
+      ],
+      "correct": "うえに",
+      "explanation": "On top of: うえに."
+    },
+    {
+      "prompt": "Complete: <ruby>社長<rt>しゃちょう</rt></ruby>に＿＿、<ruby>私<rt>わたし</rt></ruby>がごあいさつします。",
+      "options": [
+        "わたって",
+        "<ruby>代<rt>か</rt></ruby>わって",
+        "めぐって",
+        "<ruby>加<rt>くわ</rt></ruby>えて"
+      ],
+      "correct": "<ruby>代<rt>か</rt></ruby>わって",
+      "explanation": "On behalf of: に<ruby>代<rt>か</rt></ruby>わって."
+    },
+    {
+      "prompt": "Complete: <ruby>工事中<rt>こうじちゅう</rt></ruby>に＿＿、<ruby>通行<rt>つうこう</rt></ruby>できません。",
+      "options": [
+        "<ruby>際<rt>さい</rt></ruby>して",
+        "わたって",
+        "つき",
+        "<ruby>代<rt>か</rt></ruby>わって"
+      ],
+      "correct": "つき",
+      "explanation": "Because of: につき."
+    },
+    {
+      "prompt": "Which word means \"speed\"?",
+      "options": [
+        "<ruby>途中<rt>とちゅう</rt></ruby>",
+        "<ruby>予算<rt>よさん</rt></ruby>",
+        "<ruby>中央<rt>ちゅうおう</rt></ruby>",
+        "<ruby>速度<rt>そくど</rt></ruby>"
+      ],
+      "correct": "<ruby>速度<rt>そくど</rt></ruby>",
+      "explanation": "<ruby>速度<rt>そくど</rt></ruby>: speed."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>本日<rt>ほんじつ</rt></ruby>をもって<ruby>閉店<rt>へいてん</rt></ruby>いたします。",
+      "options": [
+        "We close as of today.",
+        "We open today.",
+        "We close for one day only.",
+        "We close at lunchtime."
+      ],
+      "correct": "We close as of today.",
+      "explanation": "をもって: as of."
+    },
+    {
+      "prompt": "Read: <ruby>計算<rt>けいさん</rt></ruby>にかけては、<ruby>彼<rt>かれ</rt></ruby>がクラスで<ruby>一番<rt>いちばん</rt></ruby>だ。",
+      "options": [
+        "He's worst at arithmetic.",
+        "He's best in the class at arithmetic.",
+        "He counts the class.",
+        "He is first in line."
+      ],
+      "correct": "He's best in the class at arithmetic.",
+      "explanation": "にかけては: when it comes to."
+    },
+    {
+      "prompt": "Which word means \"every region\"?",
+      "options": [
+        "<ruby>個人<rt>こじん</rt></ruby>",
+        "<ruby>県内<rt>けんない</rt></ruby>",
+        "<ruby>各地<rt>かくち</rt></ruby>",
+        "<ruby>道路<rt>どうろ</rt></ruby>"
+      ],
+      "correct": "<ruby>各地<rt>かくち</rt></ruby>",
+      "explanation": "<ruby>各地<rt>かくち</rt></ruby>: every region."
+    },
+    {
+      "prompt": "Read: <ruby>学生<rt>がくせい</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>して、お<ruby>礼<rt>れい</rt></ruby>を<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます。",
+      "options": [
+        "The students thank their representative.",
+        "I thank one student.",
+        "The students refuse to say thanks.",
+        "On behalf of the students, I thank you."
+      ],
+      "correct": "On behalf of the students, I thank you.",
+      "explanation": "を<ruby>代表<rt>だいひょう</rt></ruby>して: representing."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-8-over-an-issue",
+    "japanese-n2-unit-8-throughout",
+    "japanese-n2-unit-8-in-addition",
+    "japanese-n2-unit-8-on-behalf",
+    "japanese-n2-unit-8-notices"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

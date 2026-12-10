@@ -1,0 +1,549 @@
+{
+  "id": "japanese-n1-unit-5-goes-without-saying",
+  "slug": "n1-unit-5-goes-without-saying",
+  "unit": "Japanese N1 Unit 5",
+  "unit_number": 5,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "It Goes Without Saying",
+  "title_jp": "〜までも ない",
+  "objectives": [
+    "I can say something goes without saying.",
+    "Say \"there's no need to\" with V-る + までもない",
+    "Say \"without even needing to\" with V-る + までもなく",
+    "Talk about the old, the eternal, the next day, rising, situations, abbreviations, totals and complexity"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>新旧<rt>しんきゅう</rt></ruby>",
+      "",
+      "old and new"
+    ],
+    [
+      "<ruby>永遠<rt>えいえん</rt></ruby>",
+      "",
+      "eternity, forever"
+    ],
+    [
+      "<ruby>翌日<rt>よくじつ</rt></ruby>",
+      "",
+      "the next day"
+    ],
+    [
+      "<ruby>上昇<rt>じょうしょう</rt></ruby>",
+      "",
+      "rise (+ する)"
+    ],
+    [
+      "<ruby>状況<rt>じょうきょう</rt></ruby>",
+      "",
+      "situation"
+    ],
+    [
+      "<ruby>不況<rt>ふきょう</rt></ruby>",
+      "",
+      "recession"
+    ],
+    [
+      "<ruby>省略<rt>しょうりゃく</rt></ruby>",
+      "",
+      "omission (+ する)"
+    ],
+    [
+      "<ruby>総合<rt>そうごう</rt></ruby>",
+      "",
+      "overall, comprehensive"
+    ],
+    [
+      "<ruby>複雑<rt>ふくざつ</rt></ruby>",
+      "",
+      "complicated"
+    ],
+    [
+      "<ruby>複数<rt>ふくすう</rt></ruby>",
+      "",
+      "plural, several"
+    ],
+    [
+      "〜までもない",
+      "",
+      "there's no need to"
+    ],
+    [
+      "〜までもなく",
+      "",
+      "without even needing to"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "新旧",
+      "word_reading": "しんきゅう"
+    },
+    {
+      "word_japanese": "永遠",
+      "word_reading": "えいえん"
+    },
+    {
+      "word_japanese": "翌日",
+      "word_reading": "よくじつ"
+    },
+    {
+      "word_japanese": "上昇",
+      "word_reading": "じょうしょう"
+    },
+    {
+      "word_japanese": "状況",
+      "word_reading": "じょうきょう"
+    },
+    {
+      "word_japanese": "不況",
+      "word_reading": "ふきょう"
+    },
+    {
+      "word_japanese": "省略",
+      "word_reading": "しょうりゃく"
+    },
+    {
+      "word_japanese": "総合",
+      "word_reading": "そうごう"
+    },
+    {
+      "word_japanese": "複雑",
+      "word_reading": "ふくざつ"
+    },
+    {
+      "word_japanese": "複数",
+      "word_reading": "ふくすう"
+    }
+  ],
+  "concept": {
+    "title": "No need even to",
+    "text": "V-る + までもない says something is so obvious or simple that there is no need to do it:\nそんな<ruby>簡単<rt>かんたん</rt></ruby>なこと、<ruby>説明<rt>せつめい</rt></ruby>するまでもない。 Something that simple needs no explanation.\n\nV-る + までもなく comes in the middle of a sentence:\n<ruby>言<rt>い</rt></ruby>うまでもなく、<ruby>健康<rt>けんこう</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>だ。 It goes without saying that health is important.\n<ruby>言<rt>い</rt></ruby>うまでもない is the most common phrase.",
+    "examples": [
+      "<ruby>調<rt>しら</rt></ruby>べるまでもなく、<ruby>答<rt>こた</rt></ruby>えは<ruby>明<rt>あき</rt></ruby>らかだ。",
+      "わざわざ<ruby>行<rt>い</rt></ruby>くまでもない。<ruby>電話<rt>でんわ</rt></ruby>で<ruby>十分<rt>じゅうぶん</rt></ruby>だ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "No need to: 〜までもない",
+      "pattern": "V-る + までもない",
+      "explanation": "It's too obvious or simple to bother.",
+      "examples": [
+        {
+          "japanese": "そんな<ruby>簡単<rt>かんたん</rt></ruby>なこと、<ruby>説明<rt>せつめい</rt></ruby>するまでもない。",
+          "romaji": "",
+          "meaning": "Something that simple needs no explanation."
+        },
+        {
+          "japanese": "わざわざ<ruby>行<rt>い</rt></ruby>くまでもない。<ruby>電話<rt>でんわ</rt></ruby>で<ruby>十分<rt>じゅうぶん</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "There's no need to go all that way. A phone call is enough."
+        },
+        {
+          "japanese": "この<ruby>程度<rt>ていど</rt></ruby>のけがなら、<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>くまでもない。",
+          "romaji": "",
+          "meaning": "An injury this minor doesn't need a hospital."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しいことは、<ruby>言<rt>い</rt></ruby>うまでもない。",
+          "romaji": "",
+          "meaning": "It goes without saying that he is right."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Without even needing to: 〜までもなく",
+      "pattern": "V-る + までもなく",
+      "explanation": "Used mid-sentence.",
+      "examples": [
+        {
+          "japanese": "<ruby>言<rt>い</rt></ruby>うまでもなく、<ruby>健康<rt>けんこう</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "It goes without saying that health is important."
+        },
+        {
+          "japanese": "<ruby>調<rt>しら</rt></ruby>べるまでもなく、<ruby>答<rt>こた</rt></ruby>えは<ruby>明<rt>あき</rt></ruby>らかだ。",
+          "romaji": "",
+          "meaning": "The answer is clear without even looking it up."
+        },
+        {
+          "japanese": "<ruby>聞<rt>き</rt></ruby>くまでもなく、<ruby>彼<rt>かれ</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>れば<ruby>結果<rt>けっか</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かった。",
+          "romaji": "",
+          "meaning": "I didn't even need to ask; his face told me the result."
+        },
+        {
+          "japanese": "<ruby>言<rt>い</rt></ruby>うまでもなく、<ruby>不況<rt>ふきょう</rt></ruby>の<ruby>時<rt>とき</rt></ruby>は<ruby>物<rt>もの</rt></ruby>が<ruby>売<rt>う</rt></ruby>れにくい。",
+          "romaji": "",
+          "meaning": "Needless to say, things are hard to sell during a recession."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>二人<rt>ふたり</rt></ruby>は<ruby>永遠<rt>えいえん</rt></ruby>の<ruby>愛<rt>あい</rt></ruby>をちかった。",
+      "The two vowed eternal love."
+    ],
+    [
+      "<ruby>試験<rt>しけん</rt></ruby>の<ruby>翌日<rt>よくじつ</rt></ruby>、<ruby>熱<rt>ねつ</rt></ruby>が<ruby>出<rt>で</rt></ruby>た。",
+      "I got a fever the day after the exam."
+    ],
+    [
+      "<ruby>気温<rt>きおん</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>に<ruby>上昇<rt>じょうしょう</rt></ruby>した。",
+      "The temperature rose suddenly."
+    ],
+    [
+      "この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>思<rt>おも</rt></ruby>ったより<ruby>複雑<rt>ふくざつ</rt></ruby>だ。",
+      "This problem is more complicated than I thought."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>明日<rt>あした</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>、<ruby>資料<rt>しりょう</rt></ruby>を<ruby>印刷<rt>いんさつ</rt></ruby>したほうがいい？",
+      "ゆき",
+      "<ruby>三人<rt>さんにん</rt></ruby>だけだから、<ruby>印刷<rt>いんさつ</rt></ruby>するまでもないよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>今<rt>いま</rt></ruby>の<ruby>状況<rt>じょうきょう</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>してもらえますか。",
+      "たなか",
+      "<ruby>少<rt>すこ</rt></ruby>し<ruby>複雑<rt>ふくざつ</rt></ruby>なので、くわしい<ruby>部分<rt>ぶぶん</rt></ruby>は<ruby>省略<rt>しょうりゃく</rt></ruby>しますね。"
+    ],
+    [
+      "マイ",
+      "この<ruby>店<rt>みせ</rt></ruby>、おいしい？",
+      "リー",
+      "この<ruby>行列<rt>ぎょうれつ</rt></ruby>を<ruby>見<rt>み</rt></ruby>れば、<ruby>聞<rt>き</rt></ruby>くまでもないでしょう。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "旧",
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "ふる.い",
+        "もと"
+      ],
+      "meaning_en": "old, former",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "新旧",
+          "reading": "しんきゅう",
+          "en": "old and new"
+        },
+        {
+          "word": "旧式",
+          "reading": "きゅうしき",
+          "en": "old-fashioned"
+        }
+      ],
+      "mnemonic": "One line (丨) beside the day (日) long gone."
+    },
+    {
+      "char": "永",
+      "onyomi": [
+        "エイ"
+      ],
+      "kunyomi": [
+        "なが.い"
+      ],
+      "meaning_en": "eternal",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "永遠",
+          "reading": "えいえん",
+          "en": "eternity"
+        },
+        {
+          "word": "永久",
+          "reading": "えいきゅう",
+          "en": "permanence"
+        }
+      ],
+      "mnemonic": "Water (水) flowing on and on."
+    },
+    {
+      "char": "翌",
+      "onyomi": [
+        "ヨク"
+      ],
+      "kunyomi": [],
+      "meaning_en": "next",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "翌日",
+          "reading": "よくじつ",
+          "en": "the next day"
+        },
+        {
+          "word": "翌年",
+          "reading": "よくねん",
+          "en": "the next year"
+        }
+      ],
+      "mnemonic": "Wings (羽) standing (立) ready for tomorrow."
+    },
+    {
+      "char": "昇",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "のぼ.る"
+      ],
+      "meaning_en": "rise",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "上昇",
+          "reading": "じょうしょう",
+          "en": "rise"
+        },
+        {
+          "word": "昇る",
+          "reading": "のぼる",
+          "en": "to rise"
+        }
+      ],
+      "mnemonic": "The sun (日) lifted up by two hands (升)."
+    },
+    {
+      "char": "況",
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "まし.て",
+        "いわ.んや",
+        "おもむき"
+      ],
+      "meaning_en": "situation",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "状況",
+          "reading": "じょうきょう",
+          "en": "situation"
+        },
+        {
+          "word": "不況",
+          "reading": "ふきょう",
+          "en": "recession"
+        }
+      ],
+      "mnemonic": "Water (氵) and an older brother (兄) watching it."
+    },
+    {
+      "char": "略",
+      "onyomi": [
+        "リャク"
+      ],
+      "kunyomi": [
+        "ほぼ",
+        "はぶ.く",
+        "おか.す",
+        "おさ.める",
+        "はかりごと",
+        "はか.る"
+      ],
+      "meaning_en": "abbreviate",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "省略",
+          "reading": "しょうりゃく",
+          "en": "omission"
+        },
+        {
+          "word": "略す",
+          "reading": "りゃくす",
+          "en": "to abbreviate"
+        }
+      ],
+      "mnemonic": "Each (各) field (田) given a short name."
+    },
+    {
+      "char": "総",
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "す.べて",
+        "すべ.て",
+        "ふさ"
+      ],
+      "meaning_en": "total, general",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "総合",
+          "reading": "そうごう",
+          "en": "comprehensive"
+        },
+        {
+          "word": "総理",
+          "reading": "そうり",
+          "en": "prime minister"
+        }
+      ],
+      "mnemonic": "Threads (糸) all tied by one heart (心)."
+    },
+    {
+      "char": "複",
+      "onyomi": [
+        "フク"
+      ],
+      "kunyomi": [],
+      "meaning_en": "multiple",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "複雑",
+          "reading": "ふくざつ",
+          "en": "complicated"
+        },
+        {
+          "word": "複数",
+          "reading": "ふくすう",
+          "en": "several"
+        }
+      ],
+      "mnemonic": "Clothes (衤) folded over and over (复)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: そんな<ruby>簡単<rt>かんたん</rt></ruby>なこと、<ruby>説明<rt>せつめい</rt></ruby>する＿＿。",
+      "options": [
+        "に<ruby>値<rt>あたい</rt></ruby>する",
+        "に<ruby>足<rt>た</rt></ruby>る",
+        "までもない",
+        "とあって"
+      ],
+      "correct": "までもない",
+      "explanation": "No need to: までもない."
+    },
+    {
+      "prompt": "Complete: <ruby>言<rt>い</rt></ruby>う＿＿、<ruby>健康<rt>けんこう</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+      "options": [
+        "までもない",
+        "ばこそ",
+        "にかこつけて",
+        "までもなく"
+      ],
+      "correct": "までもなく",
+      "explanation": "Mid-sentence: までもなく."
+    },
+    {
+      "prompt": "Which form goes before までもない?",
+      "options": [
+        "V-る",
+        "V-た",
+        "V-て",
+        "V-ない"
+      ],
+      "correct": "V-る",
+      "explanation": "Dictionary form + までもない."
+    },
+    {
+      "prompt": "Which word means \"recession\"?",
+      "options": [
+        "<ruby>状況<rt>じょうきょう</rt></ruby>",
+        "<ruby>不況<rt>ふきょう</rt></ruby>",
+        "<ruby>上昇<rt>じょうしょう</rt></ruby>",
+        "<ruby>総合<rt>そうごう</rt></ruby>"
+      ],
+      "correct": "<ruby>不況<rt>ふきょう</rt></ruby>",
+      "explanation": "<ruby>不況<rt>ふきょう</rt></ruby>: recession."
+    },
+    {
+      "prompt": "How is 翌日⁠ read?",
+      "options": [
+        "よくにち",
+        "よくび",
+        "よくじつ",
+        "あすじつ"
+      ],
+      "correct": "よくじつ",
+      "explanation": "翌日⁠ is read よくじつ."
+    },
+    {
+      "prompt": "Review (lesson 1): complete この<ruby>映画<rt>えいが</rt></ruby>は<ruby>一見<rt>いっけん</rt></ruby>に＿＿。",
+      "options": [
+        "までもない",
+        "たりる",
+        "あって",
+        "あたいする"
+      ],
+      "correct": "あたいする",
+      "explanation": "Worth: に<ruby>値<rt>あたい</rt></ruby>する."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: わざわざ<ruby>行<rt>い</rt></ruby>くまでもない。<ruby>電話<rt>でんわ</rt></ruby>で<ruby>十分<rt>じゅうぶん</rt></ruby>だ。",
+      "options": [
+        "No need to go; a phone call is enough.",
+        "You must go in person.",
+        "Phones don't work there.",
+        "Going is more polite than calling."
+      ],
+      "correct": "No need to go; a phone call is enough.",
+      "explanation": "までもない: no need to."
+    },
+    {
+      "prompt": "Which word means \"complicated\"?",
+      "options": [
+        "<ruby>複数<rt>ふくすう</rt></ruby>",
+        "<ruby>複雑<rt>ふくざつ</rt></ruby>",
+        "<ruby>省略<rt>しょうりゃく</rt></ruby>",
+        "<ruby>永遠<rt>えいえん</rt></ruby>"
+      ],
+      "correct": "<ruby>複雑<rt>ふくざつ</rt></ruby>",
+      "explanation": "<ruby>複雑<rt>ふくざつ</rt></ruby>: complicated."
+    },
+    {
+      "prompt": "Read: <ruby>調<rt>しら</rt></ruby>べるまでもなく、<ruby>答<rt>こた</rt></ruby>えは<ruby>明<rt>あき</rt></ruby>らかだ。",
+      "options": [
+        "We must check to find the answer.",
+        "Nobody knows the answer.",
+        "The answer is obvious without checking.",
+        "The answer is hidden."
+      ],
+      "correct": "The answer is obvious without checking.",
+      "explanation": "までもなく: without needing to."
+    },
+    {
+      "prompt": "Read: <ruby>気温<rt>きおん</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>に<ruby>上昇<rt>じょうしょう</rt></ruby>した。",
+      "options": [
+        "The temperature dropped.",
+        "The temperature stayed the same.",
+        "It snowed suddenly.",
+        "The temperature rose suddenly."
+      ],
+      "correct": "The temperature rose suddenly.",
+      "explanation": "<ruby>上昇<rt>じょうしょう</rt></ruby>: rise."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-5-worth-it"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

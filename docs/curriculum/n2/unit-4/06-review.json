@@ -1,0 +1,289 @@
+{
+  "id": "japanese-n2-unit-4-review",
+  "slug": "n2-unit-4-review",
+  "unit": "Japanese N2 Unit 4",
+  "unit_number": 4,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 4 Review",
+  "title_jp": "ユニット4の ふくしゅう",
+  "objectives": [
+    "I can talk about degree and limits.",
+    "Choose between にすぎない, てたまらない, ばかりか, どころか and に<ruby>限<rt>かぎ</rt></ruby>って",
+    "Read a shop's announcement"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>事件<rt>じけん</rt></ruby>",
+      "",
+      "incident, case (crime)"
+    ],
+    [
+      "<ruby>偶然<rt>ぐうぜん</rt></ruby>",
+      "",
+      "chance; by chance"
+    ],
+    [
+      "<ruby>突然<rt>とつぜん</rt></ruby>",
+      "",
+      "suddenly"
+    ],
+    [
+      "<ruby>猫<rt>ねこ</rt></ruby>",
+      "",
+      "cat"
+    ],
+    [
+      "<ruby>鳴<rt>な</rt></ruby>く",
+      "",
+      "(animal, bird) to cry, sing"
+    ],
+    [
+      "<ruby>米<rt>こめ</rt></ruby>",
+      "",
+      "rice (uncooked)"
+    ],
+    [
+      "<ruby>貯金<rt>ちょきん</rt></ruby>",
+      "",
+      "savings (+ する: to save money)"
+    ],
+    [
+      "<ruby>資料<rt>しりょう</rt></ruby>",
+      "",
+      "materials, documents"
+    ],
+    [
+      "<ruby>週末<rt>しゅうまつ</rt></ruby>",
+      "",
+      "weekend"
+    ],
+    [
+      "<ruby>久<rt>ひさ</rt></ruby>しぶり",
+      "",
+      "after a long time"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 4 together",
+    "text": "How much, and how far:\n・にすぎない: merely; にほかならない: nothing other than\n・てたまらない / てならない / てしょうがない: unbearably\n・ばかりか / のみならず: not only … but also\n・どころか: far from; どころではない: in no state to\n・に<ruby>限<rt>かぎ</rt></ruby>って: just when; に<ruby>限<rt>かぎ</rt></ruby>らず: not only",
+    "examples": [
+      "それは<ruby>偶然<rt>ぐうぜん</rt></ruby>にすぎない。",
+      "<ruby>週末<rt>しゅうまつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、いつもこんでいる。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>久<rt>ひさ</rt></ruby>しぶりに<ruby>実家<rt>じっか</rt></ruby>の<ruby>猫<rt>ねこ</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いたくてたまらない。",
+      "I'm dying to see our family cat after so long."
+    ],
+    [
+      "<ruby>駅<rt>えき</rt></ruby>で<ruby>偶然<rt>ぐうぜん</rt></ruby>、<ruby>昔<rt>むかし</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>に<ruby>会<rt>あ</rt></ruby>った。",
+      "I ran into my old teacher at the station by chance."
+    ],
+    [
+      "<ruby>貯金<rt>ちょきん</rt></ruby>どころか、<ruby>毎月<rt>まいつき</rt></ruby><ruby>赤字<rt>あかじ</rt></ruby>だ。",
+      "Far from saving, I'm in the red every month."
+    ],
+    [
+      "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>資料<rt>しりょう</rt></ruby>は、<ruby>日本語<rt>にほんご</rt></ruby>ばかりか<ruby>英語<rt>えいご</rt></ruby>でも<ruby>用意<rt>ようい</rt></ruby>した。",
+      "I prepared the meeting materials not only in Japanese but in English too."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "となりの<ruby>猫<rt>ねこ</rt></ruby>、また<ruby>鳴<rt>な</rt></ruby>いてる。",
+      "ゆき",
+      "<ruby>夜中<rt>よなか</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って<ruby>鳴<rt>な</rt></ruby>くから、<ruby>眠<rt>ねむ</rt></ruby>れなくてしょうがないよ。"
+    ],
+    [
+      "アナ",
+      "その<ruby>事件<rt>じけん</rt></ruby>、<ruby>本当<rt>ほんとう</rt></ruby>にあったんですか。",
+      "たなか",
+      "いいえ、ネットのうわさにすぎませんよ。"
+    ],
+    [
+      "マイ",
+      "<ruby>週末<rt>しゅうまつ</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>に<ruby>行<rt>い</rt></ruby>かない？",
+      "リー",
+      "ごめん、<ruby>試験<rt>しけん</rt></ruby><ruby>前<rt>まえ</rt></ruby>で<ruby>映画<rt>えいが</rt></ruby>どころじゃないんだ。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Shop announcement",
+    "text_jp": "いつもご<ruby>利用<rt>りよう</rt></ruby>いただき、ありがとうございます。\n<ruby>今年<rt>ことし</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かったため、<ruby>米<rt>こめ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がっています。<ruby>米<rt>こめ</rt></ruby>ばかりか、<ruby>小麦粉<rt>こむぎこ</rt></ruby>ややさいも<ruby>高<rt>たか</rt></ruby>くなっており、<ruby>当店<rt>とうてん</rt></ruby>も<ruby>大変<rt>たいへん</rt></ruby><ruby>困<rt>こま</rt></ruby>っております。\nしかし、お<ruby>客様<rt>きゃくさま</rt></ruby>に<ruby>喜<rt>よろこ</rt></ruby>んでいただくため、<ruby>今週<rt>こんしゅう</rt></ruby>の<ruby>週末<rt>しゅうまつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>り、おべんとうを<ruby>全品<rt>ぜんぴん</rt></ruby><ruby>百円引<rt>ひゃくえんび</rt></ruby>きにいたします。\nなお、このセールは<ruby>当店<rt>とうてん</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>市内<rt>しない</rt></ruby>のすべての<ruby>支店<rt>してん</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>います。<ruby>皆様<rt>みなさま</rt></ruby>のご<ruby>来店<rt>らいてん</rt></ruby>をお<ruby>待<rt>ま</rt></ruby>ちしております。",
+    "en_translation": "Thank you as always for shopping with us.\nBecause of the bad weather this year, the price of rice has risen. Not only rice, but flour and vegetables have also become expensive, and our shop is in real difficulty.\nHowever, to make our customers happy, this weekend only, all lunch boxes will be 100 yen off.\nThis sale is not limited to this shop: it will be held at all our branches in the city. We look forward to seeing you.",
+    "questions": [
+      {
+        "prompt": "Why has the price of rice gone up?",
+        "options": [
+          "Because of more customers",
+          "Because of bad weather",
+          "Because the shop moved",
+          "Because of a new tax"
+        ],
+        "correct": "Because of bad weather",
+        "explanation": "<ruby>天気<rt>てんき</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かったため。"
+      },
+      {
+        "prompt": "When is the sale?",
+        "options": [
+          "Every weekend",
+          "All month",
+          "This weekend only",
+          "Today only"
+        ],
+        "correct": "This weekend only",
+        "explanation": "<ruby>今週<rt>こんしゅう</rt></ruby>の<ruby>週末<rt>しゅうまつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>り。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Only rice has become more expensive.",
+        "answer": "false",
+        "explanation": "<ruby>米<rt>こめ</rt></ruby>ばかりか、<ruby>小麦粉<rt>こむぎこ</rt></ruby>ややさいも<ruby>高<rt>たか</rt></ruby>くなっており。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The sale is held at every branch in the city.",
+        "answer": "true",
+        "explanation": "<ruby>当店<rt>とうてん</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>市内<rt>しない</rt></ruby>のすべての<ruby>支店<rt>してん</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>います。"
+      },
+      {
+        "type": "gap",
+        "sentence": "おべんとうを<ruby>全品<rt>ぜんぴん</rt></ruby>___<ruby>円引<rt>えんび</rt></ruby>きにいたします。",
+        "answers": [
+          "百⁠",
+          "ひゃく"
+        ],
+        "explanation": "<ruby>百円引<rt>ひゃくえんび</rt></ruby>き: 100 yen off."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: それは<ruby>偶然<rt>ぐうぜん</rt></ruby>に＿＿。",
+      "options": [
+        "たまらない",
+        "<ruby>限<rt>かぎ</rt></ruby>らない",
+        "すぎない",
+        "どころではない"
+      ],
+      "correct": "すぎない",
+      "explanation": "Merely: にすぎない."
+    },
+    {
+      "prompt": "Complete: <ruby>猫<rt>ねこ</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いたくて＿＿。",
+      "options": [
+        "すぎない",
+        "ほかならない",
+        "<ruby>限<rt>かぎ</rt></ruby>らない",
+        "たまらない"
+      ],
+      "correct": "たまらない",
+      "explanation": "Unbearably: てたまらない."
+    },
+    {
+      "prompt": "Complete: <ruby>英語<rt>えいご</rt></ruby>＿＿、<ruby>中国語<rt>ちゅうごくご</rt></ruby>も<ruby>話<rt>はな</rt></ruby>せる。",
+      "options": [
+        "ばかりか",
+        "どころか",
+        "に<ruby>限<rt>かぎ</rt></ruby>って",
+        "にすぎず"
+      ],
+      "correct": "ばかりか",
+      "explanation": "Not only: ばかりか."
+    },
+    {
+      "prompt": "Complete: <ruby>貯金<rt>ちょきん</rt></ruby>＿＿、<ruby>借金<rt>しゃっきん</rt></ruby>がある。",
+      "options": [
+        "ばかりか",
+        "どころか",
+        "のみならず",
+        "に<ruby>限<rt>かぎ</rt></ruby>らず"
+      ],
+      "correct": "どころか",
+      "explanation": "Far from: どころか."
+    },
+    {
+      "prompt": "Complete: <ruby>急<rt>いそ</rt></ruby>いでいる<ruby>時<rt>とき</rt></ruby>に＿＿、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れる。",
+      "options": [
+        "<ruby>限<rt>かぎ</rt></ruby>らず",
+        "すぎず",
+        "<ruby>限<rt>かぎ</rt></ruby>って",
+        "どころか"
+      ],
+      "correct": "<ruby>限<rt>かぎ</rt></ruby>って",
+      "explanation": "Just when: に<ruby>限<rt>かぎ</rt></ruby>って."
+    },
+    {
+      "prompt": "Which word means \"documents, materials\"?",
+      "options": [
+        "<ruby>事件<rt>じけん</rt></ruby>",
+        "<ruby>貯金<rt>ちょきん</rt></ruby>",
+        "<ruby>週末<rt>しゅうまつ</rt></ruby>",
+        "<ruby>資料<rt>しりょう</rt></ruby>"
+      ],
+      "correct": "<ruby>資料<rt>しりょう</rt></ruby>",
+      "explanation": "<ruby>資料<rt>しりょう</rt></ruby>: materials."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which sentence means the opposite of what was expected happened?",
+      "options": [
+        "<ruby>彼<rt>かれ</rt></ruby>はあやまるどころか、<ruby>怒<rt>おこ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+        "<ruby>彼<rt>かれ</rt></ruby>はあやまったばかりか、お<ruby>礼<rt>れい</rt></ruby>も<ruby>言<rt>い</rt></ruby>った。",
+        "<ruby>彼<rt>かれ</rt></ruby>はあやまったにすぎない。",
+        "<ruby>彼<rt>かれ</rt></ruby>はあやまりたくてたまらない。"
+      ],
+      "correct": "<ruby>彼<rt>かれ</rt></ruby>はあやまるどころか、<ruby>怒<rt>おこ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+      "explanation": "どころか: far from it."
+    },
+    {
+      "prompt": "Read: せいこうは、<ruby>努力<rt>どりょく</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>にほかならない。",
+      "options": [
+        "Success is merely luck.",
+        "Success is nothing other than the result of effort.",
+        "Effort doesn't lead to success.",
+        "Success comes before effort."
+      ],
+      "correct": "Success is nothing other than the result of effort.",
+      "explanation": "にほかならない: nothing other than."
+    },
+    {
+      "prompt": "Which word means \"suddenly\"?",
+      "options": [
+        "<ruby>偶然<rt>ぐうぜん</rt></ruby>",
+        "<ruby>久<rt>ひさ</rt></ruby>しぶり",
+        "<ruby>突然<rt>とつぜん</rt></ruby>",
+        "<ruby>週末<rt>しゅうまつ</rt></ruby>"
+      ],
+      "correct": "<ruby>突然<rt>とつぜん</rt></ruby>",
+      "explanation": "<ruby>突然<rt>とつぜん</rt></ruby>: suddenly."
+    },
+    {
+      "prompt": "Read: <ruby>夜中<rt>よなか</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って<ruby>鳴<rt>な</rt></ruby>くから、<ruby>眠<rt>ねむ</rt></ruby>れなくてしょうがない。",
+      "options": [
+        "It never cries at night.",
+        "It only cries in the daytime.",
+        "I sleep well because it's quiet.",
+        "It cries just at night, so I can't sleep at all."
+      ],
+      "correct": "It cries just at night, so I can't sleep at all.",
+      "explanation": "に<ruby>限<rt>かぎ</rt></ruby>って + てしょうがない."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-4-merely",
+    "japanese-n2-unit-4-unbearably",
+    "japanese-n2-unit-4-not-only",
+    "japanese-n2-unit-4-far-from",
+    "japanese-n2-unit-4-only-this-time"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

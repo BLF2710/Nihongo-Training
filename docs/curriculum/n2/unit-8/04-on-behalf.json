@@ -1,0 +1,527 @@
+{
+  "id": "japanese-n2-unit-8-on-behalf",
+  "slug": "n2-unit-8-on-behalf",
+  "unit": "Japanese N2 Unit 8",
+  "unit_number": 8,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "On Behalf of Everyone",
+  "title_jp": "〜に かわって",
+  "objectives": [
+    "I can say someone acts on behalf of someone else.",
+    "Say \"instead of, on behalf of\" with N に<ruby>代<rt>か</rt></ruby>わって",
+    "Say \"representing\" with N を<ruby>代表<rt>だいひょう</rt></ruby>して",
+    "Talk about meeting, chasing, speed, taking along, progress and distance"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>迎<rt>むか</rt></ruby>える",
+      "",
+      "to welcome, meet"
+    ],
+    [
+      "<ruby>出迎<rt>でむか</rt></ruby>え",
+      "",
+      "meeting someone (on arrival)"
+    ],
+    [
+      "<ruby>追<rt>お</rt></ruby>う",
+      "",
+      "to chase"
+    ],
+    [
+      "<ruby>追加<rt>ついか</rt></ruby>",
+      "",
+      "addition (+ する: to add)"
+    ],
+    [
+      "<ruby>速<rt>はや</rt></ruby>い",
+      "",
+      "fast"
+    ],
+    [
+      "<ruby>速度<rt>そくど</rt></ruby>",
+      "",
+      "speed"
+    ],
+    [
+      "<ruby>連<rt>つ</rt></ruby>れる",
+      "",
+      "to take (someone) along"
+    ],
+    [
+      "<ruby>連休<rt>れんきゅう</rt></ruby>",
+      "",
+      "consecutive holidays"
+    ],
+    [
+      "<ruby>進<rt>すす</rt></ruby>む",
+      "",
+      "to advance, go forward"
+    ],
+    [
+      "<ruby>進歩<rt>しんぽ</rt></ruby>",
+      "",
+      "progress (+ する)"
+    ],
+    [
+      "<ruby>遠<rt>とお</rt></ruby>い",
+      "",
+      "far"
+    ],
+    [
+      "<ruby>遠足<rt>えんそく</rt></ruby>",
+      "",
+      "school trip, outing"
+    ],
+    [
+      "〜に<ruby>代<rt>か</rt></ruby>わって",
+      "",
+      "instead of, on behalf of"
+    ],
+    [
+      "〜を<ruby>代表<rt>だいひょう</rt></ruby>して",
+      "",
+      "representing"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "迎える",
+      "word_reading": "むかえる"
+    },
+    {
+      "word_japanese": "出迎え",
+      "word_reading": "でむかえ"
+    },
+    {
+      "word_japanese": "追う",
+      "word_reading": "おう"
+    },
+    {
+      "word_japanese": "追加",
+      "word_reading": "ついか"
+    },
+    {
+      "word_japanese": "速い",
+      "word_reading": "はやい"
+    },
+    {
+      "word_japanese": "速度",
+      "word_reading": "そくど"
+    },
+    {
+      "word_japanese": "連れる",
+      "word_reading": "つれる"
+    },
+    {
+      "word_japanese": "連休",
+      "word_reading": "れんきゅう"
+    },
+    {
+      "word_japanese": "進む",
+      "word_reading": "すすむ"
+    },
+    {
+      "word_japanese": "進歩",
+      "word_reading": "しんぽ"
+    },
+    {
+      "word_japanese": "遠い",
+      "word_reading": "とおい"
+    },
+    {
+      "word_japanese": "遠足",
+      "word_reading": "えんそく"
+    }
+  ],
+  "concept": {
+    "title": "On behalf of",
+    "text": "N に<ruby>代<rt>か</rt></ruby>わって means \"instead of N\" or \"on behalf of N\":\n<ruby>社長<rt>しゃちょう</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって、<ruby>私<rt>わたし</rt></ruby>がごあいさつします。 I'll greet you on behalf of the president.\nIt can also mean one thing replaced another: <ruby>手紙<rt>てがみ</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって、メールが<ruby>使<rt>つか</rt></ruby>われるようになった。\n\nN を<ruby>代表<rt>だいひょう</rt></ruby>して says you speak for a whole group:\n<ruby>学生<rt>がくせい</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>して、お<ruby>礼<rt>れい</rt></ruby>を<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます。",
+    "examples": [
+      "<ruby>病気<rt>びょうき</rt></ruby>の<ruby>父<rt>ちち</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって、<ruby>私<rt>わたし</rt></ruby>が<ruby>出席<rt>しゅっせき</rt></ruby>した。",
+      "クラスを<ruby>代表<rt>だいひょう</rt></ruby>して、<ruby>花束<rt>はなたば</rt></ruby>をわたした。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Instead of, on behalf of: 〜に<ruby>代<rt>か</rt></ruby>わって",
+      "pattern": "N + に<ruby>代<rt>か</rt></ruby>わって / に<ruby>代<rt>か</rt></ruby>わり",
+      "explanation": "Someone stands in for N, or something new replaces N.",
+      "examples": [
+        {
+          "japanese": "<ruby>社長<rt>しゃちょう</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって、<ruby>私<rt>わたし</rt></ruby>がごあいさつします。",
+          "romaji": "",
+          "meaning": "I will greet you on behalf of the president."
+        },
+        {
+          "japanese": "<ruby>病気<rt>びょうき</rt></ruby>の<ruby>父<rt>ちち</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって、<ruby>私<rt>わたし</rt></ruby>が<ruby>出席<rt>しゅっせき</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "I attended in place of my sick father."
+        },
+        {
+          "japanese": "<ruby>手紙<rt>てがみ</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって、メールが<ruby>使<rt>つか</rt></ruby>われるようになった。",
+          "romaji": "",
+          "meaning": "Email has come to be used instead of letters."
+        },
+        {
+          "japanese": "<ruby>人<rt>ひと</rt></ruby>に<ruby>代<rt>か</rt></ruby>わり、<ruby>機械<rt>きかい</rt></ruby>が<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>ぶ。",
+          "romaji": "",
+          "meaning": "Machines carry the luggage instead of people."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Representing: 〜を<ruby>代表<rt>だいひょう</rt></ruby>して",
+      "pattern": "N (group) + を<ruby>代表<rt>だいひょう</rt></ruby>して",
+      "explanation": "One person speaks or acts for the whole group.",
+      "examples": [
+        {
+          "japanese": "<ruby>学生<rt>がくせい</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>して、お<ruby>礼<rt>れい</rt></ruby>を<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます。",
+          "romaji": "",
+          "meaning": "On behalf of the students, I would like to thank you."
+        },
+        {
+          "japanese": "クラスを<ruby>代表<rt>だいひょう</rt></ruby>して、<ruby>花束<rt>はなたば</rt></ruby>をわたした。",
+          "romaji": "",
+          "meaning": "I handed over the flowers for the whole class."
+        },
+        {
+          "japanese": "<ruby>日本<rt>にほん</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>して、<ruby>大会<rt>たいかい</rt></ruby>に<ruby>出<rt>で</rt></ruby>る。",
+          "romaji": "",
+          "meaning": "I'm representing Japan in the tournament."
+        },
+        {
+          "japanese": "<ruby>家族<rt>かぞく</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>して、<ruby>兄<rt>あに</rt></ruby>がお<ruby>客様<rt>きゃくさま</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>えた。",
+          "romaji": "",
+          "meaning": "My brother welcomed the guests on behalf of the family."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>空港<rt>くうこう</rt></ruby>で<ruby>友<rt>とも</rt></ruby>だちを<ruby>出迎<rt>でむか</rt></ruby>えた。",
+      "I met my friend at the airport."
+    ],
+    [
+      "<ruby>猫<rt>ねこ</rt></ruby>がボールを<ruby>追<rt>お</rt></ruby>って<ruby>走<rt>はし</rt></ruby>っている。",
+      "The cat is chasing the ball."
+    ],
+    [
+      "<ruby>連休<rt>れんきゅう</rt></ruby>に<ruby>子<rt>こ</rt></ruby>どもを<ruby>連<rt>つ</rt></ruby>れて<ruby>実家<rt>じっか</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>った。",
+      "Over the long weekend I took the children back to my parents' home."
+    ],
+    [
+      "ぎじゅつの<ruby>進歩<rt>しんぽ</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>速<rt>はや</rt></ruby>い。",
+      "Technological progress is really fast."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>今日<rt>きょう</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>、<ruby>課長<rt>かちょう</rt></ruby>は？",
+      "ゆき",
+      "しゅっちょう<ruby>中<rt>ちゅう</rt></ruby>だから、<ruby>課長<rt>かちょう</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって<ruby>私<rt>わたし</rt></ruby>が<ruby>説明<rt>せつめい</rt></ruby>するよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>卒業式<rt>そつぎょうしき</rt></ruby>でだれが<ruby>話<rt>はな</rt></ruby>しますか。",
+      "たなか",
+      "マイさんが<ruby>卒業生<rt>そつぎょうせい</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>して<ruby>話<rt>はな</rt></ruby>します。"
+    ],
+    [
+      "マイ",
+      "<ruby>遠足<rt>えんそく</rt></ruby>、どこへ<ruby>行<rt>い</rt></ruby>くの？",
+      "リー",
+      "ちょっと<ruby>遠<rt>とお</rt></ruby>いけど、<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>の<ruby>公園<rt>こうえん</rt></ruby>だって。"
+    ],
+    [
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "ご<ruby>注文<rt>ちゅうもん</rt></ruby>の<ruby>追加<rt>ついか</rt></ruby>はございますか。",
+      "けん",
+      "はい、<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>をもう<ruby>一<rt>ひと</rt></ruby>つお<ruby>願<rt>ねが</rt></ruby>いします。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "迎",
+      "onyomi": [
+        "ゲイ"
+      ],
+      "kunyomi": [
+        "むか.える"
+      ],
+      "meaning_en": "welcome",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "迎える",
+          "reading": "むかえる",
+          "en": "to welcome"
+        },
+        {
+          "word": "出迎え",
+          "reading": "でむかえ",
+          "en": "meeting on arrival"
+        }
+      ],
+      "mnemonic": "Going (辶) out to look up (卬) at a visitor."
+    },
+    {
+      "char": "追",
+      "onyomi": [
+        "ツイ"
+      ],
+      "kunyomi": [
+        "お.う"
+      ],
+      "meaning_en": "chase",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "追う",
+          "reading": "おう",
+          "en": "to chase"
+        },
+        {
+          "word": "追加",
+          "reading": "ついか",
+          "en": "addition"
+        }
+      ],
+      "mnemonic": "Moving (辶) after a group."
+    },
+    {
+      "char": "速",
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "はや.い",
+        "はや-",
+        "はや.める",
+        "すみ.やか"
+      ],
+      "meaning_en": "fast",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "速い",
+          "reading": "はやい",
+          "en": "fast"
+        },
+        {
+          "word": "速度",
+          "reading": "そくど",
+          "en": "speed"
+        }
+      ],
+      "mnemonic": "Moving (辶) with a bundle tied tight (束)."
+    },
+    {
+      "char": "連",
+      "onyomi": [
+        "レン"
+      ],
+      "kunyomi": [
+        "つら.なる",
+        "つら.ねる",
+        "つ.れる",
+        "-づ.れ"
+      ],
+      "meaning_en": "take along; link",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "連れる",
+          "reading": "つれる",
+          "en": "to take along"
+        },
+        {
+          "word": "連休",
+          "reading": "れんきゅう",
+          "en": "consecutive holidays"
+        }
+      ],
+      "mnemonic": "Carts (車) moving (辶) in a line."
+    },
+    {
+      "char": "進",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "すす.む",
+        "すす.める"
+      ],
+      "meaning_en": "advance",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "進む",
+          "reading": "すすむ",
+          "en": "to advance"
+        },
+        {
+          "word": "進歩",
+          "reading": "しんぽ",
+          "en": "progress"
+        }
+      ],
+      "mnemonic": "A bird (隹) moving (辶) forward, never back."
+    },
+    {
+      "char": "遠",
+      "onyomi": [
+        "エン",
+        "オン"
+      ],
+      "kunyomi": [
+        "とお.い"
+      ],
+      "meaning_en": "far",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "遠い",
+          "reading": "とおい",
+          "en": "far"
+        },
+        {
+          "word": "遠足",
+          "reading": "えんそく",
+          "en": "outing"
+        }
+      ],
+      "mnemonic": "Moving (辶) with long robes (袁) on a long road."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>社長<rt>しゃちょう</rt></ruby>に＿＿、<ruby>私<rt>わたし</rt></ruby>がごあいさつします。",
+      "options": [
+        "<ruby>代<rt>か</rt></ruby>わって",
+        "<ruby>加<rt>くわ</rt></ruby>えて",
+        "わたって",
+        "めぐって"
+      ],
+      "correct": "<ruby>代<rt>か</rt></ruby>わって",
+      "explanation": "On behalf of: に<ruby>代<rt>か</rt></ruby>わって."
+    },
+    {
+      "prompt": "Complete: <ruby>学生<rt>がくせい</rt></ruby>を＿＿、お<ruby>礼<rt>れい</rt></ruby>を<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます。",
+      "options": [
+        "<ruby>代<rt>か</rt></ruby>わって",
+        "<ruby>代表<rt>だいひょう</rt></ruby>して",
+        "めぐって",
+        "<ruby>加<rt>くわ</rt></ruby>えて"
+      ],
+      "correct": "<ruby>代表<rt>だいひょう</rt></ruby>して",
+      "explanation": "Representing: を<ruby>代表<rt>だいひょう</rt></ruby>して."
+    },
+    {
+      "prompt": "What does <ruby>手紙<rt>てがみ</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって、メールが<ruby>使<rt>つか</rt></ruby>われる mean?",
+      "options": [
+        "Letters are used instead of email.",
+        "Email is used to change letters.",
+        "Email is used instead of letters.",
+        "Letters and email are both used."
+      ],
+      "correct": "Email is used instead of letters.",
+      "explanation": "に<ruby>代<rt>か</rt></ruby>わって: replacing."
+    },
+    {
+      "prompt": "Which word means \"progress\"?",
+      "options": [
+        "<ruby>速度<rt>そくど</rt></ruby>",
+        "<ruby>追加<rt>ついか</rt></ruby>",
+        "<ruby>連休<rt>れんきゅう</rt></ruby>",
+        "<ruby>進歩<rt>しんぽ</rt></ruby>"
+      ],
+      "correct": "<ruby>進歩<rt>しんぽ</rt></ruby>",
+      "explanation": "<ruby>進歩<rt>しんぽ</rt></ruby>: progress."
+    },
+    {
+      "prompt": "How is 遠足⁠ read?",
+      "options": [
+        "えんそく",
+        "とおあし",
+        "えんあし",
+        "おんそく"
+      ],
+      "correct": "えんそく",
+      "explanation": "遠足⁠ is read えんそく."
+    },
+    {
+      "prompt": "Review (lesson 3): complete <ruby>雨<rt>あめ</rt></ruby>に＿＿、<ruby>風<rt>かぜ</rt></ruby>も<ruby>強<rt>つよ</rt></ruby>くなった。",
+      "options": [
+        "<ruby>代<rt>か</rt></ruby>わって",
+        "<ruby>加<rt>くわ</rt></ruby>えて",
+        "わたって",
+        "かけては"
+      ],
+      "correct": "<ruby>加<rt>くわ</rt></ruby>えて",
+      "explanation": "In addition to: に<ruby>加<rt>くわ</rt></ruby>えて."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>病気<rt>びょうき</rt></ruby>の<ruby>父<rt>ちち</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって、<ruby>私<rt>わたし</rt></ruby>が<ruby>出席<rt>しゅっせき</rt></ruby>した。",
+      "options": [
+        "My father attended although he was sick.",
+        "I got sick instead of my father.",
+        "I attended in place of my sick father.",
+        "Neither of us attended."
+      ],
+      "correct": "I attended in place of my sick father.",
+      "explanation": "に<ruby>代<rt>か</rt></ruby>わって: in place of."
+    },
+    {
+      "prompt": "Which word means \"to take (someone) along\"?",
+      "options": [
+        "<ruby>追<rt>お</rt></ruby>う",
+        "<ruby>迎<rt>むか</rt></ruby>える",
+        "<ruby>進<rt>すす</rt></ruby>む",
+        "<ruby>連<rt>つ</rt></ruby>れる"
+      ],
+      "correct": "<ruby>連<rt>つ</rt></ruby>れる",
+      "explanation": "<ruby>連<rt>つ</rt></ruby>れる: to take along."
+    },
+    {
+      "prompt": "Read: <ruby>日本<rt>にほん</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>して、<ruby>大会<rt>たいかい</rt></ruby>に<ruby>出<rt>で</rt></ruby>る。",
+      "options": [
+        "I'm representing Japan in the tournament.",
+        "I'm watching the tournament in Japan.",
+        "Japan is hosting the tournament.",
+        "I left the Japanese team."
+      ],
+      "correct": "I'm representing Japan in the tournament.",
+      "explanation": "を<ruby>代表<rt>だいひょう</rt></ruby>して: representing."
+    },
+    {
+      "prompt": "Read: <ruby>空港<rt>くうこう</rt></ruby>で<ruby>友<rt>とも</rt></ruby>だちを<ruby>出迎<rt>でむか</rt></ruby>えた。",
+      "options": [
+        "I said goodbye to my friend at the airport.",
+        "I met my friend at the airport.",
+        "My friend met me at the airport.",
+        "I missed my friend at the airport."
+      ],
+      "correct": "I met my friend at the airport.",
+      "explanation": "<ruby>出迎<rt>でむか</rt></ruby>え: meeting on arrival."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-8-in-addition"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n1-unit-5-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "ni-atai-suru",
+      "prompt": "Complete: この<ruby>映画<rt>えいが</rt></ruby>は<ruby>一見<rt>いっけん</rt></ruby>に＿＿。",
+      "options": [
+        "たりない",
+        "あたいする",
+        "かぎる",
+        "すぎない"
+      ],
+      "correctIndex": 1,
+      "explanation": "Worth: に<ruby>値<rt>あたい</rt></ruby>する."
+    },
+    {
+      "id": "ni-taru",
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>信頼<rt>しんらい</rt></ruby>するに＿＿<ruby>人物<rt>じんぶつ</rt></ruby>だ。",
+      "options": [
+        "あたい",
+        "かぎる",
+        "すぎる",
+        "たる"
+      ],
+      "correctIndex": 3,
+      "explanation": "Worthy of: に<ruby>足<rt>た</rt></ruby>る."
+    },
+    {
+      "id": "toru-ni-taranai",
+      "prompt": "What does <ruby>取<rt>と</rt></ruby>るに<ruby>足<rt>た</rt></ruby>りない mean?",
+      "options": [
+        "trivial, not worth bothering about",
+        "very important",
+        "easy to take",
+        "impossible to reach"
+      ],
+      "correctIndex": 0,
+      "explanation": "<ruby>取<rt>と</rt></ruby>るに<ruby>足<rt>た</rt></ruby>りない: trivial."
+    },
+    {
+      "id": "made-mo-nai",
+      "prompt": "Complete: そんな<ruby>簡単<rt>かんたん</rt></ruby>なこと、<ruby>説明<rt>せつめい</rt></ruby>する＿＿。",
+      "options": [
+        "に<ruby>値<rt>あたい</rt></ruby>する",
+        "に<ruby>足<rt>た</rt></ruby>る",
+        "までもない",
+        "とあって"
+      ],
+      "correctIndex": 2,
+      "explanation": "No need to: までもない."
+    },
+    {
+      "id": "made-mo-naku",
+      "prompt": "Complete: <ruby>言<rt>い</rt></ruby>う＿＿、<ruby>健康<rt>けんこう</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+      "options": [
+        "までもない",
+        "ばこそ",
+        "にかこつけて",
+        "までもなく"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mid-sentence: までもなく."
+    },
+    {
+      "id": "rashikaranu",
+      "prompt": "Complete: <ruby>先生<rt>せんせい</rt></ruby>＿＿<ruby>言葉<rt>ことば</rt></ruby>に、<ruby>生徒<rt>せいと</rt></ruby>たちはおどろいた。",
+      "options": [
+        "にふさわしい",
+        "らしからぬ",
+        "までもない",
+        "に<ruby>値<rt>あたい</rt></ruby>する"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unbecoming of: らしからぬ."
+    },
+    {
+      "id": "fusawashii",
+      "prompt": "Complete: <ruby>結婚式<rt>けっこんしき</rt></ruby>に＿＿<ruby>服装<rt>ふくそう</rt></ruby>で<ruby>来<rt>き</rt></ruby>てください。",
+      "options": [
+        "ふさわしい",
+        "らしからぬ",
+        "かぎる",
+        "たりない"
+      ],
+      "correctIndex": 0,
+      "explanation": "Befitting: にふさわしい."
+    },
+    {
+      "id": "tomo-arou",
+      "prompt": "Complete: <ruby>医者<rt>いしゃ</rt></ruby>とも＿＿<ruby>者<rt>もの</rt></ruby>が、<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えるなんて。",
+      "options": [
+        "ある",
+        "あれ",
+        "あろう",
+        "あって"
+      ],
+      "correctIndex": 2,
+      "explanation": "Someone of such standing: ともあろう."
+    },
+    {
+      "id": "taru",
+      "prompt": "Complete: <ruby>教師<rt>きょうし</rt></ruby>＿＿<ruby>者<rt>もの</rt></ruby>、<ruby>生徒<rt>せいと</rt></ruby>の<ruby>手本<rt>てほん</rt></ruby>でなければならない。",
+      "options": [
+        "らしからぬ",
+        "たる",
+        "ともあろう",
+        "にふさわしい"
+      ],
+      "correctIndex": 1,
+      "explanation": "One who is: たる."
+    },
+    {
+      "id": "kinjienai",
+      "prompt": "Complete: <ruby>事故<rt>じこ</rt></ruby>の<ruby>知<rt>し</rt></ruby>らせに、おどろきを＿＿。",
+      "options": [
+        "ないではすまない",
+        "までもない",
+        "ふさわしい",
+        "きんじえない"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cannot help feeling: を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない."
+    },
+    {
+      "id": "naide-wa-sumanai",
+      "prompt": "Complete: <ruby>人<rt>ひと</rt></ruby>を<ruby>傷<rt>きず</rt></ruby>つけたのだから、<ruby>謝<rt>あやま</rt></ruby>らないでは＿＿。",
+      "options": [
+        "いられない",
+        "おかない",
+        "すまない",
+        "ならない"
+      ],
+      "correctIndex": 2,
+      "explanation": "Will have to: ないではすまない."
+    },
+    {
+      "id": "vocab-fukyou",
+      "prompt": "Which word means \"recession\"?",
+      "options": [
+        "<ruby>不況<rt>ふきょう</rt></ruby>",
+        "<ruby>状況<rt>じょうきょう</rt></ruby>",
+        "<ruby>上昇<rt>じょうしょう</rt></ruby>",
+        "<ruby>総合<rt>そうごう</rt></ruby>"
+      ],
+      "correctIndex": 0,
+      "explanation": "<ruby>不況<rt>ふきょう</rt></ruby>: recession."
+    },
+    {
+      "id": "vocab-kinu",
+      "prompt": "Which word means \"silk\"?",
+      "options": [
+        "<ruby>木綿<rt>もめん</rt></ruby>",
+        "<ruby>革<rt>かわ</rt></ruby>",
+        "<ruby>布<rt>ぬの</rt></ruby>",
+        "<ruby>絹<rt>きぬ</rt></ruby>"
+      ],
+      "correctIndex": 3,
+      "explanation": "<ruby>絹<rt>きぬ</rt></ruby>: silk."
+    },
+    {
+      "id": "kanji-yokujitsu",
+      "prompt": "How is 翌日⁠ read?",
+      "options": [
+        "よくにち",
+        "よくじつ",
+        "よくび",
+        "あすじつ"
+      ],
+      "correctIndex": 1,
+      "explanation": "翌日⁠ is read よくじつ."
+    },
+    {
+      "id": "kanji-bengoshi",
+      "prompt": "How is 弁護士⁠ read?",
+      "options": [
+        "べんごうし",
+        "べんごじ",
+        "べんごし",
+        "へんごし"
+      ],
+      "correctIndex": 2,
+      "explanation": "弁護士⁠ is read べんごし."
+    }
+  ]
+}

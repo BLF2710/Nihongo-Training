@@ -1,0 +1,321 @@
+{
+  "id": "japanese-n5-unit-2-belongings",
+  "slug": "n5-unit-2-belongings",
+  "unit": "Japanese N5 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "My Family & My Things",
+  "title_jp": "だれのですか",
+  "objectives": [
+    "I can explain who something belongs to.",
+    "Name the owner with の",
+    "Ask whose something is with だれの"
+  ],
+  "vocabulary": [
+    [
+      "わたしの",
+      "watashi no",
+      "my / mine"
+    ],
+    [
+      "あなたの",
+      "anata no",
+      "your / yours"
+    ],
+    [
+      "だれの",
+      "dare no",
+      "whose"
+    ],
+    [
+      "かばん",
+      "kaban",
+      "bag"
+    ],
+    [
+      "ほん",
+      "hon",
+      "book"
+    ],
+    [
+      "かさ",
+      "kasa",
+      "umbrella"
+    ],
+    [
+      "ペン",
+      "pen",
+      "pen"
+    ],
+    [
+      "とけい",
+      "tokei",
+      "watch / clock"
+    ],
+    [
+      "さいふ",
+      "saifu",
+      "wallet / purse"
+    ],
+    [
+      "かぎ",
+      "kagi",
+      "key"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "本",
+      "word_reading": "ほん"
+    }
+  ],
+  "concept": {
+    "title": "Whose is it?",
+    "text": "Put the owner first, then の, then the thing: わたしの かばん is my bag. だれの asks whose.\n\nWhen the thing is clear, you can drop it: わたしのです means it is mine.",
+    "examples": [
+      "これは わたしの かさです。— This is my umbrella.",
+      "これは だれの ペンですか。— Whose pen is this?",
+      "わたしのです。— It's mine."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Name the owner with の",
+      "pattern": "Owner の Noun",
+      "explanation": "Put the owner first and the thing second: わたしの かばん is my bag. の also links family: わたしの はは. Use a person's name plus さん instead of repeating あなた.",
+      "examples": [
+        {
+          "japanese": "これは わたしの かさです。",
+          "romaji": "Kore wa watashi no kasa desu.",
+          "meaning": "This is my umbrella."
+        },
+        {
+          "japanese": "その ほんは たなかさんの ほんです。",
+          "romaji": "Sono hon wa Tanaka-san no hon desu.",
+          "meaning": "That book is Tanaka's book."
+        },
+        {
+          "japanese": "ははの さいふです。",
+          "romaji": "Haha no saifu desu.",
+          "meaning": "It is my mother's purse."
+        },
+        {
+          "japanese": "あの とけいは せんせいのです。",
+          "romaji": "Ano tokei wa sensei no desu.",
+          "meaning": "That clock over there is the teacher's."
+        }
+      ],
+      "notes": [
+        "The thing can be left out when it is clear: せんせいのです."
+      ]
+    },
+    {
+      "title": "Ask whose it is",
+      "pattern": "これは だれの Noun ですか。",
+      "explanation": "だれの means whose. Answer with the owner and の; if the object is clear, わたしのです means it is mine.",
+      "examples": [
+        {
+          "japanese": "これは だれの ペンですか。",
+          "romaji": "Kore wa dare no pen desu ka.",
+          "meaning": "Whose pen is this?"
+        },
+        {
+          "japanese": "わたしのです。",
+          "romaji": "Watashi no desu.",
+          "meaning": "It is mine."
+        },
+        {
+          "japanese": "この かぎは だれのですか。",
+          "romaji": "Kono kagi wa dare no desu ka.",
+          "meaning": "Whose key is this?"
+        },
+        {
+          "japanese": "あねのです。",
+          "romaji": "Ane no desu.",
+          "meaning": "It's my older sister's."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "これは わたしの かばんです。",
+      "This is my bag."
+    ],
+    [
+      "それは あなたの かさですか。",
+      "Is that your umbrella?"
+    ],
+    [
+      "この とけいは ちちのです。",
+      "This watch is my father's."
+    ],
+    [
+      "さいふは だれのですか。",
+      "Whose wallet is it?"
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "これは だれの かばんですか。",
+      "アン",
+      "あねの かばんです。"
+    ],
+    [
+      "マリア",
+      "その ペンは あなたのですか。",
+      "さくら",
+      "はい、わたしのです。"
+    ],
+    [
+      "たなか",
+      "この かぎは だれのですか。",
+      "けん",
+      "あ、わたしのです。ありがとうございます。"
+    ],
+    [
+      "アン",
+      "これは けんさんの とけいですか。",
+      "けん",
+      "いいえ、ちがいます。ちちのです。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Which means umbrella?",
+      "options": [
+        "かばん",
+        "ほん",
+        "ペン",
+        "かさ"
+      ],
+      "correct": "かさ",
+      "explanation": "かさ is an umbrella."
+    },
+    {
+      "prompt": "Complete: わたし ___ ほんです。",
+      "options": [
+        "の",
+        "と",
+        "から",
+        "か"
+      ],
+      "correct": "の",
+      "explanation": "の connects an owner to the thing owned."
+    },
+    {
+      "prompt": "Translate: ははの かばん",
+      "options": [
+        "my mother and a bag",
+        "my mother's bag",
+        "my friend's bag",
+        "my mother's name"
+      ],
+      "correct": "my mother's bag",
+      "explanation": "はは is your mother; の links her to the bag."
+    },
+    {
+      "prompt": "Ask whose umbrella this is.",
+      "options": [
+        "これは どこの かさですか。",
+        "これは なんですか。",
+        "これは だれの かさですか。",
+        "だれに すんでいますか。"
+      ],
+      "correct": "これは だれの かさですか。",
+      "explanation": "だれの asks about ownership."
+    },
+    {
+      "prompt": "Someone asks if a pen is yours. Answer yes.",
+      "options": [
+        "いいえ、わたしのです。",
+        "はい、たなかさんのです。",
+        "はい、かぞくです。",
+        "はい、わたしのです。"
+      ],
+      "correct": "はい、わたしのです。",
+      "explanation": "わたしの means mine."
+    },
+    {
+      "prompt": "What does さいふ mean?",
+      "options": [
+        "wallet",
+        "key",
+        "watch",
+        "bag"
+      ],
+      "correct": "wallet",
+      "explanation": "さいふ is a wallet or purse."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "What does だれの mean?",
+      "options": [
+        "where",
+        "whose",
+        "how old",
+        "what"
+      ],
+      "correct": "whose",
+      "explanation": "Add の to だれ to ask who owns something."
+    },
+    {
+      "prompt": "Read: これは あにの ほんです。 Who owns the book?",
+      "options": [
+        "My younger brother",
+        "My older sister",
+        "My older brother",
+        "Tanaka"
+      ],
+      "correct": "My older brother",
+      "explanation": "あに means your older brother."
+    },
+    {
+      "prompt": "Choose: Tanaka's umbrella.",
+      "options": [
+        "たなかさんと かさ",
+        "かさの たなかさん",
+        "たなかさんは かさ",
+        "たなかさんの かさ"
+      ],
+      "correct": "たなかさんの かさ",
+      "explanation": "The owner comes before の and the thing after it."
+    },
+    {
+      "prompt": "Choose the correct sentence for: That bag is mine.",
+      "options": [
+        "その かばんは わたしのです。",
+        "それ かばんは わたしのです。",
+        "その かばんは あなたのです。",
+        "その かばんは わたしとです。"
+      ],
+      "correct": "その かばんは わたしのです。",
+      "explanation": "その needs a noun; わたしの can stand alone."
+    },
+    {
+      "prompt": "Read: この かぎは わたしのです。その かぎは ともだちのです。 Who owns the second key?",
+      "options": [
+        "The speaker",
+        "A friend",
+        "The speaker's father",
+        "A teacher"
+      ],
+      "correct": "A friend",
+      "explanation": "その かぎ is the second key, linked to ともだち by の."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

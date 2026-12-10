@@ -1,0 +1,606 @@
+{
+  "id": "japanese-n1-unit-3-taken-as",
+  "slug": "n1-unit-3-taken-as",
+  "unit": "Japanese N1 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "Taken as Agreed",
+  "title_jp": "〜ものと する",
+  "objectives": [
+    "I can state formal assumptions in rules and contracts.",
+    "Read \"shall be taken as\" with plain form + ものとする",
+    "Read \"it is thought that\" with 〜ものと<ruby>思<rt>おも</rt></ruby>われる",
+    "Talk about consent, submission, belonging, order, assertions, dialects, agencies and bosses"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>承知<rt>しょうち</rt></ruby>",
+      "",
+      "understanding, consent (+ する)"
+    ],
+    [
+      "<ruby>了承<rt>りょうしょう</rt></ruby>",
+      "",
+      "acknowledgement, consent (+ する)"
+    ],
+    [
+      "<ruby>提出<rt>ていしゅつ</rt></ruby>",
+      "",
+      "submission (+ する)"
+    ],
+    [
+      "<ruby>提案<rt>ていあん</rt></ruby>",
+      "",
+      "proposal (+ する)"
+    ],
+    [
+      "<ruby>所属<rt>しょぞく</rt></ruby>",
+      "",
+      "belonging, affiliation (+ する)"
+    ],
+    [
+      "<ruby>順序<rt>じゅんじょ</rt></ruby>",
+      "",
+      "order, sequence"
+    ],
+    [
+      "<ruby>主張<rt>しゅちょう</rt></ruby>",
+      "",
+      "assertion, claim (+ する)"
+    ],
+    [
+      "<ruby>出張<rt>しゅっちょう</rt></ruby>",
+      "",
+      "business trip (+ する)"
+    ],
+    [
+      "<ruby>関西弁<rt>かんさいべん</rt></ruby>",
+      "",
+      "Kansai dialect"
+    ],
+    [
+      "<ruby>県庁<rt>けんちょう</rt></ruby>",
+      "",
+      "prefectural office"
+    ],
+    [
+      "<ruby>上司<rt>じょうし</rt></ruby>",
+      "",
+      "boss, superior"
+    ],
+    [
+      "〜ものとする",
+      "",
+      "shall be taken as"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "承知",
+      "word_reading": "しょうち"
+    },
+    {
+      "word_japanese": "了承",
+      "word_reading": "りょうしょう"
+    },
+    {
+      "word_japanese": "提出",
+      "word_reading": "ていしゅつ"
+    },
+    {
+      "word_japanese": "提案",
+      "word_reading": "ていあん"
+    },
+    {
+      "word_japanese": "所属",
+      "word_reading": "しょぞく"
+    },
+    {
+      "word_japanese": "順序",
+      "word_reading": "じゅんじょ"
+    },
+    {
+      "word_japanese": "主張",
+      "word_reading": "しゅちょう"
+    },
+    {
+      "word_japanese": "出張",
+      "word_reading": "しゅっちょう"
+    },
+    {
+      "word_japanese": "関西弁",
+      "word_reading": "かんさいべん"
+    },
+    {
+      "word_japanese": "県庁",
+      "word_reading": "けんちょう"
+    },
+    {
+      "word_japanese": "上司",
+      "word_reading": "じょうし"
+    }
+  ],
+  "concept": {
+    "title": "Rules and assumptions",
+    "text": "Plain form + ものとする is the language of rules and contracts: \"shall be taken as, shall\":\n<ruby>期限<rt>きげん</rt></ruby>までに<ruby>提出<rt>ていしゅつ</rt></ruby>がない<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>辞退<rt>じたい</rt></ruby>したものとする。 If nothing is submitted by the deadline, you will be considered to have withdrawn.\n\nPlain form + ものと<ruby>思<rt>おも</rt></ruby>われる / ものと<ruby>見<rt>み</rt></ruby>られる is the cautious \"it is thought that\" of news reports:\n<ruby>犯人<rt>はんにん</rt></ruby>は<ruby>窓<rt>まど</rt></ruby>から<ruby>入<rt>はい</rt></ruby>ったものと<ruby>思<rt>おも</rt></ruby>われる。 The culprit is thought to have entered through the window.",
+    "examples": [
+      "<ruby>欠席<rt>けっせき</rt></ruby>のれんらくがない<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>出席<rt>しゅっせき</rt></ruby>するものとします。",
+      "<ruby>事故<rt>じこ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>によるものと<ruby>見<rt>み</rt></ruby>られている。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Shall be taken as: 〜ものとする",
+      "pattern": "plain form + ものとする / ものとします",
+      "explanation": "Rules, terms and conditions, official notices.",
+      "examples": [
+        {
+          "japanese": "<ruby>期限<rt>きげん</rt></ruby>までに<ruby>提出<rt>ていしゅつ</rt></ruby>がない<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>辞退<rt>じたい</rt></ruby>したものとする。",
+          "romaji": "",
+          "meaning": "If nothing is submitted by the deadline, you will be considered to have withdrawn."
+        },
+        {
+          "japanese": "<ruby>欠席<rt>けっせき</rt></ruby>のれんらくがない<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>出席<rt>しゅっせき</rt></ruby>するものとします。",
+          "romaji": "",
+          "meaning": "If we hear nothing, we will assume you are attending."
+        },
+        {
+          "japanese": "<ruby>会員<rt>かいいん</rt></ruby>は<ruby>年<rt>ねん</rt></ruby>に<ruby>一度<rt>いちど</rt></ruby>、<ruby>会費<rt>かいひ</rt></ruby>を<ruby>払<rt>はら</rt></ruby>うものとする。",
+          "romaji": "",
+          "meaning": "Members shall pay the fee once a year."
+        },
+        {
+          "japanese": "この<ruby>条件<rt>じょうけん</rt></ruby>を<ruby>了承<rt>りょうしょう</rt></ruby>したものとして、<ruby>手続<rt>てつづ</rt></ruby>きを<ruby>進<rt>すす</rt></ruby>めます。",
+          "romaji": "",
+          "meaning": "We will proceed on the understanding that you accept these conditions."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "It is thought that: 〜ものと<ruby>思<rt>おも</rt></ruby>われる / ものと<ruby>見<rt>み</rt></ruby>られる",
+      "pattern": "plain form + ものと<ruby>思<rt>おも</rt></ruby>われる / ものと<ruby>見<rt>み</rt></ruby>られる",
+      "explanation": "Cautious statements in reports and the news.",
+      "examples": [
+        {
+          "japanese": "<ruby>犯人<rt>はんにん</rt></ruby>は<ruby>窓<rt>まど</rt></ruby>から<ruby>入<rt>はい</rt></ruby>ったものと<ruby>思<rt>おも</rt></ruby>われる。",
+          "romaji": "",
+          "meaning": "The culprit is thought to have entered through the window."
+        },
+        {
+          "japanese": "<ruby>事故<rt>じこ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>によるものと<ruby>見<rt>み</rt></ruby>られている。",
+          "romaji": "",
+          "meaning": "The accident is believed to have been caused by snow."
+        },
+        {
+          "japanese": "このいせきは、<ruby>十世紀<rt>じゅっせいき</rt></ruby>ごろのものと<ruby>思<rt>おも</rt></ruby>われる。",
+          "romaji": "",
+          "meaning": "These ruins are thought to date from around the tenth century."
+        },
+        {
+          "japanese": "<ruby>来年<rt>らいねん</rt></ruby>もぶっかは<ruby>上<rt>あ</rt></ruby>がるものと<ruby>見<rt>み</rt></ruby>られる。",
+          "romaji": "",
+          "meaning": "Prices are expected to rise again next year."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "レポートは<ruby>金曜日<rt>きんようび</rt></ruby>までに<ruby>提出<rt>ていしゅつ</rt></ruby>してください。",
+      "Please submit your report by Friday."
+    ],
+    [
+      "<ruby>私<rt>わたし</rt></ruby>はテニス<ruby>部<rt>ぶ</rt></ruby>に<ruby>所属<rt>しょぞく</rt></ruby>している。",
+      "I belong to the tennis club."
+    ],
+    [
+      "<ruby>上司<rt>じょうし</rt></ruby>は<ruby>来週<rt>らいしゅう</rt></ruby>からおおさかへ<ruby>出張<rt>しゅっちょう</rt></ruby>する。",
+      "My boss goes on a business trip to Osaka next week."
+    ],
+    [
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>関西弁<rt>かんさいべん</rt></ruby>で<ruby>話<rt>はな</rt></ruby>す。",
+      "He speaks in Kansai dialect."
+    ]
+  ],
+  "dialogue": [
+    [
+      "<ruby>社員<rt>しゃいん</rt></ruby>",
+      "この<ruby>提案<rt>ていあん</rt></ruby>、<ruby>来週<rt>らいしゅう</rt></ruby>までに<ruby>出<rt>だ</rt></ruby>せばいいですか。",
+      "<ruby>上司<rt>じょうし</rt></ruby>",
+      "<ruby>承知<rt>しょうち</rt></ruby>しました。ただし、<ruby>遅<rt>おく</rt></ruby>れた<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>取<rt>と</rt></ruby>り<ruby>消<rt>け</rt></ruby>したものとします。"
+    ],
+    [
+      "けん",
+      "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>火事<rt>かじ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>、<ruby>分<rt>わ</rt></ruby>かった？",
+      "ゆき",
+      "ニュースでは、たばこの<ruby>火<rt>ひ</rt></ruby>によるものと<ruby>見<rt>み</rt></ruby>られているって。"
+    ],
+    [
+      "アナ",
+      "<ruby>県庁<rt>けんちょう</rt></ruby>にはどんな<ruby>順序<rt>じゅんじょ</rt></ruby>で<ruby>書類<rt>しょるい</rt></ruby>を<ruby>出<rt>だ</rt></ruby>せばいいですか。",
+      "たなか",
+      "まず<ruby>申込書<rt>もうしこみしょ</rt></ruby>、<ruby>次<rt>つぎ</rt></ruby>に<ruby>証明書<rt>しょうめいしょ</rt></ruby>ですね。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "承",
+      "onyomi": [
+        "ショウ",
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "うけたまわ.る",
+        "う.ける"
+      ],
+      "meaning_en": "consent",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "承知",
+          "reading": "しょうち",
+          "en": "consent"
+        },
+        {
+          "word": "了承",
+          "reading": "りょうしょう",
+          "en": "acknowledgement"
+        }
+      ],
+      "mnemonic": "Hands lifting something up to accept it."
+    },
+    {
+      "char": "提",
+      "onyomi": [
+        "テイ",
+        "チョウ",
+        "ダイ"
+      ],
+      "kunyomi": [
+        "さ.げる"
+      ],
+      "meaning_en": "present, propose",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "提出",
+          "reading": "ていしゅつ",
+          "en": "submission"
+        },
+        {
+          "word": "提案",
+          "reading": "ていあん",
+          "en": "proposal"
+        }
+      ],
+      "mnemonic": "A hand (扌) holding something straight (是) out."
+    },
+    {
+      "char": "属",
+      "onyomi": [
+        "ゾク",
+        "ショク"
+      ],
+      "kunyomi": [
+        "さかん",
+        "つく",
+        "やから"
+      ],
+      "meaning_en": "belong",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "所属",
+          "reading": "しょぞく",
+          "en": "affiliation"
+        },
+        {
+          "word": "金属",
+          "reading": "きんぞく",
+          "en": "metal"
+        }
+      ],
+      "mnemonic": "A tail joined to its body."
+    },
+    {
+      "char": "序",
+      "onyomi": [
+        "ジョ"
+      ],
+      "kunyomi": [
+        "つい.で",
+        "ついで"
+      ],
+      "meaning_en": "order, preface",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "順序",
+          "reading": "じゅんじょ",
+          "en": "order"
+        },
+        {
+          "word": "序文",
+          "reading": "じょぶん",
+          "en": "preface"
+        }
+      ],
+      "mnemonic": "A building (广) with rooms in order (予)."
+    },
+    {
+      "char": "張",
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "は.る",
+        "-は.り",
+        "-ば.り"
+      ],
+      "meaning_en": "stretch; assert",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "主張",
+          "reading": "しゅちょう",
+          "en": "assertion"
+        },
+        {
+          "word": "出張",
+          "reading": "しゅっちょう",
+          "en": "business trip"
+        }
+      ],
+      "mnemonic": "A bow (弓) drawn long (長)."
+    },
+    {
+      "char": "弁",
+      "onyomi": [
+        "ベン",
+        "ヘン"
+      ],
+      "kunyomi": [
+        "かんむり",
+        "わきま.える",
+        "わ.ける",
+        "はなびら",
+        "あらそ.う"
+      ],
+      "meaning_en": "speech; dialect; valve",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "関西弁",
+          "reading": "かんさいべん",
+          "en": "Kansai dialect"
+        },
+        {
+          "word": "弁当",
+          "reading": "べんとう",
+          "en": "lunch box"
+        }
+      ],
+      "mnemonic": "Two hands (廾) holding a cap: speaking for oneself."
+    },
+    {
+      "char": "庁",
+      "onyomi": [
+        "チョウ",
+        "テイ"
+      ],
+      "kunyomi": [
+        "やくしょ"
+      ],
+      "meaning_en": "government office",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "県庁",
+          "reading": "けんちょう",
+          "en": "prefectural office"
+        },
+        {
+          "word": "気象庁",
+          "reading": "きしょうちょう",
+          "en": "weather agency"
+        }
+      ],
+      "mnemonic": "A building (广) with a single nail (丁) of authority."
+    },
+    {
+      "char": "司",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "つかさど.る"
+      ],
+      "meaning_en": "administer",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "上司",
+          "reading": "じょうし",
+          "en": "boss"
+        },
+        {
+          "word": "司会",
+          "reading": "しかい",
+          "en": "chairing, MC"
+        }
+      ],
+      "mnemonic": "A mouth (口) giving orders under a cover."
+    }
+  ],
+  "reading": {
+    "genre": "Rental terms",
+    "text_jp": "【ひかり<ruby>市民<rt>しみん</rt></ruby>ホール <ruby>利用<rt>りよう</rt></ruby><ruby>規則<rt>きそく</rt></ruby>】\n<ruby>一<rt>いち</rt></ruby>、<ruby>利用<rt>りよう</rt></ruby>を<ruby>希望<rt>きぼう</rt></ruby>するだんたいは、<ruby>使用日<rt>しようび</rt></ruby>の<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby><ruby>前<rt>まえ</rt></ruby>までに<ruby>申込書<rt>もうしこみしょ</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>するものとする。\n<ruby>二<rt>に</rt></ruby>、<ruby>料金<rt>りょうきん</rt></ruby>は<ruby>申込<rt>もうしこみ</rt></ruby>の<ruby>際<rt>さい</rt></ruby>に<ruby>支払<rt>しはら</rt></ruby>うものとする。<ruby>期限<rt>きげん</rt></ruby>までに<ruby>支払<rt>しはら</rt></ruby>いがない<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>申込<rt>もうしこみ</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>消<rt>け</rt></ruby>したものとする。\n<ruby>三<rt>さん</rt></ruby>、<ruby>天候<rt>てんこう</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かろうが、<ruby>利用者<rt>りようしゃ</rt></ruby>の<ruby>都合<rt>つごう</rt></ruby>による<ruby>取<rt>と</rt></ruby>り<ruby>消<rt>け</rt></ruby>しの<ruby>場合<rt>ばあい</rt></ruby>、<ruby>料金<rt>りょうきん</rt></ruby>は<ruby>返<rt>かえ</rt></ruby>さない。\n<ruby>四<rt>よん</rt></ruby>、ただし、<ruby>地震<rt>じしん</rt></ruby>などの<ruby>災害<rt>さいがい</rt></ruby>により、ホールが<ruby>使用<rt>しよう</rt></ruby>できない<ruby>場合<rt>ばあい</rt></ruby>は、この<ruby>限<rt>かぎ</rt></ruby>りではない。\n<ruby>以上<rt>いじょう</rt></ruby>を<ruby>了承<rt>りょうしょう</rt></ruby>したうえで、お<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>みください。",
+    "en_translation": "[Hikari Civic Hall: terms of use]\n1. Groups wishing to use the hall shall submit an application form at least one month before the date of use.\n2. The fee shall be paid at the time of application. If payment is not made by the deadline, the application shall be considered cancelled.\n3. If a booking is cancelled for the user's own reasons, the fee will not be refunded, however bad the weather.\n4. However, this does not apply if the hall cannot be used because of an earthquake or other disaster.\nPlease apply after accepting the above.",
+    "questions": [
+      {
+        "prompt": "When must the application form be submitted?",
+        "options": [
+          "On the day",
+          "At least a month before the date",
+          "A week before",
+          "After using the hall"
+        ],
+        "correct": "At least a month before the date",
+        "explanation": "<ruby>使用日<rt>しようび</rt></ruby>の<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby><ruby>前<rt>まえ</rt></ruby>までに。"
+      },
+      {
+        "prompt": "What happens if the fee isn't paid by the deadline?",
+        "options": [
+          "The fee doubles.",
+          "Nothing happens.",
+          "The application is treated as cancelled.",
+          "The hall is free."
+        ],
+        "correct": "The application is treated as cancelled.",
+        "explanation": "<ruby>申込<rt>もうしこみ</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>消<rt>け</rt></ruby>したものとする。"
+      },
+      {
+        "type": "true-false",
+        "statement": "If you cancel because of bad weather, you get your money back.",
+        "answer": "false",
+        "explanation": "<ruby>天候<rt>てんこう</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かろうが、<ruby>料金<rt>りょうきん</rt></ruby>は<ruby>返<rt>かえ</rt></ruby>さない。"
+      },
+      {
+        "type": "true-false",
+        "statement": "If an earthquake closes the hall, the usual rule doesn't apply.",
+        "answer": "true",
+        "explanation": "<ruby>災害<rt>さいがい</rt></ruby>により<ruby>使用<rt>しよう</rt></ruby>できない<ruby>場合<rt>ばあい</rt></ruby>は、この<ruby>限<rt>かぎ</rt></ruby>りではない。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>料金<rt>りょうきん</rt></ruby>は<ruby>申込<rt>もうしこみ</rt></ruby>の<ruby>際<rt>さい</rt></ruby>に<ruby>支払<rt>しはら</rt></ruby>う___。",
+        "answers": [
+          "ものとする"
+        ],
+        "explanation": "ものとする: shall."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>提出<rt>ていしゅつ</rt></ruby>がない<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>辞退<rt>じたい</rt></ruby>した＿＿。",
+      "options": [
+        "ことには",
+        "ものとする",
+        "とあれば",
+        "なしに"
+      ],
+      "correct": "ものとする",
+      "explanation": "Shall be taken as: ものとする."
+    },
+    {
+      "prompt": "Complete: <ruby>犯人<rt>はんにん</rt></ruby>は<ruby>窓<rt>まど</rt></ruby>から<ruby>入<rt>はい</rt></ruby>ったものと＿＿。",
+      "options": [
+        "する",
+        "あれば",
+        "<ruby>思<rt>おも</rt></ruby>われる",
+        "いったらない"
+      ],
+      "correct": "<ruby>思<rt>おも</rt></ruby>われる",
+      "explanation": "It is thought that: ものと<ruby>思<rt>おも</rt></ruby>われる."
+    },
+    {
+      "prompt": "Where would you most likely read ものとする?",
+      "options": [
+        "In a text to a friend",
+        "In a children's story",
+        "In a casual chat",
+        "In terms and conditions"
+      ],
+      "correct": "In terms and conditions",
+      "explanation": "ものとする belongs to rules and contracts."
+    },
+    {
+      "prompt": "Which word means \"business trip\"?",
+      "options": [
+        "<ruby>出張<rt>しゅっちょう</rt></ruby>",
+        "<ruby>主張<rt>しゅちょう</rt></ruby>",
+        "<ruby>提案<rt>ていあん</rt></ruby>",
+        "<ruby>所属<rt>しょぞく</rt></ruby>"
+      ],
+      "correct": "<ruby>出張<rt>しゅっちょう</rt></ruby>",
+      "explanation": "<ruby>出張<rt>しゅっちょう</rt></ruby>: business trip."
+    },
+    {
+      "prompt": "How is 了承⁠ read?",
+      "options": [
+        "りょうじょう",
+        "りょうしょう",
+        "りょしょう",
+        "りょうしょ"
+      ],
+      "correct": "りょうしょう",
+      "explanation": "了承⁠ is read りょうしょう."
+    },
+    {
+      "prompt": "Review (lesson 4): complete だれが<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>お＿＿、<ruby>私<rt>わたし</rt></ruby>は<ruby>行<rt>い</rt></ruby>く。",
+      "options": [
+        "うとする",
+        "うなら",
+        "うが",
+        "うには"
+      ],
+      "correct": "うが",
+      "explanation": "Whatever: ようが."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>欠席<rt>けっせき</rt></ruby>のれんらくがない<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>出席<rt>しゅっせき</rt></ruby>するものとします。",
+      "options": [
+        "You must always send notice.",
+        "Absent people will be counted as present.",
+        "You can't attend without notice.",
+        "Without notice of absence, you'll be counted as attending."
+      ],
+      "correct": "Without notice of absence, you'll be counted as attending.",
+      "explanation": "ものとする: shall be taken as."
+    },
+    {
+      "prompt": "Which word means \"boss, superior\"?",
+      "options": [
+        "<ruby>上司<rt>じょうし</rt></ruby>",
+        "<ruby>司会<rt>しかい</rt></ruby>",
+        "<ruby>県庁<rt>けんちょう</rt></ruby>",
+        "<ruby>順序<rt>じゅんじょ</rt></ruby>"
+      ],
+      "correct": "<ruby>上司<rt>じょうし</rt></ruby>",
+      "explanation": "<ruby>上司<rt>じょうし</rt></ruby>: boss."
+    },
+    {
+      "prompt": "Read: <ruby>事故<rt>じこ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>によるものと<ruby>見<rt>み</rt></ruby>られている。",
+      "options": [
+        "Snow had nothing to do with it.",
+        "The accident is believed to have been caused by snow.",
+        "Nobody knows anything about the accident.",
+        "It snowed after the accident."
+      ],
+      "correct": "The accident is believed to have been caused by snow.",
+      "explanation": "ものと<ruby>見<rt>み</rt></ruby>られる: is believed."
+    },
+    {
+      "prompt": "Read: レポートは<ruby>金曜日<rt>きんようび</rt></ruby>までに<ruby>提出<rt>ていしゅつ</rt></ruby>してください。",
+      "options": [
+        "Please read the report on Friday.",
+        "The report is due next month.",
+        "Please submit the report by Friday.",
+        "Please don't submit a report."
+      ],
+      "correct": "Please submit the report by Friday.",
+      "explanation": "<ruby>提出<rt>ていしゅつ</rt></ruby>: submission."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-3-whatever"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

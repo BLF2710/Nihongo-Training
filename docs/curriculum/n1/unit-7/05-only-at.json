@@ -1,0 +1,590 @@
+{
+  "id": "japanese-n1-unit-7-only-at",
+  "slug": "n1-unit-7-only-at",
+  "unit": "Japanese N1 Unit 7",
+  "unit_number": 7,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "Only at Eighty",
+  "title_jp": "〜に して",
+  "objectives": [
+    "I can say something happened only at a late point.",
+    "Say \"only at, even for\" with N にして",
+    "Say \"not until\" with N にして<ruby>初<rt>はじ</rt></ruby>めて",
+    "Talk about sand, ash, minerals, copper, magnets, holes, burying and digging"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>砂<rt>すな</rt></ruby>",
+      "",
+      "sand"
+    ],
+    [
+      "<ruby>砂糖<rt>さとう</rt></ruby>",
+      "",
+      "sugar"
+    ],
+    [
+      "<ruby>灰色<rt>はいいろ</rt></ruby>",
+      "",
+      "grey"
+    ],
+    [
+      "<ruby>鉱物<rt>こうぶつ</rt></ruby>",
+      "",
+      "mineral"
+    ],
+    [
+      "<ruby>銅<rt>どう</rt></ruby>",
+      "",
+      "copper, bronze"
+    ],
+    [
+      "<ruby>磁石<rt>じしゃく</rt></ruby>",
+      "",
+      "magnet"
+    ],
+    [
+      "<ruby>穴<rt>あな</rt></ruby>",
+      "",
+      "hole"
+    ],
+    [
+      "<ruby>埋<rt>う</rt></ruby>める",
+      "",
+      "to bury, fill"
+    ],
+    [
+      "<ruby>掘<rt>ほ</rt></ruby>る",
+      "",
+      "to dig"
+    ],
+    [
+      "<ruby>発掘<rt>はっくつ</rt></ruby>",
+      "",
+      "excavation (+ する)"
+    ],
+    [
+      "〜にして",
+      "",
+      "only at, even for"
+    ],
+    [
+      "〜にして<ruby>初<rt>はじ</rt></ruby>めて",
+      "",
+      "not until"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "砂",
+      "word_reading": "すな"
+    },
+    {
+      "word_japanese": "砂糖",
+      "word_reading": "さとう"
+    },
+    {
+      "word_japanese": "灰色",
+      "word_reading": "はいいろ"
+    },
+    {
+      "word_japanese": "鉱物",
+      "word_reading": "こうぶつ"
+    },
+    {
+      "word_japanese": "銅",
+      "word_reading": "どう"
+    },
+    {
+      "word_japanese": "磁石",
+      "word_reading": "じしゃく"
+    },
+    {
+      "word_japanese": "穴",
+      "word_reading": "あな"
+    },
+    {
+      "word_japanese": "埋める",
+      "word_reading": "うめる"
+    },
+    {
+      "word_japanese": "掘る",
+      "word_reading": "ほる"
+    },
+    {
+      "word_japanese": "発掘",
+      "word_reading": "はっくつ"
+    }
+  ],
+  "concept": {
+    "title": "Only at that point",
+    "text": "N にして has two common uses:\n1. With an age or stage: only at, as late as:\n<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>八十歳<rt>はちじゅっさい</rt></ruby>にして、<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入学<rt>にゅうがく</rt></ruby>した。 My grandmother entered university at the age of eighty.\n2. With a person or level: even for, only someone at that level:\nこの<ruby>問題<rt>もんだい</rt></ruby>は、<ruby>専門家<rt>せんもんか</rt></ruby>にして<ruby>解<rt>と</rt></ruby>けなかった。 Even the experts couldn't solve this problem.\n\nN にして<ruby>初<rt>はじ</rt></ruby>めて says something is possible only at that level or point:\n<ruby>彼<rt>かれ</rt></ruby>ほどの<ruby>選手<rt>せんしゅ</rt></ruby>にして<ruby>初<rt>はじ</rt></ruby>めてできる<ruby>技<rt>わざ</rt></ruby>だ。 It's a move only a player of his level can do.",
+    "examples": [
+      "<ruby>四十歳<rt>よんじゅっさい</rt></ruby>にして<ruby>初<rt>はじ</rt></ruby>めて、<ruby>親<rt>おや</rt></ruby>の<ruby>苦労<rt>くろう</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かった。",
+      "この<ruby>親<rt>おや</rt></ruby>にしてこの<ruby>子<rt>こ</rt></ruby>あり。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Only at, even for: 〜にして",
+      "pattern": "N + にして",
+      "explanation": "At a late stage, or even at a high level.",
+      "examples": [
+        {
+          "japanese": "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>八十歳<rt>はちじゅっさい</rt></ruby>にして、<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入学<rt>にゅうがく</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "My grandmother entered university at the age of eighty."
+        },
+        {
+          "japanese": "この<ruby>問題<rt>もんだい</rt></ruby>は、<ruby>専門家<rt>せんもんか</rt></ruby>にして<ruby>解<rt>と</rt></ruby>けなかった。",
+          "romaji": "",
+          "meaning": "Even the experts couldn't solve this problem."
+        },
+        {
+          "japanese": "この<ruby>親<rt>おや</rt></ruby>にしてこの<ruby>子<rt>こ</rt></ruby>あり。",
+          "romaji": "",
+          "meaning": "Like parent, like child."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>三度目<rt>さんどめ</rt></ruby>にして、ついに<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "He finally passed the exam on his third try."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Not until: 〜にして<ruby>初<rt>はじ</rt></ruby>めて",
+      "pattern": "N + にして<ruby>初<rt>はじ</rt></ruby>めて",
+      "explanation": "Only at that point or level.",
+      "examples": [
+        {
+          "japanese": "<ruby>四十歳<rt>よんじゅっさい</rt></ruby>にして<ruby>初<rt>はじ</rt></ruby>めて、<ruby>親<rt>おや</rt></ruby>の<ruby>苦労<rt>くろう</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かった。",
+          "romaji": "",
+          "meaning": "It wasn't until I was forty that I understood my parents' hardship."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>ほどの<ruby>選手<rt>せんしゅ</rt></ruby>にして<ruby>初<rt>はじ</rt></ruby>めてできる<ruby>技<rt>わざ</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "It's a move only a player of his level can do."
+        },
+        {
+          "japanese": "<ruby>十年<rt>じゅうねん</rt></ruby><ruby>掘<rt>ほ</rt></ruby>り<ruby>続<rt>つづ</rt></ruby>けて、<ruby>今年<rt>ことし</rt></ruby>にして<ruby>初<rt>はじ</rt></ruby>めて<ruby>銅<rt>どう</rt></ruby>の<ruby>像<rt>ぞう</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかった。",
+          "romaji": "",
+          "meaning": "After ten years of digging, a bronze statue was found for the first time this year."
+        },
+        {
+          "japanese": "<ruby>長年<rt>ながねん</rt></ruby>の<ruby>経験<rt>けいけん</rt></ruby>があるあの<ruby>職人<rt>しょくにん</rt></ruby>にして<ruby>初<rt>はじ</rt></ruby>めて<ruby>作<rt>つく</rt></ruby>れる<ruby>品<rt>しな</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "It's an item only that craftsman, with his years of experience, can make."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>子<rt>こ</rt></ruby>どもたちが<ruby>砂<rt>すな</rt></ruby>で<ruby>山<rt>やま</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っている。",
+      "The children are building a mountain in the sand."
+    ],
+    [
+      "<ruby>今日<rt>きょう</rt></ruby>は<ruby>空<rt>そら</rt></ruby>が<ruby>灰色<rt>はいいろ</rt></ruby>で、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りそうだ。",
+      "The sky is grey today; it looks like rain."
+    ],
+    [
+      "<ruby>磁石<rt>じしゃく</rt></ruby>で<ruby>鉄<rt>てつ</rt></ruby>のくぎを<ruby>集<rt>あつ</rt></ruby>めた。",
+      "I gathered iron nails with a magnet."
+    ],
+    [
+      "<ruby>犬<rt>いぬ</rt></ruby>が<ruby>庭<rt>にわ</rt></ruby>に<ruby>穴<rt>あな</rt></ruby>を<ruby>掘<rt>ほ</rt></ruby>って、<ruby>骨<rt>ほね</rt></ruby>を<ruby>埋<rt>う</rt></ruby>めた。",
+      "The dog dug a hole in the garden and buried a bone."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>作家<rt>さっか</rt></ruby>、<ruby>何歳<rt>なんさい</rt></ruby>でデビューしたの？",
+      "ゆき",
+      "<ruby>七十歳<rt>ななじゅっさい</rt></ruby>にして<ruby>初<rt>はじ</rt></ruby>めて<ruby>本<rt>ほん</rt></ruby>を<ruby>出<rt>だ</rt></ruby>したんだって。"
+    ],
+    [
+      "アナ",
+      "このいせき、いつ<ruby>見<rt>み</rt></ruby>つかったんですか。",
+      "たなか",
+      "<ruby>去年<rt>きょねん</rt></ruby>の<ruby>発掘<rt>はっくつ</rt></ruby>で、<ruby>地下<rt>ちか</rt></ruby>から<ruby>銅<rt>どう</rt></ruby>の<ruby>鏡<rt>かがみ</rt></ruby>が<ruby>出<rt>で</rt></ruby>てきたんです。"
+    ],
+    [
+      "マイ",
+      "コーヒーに<ruby>砂糖<rt>さとう</rt></ruby><ruby>入<rt>い</rt></ruby>れる？",
+      "リー",
+      "ううん、<ruby>何<rt>なに</rt></ruby>も<ruby>入<rt>い</rt></ruby>れないで<ruby>飲<rt>の</rt></ruby>むよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "砂",
+      "onyomi": [
+        "サ",
+        "シャ"
+      ],
+      "kunyomi": [
+        "すな"
+      ],
+      "meaning_en": "sand",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "砂",
+          "reading": "すな",
+          "en": "sand"
+        },
+        {
+          "word": "砂糖",
+          "reading": "さとう",
+          "en": "sugar"
+        }
+      ],
+      "mnemonic": "Stone (石) broken small (少)."
+    },
+    {
+      "char": "灰",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "はい"
+      ],
+      "meaning_en": "ash",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "灰",
+          "reading": "はい",
+          "en": "ash"
+        },
+        {
+          "word": "灰色",
+          "reading": "はいいろ",
+          "en": "grey"
+        }
+      ],
+      "mnemonic": "Fire (火) under a cliff (厂)."
+    },
+    {
+      "char": "鉱",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "あらがね"
+      ],
+      "meaning_en": "ore, mineral",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "鉱物",
+          "reading": "こうぶつ",
+          "en": "mineral"
+        },
+        {
+          "word": "鉱山",
+          "reading": "こうざん",
+          "en": "mine"
+        }
+      ],
+      "mnemonic": "Metal (金) spread wide (広) under the ground."
+    },
+    {
+      "char": "銅",
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [
+        "あかがね"
+      ],
+      "meaning_en": "copper",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "銅",
+          "reading": "どう",
+          "en": "copper"
+        },
+        {
+          "word": "銅像",
+          "reading": "どうぞう",
+          "en": "bronze statue"
+        }
+      ],
+      "mnemonic": "A metal (金) the same (同) colour as gold, almost."
+    },
+    {
+      "char": "磁",
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "magnet; porcelain",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "磁石",
+          "reading": "じしゃく",
+          "en": "magnet"
+        },
+        {
+          "word": "磁気",
+          "reading": "じき",
+          "en": "magnetism"
+        }
+      ],
+      "mnemonic": "A stone (石) that attracts more and more (兹)."
+    },
+    {
+      "char": "穴",
+      "onyomi": [
+        "ケツ"
+      ],
+      "kunyomi": [
+        "あな"
+      ],
+      "meaning_en": "hole",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "穴",
+          "reading": "あな",
+          "en": "hole"
+        },
+        {
+          "word": "落とし穴",
+          "reading": "おとしあな",
+          "en": "pitfall"
+        }
+      ],
+      "mnemonic": "A roof (宀) over an opening (八)."
+    },
+    {
+      "char": "埋",
+      "onyomi": [
+        "マイ"
+      ],
+      "kunyomi": [
+        "う.める",
+        "う.まる",
+        "う.もれる",
+        "うず.める",
+        "うず.まる",
+        "い.ける"
+      ],
+      "meaning_en": "bury",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "埋める",
+          "reading": "うめる",
+          "en": "to bury"
+        },
+        {
+          "word": "埋まる",
+          "reading": "うまる",
+          "en": "to be buried"
+        }
+      ],
+      "mnemonic": "Earth (土) over a village (里)."
+    },
+    {
+      "char": "掘",
+      "onyomi": [
+        "クツ"
+      ],
+      "kunyomi": [
+        "ほ.る"
+      ],
+      "meaning_en": "dig",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "掘る",
+          "reading": "ほる",
+          "en": "to dig"
+        },
+        {
+          "word": "発掘",
+          "reading": "はっくつ",
+          "en": "excavation"
+        }
+      ],
+      "mnemonic": "A hand (扌) breaking through (屈) the ground."
+    }
+  ],
+  "reading": {
+    "genre": "Newspaper article",
+    "text_jp": "<ruby>八十二歳<rt>はちじゅうにさい</rt></ruby>にして、<ruby>考古学<rt>こうこがく</rt></ruby>の<ruby>大発見<rt>だいはっけん</rt></ruby>をした<ruby>男性<rt>だんせい</rt></ruby>がいる。\n<ruby>山田<rt>やまだ</rt></ruby>いちろうさんは、<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>辞<rt>や</rt></ruby>めてから<ruby>二十年<rt>にじゅうねん</rt></ruby>、<ruby>一日<rt>いちにち</rt></ruby>たりとも<ruby>休<rt>やす</rt></ruby>まずに、<ruby>自宅<rt>じたく</rt></ruby><ruby>近<rt>ちか</rt></ruby>くのおかで<ruby>発掘<rt>はっくつ</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けてきた。<ruby>家族<rt>かぞく</rt></ruby>はおろか、<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちも「<ruby>何<rt>なに</rt></ruby>も<ruby>出<rt>で</rt></ruby>ないだろう」と<ruby>笑<rt>わら</rt></ruby>っていた。\nしかし<ruby>今年<rt>ことし</rt></ruby>の<ruby>春<rt>はる</rt></ruby>、<ruby>砂<rt>すな</rt></ruby>の<ruby>下<rt>した</rt></ruby>から<ruby>千年<rt>せんねん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>前<rt>まえ</rt></ruby>の<ruby>銅<rt>どう</rt></ruby>の<ruby>鏡<rt>かがみ</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかった。<ruby>専門家<rt>せんもんか</rt></ruby>は「<ruby>長<rt>なが</rt></ruby>い<ruby>年月<rt>ねんげつ</rt></ruby>、あきらめずに<ruby>掘<rt>ほ</rt></ruby>り<ruby>続<rt>つづ</rt></ruby>けた<ruby>山田<rt>やまだ</rt></ruby>さんにして<ruby>初<rt>はじ</rt></ruby>めてできた<ruby>発見<rt>はっけん</rt></ruby>だ。これは<ruby>努力<rt>どりょく</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>にほかならない」と<ruby>話<rt>はな</rt></ruby>している。",
+    "en_translation": "There is a man who made a major archaeological discovery at the age of eighty-two.\nFor twenty years since leaving his company, Ichiro Yamada has carried on digging on a hill near his home, without taking a single day off. Not only the neighbours but even his family laughed, saying \"Nothing will turn up.\"\nBut this spring, a bronze mirror more than a thousand years old was found beneath the sand. An expert says, \"This is a discovery only Mr Yamada, who kept digging for so many years without giving up, could have made. It is nothing other than the result of his effort.\"",
+    "questions": [
+      {
+        "prompt": "How old was Mr Yamada when he made the discovery?",
+        "options": [
+          "Twenty",
+          "Eighty-two",
+          "Sixty",
+          "One hundred"
+        ],
+        "correct": "Eighty-two",
+        "explanation": "<ruby>八十二歳<rt>はちじゅうにさい</rt></ruby>にして。"
+      },
+      {
+        "prompt": "What was found?",
+        "options": [
+          "A gold coin",
+          "A stone statue",
+          "A bronze mirror over a thousand years old",
+          "An old sword"
+        ],
+        "correct": "A bronze mirror over a thousand years old",
+        "explanation": "<ruby>千年<rt>せんねん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>前<rt>まえ</rt></ruby>の<ruby>銅<rt>どう</rt></ruby>の<ruby>鏡<rt>かがみ</rt></ruby>。"
+      },
+      {
+        "type": "true-false",
+        "statement": "His family supported him from the start.",
+        "answer": "false",
+        "explanation": "<ruby>家族<rt>かぞく</rt></ruby>はおろか、<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちも<ruby>笑<rt>わら</rt></ruby>っていた — the family too laughed."
+      },
+      {
+        "type": "true-false",
+        "statement": "He took days off from digging now and then.",
+        "answer": "false",
+        "explanation": "<ruby>一日<rt>いちにち</rt></ruby>たりとも<ruby>休<rt>やす</rt></ruby>まずに。"
+      },
+      {
+        "type": "gap",
+        "sentence": "これは<ruby>努力<rt>どりょく</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>に___。",
+        "answers": [
+          "ほかならない"
+        ],
+        "explanation": "にほかならない: nothing other than."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>祖母<rt>そぼ</rt></ruby>は<ruby>八十歳<rt>はちじゅっさい</rt></ruby>＿＿、<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入学<rt>にゅうがく</rt></ruby>した。",
+      "options": [
+        "はおろか",
+        "にして",
+        "たりとも",
+        "ならでは"
+      ],
+      "correct": "にして",
+      "explanation": "At the age of: にして."
+    },
+    {
+      "prompt": "Complete: <ruby>四十歳<rt>よんじゅっさい</rt></ruby>にして＿＿、<ruby>親<rt>おや</rt></ruby>の<ruby>苦労<rt>くろう</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かった。",
+      "options": [
+        "ばかり",
+        "だけ",
+        "<ruby>初<rt>はじ</rt></ruby>めて",
+        "まで"
+      ],
+      "correct": "<ruby>初<rt>はじ</rt></ruby>めて",
+      "explanation": "Not until: にして<ruby>初<rt>はじ</rt></ruby>めて."
+    },
+    {
+      "prompt": "What does この<ruby>親<rt>おや</rt></ruby>にしてこの<ruby>子<rt>こ</rt></ruby>あり mean?",
+      "options": [
+        "The child is better than the parent.",
+        "This child has no parents.",
+        "Parents should be strict.",
+        "Like parent, like child"
+      ],
+      "correct": "Like parent, like child",
+      "explanation": "A set saying."
+    },
+    {
+      "prompt": "Which word means \"to dig\"?",
+      "options": [
+        "<ruby>掘<rt>ほ</rt></ruby>る",
+        "<ruby>埋<rt>う</rt></ruby>める",
+        "<ruby>溶<rt>と</rt></ruby>ける",
+        "<ruby>沈<rt>しず</rt></ruby>む"
+      ],
+      "correct": "<ruby>掘<rt>ほ</rt></ruby>る",
+      "explanation": "<ruby>掘<rt>ほ</rt></ruby>る: to dig."
+    },
+    {
+      "prompt": "How is 磁石⁠ read?",
+      "options": [
+        "じせき",
+        "じしゃく",
+        "じいし",
+        "しじゃく"
+      ],
+      "correct": "じしゃく",
+      "explanation": "磁石⁠ is read じしゃく."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>泳<rt>およ</rt></ruby>ぐことは＿＿、<ruby>水<rt>みず</rt></ruby>にも<ruby>入<rt>はい</rt></ruby>れない。",
+      "options": [
+        "にして",
+        "たりとも",
+        "おろか",
+        "ならでは"
+      ],
+      "correct": "おろか",
+      "explanation": "Let alone: はおろか."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: この<ruby>問題<rt>もんだい</rt></ruby>は、<ruby>専門家<rt>せんもんか</rt></ruby>にして<ruby>解<rt>と</rt></ruby>けなかった。",
+      "options": [
+        "Only the experts solved it.",
+        "It was easy for experts.",
+        "No experts were asked.",
+        "Even the experts couldn't solve it."
+      ],
+      "correct": "Even the experts couldn't solve it.",
+      "explanation": "にして: even for."
+    },
+    {
+      "prompt": "Which word means \"grey\"?",
+      "options": [
+        "<ruby>灰色<rt>はいいろ</rt></ruby>",
+        "<ruby>銅<rt>どう</rt></ruby>",
+        "<ruby>砂<rt>すな</rt></ruby>",
+        "<ruby>鉱物<rt>こうぶつ</rt></ruby>"
+      ],
+      "correct": "<ruby>灰色<rt>はいいろ</rt></ruby>",
+      "explanation": "<ruby>灰色<rt>はいいろ</rt></ruby>: grey."
+    },
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>は<ruby>三度目<rt>さんどめ</rt></ruby>にして、ついに<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>した。",
+      "options": [
+        "He passed on his first try.",
+        "He finally passed on his third try.",
+        "He failed three times and gave up.",
+        "He took the exam once."
+      ],
+      "correct": "He finally passed on his third try.",
+      "explanation": "にして: only at."
+    },
+    {
+      "prompt": "Read: <ruby>犬<rt>いぬ</rt></ruby>が<ruby>庭<rt>にわ</rt></ruby>に<ruby>穴<rt>あな</rt></ruby>を<ruby>掘<rt>ほ</rt></ruby>って、<ruby>骨<rt>ほね</rt></ruby>を<ruby>埋<rt>う</rt></ruby>めた。",
+      "options": [
+        "The dog found a bone in the house.",
+        "I buried the dog's bone.",
+        "The dog dug a hole and buried a bone.",
+        "The dog ate a bone."
+      ],
+      "correct": "The dog dug a hole and buried a bone.",
+      "explanation": "<ruby>掘<rt>ほ</rt></ruby>る, <ruby>埋<rt>う</rt></ruby>める: dig, bury."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-7-let-alone"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

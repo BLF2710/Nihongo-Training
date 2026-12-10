@@ -1,0 +1,553 @@
+{
+  "id": "japanese-n2-unit-7-not-even",
+  "slug": "n2-unit-7-not-even",
+  "unit": "Japanese N2 Unit 7",
+  "unit_number": 7,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "Not Even Water",
+  "title_jp": "〜すら・〜でさえ",
+  "objectives": [
+    "I can say even the most basic thing was not possible.",
+    "Say \"even\" with N すら",
+    "Say \"even (a person)\" with N でさえ",
+    "Talk about the sun, hard things, hopes, fishing, impressions and completion"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>太陽<rt>たいよう</rt></ruby>",
+      "",
+      "the sun"
+    ],
+    [
+      "<ruby>陽気<rt>ようき</rt></ruby>",
+      "",
+      "cheerful; weather"
+    ],
+    [
+      "<ruby>固<rt>かた</rt></ruby>い",
+      "",
+      "hard, firm"
+    ],
+    [
+      "<ruby>希望<rt>きぼう</rt></ruby>",
+      "",
+      "hope, wish"
+    ],
+    [
+      "<ruby>漁師<rt>りょうし</rt></ruby>",
+      "",
+      "fisherman"
+    ],
+    [
+      "<ruby>漁業<rt>ぎょぎょう</rt></ruby>",
+      "",
+      "fishing industry"
+    ],
+    [
+      "<ruby>印象<rt>いんしょう</rt></ruby>",
+      "",
+      "impression"
+    ],
+    [
+      "<ruby>気象<rt>きしょう</rt></ruby>",
+      "",
+      "weather, meteorology"
+    ],
+    [
+      "<ruby>完成<rt>かんせい</rt></ruby>",
+      "",
+      "completion (+ する: to be completed)"
+    ],
+    [
+      "<ruby>完全<rt>かんぜん</rt></ruby>",
+      "",
+      "complete, perfect"
+    ],
+    [
+      "〜すら",
+      "",
+      "even"
+    ],
+    [
+      "〜でさえ",
+      "",
+      "even (of a person)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "太陽",
+      "word_reading": "たいよう"
+    },
+    {
+      "word_japanese": "陽気",
+      "word_reading": "ようき"
+    },
+    {
+      "word_japanese": "固い",
+      "word_reading": "かたい"
+    },
+    {
+      "word_japanese": "希望",
+      "word_reading": "きぼう"
+    },
+    {
+      "word_japanese": "漁師",
+      "word_reading": "りょうし"
+    },
+    {
+      "word_japanese": "漁業",
+      "word_reading": "ぎょぎょう"
+    },
+    {
+      "word_japanese": "印象",
+      "word_reading": "いんしょう"
+    },
+    {
+      "word_japanese": "気象",
+      "word_reading": "きしょう"
+    },
+    {
+      "word_japanese": "完成",
+      "word_reading": "かんせい"
+    },
+    {
+      "word_japanese": "完全",
+      "word_reading": "かんぜん"
+    }
+  ],
+  "concept": {
+    "title": "Not even",
+    "text": "N (+ particle) すら picks the most basic case to show how extreme things are:\n<ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>水<rt>みず</rt></ruby>すら<ruby>飲<rt>の</rt></ruby>めなかった。 I was so busy I couldn't even drink water.\nIt is written and stronger than も.\n\nN でさえ works the same way, especially with people: \"even the expert\":\n<ruby>先生<rt>せんせい</rt></ruby>でさえ、この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>解<rt>と</rt></ruby>けなかった。 Even the teacher couldn't solve this.\nWith verbs: V-stem + さえ / て-form + さえ.",
+    "examples": [
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>すら<ruby>書<rt>か</rt></ruby>けない。",
+      "<ruby>漁師<rt>りょうし</rt></ruby>でさえ、こんな<ruby>大<rt>おお</rt></ruby>きな<ruby>魚<rt>さかな</rt></ruby>は<ruby>見<rt>み</rt></ruby>たことがない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Even: 〜すら",
+      "pattern": "N (+ particle) + すら",
+      "explanation": "The most basic example. Mostly with negatives.",
+      "examples": [
+        {
+          "japanese": "<ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>水<rt>みず</rt></ruby>すら<ruby>飲<rt>の</rt></ruby>めなかった。",
+          "romaji": "",
+          "meaning": "I was so busy I couldn't even drink water."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>すら<ruby>書<rt>か</rt></ruby>けない。",
+          "romaji": "",
+          "meaning": "He can't even write his own name."
+        },
+        {
+          "japanese": "<ruby>疲<rt>つか</rt></ruby>れて、<ruby>話<rt>はな</rt></ruby>すことすらできなかった。",
+          "romaji": "",
+          "meaning": "I was too tired even to talk."
+        },
+        {
+          "japanese": "その<ruby>村<rt>むら</rt></ruby>には<ruby>電気<rt>でんき</rt></ruby>すらなかった。",
+          "romaji": "",
+          "meaning": "That village didn't even have electricity."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Even (a person): 〜でさえ",
+      "pattern": "N + でさえ / N + さえ",
+      "explanation": "Even the person you'd least expect. Also さえ alone after other nouns.",
+      "examples": [
+        {
+          "japanese": "<ruby>先生<rt>せんせい</rt></ruby>でさえ、この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>解<rt>と</rt></ruby>けなかった。",
+          "romaji": "",
+          "meaning": "Even the teacher couldn't solve this problem."
+        },
+        {
+          "japanese": "<ruby>漁師<rt>りょうし</rt></ruby>でさえ、こんな<ruby>大<rt>おお</rt></ruby>きな<ruby>魚<rt>さかな</rt></ruby>は<ruby>見<rt>み</rt></ruby>たことがない。",
+          "romaji": "",
+          "meaning": "Even fishermen have never seen such a big fish."
+        },
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもでさえ<ruby>知<rt>し</rt></ruby>っていることだ。",
+          "romaji": "",
+          "meaning": "It's something even a child knows."
+        },
+        {
+          "japanese": "<ruby>気象<rt>きしょう</rt></ruby>のせんもんかでさえ、この<ruby>大雪<rt>おおゆき</rt></ruby>は<ruby>予想<rt>よそう</rt></ruby>できなかった。",
+          "romaji": "",
+          "meaning": "Even weather experts couldn't predict this heavy snow."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>太陽<rt>たいよう</rt></ruby>が<ruby>東<rt>ひがし</rt></ruby>の<ruby>空<rt>そら</rt></ruby>からのぼる。",
+      "The sun rises in the eastern sky."
+    ],
+    [
+      "このパンは<ruby>固<rt>かた</rt></ruby>くて<ruby>食<rt>た</rt></ruby>べにくい。",
+      "This bread is hard and difficult to eat."
+    ],
+    [
+      "<ruby>彼<rt>かれ</rt></ruby>のだいいち<ruby>印象<rt>いんしょう</rt></ruby>はとてもよかった。",
+      "My first impression of him was very good."
+    ],
+    [
+      "<ruby>新<rt>あたら</rt></ruby>しいはしは<ruby>来年<rt>らいねん</rt></ruby><ruby>完成<rt>かんせい</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>だ。",
+      "The new bridge is due to be finished next year."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>昨日<rt>きのう</rt></ruby>、そんなに<ruby>忙<rt>いそが</rt></ruby>しかったの？",
+      "ゆき",
+      "うん、<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>すら<ruby>食<rt>た</rt></ruby>べられなかったよ。"
+    ],
+    [
+      "アナ",
+      "この<ruby>漢字<rt>かんじ</rt></ruby>、<ruby>読<rt>よ</rt></ruby>めますか。",
+      "たなか",
+      "いいえ、<ruby>日本人<rt>にほんじん</rt></ruby>でさえ<ruby>読<rt>よ</rt></ruby>めない<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いですよ。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>漁師<rt>りょうし</rt></ruby>さん、<ruby>陽気<rt>ようき</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>だね。",
+      "リー",
+      "うん、<ruby>大変<rt>たいへん</rt></ruby>な<ruby>仕事<rt>しごと</rt></ruby>なのに、いつも<ruby>笑<rt>わら</rt></ruby>ってる。"
+    ],
+    [
+      "<ruby>記者<rt>きしゃ</rt></ruby>",
+      "<ruby>将来<rt>しょうらい</rt></ruby>の<ruby>希望<rt>きぼう</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか。",
+      "<ruby>選手<rt>せんしゅ</rt></ruby>",
+      "<ruby>完全<rt>かんぜん</rt></ruby>な<ruby>試合<rt>しあい</rt></ruby>をすることです。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "陽",
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "ひ"
+      ],
+      "meaning_en": "sun, positive",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "太陽",
+          "reading": "たいよう",
+          "en": "the sun"
+        },
+        {
+          "word": "陽気",
+          "reading": "ようき",
+          "en": "cheerful"
+        }
+      ],
+      "mnemonic": "The sunny (昜) side of a hill (阝)."
+    },
+    {
+      "char": "固",
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "かた.める",
+        "かた.まる",
+        "かた.まり",
+        "かた.い"
+      ],
+      "meaning_en": "hard, firm",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "固い",
+          "reading": "かたい",
+          "en": "hard"
+        },
+        {
+          "word": "固定",
+          "reading": "こてい",
+          "en": "fixing"
+        }
+      ],
+      "mnemonic": "Something old (古) shut inside a frame (囗): set hard."
+    },
+    {
+      "char": "希",
+      "onyomi": [
+        "キ",
+        "ケ"
+      ],
+      "kunyomi": [
+        "まれ",
+        "こいねが.う"
+      ],
+      "meaning_en": "hope; rare",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "希望",
+          "reading": "きぼう",
+          "en": "hope"
+        },
+        {
+          "word": "希少",
+          "reading": "きしょう",
+          "en": "rare"
+        }
+      ],
+      "mnemonic": "Fine cloth (巾) woven crossways: rare and wished for."
+    },
+    {
+      "char": "漁",
+      "onyomi": [
+        "ギョ",
+        "リョウ"
+      ],
+      "kunyomi": [
+        "あさ.る"
+      ],
+      "meaning_en": "fishing",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "漁師",
+          "reading": "りょうし",
+          "en": "fisherman"
+        },
+        {
+          "word": "漁業",
+          "reading": "ぎょぎょう",
+          "en": "fishing industry"
+        }
+      ],
+      "mnemonic": "Catching fish (魚) in the water (氵)."
+    },
+    {
+      "char": "象",
+      "onyomi": [
+        "ショウ",
+        "ゾウ"
+      ],
+      "kunyomi": [
+        "かたど.る"
+      ],
+      "meaning_en": "elephant; image",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "印象",
+          "reading": "いんしょう",
+          "en": "impression"
+        },
+        {
+          "word": "気象",
+          "reading": "きしょう",
+          "en": "weather"
+        }
+      ],
+      "mnemonic": "An elephant with its trunk and legs."
+    },
+    {
+      "char": "完",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "complete",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "完成",
+          "reading": "かんせい",
+          "en": "completion"
+        },
+        {
+          "word": "完全",
+          "reading": "かんぜん",
+          "en": "complete"
+        }
+      ],
+      "mnemonic": "A roof (宀) finished over the beginning (元)."
+    }
+  ],
+  "reading": {
+    "genre": "Magazine feature",
+    "text_jp": "うみべの<ruby>小<rt>ちい</rt></ruby>さな<ruby>町<rt>まち</rt></ruby>で、<ruby>四十年<rt>よんじゅうねん</rt></ruby><ruby>漁師<rt>りょうし</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けているさとうさんに<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いた。\n「<ruby>若<rt>わか</rt></ruby>いころは、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>貧<rt>まず</rt></ruby>しかったものの、<ruby>毎日<rt>まいにち</rt></ruby>が<ruby>楽<rt>たの</rt></ruby>しかった。<ruby>海<rt>うみ</rt></ruby>に<ruby>出<rt>で</rt></ruby>ると、ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べる<ruby>時間<rt>じかん</rt></ruby>すらなかったよ」とさとうさんは<ruby>笑<rt>わら</rt></ruby>う。\nしかし<ruby>最近<rt>さいきん</rt></ruby>は、<ruby>気候<rt>きこう</rt></ruby>が<ruby>変<rt>か</rt></ruby>わったせいで、<ruby>魚<rt>さかな</rt></ruby>がとれない<ruby>日<rt>ひ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えた。「<ruby>経験<rt>けいけん</rt></ruby>のある<ruby>漁師<rt>りょうし</rt></ruby>でさえ、<ruby>魚<rt>さかな</rt></ruby>がどこにいるか<ruby>分<rt>わ</rt></ruby>からない」そうだ。\nそれでもさとうさんは<ruby>希望<rt>きぼう</rt></ruby>を<ruby>捨<rt>す</rt></ruby>てていない。「<ruby>漁業<rt>ぎょぎょう</rt></ruby>はもちろん、この<ruby>町<rt>まち</rt></ruby>の<ruby>未来<rt>みらい</rt></ruby>のためにも、<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てたい」と<ruby>話<rt>はな</rt></ruby>してくれた。",
+    "en_translation": "In a small seaside town we talked to Mr Sato, who has been a fisherman for forty years.\n\"When I was young, we were really poor, but every day was fun. Once we were out at sea, there wasn't even time to eat,\" he laughs.\nRecently, however, because the climate has changed, there are more days when no fish are caught. Apparently \"even experienced fishermen don't know where the fish are.\"\nEven so, Mr Sato hasn't given up hope. \"I want to train young people, for the town's future, not just for fishing,\" he told us.",
+    "questions": [
+      {
+        "prompt": "How long has Mr Sato been a fisherman?",
+        "options": [
+          "Four years",
+          "Forty years",
+          "Fourteen years",
+          "Since last year"
+        ],
+        "correct": "Forty years",
+        "explanation": "<ruby>四十年<rt>よんじゅうねん</rt></ruby><ruby>漁師<rt>りょうし</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けている。"
+      },
+      {
+        "prompt": "Why are fewer fish caught now?",
+        "options": [
+          "There are too many fishermen",
+          "The town banned fishing",
+          "The climate has changed",
+          "Mr Sato is too old"
+        ],
+        "correct": "The climate has changed",
+        "explanation": "<ruby>気候<rt>きこう</rt></ruby>が<ruby>変<rt>か</rt></ruby>わったせいで。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Mr Sato has given up hope.",
+        "answer": "false",
+        "explanation": "それでもさとうさんは<ruby>希望<rt>きぼう</rt></ruby>を<ruby>捨<rt>す</rt></ruby>てていない。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>経験<rt>けいけん</rt></ruby>のある<ruby>漁師<rt>りょうし</rt></ruby>___、<ruby>魚<rt>さかな</rt></ruby>がどこにいるか<ruby>分<rt>わ</rt></ruby>からない。",
+        "answers": [
+          "でさえ"
+        ],
+        "explanation": "でさえ: even."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the article in order.",
+        "steps": [
+          "Mr Sato remembers being poor but happy.",
+          "Fewer fish are caught as the climate changes.",
+          "He hopes to train young people."
+        ],
+        "explanation": "Past, present, future."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>水<rt>みず</rt></ruby>＿＿<ruby>飲<rt>の</rt></ruby>めなかった。",
+      "options": [
+        "もちろん",
+        "すら",
+        "<ruby>反面<rt>はんめん</rt></ruby>",
+        "くせに"
+      ],
+      "correct": "すら",
+      "explanation": "Even: すら."
+    },
+    {
+      "prompt": "Complete: <ruby>先生<rt>せんせい</rt></ruby>＿＿、この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>解<rt>と</rt></ruby>けなかった。",
+      "options": [
+        "はもとより",
+        "にしても",
+        "でさえ",
+        "ものの"
+      ],
+      "correct": "でさえ",
+      "explanation": "Even (a person): でさえ."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "その<ruby>村<rt>むら</rt></ruby>には<ruby>電気<rt>でんき</rt></ruby>すらあった。",
+        "その<ruby>村<rt>むら</rt></ruby>は<ruby>電気<rt>でんき</rt></ruby>すら、もちろんある。",
+        "その<ruby>村<rt>むら</rt></ruby>には<ruby>電気<rt>でんき</rt></ruby>のすらなかった。",
+        "その<ruby>村<rt>むら</rt></ruby>には<ruby>電気<rt>でんき</rt></ruby>すらなかった。"
+      ],
+      "correct": "その<ruby>村<rt>むら</rt></ruby>には<ruby>電気<rt>でんき</rt></ruby>すらなかった。",
+      "explanation": "すら usually goes with a negative."
+    },
+    {
+      "prompt": "Which word means \"impression\"?",
+      "options": [
+        "<ruby>印象<rt>いんしょう</rt></ruby>",
+        "<ruby>気象<rt>きしょう</rt></ruby>",
+        "<ruby>希望<rt>きぼう</rt></ruby>",
+        "<ruby>完成<rt>かんせい</rt></ruby>"
+      ],
+      "correct": "<ruby>印象<rt>いんしょう</rt></ruby>",
+      "explanation": "<ruby>印象<rt>いんしょう</rt></ruby>: impression."
+    },
+    {
+      "prompt": "How is 漁師⁠ read?",
+      "options": [
+        "ぎょし",
+        "りょうし",
+        "りょうじ",
+        "ぎょうし"
+      ],
+      "correct": "りょうし",
+      "explanation": "漁師⁠ is read りょうし."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>日本<rt>にほん</rt></ruby>は＿＿、<ruby>海外<rt>かいがい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>がある。",
+      "options": [
+        "すら",
+        "でさえ",
+        "もとより",
+        "<ruby>反面<rt>はんめん</rt></ruby>"
+      ],
+      "correct": "もとより",
+      "explanation": "Not to mention: はもとより."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>子<rt>こ</rt></ruby>どもでさえ<ruby>知<rt>し</rt></ruby>っていることだ。",
+      "options": [
+        "Only children know that.",
+        "Children don't know that.",
+        "Children should learn that.",
+        "Even a child knows that."
+      ],
+      "correct": "Even a child knows that.",
+      "explanation": "でさえ: even."
+    },
+    {
+      "prompt": "Which word means \"complete, perfect\"?",
+      "options": [
+        "<ruby>完全<rt>かんぜん</rt></ruby>",
+        "<ruby>完成<rt>かんせい</rt></ruby>",
+        "<ruby>固<rt>かた</rt></ruby>い",
+        "<ruby>陽気<rt>ようき</rt></ruby>"
+      ],
+      "correct": "<ruby>完全<rt>かんぜん</rt></ruby>",
+      "explanation": "<ruby>完全<rt>かんぜん</rt></ruby>: complete."
+    },
+    {
+      "prompt": "Read: <ruby>疲<rt>つか</rt></ruby>れて、<ruby>話<rt>はな</rt></ruby>すことすらできなかった。",
+      "options": [
+        "I talked because I was tired.",
+        "I was too tired even to talk.",
+        "Talking made me tired.",
+        "I couldn't sleep from talking."
+      ],
+      "correct": "I was too tired even to talk.",
+      "explanation": "すら: even."
+    },
+    {
+      "prompt": "Read: <ruby>新<rt>あたら</rt></ruby>しいはしは<ruby>来年<rt>らいねん</rt></ruby><ruby>完成<rt>かんせい</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>だ。",
+      "options": [
+        "The new bridge was finished last year.",
+        "The bridge will be closed next year.",
+        "The new bridge will be finished next year.",
+        "There is no plan for a bridge."
+      ],
+      "correct": "The new bridge will be finished next year.",
+      "explanation": "<ruby>完成<rt>かんせい</rt></ruby>: completion."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-7-not-to-mention"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

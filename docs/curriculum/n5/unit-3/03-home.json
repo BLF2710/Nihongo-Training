@@ -1,0 +1,313 @@
+{
+  "id": "japanese-n5-unit-3-home",
+  "slug": "n5-unit-3-home",
+  "unit": "Japanese N5 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "My Home",
+  "title_jp": "わたしの いえ",
+  "objectives": [
+    "I can name rooms and say what is in my home.",
+    "Say what is in a place with に … が あります",
+    "Count rooms and things up to four"
+  ],
+  "vocabulary": [
+    [
+      "へや",
+      "heya",
+      "room"
+    ],
+    [
+      "だいどころ",
+      "daidokoro",
+      "kitchen"
+    ],
+    [
+      "トイレ",
+      "toire",
+      "toilet / restroom"
+    ],
+    [
+      "ベッド",
+      "beddo",
+      "bed"
+    ],
+    [
+      "テーブル",
+      "teeburu",
+      "table"
+    ],
+    [
+      "つくえ",
+      "tsukue",
+      "desk"
+    ],
+    [
+      "いす",
+      "isu",
+      "chair"
+    ],
+    [
+      "みっつ",
+      "mittsu",
+      "three items"
+    ],
+    [
+      "よっつ",
+      "yottsu",
+      "four items"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "What is where",
+    "text": "Place に N が あります says that a thing is in a place. に marks the place and が introduces the thing. Use ありません if it is not there.\n\nCount with ひとつ, ふたつ, みっつ, よっつ before あります.",
+    "examples": [
+      "へやに ベッドが あります。— There is a bed in the room.",
+      "つくえは ありません。— There is no desk.",
+      "へやが みっつ あります。— There are three rooms."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Say what is there",
+      "pattern": "Place に N が あります。",
+      "explanation": "に marks a location and が introduces the thing there. Use あります for objects, not people. Use ありません if the object is absent.",
+      "examples": [
+        {
+          "japanese": "へやに ベッドが あります。",
+          "romaji": "Heya ni beddo ga arimasu.",
+          "meaning": "There is a bed in the room."
+        },
+        {
+          "japanese": "だいどころに テーブルが あります。",
+          "romaji": "Daidokoro ni teeburu ga arimasu.",
+          "meaning": "There is a table in the kitchen."
+        },
+        {
+          "japanese": "へやに つくえと いすが あります。",
+          "romaji": "Heya ni tsukue to isu ga arimasu.",
+          "meaning": "There is a desk and a chair in the room."
+        },
+        {
+          "japanese": "だいどころに いすは ありません。",
+          "romaji": "Daidokoro ni isu wa arimasen.",
+          "meaning": "There are no chairs in the kitchen."
+        }
+      ],
+      "notes": [
+        "In a negative, が often changes to は."
+      ]
+    },
+    {
+      "title": "Count rooms",
+      "pattern": "へやが Number あります。",
+      "explanation": "You know ひとつ and ふたつ. Add みっつ (three) and よっつ (four). Put the count before あります.",
+      "examples": [
+        {
+          "japanese": "わたしの いえには へやが みっつ あります。",
+          "romaji": "Watashi no ie ni wa heya ga mittsu arimasu.",
+          "meaning": "My home has three rooms."
+        },
+        {
+          "japanese": "いすが よっつ あります。",
+          "romaji": "Isu ga yottsu arimasu.",
+          "meaning": "There are four chairs."
+        },
+        {
+          "japanese": "トイレが ふたつ あります。",
+          "romaji": "Toire ga futatsu arimasu.",
+          "meaning": "There are two toilets."
+        },
+        {
+          "japanese": "ベッドが ひとつ あります。",
+          "romaji": "Beddo ga hitotsu arimasu.",
+          "meaning": "There is one bed."
+        }
+      ],
+      "notes": [
+        "には combines location に with topic は: as for in my home."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "わたしの へやに ベッドが あります。",
+      "There is a bed in my room."
+    ],
+    [
+      "だいどころに テーブルが あります。",
+      "There is a table in the kitchen."
+    ],
+    [
+      "いえには トイレが ふたつ あります。",
+      "The house has two toilets."
+    ],
+    [
+      "つくえは ありません。",
+      "There is no desk."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "へやに ベッドは ありますか。",
+      "アン",
+      "はい、あります。"
+    ],
+    [
+      "けん",
+      "つくえは ありますか。",
+      "アン",
+      "いいえ、ありません。テーブルが あります。"
+    ],
+    [
+      "マリア",
+      "へやは いくつ ありますか。",
+      "さくら",
+      "みっつ あります。"
+    ],
+    [
+      "さくら",
+      "だいどころに いすが ありますか。",
+      "マリア",
+      "はい、よっつ あります。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Which means kitchen?",
+      "options": [
+        "トイレ",
+        "ベッド",
+        "つくえ",
+        "だいどころ"
+      ],
+      "correct": "だいどころ",
+      "explanation": "だいどころ is a kitchen."
+    },
+    {
+      "prompt": "Complete: へや ___ ベッドが あります。",
+      "options": [
+        "に",
+        "を",
+        "から",
+        "と"
+      ],
+      "correct": "に",
+      "explanation": "に marks the location."
+    },
+    {
+      "prompt": "Complete: だいどころに テーブル ___ あります。",
+      "options": [
+        "を",
+        "が",
+        "から",
+        "です"
+      ],
+      "correct": "が",
+      "explanation": "が introduces the thing that is there."
+    },
+    {
+      "prompt": "Read: へやが よっつ あります。 How many rooms?",
+      "options": [
+        "Three",
+        "Two",
+        "Four",
+        "One"
+      ],
+      "correct": "Four",
+      "explanation": "よっつ is four."
+    },
+    {
+      "prompt": "Choose: There is no desk.",
+      "options": [
+        "つくえが あります。",
+        "つくえに します。",
+        "つくえは すきです。",
+        "つくえは ありません。"
+      ],
+      "correct": "つくえは ありません。",
+      "explanation": "ありません means it is not there."
+    },
+    {
+      "prompt": "What does みっつ mean?",
+      "options": [
+        "three (things)",
+        "four (things)",
+        "two (things)",
+        "thirty"
+      ],
+      "correct": "three (things)",
+      "explanation": "みっつ is the general count for three."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which means chair?",
+      "options": [
+        "いえ",
+        "いす",
+        "かさ",
+        "みせ"
+      ],
+      "correct": "いす",
+      "explanation": "いす is chair; いえ is home."
+    },
+    {
+      "prompt": "Read: だいどころに テーブルが あります。 Where is the table?",
+      "options": [
+        "In the restroom",
+        "In Tokyo",
+        "In the kitchen",
+        "In the bag"
+      ],
+      "correct": "In the kitchen",
+      "explanation": "The place before に is だいどころ."
+    },
+    {
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "へやを ベッドが あります。",
+        "へやに ベッドを あります。",
+        "へやが ベッドですか。",
+        "へやに ベッドが あります。"
+      ],
+      "correct": "へやに ベッドが あります。",
+      "explanation": "Use place に and thing が before あります."
+    },
+    {
+      "prompt": "Say your home has three rooms.",
+      "options": [
+        "わたしの いえには へやが みっつ あります。",
+        "わたしの いえには へやが よっつ あります。",
+        "わたしの いえには へやが ありません。",
+        "わたしの いえは 3さいです。"
+      ],
+      "correct": "わたしの いえには へやが みっつ あります。",
+      "explanation": "みっつ counts three; さい counts years."
+    },
+    {
+      "prompt": "Read: へやに ベッドが あります。つくえは ありません。 What is true?",
+      "options": [
+        "There is a desk but no bed.",
+        "There is a bed but no desk.",
+        "Both are there.",
+        "Neither is there."
+      ],
+      "correct": "There is a bed but no desk.",
+      "explanation": "あります is there; ありません is not there."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

@@ -1,0 +1,519 @@
+{
+  "id": "japanese-n1-unit-2-utterly",
+  "slug": "n1-unit-2-utterly",
+  "unit": "Japanese N1 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "Utterly Rude",
+  "title_jp": "〜きわまりない",
+  "objectives": [
+    "I can say something is utterly unacceptable.",
+    "Say \"utterly\" with な-adj + <ruby>極<rt>きわ</rt></ruby>まりない / <ruby>極<rt>きわ</rt></ruby>まる",
+    "Talk about respect, thanks, greetings and honorific verbs"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>敬語<rt>けいご</rt></ruby>",
+      "",
+      "honorific language"
+    ],
+    [
+      "<ruby>尊敬<rt>そんけい</rt></ruby>",
+      "",
+      "respect (+ する)"
+    ],
+    [
+      "<ruby>尊重<rt>そんちょう</rt></ruby>",
+      "",
+      "respect, valuing (+ する)"
+    ],
+    [
+      "<ruby>感謝<rt>かんしゃ</rt></ruby>",
+      "",
+      "gratitude (+ する)"
+    ],
+    [
+      "<ruby>謝<rt>あやま</rt></ruby>る",
+      "",
+      "to apologise"
+    ],
+    [
+      "<ruby>年賀状<rt>ねんがじょう</rt></ruby>",
+      "",
+      "New Year's card"
+    ],
+    [
+      "<ruby>恩<rt>おん</rt></ruby>",
+      "",
+      "debt of gratitude, kindness"
+    ],
+    [
+      "<ruby>恩人<rt>おんじん</rt></ruby>",
+      "",
+      "benefactor"
+    ],
+    [
+      "<ruby>拝見<rt>はいけん</rt></ruby>",
+      "",
+      "seeing (humble) (+ する)"
+    ],
+    [
+      "<ruby>伺<rt>うかが</rt></ruby>う",
+      "",
+      "to visit, ask (humble)"
+    ],
+    [
+      "<ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がる",
+      "",
+      "to eat, drink (honorific)"
+    ],
+    [
+      "〜<ruby>極<rt>きわ</rt></ruby>まりない",
+      "",
+      "utterly, extremely"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "敬語",
+      "word_reading": "けいご"
+    },
+    {
+      "word_japanese": "尊敬",
+      "word_reading": "そんけい"
+    },
+    {
+      "word_japanese": "尊重",
+      "word_reading": "そんちょう"
+    },
+    {
+      "word_japanese": "感謝",
+      "word_reading": "かんしゃ"
+    },
+    {
+      "word_japanese": "謝る",
+      "word_reading": "あやまる"
+    },
+    {
+      "word_japanese": "年賀状",
+      "word_reading": "ねんがじょう"
+    },
+    {
+      "word_japanese": "恩",
+      "word_reading": "おん"
+    },
+    {
+      "word_japanese": "恩人",
+      "word_reading": "おんじん"
+    },
+    {
+      "word_japanese": "拝見",
+      "word_reading": "はいけん"
+    },
+    {
+      "word_japanese": "伺う",
+      "word_reading": "うかがう"
+    },
+    {
+      "word_japanese": "召し上がる",
+      "word_reading": "めしあがる"
+    }
+  ],
+  "concept": {
+    "title": "Utterly",
+    "text": "な-adjective (stem) + <ruby>極<rt>きわ</rt></ruby>まりない or <ruby>極<rt>きわ</rt></ruby>まる says something is as bad, or as much, as it can be. Both mean the same, despite the ない:\n<ruby>失礼<rt>しつれい</rt></ruby><ruby>極<rt>きわ</rt></ruby>まりない<ruby>態度<rt>たいど</rt></ruby>だ。 That attitude is utterly rude.\n<ruby>危険<rt>きけん</rt></ruby><ruby>極<rt>きわ</rt></ruby>まる<ruby>運転<rt>うんてん</rt></ruby>。 Utterly dangerous driving.\nIt is formal and strongly critical, used in writing and serious speech. It joins words like <ruby>失礼<rt>しつれい</rt></ruby>, <ruby>危険<rt>きけん</rt></ruby>, <ruby>不便<rt>ふべん</rt></ruby>, <ruby>非常識<rt>ひじょうしき</rt></ruby>, <ruby>残念<rt>ざんねん</rt></ruby>.",
+    "examples": [
+      "れんらくもなく<ruby>休<rt>やす</rt></ruby>むとは、<ruby>非常識<rt>ひじょうしき</rt></ruby><ruby>極<rt>きわ</rt></ruby>まりない。",
+      "この<ruby>道<rt>みち</rt></ruby>は<ruby>夜<rt>よる</rt></ruby>になると<ruby>危険<rt>きけん</rt></ruby><ruby>極<rt>きわ</rt></ruby>まりない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Utterly: 〜<ruby>極<rt>きわ</rt></ruby>まりない / 〜<ruby>極<rt>きわ</rt></ruby>まる",
+      "pattern": "な-adj (stem) + <ruby>極<rt>きわ</rt></ruby>まりない / <ruby>極<rt>きわ</rt></ruby>まる",
+      "explanation": "Formal, critical. Both forms mean \"extremely\".",
+      "examples": [
+        {
+          "japanese": "<ruby>敬語<rt>けいご</rt></ruby>も<ruby>使<rt>つか</rt></ruby>わずに<ruby>話<rt>はな</rt></ruby>すとは、<ruby>失礼<rt>しつれい</rt></ruby><ruby>極<rt>きわ</rt></ruby>まりない。",
+          "romaji": "",
+          "meaning": "Speaking without any honorifics is utterly rude."
+        },
+        {
+          "japanese": "れんらくもなく<ruby>休<rt>やす</rt></ruby>むとは、<ruby>非常識<rt>ひじょうしき</rt></ruby><ruby>極<rt>きわ</rt></ruby>まりない。",
+          "romaji": "",
+          "meaning": "Taking a day off without a word is utterly thoughtless."
+        },
+        {
+          "japanese": "この<ruby>道<rt>みち</rt></ruby>は<ruby>夜<rt>よる</rt></ruby>になると<ruby>危険<rt>きけん</rt></ruby><ruby>極<rt>きわ</rt></ruby>まりない。",
+          "romaji": "",
+          "meaning": "This road is extremely dangerous at night."
+        },
+        {
+          "japanese": "<ruby>駅<rt>えき</rt></ruby>から<ruby>遠<rt>とお</rt></ruby>く、バスもない。<ruby>不便<rt>ふべん</rt></ruby><ruby>極<rt>きわ</rt></ruby>まる<ruby>場所<rt>ばしょ</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "Far from the station, no buses: an extremely inconvenient place."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>私<rt>わたし</rt></ruby>は<ruby>父<rt>ちち</rt></ruby>を<ruby>心<rt>こころ</rt></ruby>から<ruby>尊敬<rt>そんけい</rt></ruby>している。",
+      "I truly respect my father."
+    ],
+    [
+      "みんなの<ruby>意見<rt>いけん</rt></ruby>を<ruby>尊重<rt>そんちょう</rt></ruby>して<ruby>決<rt>き</rt></ruby>めましょう。",
+      "Let's decide while respecting everyone's opinions."
+    ],
+    [
+      "お<ruby>世話<rt>せわ</rt></ruby>になった<ruby>恩人<rt>おんじん</rt></ruby>に<ruby>年賀状<rt>ねんがじょう</rt></ruby>を<ruby>出<rt>だ</rt></ruby>した。",
+      "I sent a New Year's card to someone who has been kind to me."
+    ],
+    [
+      "<ruby>先生<rt>せんせい</rt></ruby>、どうぞ<ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がってください。",
+      "Please help yourself, sir."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>客<rt>きゃく</rt></ruby>、<ruby>店員<rt>てんいん</rt></ruby>にひどいことを<ruby>言<rt>い</rt></ruby>ってたね。",
+      "ゆき",
+      "うん、<ruby>失礼<rt>しつれい</rt></ruby><ruby>極<rt>きわ</rt></ruby>まりないよ。"
+    ],
+    [
+      "<ruby>社員<rt>しゃいん</rt></ruby>",
+      "<ruby>明日<rt>あした</rt></ruby>、<ruby>資料<rt>しりょう</rt></ruby>を<ruby>拝見<rt>はいけん</rt></ruby>しに<ruby>伺<rt>うかが</rt></ruby>ってもよろしいでしょうか。",
+      "<ruby>部長<rt>ぶちょう</rt></ruby>",
+      "ええ、<ruby>十時<rt>じゅうじ</rt></ruby>にお<ruby>願<rt>ねが</rt></ruby>いします。"
+    ],
+    [
+      "アナ",
+      "<ruby>日本<rt>にほん</rt></ruby>の<ruby>敬語<rt>けいご</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しいですね。",
+      "たなか",
+      "でも、<ruby>相手<rt>あいて</rt></ruby>を<ruby>尊重<rt>そんちょう</rt></ruby>する<ruby>気持<rt>きも</rt></ruby>ちがあればだいじょうぶですよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "敬",
+      "onyomi": [
+        "ケイ",
+        "キョウ"
+      ],
+      "kunyomi": [
+        "うやま.う"
+      ],
+      "meaning_en": "respect",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "敬語",
+          "reading": "けいご",
+          "en": "honorific language"
+        },
+        {
+          "word": "尊敬",
+          "reading": "そんけい",
+          "en": "respect"
+        }
+      ],
+      "mnemonic": "Striking (攵) yourself into careful (苟) manners."
+    },
+    {
+      "char": "尊",
+      "onyomi": [
+        "ソン"
+      ],
+      "kunyomi": [
+        "たっと.い",
+        "とうと.い",
+        "たっと.ぶ",
+        "とうと.ぶ"
+      ],
+      "meaning_en": "precious, honour",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "尊敬",
+          "reading": "そんけい",
+          "en": "respect"
+        },
+        {
+          "word": "尊重",
+          "reading": "そんちょう",
+          "en": "valuing"
+        }
+      ],
+      "mnemonic": "A wine jar held up in two hands (寸) as an offering."
+    },
+    {
+      "char": "謝",
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "あやま.る"
+      ],
+      "meaning_en": "thank; apologise",
+      "stroke_count": 17,
+      "example_words": [
+        {
+          "word": "感謝",
+          "reading": "かんしゃ",
+          "en": "gratitude"
+        },
+        {
+          "word": "謝る",
+          "reading": "あやまる",
+          "en": "to apologise"
+        }
+      ],
+      "mnemonic": "Words (言) that shoot (射) out from the heart."
+    },
+    {
+      "char": "賀",
+      "onyomi": [
+        "ガ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "congratulate",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "年賀状",
+          "reading": "ねんがじょう",
+          "en": "New Year's card"
+        },
+        {
+          "word": "祝賀",
+          "reading": "しゅくが",
+          "en": "celebration"
+        }
+      ],
+      "mnemonic": "Adding (加) money (貝) as a gift."
+    },
+    {
+      "char": "恩",
+      "onyomi": [
+        "オン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "kindness, favour",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "恩",
+          "reading": "おん",
+          "en": "debt of gratitude"
+        },
+        {
+          "word": "恩人",
+          "reading": "おんじん",
+          "en": "benefactor"
+        }
+      ],
+      "mnemonic": "A heart (心) that relies on (因) someone."
+    },
+    {
+      "char": "拝",
+      "onyomi": [
+        "ハイ"
+      ],
+      "kunyomi": [
+        "おが.む",
+        "おろが.む"
+      ],
+      "meaning_en": "worship; humbly",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "拝見",
+          "reading": "はいけん",
+          "en": "seeing (humble)"
+        },
+        {
+          "word": "拝む",
+          "reading": "おがむ",
+          "en": "to pray"
+        }
+      ],
+      "mnemonic": "Hands (扌) pressed together in a bow."
+    },
+    {
+      "char": "伺",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "うかが.う"
+      ],
+      "meaning_en": "visit, ask (humble)",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "伺う",
+          "reading": "うかがう",
+          "en": "to visit, ask"
+        },
+        {
+          "word": "お伺い",
+          "reading": "おうかがい",
+          "en": "visit, inquiry"
+        }
+      ],
+      "mnemonic": "A person (亻) waiting on a superior (司)."
+    },
+    {
+      "char": "召",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "め.す"
+      ],
+      "meaning_en": "summon; (honorific)",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "召し上がる",
+          "reading": "めしあがる",
+          "en": "to eat (hon.)"
+        },
+        {
+          "word": "召す",
+          "reading": "めす",
+          "en": "to wear, call (hon.)"
+        }
+      ],
+      "mnemonic": "A mouth (口) calling with a blade (刀) of authority."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>敬語<rt>けいご</rt></ruby>も<ruby>使<rt>つか</rt></ruby>わずに<ruby>話<rt>はな</rt></ruby>すとは、<ruby>失礼<rt>しつれい</rt></ruby>＿＿。",
+      "options": [
+        "にいたるまで",
+        "<ruby>極<rt>きわ</rt></ruby>まりない",
+        "を<ruby>限<rt>かぎ</rt></ruby>りに",
+        "そばから"
+      ],
+      "correct": "<ruby>極<rt>きわ</rt></ruby>まりない",
+      "explanation": "Utterly: <ruby>極<rt>きわ</rt></ruby>まりない."
+    },
+    {
+      "prompt": "What does <ruby>危険<rt>きけん</rt></ruby><ruby>極<rt>きわ</rt></ruby>まりない mean?",
+      "options": [
+        "not dangerous at all",
+        "dangerous in a limited way",
+        "extremely dangerous",
+        "no longer dangerous"
+      ],
+      "correct": "extremely dangerous",
+      "explanation": "<ruby>極<rt>きわ</rt></ruby>まりない: utterly, despite the ない."
+    },
+    {
+      "prompt": "Which is the humble verb for \"to visit\"?",
+      "options": [
+        "<ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がる",
+        "<ruby>拝<rt>おが</rt></ruby>む",
+        "<ruby>謝<rt>あやま</rt></ruby>る",
+        "<ruby>伺<rt>うかが</rt></ruby>う"
+      ],
+      "correct": "<ruby>伺<rt>うかが</rt></ruby>う",
+      "explanation": "<ruby>伺<rt>うかが</rt></ruby>う: to visit, ask (humble)."
+    },
+    {
+      "prompt": "Which word means \"benefactor\"?",
+      "options": [
+        "<ruby>恩人<rt>おんじん</rt></ruby>",
+        "<ruby>尊敬<rt>そんけい</rt></ruby>",
+        "<ruby>年賀状<rt>ねんがじょう</rt></ruby>",
+        "<ruby>感謝<rt>かんしゃ</rt></ruby>"
+      ],
+      "correct": "<ruby>恩人<rt>おんじん</rt></ruby>",
+      "explanation": "<ruby>恩人<rt>おんじん</rt></ruby>: benefactor."
+    },
+    {
+      "prompt": "How is 拝見⁠ read?",
+      "options": [
+        "おがみけん",
+        "はいけん",
+        "はいみ",
+        "ばいけん"
+      ],
+      "correct": "はいけん",
+      "explanation": "拝見⁠ is read はいけん."
+    },
+    {
+      "prompt": "Review (Unit 1): complete <ruby>今日<rt>きょう</rt></ruby>を＿＿、たばこをやめる。",
+      "options": [
+        "<ruby>極<rt>きわ</rt></ruby>まりない",
+        "いたって",
+        "<ruby>限<rt>かぎ</rt></ruby>りに",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに"
+      ],
+      "correct": "<ruby>限<rt>かぎ</rt></ruby>りに",
+      "explanation": "As of: を<ruby>限<rt>かぎ</rt></ruby>りに."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: れんらくもなく<ruby>休<rt>やす</rt></ruby>むとは、<ruby>非常識<rt>ひじょうしき</rt></ruby><ruby>極<rt>きわ</rt></ruby>まりない。",
+      "options": [
+        "Taking a day off is common sense.",
+        "He called before taking the day off.",
+        "Nobody minds when he's absent.",
+        "Taking a day off without a word is utterly thoughtless."
+      ],
+      "correct": "Taking a day off without a word is utterly thoughtless.",
+      "explanation": "<ruby>極<rt>きわ</rt></ruby>まりない: utterly."
+    },
+    {
+      "prompt": "Which honorific verb means \"to eat\"?",
+      "options": [
+        "<ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がる",
+        "<ruby>伺<rt>うかが</rt></ruby>う",
+        "<ruby>拝見<rt>はいけん</rt></ruby>する",
+        "<ruby>尊重<rt>そんちょう</rt></ruby>する"
+      ],
+      "correct": "<ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がる",
+      "explanation": "<ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がる: to eat (honorific)."
+    },
+    {
+      "prompt": "Read: みんなの<ruby>意見<rt>いけん</rt></ruby>を<ruby>尊重<rt>そんちょう</rt></ruby>して<ruby>決<rt>き</rt></ruby>めましょう。",
+      "options": [
+        "Let's ignore everyone's views.",
+        "Let's decide while respecting everyone's views.",
+        "Let's let one person decide.",
+        "Let's vote without discussion."
+      ],
+      "correct": "Let's decide while respecting everyone's views.",
+      "explanation": "<ruby>尊重<rt>そんちょう</rt></ruby>: respect."
+    },
+    {
+      "prompt": "Read: <ruby>私<rt>わたし</rt></ruby>は<ruby>父<rt>ちち</rt></ruby>を<ruby>心<rt>こころ</rt></ruby>から<ruby>尊敬<rt>そんけい</rt></ruby>している。",
+      "options": [
+        "My father respects me.",
+        "I don't respect my father.",
+        "I truly respect my father.",
+        "I'm worried about my father."
+      ],
+      "correct": "I truly respect my father.",
+      "explanation": "<ruby>尊敬<rt>そんけい</rt></ruby>: respect."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-1-as-of-today"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

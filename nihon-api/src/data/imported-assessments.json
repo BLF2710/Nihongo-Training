@@ -4462,5 +4462,3911 @@
         "explanation": "経済⁠ is read けいざい."
       }
     ]
+  },
+  {
+    "id": "japanese-n5-unit-1-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "greeting-evening",
+        "prompt": "You arrive in the evening. Which greeting fits?",
+        "options": [
+          "おはようございます。",
+          "こんばんは。",
+          "ありがとうございます。",
+          "またね。"
+        ],
+        "correctIndex": 1,
+        "explanation": "こんばんは is the evening greeting."
+      },
+      {
+        "id": "polite-thanks",
+        "prompt": "Someone you do not know well helps you. Choose a polite thank-you.",
+        "options": [
+          "おはよう。",
+          "こんばんは。",
+          "よろしくおねがいします。",
+          "ありがとうございます。"
+        ],
+        "correctIndex": 3,
+        "explanation": "ございます makes the thank-you polite."
+      },
+      {
+        "id": "get-attention",
+        "prompt": "You want to get someone's attention politely before asking a question. Choose the expression.",
+        "options": [
+          "すみません。",
+          "またね。",
+          "はい。",
+          "いいえ。"
+        ],
+        "correctIndex": 0,
+        "explanation": "すみません politely gets attention."
+      },
+      {
+        "id": "introduction-reading",
+        "prompt": "Read: わたしは マリアです。なまえは なんですか。 What is Maria doing?",
+        "options": [
+          "Asking someone's age",
+          "Saying where she comes from",
+          "Introducing herself and asking a name",
+          "Asking what an object is"
+        ],
+        "correctIndex": 2,
+        "explanation": "She gives her name, then asks なまえは なんですか."
+      },
+      {
+        "id": "topic-sound",
+        "prompt": "In わたしは さくらです, how is は pronounced?",
+        "options": [
+          "ha",
+          "ka",
+          "na",
+          "wa"
+        ],
+        "correctIndex": 3,
+        "explanation": "The topic particle は is read wa."
+      },
+      {
+        "id": "origin-reading",
+        "prompt": "Read: アメリカから きました。 What does the speaker tell you?",
+        "options": [
+          "They are twenty years old",
+          "They came from the United States",
+          "Their name is Amerika",
+          "They are holding a book"
+        ],
+        "correctIndex": 1,
+        "explanation": "から きました tells where someone came from."
+      },
+      {
+        "id": "nationality-reading",
+        "prompt": "Read: わたしは かんこくじんです。 What does this mean?",
+        "options": [
+          "I am Korean",
+          "I came from Vietnam",
+          "I am Japanese",
+          "Where is Korea?"
+        ],
+        "correctIndex": 0,
+        "explanation": "かんこく + じん: a Korean person."
+      },
+      {
+        "id": "question-ending",
+        "prompt": "Complete the polite question: それは ほんです___。",
+        "options": [
+          "から",
+          "じん",
+          "か",
+          "は"
+        ],
+        "correctIndex": 2,
+        "explanation": "か after です makes a question."
+      },
+      {
+        "id": "question-person",
+        "prompt": "Which question word asks about a person's identity?",
+        "options": [
+          "どこ",
+          "だれ",
+          "なん",
+          "なんさい"
+        ],
+        "correctIndex": 1,
+        "explanation": "だれ means who."
+      },
+      {
+        "id": "negative-reply",
+        "prompt": "Someone asks これは ほんですか。 The object is a bag. Which short reply fits?",
+        "options": [
+          "はい。",
+          "こんにちは。",
+          "またね。",
+          "いいえ。"
+        ],
+        "correctIndex": 3,
+        "explanation": "いいえ means no."
+      },
+      {
+        "id": "numbers-reading",
+        "prompt": "Which pair means four and nine?",
+        "options": [
+          "ろく・なな",
+          "さん・はち",
+          "よん・きゅう",
+          "ご・じゅう"
+        ],
+        "correctIndex": 2,
+        "explanation": "よん is four and きゅう is nine."
+      },
+      {
+        "id": "age-reading",
+        "prompt": "Read: なんさいですか。— わたしは 20さいです。 What did you learn?",
+        "options": [
+          "The person is twenty years old",
+          "The person's name",
+          "The person's nationality",
+          "Where the person came from"
+        ],
+        "correctIndex": 0,
+        "explanation": "20さい: twenty years old."
+      },
+      {
+        "id": "distant-object",
+        "prompt": "You point to an object far from both you and your listener. Which word means that one over there?",
+        "options": [
+          "それ",
+          "これ",
+          "この",
+          "あれ"
+        ],
+        "correctIndex": 3,
+        "explanation": "あ- words point far from both speakers."
+      },
+      {
+        "id": "this-bag",
+        "prompt": "Choose the correct phrase for this bag.",
+        "options": [
+          "これ かばん",
+          "この かばん",
+          "その かばん",
+          "あの かばん"
+        ],
+        "correctIndex": 1,
+        "explanation": "この + noun means this …."
+      },
+      {
+        "id": "combined-reading",
+        "prompt": "Read: あの ひとは せんせいです。 Choose the meaning.",
+        "options": [
+          "That person over there is a student",
+          "Is this a book?",
+          "That person over there is a teacher",
+          "Where is that bag?"
+        ],
+        "correctIndex": 2,
+        "explanation": "あの ひと is that person over there; せんせい is teacher."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n5-unit-2-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "family-pair",
+        "prompt": "A speaker says あにと おとうとです。 Who are these people?",
+        "options": [
+          "Their parents",
+          "Their older and younger brothers",
+          "Their sisters",
+          "Their friends"
+        ],
+        "correctIndex": 1,
+        "explanation": "あに is an older brother and おとうと a younger brother."
+      },
+      {
+        "id": "family-age",
+        "prompt": "Read: いもうとは 10さいです。 Which is true?",
+        "options": [
+          "The older sister is ten.",
+          "The younger brother is ten.",
+          "The mother is ten.",
+          "The younger sister is ten."
+        ],
+        "correctIndex": 3,
+        "explanation": "いもうと is a younger sister."
+      },
+      {
+        "id": "person-question",
+        "prompt": "You want to identify the person standing nearby. Which question asks who?",
+        "options": [
+          "この ひとは だれですか。",
+          "この ひとは どこですか。",
+          "この ひとは なんさいですか。",
+          "これは なんですか。"
+        ],
+        "correctIndex": 0,
+        "explanation": "だれ asks who."
+      },
+      {
+        "id": "residence",
+        "prompt": "Choose: My older sister lives in Osaka.",
+        "options": [
+          "あねは おおさかから きました。",
+          "あねは おおさかが すきです。",
+          "あねは おおさかに すんでいます。",
+          "あねは おおさかのです。"
+        ],
+        "correctIndex": 2,
+        "explanation": "に すんでいます is where someone lives."
+      },
+      {
+        "id": "residence-question",
+        "prompt": "Complete: どこ ___ すんでいますか。",
+        "options": [
+          "を",
+          "が",
+          "と",
+          "に"
+        ],
+        "correctIndex": 3,
+        "explanation": "に marks the place where you live."
+      },
+      {
+        "id": "noun-link",
+        "prompt": "What does にほんの まち mean?",
+        "options": [
+          "Japan and a town",
+          "a town in Japan",
+          "a town's name",
+          "a Japanese person"
+        ],
+        "correctIndex": 1,
+        "explanation": "の links Japan to the main noun まち."
+      },
+      {
+        "id": "ownership",
+        "prompt": "Read: その かさは ちちのです。 Who owns the umbrella?",
+        "options": [
+          "The speaker's father",
+          "The speaker's mother",
+          "The listener",
+          "The speaker's sister"
+        ],
+        "correctIndex": 0,
+        "explanation": "ちちの means my father's."
+      },
+      {
+        "id": "whose",
+        "prompt": "You found a pen. Ask who owns it.",
+        "options": [
+          "これは どこですか。",
+          "これは なんさいですか。",
+          "これは だれの ペンですか。",
+          "これは どこの まちですか。"
+        ],
+        "correctIndex": 2,
+        "explanation": "だれの asks whose."
+      },
+      {
+        "id": "preference",
+        "prompt": "Complete: さかな ___ すきです。",
+        "options": [
+          "を",
+          "が",
+          "に",
+          "から"
+        ],
+        "correctIndex": 1,
+        "explanation": "すきです takes が."
+      },
+      {
+        "id": "dislike",
+        "prompt": "Choose: I do not like meat.",
+        "options": [
+          "にくが すきです。",
+          "にくを たべます。",
+          "にくを ください。",
+          "にくは すきじゃないです。"
+        ],
+        "correctIndex": 3,
+        "explanation": "すきじゃないです is do not like."
+      },
+      {
+        "id": "soft-refusal",
+        "prompt": "Someone offers meat. You hear にくは ちょっと…。 What is the likely intention?",
+        "options": [
+          "Ask for a small portion",
+          "Ask whose meat it is",
+          "Politely decline the meat",
+          "Say they always eat meat"
+        ],
+        "correctIndex": 2,
+        "explanation": "ちょっと… softens a refusal."
+      },
+      {
+        "id": "object",
+        "prompt": "Choose the correct way to say: I drink tea.",
+        "options": [
+          "おちゃを のみます。",
+          "おちゃが のみます。",
+          "おちゃに のみます。",
+          "おちゃを たべます。"
+        ],
+        "correctIndex": 0,
+        "explanation": "を marks what you drink; tea takes のみます."
+      },
+      {
+        "id": "frequency",
+        "prompt": "Read: パンを よく たべます。 What does よく tell you?",
+        "options": [
+          "The speaker never eats bread.",
+          "The speaker dislikes bread.",
+          "The speaker is asking for bread.",
+          "The speaker eats bread often."
+        ],
+        "correctIndex": 3,
+        "explanation": "よく means often."
+      },
+      {
+        "id": "negative-frequency",
+        "prompt": "Choose: I do not drink coffee often.",
+        "options": [
+          "コーヒーは あまり のみます。",
+          "コーヒーは あまり のみません。",
+          "コーヒーを いつも のみます。",
+          "コーヒーが すきです。"
+        ],
+        "correctIndex": 1,
+        "explanation": "あまり goes with a negative verb."
+      },
+      {
+        "id": "integrated",
+        "prompt": "Read: ははは とうきょうに すんでいます。おちゃが すきです。あさごはんは よく パンを たべます。 Which summary matches?",
+        "options": [
+          "The mother lives in Osaka and dislikes tea.",
+          "The father lives in Tokyo and often eats eggs.",
+          "The mother lives in Tokyo, likes tea, and often eats bread for breakfast.",
+          "The mother never eats breakfast."
+        ],
+        "correctIndex": 2,
+        "explanation": "Each sentence gives one fact about はは."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n5-unit-3-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "menu",
+        "prompt": "You need to see the restaurant's menu. What should you say?",
+        "options": [
+          "メニューを たべます。",
+          "メニューを ください。",
+          "メニューに すんでいます。",
+          "メニューは いません。"
+        ],
+        "correctIndex": 1,
+        "explanation": "ください asks for a thing."
+      },
+      {
+        "id": "quantity",
+        "prompt": "What is requested by うどん、ふたつ おねがいします。?",
+        "options": [
+          "One portion of udon",
+          "Two cups of tea",
+          "Four portions of udon",
+          "Two portions of udon"
+        ],
+        "correctIndex": 3,
+        "explanation": "ふたつ is two."
+      },
+      {
+        "id": "choice",
+        "prompt": "Choose: I will have coffee.",
+        "options": [
+          "コーヒーに します。",
+          "コーヒーは ありますか。",
+          "コーヒーが すきです。",
+          "コーヒーを のみません。"
+        ],
+        "correctIndex": 0,
+        "explanation": "にします makes a choice."
+      },
+      {
+        "id": "availability",
+        "prompt": "How do you ask whether the restaurant has juice?",
+        "options": [
+          "ジュースは いますか。",
+          "ジュースは だれですか。",
+          "ジュースは ありますか。",
+          "ジュースに すんでいますか。"
+        ],
+        "correctIndex": 2,
+        "explanation": "Things take ありますか."
+      },
+      {
+        "id": "negative-availability",
+        "prompt": "Read: カレーは ありますか。— いいえ、ありません。 What does this tell you?",
+        "options": [
+          "The speaker chooses curry.",
+          "Curry is available.",
+          "There are two curries.",
+          "Curry is not available."
+        ],
+        "correctIndex": 3,
+        "explanation": "ありません: there is none."
+      },
+      {
+        "id": "kitchen",
+        "prompt": "Which word names the kitchen?",
+        "options": [
+          "きょうしつ",
+          "だいどころ",
+          "トイレ",
+          "しょくどう"
+        ],
+        "correctIndex": 1,
+        "explanation": "だいどころ is a kitchen."
+      },
+      {
+        "id": "rooms",
+        "prompt": "Read: わたしの いえには へやが よっつ あります。 How many rooms are there?",
+        "options": [
+          "Four",
+          "Three",
+          "Two",
+          "One"
+        ],
+        "correctIndex": 0,
+        "explanation": "よっつ is four."
+      },
+      {
+        "id": "existence-particle",
+        "prompt": "Complete: へやに いす ___ あります。",
+        "options": [
+          "を",
+          "から",
+          "が",
+          "です"
+        ],
+        "correctIndex": 2,
+        "explanation": "が introduces the thing that is there."
+      },
+      {
+        "id": "distant-place",
+        "prompt": "A restroom is far from both speakers. Complete: トイレは ___ です。",
+        "options": [
+          "そこ",
+          "あそこ",
+          "ここ",
+          "これ"
+        ],
+        "correctIndex": 1,
+        "explanation": "あそこ is a place far from both."
+      },
+      {
+        "id": "position",
+        "prompt": "What does ベッドの うしろ mean?",
+        "options": [
+          "under the bed",
+          "on the bed",
+          "inside the bed",
+          "behind the bed"
+        ],
+        "correctIndex": 3,
+        "explanation": "うしろ is behind."
+      },
+      {
+        "id": "object-location",
+        "prompt": "Choose: The book is inside the bag.",
+        "options": [
+          "ほんは かばんの なかに います。",
+          "ほんは かばんの うえに あります。",
+          "ほんは かばんの なかに あります。",
+          "ほんは かばんを なかに あります。"
+        ],
+        "correctIndex": 2,
+        "explanation": "A thing takes あります; なかに is inside."
+      },
+      {
+        "id": "person-location",
+        "prompt": "Complete: がくせいは きょうしつに ___。",
+        "options": [
+          "います",
+          "あります",
+          "ください",
+          "のみます"
+        ],
+        "correctIndex": 0,
+        "explanation": "People take います."
+      },
+      {
+        "id": "absence",
+        "prompt": "Read: ともだちは かいしゃに いません。 Which is definitely true?",
+        "options": [
+          "The friend is at home.",
+          "The friend is in the cafeteria.",
+          "The friend is at the workplace.",
+          "The friend is not at the workplace."
+        ],
+        "correctIndex": 3,
+        "explanation": "It only says where the friend is not."
+      },
+      {
+        "id": "left",
+        "prompt": "Where is the restroom in トイレは しょくどうの ひだりです。?",
+        "options": [
+          "To the right of the cafeteria",
+          "To the left of the cafeteria",
+          "Inside the cafeteria",
+          "Behind the cafeteria"
+        ],
+        "correctIndex": 1,
+        "explanation": "ひだり is left."
+      },
+      {
+        "id": "integrated",
+        "prompt": "Read: たなかさんは しょくどうに います。おちゃに します。かばんは いすの したに あります。 Which summary matches?",
+        "options": [
+          "Tanaka is in the classroom and chooses coffee.",
+          "Tanaka is not in the cafeteria.",
+          "Tanaka is in the cafeteria, chooses tea, and the bag is under the chair.",
+          "The bag is on the chair and Tanaka chooses curry."
+        ],
+        "correctIndex": 2,
+        "explanation": "Put the three facts together."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n2-unit-1-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "shidai",
+        "prompt": "Complete: <ruby>結果<rt>けっか</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かり＿＿、ごれんらくします。",
+        "options": [
+          "とたん",
+          "しだい",
+          "<ruby>一方<rt>いっぽう</rt></ruby>",
+          "かと<ruby>思<rt>おも</rt></ruby>うと"
+        ],
+        "correctIndex": 1,
+        "explanation": "A plan, as soon as: V-stem + しだい."
+      },
+      {
+        "id": "shidai-past",
+        "prompt": "Which sentence is wrong?",
+        "options": [
+          "<ruby>家<rt>いえ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きしだい、<ruby>電話<rt>でんわ</rt></ruby>します。",
+          "じゅんびができしだい、<ruby>始<rt>はじ</rt></ruby>めます。",
+          "<ruby>雨<rt>あめ</rt></ruby>がやみしだい、<ruby>出発<rt>しゅっぱつ</rt></ruby>しましょう。",
+          "<ruby>家<rt>いえ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きしだい、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った。"
+        ],
+        "correctIndex": 3,
+        "explanation": "しだい is not used for past events."
+      },
+      {
+        "id": "ka-nai-ka",
+        "prompt": "What does ベルがなるかならないかのうちに mean?",
+        "options": [
+          "the instant the bell rang",
+          "whether or not the bell rang",
+          "long before the bell rang",
+          "because the bell didn't ring"
+        ],
+        "correctIndex": 0,
+        "explanation": "か〜ないかのうちに: at almost the same moment."
+      },
+      {
+        "id": "ka-to-omou",
+        "prompt": "Complete: <ruby>空<rt>そら</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>くなった＿＿、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+        "options": [
+          "しだい",
+          "<ruby>一方<rt>いっぽう</rt></ruby>だ",
+          "かと<ruby>思<rt>おも</rt></ruby>うと",
+          "をきっかけに"
+        ],
+        "correctIndex": 2,
+        "explanation": "No sooner than: かと<ruby>思<rt>おも</rt></ruby>うと."
+      },
+      {
+        "id": "ga-hayai-ka",
+        "prompt": "What does <ruby>授業<rt>じゅぎょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わるが<ruby>早<rt>はや</rt></ruby>いか mean?",
+        "options": [
+          "before the lesson ended",
+          "if the lesson ends early",
+          "although the lesson was short",
+          "the moment the lesson ended"
+        ],
+        "correctIndex": 3,
+        "explanation": "が<ruby>早<rt>はや</rt></ruby>いか: the moment (literary)."
+      },
+      {
+        "id": "ni-tsurete",
+        "prompt": "Complete: <ruby>年<rt>とし</rt></ruby>をとる＿＿、<ruby>好<rt>この</rt></ruby>みも<ruby>変<rt>か</rt></ruby>わる。",
+        "options": [
+          "しだい",
+          "につれて",
+          "が<ruby>早<rt>はや</rt></ruby>いか",
+          "をさかいに"
+        ],
+        "correctIndex": 1,
+        "explanation": "Gradual change: につれて."
+      },
+      {
+        "id": "to-tomo-ni",
+        "prompt": "What does <ruby>仲間<rt>なかま</rt></ruby>とともに mean?",
+        "options": [
+          "together with my friends",
+          "instead of my friends",
+          "as soon as my friends come",
+          "without my friends"
+        ],
+        "correctIndex": 0,
+        "explanation": "とともに: together with."
+      },
+      {
+        "id": "ni-tomonatte",
+        "prompt": "Read: <ruby>工事<rt>こうじ</rt></ruby>にともない、この<ruby>道<rt>みち</rt></ruby>は<ruby>通<rt>とお</rt></ruby>れません。 What does it say?",
+        "options": [
+          "The works are over.",
+          "The road is open.",
+          "The road is closed because of the works.",
+          "Walk to the works."
+        ],
+        "correctIndex": 2,
+        "explanation": "にともない: with, because of."
+      },
+      {
+        "id": "ippou-da",
+        "prompt": "Complete: ぶっかは<ruby>上<rt>あ</rt></ruby>がる＿＿だ。",
+        "options": [
+          "しだい",
+          "<ruby>一方<rt>いっぽう</rt></ruby>",
+          "つつ",
+          "きっかけ"
+        ],
+        "correctIndex": 1,
+        "explanation": "Keeps rising: <ruby>一方<rt>いっぽう</rt></ruby>だ."
+      },
+      {
+        "id": "tsutsu-aru",
+        "prompt": "Complete: <ruby>台風<rt>たいふう</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づき＿＿。",
+        "options": [
+          "<ruby>一方<rt>いっぽう</rt></ruby>だ",
+          "しだいだ",
+          "とともにある",
+          "つつある"
+        ],
+        "correctIndex": 3,
+        "explanation": "Under way: つつある."
+      },
+      {
+        "id": "kikkake",
+        "prompt": "Complete: <ruby>留学<rt>りゅうがく</rt></ruby>を＿＿に、<ruby>料理<rt>りょうり</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた。",
+        "options": [
+          "しだい",
+          "<ruby>一方<rt>いっぽう</rt></ruby>",
+          "きっかけ",
+          "とたん"
+        ],
+        "correctIndex": 2,
+        "explanation": "The trigger: をきっかけに."
+      },
+      {
+        "id": "sakai",
+        "prompt": "Read: <ruby>結婚<rt>けっこん</rt></ruby>をさかいに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>変<rt>か</rt></ruby>わった。 When did he change?",
+        "options": [
+          "From the time he married",
+          "Before he married",
+          "Because he couldn't marry",
+          "Long after he divorced"
+        ],
+        "correctIndex": 0,
+        "explanation": "をさかいに: from that point on."
+      },
+      {
+        "id": "vocab-jishin",
+        "prompt": "Which word means \"confidence\"?",
+        "options": [
+          "<ruby>自然<rt>しぜん</rt></ruby>",
+          "<ruby>自由<rt>じゆう</rt></ruby>",
+          "<ruby>自分<rt>じぶん</rt></ruby>",
+          "<ruby>自信<rt>じしん</rt></ruby>"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>自信<rt>じしん</rt></ruby>: confidence."
+      },
+      {
+        "id": "kanji-ryuukou",
+        "prompt": "How is 流行⁠ read?",
+        "options": [
+          "るこう",
+          "りゅうこう",
+          "りゅうぎょう",
+          "ながこう"
+        ],
+        "correctIndex": 1,
+        "explanation": "流行⁠ is read りゅうこう."
+      },
+      {
+        "id": "kanji-sofu",
+        "prompt": "How is 祖父⁠ read?",
+        "options": [
+          "そうふ",
+          "そぶ",
+          "そふ",
+          "そちち"
+        ],
+        "correctIndex": 2,
+        "explanation": "祖父⁠ is read そふ."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n2-unit-2-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "to-shitara",
+        "prompt": "Complete: いちおくえんある＿＿、<ruby>何<rt>なに</rt></ruby>に<ruby>使<rt>つか</rt></ruby>いますか。",
+        "options": [
+          "かぎり",
+          "としたら",
+          "ところで",
+          "しだい"
+        ],
+        "correctIndex": 1,
+        "explanation": "Supposing: としたら."
+      },
+      {
+        "id": "dato-shitara",
+        "prompt": "Complete: その<ruby>話<rt>はなし</rt></ruby>が<ruby>本当<rt>ほんとう</rt></ruby>＿＿としたら、<ruby>大変<rt>たいへん</rt></ruby>だ。",
+        "options": [
+          "な",
+          "の",
+          "に",
+          "だ"
+        ],
+        "correctIndex": 3,
+        "explanation": "Nouns take だ before としたら."
+      },
+      {
+        "id": "kari-ni",
+        "prompt": "What does かりに<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ったとしても、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>われます mean?",
+        "options": [
+          "The match will be held even if it rains.",
+          "The match is cancelled if it rains.",
+          "It rained, so the match was held.",
+          "If it doesn't rain, the match is cancelled."
+        ],
+        "correctIndex": 0,
+        "explanation": "かりに〜としても: even supposing."
+      },
+      {
+        "id": "nai-kagiri",
+        "prompt": "Complete: <ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らない＿＿、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>います。",
+        "options": [
+          "としたら",
+          "ところで",
+          "かぎり",
+          "しだい"
+        ],
+        "correctIndex": 2,
+        "explanation": "Unless: ないかぎり."
+      },
+      {
+        "id": "kagiri-dewa",
+        "prompt": "Complete: <ruby>私<rt>わたし</rt></ruby>が<ruby>知<rt>し</rt></ruby>っている＿＿、<ruby>彼<rt>かれ</rt></ruby>はどくしんだ。",
+        "options": [
+          "としたら",
+          "ところで",
+          "しだいで",
+          "かぎりでは"
+        ],
+        "correctIndex": 3,
+        "explanation": "As far as I know: かぎりでは."
+      },
+      {
+        "id": "tokoro-de",
+        "prompt": "Complete: <ruby>今<rt>いま</rt></ruby>から<ruby>急<rt>いそ</rt></ruby>いだ＿＿、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない。",
+        "options": [
+          "かぎり",
+          "ところで",
+          "しだい",
+          "はじめて"
+        ],
+        "correctIndex": 1,
+        "explanation": "No use even if: たところで."
+      },
+      {
+        "id": "tatte",
+        "prompt": "What is the casual form of <ruby>高<rt>たか</rt></ruby>くても?",
+        "options": [
+          "<ruby>高<rt>たか</rt></ruby>くたって",
+          "<ruby>高<rt>たか</rt></ruby>いたって",
+          "<ruby>高<rt>たか</rt></ruby>くだって",
+          "<ruby>高<rt>たか</rt></ruby>かって"
+        ],
+        "correctIndex": 0,
+        "explanation": "Adjective: 〜くたって."
+      },
+      {
+        "id": "shidai-depends",
+        "prompt": "Which しだい means \"depends on\"?",
+        "options": [
+          "<ruby>分<rt>わ</rt></ruby>かりしだいれんらくする。",
+          "<ruby>着<rt>つ</rt></ruby>きしだい<ruby>電話<rt>でんわ</rt></ruby>する。",
+          "<ruby>結果<rt>けっか</rt></ruby>は<ruby>努力<rt>どりょく</rt></ruby>しだいだ。",
+          "<ruby>決<rt>き</rt></ruby>まりしだい<ruby>知<rt>し</rt></ruby>らせる。"
+        ],
+        "correctIndex": 2,
+        "explanation": "After a noun: depends on."
+      },
+      {
+        "id": "ni-yotte-wa",
+        "prompt": "Read: <ruby>店<rt>みせ</rt></ruby>によっては、<ruby>日曜日<rt>にちようび</rt></ruby>が<ruby>休<rt>やす</rt></ruby>みだ。",
+        "options": [
+          "All shops close on Sundays.",
+          "Some shops close on Sundays.",
+          "No shop closes on Sundays.",
+          "Shops close depending on the weather."
+        ],
+        "correctIndex": 1,
+        "explanation": "によっては: in some cases."
+      },
+      {
+        "id": "te-hajimete",
+        "prompt": "Complete: <ruby>病気<rt>びょうき</rt></ruby>になって＿＿、<ruby>健康<rt>けんこう</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>さが<ruby>分<rt>わ</rt></ruby>かった。",
+        "options": [
+          "ところで",
+          "かぎり",
+          "しだい",
+          "はじめて"
+        ],
+        "correctIndex": 3,
+        "explanation": "Only after: てはじめて."
+      },
+      {
+        "id": "nai-koto-niwa",
+        "prompt": "Complete: <ruby>食<rt>た</rt></ruby>べてみない＿＿、おいしいかどうか<ruby>分<rt>わ</rt></ruby>からない。",
+        "options": [
+          "かぎりでは",
+          "ところで",
+          "ことには",
+          "としたら"
+        ],
+        "correctIndex": 2,
+        "explanation": "Unless … first: ないことには."
+      },
+      {
+        "id": "vocab-shuunyuu",
+        "prompt": "Which word means \"income\"?",
+        "options": [
+          "<ruby>収入<rt>しゅうにゅう</rt></ruby>",
+          "<ruby>支店<rt>してん</rt></ruby>",
+          "<ruby>道具<rt>どうぐ</rt></ruby>",
+          "<ruby>余計<rt>よけい</rt></ruby>"
+        ],
+        "correctIndex": 0,
+        "explanation": "<ruby>収入<rt>しゅうにゅう</rt></ruby>: income."
+      },
+      {
+        "id": "vocab-sonaeru",
+        "prompt": "Read: じしんに<ruby>備<rt>そな</rt></ruby>えて、<ruby>水<rt>みず</rt></ruby>を<ruby>買<rt>か</rt></ruby>っておいた。 Why was water bought?",
+        "options": [
+          "Because there was an earthquake",
+          "To make tea",
+          "Because it was cheap",
+          "To be ready for an earthquake"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>備<rt>そな</rt></ruby>える: to prepare for."
+      },
+      {
+        "id": "kanji-shuukan",
+        "prompt": "How is 習慣⁠ read?",
+        "options": [
+          "しゅかん",
+          "しゅうかん",
+          "しゅうがん",
+          "ならいかん"
+        ],
+        "correctIndex": 1,
+        "explanation": "習慣⁠ is read しゅうかん."
+      },
+      {
+        "id": "kanji-gyouretsu",
+        "prompt": "How is 行列⁠ read?",
+        "options": [
+          "こうれつ",
+          "いきれつ",
+          "ぎょうれつ",
+          "ぎょうれい"
+        ],
+        "correctIndex": 2,
+        "explanation": "行列⁠ is read ぎょうれつ."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n2-unit-3-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "ijou",
+        "prompt": "Complete: <ruby>約束<rt>やくそく</rt></ruby>した＿＿、<ruby>守<rt>まも</rt></ruby>らなければならない。",
+        "options": [
+          "ばかりに",
+          "<ruby>以上<rt>いじょう</rt></ruby>",
+          "あまり",
+          "だけあって"
+        ],
+        "correctIndex": 1,
+        "explanation": "Now that: <ruby>以上<rt>いじょう</rt></ruby>."
+      },
+      {
+        "id": "dearu-ijou",
+        "prompt": "Complete: <ruby>学生<rt>がくせい</rt></ruby>＿＿<ruby>以上<rt>いじょう</rt></ruby>、<ruby>勉強<rt>べんきょう</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>だ。",
+        "options": [
+          "な",
+          "の",
+          "だった",
+          "である"
+        ],
+        "correctIndex": 3,
+        "explanation": "Nouns take である."
+      },
+      {
+        "id": "kara-niwa",
+        "prompt": "Which ending fits <ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たからには、＿＿?",
+        "options": [
+          "<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>話<rt>はな</rt></ruby>せるようになりたい",
+          "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った",
+          "<ruby>友達<rt>ともだち</rt></ruby>は<ruby>来<rt>こ</rt></ruby>なかった",
+          "<ruby>日本語<rt>にほんご</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しかった"
+        ],
+        "correctIndex": 0,
+        "explanation": "からには needs a resolve or wish."
+      },
+      {
+        "id": "bakari-ni",
+        "prompt": "Complete: ねぼうした＿＿、<ruby>試験<rt>しけん</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れた。",
+        "options": [
+          "からには",
+          "だけあって",
+          "ばかりに",
+          "<ruby>以上<rt>いじょう</rt></ruby>"
+        ],
+        "correctIndex": 2,
+        "explanation": "Just because (bad result): ばかりに."
+      },
+      {
+        "id": "bakari-ni-wrong",
+        "prompt": "Which sentence is wrong?",
+        "options": [
+          "お<ruby>金<rt>かね</rt></ruby>がないばかりに、<ruby>行<rt>い</rt></ruby>けなかった。",
+          "<ruby>道<rt>みち</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えたばかりに、<ruby>遅<rt>おく</rt></ruby>れた。",
+          "<ruby>一言<rt>ひとこと</rt></ruby><ruby>言<rt>い</rt></ruby>ったばかりに、<ruby>怒<rt>おこ</rt></ruby>らせた。",
+          "<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>したばかりに、<ruby>優勝<rt>ゆうしょう</rt></ruby>できた。"
+        ],
+        "correctIndex": 3,
+        "explanation": "ばかりに is for bad results."
+      },
+      {
+        "id": "dake-ni",
+        "prompt": "Complete: <ruby>期待<rt>きたい</rt></ruby>していた＿＿、<ruby>負<rt>ま</rt></ruby>けて<ruby>悲<rt>かな</rt></ruby>しい。",
+        "options": [
+          "ばかりに",
+          "だけに",
+          "からには",
+          "あまり"
+        ],
+        "correctIndex": 1,
+        "explanation": "All the more because: だけに."
+      },
+      {
+        "id": "dake-atte",
+        "prompt": "Complete: さすがプロ＿＿、<ruby>何<rt>なに</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ってもおいしい。",
+        "options": [
+          "だけあって",
+          "ばかりに",
+          "<ruby>以上<rt>いじょう</rt></ruby>は",
+          "あまり"
+        ],
+        "correctIndex": 0,
+        "explanation": "As expected: だけあって."
+      },
+      {
+        "id": "dake-no-koto",
+        "prompt": "Complete: このホテル、<ruby>高<rt>たか</rt></ruby>い＿＿ね。",
+        "options": [
+          "ばかりだ",
+          "<ruby>以上<rt>いじょう</rt></ruby>だ",
+          "だけのことはある",
+          "しだいだ"
+        ],
+        "correctIndex": 2,
+        "explanation": "Worth it: だけのことはある."
+      },
+      {
+        "id": "amari",
+        "prompt": "Complete: <ruby>心配<rt>しんぱい</rt></ruby>の＿＿、<ruby>夜<rt>よる</rt></ruby>も<ruby>眠<rt>ねむ</rt></ruby>れなかった。",
+        "options": [
+          "ばかり",
+          "あまり",
+          "だけ",
+          "<ruby>以上<rt>いじょう</rt></ruby>"
+        ],
+        "correctIndex": 1,
+        "explanation": "Out of too much: あまり."
+      },
+      {
+        "id": "amari-no",
+        "prompt": "Complete: ＿＿<ruby>寒<rt>さむ</rt></ruby>さに、<ruby>鼻<rt>はな</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>くなった。",
+        "options": [
+          "あまりに",
+          "あまり",
+          "あまりで",
+          "あまりの"
+        ],
+        "correctIndex": 3,
+        "explanation": "あまりの N に."
+      },
+      {
+        "id": "zu-niwa",
+        "prompt": "Complete: その<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>笑<rt>わら</rt></ruby>＿＿いられなかった。",
+        "options": [
+          "ないには",
+          "ずで",
+          "わずには",
+          "なくて"
+        ],
+        "correctIndex": 2,
+        "explanation": "Can't help: ずにはいられない."
+      },
+      {
+        "id": "sezu-niwa",
+        "prompt": "What is the ずには form of <ruby>感動<rt>かんどう</rt></ruby>する?",
+        "options": [
+          "<ruby>感動<rt>かんどう</rt></ruby>せずには",
+          "<ruby>感動<rt>かんどう</rt></ruby>しずには",
+          "<ruby>感動<rt>かんどう</rt></ruby>さずには",
+          "<ruby>感動<rt>かんどう</rt></ruby>すずには"
+        ],
+        "correctIndex": 0,
+        "explanation": "する → せずには."
+      },
+      {
+        "id": "vocab-nigate",
+        "prompt": "Which word means \"weak at, not fond of\"?",
+        "options": [
+          "<ruby>困難<rt>こんなん</rt></ruby>",
+          "<ruby>怖<rt>こわ</rt></ruby>い",
+          "<ruby>悲<rt>かな</rt></ruby>しい",
+          "<ruby>苦手<rt>にがて</rt></ruby>"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>苦手<rt>にがて</rt></ruby>: not good at."
+      },
+      {
+        "id": "kanji-tsuukin",
+        "prompt": "How is 通勤⁠ read?",
+        "options": [
+          "つうごん",
+          "つうきん",
+          "とおきん",
+          "つきん"
+        ],
+        "correctIndex": 1,
+        "explanation": "通勤⁠ is read つうきん."
+      },
+      {
+        "id": "kanji-fukusayou",
+        "prompt": "How is 副作用⁠ read?",
+        "options": [
+          "ふくさくよう",
+          "ふさよう",
+          "ふくさよう",
+          "ふくざよう"
+        ],
+        "correctIndex": 2,
+        "explanation": "副作用⁠ is read ふくさよう."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n2-unit-4-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "sugi-nai",
+        "prompt": "Complete: それはうわさに＿＿。",
+        "options": [
+          "ほかならない",
+          "すぎない",
+          "たまらない",
+          "<ruby>限<rt>かぎ</rt></ruby>らない"
+        ],
+        "correctIndex": 1,
+        "explanation": "Merely: にすぎない."
+      },
+      {
+        "id": "hoka-naranai",
+        "prompt": "Complete: せいこうしたのは、みんなの<ruby>努力<rt>どりょく</rt></ruby>に＿＿。",
+        "options": [
+          "すぎない",
+          "<ruby>限<rt>かぎ</rt></ruby>る",
+          "たまらない",
+          "ほかならない"
+        ],
+        "correctIndex": 3,
+        "explanation": "Nothing other than: にほかならない."
+      },
+      {
+        "id": "tamaranai",
+        "prompt": "Complete: <ruby>今日<rt>きょう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>くて＿＿。",
+        "options": [
+          "たまらない",
+          "すぎない",
+          "ほかならない",
+          "<ruby>限<rt>かぎ</rt></ruby>らない"
+        ],
+        "correctIndex": 0,
+        "explanation": "Unbearably: てたまらない."
+      },
+      {
+        "id": "shouganai",
+        "prompt": "Which is the most casual?",
+        "options": [
+          "ひまでならない。",
+          "ひまでたまらない。",
+          "ひまでしょうがない。",
+          "ひまにほかならない。"
+        ],
+        "correctIndex": 2,
+        "explanation": "てしょうがない is casual."
+      },
+      {
+        "id": "naranai",
+        "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>が<ruby>気<rt>き</rt></ruby>になってならない。",
+        "options": [
+          "His words don't matter.",
+          "I didn't hear him.",
+          "He worries about me.",
+          "I can't stop worrying about what he said."
+        ],
+        "correctIndex": 3,
+        "explanation": "てならない: can't help feeling."
+      },
+      {
+        "id": "bakari-ka",
+        "prompt": "Complete: この<ruby>店<rt>みせ</rt></ruby>は<ruby>安<rt>やす</rt></ruby>い＿＿、<ruby>味<rt>あじ</rt></ruby>もいい。",
+        "options": [
+          "どころか",
+          "ばかりか",
+          "にすぎず",
+          "ばかりに"
+        ],
+        "correctIndex": 1,
+        "explanation": "Not only: ばかりか."
+      },
+      {
+        "id": "nomi-narazu",
+        "prompt": "Complete: この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>＿＿、<ruby>世界<rt>せかい</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>だ。",
+        "options": [
+          "のみならず",
+          "にすぎず",
+          "どころか",
+          "に<ruby>限<rt>かぎ</rt></ruby>って"
+        ],
+        "correctIndex": 0,
+        "explanation": "Formal not only: のみならず."
+      },
+      {
+        "id": "dokoro-ka",
+        "prompt": "Read: <ruby>雨<rt>あめ</rt></ruby>はやむどころか、ますます<ruby>強<rt>つよ</rt></ruby>くなった。",
+        "options": [
+          "The rain stopped.",
+          "It wasn't raining.",
+          "The rain got heavier instead of stopping.",
+          "It stopped and started again."
+        ],
+        "correctIndex": 2,
+        "explanation": "どころか: far from it."
+      },
+      {
+        "id": "dokoro-dewa",
+        "prompt": "Complete: <ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>旅行<rt>りょこう</rt></ruby>＿＿ではない。",
+        "options": [
+          "ばかり",
+          "どころ",
+          "だけ",
+          "ほど"
+        ],
+        "correctIndex": 1,
+        "explanation": "In no state to: どころではない."
+      },
+      {
+        "id": "ni-kagitte",
+        "prompt": "Complete: <ruby>急<rt>いそ</rt></ruby>いでいる<ruby>時<rt>とき</rt></ruby>に＿＿、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れる。",
+        "options": [
+          "<ruby>限<rt>かぎ</rt></ruby>らず",
+          "すぎず",
+          "ほかならず",
+          "<ruby>限<rt>かぎ</rt></ruby>って"
+        ],
+        "correctIndex": 3,
+        "explanation": "Just when: に<ruby>限<rt>かぎ</rt></ruby>って."
+      },
+      {
+        "id": "ni-kagirazu",
+        "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どもに＿＿、<ruby>大人<rt>おとな</rt></ruby>にも<ruby>人気<rt>にんき</rt></ruby>がある。",
+        "options": [
+          "<ruby>限<rt>かぎ</rt></ruby>って",
+          "すぎず",
+          "<ruby>限<rt>かぎ</rt></ruby>らず",
+          "どころか"
+        ],
+        "correctIndex": 2,
+        "explanation": "Not only: に<ruby>限<rt>かぎ</rt></ruby>らず."
+      },
+      {
+        "id": "ni-kagiri",
+        "prompt": "What does <ruby>本日<rt>ほんじつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>り mean in a shop?",
+        "options": [
+          "today only",
+          "not today",
+          "from today",
+          "until today"
+        ],
+        "correctIndex": 0,
+        "explanation": "に<ruby>限<rt>かぎ</rt></ruby>り: only."
+      },
+      {
+        "id": "vocab-chikoku",
+        "prompt": "Which word means \"lateness\"?",
+        "options": [
+          "<ruby>時刻<rt>じこく</rt></ruby>",
+          "<ruby>週末<rt>しゅうまつ</rt></ruby>",
+          "<ruby>年末<rt>ねんまつ</rt></ruby>",
+          "<ruby>遅刻<rt>ちこく</rt></ruby>"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>遅刻<rt>ちこく</rt></ruby>: being late."
+      },
+      {
+        "id": "kanji-izakaya",
+        "prompt": "How is 居酒屋⁠ read?",
+        "options": [
+          "いさかや",
+          "いざかや",
+          "きょしゅや",
+          "いざけや"
+        ],
+        "correctIndex": 1,
+        "explanation": "居酒屋⁠ is read いざかや."
+      },
+      {
+        "id": "kanji-kamotsu",
+        "prompt": "How is 貨物⁠ read?",
+        "options": [
+          "かぶつ",
+          "かもの",
+          "かもつ",
+          "けもつ"
+        ],
+        "correctIndex": 2,
+        "explanation": "貨物⁠ is read かもつ."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n2-unit-5-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "kara-iuto",
+        "prompt": "Complete: <ruby>経験<rt>けいけん</rt></ruby>から＿＿、この<ruby>方法<rt>ほうほう</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>いい。",
+        "options": [
+          "して",
+          "<ruby>言<rt>い</rt></ruby>うと",
+          "<ruby>限<rt>かぎ</rt></ruby>って",
+          "すぎず"
+        ],
+        "correctIndex": 1,
+        "explanation": "From the point of view: から<ruby>言<rt>い</rt></ruby>うと."
+      },
+      {
+        "id": "kara-shite",
+        "prompt": "Complete: <ruby>名前<rt>なまえ</rt></ruby>＿＿、<ruby>強<rt>つよ</rt></ruby>そうな<ruby>犬<rt>いぬ</rt></ruby>だ。",
+        "options": [
+          "から<ruby>言<rt>い</rt></ruby>うと",
+          "に<ruby>限<rt>かぎ</rt></ruby>って",
+          "どころか",
+          "からして"
+        ],
+        "correctIndex": 3,
+        "explanation": "Judging from: からして."
+      },
+      {
+        "id": "ni-shite-wa",
+        "prompt": "Complete: <ruby>初心者<rt>しょしんしゃ</rt></ruby>に＿＿、<ruby>上手<rt>じょうず</rt></ruby>だ。",
+        "options": [
+          "しては",
+          "して",
+          "<ruby>限<rt>かぎ</rt></ruby>って",
+          "すぎず"
+        ],
+        "correctIndex": 0,
+        "explanation": "For a: にしては."
+      },
+      {
+        "id": "wari-ni",
+        "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>は<ruby>年<rt>とし</rt></ruby>のわりに<ruby>若<rt>わか</rt></ruby>く<ruby>見<rt>み</rt></ruby>える。",
+        "options": [
+          "He looks older than he is.",
+          "He is young and looks young.",
+          "He looks young for his age.",
+          "He doesn't know his age."
+        ],
+        "correctIndex": 2,
+        "explanation": "わりに: considering."
+      },
+      {
+        "id": "wari-ni-adj",
+        "prompt": "Which sentence is natural?",
+        "options": [
+          "このカメラは<ruby>高<rt>たか</rt></ruby>いにしては、<ruby>使<rt>つか</rt></ruby>いにくい。",
+          "このカメラは<ruby>高<rt>たか</rt></ruby>いのわりに、<ruby>使<rt>つか</rt></ruby>いにくい。",
+          "このカメラは<ruby>高<rt>たか</rt></ruby>いからして、<ruby>使<rt>つか</rt></ruby>いにくい。",
+          "このカメラは<ruby>高<rt>たか</rt></ruby>いわりに、<ruby>使<rt>つか</rt></ruby>いにくい。"
+        ],
+        "correctIndex": 3,
+        "explanation": "Adjectives join わりに directly."
+      },
+      {
+        "id": "motozuite",
+        "prompt": "Complete: この<ruby>映画<rt>えいが</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>に＿＿<ruby>作<rt>つく</rt></ruby>られた。",
+        "options": [
+          "そって",
+          "もとづいて",
+          "しては",
+          "<ruby>限<rt>かぎ</rt></ruby>って"
+        ],
+        "correctIndex": 1,
+        "explanation": "Based on: にもとづいて."
+      },
+      {
+        "id": "moto-ni",
+        "prompt": "Complete: <ruby>祖母<rt>そぼ</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>を＿＿、<ruby>小説<rt>しょうせつ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いた。",
+        "options": [
+          "もとに",
+          "もとづいて",
+          "そって",
+          "わりに"
+        ],
+        "correctIndex": 0,
+        "explanation": "Source material: をもとに."
+      },
+      {
+        "id": "sotte",
+        "prompt": "Complete: <ruby>計画<rt>けいかく</rt></ruby>に＿＿、<ruby>工事<rt>こうじ</rt></ruby>をすすめます。",
+        "options": [
+          "もとに",
+          "しては",
+          "そって",
+          "<ruby>問<rt>と</rt></ruby>わず"
+        ],
+        "correctIndex": 2,
+        "explanation": "Following: にそって."
+      },
+      {
+        "id": "towazu",
+        "prompt": "Complete: ねんれいを＿＿、だれでも<ruby>参加<rt>さんか</rt></ruby>できる。",
+        "options": [
+          "もとづいて",
+          "<ruby>問<rt>と</rt></ruby>わず",
+          "そって",
+          "<ruby>限<rt>かぎ</rt></ruby>って"
+        ],
+        "correctIndex": 1,
+        "explanation": "Regardless of: を<ruby>問<rt>と</rt></ruby>わず."
+      },
+      {
+        "id": "kakawarazu",
+        "prompt": "Read: <ruby>参加<rt>さんか</rt></ruby>するしないにかかわらず、れんらくしてください。",
+        "options": [
+          "Only reply if you're coming.",
+          "Don't reply.",
+          "Come without replying.",
+          "Please reply whether or not you'll come."
+        ],
+        "correctIndex": 3,
+        "explanation": "にかかわらず: either way."
+      },
+      {
+        "id": "kamawazu",
+        "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>人目<rt>ひとめ</rt></ruby>も＿＿、<ruby>大声<rt>おおごえ</rt></ruby>でないた。",
+        "options": [
+          "<ruby>問<rt>と</rt></ruby>わず",
+          "かかわらず",
+          "かまわず",
+          "<ruby>限<rt>かぎ</rt></ruby>らず"
+        ],
+        "correctIndex": 2,
+        "explanation": "Without caring: もかまわず."
+      },
+      {
+        "id": "oujite",
+        "prompt": "Complete: レベルに＿＿、クラスを<ruby>選<rt>えら</rt></ruby>んでください。",
+        "options": [
+          "おうじて",
+          "こたえて",
+          "<ruby>問<rt>と</rt></ruby>わず",
+          "そって"
+        ],
+        "correctIndex": 0,
+        "explanation": "To suit: におうじて."
+      },
+      {
+        "id": "kotaete",
+        "prompt": "Complete: ファンの<ruby>声<rt>こえ</rt></ruby>に＿＿、もう<ruby>一曲<rt>いっきょく</rt></ruby><ruby>歌<rt>うた</rt></ruby>った。",
+        "options": [
+          "おうじて",
+          "もとづいて",
+          "かかわらず",
+          "こたえて"
+        ],
+        "correctIndex": 3,
+        "explanation": "In response to a wish: にこたえて."
+      },
+      {
+        "id": "vocab-kikai",
+        "prompt": "Which word means \"opportunity\"?",
+        "options": [
+          "<ruby>機械<rt>きかい</rt></ruby>",
+          "<ruby>機会<rt>きかい</rt></ruby>",
+          "<ruby>教科書<rt>きょうかしょ</rt></ruby>",
+          "<ruby>手術<rt>しゅじゅつ</rt></ruby>"
+        ],
+        "correctIndex": 1,
+        "explanation": "<ruby>機会<rt>きかい</rt></ruby>: chance."
+      },
+      {
+        "id": "kanji-houmon",
+        "prompt": "How is 訪問⁠ read?",
+        "options": [
+          "ほもん",
+          "たずもん",
+          "ほうもん",
+          "ぼうもん"
+        ],
+        "correctIndex": 2,
+        "explanation": "訪問⁠ is read ほうもん."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n2-unit-6-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "gachi",
+        "prompt": "Complete: <ruby>人<rt>ひと</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は<ruby>忘<rt>わす</rt></ruby>れ＿＿だ。",
+        "options": [
+          "ほど",
+          "がち",
+          "わり",
+          "ぎみ"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tend to: V-stem + がちだ."
+      },
+      {
+        "id": "keikou",
+        "prompt": "Read: <ruby>若者<rt>わかもの</rt></ruby>は<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>まないけいこうがある。",
+        "options": [
+          "Young people read newspapers a lot.",
+          "Newspapers are written for young people.",
+          "Young people never see newspapers.",
+          "Young people tend not to read newspapers."
+        ],
+        "correctIndex": 3,
+        "explanation": "けいこうがある: there is a tendency."
+      },
+      {
+        "id": "osore",
+        "prompt": "Complete: <ruby>台風<rt>たいふう</rt></ruby>が<ruby>上陸<rt>じょうりく</rt></ruby>する＿＿がある。",
+        "options": [
+          "おそれ",
+          "がち",
+          "けいこう",
+          "かねない"
+        ],
+        "correctIndex": 0,
+        "explanation": "Formal risk: おそれがある."
+      },
+      {
+        "id": "kanenai",
+        "prompt": "What does <ruby>忘<rt>わす</rt></ruby>れかねない mean?",
+        "options": [
+          "will never forget",
+          "can't forget",
+          "might well forget",
+          "tends to remember"
+        ],
+        "correctIndex": 2,
+        "explanation": "かねない looks negative but means \"might\"."
+      },
+      {
+        "id": "kaneru",
+        "prompt": "Complete: その<ruby>質問<rt>しつもん</rt></ruby>にはお<ruby>答<rt>こた</rt></ruby>えし＿＿。",
+        "options": [
+          "かねません",
+          "がちです",
+          "おそれです",
+          "かねます"
+        ],
+        "correctIndex": 3,
+        "explanation": "Polite refusal: V-stem + かねます."
+      },
+      {
+        "id": "kaneru-vs-kanenai",
+        "prompt": "Which means \"we cannot\" (polite)?",
+        "options": [
+          "お<ruby>受<rt>う</rt></ruby>けしかねません",
+          "お<ruby>受<rt>う</rt></ruby>けしかねます",
+          "お<ruby>受<rt>う</rt></ruby>けしがちです",
+          "お<ruby>受<rt>う</rt></ruby>けするおそれがあります"
+        ],
+        "correctIndex": 1,
+        "explanation": "かねる = cannot; かねない = might."
+      },
+      {
+        "id": "you-ga-nai",
+        "prompt": "Complete: れんらくさきが<ruby>分<rt>わ</rt></ruby>からないので、れんらくのし＿＿。",
+        "options": [
+          "ようがない",
+          "かねない",
+          "がちだ",
+          "おそれがある"
+        ],
+        "correctIndex": 0,
+        "explanation": "No way to: しようがない."
+      },
+      {
+        "id": "zaru-wo-enai",
+        "prompt": "Complete: <ruby>雨<rt>あめ</rt></ruby>がひどいので、<ruby>中止<rt>ちゅうし</rt></ruby>せ＿＿。",
+        "options": [
+          "かねない",
+          "ようがない",
+          "ざるを<ruby>得<rt>え</rt></ruby>ない",
+          "がちだ"
+        ],
+        "correctIndex": 2,
+        "explanation": "No choice but to: せざるを<ruby>得<rt>え</rt></ruby>ない."
+      },
+      {
+        "id": "zaru-form",
+        "prompt": "What is the ざるを<ruby>得<rt>え</rt></ruby>ない form of する?",
+        "options": [
+          "しざるを<ruby>得<rt>え</rt></ruby>ない",
+          "せざるを<ruby>得<rt>え</rt></ruby>ない",
+          "さざるを<ruby>得<rt>え</rt></ruby>ない",
+          "するざるを<ruby>得<rt>え</rt></ruby>ない"
+        ],
+        "correctIndex": 1,
+        "explanation": "する → せざるを<ruby>得<rt>え</rt></ruby>ない."
+      },
+      {
+        "id": "hoka-nai",
+        "prompt": "Complete: <ruby>電車<rt>でんしゃ</rt></ruby>がないから、<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>る＿＿。",
+        "options": [
+          "かねる",
+          "おそれがある",
+          "がちだ",
+          "ほかない"
+        ],
+        "correctIndex": 3,
+        "explanation": "All I can do: V-る ほかない."
+      },
+      {
+        "id": "n-bakari",
+        "prompt": "Complete: <ruby>彼女<rt>かのじょ</rt></ruby>はなき<ruby>出<rt>だ</rt></ruby>さん＿＿の<ruby>顔<rt>かお</rt></ruby>をしていた。",
+        "options": [
+          "ほか",
+          "がち",
+          "ばかり",
+          "おそれ"
+        ],
+        "correctIndex": 2,
+        "explanation": "As if about to: んばかりの."
+      },
+      {
+        "id": "n-bakari-form",
+        "prompt": "What is the んばかり form of <ruby>言<rt>い</rt></ruby>う?",
+        "options": [
+          "<ruby>言<rt>い</rt></ruby>わんばかり",
+          "<ruby>言<rt>い</rt></ruby>いんばかり",
+          "<ruby>言<rt>い</rt></ruby>うんばかり",
+          "<ruby>言<rt>い</rt></ruby>えんばかり"
+        ],
+        "correctIndex": 0,
+        "explanation": "V-ない stem + んばかり."
+      },
+      {
+        "id": "ka-no-you",
+        "prompt": "Read: まるで<ruby>夏<rt>なつ</rt></ruby>が<ruby>来<rt>き</rt></ruby>たかのような<ruby>暑<rt>あつ</rt></ruby>さだ。",
+        "options": [
+          "Summer has come early.",
+          "Summer isn't hot this year.",
+          "It's cold for summer.",
+          "It's as hot as if summer had come."
+        ],
+        "correctIndex": 3,
+        "explanation": "かのような: as if."
+      },
+      {
+        "id": "vocab-yudan",
+        "prompt": "Which word means \"carelessness\"?",
+        "options": [
+          "<ruby>灯油<rt>とうゆ</rt></ruby>",
+          "<ruby>油断<rt>ゆだん</rt></ruby>",
+          "<ruby>照明<rt>しょうめい</rt></ruby>",
+          "<ruby>木炭<rt>もくたん</rt></ruby>"
+        ],
+        "correctIndex": 1,
+        "explanation": "<ruby>油断<rt>ゆだん</rt></ruby>: letting your guard down."
+      },
+      {
+        "id": "kanji-nyuuyoku",
+        "prompt": "How is 入浴⁠ read?",
+        "options": [
+          "いりよく",
+          "にゅうよう",
+          "にゅうよく",
+          "はいよく"
+        ],
+        "correctIndex": 2,
+        "explanation": "入浴⁠ is read にゅうよく."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n2-unit-7-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "monono",
+        "prompt": "Complete: <ruby>種<rt>たね</rt></ruby>を<ruby>植<rt>う</rt></ruby>えた＿＿、めが<ruby>出<rt>で</rt></ruby>ない。",
+        "options": [
+          "くせに",
+          "ものの",
+          "がちで",
+          "ほかなく"
+        ],
+        "correctIndex": 1,
+        "explanation": "Although: ものの."
+      },
+      {
+        "id": "kuse-ni",
+        "prompt": "Complete: <ruby>知<rt>し</rt></ruby>っている＿＿、<ruby>教<rt>おし</rt></ruby>えてくれない。",
+        "options": [
+          "ものの",
+          "わりに",
+          "からして",
+          "くせに"
+        ],
+        "correctIndex": 3,
+        "explanation": "Critical even though: くせに."
+      },
+      {
+        "id": "kuse-ni-use",
+        "prompt": "Which sentence is natural?",
+        "options": [
+          "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>子<rt>こ</rt></ruby>どものくせに、<ruby>生意気<rt>なまいき</rt></ruby>だ。",
+          "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>のくせに、<ruby>勉強<rt>べんきょう</rt></ruby>しない。",
+          "<ruby>先生<rt>せんせい</rt></ruby>、<ruby>知<rt>し</rt></ruby>っているくせに<ruby>教<rt>おし</rt></ruby>えてください。",
+          "<ruby>子<rt>こ</rt></ruby>どものくせに、とてもすなおでいい<ruby>子<rt>こ</rt></ruby>だ。"
+        ],
+        "correctIndex": 0,
+        "explanation": "くせに criticises someone else."
+      },
+      {
+        "id": "ni-shitemo",
+        "prompt": "Complete: じょうだんに＿＿、<ruby>言<rt>い</rt></ruby>い<ruby>過<rt>す</rt></ruby>ぎだ。",
+        "options": [
+          "して",
+          "ものの",
+          "しても",
+          "くせに"
+        ],
+        "correctIndex": 2,
+        "explanation": "Even granting that: にしても."
+      },
+      {
+        "id": "ni-seyo",
+        "prompt": "Complete: <ruby>理由<rt>りゆう</rt></ruby>は<ruby>何<rt>なん</rt></ruby>に＿＿、<ruby>遅刻<rt>ちこく</rt></ruby>はよくない。",
+        "options": [
+          "しては",
+          "<ruby>限<rt>かぎ</rt></ruby>り",
+          "くせに",
+          "せよ"
+        ],
+        "correctIndex": 3,
+        "explanation": "Whatever: <ruby>何<rt>なん</rt></ruby>にせよ."
+      },
+      {
+        "id": "shitemo-shitemo",
+        "prompt": "Read: <ruby>電車<rt>でんしゃ</rt></ruby>にしろバスにしろ、<ruby>一時間<rt>いちじかん</rt></ruby>はかかる。",
+        "options": [
+          "The train is an hour faster.",
+          "Train or bus, it takes an hour.",
+          "Only the bus takes an hour.",
+          "Neither train nor bus goes there."
+        ],
+        "correctIndex": 1,
+        "explanation": "AにしろBにしろ: whether A or B."
+      },
+      {
+        "id": "hanmen",
+        "prompt": "Complete: スマホは<ruby>便利<rt>べんり</rt></ruby>な＿＿、<ruby>時間<rt>じかん</rt></ruby>を<ruby>取<rt>と</rt></ruby>られる。",
+        "options": [
+          "<ruby>反面<rt>はんめん</rt></ruby>",
+          "くせに",
+          "にしても",
+          "に<ruby>反<rt>はん</rt></ruby>して"
+        ],
+        "correctIndex": 0,
+        "explanation": "On the other hand: <ruby>反面<rt>はんめん</rt></ruby>."
+      },
+      {
+        "id": "ni-hanshite",
+        "prompt": "Complete: <ruby>予想<rt>よそう</rt></ruby>に＿＿、<ruby>試合<rt>しあい</rt></ruby>に<ruby>負<rt>ま</rt></ruby>けた。",
+        "options": [
+          "しては",
+          "しても",
+          "<ruby>反<rt>はん</rt></ruby>して",
+          "おうじて"
+        ],
+        "correctIndex": 2,
+        "explanation": "Contrary to: に<ruby>反<rt>はん</rt></ruby>して."
+      },
+      {
+        "id": "mochiron",
+        "prompt": "Complete: この<ruby>店<rt>みせ</rt></ruby>は<ruby>味<rt>あじ</rt></ruby>は＿＿、<ruby>値段<rt>ねだん</rt></ruby>も<ruby>安<rt>やす</rt></ruby>い。",
+        "options": [
+          "<ruby>反面<rt>はんめん</rt></ruby>",
+          "もちろん",
+          "くせに",
+          "ものの"
+        ],
+        "correctIndex": 1,
+        "explanation": "Of course: はもちろん."
+      },
+      {
+        "id": "motoyori",
+        "prompt": "Read: <ruby>国内<rt>こくない</rt></ruby>はもとより、<ruby>世界中<rt>せかいじゅう</rt></ruby>から<ruby>客<rt>きゃく</rt></ruby>が<ruby>来<rt>く</rt></ruby>る。",
+        "options": [
+          "Only local visitors come.",
+          "Nobody comes from abroad.",
+          "The world has no visitors.",
+          "Visitors come from all over the world, not just at home."
+        ],
+        "correctIndex": 3,
+        "explanation": "はもとより: not to mention."
+      },
+      {
+        "id": "sura",
+        "prompt": "Complete: <ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>水<rt>みず</rt></ruby>＿＿<ruby>飲<rt>の</rt></ruby>めなかった。",
+        "options": [
+          "もちろん",
+          "<ruby>反面<rt>はんめん</rt></ruby>",
+          "すら",
+          "くせに"
+        ],
+        "correctIndex": 2,
+        "explanation": "Even: すら."
+      },
+      {
+        "id": "de-sae",
+        "prompt": "Complete: <ruby>先生<rt>せんせい</rt></ruby>＿＿、この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>解<rt>と</rt></ruby>けなかった。",
+        "options": [
+          "でさえ",
+          "はもとより",
+          "にしても",
+          "ものの"
+        ],
+        "correctIndex": 0,
+        "explanation": "Even (a person): でさえ."
+      },
+      {
+        "id": "sura-negative",
+        "prompt": "Which sentence is natural?",
+        "options": [
+          "その<ruby>村<rt>むら</rt></ruby>には<ruby>電気<rt>でんき</rt></ruby>すらあった。",
+          "その<ruby>村<rt>むら</rt></ruby>は<ruby>電気<rt>でんき</rt></ruby>すら、もちろんある。",
+          "その<ruby>村<rt>むら</rt></ruby>には<ruby>電気<rt>でんき</rt></ruby>のすらなかった。",
+          "その<ruby>村<rt>むら</rt></ruby>には<ruby>電気<rt>でんき</rt></ruby>すらなかった。"
+        ],
+        "correctIndex": 3,
+        "explanation": "すら usually goes with a negative."
+      },
+      {
+        "id": "vocab-kikou",
+        "prompt": "Which word means \"climate\"?",
+        "options": [
+          "<ruby>天候<rt>てんこう</rt></ruby>",
+          "<ruby>気候<rt>きこう</rt></ruby>",
+          "<ruby>過去<rt>かこ</rt></ruby>",
+          "<ruby>死亡<rt>しぼう</rt></ruby>"
+        ],
+        "correctIndex": 1,
+        "explanation": "<ruby>気候<rt>きこう</rt></ruby>: climate."
+      },
+      {
+        "id": "kanji-ryoushi",
+        "prompt": "How is 漁師⁠ read?",
+        "options": [
+          "ぎょし",
+          "りょうじ",
+          "りょうし",
+          "ぎょうし"
+        ],
+        "correctIndex": 2,
+        "explanation": "漁師⁠ is read りょうし."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n2-unit-8-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "megutte",
+        "prompt": "Complete: <ruby>予算<rt>よさん</rt></ruby>を＿＿、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>長引<rt>ながび</rt></ruby>いた。",
+        "options": [
+          "かけては",
+          "めぐって",
+          "もとより",
+          "<ruby>反<rt>はん</rt></ruby>して"
+        ],
+        "correctIndex": 1,
+        "explanation": "Over (an issue): をめぐって."
+      },
+      {
+        "id": "ni-kakete-wa",
+        "prompt": "Read: <ruby>料理<rt>りょうり</rt></ruby>にかけては、<ruby>母<rt>はは</rt></ruby>に<ruby>勝<rt>か</rt></ruby>てる<ruby>人<rt>ひと</rt></ruby>はいない。",
+        "options": [
+          "My mother can't cook.",
+          "My mother lost a cooking contest.",
+          "Nobody likes my mother's cooking.",
+          "Nobody cooks better than my mother."
+        ],
+        "correctIndex": 3,
+        "explanation": "にかけては: when it comes to."
+      },
+      {
+        "id": "meguru",
+        "prompt": "Which fits いさんを＿＿<ruby>争<rt>あらそ</rt></ruby>い?",
+        "options": [
+          "めぐる",
+          "かけては",
+          "めぐって",
+          "かけての"
+        ],
+        "correctIndex": 0,
+        "explanation": "Before a noun: をめぐる N."
+      },
+      {
+        "id": "watatte",
+        "prompt": "Complete: <ruby>三日間<rt>みっかかん</rt></ruby>に＿＿、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われた。",
+        "options": [
+          "かけては",
+          "めぐって",
+          "わたって",
+          "<ruby>反<rt>はん</rt></ruby>して"
+        ],
+        "correctIndex": 2,
+        "explanation": "Over a period: にわたって."
+      },
+      {
+        "id": "kara-nikakete",
+        "prompt": "Complete: <ruby>関東<rt>かんとう</rt></ruby>から<ruby>九州<rt>きゅうしゅう</rt></ruby>に＿＿、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る。",
+        "options": [
+          "わたって",
+          "めぐって",
+          "とって",
+          "かけて"
+        ],
+        "correctIndex": 3,
+        "explanation": "From … to: から〜にかけて."
+      },
+      {
+        "id": "kuwaete",
+        "prompt": "Complete: <ruby>雨<rt>あめ</rt></ruby>に＿＿、<ruby>風<rt>かぜ</rt></ruby>も<ruby>強<rt>つよ</rt></ruby>くなった。",
+        "options": [
+          "わたって",
+          "<ruby>加<rt>くわ</rt></ruby>えて",
+          "めぐって",
+          "かけては"
+        ],
+        "correctIndex": 1,
+        "explanation": "In addition to: に<ruby>加<rt>くわ</rt></ruby>えて."
+      },
+      {
+        "id": "ue-ni",
+        "prompt": "Which sentence is natural?",
+        "options": [
+          "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>なうえに、<ruby>仕事<rt>しごと</rt></ruby>もできる。",
+          "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>なうえに、<ruby>仕事<rt>しごと</rt></ruby>ができない。",
+          "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>のうえに、<ruby>仕事<rt>しごと</rt></ruby>もできる。",
+          "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>うえに、<ruby>仕事<rt>しごと</rt></ruby>もできる。"
+        ],
+        "correctIndex": 0,
+        "explanation": "うえに: both points the same way; な-adj な."
+      },
+      {
+        "id": "kawatte",
+        "prompt": "Complete: <ruby>社長<rt>しゃちょう</rt></ruby>に＿＿、<ruby>私<rt>わたし</rt></ruby>がごあいさつします。",
+        "options": [
+          "<ruby>加<rt>くわ</rt></ruby>えて",
+          "わたって",
+          "<ruby>代<rt>か</rt></ruby>わって",
+          "めぐって"
+        ],
+        "correctIndex": 2,
+        "explanation": "On behalf of: に<ruby>代<rt>か</rt></ruby>わって."
+      },
+      {
+        "id": "kawatte-replace",
+        "prompt": "What does <ruby>手紙<rt>てがみ</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって、メールが<ruby>使<rt>つか</rt></ruby>われる mean?",
+        "options": [
+          "Letters are used instead of email.",
+          "Email is used instead of letters.",
+          "Email is used to change letters.",
+          "Letters and email are both used."
+        ],
+        "correctIndex": 1,
+        "explanation": "に<ruby>代<rt>か</rt></ruby>わって: replacing."
+      },
+      {
+        "id": "daihyou",
+        "prompt": "Complete: <ruby>学生<rt>がくせい</rt></ruby>を＿＿、お<ruby>礼<rt>れい</rt></ruby>を<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます。",
+        "options": [
+          "<ruby>代<rt>か</rt></ruby>わって",
+          "めぐって",
+          "<ruby>加<rt>くわ</rt></ruby>えて",
+          "<ruby>代表<rt>だいひょう</rt></ruby>して"
+        ],
+        "correctIndex": 3,
+        "explanation": "Representing: を<ruby>代表<rt>だいひょう</rt></ruby>して."
+      },
+      {
+        "id": "wo-motte",
+        "prompt": "Complete: <ruby>本日<rt>ほんじつ</rt></ruby>を＿＿<ruby>閉店<rt>へいてん</rt></ruby>いたします。",
+        "options": [
+          "めぐって",
+          "わたって",
+          "もって",
+          "<ruby>代<rt>か</rt></ruby>わって"
+        ],
+        "correctIndex": 2,
+        "explanation": "As of: をもって."
+      },
+      {
+        "id": "ni-saishite",
+        "prompt": "Complete: ご<ruby>利用<rt>りよう</rt></ruby>に＿＿、<ruby>注意<rt>ちゅうい</rt></ruby>をよくお<ruby>読<rt>よ</rt></ruby>みください。",
+        "options": [
+          "<ruby>際<rt>さい</rt></ruby>して",
+          "つき",
+          "<ruby>加<rt>くわ</rt></ruby>えて",
+          "かけては"
+        ],
+        "correctIndex": 0,
+        "explanation": "On the occasion of: に<ruby>際<rt>さい</rt></ruby>して."
+      },
+      {
+        "id": "ni-tsuki",
+        "prompt": "What does お<ruby>一人様<rt>ひとりさま</rt></ruby>につき<ruby>一個<rt>いっこ</rt></ruby> mean?",
+        "options": [
+          "one person only",
+          "one each day",
+          "one person for each item",
+          "one per person"
+        ],
+        "correctIndex": 3,
+        "explanation": "につき: per."
+      },
+      {
+        "id": "vocab-tochuu",
+        "prompt": "Which word means \"on the way\"?",
+        "options": [
+          "<ruby>道路<rt>どうろ</rt></ruby>",
+          "<ruby>途中<rt>とちゅう</rt></ruby>",
+          "<ruby>線路<rt>せんろ</rt></ruby>",
+          "<ruby>航海<rt>こうかい</rt></ruby>"
+        ],
+        "correctIndex": 1,
+        "explanation": "<ruby>途中<rt>とちゅう</rt></ruby>: on the way."
+      },
+      {
+        "id": "kanji-byoudou",
+        "prompt": "How is 平等⁠ read?",
+        "options": [
+          "へいとう",
+          "ひらとう",
+          "びょうどう",
+          "びょうとう"
+        ],
+        "correctIndex": 2,
+        "explanation": "平等⁠ is read びょうどう."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n2-unit-9-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "ta-mono-da",
+        "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どものころ、よく<ruby>田<rt>た</rt></ruby>んぼで<ruby>遊<rt>あそ</rt></ruby>んだ＿＿。",
+        "options": [
+          "ことだ",
+          "ものだ",
+          "とか",
+          "ものなら"
+        ],
+        "correctIndex": 1,
+        "explanation": "Used to (fondly): V-たものだ."
+      },
+      {
+        "id": "mono-da",
+        "prompt": "Read: <ruby>人<rt>ひと</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちは<ruby>変<rt>か</rt></ruby>わるものだ。",
+        "options": [
+          "People must not change their feelings.",
+          "I changed someone's feelings.",
+          "Feelings never change.",
+          "People's feelings naturally change."
+        ],
+        "correctIndex": 3,
+        "explanation": "ものだ: how things are."
+      },
+      {
+        "id": "mono-ga-aru",
+        "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>の<ruby>歌<rt>うた</rt></ruby>には<ruby>心<rt>こころ</rt></ruby>にひびく＿＿。",
+        "options": [
+          "ものがある",
+          "ものだ",
+          "ことだ",
+          "とか"
+        ],
+        "correctIndex": 0,
+        "explanation": "Something moves you: ものがある."
+      },
+      {
+        "id": "toka",
+        "prompt": "Complete: <ruby>山田<rt>やまだ</rt></ruby>さん、<ruby>来月<rt>らいげつ</rt></ruby><ruby>結婚<rt>けっこん</rt></ruby>する＿＿。",
+        "options": [
+          "ものだ",
+          "ことだ",
+          "とか",
+          "ものなら"
+        ],
+        "correctIndex": 2,
+        "explanation": "I heard (vague): とか."
+      },
+      {
+        "id": "to-no-koto",
+        "prompt": "Complete: <ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おく</rt></ruby>れる＿＿です。",
+        "options": [
+          "ものの",
+          "とか",
+          "こと",
+          "とのこと"
+        ],
+        "correctIndex": 3,
+        "explanation": "I was told: とのことです."
+      },
+      {
+        "id": "polite-message",
+        "prompt": "Which is the most polite way to pass on a message?",
+        "options": [
+          "<ruby>遅<rt>おく</rt></ruby>れるとか。",
+          "<ruby>遅<rt>おく</rt></ruby>れるとのことです。",
+          "<ruby>遅<rt>おく</rt></ruby>れるって。",
+          "<ruby>遅<rt>おく</rt></ruby>れるものだ。"
+        ],
+        "correctIndex": 1,
+        "explanation": "とのことです: polite message."
+      },
+      {
+        "id": "mononara-wish",
+        "prompt": "Complete: できる＿＿、もう<ruby>一度<rt>いちど</rt></ruby><ruby>若<rt>わか</rt></ruby>くなりたい。",
+        "options": [
+          "ものなら",
+          "ものだ",
+          "とか",
+          "ことに"
+        ],
+        "correctIndex": 0,
+        "explanation": "If only I could: V-potential + ものなら."
+      },
+      {
+        "id": "mononara-dare",
+        "prompt": "Read: あの<ruby>店<rt>みせ</rt></ruby>でもんくを<ruby>言<rt>い</rt></ruby>おうものなら、<ruby>二度<rt>にど</rt></ruby>と<ruby>入<rt>はい</rt></ruby>れない。",
+        "options": [
+          "You can complain there freely.",
+          "The shop complained about me.",
+          "Complain there and you'll never get back in.",
+          "I said nothing and was let in."
+        ],
+        "correctIndex": 2,
+        "explanation": "ようものなら: if you dare."
+      },
+      {
+        "id": "koto-da",
+        "prompt": "Complete: <ruby>上手<rt>じょうず</rt></ruby>になりたければ、<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>する＿＿。",
+        "options": [
+          "ものだ",
+          "ことだ",
+          "ことはない",
+          "とか"
+        ],
+        "correctIndex": 1,
+        "explanation": "Advice: ことだ."
+      },
+      {
+        "id": "koto-wa-nai",
+        "prompt": "Complete: そんなに<ruby>心配<rt>しんぱい</rt></ruby>する＿＿よ。",
+        "options": [
+          "ことだ",
+          "ものなら",
+          "とのことだ",
+          "ことはない"
+        ],
+        "correctIndex": 3,
+        "explanation": "No need to: ことはない."
+      },
+      {
+        "id": "koto-ni",
+        "prompt": "Complete: おどろいた＿＿、<ruby>彼<rt>かれ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>家<rt>いえ</rt></ruby>を<ruby>建<rt>た</rt></ruby>てた。",
+        "options": [
+          "ものの",
+          "とか",
+          "ことに",
+          "ことだ"
+        ],
+        "correctIndex": 2,
+        "explanation": "To my surprise: ことに."
+      },
+      {
+        "id": "tai-mono-da",
+        "prompt": "Complete: いつか<ruby>世界<rt>せかい</rt></ruby>を<ruby>旅行<rt>りょこう</rt></ruby>し＿＿。",
+        "options": [
+          "たいものだ",
+          "たものだ",
+          "ないものか",
+          "ることだ"
+        ],
+        "correctIndex": 0,
+        "explanation": "A deep wish: たいものだ."
+      },
+      {
+        "id": "nai-mono-ka",
+        "prompt": "Read: もっと<ruby>安<rt>やす</rt></ruby>く<ruby>旅行<rt>りょこう</rt></ruby>できないものだろうか。",
+        "options": [
+          "Travel is cheap enough.",
+          "I can't travel at all.",
+          "I travelled cheaply last year.",
+          "Isn't there a way to travel more cheaply?"
+        ],
+        "correctIndex": 3,
+        "explanation": "ないものだろうか: is there no way."
+      },
+      {
+        "id": "vocab-moushikomu",
+        "prompt": "Which word means \"to apply\"?",
+        "options": [
+          "<ruby>込<rt>こ</rt></ruby>む",
+          "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む",
+          "<ruby>渡<rt>わた</rt></ruby>す",
+          "<ruby>掛<rt>か</rt></ruby>ける"
+        ],
+        "correctIndex": 1,
+        "explanation": "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む: to apply."
+      },
+      {
+        "id": "kanji-tozan",
+        "prompt": "How is 登山⁠ read?",
+        "options": [
+          "とうさん",
+          "のぼりやま",
+          "とざん",
+          "とやま"
+        ],
+        "correctIndex": 2,
+        "explanation": "登山⁠ is read とざん."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n1-unit-1-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "nari",
+        "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る＿＿、<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けた。",
+        "options": [
+          "ものの",
+          "なり",
+          "ことに",
+          "とか"
+        ],
+        "correctIndex": 1,
+        "explanation": "The instant: V-る + なり."
+      },
+      {
+        "id": "nari-use",
+        "prompt": "Which sentence is natural?",
+        "options": [
+          "<ruby>私<rt>わたし</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るなり、<ruby>寝<rt>ね</rt></ruby>るつもりだ。",
+          "<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るなり、<ruby>寝<rt>ね</rt></ruby>なさい。",
+          "<ruby>彼<rt>かれ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ったなり、<ruby>寝<rt>ね</rt></ruby>てしまった。",
+          "<ruby>彼<rt>かれ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るなり、<ruby>寝<rt>ね</rt></ruby>てしまった。"
+        ],
+        "correctIndex": 3,
+        "explanation": "なり: someone else, a past event, V-る."
+      },
+      {
+        "id": "ya-ina-ya",
+        "prompt": "Complete: ドアが<ruby>開<rt>ひら</rt></ruby>くや＿＿、<ruby>子<rt>こ</rt></ruby>どもたちが<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>した。",
+        "options": [
+          "<ruby>否<rt>いな</rt></ruby>や",
+          "<ruby>否<rt>いな</rt></ruby>か",
+          "<ruby>否<rt>いな</rt></ruby>に",
+          "<ruby>否<rt>いな</rt></ruby>で"
+        ],
+        "correctIndex": 0,
+        "explanation": "No sooner than: や<ruby>否<rt>いな</rt></ruby>や."
+      },
+      {
+        "id": "ya-ina-ya-read",
+        "prompt": "Read: <ruby>新<rt>あたら</rt></ruby>しい<ruby>政策<rt>せいさく</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>されるや<ruby>否<rt>いな</rt></ruby>や、<ruby>激<rt>はげ</rt></ruby>しい<ruby>反応<rt>はんのう</rt></ruby>があった。",
+        "options": [
+          "The policy was announced after a long debate.",
+          "Nobody reacted to the new policy.",
+          "The new policy drew a fierce reaction as soon as it was announced.",
+          "The reaction came a year later."
+        ],
+        "correctIndex": 2,
+        "explanation": "や<ruby>否<rt>いな</rt></ruby>や: no sooner than."
+      },
+      {
+        "id": "sobakara",
+        "prompt": "Complete: <ruby>単語<rt>たんご</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>える＿＿<ruby>忘<rt>わす</rt></ruby>れてしまう。",
+        "options": [
+          "なり",
+          "や<ruby>否<rt>いな</rt></ruby>や",
+          "ものの",
+          "そばから"
+        ],
+        "correctIndex": 3,
+        "explanation": "Again and again: そばから."
+      },
+      {
+        "id": "sobakara-use",
+        "prompt": "Which use of そばから is natural?",
+        "options": [
+          "<ruby>昨日<rt>きのう</rt></ruby><ruby>一度<rt>いちど</rt></ruby>だけ、<ruby>片付<rt>かたづ</rt></ruby>けたそばから<ruby>散<rt>ち</rt></ruby>らかした。",
+          "<ruby>片付<rt>かたづ</rt></ruby>けたそばから、<ruby>子<rt>こ</rt></ruby>どもが<ruby>散<rt>ち</rt></ruby>らかす。",
+          "<ruby>片付<rt>かたづ</rt></ruby>けるそばから、<ruby>手伝<rt>てつだ</rt></ruby>ってください。",
+          "<ruby>片付<rt>かたづ</rt></ruby>けたそばから、きれいになった。"
+        ],
+        "correctIndex": 1,
+        "explanation": "そばから: a repeated, frustrating pattern."
+      },
+      {
+        "id": "kawakiri",
+        "prompt": "Complete: <ruby>東京<rt>とうきょう</rt></ruby>を＿＿、<ruby>全国<rt>ぜんこく</rt></ruby>でコンサートを<ruby>行<rt>おこな</rt></ruby>う。",
+        "options": [
+          "<ruby>皮切<rt>かわき</rt></ruby>りに",
+          "そばから",
+          "なり",
+          "や<ruby>否<rt>いな</rt></ruby>や"
+        ],
+        "correctIndex": 0,
+        "explanation": "Starting with: を<ruby>皮切<rt>かわき</rt></ruby>りに."
+      },
+      {
+        "id": "itaru-made",
+        "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どもからお<ruby>年寄<rt>としよ</rt></ruby>りに＿＿、みんなが<ruby>楽<rt>たの</rt></ruby>しめる。",
+        "options": [
+          "いたって",
+          "<ruby>皮切<rt>かわき</rt></ruby>りに",
+          "いたるまで",
+          "そばから"
+        ],
+        "correctIndex": 2,
+        "explanation": "Even down to: にいたるまで."
+      },
+      {
+        "id": "itatte",
+        "prompt": "Complete: <ruby>事故<rt>じこ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きるに＿＿、ようやく<ruby>対策<rt>たいさく</rt></ruby>が<ruby>取<rt>と</rt></ruby>られた。",
+        "options": [
+          "いたるまで",
+          "いたって",
+          "<ruby>皮切<rt>かわき</rt></ruby>りに",
+          "なり"
+        ],
+        "correctIndex": 1,
+        "explanation": "Only when it came to: にいたって."
+      },
+      {
+        "id": "kagiri-ni",
+        "prompt": "Complete: <ruby>今日<rt>きょう</rt></ruby>を＿＿、たばこをやめる。",
+        "options": [
+          "いたって",
+          "<ruby>皮切<rt>かわき</rt></ruby>りに",
+          "そばから",
+          "<ruby>限<rt>かぎ</rt></ruby>りに"
+        ],
+        "correctIndex": 3,
+        "explanation": "As of: を<ruby>限<rt>かぎ</rt></ruby>りに."
+      },
+      {
+        "id": "saigo-ni",
+        "prompt": "Read: その<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>に、<ruby>彼<rt>かれ</rt></ruby>かられんらくはない。",
+        "options": [
+          "His last letter arrived today.",
+          "He writes to me every week.",
+          "I haven't heard from him since that letter.",
+          "I sent him a final letter."
+        ],
+        "correctIndex": 2,
+        "explanation": "を<ruby>最後<rt>さいご</rt></ruby>に: since that last time."
+      },
+      {
+        "id": "vocab-taido",
+        "prompt": "Which word means \"attitude\"?",
+        "options": [
+          "<ruby>態度<rt>たいど</rt></ruby>",
+          "<ruby>状態<rt>じょうたい</rt></ruby>",
+          "<ruby>反応<rt>はんのう</rt></ruby>",
+          "<ruby>対策<rt>たいさく</rt></ruby>"
+        ],
+        "correctIndex": 0,
+        "explanation": "<ruby>態度<rt>たいど</rt></ruby>: attitude."
+      },
+      {
+        "id": "vocab-haiyuu",
+        "prompt": "Which word means \"actor\"?",
+        "options": [
+          "<ruby>演奏<rt>えんそう</rt></ruby>",
+          "<ruby>合唱<rt>がっしょう</rt></ruby>",
+          "<ruby>劇場<rt>げきじょう</rt></ruby>",
+          "<ruby>俳優<rt>はいゆう</rt></ruby>"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>俳優<rt>はいゆう</rt></ruby>: actor."
+      },
+      {
+        "id": "kanji-kyuuden",
+        "prompt": "How is 宮殿⁠ read?",
+        "options": [
+          "みやでん",
+          "きゅうでん",
+          "きゅうてん",
+          "ぐうでん"
+        ],
+        "correctIndex": 1,
+        "explanation": "宮殿⁠ is read きゅうでん."
+      },
+      {
+        "id": "kanji-ryougae",
+        "prompt": "How is 両替⁠ read?",
+        "options": [
+          "りょうたい",
+          "りょうかえ",
+          "りょうがえ",
+          "りょがえ"
+        ],
+        "correctIndex": 2,
+        "explanation": "両替⁠ is read りょうがえ."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n1-unit-2-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "kiwamarinai",
+        "prompt": "Complete: <ruby>敬語<rt>けいご</rt></ruby>も<ruby>使<rt>つか</rt></ruby>わずに<ruby>話<rt>はな</rt></ruby>すとは、<ruby>失礼<rt>しつれい</rt></ruby>＿＿。",
+        "options": [
+          "にいたるまで",
+          "<ruby>極<rt>きわ</rt></ruby>まりない",
+          "を<ruby>限<rt>かぎ</rt></ruby>りに",
+          "そばから"
+        ],
+        "correctIndex": 1,
+        "explanation": "Utterly: <ruby>極<rt>きわ</rt></ruby>まりない."
+      },
+      {
+        "id": "kiwamarinai-meaning",
+        "prompt": "What does <ruby>危険<rt>きけん</rt></ruby><ruby>極<rt>きわ</rt></ruby>まりない mean?",
+        "options": [
+          "not dangerous at all",
+          "dangerous in a limited way",
+          "no longer dangerous",
+          "extremely dangerous"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>極<rt>きわ</rt></ruby>まりない: utterly, despite the ない."
+      },
+      {
+        "id": "humble-visit",
+        "prompt": "Which is the humble verb for \"to visit\"?",
+        "options": [
+          "<ruby>伺<rt>うかが</rt></ruby>う",
+          "<ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がる",
+          "<ruby>拝<rt>おが</rt></ruby>む",
+          "<ruby>謝<rt>あやま</rt></ruby>る"
+        ],
+        "correctIndex": 0,
+        "explanation": "<ruby>伺<rt>うかが</rt></ruby>う: to visit, ask (humble)."
+      },
+      {
+        "id": "no-itari",
+        "prompt": "Complete: このような<ruby>賞<rt>しょう</rt></ruby>をいただき、<ruby>光栄<rt>こうえい</rt></ruby>の＿＿です。",
+        "options": [
+          "<ruby>極<rt>きわ</rt></ruby>まり",
+          "<ruby>限<rt>かぎ</rt></ruby>り",
+          "いたり",
+          "そば"
+        ],
+        "correctIndex": 2,
+        "explanation": "The height of: のいたり."
+      },
+      {
+        "id": "no-kiwami",
+        "prompt": "Complete: <ruby>一日<rt>いちにち</rt></ruby><ruby>中<rt>じゅう</rt></ruby><ruby>歩<rt>ある</rt></ruby>いて、<ruby>疲労<rt>ひろう</rt></ruby>の＿＿だった。",
+        "options": [
+          "いたって",
+          "<ruby>皮切<rt>かわき</rt></ruby>り",
+          "<ruby>限<rt>かぎ</rt></ruby>り",
+          "<ruby>極<rt>きわ</rt></ruby>み"
+        ],
+        "correctIndex": 3,
+        "explanation": "The utmost: の<ruby>極<rt>きわ</rt></ruby>み."
+      },
+      {
+        "id": "ni-taenai",
+        "prompt": "Complete: その<ruby>事故<rt>じこ</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>は<ruby>見<rt>み</rt></ruby>るに＿＿。",
+        "options": [
+          "<ruby>極<rt>きわ</rt></ruby>まりない",
+          "たえない",
+          "いたる",
+          "<ruby>限<rt>かぎ</rt></ruby>る"
+        ],
+        "correctIndex": 1,
+        "explanation": "Unbearable to see: <ruby>見<rt>み</rt></ruby>るにたえない."
+      },
+      {
+        "id": "kansha-ni-taenai",
+        "prompt": "Read: <ruby>皆様<rt>みなさま</rt></ruby>のご<ruby>協力<rt>きょうりょく</rt></ruby>に、<ruby>感謝<rt>かんしゃ</rt></ruby>にたえません。",
+        "options": [
+          "I'm deeply grateful for your help.",
+          "I can't accept your help.",
+          "Your help was unbearable.",
+          "I don't need your help."
+        ],
+        "correctIndex": 0,
+        "explanation": "<ruby>感謝<rt>かんしゃ</rt></ruby>にたえない: deeply grateful."
+      },
+      {
+        "id": "ni-taeru",
+        "prompt": "What does <ruby>読<rt>よ</rt></ruby>むにたえる mean?",
+        "options": [
+          "too painful to read",
+          "impossible to read",
+          "worth reading",
+          "already read"
+        ],
+        "correctIndex": 2,
+        "explanation": "にたえる: worth."
+      },
+      {
+        "id": "to-ittara-nai",
+        "prompt": "Complete: <ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>寒<rt>さむ</rt></ruby>さと＿＿。",
+        "options": [
+          "たえない",
+          "いったらない",
+          "<ruby>極<rt>きわ</rt></ruby>まりない",
+          "いたりだ"
+        ],
+        "correctIndex": 1,
+        "explanation": "Indescribably: といったらない."
+      },
+      {
+        "id": "arya-shinai",
+        "prompt": "Complete: となりの<ruby>工事<rt>こうじ</rt></ruby>がうるさいといったら＿＿。",
+        "options": [
+          "いたりだ",
+          "たえない",
+          "<ruby>限<rt>かぎ</rt></ruby>りだ",
+          "ありゃしない"
+        ],
+        "correctIndex": 3,
+        "explanation": "Stronger complaint: といったらありゃしない."
+      },
+      {
+        "id": "todomarazu",
+        "prompt": "Complete: このアニメは<ruby>国内<rt>こくない</rt></ruby>に＿＿、<ruby>海外<rt>かいがい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>がある。",
+        "options": [
+          "たえず",
+          "いたらず",
+          "とどまらず",
+          "<ruby>限<rt>かぎ</rt></ruby>りに"
+        ],
+        "correctIndex": 2,
+        "explanation": "Not limited to: にとどまらず."
+      },
+      {
+        "id": "nominarazu",
+        "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>の＿＿、<ruby>欧米<rt>おうべい</rt></ruby>でも<ruby>知<rt>し</rt></ruby>られている。",
+        "options": [
+          "みならず",
+          "いたり",
+          "<ruby>極<rt>きわ</rt></ruby>み",
+          "そばから"
+        ],
+        "correctIndex": 0,
+        "explanation": "Not only (formal): のみならず."
+      },
+      {
+        "id": "vocab-rieki",
+        "prompt": "Which word means \"profit\"?",
+        "options": [
+          "<ruby>成績<rt>せいせき</rt></ruby>",
+          "<ruby>功績<rt>こうせき</rt></ruby>",
+          "<ruby>上級<rt>じょうきゅう</rt></ruby>",
+          "<ruby>利益<rt>りえき</rt></ruby>"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>利益<rt>りえき</rt></ruby>: profit."
+      },
+      {
+        "id": "vocab-jishin",
+        "prompt": "Which word means \"earthquake\"?",
+        "options": [
+          "<ruby>湿度<rt>しつど</rt></ruby>",
+          "<ruby>地震<rt>じしん</rt></ruby>",
+          "<ruby>乾燥<rt>かんそう</rt></ruby>",
+          "<ruby>冷凍<rt>れいとう</rt></ruby>"
+        ],
+        "correctIndex": 1,
+        "explanation": "<ruby>地震<rt>じしん</rt></ruby>: earthquake."
+      },
+      {
+        "id": "kanji-haiken",
+        "prompt": "How is 拝見⁠ read?",
+        "options": [
+          "おがみけん",
+          "はいみ",
+          "はいけん",
+          "ばいけん"
+        ],
+        "correctIndex": 2,
+        "explanation": "拝見⁠ is read はいけん."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n1-unit-3-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "to-areba",
+        "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どものためと＿＿、どんな<ruby>苦労<rt>くろう</rt></ruby>もいとわない。",
+        "options": [
+          "あっては",
+          "あれば",
+          "いったら",
+          "とどまらず"
+        ],
+        "correctIndex": 1,
+        "explanation": "If it's for: とあれば."
+      },
+      {
+        "id": "to-atte-wa",
+        "prompt": "Complete: <ruby>先生<rt>せんせい</rt></ruby>に<ruby>頼<rt>たの</rt></ruby>まれたと＿＿、<ruby>断<rt>ことわ</rt></ruby>れない。",
+        "options": [
+          "あれば",
+          "なれば",
+          "すれば",
+          "あっては"
+        ],
+        "correctIndex": 3,
+        "explanation": "If it comes to that: とあっては."
+      },
+      {
+        "id": "nakushite-wa",
+        "prompt": "Complete: <ruby>皆<rt>みな</rt></ruby>さんの<ruby>協力<rt>きょうりょく</rt></ruby>＿＿、<ruby>成功<rt>せいこう</rt></ruby>できなかった。",
+        "options": [
+          "なくしては",
+          "とあれば",
+          "とあっては",
+          "にとどまらず"
+        ],
+        "correctIndex": 0,
+        "explanation": "Without … impossible: なくしては."
+      },
+      {
+        "id": "nashi-ni",
+        "prompt": "Complete: <ruby>断<rt>ことわ</rt></ruby>り＿＿<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>らないでください。",
+        "options": [
+          "とあれば",
+          "なくしては",
+          "なしに",
+          "<ruby>極<rt>きわ</rt></ruby>まりない"
+        ],
+        "correctIndex": 2,
+        "explanation": "Without doing: なしに."
+      },
+      {
+        "id": "nai-koto-ni-wa",
+        "prompt": "Complete: <ruby>実際<rt>じっさい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>ってみない＿＿、<ruby>良<rt>よ</rt></ruby>さは<ruby>分<rt>わ</rt></ruby>からない。",
+        "options": [
+          "とあれば",
+          "なくしては",
+          "なしに",
+          "ことには"
+        ],
+        "correctIndex": 3,
+        "explanation": "Not until: ないことには."
+      },
+      {
+        "id": "nai-koto-ni-wa-end",
+        "prompt": "Which ending fits <ruby>検査<rt>けんさ</rt></ruby>をしないことには…?",
+        "options": [
+          "<ruby>原因<rt>げんいん</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かった。",
+          "<ruby>原因<rt>げんいん</rt></ruby>は<ruby>分<rt>わ</rt></ruby>からない。",
+          "<ruby>検査<rt>けんさ</rt></ruby>しよう。",
+          "<ruby>原因<rt>げんいん</rt></ruby>はすぐ<ruby>分<rt>わ</rt></ruby>かる。"
+        ],
+        "correctIndex": 1,
+        "explanation": "ないことには + negative."
+      },
+      {
+        "id": "you-ga",
+        "prompt": "Complete: だれが<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>お＿＿、<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>道<rt>みち</rt></ruby>を<ruby>行<rt>い</rt></ruby>く。",
+        "options": [
+          "うが",
+          "うにも",
+          "うとも<ruby>思<rt>おも</rt></ruby>わず",
+          "うなら"
+        ],
+        "correctIndex": 0,
+        "explanation": "Whatever: 〜ようが."
+      },
+      {
+        "id": "mai-ga",
+        "prompt": "Complete: <ruby>行<rt>い</rt></ruby>こうが<ruby>行<rt>い</rt></ruby>く＿＿、あなたの<ruby>自由<rt>じゆう</rt></ruby>だ。",
+        "options": [
+          "ないが",
+          "ようが",
+          "まいが",
+          "まいに"
+        ],
+        "correctIndex": 2,
+        "explanation": "Whether or not: 〜ようが〜まいが."
+      },
+      {
+        "id": "karou-ga",
+        "prompt": "What is the ようが form of <ruby>高<rt>たか</rt></ruby>い?",
+        "options": [
+          "<ruby>高<rt>たか</rt></ruby>いようが",
+          "<ruby>高<rt>たか</rt></ruby>かろうが",
+          "<ruby>高<rt>たか</rt></ruby>くようが",
+          "<ruby>高<rt>たか</rt></ruby>いだろうが"
+        ],
+        "correctIndex": 1,
+        "explanation": "い-adj: 〜かろうが."
+      },
+      {
+        "id": "mono-to-suru",
+        "prompt": "Complete: <ruby>提出<rt>ていしゅつ</rt></ruby>がない<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>辞退<rt>じたい</rt></ruby>した＿＿。",
+        "options": [
+          "ことには",
+          "とあれば",
+          "なしに",
+          "ものとする"
+        ],
+        "correctIndex": 3,
+        "explanation": "Shall be taken as: ものとする."
+      },
+      {
+        "id": "mono-to-omowareru",
+        "prompt": "Read: <ruby>事故<rt>じこ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>によるものと<ruby>見<rt>み</rt></ruby>られている。",
+        "options": [
+          "Snow had nothing to do with it.",
+          "Nobody knows anything about the accident.",
+          "The accident is believed to have been caused by snow.",
+          "It snowed after the accident."
+        ],
+        "correctIndex": 2,
+        "explanation": "ものと<ruby>見<rt>み</rt></ruby>られる: is believed."
+      },
+      {
+        "id": "vocab-hoshou",
+        "prompt": "Which word means \"guarantee\"?",
+        "options": [
+          "<ruby>保証<rt>ほしょう</rt></ruby>",
+          "<ruby>証明<rt>しょうめい</rt></ruby>",
+          "<ruby>予測<rt>よそく</rt></ruby>",
+          "<ruby>目標<rt>もくひょう</rt></ruby>"
+        ],
+        "correctIndex": 0,
+        "explanation": "<ruby>保証<rt>ほしょう</rt></ruby>: guarantee."
+      },
+      {
+        "id": "vocab-hyouban",
+        "prompt": "Which word means \"reputation\"?",
+        "options": [
+          "<ruby>批判<rt>ひはん</rt></ruby>",
+          "<ruby>評論<rt>ひょうろん</rt></ruby>",
+          "<ruby>宣伝<rt>せんでん</rt></ruby>",
+          "<ruby>評判<rt>ひょうばん</rt></ruby>"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>評判<rt>ひょうばん</rt></ruby>: reputation."
+      },
+      {
+        "id": "kanji-yobou",
+        "prompt": "How is 予防⁠ read?",
+        "options": [
+          "よほう",
+          "よぼう",
+          "よぼ",
+          "ようぼう"
+        ],
+        "correctIndex": 1,
+        "explanation": "予防⁠ is read よぼう."
+      },
+      {
+        "id": "kanji-kenpou",
+        "prompt": "How is 憲法⁠ read?",
+        "options": [
+          "けんほう",
+          "けほう",
+          "けんぽう",
+          "げんぽう"
+        ],
+        "correctIndex": 2,
+        "explanation": "憲法⁠ is read けんぽう."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n1-unit-4-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "to-atte",
+        "prompt": "Complete: <ruby>連休<rt>れんきゅう</rt></ruby>と＿＿、<ruby>駅<rt>えき</rt></ruby>は<ruby>人<rt>ひと</rt></ruby>で<ruby>混<rt>こ</rt></ruby>み<ruby>合<rt>あ</rt></ruby>っていた。",
+        "options": [
+          "あれば",
+          "あって",
+          "あっては",
+          "いえば"
+        ],
+        "correctIndex": 1,
+        "explanation": "Because it is: とあって."
+      },
+      {
+        "id": "to-atte-second",
+        "prompt": "Which second part fits とあって?",
+        "options": [
+          "<ruby>列<rt>れつ</rt></ruby>にならんでください。",
+          "<ruby>列<rt>れつ</rt></ruby>にならびたい。",
+          "<ruby>列<rt>れつ</rt></ruby>にならぼう。",
+          "<ruby>長<rt>なが</rt></ruby>い<ruby>列<rt>れつ</rt></ruby>ができた。"
+        ],
+        "correctIndex": 3,
+        "explanation": "とあって is followed by an observed fact, not a request or wish."
+      },
+      {
+        "id": "yue-ni",
+        "prompt": "Complete: <ruby>資源<rt>しげん</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない＿＿、この<ruby>国<rt>くに</rt></ruby>は<ruby>輸入<rt>ゆにゅう</rt></ruby>に<ruby>頼<rt>たよ</rt></ruby>っている。",
+        "options": [
+          "ゆえに",
+          "とあれば",
+          "ないことには",
+          "ものとする"
+        ],
+        "correctIndex": 0,
+        "explanation": "Because (formal): ゆえに."
+      },
+      {
+        "id": "ga-yue-ni",
+        "prompt": "Complete: <ruby>自由<rt>じゆう</rt></ruby>である＿＿ゆえに、<ruby>責任<rt>せきにん</rt></ruby>も<ruby>大<rt>おお</rt></ruby>きい。",
+        "options": [
+          "を",
+          "で",
+          "が",
+          "に"
+        ],
+        "correctIndex": 2,
+        "explanation": "である + がゆえに."
+      },
+      {
+        "id": "sore-yue",
+        "prompt": "Which word starts a sentence meaning \"therefore\"?",
+        "options": [
+          "それとも",
+          "それなのに",
+          "それでも",
+          "それゆえ"
+        ],
+        "correctIndex": 3,
+        "explanation": "それゆえ: therefore."
+      },
+      {
+        "id": "ba-koso",
+        "prompt": "Complete: あなたのことを<ruby>思<rt>おも</rt></ruby>え＿＿、<ruby>厳<rt>きび</rt></ruby>しく<ruby>言<rt>い</rt></ruby>うのです。",
+        "options": [
+          "ゆえに",
+          "ばこそ",
+          "とあって",
+          "ことには"
+        ],
+        "correctIndex": 1,
+        "explanation": "Precisely because: ばこそ."
+      },
+      {
+        "id": "de-areba-koso",
+        "prompt": "What is the ばこそ form of <ruby>健康<rt>けんこう</rt></ruby>だ?",
+        "options": [
+          "<ruby>健康<rt>けんこう</rt></ruby>であればこそ",
+          "<ruby>健康<rt>けんこう</rt></ruby>ならばこそ",
+          "<ruby>健康<rt>けんこう</rt></ruby>だればこそ",
+          "<ruby>健康<rt>けんこう</rt></ruby>でばこそ"
+        ],
+        "correctIndex": 0,
+        "explanation": "N / な-adj + であればこそ."
+      },
+      {
+        "id": "temae",
+        "prompt": "Complete: やると<ruby>言<rt>い</rt></ruby>った＿＿、<ruby>途中<rt>とちゅう</rt></ruby>でやめるわけにはいかない。",
+        "options": [
+          "ばこそ",
+          "ゆえ",
+          "てまえ",
+          "とあって"
+        ],
+        "correctIndex": 2,
+        "explanation": "Since I said: <ruby>手前<rt>てまえ</rt></ruby>."
+      },
+      {
+        "id": "temae-read",
+        "prompt": "Read: <ruby>班長<rt>はんちょう</rt></ruby>である<ruby>手前<rt>てまえ</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>に<ruby>来<rt>こ</rt></ruby>なければならない。",
+        "options": [
+          "The team leader arrives last.",
+          "As team leader, I have to arrive first.",
+          "I don't want to be team leader.",
+          "Anyone can arrive first."
+        ],
+        "correctIndex": 1,
+        "explanation": "<ruby>手前<rt>てまえ</rt></ruby>: given one's position."
+      },
+      {
+        "id": "kakotsukete",
+        "prompt": "Complete: <ruby>出張<rt>しゅっちょう</rt></ruby>に＿＿、<ruby>京都<rt>きょうと</rt></ruby>を<ruby>観光<rt>かんこう</rt></ruby>した。",
+        "options": [
+          "いいことに",
+          "ゆえに",
+          "てまえ",
+          "かこつけて"
+        ],
+        "correctIndex": 3,
+        "explanation": "Using as an excuse: にかこつけて."
+      },
+      {
+        "id": "ii-koto-ni",
+        "prompt": "Complete: <ruby>先生<rt>せんせい</rt></ruby>がいないのを＿＿、<ruby>生徒<rt>せいと</rt></ruby>たちはさわいだ。",
+        "options": [
+          "かこつけて",
+          "ばこそ",
+          "いいことに",
+          "とあって"
+        ],
+        "correctIndex": 2,
+        "explanation": "Taking advantage of: をいいことに."
+      },
+      {
+        "id": "vocab-mezurashii",
+        "prompt": "Which word means \"rare\"?",
+        "options": [
+          "<ruby>珍<rt>めずら</rt></ruby>しい",
+          "<ruby>神聖<rt>しんせい</rt></ruby>な",
+          "<ruby>大群<rt>たいぐん</rt></ruby>の",
+          "<ruby>宗教<rt>しゅうきょう</rt></ruby>の"
+        ],
+        "correctIndex": 0,
+        "explanation": "<ruby>珍<rt>めずら</rt></ruby>しい: rare."
+      },
+      {
+        "id": "vocab-kakaku",
+        "prompt": "Which word means \"price\"?",
+        "options": [
+          "<ruby>金額<rt>きんがく</rt></ruby>",
+          "<ruby>税金<rt>ぜいきん</rt></ruby>",
+          "<ruby>販売<rt>はんばい</rt></ruby>",
+          "<ruby>価格<rt>かかく</rt></ruby>"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>価格<rt>かかく</rt></ruby>: price."
+      },
+      {
+        "id": "kanji-kokki",
+        "prompt": "How is 国旗⁠ read?",
+        "options": [
+          "こくき",
+          "こっき",
+          "くにはた",
+          "こっきょう"
+        ],
+        "correctIndex": 1,
+        "explanation": "国旗⁠ is read こっき."
+      },
+      {
+        "id": "kanji-kaizen",
+        "prompt": "How is 改善⁠ read?",
+        "options": [
+          "かいせん",
+          "がいぜん",
+          "かいぜん",
+          "かいぜ"
+        ],
+        "correctIndex": 2,
+        "explanation": "改善⁠ is read かいぜん."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n1-unit-5-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "ni-atai-suru",
+        "prompt": "Complete: この<ruby>映画<rt>えいが</rt></ruby>は<ruby>一見<rt>いっけん</rt></ruby>に＿＿。",
+        "options": [
+          "たりない",
+          "あたいする",
+          "かぎる",
+          "すぎない"
+        ],
+        "correctIndex": 1,
+        "explanation": "Worth: に<ruby>値<rt>あたい</rt></ruby>する."
+      },
+      {
+        "id": "ni-taru",
+        "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>信頼<rt>しんらい</rt></ruby>するに＿＿<ruby>人物<rt>じんぶつ</rt></ruby>だ。",
+        "options": [
+          "あたい",
+          "かぎる",
+          "すぎる",
+          "たる"
+        ],
+        "correctIndex": 3,
+        "explanation": "Worthy of: に<ruby>足<rt>た</rt></ruby>る."
+      },
+      {
+        "id": "toru-ni-taranai",
+        "prompt": "What does <ruby>取<rt>と</rt></ruby>るに<ruby>足<rt>た</rt></ruby>りない mean?",
+        "options": [
+          "trivial, not worth bothering about",
+          "very important",
+          "easy to take",
+          "impossible to reach"
+        ],
+        "correctIndex": 0,
+        "explanation": "<ruby>取<rt>と</rt></ruby>るに<ruby>足<rt>た</rt></ruby>りない: trivial."
+      },
+      {
+        "id": "made-mo-nai",
+        "prompt": "Complete: そんな<ruby>簡単<rt>かんたん</rt></ruby>なこと、<ruby>説明<rt>せつめい</rt></ruby>する＿＿。",
+        "options": [
+          "に<ruby>値<rt>あたい</rt></ruby>する",
+          "に<ruby>足<rt>た</rt></ruby>る",
+          "までもない",
+          "とあって"
+        ],
+        "correctIndex": 2,
+        "explanation": "No need to: までもない."
+      },
+      {
+        "id": "made-mo-naku",
+        "prompt": "Complete: <ruby>言<rt>い</rt></ruby>う＿＿、<ruby>健康<rt>けんこう</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+        "options": [
+          "までもない",
+          "ばこそ",
+          "にかこつけて",
+          "までもなく"
+        ],
+        "correctIndex": 3,
+        "explanation": "Mid-sentence: までもなく."
+      },
+      {
+        "id": "rashikaranu",
+        "prompt": "Complete: <ruby>先生<rt>せんせい</rt></ruby>＿＿<ruby>言葉<rt>ことば</rt></ruby>に、<ruby>生徒<rt>せいと</rt></ruby>たちはおどろいた。",
+        "options": [
+          "にふさわしい",
+          "らしからぬ",
+          "までもない",
+          "に<ruby>値<rt>あたい</rt></ruby>する"
+        ],
+        "correctIndex": 1,
+        "explanation": "Unbecoming of: らしからぬ."
+      },
+      {
+        "id": "fusawashii",
+        "prompt": "Complete: <ruby>結婚式<rt>けっこんしき</rt></ruby>に＿＿<ruby>服装<rt>ふくそう</rt></ruby>で<ruby>来<rt>き</rt></ruby>てください。",
+        "options": [
+          "ふさわしい",
+          "らしからぬ",
+          "かぎる",
+          "たりない"
+        ],
+        "correctIndex": 0,
+        "explanation": "Befitting: にふさわしい."
+      },
+      {
+        "id": "tomo-arou",
+        "prompt": "Complete: <ruby>医者<rt>いしゃ</rt></ruby>とも＿＿<ruby>者<rt>もの</rt></ruby>が、<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えるなんて。",
+        "options": [
+          "ある",
+          "あれ",
+          "あろう",
+          "あって"
+        ],
+        "correctIndex": 2,
+        "explanation": "Someone of such standing: ともあろう."
+      },
+      {
+        "id": "taru",
+        "prompt": "Complete: <ruby>教師<rt>きょうし</rt></ruby>＿＿<ruby>者<rt>もの</rt></ruby>、<ruby>生徒<rt>せいと</rt></ruby>の<ruby>手本<rt>てほん</rt></ruby>でなければならない。",
+        "options": [
+          "らしからぬ",
+          "たる",
+          "ともあろう",
+          "にふさわしい"
+        ],
+        "correctIndex": 1,
+        "explanation": "One who is: たる."
+      },
+      {
+        "id": "kinjienai",
+        "prompt": "Complete: <ruby>事故<rt>じこ</rt></ruby>の<ruby>知<rt>し</rt></ruby>らせに、おどろきを＿＿。",
+        "options": [
+          "ないではすまない",
+          "までもない",
+          "ふさわしい",
+          "きんじえない"
+        ],
+        "correctIndex": 3,
+        "explanation": "Cannot help feeling: を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない."
+      },
+      {
+        "id": "naide-wa-sumanai",
+        "prompt": "Complete: <ruby>人<rt>ひと</rt></ruby>を<ruby>傷<rt>きず</rt></ruby>つけたのだから、<ruby>謝<rt>あやま</rt></ruby>らないでは＿＿。",
+        "options": [
+          "いられない",
+          "おかない",
+          "すまない",
+          "ならない"
+        ],
+        "correctIndex": 2,
+        "explanation": "Will have to: ないではすまない."
+      },
+      {
+        "id": "vocab-fukyou",
+        "prompt": "Which word means \"recession\"?",
+        "options": [
+          "<ruby>不況<rt>ふきょう</rt></ruby>",
+          "<ruby>状況<rt>じょうきょう</rt></ruby>",
+          "<ruby>上昇<rt>じょうしょう</rt></ruby>",
+          "<ruby>総合<rt>そうごう</rt></ruby>"
+        ],
+        "correctIndex": 0,
+        "explanation": "<ruby>不況<rt>ふきょう</rt></ruby>: recession."
+      },
+      {
+        "id": "vocab-kinu",
+        "prompt": "Which word means \"silk\"?",
+        "options": [
+          "<ruby>木綿<rt>もめん</rt></ruby>",
+          "<ruby>革<rt>かわ</rt></ruby>",
+          "<ruby>布<rt>ぬの</rt></ruby>",
+          "<ruby>絹<rt>きぬ</rt></ruby>"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>絹<rt>きぬ</rt></ruby>: silk."
+      },
+      {
+        "id": "kanji-yokujitsu",
+        "prompt": "How is 翌日⁠ read?",
+        "options": [
+          "よくにち",
+          "よくじつ",
+          "よくび",
+          "あすじつ"
+        ],
+        "correctIndex": 1,
+        "explanation": "翌日⁠ is read よくじつ."
+      },
+      {
+        "id": "kanji-bengoshi",
+        "prompt": "How is 弁護士⁠ read?",
+        "options": [
+          "べんごうし",
+          "べんごじ",
+          "べんごし",
+          "へんごし"
+        ],
+        "correctIndex": 2,
+        "explanation": "弁護士⁠ is read べんごし."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n1-unit-6-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "katawara",
+        "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く＿＿、はたけを<ruby>耕<rt>たがや</rt></ruby>している。",
+        "options": [
+          "がてら",
+          "かたわら",
+          "までもなく",
+          "らしからぬ"
+        ],
+        "correctIndex": 1,
+        "explanation": "Alongside (a job): かたわら."
+      },
+      {
+        "id": "gatera",
+        "prompt": "Complete: <ruby>散歩<rt>さんぽ</rt></ruby>＿＿、<ruby>桜<rt>さくら</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+        "options": [
+          "かたわら",
+          "たる",
+          "ゆえ",
+          "がてら"
+        ],
+        "correctIndex": 3,
+        "explanation": "While, combining: がてら."
+      },
+      {
+        "id": "zujimai",
+        "prompt": "Complete: <ruby>混<rt>こ</rt></ruby>んでいて<ruby>食<rt>た</rt></ruby>べ＿＿だった。",
+        "options": [
+          "ずじまい",
+          "ことなく",
+          "がてら",
+          "かたわら"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ended up never: ずじまい."
+      },
+      {
+        "id": "sezujimai",
+        "prompt": "What is the ずじまい form of れんらくする?",
+        "options": [
+          "れんらくしずじまい",
+          "れんらくするずじまい",
+          "れんらくせずじまい",
+          "れんらくさずじまい"
+        ],
+        "correctIndex": 2,
+        "explanation": "する becomes せず."
+      },
+      {
+        "id": "koto-naku",
+        "prompt": "Complete: <ruby>一日<rt>いちにち</rt></ruby>も<ruby>休<rt>やす</rt></ruby>む＿＿<ruby>働<rt>はたら</rt></ruby>いた。",
+        "options": [
+          "ずじまい",
+          "がてら",
+          "までもない",
+          "ことなく"
+        ],
+        "correctIndex": 3,
+        "explanation": "Without: ことなく."
+      },
+      {
+        "id": "nari-ni",
+        "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>ども＿＿、いっしょうけんめい<ruby>考<rt>かんが</rt></ruby>えたのだろう。",
+        "options": [
+          "ながらに",
+          "なりに",
+          "ずじまい",
+          "がてら"
+        ],
+        "correctIndex": 1,
+        "explanation": "In one's own way: なりに."
+      },
+      {
+        "id": "nagara-ni",
+        "prompt": "Complete: <ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>涙<rt>なみだ</rt></ruby>＿＿<ruby>事故<rt>じこ</rt></ruby>のことを<ruby>語<rt>かた</rt></ruby>った。",
+        "options": [
+          "ながらに",
+          "なりに",
+          "ことなく",
+          "かたわら"
+        ],
+        "correctIndex": 0,
+        "explanation": "In tears: <ruby>涙<rt>なみだ</rt></ruby>ながらに."
+      },
+      {
+        "id": "mamire",
+        "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どもたちは<ruby>泥<rt>どろ</rt></ruby>＿＿になって<ruby>遊<rt>あそ</rt></ruby>んだ。",
+        "options": [
+          "ずくめ",
+          "なりに",
+          "まみれ",
+          "ながら"
+        ],
+        "correctIndex": 2,
+        "explanation": "Covered in: まみれ."
+      },
+      {
+        "id": "zukume",
+        "prompt": "Complete: <ruby>今日<rt>きょう</rt></ruby>はいいこと＿＿の<ruby>一日<rt>いちにち</rt></ruby>だった。",
+        "options": [
+          "まみれ",
+          "ずくめ",
+          "ずじまい",
+          "がてら"
+        ],
+        "correctIndex": 1,
+        "explanation": "Full of: ずくめ."
+      },
+      {
+        "id": "to-bakari-ni",
+        "prompt": "Complete: <ruby>犬<rt>いぬ</rt></ruby>は「<ruby>散歩<rt>さんぽ</rt></ruby>に<ruby>行<rt>い</rt></ruby>こう」と＿＿、しっぽをふった。",
+        "options": [
+          "ともなく",
+          "なりに",
+          "まみれ",
+          "ばかりに"
+        ],
+        "correctIndex": 3,
+        "explanation": "As if to say: とばかりに."
+      },
+      {
+        "id": "tomo-naku",
+        "prompt": "Complete: <ruby>見<rt>み</rt></ruby>る＿＿<ruby>窓<rt>まど</rt></ruby>の<ruby>外<rt>そと</rt></ruby>を<ruby>見<rt>み</rt></ruby>ていた。",
+        "options": [
+          "とばかりに",
+          "ずくめ",
+          "ともなく",
+          "がてら"
+        ],
+        "correctIndex": 2,
+        "explanation": "Without meaning to: ともなく."
+      },
+      {
+        "id": "vocab-daizu",
+        "prompt": "Which word means \"soybean\"?",
+        "options": [
+          "<ruby>大豆<rt>だいず</rt></ruby>",
+          "<ruby>穀物<rt>こくもつ</rt></ruby>",
+          "<ruby>米粒<rt>こめつぶ</rt></ruby>",
+          "<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>"
+        ],
+        "correctIndex": 0,
+        "explanation": "<ruby>大豆<rt>だいず</rt></ruby>: soybean."
+      },
+      {
+        "id": "vocab-dorobou",
+        "prompt": "Which word means \"thief\"?",
+        "options": [
+          "<ruby>洗濯<rt>せんたく</rt></ruby>",
+          "さしみ",
+          "<ruby>感触<rt>かんしょく</rt></ruby>",
+          "<ruby>泥棒<rt>どろぼう</rt></ruby>"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>泥棒<rt>どろぼう</rt></ruby>: thief."
+      },
+      {
+        "id": "kanji-tatami",
+        "prompt": "How is 畳⁠ read?",
+        "options": [
+          "ゆか",
+          "たたみ",
+          "つくえ",
+          "まい"
+        ],
+        "correctIndex": 1,
+        "explanation": "畳⁠ is read たたみ."
+      },
+      {
+        "id": "kanji-sentaku",
+        "prompt": "How is 洗濯⁠ read?",
+        "options": [
+          "せんだく",
+          "せんやく",
+          "せんたく",
+          "あらたく"
+        ],
+        "correctIndex": 2,
+        "explanation": "洗濯⁠ is read せんたく."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n1-unit-7-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "naradewa",
+        "prompt": "Complete: これは<ruby>京都<rt>きょうと</rt></ruby>＿＿の<ruby>和菓子<rt>わがし</rt></ruby>だ。",
+        "options": [
+          "をおいて",
+          "ならでは",
+          "まみれ",
+          "ずくめ"
+        ],
+        "correctIndex": 1,
+        "explanation": "Unique to: ならでは."
+      },
+      {
+        "id": "wo-oite",
+        "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>を＿＿<ruby>他<rt>ほか</rt></ruby>にいない。",
+        "options": [
+          "ならでは",
+          "かぎって",
+          "めぐって",
+          "おいて"
+        ],
+        "correctIndex": 3,
+        "explanation": "No one but: をおいて<ruby>他<rt>ほか</rt></ruby>にいない."
+      },
+      {
+        "id": "ni-hoka-naranai",
+        "prompt": "Complete: <ruby>成功<rt>せいこう</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>に＿＿。",
+        "options": [
+          "ほかならない",
+          "ならでは",
+          "おいて",
+          "かぎらない"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nothing other than: にほかならない."
+      },
+      {
+        "id": "kara-ni-hoka",
+        "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>が<ruby>勝<rt>か</rt></ruby>てたのは、<ruby>練習<rt>れんしゅう</rt></ruby>した＿＿にほかならない。",
+        "options": [
+          "ので",
+          "ため",
+          "から",
+          "ても"
+        ],
+        "correctIndex": 2,
+        "explanation": "Precisely because: からにほかならない."
+      },
+      {
+        "id": "taritomo",
+        "prompt": "Complete: <ruby>一日<rt>いちにち</rt></ruby>＿＿<ruby>練習<rt>れんしゅう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んだことはない。",
+        "options": [
+          "ならでは",
+          "にほかならない",
+          "をおいて",
+          "たりとも"
+        ],
+        "correctIndex": 3,
+        "explanation": "Not even one: たりとも."
+      },
+      {
+        "id": "taritomo-end",
+        "prompt": "Which ending fits <ruby>一円<rt>いちえん</rt></ruby>たりとも…?",
+        "options": [
+          "むだにしよう。",
+          "むだにはできない。",
+          "むだにしてもいい。",
+          "たくさん<ruby>使<rt>つか</rt></ruby>おう。"
+        ],
+        "correctIndex": 1,
+        "explanation": "たりとも + negative."
+      },
+      {
+        "id": "wa-oroka",
+        "prompt": "Complete: <ruby>泳<rt>およ</rt></ruby>ぐことは＿＿、<ruby>水<rt>みず</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ることもできない。",
+        "options": [
+          "おろか",
+          "さることながら",
+          "たりとも",
+          "ならでは"
+        ],
+        "correctIndex": 0,
+        "explanation": "Let alone: はおろか."
+      },
+      {
+        "id": "saru-koto-nagara",
+        "prompt": "Complete: この<ruby>店<rt>みせ</rt></ruby>は<ruby>味<rt>あじ</rt></ruby>も＿＿、<ruby>景色<rt>けしき</rt></ruby>がすばらしい。",
+        "options": [
+          "おろか",
+          "たりとも",
+          "さることながら",
+          "ほかならない"
+        ],
+        "correctIndex": 2,
+        "explanation": "Not only, but also: もさることながら."
+      },
+      {
+        "id": "ni-shite",
+        "prompt": "Complete: <ruby>祖母<rt>そぼ</rt></ruby>は<ruby>八十歳<rt>はちじゅっさい</rt></ruby>＿＿、<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入学<rt>にゅうがく</rt></ruby>した。",
+        "options": [
+          "はおろか",
+          "にして",
+          "たりとも",
+          "ならでは"
+        ],
+        "correctIndex": 1,
+        "explanation": "At the age of: にして."
+      },
+      {
+        "id": "ni-shite-hajimete",
+        "prompt": "Complete: <ruby>四十歳<rt>よんじゅっさい</rt></ruby>にして＿＿、<ruby>親<rt>おや</rt></ruby>の<ruby>苦労<rt>くろう</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かった。",
+        "options": [
+          "ばかり",
+          "だけ",
+          "まで",
+          "<ruby>初<rt>はじ</rt></ruby>めて"
+        ],
+        "correctIndex": 3,
+        "explanation": "Not until: にして<ruby>初<rt>はじ</rt></ruby>めて."
+      },
+      {
+        "id": "ni-shite-read",
+        "prompt": "Read: この<ruby>問題<rt>もんだい</rt></ruby>は、<ruby>専門家<rt>せんもんか</rt></ruby>にして<ruby>解<rt>と</rt></ruby>けなかった。",
+        "options": [
+          "Only the experts solved it.",
+          "It was easy for experts.",
+          "Even the experts couldn't solve it.",
+          "No experts were asked."
+        ],
+        "correctIndex": 2,
+        "explanation": "にして: even for."
+      },
+      {
+        "id": "vocab-tebukuro",
+        "prompt": "Which word means \"gloves\"?",
+        "options": [
+          "<ruby>手袋<rt>てぶくろ</rt></ruby>",
+          "<ruby>水筒<rt>すいとう</rt></ruby>",
+          "<ruby>香水<rt>こうすい</rt></ruby>",
+          "<ruby>花瓶<rt>かびん</rt></ruby>"
+        ],
+        "correctIndex": 0,
+        "explanation": "<ruby>手袋<rt>てぶくろ</rt></ruby>: gloves."
+      },
+      {
+        "id": "vocab-manchou",
+        "prompt": "Which word means \"high tide\"?",
+        "options": [
+          "<ruby>温泉<rt>おんせん</rt></ruby>",
+          "<ruby>運河<rt>うんが</rt></ruby>",
+          "<ruby>血液<rt>けつえき</rt></ruby>",
+          "<ruby>満潮<rt>まんちょう</rt></ruby>"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>満潮<rt>まんちょう</rt></ruby>: high tide."
+      },
+      {
+        "id": "kanji-shinzou",
+        "prompt": "How is 心臓⁠ read?",
+        "options": [
+          "しんそう",
+          "しんぞう",
+          "こころぞう",
+          "しんじょう"
+        ],
+        "correctIndex": 1,
+        "explanation": "心臓⁠ is read しんぞう."
+      },
+      {
+        "id": "kanji-jishaku",
+        "prompt": "How is 磁石⁠ read?",
+        "options": [
+          "じせき",
+          "じいし",
+          "じしゃく",
+          "しじゃく"
+        ],
+        "correctIndex": 2,
+        "explanation": "磁石⁠ is read じしゃく."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n1-unit-8-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "ni-terashite",
+        "prompt": "Complete: <ruby>法律<rt>ほうりつ</rt></ruby>に＿＿<ruby>判断<rt>はんだん</rt></ruby>する。",
+        "options": [
+          "そくした",
+          "てらして",
+          "ならでは",
+          "おいて"
+        ],
+        "correctIndex": 1,
+        "explanation": "In light of: に<ruby>照<rt>て</rt></ruby>らして."
+      },
+      {
+        "id": "ni-sokushite",
+        "prompt": "Complete: <ruby>事実<rt>じじつ</rt></ruby>に＿＿<ruby>報告<rt>ほうこく</rt></ruby>してください。",
+        "options": [
+          "てらして",
+          "かぎって",
+          "かこつけて",
+          "そくして"
+        ],
+        "correctIndex": 3,
+        "explanation": "In accordance with: にそくして."
+      },
+      {
+        "id": "ikan-de",
+        "prompt": "Complete: <ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>＿＿、<ruby>進学<rt>しんがく</rt></ruby>できるかどうかが<ruby>決<rt>き</rt></ruby>まる。",
+        "options": [
+          "いかんで",
+          "にてらして",
+          "にそくして",
+          "をおいて"
+        ],
+        "correctIndex": 0,
+        "explanation": "Depending on: いかんで."
+      },
+      {
+        "id": "ikan-ni-kakawarazu",
+        "prompt": "Complete: <ruby>理由<rt>りゆう</rt></ruby>のいかんに＿＿、<ruby>遅刻<rt>ちこく</rt></ruby>は<ruby>認<rt>みと</rt></ruby>めない。",
+        "options": [
+          "よって",
+          "そくして",
+          "かかわらず",
+          "てらして"
+        ],
+        "correctIndex": 2,
+        "explanation": "Regardless of: いかんにかかわらず."
+      },
+      {
+        "id": "ikan-meaning",
+        "prompt": "What does いかん mean?",
+        "options": [
+          "why",
+          "when",
+          "where",
+          "how (formal どう)"
+        ],
+        "correctIndex": 3,
+        "explanation": "いかん is formal どう."
+      },
+      {
+        "id": "fumaete",
+        "prompt": "Complete: <ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を＿＿、<ruby>新<rt>あたら</rt></ruby>しい<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てた。",
+        "options": [
+          "いかんで",
+          "ふまえて",
+          "てらして",
+          "もって"
+        ],
+        "correctIndex": 1,
+        "explanation": "Based on: をふまえて."
+      },
+      {
+        "id": "zentei-ni",
+        "prompt": "Complete: <ruby>結婚<rt>けっこん</rt></ruby>を＿＿に<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>ってください。",
+        "options": [
+          "ぜんてい",
+          "ふまえ",
+          "いかん",
+          "てらし"
+        ],
+        "correctIndex": 0,
+        "explanation": "On the premise of: を<ruby>前提<rt>ぜんてい</rt></ruby>に."
+      },
+      {
+        "id": "monotomo-sezu",
+        "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>大<rt>おお</rt></ruby>けがを＿＿、<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。",
+        "options": [
+          "よそに",
+          "ふまえて",
+          "ものともせず",
+          "てらして"
+        ],
+        "correctIndex": 2,
+        "explanation": "In spite of: をものともせず."
+      },
+      {
+        "id": "yoso-ni",
+        "prompt": "Complete: <ruby>親<rt>おや</rt></ruby>の<ruby>心配<rt>しんぱい</rt></ruby>を＿＿、<ruby>彼<rt>かれ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>旅<rt>たび</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。",
+        "options": [
+          "ものともせず",
+          "よそに",
+          "ふまえて",
+          "ぜんていに"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ignoring: をよそに."
+      },
+      {
+        "id": "motte-sureba",
+        "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>の<ruby>技術<rt>ぎじゅつ</rt></ruby>をもって＿＿、この<ruby>建物<rt>たてもの</rt></ruby>も<ruby>直<rt>なお</rt></ruby>せるだろう。",
+        "options": [
+          "しても",
+          "よそに",
+          "ふまえて",
+          "すれば"
+        ],
+        "correctIndex": 3,
+        "explanation": "With: をもってすれば."
+      },
+      {
+        "id": "motte-shitemo",
+        "prompt": "Complete: <ruby>最新<rt>さいしん</rt></ruby>の<ruby>科学<rt>かがく</rt></ruby>をもって＿＿、<ruby>地震<rt>じしん</rt></ruby>は<ruby>予測<rt>よそく</rt></ruby>できない。",
+        "options": [
+          "すれば",
+          "いかんで",
+          "しても",
+          "そくして"
+        ],
+        "correctIndex": 2,
+        "explanation": "Even with: をもってしても."
+      },
+      {
+        "id": "vocab-kokuseki",
+        "prompt": "Which word means \"nationality\"?",
+        "options": [
+          "<ruby>国籍<rt>こくせき</rt></ruby>",
+          "<ruby>同盟<rt>どうめい</rt></ruby>",
+          "<ruby>団体<rt>だんたい</rt></ruby>",
+          "<ruby>一般<rt>いっぱん</rt></ruby>"
+        ],
+        "correctIndex": 0,
+        "explanation": "<ruby>国籍<rt>こくせき</rt></ruby>: nationality."
+      },
+      {
+        "id": "vocab-kouho",
+        "prompt": "Which word means \"candidate\"?",
+        "options": [
+          "<ruby>仮定<rt>かてい</rt></ruby>",
+          "<ruby>整理<rt>せいり</rt></ruby>",
+          "<ruby>基本<rt>きほん</rt></ruby>",
+          "<ruby>候補<rt>こうほ</rt></ruby>"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>候補<rt>こうほ</rt></ruby>: candidate."
+      },
+      {
+        "id": "kanji-kippu",
+        "prompt": "How is 切符⁠ read?",
+        "options": [
+          "きりふ",
+          "きっぷ",
+          "せっぷ",
+          "きふ"
+        ],
+        "correctIndex": 1,
+        "explanation": "切符⁠ is read きっぷ."
+      },
+      {
+        "id": "kanji-kenchiku",
+        "prompt": "How is 建築⁠ read?",
+        "options": [
+          "けんしく",
+          "けんじく",
+          "けんちく",
+          "けんちょく"
+        ],
+        "correctIndex": 2,
+        "explanation": "建築⁠ is read けんちく."
+      }
+    ]
+  },
+  {
+    "id": "japanese-n1-unit-9-assessment",
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "zuni-wa-okanai",
+        "prompt": "Complete: この<ruby>映画<rt>えいが</rt></ruby>は<ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>を<ruby>感動<rt>かんどう</rt></ruby>させずには＿＿。",
+        "options": [
+          "いられない",
+          "おかない",
+          "すまない",
+          "ならない"
+        ],
+        "correctIndex": 1,
+        "explanation": "Will surely: ずにはおかない."
+      },
+      {
+        "id": "naide-wa-okanai",
+        "prompt": "Complete: <ruby>犯人<rt>はんにん</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけないでは＿＿。",
+        "options": [
+          "いない",
+          "すまない",
+          "なかった",
+          "おかない"
+        ],
+        "correctIndex": 3,
+        "explanation": "Determination: ないではおかない."
+      },
+      {
+        "id": "yogi-naku-sareru",
+        "prompt": "Complete: <ruby>台風<rt>たいふう</rt></ruby>のため、<ruby>大会<rt>たいかい</rt></ruby>は<ruby>中止<rt>ちゅうし</rt></ruby>をよぎなく＿＿。",
+        "options": [
+          "された",
+          "させた",
+          "した",
+          "なった"
+        ],
+        "correctIndex": 0,
+        "explanation": "Be forced to: をよぎなくされる."
+      },
+      {
+        "id": "yogi-naku-saseru",
+        "prompt": "Complete: <ruby>不況<rt>ふきょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くの<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>倒産<rt>とうさん</rt></ruby>をよぎなく＿＿。",
+        "options": [
+          "された",
+          "なった",
+          "させた",
+          "できた"
+        ],
+        "correctIndex": 2,
+        "explanation": "Force to: をよぎなくさせる."
+      },
+      {
+        "id": "made-da",
+        "prompt": "Complete: バスがなければ、<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>る＿＿。",
+        "options": [
+          "までもない",
+          "ずにはおかない",
+          "ものを",
+          "までだ"
+        ],
+        "correctIndex": 3,
+        "explanation": "I'll just: までだ."
+      },
+      {
+        "id": "sore-made-da",
+        "prompt": "Complete: <ruby>死<rt>し</rt></ruby>んでしまえば＿＿。",
+        "options": [
+          "それほどだ",
+          "それまでだ",
+          "それだけだ",
+          "そればかりだ"
+        ],
+        "correctIndex": 1,
+        "explanation": "That's the end of it: ばそれまでだ."
+      },
+      {
+        "id": "ta-made-da",
+        "prompt": "What does <ruby>思<rt>おも</rt></ruby>ったことを<ruby>述<rt>の</rt></ruby>べたまでです mean?",
+        "options": [
+          "I only said what I thought.",
+          "I won't say what I think.",
+          "I'll say it later.",
+          "I forgot what I thought."
+        ],
+        "correctIndex": 0,
+        "explanation": "V-た + までだ: only did."
+      },
+      {
+        "id": "mai",
+        "prompt": "Complete: もう<ruby>二度<rt>にど</rt></ruby>とあの<ruby>店<rt>みせ</rt></ruby>には<ruby>行<rt>い</rt></ruby>く＿＿。",
+        "options": [
+          "まいし",
+          "ものを",
+          "まい",
+          "までだ"
+        ],
+        "correctIndex": 2,
+        "explanation": "I won't: まい."
+      },
+      {
+        "id": "de-wa-arumaishi",
+        "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どもでは＿＿、<ruby>自分<rt>じぶん</rt></ruby>でやりなさい。",
+        "options": [
+          "あるまい",
+          "あるまいし",
+          "あるものを",
+          "あるまで"
+        ],
+        "correctIndex": 1,
+        "explanation": "It's not as if: ではあるまいし."
+      },
+      {
+        "id": "mono-wo",
+        "prompt": "Complete: <ruby>言<rt>い</rt></ruby>ってくれれば<ruby>手伝<rt>てつだ</rt></ruby>った＿＿。",
+        "options": [
+          "までだ",
+          "まい",
+          "ものとする",
+          "ものを"
+        ],
+        "correctIndex": 3,
+        "explanation": "If only: ものを."
+      },
+      {
+        "id": "te-yamanai",
+        "prompt": "Complete: <ruby>皆様<rt>みなさま</rt></ruby>のご<ruby>健康<rt>けんこう</rt></ruby>を<ruby>願<rt>ねが</rt></ruby>って＿＿。",
+        "options": [
+          "おきません",
+          "すみません",
+          "やみません",
+          "なりません"
+        ],
+        "correctIndex": 2,
+        "explanation": "Wish deeply: てやまない."
+      },
+      {
+        "id": "vocab-chosha",
+        "prompt": "Which word means \"author\"?",
+        "options": [
+          "<ruby>著者<rt>ちょしゃ</rt></ruby>",
+          "<ruby>編集<rt>へんしゅう</rt></ruby>",
+          "<ruby>出版<rt>しゅっぱん</rt></ruby>",
+          "<ruby>製品<rt>せいひん</rt></ruby>"
+        ],
+        "correctIndex": 0,
+        "explanation": "<ruby>著者<rt>ちょしゃ</rt></ruby>: author."
+      },
+      {
+        "id": "vocab-kougai",
+        "prompt": "Which word means \"suburbs\"?",
+        "options": [
+          "<ruby>商店街<rt>しょうてんがい</rt></ruby>",
+          "<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>",
+          "<ruby>往復<rt>おうふく</rt></ruby>",
+          "<ruby>郊外<rt>こうがい</rt></ruby>"
+        ],
+        "correctIndex": 3,
+        "explanation": "<ruby>郊外<rt>こうがい</rt></ruby>: suburbs."
+      },
+      {
+        "id": "kanji-nattoku",
+        "prompt": "How is 納得⁠ read?",
+        "options": [
+          "のうとく",
+          "なっとく",
+          "なとく",
+          "なっどく"
+        ],
+        "correctIndex": 1,
+        "explanation": "納得⁠ is read なっとく."
+      },
+      {
+        "id": "kanji-higai",
+        "prompt": "How is 被害⁠ read?",
+        "options": [
+          "ひかい",
+          "びがい",
+          "ひがい",
+          "ひけい"
+        ],
+        "correctIndex": 2,
+        "explanation": "被害⁠ is read ひがい."
+      }
+    ]
   }
 ]

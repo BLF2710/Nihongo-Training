@@ -1,0 +1,289 @@
+{
+  "id": "japanese-n1-unit-6-review",
+  "slug": "n1-unit-6-review",
+  "unit": "Japanese N1 Unit 6",
+  "unit_number": 6,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 6 Review",
+  "title_jp": "ユニット6の ふくしゅう",
+  "objectives": [
+    "I can describe how and alongside what things are done.",
+    "Choose between かたわら, がてら, ずじまい, なりに, まみれ, ずくめ and とばかりに",
+    "Read a farm-stay blog post"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>桜<rt>さくら</rt></ruby>",
+      "",
+      "cherry blossom"
+    ],
+    [
+      "<ruby>耕<rt>たがや</rt></ruby>す",
+      "",
+      "to plough"
+    ],
+    [
+      "<ruby>卵<rt>たまご</rt></ruby>",
+      "",
+      "egg"
+    ],
+    [
+      "<ruby>甘<rt>あま</rt></ruby>い",
+      "",
+      "sweet"
+    ],
+    [
+      "<ruby>畳<rt>たたみ</rt></ruby>",
+      "",
+      "tatami mat"
+    ],
+    [
+      "<ruby>並<rt>なら</rt></ruby>ぶ",
+      "",
+      "to line up"
+    ],
+    [
+      "<ruby>泥<rt>どろ</rt></ruby>",
+      "",
+      "mud"
+    ],
+    [
+      "<ruby>洗濯<rt>せんたく</rt></ruby>",
+      "",
+      "laundry (+ する)"
+    ],
+    [
+      "<ruby>牧場<rt>ぼくじょう</rt></ruby>",
+      "",
+      "farm, ranch"
+    ],
+    [
+      "<ruby>飼<rt>か</rt></ruby>う",
+      "",
+      "to keep (an animal)"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 6 together",
+    "text": "Manner and accompaniment:\n・かたわら: alongside (a job); がてら: while, combining\n・ずじまい: ended up never; ことなく: without\n・なりに: in one's own way; ながらに: as it is\n・まみれ: covered in; ずくめ: full of\n・とばかりに: as if to say; ともなく: without meaning to",
+    "examples": [
+      "<ruby>散歩<rt>さんぽ</rt></ruby>がてら、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>をした。",
+      "<ruby>泥<rt>どろ</rt></ruby>まみれになった。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>牧場<rt>ぼくじょう</rt></ruby>でにわとりを<ruby>飼<rt>か</rt></ruby>っていて、<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>卵<rt>たまご</rt></ruby>を<ruby>取<rt>と</rt></ruby>る。",
+      "We keep chickens on the farm and collect eggs every morning."
+    ],
+    [
+      "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>春<rt>はる</rt></ruby>になるとはたけを<ruby>耕<rt>たがや</rt></ruby>す。",
+      "My grandfather ploughs the field when spring comes."
+    ],
+    [
+      "<ruby>泥<rt>どろ</rt></ruby>で<ruby>汚<rt>よご</rt></ruby>れた<ruby>服<rt>ふく</rt></ruby>を<ruby>洗濯<rt>せんたく</rt></ruby>した。",
+      "I washed the clothes that got muddy."
+    ],
+    [
+      "<ruby>川<rt>かわ</rt></ruby>ぞいに<ruby>桜<rt>さくら</rt></ruby>の<ruby>木<rt>き</rt></ruby>が<ruby>並<rt>なら</rt></ruby>んでいる。",
+      "Cherry trees line the river."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>週末<rt>しゅうまつ</rt></ruby>、<ruby>何<rt>なに</rt></ruby>してた？",
+      "ゆき",
+      "<ruby>花見<rt>はなみ</rt></ruby>がてら、<ruby>友達<rt>ともだち</rt></ruby>の<ruby>牧場<rt>ぼくじょう</rt></ruby>に<ruby>行<rt>い</rt></ruby>ってきたよ。"
+    ],
+    [
+      "アナ",
+      "あの<ruby>作家<rt>さっか</rt></ruby>、まだ<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いているんですか。",
+      "たなか",
+      "ええ、<ruby>会社員<rt>かいしゃいん</rt></ruby>のかたわら、<ruby>小説<rt>しょうせつ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いているそうです。"
+    ],
+    [
+      "マイ",
+      "<ruby>結局<rt>けっきょく</rt></ruby>、あの<ruby>映画<rt>えいが</rt></ruby><ruby>見<rt>み</rt></ruby>た？",
+      "リー",
+      "ううん、<ruby>忙<rt>いそが</rt></ruby>しくて<ruby>見<rt>み</rt></ruby>ずじまいだった。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Blog post",
+    "text_jp": "【<ruby>週末<rt>しゅうまつ</rt></ruby><ruby>農業<rt>のうぎょう</rt></ruby><ruby>日記<rt>にっき</rt></ruby>】\n<ruby>東京<rt>とうきょう</rt></ruby>で<ruby>会社員<rt>かいしゃいん</rt></ruby>として<ruby>働<rt>はたら</rt></ruby>くかたわら、<ruby>月<rt>つき</rt></ruby>に<ruby>二回<rt>にかい</rt></ruby>、やまなしの<ruby>農家<rt>のうか</rt></ruby>を<ruby>手伝<rt>てつだ</rt></ruby>っています。\n<ruby>今回<rt>こんかい</rt></ruby>は<ruby>春<rt>はる</rt></ruby>のはたけを<ruby>耕<rt>たがや</rt></ruby>す<ruby>作業<rt>さぎょう</rt></ruby>でした。<ruby>朝<rt>あさ</rt></ruby>から<ruby>雨<rt>あめ</rt></ruby>で、<ruby>服<rt>ふく</rt></ruby>も<ruby>靴<rt>くつ</rt></ruby>も<ruby>泥<rt>どろ</rt></ruby>まみれ。でも、きゅうけいの<ruby>時<rt>とき</rt></ruby>に<ruby>食<rt>た</rt></ruby>べた<ruby>生<rt>う</rt></ruby>みたての<ruby>卵<rt>たまご</rt></ruby>は、<ruby>甘<rt>あま</rt></ruby>くて<ruby>本当<rt>ほんとう</rt></ruby>においしかったです。\n<ruby>農家<rt>のうか</rt></ruby>のおばあさんは、<ruby>作業<rt>さぎょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わると「よくがんばった」とばかりに、<ruby>笑顔<rt>えがお</rt></ruby>でかたをたたいてくれました。\n<ruby>帰<rt>かえ</rt></ruby>りに<ruby>桜<rt>さくら</rt></ruby>を<ruby>見<rt>み</rt></ruby>がてらおんせんに<ruby>寄<rt>よ</rt></ruby>ろうと<ruby>思<rt>おも</rt></ruby>っていましたが、<ruby>疲<rt>つか</rt></ruby>れて<ruby>寝<rt>ね</rt></ruby>てしまい、<ruby>行<rt>い</rt></ruby>かずじまい。それでも、<ruby>自分<rt>じぶん</rt></ruby>なりにじゅうじつした<ruby>週末<rt>しゅうまつ</rt></ruby>でした。",
+    "en_translation": "[Weekend farming diary]\nAlongside my job as an office worker in Tokyo, I help out at a farm in Yamanashi twice a month.\nThis time the job was ploughing the spring fields. It rained from the morning, and my clothes and shoes were covered in mud. But the freshly laid eggs I ate during the break were sweet and truly delicious.\nWhen the work was done, the old woman who runs the farm patted me on the shoulder with a smile, as if to say \"Well done.\"\nOn the way back I'd planned to stop at a hot spring while seeing the cherry blossoms, but I was so tired I fell asleep and never went. Still, in my own way, it was a fulfilling weekend.",
+    "questions": [
+      {
+        "prompt": "How often does the writer help at the farm?",
+        "options": [
+          "Every weekend",
+          "Twice a month",
+          "Once a year",
+          "Every day"
+        ],
+        "correct": "Twice a month",
+        "explanation": "<ruby>月<rt>つき</rt></ruby>に<ruby>二回<rt>にかい</rt></ruby>。"
+      },
+      {
+        "prompt": "What did the writer eat during the break?",
+        "options": [
+          "Cherry blossom sweets",
+          "Sashimi",
+          "Freshly laid eggs",
+          "Bread with butter"
+        ],
+        "correct": "Freshly laid eggs",
+        "explanation": "<ruby>生<rt>う</rt></ruby>みたての<ruby>卵<rt>たまご</rt></ruby>。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer went to the hot spring on the way home.",
+        "answer": "false",
+        "explanation": "<ruby>疲<rt>つか</rt></ruby>れて<ruby>寝<rt>ね</rt></ruby>てしまい、<ruby>行<rt>い</rt></ruby>かずじまい。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>服<rt>ふく</rt></ruby>も<ruby>靴<rt>くつ</rt></ruby>も<ruby>泥<rt>どろ</rt></ruby>___。",
+        "answers": [
+          "まみれ"
+        ],
+        "explanation": "まみれ: covered in."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which phrase shows the old woman's unspoken praise?",
+        "explanation": "「よくがんばった」とばかりに、<ruby>笑顔<rt>えがお</rt></ruby>でかたをたたいてくれました。",
+        "paragraph": 4,
+        "sentence": 1
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く＿＿、はたけを<ruby>耕<rt>たがや</rt></ruby>している。",
+      "options": [
+        "がてら",
+        "ずくめ",
+        "かたわら",
+        "なりに"
+      ],
+      "correct": "かたわら",
+      "explanation": "Alongside: かたわら."
+    },
+    {
+      "prompt": "Complete: <ruby>忙<rt>いそが</rt></ruby>しくて<ruby>見<rt>み</rt></ruby>＿＿だった。",
+      "options": [
+        "ことなく",
+        "ながらに",
+        "まみれ",
+        "ずじまい"
+      ],
+      "correct": "ずじまい",
+      "explanation": "Never did: ずじまい."
+    },
+    {
+      "prompt": "Complete: <ruby>自分<rt>じぶん</rt></ruby>＿＿がんばった。",
+      "options": [
+        "なりに",
+        "ずくめ",
+        "がてら",
+        "まみれ"
+      ],
+      "correct": "なりに",
+      "explanation": "In my own way: なりに."
+    },
+    {
+      "prompt": "Complete: <ruby>黒<rt>くろ</rt></ruby>＿＿の<ruby>服<rt>ふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>ていた。",
+      "options": [
+        "まみれ",
+        "ずくめ",
+        "なりに",
+        "がてら"
+      ],
+      "correct": "ずくめ",
+      "explanation": "All in black: <ruby>黒<rt>くろ</rt></ruby>ずくめ."
+    },
+    {
+      "prompt": "Complete: 「<ruby>待<rt>ま</rt></ruby>ってました」と＿＿<ruby>集<rt>あつ</rt></ruby>まってきた。",
+      "options": [
+        "ともなく",
+        "なりに",
+        "ばかりに",
+        "ながらに"
+      ],
+      "correct": "ばかりに",
+      "explanation": "As if to say: とばかりに."
+    },
+    {
+      "prompt": "Which word means \"laundry\"?",
+      "options": [
+        "<ruby>牧場<rt>ぼくじょう</rt></ruby>",
+        "<ruby>畳<rt>たたみ</rt></ruby>",
+        "<ruby>泥<rt>どろ</rt></ruby>",
+        "<ruby>洗濯<rt>せんたく</rt></ruby>"
+      ],
+      "correct": "<ruby>洗濯<rt>せんたく</rt></ruby>",
+      "explanation": "<ruby>洗濯<rt>せんたく</rt></ruby>: laundry."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>一日<rt>いちにち</rt></ruby>も<ruby>休<rt>やす</rt></ruby>むことなく<ruby>働<rt>はたら</rt></ruby>いた。",
+      "options": [
+        "He worked without a single day off.",
+        "He took many days off.",
+        "He didn't work at all.",
+        "He rested for a day."
+      ],
+      "correct": "He worked without a single day off.",
+      "explanation": "ことなく: without."
+    },
+    {
+      "prompt": "Read: <ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>涙<rt>なみだ</rt></ruby>ながらに<ruby>事故<rt>じこ</rt></ruby>のことを<ruby>語<rt>かた</rt></ruby>った。",
+      "options": [
+        "She laughed about the accident.",
+        "She spoke about the accident in tears.",
+        "She didn't talk about the accident.",
+        "She caused the accident."
+      ],
+      "correct": "She spoke about the accident in tears.",
+      "explanation": "<ruby>涙<rt>なみだ</rt></ruby>ながらに: in tears."
+    },
+    {
+      "prompt": "Which word means \"to keep (an animal)\"?",
+      "options": [
+        "<ruby>耕<rt>たがや</rt></ruby>す",
+        "<ruby>並<rt>なら</rt></ruby>ぶ",
+        "<ruby>飼<rt>か</rt></ruby>う",
+        "<ruby>触<rt>さわ</rt></ruby>る"
+      ],
+      "correct": "<ruby>飼<rt>か</rt></ruby>う",
+      "explanation": "<ruby>飼<rt>か</rt></ruby>う: to keep."
+    },
+    {
+      "prompt": "Read: <ruby>聞<rt>き</rt></ruby>くともなく、となりの<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いていた。",
+      "options": [
+        "I listened carefully on purpose.",
+        "I couldn't hear anything.",
+        "I joined their conversation.",
+        "I overheard the next conversation without meaning to."
+      ],
+      "correct": "I overheard the next conversation without meaning to.",
+      "explanation": "ともなく: without meaning to."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-6-alongside",
+    "japanese-n1-unit-6-never-did",
+    "japanese-n1-unit-6-own-way",
+    "japanese-n1-unit-6-covered-in",
+    "japanese-n1-unit-6-as-if-to-say"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

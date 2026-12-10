@@ -1,0 +1,556 @@
+{
+  "id": "japanese-n1-unit-5-in-a-position",
+  "slug": "n1-unit-5-in-a-position",
+  "unit": "Japanese N1 Unit 5",
+  "unit_number": 5,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Someone in Her Position",
+  "title_jp": "〜とも あろう",
+  "objectives": [
+    "I can say what is expected of someone in a position.",
+    "Criticise with N + ともあろう + N",
+    "State a duty with N + たる (<ruby>者<rt>もの</rt></ruby>)",
+    "Talk about medical care, street blocks, professionals, elections, districts, wounds, creation and the self"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>治療<rt>ちりょう</rt></ruby>",
+      "",
+      "medical treatment (+ する)"
+    ],
+    [
+      "<ruby>医療<rt>いりょう</rt></ruby>",
+      "",
+      "medical care"
+    ],
+    [
+      "<ruby>丁目<rt>ちょうめ</rt></ruby>",
+      "",
+      "block (of an address)"
+    ],
+    [
+      "<ruby>弁護士<rt>べんごし</rt></ruby>",
+      "",
+      "lawyer"
+    ],
+    [
+      "<ruby>博士<rt>はかせ</rt></ruby>",
+      "",
+      "doctor (PhD)"
+    ],
+    [
+      "<ruby>選挙<rt>せんきょ</rt></ruby>",
+      "",
+      "election"
+    ],
+    [
+      "<ruby>郡<rt>ぐん</rt></ruby>",
+      "",
+      "district, county"
+    ],
+    [
+      "<ruby>傷<rt>きず</rt></ruby>",
+      "",
+      "wound, scratch"
+    ],
+    [
+      "<ruby>独創的<rt>どくそうてき</rt></ruby>",
+      "",
+      "original, creative"
+    ],
+    [
+      "われわれ",
+      "",
+      "we"
+    ],
+    [
+      "〜ともあろう",
+      "",
+      "someone of such standing"
+    ],
+    [
+      "〜たる",
+      "",
+      "one who is"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "治療",
+      "word_reading": "ちりょう"
+    },
+    {
+      "word_japanese": "医療",
+      "word_reading": "いりょう"
+    },
+    {
+      "word_japanese": "丁目",
+      "word_reading": "ちょうめ"
+    },
+    {
+      "word_japanese": "弁護士",
+      "word_reading": "べんごし"
+    },
+    {
+      "word_japanese": "博士",
+      "word_reading": "はかせ"
+    },
+    {
+      "word_japanese": "選挙",
+      "word_reading": "せんきょ"
+    },
+    {
+      "word_japanese": "郡",
+      "word_reading": "ぐん"
+    },
+    {
+      "word_japanese": "傷",
+      "word_reading": "きず"
+    },
+    {
+      "word_japanese": "独創的",
+      "word_reading": "どくそうてき"
+    },
+    {
+      "word_japanese": "我々",
+      "word_reading": "われわれ"
+    }
+  ],
+  "concept": {
+    "title": "What a position demands",
+    "text": "N + ともあろう + N (<ruby>者<rt>もの</rt></ruby> / <ruby>人<rt>ひと</rt></ruby>) criticises someone for failing their position:\n<ruby>医者<rt>いしゃ</rt></ruby>ともあろう<ruby>者<rt>もの</rt></ruby>が、<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えるなんて。 For a doctor, of all people, to get a patient's name wrong!\nThe sentence usually ends in surprise or criticism: なんて, とは.\n\nN + たる (<ruby>者<rt>もの</rt></ruby>) states what someone in that role must do:\n<ruby>教師<rt>きょうし</rt></ruby>たる<ruby>者<rt>もの</rt></ruby>、<ruby>生徒<rt>せいと</rt></ruby>の<ruby>手本<rt>てほん</rt></ruby>でなければならない。 A teacher must be an example to the students.",
+    "examples": [
+      "<ruby>弁護士<rt>べんごし</rt></ruby>ともあろう<ruby>人<rt>ひと</rt></ruby>が、<ruby>法律<rt>ほうりつ</rt></ruby>を<ruby>知<rt>し</rt></ruby>らないとは。",
+      "リーダーたる<ruby>者<rt>もの</rt></ruby>、<ruby>責任<rt>せきにん</rt></ruby>を<ruby>取<rt>と</rt></ruby>るべきだ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Someone of such standing: 〜ともあろう",
+      "pattern": "N + ともあろう + <ruby>者<rt>もの</rt></ruby> / <ruby>人<rt>ひと</rt></ruby> / N",
+      "explanation": "Surprise and criticism when someone fails their role.",
+      "examples": [
+        {
+          "japanese": "<ruby>医者<rt>いしゃ</rt></ruby>ともあろう<ruby>者<rt>もの</rt></ruby>が、<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えるなんて。",
+          "romaji": "",
+          "meaning": "For a doctor, of all people, to get a patient's name wrong!"
+        },
+        {
+          "japanese": "<ruby>弁護士<rt>べんごし</rt></ruby>ともあろう<ruby>人<rt>ひと</rt></ruby>が、<ruby>法律<rt>ほうりつ</rt></ruby>を<ruby>知<rt>し</rt></ruby>らないとは。",
+          "romaji": "",
+          "meaning": "To think that a lawyer doesn't know the law!"
+        },
+        {
+          "japanese": "<ruby>大臣<rt>だいじん</rt></ruby>ともあろう<ruby>人<rt>ひと</rt></ruby>が、<ruby>選挙<rt>せんきょ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にうそをつくとは。",
+          "romaji": "",
+          "meaning": "For a minister to lie before an election!"
+        },
+        {
+          "japanese": "<ruby>博士<rt>はかせ</rt></ruby>ともあろう<ruby>方<rt>かた</rt></ruby>が、そんな<ruby>簡単<rt>かんたん</rt></ruby>な<ruby>間違<rt>まちが</rt></ruby>いをするはずがない。",
+          "romaji": "",
+          "meaning": "Someone with a doctorate can't have made such a simple mistake."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "One who is: 〜たる",
+      "pattern": "N + たる + <ruby>者<rt>もの</rt></ruby> / N",
+      "explanation": "A formal statement of what a role demands.",
+      "examples": [
+        {
+          "japanese": "<ruby>教師<rt>きょうし</rt></ruby>たる<ruby>者<rt>もの</rt></ruby>、<ruby>生徒<rt>せいと</rt></ruby>の<ruby>手本<rt>てほん</rt></ruby>でなければならない。",
+          "romaji": "",
+          "meaning": "A teacher must be an example to the students."
+        },
+        {
+          "japanese": "リーダーたる<ruby>者<rt>もの</rt></ruby>、<ruby>責任<rt>せきにん</rt></ruby>を<ruby>取<rt>と</rt></ruby>るべきだ。",
+          "romaji": "",
+          "meaning": "A leader should take responsibility."
+        },
+        {
+          "japanese": "<ruby>医療<rt>いりょう</rt></ruby>に<ruby>関<rt>かか</rt></ruby>わる<ruby>者<rt>もの</rt></ruby>たる<ruby>以上<rt>いじょう</rt></ruby>、<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>命<rt>いのち</rt></ruby>を<ruby>第一<rt>だいいち</rt></ruby>に<ruby>考<rt>かんが</rt></ruby>える。",
+          "romaji": "",
+          "meaning": "As someone in medicine, I put patients' lives first."
+        },
+        {
+          "japanese": "<ruby>国<rt>くに</rt></ruby>の<ruby>代表<rt>だいひょう</rt></ruby>たる<ruby>選手<rt>せんしゅ</rt></ruby>として、<ruby>恥<rt>は</rt></ruby>ずかしくない<ruby>試合<rt>しあい</rt></ruby>をしたい。",
+          "romaji": "",
+          "meaning": "As a player representing the country, I want to play a match I can be proud of."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "けがの<ruby>治療<rt>ちりょう</rt></ruby>に<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>かかった。",
+      "The injury took a month to treat."
+    ],
+    [
+      "<ruby>私<rt>わたし</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>は<ruby>三丁目<rt>さんちょうめ</rt></ruby>にある。",
+      "My house is in the third block."
+    ],
+    [
+      "<ruby>転<rt>ころ</rt></ruby>んで、ひざに<ruby>傷<rt>きず</rt></ruby>ができた。",
+      "I fell and scraped my knee."
+    ],
+    [
+      "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>独創的<rt>どくそうてき</rt></ruby>なデザインで<ruby>有名<rt>ゆうめい</rt></ruby>だ。",
+      "She is famous for her original designs."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>警察官<rt>けいさつかん</rt></ruby>、<ruby>信号<rt>しんごう</rt></ruby>をむししてたよ。",
+      "ゆき",
+      "<ruby>警察官<rt>けいさつかん</rt></ruby>ともあろう<ruby>人<rt>ひと</rt></ruby>が、そんなことをするなんて。"
+    ],
+    [
+      "アナ",
+      "<ruby>選挙<rt>せんきょ</rt></ruby>に<ruby>出<rt>で</rt></ruby>るんですか。",
+      "たなか",
+      "ええ。<ruby>政治家<rt>せいじか</rt></ruby>たる<ruby>者<rt>もの</rt></ruby>、<ruby>約束<rt>やくそく</rt></ruby>は<ruby>必<rt>かなら</rt></ruby>ず<ruby>守<rt>まも</rt></ruby>ります。"
+    ],
+    [
+      "マイ",
+      "われわれの<ruby>町<rt>まち</rt></ruby>の<ruby>医療<rt>いりょう</rt></ruby>、もっと<ruby>良<rt>よ</rt></ruby>くならないかな。",
+      "リー",
+      "<ruby>病院<rt>びょういん</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ないからね。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "療",
+      "onyomi": [
+        "リョウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "heal",
+      "stroke_count": 17,
+      "example_words": [
+        {
+          "word": "治療",
+          "reading": "ちりょう",
+          "en": "treatment"
+        },
+        {
+          "word": "医療",
+          "reading": "いりょう",
+          "en": "medical care"
+        }
+      ],
+      "mnemonic": "Sickness (疒) cared for by firelight (尞)."
+    },
+    {
+      "char": "丁",
+      "onyomi": [
+        "チョウ",
+        "テイ",
+        "チン",
+        "トウ",
+        "チ"
+      ],
+      "kunyomi": [
+        "ひのと"
+      ],
+      "meaning_en": "block; polite",
+      "stroke_count": 2,
+      "example_words": [
+        {
+          "word": "丁目",
+          "reading": "ちょうめ",
+          "en": "block"
+        },
+        {
+          "word": "包丁",
+          "reading": "ほうちょう",
+          "en": "kitchen knife"
+        }
+      ],
+      "mnemonic": "A nail: one fixed point."
+    },
+    {
+      "char": "士",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "さむらい"
+      ],
+      "meaning_en": "gentleman, professional",
+      "stroke_count": 3,
+      "example_words": [
+        {
+          "word": "弁護士",
+          "reading": "べんごし",
+          "en": "lawyer"
+        },
+        {
+          "word": "博士",
+          "reading": "はかせ",
+          "en": "doctor (PhD)"
+        }
+      ],
+      "mnemonic": "One (一) above ten (十): a learned man."
+    },
+    {
+      "char": "挙",
+      "onyomi": [
+        "キョ"
+      ],
+      "kunyomi": [
+        "あ.げる",
+        "あ.がる",
+        "こぞ.る"
+      ],
+      "meaning_en": "raise; hold (an event)",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "選挙",
+          "reading": "せんきょ",
+          "en": "election"
+        },
+        {
+          "word": "挙げる",
+          "reading": "あげる",
+          "en": "to raise"
+        }
+      ],
+      "mnemonic": "Many hands (手) lifting together."
+    },
+    {
+      "char": "郡",
+      "onyomi": [
+        "グン"
+      ],
+      "kunyomi": [
+        "こおり"
+      ],
+      "meaning_en": "district",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "郡",
+          "reading": "ぐん",
+          "en": "district"
+        },
+        {
+          "word": "郡部",
+          "reading": "ぐんぶ",
+          "en": "rural districts"
+        }
+      ],
+      "mnemonic": "A ruler's (君) town (阝)."
+    },
+    {
+      "char": "傷",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "きず",
+        "いた.む",
+        "いた.める"
+      ],
+      "meaning_en": "wound",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "傷",
+          "reading": "きず",
+          "en": "wound"
+        },
+        {
+          "word": "負傷",
+          "reading": "ふしょう",
+          "en": "injury"
+        }
+      ],
+      "mnemonic": "A person (亻) hurt by an arrow, in the sun (昜)."
+    },
+    {
+      "char": "創",
+      "onyomi": [
+        "ソウ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "つく.る",
+        "はじ.める",
+        "きず",
+        "けず.しける"
+      ],
+      "meaning_en": "create",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "独創的",
+          "reading": "どくそうてき",
+          "en": "original"
+        },
+        {
+          "word": "創作",
+          "reading": "そうさく",
+          "en": "creation"
+        }
+      ],
+      "mnemonic": "A granary (倉) cut open by a knife (刂): something new."
+    },
+    {
+      "char": "我",
+      "onyomi": [
+        "ガ"
+      ],
+      "kunyomi": [
+        "われ",
+        "わ",
+        "わ.が-",
+        "わが-"
+      ],
+      "meaning_en": "I, self",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "我々",
+          "reading": "われわれ",
+          "en": "we"
+        },
+        {
+          "word": "自我",
+          "reading": "じが",
+          "en": "ego"
+        }
+      ],
+      "mnemonic": "A hand holding a spear (戈): me, ready to fight."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>医者<rt>いしゃ</rt></ruby>とも＿＿<ruby>者<rt>もの</rt></ruby>が、<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えるなんて。",
+      "options": [
+        "あろう",
+        "ある",
+        "あれ",
+        "あって"
+      ],
+      "correct": "あろう",
+      "explanation": "Someone of such standing: ともあろう."
+    },
+    {
+      "prompt": "Complete: <ruby>教師<rt>きょうし</rt></ruby>＿＿<ruby>者<rt>もの</rt></ruby>、<ruby>生徒<rt>せいと</rt></ruby>の<ruby>手本<rt>てほん</rt></ruby>でなければならない。",
+      "options": [
+        "らしからぬ",
+        "たる",
+        "ともあろう",
+        "にふさわしい"
+      ],
+      "correct": "たる",
+      "explanation": "One who is: たる."
+    },
+    {
+      "prompt": "How does a ともあろう sentence usually end?",
+      "options": [
+        "With a request",
+        "With thanks",
+        "With surprise or criticism (なんて, とは)",
+        "With an invitation"
+      ],
+      "correct": "With surprise or criticism (なんて, とは)",
+      "explanation": "ともあろう criticises."
+    },
+    {
+      "prompt": "Which word means \"election\"?",
+      "options": [
+        "<ruby>治療<rt>ちりょう</rt></ruby>",
+        "<ruby>郡<rt>ぐん</rt></ruby>",
+        "<ruby>博士<rt>はかせ</rt></ruby>",
+        "<ruby>選挙<rt>せんきょ</rt></ruby>"
+      ],
+      "correct": "<ruby>選挙<rt>せんきょ</rt></ruby>",
+      "explanation": "<ruby>選挙<rt>せんきょ</rt></ruby>: election."
+    },
+    {
+      "prompt": "How is 弁護士⁠ read?",
+      "options": [
+        "べんごし",
+        "べんごうし",
+        "べんごじ",
+        "へんごし"
+      ],
+      "correct": "べんごし",
+      "explanation": "弁護士⁠ is read べんごし."
+    },
+    {
+      "prompt": "Review (lesson 3): complete <ruby>先生<rt>せんせい</rt></ruby>＿＿<ruby>言葉<rt>ことば</rt></ruby>だった。",
+      "options": [
+        "たる",
+        "らしからぬ",
+        "ともあろう",
+        "までもない"
+      ],
+      "correct": "らしからぬ",
+      "explanation": "Unbecoming of: らしからぬ."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>弁護士<rt>べんごし</rt></ruby>ともあろう<ruby>人<rt>ひと</rt></ruby>が、<ruby>法律<rt>ほうりつ</rt></ruby>を<ruby>知<rt>し</rt></ruby>らないとは。",
+      "options": [
+        "Lawyers always know the law.",
+        "The lawyer taught me the law.",
+        "Imagine a lawyer not knowing the law!",
+        "I don't know any lawyers."
+      ],
+      "correct": "Imagine a lawyer not knowing the law!",
+      "explanation": "ともあろう: someone of such standing."
+    },
+    {
+      "prompt": "Which word means \"wound\"?",
+      "options": [
+        "<ruby>丁目<rt>ちょうめ</rt></ruby>",
+        "われわれ",
+        "<ruby>医療<rt>いりょう</rt></ruby>",
+        "<ruby>傷<rt>きず</rt></ruby>"
+      ],
+      "correct": "<ruby>傷<rt>きず</rt></ruby>",
+      "explanation": "<ruby>傷<rt>きず</rt></ruby>: wound."
+    },
+    {
+      "prompt": "Read: リーダーたる<ruby>者<rt>もの</rt></ruby>、<ruby>責任<rt>せきにん</rt></ruby>を<ruby>取<rt>と</rt></ruby>るべきだ。",
+      "options": [
+        "A leader should take responsibility.",
+        "Leaders never take responsibility.",
+        "Someone else should take responsibility.",
+        "Nobody wants to be leader."
+      ],
+      "correct": "A leader should take responsibility.",
+      "explanation": "たる<ruby>者<rt>もの</rt></ruby>: one who is."
+    },
+    {
+      "prompt": "Read: <ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>独創的<rt>どくそうてき</rt></ruby>なデザインで<ruby>有名<rt>ゆうめい</rt></ruby>だ。",
+      "options": [
+        "She copies other people's designs.",
+        "She is famous for original designs.",
+        "She is not famous.",
+        "She designs only simple things."
+      ],
+      "correct": "She is famous for original designs.",
+      "explanation": "<ruby>独創的<rt>どくそうてき</rt></ruby>: original."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-5-unbecoming"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

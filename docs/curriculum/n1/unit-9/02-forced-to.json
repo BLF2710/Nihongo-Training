@@ -1,0 +1,555 @@
+{
+  "id": "japanese-n1-unit-9-forced-to",
+  "slug": "n1-unit-9-forced-to",
+  "unit": "Japanese N1 Unit 9",
+  "unit_number": 9,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Forced to Cancel",
+  "title_jp": "〜を よぎなく される",
+  "objectives": [
+    "I can say someone was forced to do something.",
+    "Say \"be forced to\" with N をよぎなくされる",
+    "Say \"force to\" with N をよぎなくさせる",
+    "Talk about contact, being caught between, searching, occupying, sealing, damage, leadership and operating"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>直接<rt>ちょくせつ</rt></ruby>",
+      "",
+      "direct"
+    ],
+    [
+      "<ruby>接<rt>せっ</rt></ruby>する",
+      "",
+      "to come into contact"
+    ],
+    [
+      "<ruby>挟<rt>はさ</rt></ruby>む",
+      "",
+      "to put between"
+    ],
+    [
+      "<ruby>捜<rt>さが</rt></ruby>す",
+      "",
+      "to search for"
+    ],
+    [
+      "<ruby>捜査<rt>そうさ</rt></ruby>",
+      "",
+      "investigation (+ する)"
+    ],
+    [
+      "<ruby>独占<rt>どくせん</rt></ruby>",
+      "",
+      "monopoly (+ する)"
+    ],
+    [
+      "<ruby>封筒<rt>ふうとう</rt></ruby>",
+      "",
+      "envelope"
+    ],
+    [
+      "<ruby>被害<rt>ひがい</rt></ruby>",
+      "",
+      "damage, harm"
+    ],
+    [
+      "<ruby>指揮<rt>しき</rt></ruby>",
+      "",
+      "command, conducting (+ する)"
+    ],
+    [
+      "<ruby>操作<rt>そうさ</rt></ruby>",
+      "",
+      "operation (+ する)"
+    ],
+    [
+      "〜をよぎなくされる",
+      "",
+      "be forced to"
+    ],
+    [
+      "〜をよぎなくさせる",
+      "",
+      "force to"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "直接",
+      "word_reading": "ちょくせつ"
+    },
+    {
+      "word_japanese": "接する",
+      "word_reading": "せっする"
+    },
+    {
+      "word_japanese": "挟む",
+      "word_reading": "はさむ"
+    },
+    {
+      "word_japanese": "捜す",
+      "word_reading": "さがす"
+    },
+    {
+      "word_japanese": "捜査",
+      "word_reading": "そうさ"
+    },
+    {
+      "word_japanese": "独占",
+      "word_reading": "どくせん"
+    },
+    {
+      "word_japanese": "封筒",
+      "word_reading": "ふうとう"
+    },
+    {
+      "word_japanese": "被害",
+      "word_reading": "ひがい"
+    },
+    {
+      "word_japanese": "指揮",
+      "word_reading": "しき"
+    },
+    {
+      "word_japanese": "操作",
+      "word_reading": "そうさ"
+    }
+  ],
+  "concept": {
+    "title": "Forced by circumstances",
+    "text": "N をよぎなくされる says circumstances forced someone to do N, against their will:\n<ruby>台風<rt>たいふう</rt></ruby>のため、<ruby>大会<rt>たいかい</rt></ruby>は<ruby>中止<rt>ちゅうし</rt></ruby>をよぎなくされた。 Because of the typhoon, the tournament had to be cancelled.\nN is usually a する-noun: <ruby>中止<rt>ちゅうし</rt></ruby>, <ruby>変更<rt>へんこう</rt></ruby>, <ruby>入院<rt>にゅういん</rt></ruby>, てったい.\n\nN をよぎなくさせる has the cause as the subject:\n<ruby>不況<rt>ふきょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くの<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>倒産<rt>とうさん</rt></ruby>をよぎなくさせた。 The recession forced many companies into bankruptcy.\nBoth belong to news and formal writing.",
+    "examples": [
+      "けがのため、<ruby>彼<rt>かれ</rt></ruby>は<ruby>引退<rt>いんたい</rt></ruby>をよぎなくされた。",
+      "<ruby>大雪<rt>おおゆき</rt></ruby>が、<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>運休<rt>うんきゅう</rt></ruby>をよぎなくさせた。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Be forced to: 〜をよぎなくされる",
+      "pattern": "N + をよぎなくされる",
+      "explanation": "Circumstances left no choice.",
+      "examples": [
+        {
+          "japanese": "<ruby>台風<rt>たいふう</rt></ruby>のため、<ruby>大会<rt>たいかい</rt></ruby>は<ruby>中止<rt>ちゅうし</rt></ruby>をよぎなくされた。",
+          "romaji": "",
+          "meaning": "Because of the typhoon, the tournament had to be cancelled."
+        },
+        {
+          "japanese": "けがのため、<ruby>彼<rt>かれ</rt></ruby>は<ruby>引退<rt>いんたい</rt></ruby>をよぎなくされた。",
+          "romaji": "",
+          "meaning": "Injury forced him to retire."
+        },
+        {
+          "japanese": "<ruby>地震<rt>じしん</rt></ruby>の<ruby>被害<rt>ひがい</rt></ruby>で、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>がひなんをよぎなくされた。",
+          "romaji": "",
+          "meaning": "The earthquake damage forced many people to evacuate."
+        },
+        {
+          "japanese": "<ruby>資金<rt>しきん</rt></ruby><ruby>不足<rt>ぶそく</rt></ruby>で、<ruby>計画<rt>けいかく</rt></ruby>は<ruby>変更<rt>へんこう</rt></ruby>をよぎなくされた。",
+          "romaji": "",
+          "meaning": "A lack of funds forced the plan to change."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Force to: 〜をよぎなくさせる",
+      "pattern": "cause が + person / thing に + N をよぎなくさせる",
+      "explanation": "The cause is the subject.",
+      "examples": [
+        {
+          "japanese": "<ruby>不況<rt>ふきょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くの<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>倒産<rt>とうさん</rt></ruby>をよぎなくさせた。",
+          "romaji": "",
+          "meaning": "The recession forced many companies into bankruptcy."
+        },
+        {
+          "japanese": "<ruby>大雪<rt>おおゆき</rt></ruby>が、<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>運休<rt>うんきゅう</rt></ruby>をよぎなくさせた。",
+          "romaji": "",
+          "meaning": "Heavy snow forced the trains to be cancelled."
+        },
+        {
+          "japanese": "<ruby>大手<rt>おおて</rt></ruby>による<ruby>市場<rt>しじょう</rt></ruby>の<ruby>独占<rt>どくせん</rt></ruby>が、<ruby>小<rt>ちい</rt></ruby>さな<ruby>店<rt>みせ</rt></ruby>に<ruby>閉店<rt>へいてん</rt></ruby>をよぎなくさせた。",
+          "romaji": "",
+          "meaning": "Big firms' monopoly on the market forced small shops to close."
+        },
+        {
+          "japanese": "<ruby>病気<rt>びょうき</rt></ruby>が、<ruby>彼<rt>かれ</rt></ruby>に<ruby>長期<rt>ちょうき</rt></ruby>の<ruby>入院<rt>にゅういん</rt></ruby>をよぎなくさせた。",
+          "romaji": "",
+          "meaning": "Illness forced him into a long stay in hospital."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>社長<rt>しゃちょう</rt></ruby>に<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>話<rt>はな</rt></ruby>した。",
+      "I spoke directly to the president."
+    ],
+    [
+      "ドアに<ruby>指<rt>ゆび</rt></ruby>を<ruby>挟<rt>はさ</rt></ruby>んでしまった。",
+      "I caught my finger in the door."
+    ],
+    [
+      "<ruby>警察<rt>けいさつ</rt></ruby>が<ruby>事件<rt>じけん</rt></ruby>の<ruby>捜査<rt>そうさ</rt></ruby>をしている。",
+      "The police are investigating the case."
+    ],
+    [
+      "<ruby>書類<rt>しょるい</rt></ruby>を<ruby>封筒<rt>ふうとう</rt></ruby>に<ruby>入<rt>い</rt></ruby>れて<ruby>送<rt>おく</rt></ruby>った。",
+      "I put the documents in an envelope and sent them."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>来週<rt>らいしゅう</rt></ruby>のコンサート、なくなったの？",
+      "ゆき",
+      "うん、<ruby>歌手<rt>かしゅ</rt></ruby>が<ruby>病気<rt>びょうき</rt></ruby>で、<ruby>中止<rt>ちゅうし</rt></ruby>をよぎなくされたんだって。"
+    ],
+    [
+      "アナ",
+      "この<ruby>機械<rt>きかい</rt></ruby>の<ruby>操作<rt>そうさ</rt></ruby>、<ruby>難<rt>むずか</rt></ruby>しいですか。",
+      "たなか",
+      "いいえ、ボタンを<ruby>押<rt>お</rt></ruby>すだけですよ。"
+    ],
+    [
+      "マイ",
+      "<ruby>今日<rt>きょう</rt></ruby>のオーケストラ、だれが<ruby>指揮<rt>しき</rt></ruby>するの？",
+      "リー",
+      "<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>指揮者<rt>しきしゃ</rt></ruby>が<ruby>来<rt>く</rt></ruby>るらしいよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "接",
+      "onyomi": [
+        "セツ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "つ.ぐ"
+      ],
+      "meaning_en": "contact",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "直接",
+          "reading": "ちょくせつ",
+          "en": "direct"
+        },
+        {
+          "word": "接する",
+          "reading": "せっする",
+          "en": "to come into contact"
+        }
+      ],
+      "mnemonic": "A hand (扌) meeting a woman (女) who stands (立) near."
+    },
+    {
+      "char": "挟",
+      "onyomi": [
+        "キョウ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "はさ.む",
+        "はさ.まる",
+        "わきばさ.む",
+        "さしはさ.む"
+      ],
+      "meaning_en": "squeeze between",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "挟む",
+          "reading": "はさむ",
+          "en": "to put between"
+        },
+        {
+          "word": "挟まる",
+          "reading": "はさまる",
+          "en": "to get caught"
+        }
+      ],
+      "mnemonic": "A hand (扌) holding something between (夹)."
+    },
+    {
+      "char": "捜",
+      "onyomi": [
+        "ソウ",
+        "シュ",
+        "シュウ"
+      ],
+      "kunyomi": [
+        "さが.す"
+      ],
+      "meaning_en": "search",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "捜す",
+          "reading": "さがす",
+          "en": "to search for"
+        },
+        {
+          "word": "捜査",
+          "reading": "そうさ",
+          "en": "investigation"
+        }
+      ],
+      "mnemonic": "A hand (扌) feeling around in the dark."
+    },
+    {
+      "char": "占",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "し.める",
+        "うらな.う"
+      ],
+      "meaning_en": "occupy; divine",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "独占",
+          "reading": "どくせん",
+          "en": "monopoly"
+        },
+        {
+          "word": "占う",
+          "reading": "うらなう",
+          "en": "to tell fortunes"
+        }
+      ],
+      "mnemonic": "A mouth (口) reading the cracks (卜)."
+    },
+    {
+      "char": "封",
+      "onyomi": [
+        "フウ",
+        "ホウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "seal",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "封筒",
+          "reading": "ふうとう",
+          "en": "envelope"
+        },
+        {
+          "word": "開封",
+          "reading": "かいふう",
+          "en": "opening (a letter)"
+        }
+      ],
+      "mnemonic": "Earth (土土) piled up and sealed by hand (寸)."
+    },
+    {
+      "char": "被",
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "こうむ.る",
+        "おお.う",
+        "かぶ.る",
+        "かぶ.せる"
+      ],
+      "meaning_en": "suffer; wear",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "被害",
+          "reading": "ひがい",
+          "en": "damage"
+        },
+        {
+          "word": "被る",
+          "reading": "かぶる",
+          "en": "to wear on the head"
+        }
+      ],
+      "mnemonic": "Clothes (衤) covering the skin (皮)."
+    },
+    {
+      "char": "揮",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "ふる.う"
+      ],
+      "meaning_en": "wave, direct",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "指揮",
+          "reading": "しき",
+          "en": "command"
+        },
+        {
+          "word": "発揮",
+          "reading": "はっき",
+          "en": "display (of ability)"
+        }
+      ],
+      "mnemonic": "A hand (扌) waving over the army (軍)."
+    },
+    {
+      "char": "操",
+      "onyomi": [
+        "ソウ",
+        "サン"
+      ],
+      "kunyomi": [
+        "みさお",
+        "あやつ.る"
+      ],
+      "meaning_en": "handle",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "操作",
+          "reading": "そうさ",
+          "en": "operation"
+        },
+        {
+          "word": "体操",
+          "reading": "たいそう",
+          "en": "exercises"
+        }
+      ],
+      "mnemonic": "A hand (扌) working the many mouths of a machine."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>台風<rt>たいふう</rt></ruby>のため、<ruby>大会<rt>たいかい</rt></ruby>は<ruby>中止<rt>ちゅうし</rt></ruby>をよぎなく＿＿。",
+      "options": [
+        "させた",
+        "した",
+        "された",
+        "なった"
+      ],
+      "correct": "された",
+      "explanation": "Be forced to: をよぎなくされる."
+    },
+    {
+      "prompt": "Complete: <ruby>不況<rt>ふきょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くの<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>倒産<rt>とうさん</rt></ruby>をよぎなく＿＿。",
+      "options": [
+        "された",
+        "なった",
+        "できた",
+        "させた"
+      ],
+      "correct": "させた",
+      "explanation": "Force to: をよぎなくさせる."
+    },
+    {
+      "prompt": "What kind of noun usually comes before をよぎなくされる?",
+      "options": [
+        "A する-noun like <ruby>中止<rt>ちゅうし</rt></ruby>",
+        "A person's name",
+        "An adjective",
+        "A place name"
+      ],
+      "correct": "A する-noun like <ruby>中止<rt>ちゅうし</rt></ruby>",
+      "explanation": "<ruby>中止<rt>ちゅうし</rt></ruby>, <ruby>変更<rt>へんこう</rt></ruby>, <ruby>入院<rt>にゅういん</rt></ruby> and so on."
+    },
+    {
+      "prompt": "Which word means \"envelope\"?",
+      "options": [
+        "<ruby>被害<rt>ひがい</rt></ruby>",
+        "<ruby>封筒<rt>ふうとう</rt></ruby>",
+        "<ruby>捜査<rt>そうさ</rt></ruby>",
+        "<ruby>操作<rt>そうさ</rt></ruby>"
+      ],
+      "correct": "<ruby>封筒<rt>ふうとう</rt></ruby>",
+      "explanation": "<ruby>封筒<rt>ふうとう</rt></ruby>: envelope."
+    },
+    {
+      "prompt": "How is 被害⁠ read?",
+      "options": [
+        "ひかい",
+        "びがい",
+        "ひがい",
+        "ひけい"
+      ],
+      "correct": "ひがい",
+      "explanation": "被害⁠ is read ひがい."
+    },
+    {
+      "prompt": "Review (lesson 1): complete <ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>を<ruby>感動<rt>かんどう</rt></ruby>させずには＿＿。",
+      "options": [
+        "されない",
+        "すまない",
+        "ならない",
+        "おかない"
+      ],
+      "correct": "おかない",
+      "explanation": "Will surely: ずにはおかない."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: けがのため、<ruby>彼<rt>かれ</rt></ruby>は<ruby>引退<rt>いんたい</rt></ruby>をよぎなくされた。",
+      "options": [
+        "Injury forced him to retire.",
+        "He retired happily.",
+        "He recovered and kept playing.",
+        "He chose to retire early."
+      ],
+      "correct": "Injury forced him to retire.",
+      "explanation": "をよぎなくされる: forced to."
+    },
+    {
+      "prompt": "Which word means \"investigation\"?",
+      "options": [
+        "<ruby>操作<rt>そうさ</rt></ruby>",
+        "<ruby>捜査<rt>そうさ</rt></ruby>",
+        "<ruby>指揮<rt>しき</rt></ruby>",
+        "<ruby>独占<rt>どくせん</rt></ruby>"
+      ],
+      "correct": "<ruby>捜査<rt>そうさ</rt></ruby>",
+      "explanation": "<ruby>捜査<rt>そうさ</rt></ruby>: investigation."
+    },
+    {
+      "prompt": "Read: <ruby>大雪<rt>おおゆき</rt></ruby>が、<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>運休<rt>うんきゅう</rt></ruby>をよぎなくさせた。",
+      "options": [
+        "The trains ran in the snow.",
+        "It didn't snow.",
+        "Heavy snow forced the trains to stop.",
+        "The trains were late for other reasons."
+      ],
+      "correct": "Heavy snow forced the trains to stop.",
+      "explanation": "をよぎなくさせる: force to."
+    },
+    {
+      "prompt": "Read: ドアに<ruby>指<rt>ゆび</rt></ruby>を<ruby>挟<rt>はさ</rt></ruby>んでしまった。",
+      "options": [
+        "I opened the door with my finger.",
+        "I painted the door.",
+        "I locked the door.",
+        "I caught my finger in the door."
+      ],
+      "correct": "I caught my finger in the door.",
+      "explanation": "<ruby>挟<rt>はさ</rt></ruby>む: to catch between."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-9-will-surely"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

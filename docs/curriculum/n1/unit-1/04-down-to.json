@@ -1,0 +1,531 @@
+{
+  "id": "japanese-n1-unit-1-down-to",
+  "slug": "n1-unit-1-down-to",
+  "unit": "Japanese N1 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Down to the Last Detail",
+  "title_jp": "〜に いたるまで",
+  "objectives": [
+    "I can say how far something extends, down to the smallest detail.",
+    "Say \"even down to\" with N にいたるまで",
+    "Say \"only when it came to\" with N にいたって",
+    "Talk about eras, emperors, palaces, centuries, graves and ruins"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>昭和<rt>しょうわ</rt></ruby>",
+      "",
+      "the Showa era (1926–1989)"
+    ],
+    [
+      "<ruby>天皇<rt>てんのう</rt></ruby>",
+      "",
+      "the emperor (of Japan)"
+    ],
+    [
+      "<ruby>皇后<rt>こうごう</rt></ruby>",
+      "",
+      "the empress"
+    ],
+    [
+      "<ruby>殿様<rt>とのさま</rt></ruby>",
+      "",
+      "feudal lord"
+    ],
+    [
+      "<ruby>宮殿<rt>きゅうでん</rt></ruby>",
+      "",
+      "palace"
+    ],
+    [
+      "<ruby>神宮<rt>じんぐう</rt></ruby>",
+      "",
+      "major Shinto shrine"
+    ],
+    [
+      "<ruby>世紀<rt>せいき</rt></ruby>",
+      "",
+      "century"
+    ],
+    [
+      "お<ruby>墓<rt>はか</rt></ruby>",
+      "",
+      "grave"
+    ],
+    [
+      "いせき",
+      "",
+      "ruins, historic site"
+    ],
+    [
+      "〜にいたるまで",
+      "",
+      "even down to"
+    ],
+    [
+      "〜にいたって",
+      "",
+      "only when it came to"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "昭和",
+      "word_reading": "しょうわ"
+    },
+    {
+      "word_japanese": "天皇",
+      "word_reading": "てんのう"
+    },
+    {
+      "word_japanese": "皇后",
+      "word_reading": "こうごう"
+    },
+    {
+      "word_japanese": "殿様",
+      "word_reading": "とのさま"
+    },
+    {
+      "word_japanese": "宮殿",
+      "word_reading": "きゅうでん"
+    },
+    {
+      "word_japanese": "神宮",
+      "word_reading": "じんぐう"
+    },
+    {
+      "word_japanese": "世紀",
+      "word_reading": "せいき"
+    },
+    {
+      "word_japanese": "お墓",
+      "word_reading": "おはか"
+    }
+  ],
+  "concept": {
+    "title": "How far it reaches",
+    "text": "N にいたるまで stresses how far a range extends, even to the smallest or most surprising point:\n<ruby>子<rt>こ</rt></ruby>どもからお<ruby>年寄<rt>としよ</rt></ruby>りにいたるまで、みんなが<ruby>楽<rt>たの</rt></ruby>しめる。 Everyone, from children down to the elderly, can enjoy it.\nIt is often paired with から: A から B にいたるまで.\n\nN にいたって says that only when things reached a serious point did something finally happen:\n<ruby>事故<rt>じこ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きるにいたって、ようやく<ruby>対策<rt>たいさく</rt></ruby>が<ruby>取<rt>と</rt></ruby>られた。",
+    "examples": [
+      "<ruby>食事<rt>しょくじ</rt></ruby>から<ruby>服<rt>ふく</rt></ruby>にいたるまで、<ruby>母<rt>はは</rt></ruby>が<ruby>決<rt>き</rt></ruby>めていた。",
+      "<ruby>病気<rt>びょうき</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなるにいたって、<ruby>初<rt>はじ</rt></ruby>めて<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Even down to: 〜にいたるまで",
+      "pattern": "(N から) N + にいたるまで",
+      "explanation": "Stresses the full range, down to the last point.",
+      "examples": [
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもからお<ruby>年寄<rt>としよ</rt></ruby>りにいたるまで、みんなが<ruby>楽<rt>たの</rt></ruby>しめる。",
+          "romaji": "",
+          "meaning": "Everyone, from children down to the elderly, can enjoy it."
+        },
+        {
+          "japanese": "<ruby>食事<rt>しょくじ</rt></ruby>から<ruby>服<rt>ふく</rt></ruby>にいたるまで、<ruby>母<rt>はは</rt></ruby>が<ruby>決<rt>き</rt></ruby>めていた。",
+          "romaji": "",
+          "meaning": "My mother decided everything, from meals down to clothes."
+        },
+        {
+          "japanese": "この<ruby>宮殿<rt>きゅうでん</rt></ruby>は、<ruby>柱<rt>はしら</rt></ruby>から<ruby>窓<rt>まど</rt></ruby>にいたるまで<ruby>美<rt>うつく</rt></ruby>しい。",
+          "romaji": "",
+          "meaning": "This palace is beautiful in every detail, from pillars to windows."
+        },
+        {
+          "japanese": "<ruby>昭和<rt>しょうわ</rt></ruby>から<ruby>現在<rt>げんざい</rt></ruby>にいたるまで、この<ruby>店<rt>みせ</rt></ruby>は<ruby>続<rt>つづ</rt></ruby>いている。",
+          "romaji": "",
+          "meaning": "This shop has continued from the Showa era to the present day."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Only when it came to: 〜にいたって",
+      "pattern": "N / V-る + にいたって",
+      "explanation": "Things had to get that bad before anything happened.",
+      "examples": [
+        {
+          "japanese": "<ruby>事故<rt>じこ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きるにいたって、ようやく<ruby>対策<rt>たいさく</rt></ruby>が<ruby>取<rt>と</rt></ruby>られた。",
+          "romaji": "",
+          "meaning": "Only when an accident happened were measures finally taken."
+        },
+        {
+          "japanese": "<ruby>病気<rt>びょうき</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなるにいたって、<ruby>初<rt>はじ</rt></ruby>めて<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+          "romaji": "",
+          "meaning": "He only went to hospital when his illness got worse."
+        },
+        {
+          "japanese": "<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>倒<rt>たお</rt></ruby>れるにいたって、<ruby>社長<rt>しゃちょう</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>失敗<rt>しっぱい</rt></ruby>を<ruby>認<rt>みと</rt></ruby>めた。",
+          "romaji": "",
+          "meaning": "Only when the company collapsed did the president admit his mistake."
+        },
+        {
+          "japanese": "この<ruby>段階<rt>だんかい</rt></ruby>にいたって、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>変<rt>か</rt></ruby>えるのは<ruby>難<rt>むずか</rt></ruby>しい。",
+          "romaji": "",
+          "meaning": "At this stage, it is hard to change the plan."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>昭和<rt>しょうわ</rt></ruby>の<ruby>初<rt>はじ</rt></ruby>めに<ruby>生<rt>う</rt></ruby>まれた。",
+      "My grandmother was born at the start of the Showa era."
+    ],
+    [
+      "お<ruby>正月<rt>しょうがつ</rt></ruby>に<ruby>家族<rt>かぞく</rt></ruby>で<ruby>神宮<rt>じんぐう</rt></ruby>へお<ruby>参<rt>まい</rt></ruby>りした。",
+      "At New Year our family visited a major shrine."
+    ],
+    [
+      "このいせきは<ruby>三世紀<rt>さんせいき</rt></ruby>ごろのものだ。",
+      "These ruins date from around the third century."
+    ],
+    [
+      "おぼんには<ruby>先祖<rt>せんぞ</rt></ruby>のお<ruby>墓<rt>はか</rt></ruby><ruby>参<rt>まい</rt></ruby>りをする。",
+      "During Obon we visit our ancestors' graves."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "この<ruby>旅館<rt>りょかん</rt></ruby>、すごいね。",
+      "ゆき",
+      "うん。<ruby>料理<rt>りょうり</rt></ruby>から<ruby>部屋<rt>へや</rt></ruby>の<ruby>花<rt>はな</rt></ruby>にいたるまで、<ruby>全部<rt>ぜんぶ</rt></ruby>きれいだね。"
+    ],
+    [
+      "アナ",
+      "あのいせきは、いつ<ruby>見<rt>み</rt></ruby>つかったんですか。",
+      "たなか",
+      "<ruby>道路<rt>どうろ</rt></ruby>の<ruby>工事<rt>こうじ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まるにいたって、<ruby>初<rt>はじ</rt></ruby>めて<ruby>見<rt>み</rt></ruby>つかったそうです。"
+    ],
+    [
+      "マイ",
+      "<ruby>京都<rt>きょうと</rt></ruby>の<ruby>宮殿<rt>きゅうでん</rt></ruby>、<ruby>行<rt>い</rt></ruby>ったことある？",
+      "リー",
+      "あるよ。<ruby>昔<rt>むかし</rt></ruby>は<ruby>天皇<rt>てんのう</rt></ruby>と<ruby>皇后<rt>こうごう</rt></ruby>が<ruby>住<rt>す</rt></ruby>んでいたんだって。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "昭",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "bright; Showa",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "昭和",
+          "reading": "しょうわ",
+          "en": "Showa era"
+        },
+        {
+          "word": "昭和時代",
+          "reading": "しょうわじだい",
+          "en": "Showa period"
+        }
+      ],
+      "mnemonic": "The sun (日) calling (召) up light."
+    },
+    {
+      "char": "皇",
+      "onyomi": [
+        "コウ",
+        "オウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "emperor",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "天皇",
+          "reading": "てんのう",
+          "en": "emperor"
+        },
+        {
+          "word": "皇后",
+          "reading": "こうごう",
+          "en": "empress"
+        }
+      ],
+      "mnemonic": "A king (王) shining white (白) above."
+    },
+    {
+      "char": "后",
+      "onyomi": [
+        "コウ",
+        "ゴ"
+      ],
+      "kunyomi": [
+        "きさき"
+      ],
+      "meaning_en": "empress",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "皇后",
+          "reading": "こうごう",
+          "en": "empress"
+        },
+        {
+          "word": "皇太后",
+          "reading": "こうたいごう",
+          "en": "empress dowager"
+        }
+      ],
+      "mnemonic": "One who speaks (口) from behind the throne."
+    },
+    {
+      "char": "殿",
+      "onyomi": [
+        "デン",
+        "テン"
+      ],
+      "kunyomi": [
+        "との",
+        "-どの"
+      ],
+      "meaning_en": "palace; lord",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "殿様",
+          "reading": "とのさま",
+          "en": "feudal lord"
+        },
+        {
+          "word": "宮殿",
+          "reading": "きゅうでん",
+          "en": "palace"
+        }
+      ],
+      "mnemonic": "A great hall with a weapon (殳) on guard."
+    },
+    {
+      "char": "宮",
+      "onyomi": [
+        "キュウ",
+        "グウ",
+        "ク",
+        "クウ"
+      ],
+      "kunyomi": [
+        "みや"
+      ],
+      "meaning_en": "palace, shrine",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "宮殿",
+          "reading": "きゅうでん",
+          "en": "palace"
+        },
+        {
+          "word": "神宮",
+          "reading": "じんぐう",
+          "en": "grand shrine"
+        }
+      ],
+      "mnemonic": "Rooms joined under one roof (宀)."
+    },
+    {
+      "char": "紀",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "chronicle, era",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "世紀",
+          "reading": "せいき",
+          "en": "century"
+        },
+        {
+          "word": "紀元",
+          "reading": "きげん",
+          "en": "era"
+        }
+      ],
+      "mnemonic": "Threads (糸) of one's own (己) story: a record."
+    },
+    {
+      "char": "墓",
+      "onyomi": [
+        "ボ"
+      ],
+      "kunyomi": [
+        "はか"
+      ],
+      "meaning_en": "grave",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "お墓",
+          "reading": "おはか",
+          "en": "grave"
+        },
+        {
+          "word": "墓地",
+          "reading": "ぼち",
+          "en": "cemetery"
+        }
+      ],
+      "mnemonic": "Earth (土) where the sun sets (莫)."
+    },
+    {
+      "char": "跡",
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "あと"
+      ],
+      "meaning_en": "trace, ruins",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "遺跡",
+          "reading": "いせき",
+          "en": "ruins"
+        },
+        {
+          "word": "足跡",
+          "reading": "あしあと",
+          "en": "footprint"
+        }
+      ],
+      "mnemonic": "Footprints (足) that remain (亦)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どもからお<ruby>年寄<rt>としよ</rt></ruby>りに＿＿、みんなが<ruby>楽<rt>たの</rt></ruby>しめる。",
+      "options": [
+        "いたるまで",
+        "いたって",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "そばから"
+      ],
+      "correct": "いたるまで",
+      "explanation": "Even down to: にいたるまで."
+    },
+    {
+      "prompt": "Complete: <ruby>事故<rt>じこ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きるに＿＿、ようやく<ruby>対策<rt>たいさく</rt></ruby>が<ruby>取<rt>と</rt></ruby>られた。",
+      "options": [
+        "いたるまで",
+        "いたって",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "なり"
+      ],
+      "correct": "いたって",
+      "explanation": "Only when it came to: にいたって."
+    },
+    {
+      "prompt": "What does <ruby>食事<rt>しょくじ</rt></ruby>から<ruby>服<rt>ふく</rt></ruby>にいたるまで<ruby>母<rt>はは</rt></ruby>が<ruby>決<rt>き</rt></ruby>めていた mean?",
+      "options": [
+        "Mother decided only the meals.",
+        "Mother went from the kitchen to buy clothes.",
+        "Mother decided everything, meals and clothes included.",
+        "Mother never decided anything."
+      ],
+      "correct": "Mother decided everything, meals and clothes included.",
+      "explanation": "にいたるまで: the full range."
+    },
+    {
+      "prompt": "Which word means \"century\"?",
+      "options": [
+        "<ruby>昭和<rt>しょうわ</rt></ruby>",
+        "いせき",
+        "<ruby>神宮<rt>じんぐう</rt></ruby>",
+        "<ruby>世紀<rt>せいき</rt></ruby>"
+      ],
+      "correct": "<ruby>世紀<rt>せいき</rt></ruby>",
+      "explanation": "<ruby>世紀<rt>せいき</rt></ruby>: century."
+    },
+    {
+      "prompt": "How is 宮殿⁠ read?",
+      "options": [
+        "きゅうでん",
+        "みやでん",
+        "きゅうてん",
+        "ぐうでん"
+      ],
+      "correct": "きゅうでん",
+      "explanation": "宮殿⁠ is read きゅうでん."
+    },
+    {
+      "prompt": "Review (lesson 3): complete <ruby>東京<rt>とうきょう</rt></ruby>を＿＿、<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>公演<rt>こうえん</rt></ruby>する。",
+      "options": [
+        "いたるまで",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "いたって",
+        "そばから"
+      ],
+      "correct": "<ruby>皮切<rt>かわき</rt></ruby>りに",
+      "explanation": "Starting with: を<ruby>皮切<rt>かわき</rt></ruby>りに."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>病気<rt>びょうき</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなるにいたって、<ruby>初<rt>はじ</rt></ruby>めて<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+      "options": [
+        "He went to hospital as soon as he felt ill.",
+        "He never went to hospital.",
+        "He went to hospital only when his illness got worse.",
+        "His illness got better in hospital."
+      ],
+      "correct": "He went to hospital only when his illness got worse.",
+      "explanation": "にいたって: only when it came to."
+    },
+    {
+      "prompt": "Which word means \"ruins, historic site\"?",
+      "options": [
+        "お<ruby>墓<rt>はか</rt></ruby>",
+        "<ruby>宮殿<rt>きゅうでん</rt></ruby>",
+        "<ruby>殿様<rt>とのさま</rt></ruby>",
+        "いせき"
+      ],
+      "correct": "いせき",
+      "explanation": "いせき: ruins."
+    },
+    {
+      "prompt": "Read: <ruby>昭和<rt>しょうわ</rt></ruby>から<ruby>現在<rt>げんざい</rt></ruby>にいたるまで、この<ruby>店<rt>みせ</rt></ruby>は<ruby>続<rt>つづ</rt></ruby>いている。",
+      "options": [
+        "The shop has lasted from the Showa era until today.",
+        "The shop closed in the Showa era.",
+        "The shop opened recently.",
+        "The shop moved during the Showa era."
+      ],
+      "correct": "The shop has lasted from the Showa era until today.",
+      "explanation": "にいたるまで: all the way to."
+    },
+    {
+      "prompt": "Read: このいせきは<ruby>三世紀<rt>さんせいき</rt></ruby>ごろのものだ。",
+      "options": [
+        "These ruins are three hundred years old.",
+        "These ruins are from around the third century.",
+        "These ruins were built last century.",
+        "These ruins are thirty years old."
+      ],
+      "correct": "These ruins are from around the third century.",
+      "explanation": "<ruby>世紀<rt>せいき</rt></ruby>: century."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-1-starting-with"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

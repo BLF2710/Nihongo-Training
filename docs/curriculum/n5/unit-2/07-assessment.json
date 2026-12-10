@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n5-unit-2-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "family-pair",
+      "prompt": "A speaker says あにと おとうとです。 Who are these people?",
+      "options": [
+        "Their parents",
+        "Their older and younger brothers",
+        "Their sisters",
+        "Their friends"
+      ],
+      "correctIndex": 1,
+      "explanation": "あに is an older brother and おとうと a younger brother."
+    },
+    {
+      "id": "family-age",
+      "prompt": "Read: いもうとは 10さいです。 Which is true?",
+      "options": [
+        "The older sister is ten.",
+        "The younger brother is ten.",
+        "The mother is ten.",
+        "The younger sister is ten."
+      ],
+      "correctIndex": 3,
+      "explanation": "いもうと is a younger sister."
+    },
+    {
+      "id": "person-question",
+      "prompt": "You want to identify the person standing nearby. Which question asks who?",
+      "options": [
+        "この ひとは だれですか。",
+        "この ひとは どこですか。",
+        "この ひとは なんさいですか。",
+        "これは なんですか。"
+      ],
+      "correctIndex": 0,
+      "explanation": "だれ asks who."
+    },
+    {
+      "id": "residence",
+      "prompt": "Choose: My older sister lives in Osaka.",
+      "options": [
+        "あねは おおさかから きました。",
+        "あねは おおさかが すきです。",
+        "あねは おおさかに すんでいます。",
+        "あねは おおさかのです。"
+      ],
+      "correctIndex": 2,
+      "explanation": "に すんでいます is where someone lives."
+    },
+    {
+      "id": "residence-question",
+      "prompt": "Complete: どこ ___ すんでいますか。",
+      "options": [
+        "を",
+        "が",
+        "と",
+        "に"
+      ],
+      "correctIndex": 3,
+      "explanation": "に marks the place where you live."
+    },
+    {
+      "id": "noun-link",
+      "prompt": "What does にほんの まち mean?",
+      "options": [
+        "Japan and a town",
+        "a town in Japan",
+        "a town's name",
+        "a Japanese person"
+      ],
+      "correctIndex": 1,
+      "explanation": "の links Japan to the main noun まち."
+    },
+    {
+      "id": "ownership",
+      "prompt": "Read: その かさは ちちのです。 Who owns the umbrella?",
+      "options": [
+        "The speaker's father",
+        "The speaker's mother",
+        "The listener",
+        "The speaker's sister"
+      ],
+      "correctIndex": 0,
+      "explanation": "ちちの means my father's."
+    },
+    {
+      "id": "whose",
+      "prompt": "You found a pen. Ask who owns it.",
+      "options": [
+        "これは どこですか。",
+        "これは なんさいですか。",
+        "これは だれの ペンですか。",
+        "これは どこの まちですか。"
+      ],
+      "correctIndex": 2,
+      "explanation": "だれの asks whose."
+    },
+    {
+      "id": "preference",
+      "prompt": "Complete: さかな ___ すきです。",
+      "options": [
+        "を",
+        "が",
+        "に",
+        "から"
+      ],
+      "correctIndex": 1,
+      "explanation": "すきです takes が."
+    },
+    {
+      "id": "dislike",
+      "prompt": "Choose: I do not like meat.",
+      "options": [
+        "にくが すきです。",
+        "にくを たべます。",
+        "にくを ください。",
+        "にくは すきじゃないです。"
+      ],
+      "correctIndex": 3,
+      "explanation": "すきじゃないです is do not like."
+    },
+    {
+      "id": "soft-refusal",
+      "prompt": "Someone offers meat. You hear にくは ちょっと…。 What is the likely intention?",
+      "options": [
+        "Ask for a small portion",
+        "Ask whose meat it is",
+        "Politely decline the meat",
+        "Say they always eat meat"
+      ],
+      "correctIndex": 2,
+      "explanation": "ちょっと… softens a refusal."
+    },
+    {
+      "id": "object",
+      "prompt": "Choose the correct way to say: I drink tea.",
+      "options": [
+        "おちゃを のみます。",
+        "おちゃが のみます。",
+        "おちゃに のみます。",
+        "おちゃを たべます。"
+      ],
+      "correctIndex": 0,
+      "explanation": "を marks what you drink; tea takes のみます."
+    },
+    {
+      "id": "frequency",
+      "prompt": "Read: パンを よく たべます。 What does よく tell you?",
+      "options": [
+        "The speaker never eats bread.",
+        "The speaker dislikes bread.",
+        "The speaker is asking for bread.",
+        "The speaker eats bread often."
+      ],
+      "correctIndex": 3,
+      "explanation": "よく means often."
+    },
+    {
+      "id": "negative-frequency",
+      "prompt": "Choose: I do not drink coffee often.",
+      "options": [
+        "コーヒーは あまり のみます。",
+        "コーヒーは あまり のみません。",
+        "コーヒーを いつも のみます。",
+        "コーヒーが すきです。"
+      ],
+      "correctIndex": 1,
+      "explanation": "あまり goes with a negative verb."
+    },
+    {
+      "id": "integrated",
+      "prompt": "Read: ははは とうきょうに すんでいます。おちゃが すきです。あさごはんは よく パンを たべます。 Which summary matches?",
+      "options": [
+        "The mother lives in Osaka and dislikes tea.",
+        "The father lives in Tokyo and often eats eggs.",
+        "The mother lives in Tokyo, likes tea, and often eats bread for breakfast.",
+        "The mother never eats breakfast."
+      ],
+      "correctIndex": 2,
+      "explanation": "Each sentence gives one fact about はは."
+    }
+  ]
+}

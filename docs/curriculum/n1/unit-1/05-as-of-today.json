@@ -1,0 +1,592 @@
+{
+  "id": "japanese-n1-unit-1-as-of-today",
+  "slug": "n1-unit-1-as-of-today",
+  "unit": "Japanese N1 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "As of Today",
+  "title_jp": "〜を かぎりに",
+  "objectives": [
+    "I can announce that something ends as of a given time.",
+    "Say \"as of, for the last time\" with N を<ruby>限<rt>かぎ</rt></ruby>りに",
+    "Use N を<ruby>最後<rt>さいご</rt></ruby>に",
+    "Talk about completion, postponing, changes, moves, deposits, signatures and slips"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>終了<rt>しゅうりょう</rt></ruby>",
+      "",
+      "end, close (+ する)"
+    ],
+    [
+      "<ruby>完了<rt>かんりょう</rt></ruby>",
+      "",
+      "completion (+ する)"
+    ],
+    [
+      "<ruby>延期<rt>えんき</rt></ruby>",
+      "",
+      "postponement (+ する)"
+    ],
+    [
+      "<ruby>延<rt>の</rt></ruby>ばす",
+      "",
+      "to extend, put off"
+    ],
+    [
+      "<ruby>着替<rt>きが</rt></ruby>える",
+      "",
+      "to change clothes"
+    ],
+    [
+      "<ruby>両替<rt>りょうがえ</rt></ruby>",
+      "",
+      "money exchange (+ する)"
+    ],
+    [
+      "<ruby>移動<rt>いどう</rt></ruby>",
+      "",
+      "moving, transfer (+ する)"
+    ],
+    [
+      "<ruby>預金<rt>よきん</rt></ruby>",
+      "",
+      "bank deposit, savings"
+    ],
+    [
+      "<ruby>署名<rt>しょめい</rt></ruby>",
+      "",
+      "signature (+ する)"
+    ],
+    [
+      "<ruby>手帳<rt>てちょう</rt></ruby>",
+      "",
+      "pocket diary, notebook"
+    ],
+    [
+      "<ruby>投票<rt>とうひょう</rt></ruby>",
+      "",
+      "vote (+ する)"
+    ],
+    [
+      "〜を<ruby>限<rt>かぎ</rt></ruby>りに",
+      "",
+      "as of, for the last time"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "終了",
+      "word_reading": "しゅうりょう"
+    },
+    {
+      "word_japanese": "完了",
+      "word_reading": "かんりょう"
+    },
+    {
+      "word_japanese": "延期",
+      "word_reading": "えんき"
+    },
+    {
+      "word_japanese": "延ばす",
+      "word_reading": "のばす"
+    },
+    {
+      "word_japanese": "着替える",
+      "word_reading": "きがえる"
+    },
+    {
+      "word_japanese": "両替",
+      "word_reading": "りょうがえ"
+    },
+    {
+      "word_japanese": "移動",
+      "word_reading": "いどう"
+    },
+    {
+      "word_japanese": "預金",
+      "word_reading": "よきん"
+    },
+    {
+      "word_japanese": "署名",
+      "word_reading": "しょめい"
+    },
+    {
+      "word_japanese": "手帳",
+      "word_reading": "てちょう"
+    },
+    {
+      "word_japanese": "投票",
+      "word_reading": "とうひょう"
+    }
+  ],
+  "concept": {
+    "title": "The last time",
+    "text": "N を<ruby>限<rt>かぎ</rt></ruby>りに marks the point from which something stops: \"as of, with … as the last\":\n<ruby>今日<rt>きょう</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに、たばこをやめる。 As of today, I'm giving up smoking.\n<ruby>本日<rt>ほんじつ</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに<ruby>閉店<rt>へいてん</rt></ruby>いたします。 We close after today.\nN is usually a time: <ruby>今日<rt>きょう</rt></ruby>, <ruby>今回<rt>こんかい</rt></ruby>, <ruby>今月<rt>こんげつ</rt></ruby>.\n\nN を<ruby>最後<rt>さいご</rt></ruby>に is similar and more neutral: この<ruby>試合<rt>しあい</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>に<ruby>引退<rt>いんたい</rt></ruby>する。",
+    "examples": [
+      "<ruby>今月<rt>こんげつ</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに、この<ruby>番組<rt>ばんぐみ</rt></ruby>は<ruby>終了<rt>しゅうりょう</rt></ruby>します。",
+      "この<ruby>大会<rt>たいかい</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>に、<ruby>選手<rt>せんしゅ</rt></ruby>を<ruby>引退<rt>いんたい</rt></ruby>する。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "As of, for the last time: 〜を<ruby>限<rt>かぎ</rt></ruby>りに",
+      "pattern": "N (<ruby>今日<rt>きょう</rt></ruby>, <ruby>今回<rt>こんかい</rt></ruby>…) + を<ruby>限<rt>かぎ</rt></ruby>りに",
+      "explanation": "Something stops from that point on. Often a firm decision or an announcement.",
+      "examples": [
+        {
+          "japanese": "<ruby>今日<rt>きょう</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに、たばこをやめる。",
+          "romaji": "",
+          "meaning": "As of today, I'm giving up smoking."
+        },
+        {
+          "japanese": "<ruby>本日<rt>ほんじつ</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに<ruby>閉店<rt>へいてん</rt></ruby>いたします。",
+          "romaji": "",
+          "meaning": "We close after today."
+        },
+        {
+          "japanese": "<ruby>今月<rt>こんげつ</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに、この<ruby>番組<rt>ばんぐみ</rt></ruby>は<ruby>終了<rt>しゅうりょう</rt></ruby>します。",
+          "romaji": "",
+          "meaning": "This programme ends at the end of this month."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>今回<rt>こんかい</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに、<ruby>会長<rt>かいちょう</rt></ruby>を<ruby>辞<rt>や</rt></ruby>めることにした。",
+          "romaji": "",
+          "meaning": "He has decided to step down as chairman after this time."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "With … as the last: 〜を<ruby>最後<rt>さいご</rt></ruby>に",
+      "pattern": "N + を<ruby>最後<rt>さいご</rt></ruby>に",
+      "explanation": "Neutral; also for things that simply stopped happening.",
+      "examples": [
+        {
+          "japanese": "この<ruby>大会<rt>たいかい</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>に、<ruby>選手<rt>せんしゅ</rt></ruby>を<ruby>引退<rt>いんたい</rt></ruby>する。",
+          "romaji": "",
+          "meaning": "I will retire from competition after this tournament."
+        },
+        {
+          "japanese": "その<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>に、<ruby>彼<rt>かれ</rt></ruby>かられんらくはない。",
+          "romaji": "",
+          "meaning": "Since that letter, I haven't heard from him."
+        },
+        {
+          "japanese": "<ruby>三月<rt>さんがつ</rt></ruby>の<ruby>投票<rt>とうひょう</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>に、この<ruby>制度<rt>せいど</rt></ruby>はなくなる。",
+          "romaji": "",
+          "meaning": "This system will end after the March vote."
+        },
+        {
+          "japanese": "この<ruby>旅行<rt>りょこう</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>に、しばらく<ruby>海外<rt>かいがい</rt></ruby>には<ruby>行<rt>い</rt></ruby>かない。",
+          "romaji": "",
+          "meaning": "After this trip, I won't go abroad for a while."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>雨<rt>あめ</rt></ruby>のため、<ruby>試合<rt>しあい</rt></ruby>は<ruby>来週<rt>らいしゅう</rt></ruby>に<ruby>延期<rt>えんき</rt></ruby>された。",
+      "Because of rain, the match was postponed until next week."
+    ],
+    [
+      "<ruby>空港<rt>くうこう</rt></ruby>で<ruby>円<rt>えん</rt></ruby>をドルに<ruby>両替<rt>りょうがえ</rt></ruby>した。",
+      "I changed yen into dollars at the airport."
+    ],
+    [
+      "この<ruby>書類<rt>しょるい</rt></ruby>に<ruby>署名<rt>しょめい</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします。",
+      "Please sign this document."
+    ],
+    [
+      "<ruby>予定<rt>よてい</rt></ruby>はいつも<ruby>手帳<rt>てちょう</rt></ruby>に<ruby>書<rt>か</rt></ruby>いている。",
+      "I always write my plans in my diary."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "またあまいもの<ruby>食<rt>た</rt></ruby>べてるの？",
+      "ゆき",
+      "<ruby>今日<rt>きょう</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに、やめるよ。<ruby>本当<rt>ほんとう</rt></ruby>に。"
+    ],
+    [
+      "アナ",
+      "あの<ruby>番組<rt>ばんぐみ</rt></ruby>、<ruby>終<rt>お</rt></ruby>わっちゃうんですか。",
+      "たなか",
+      "ええ、<ruby>今月<rt>こんげつ</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに<ruby>終了<rt>しゅうりょう</rt></ruby>するそうです。"
+    ],
+    [
+      "<ruby>客<rt>きゃく</rt></ruby>",
+      "<ruby>銀行<rt>ぎんこう</rt></ruby>の<ruby>預金<rt>よきん</rt></ruby>を<ruby>移動<rt>いどう</rt></ruby>したいんですが。",
+      "<ruby>行員<rt>こういん</rt></ruby>",
+      "では、こちらに<ruby>署名<rt>しょめい</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "了",
+      "onyomi": [
+        "リョウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "complete",
+      "stroke_count": 2,
+      "example_words": [
+        {
+          "word": "終了",
+          "reading": "しゅうりょう",
+          "en": "end"
+        },
+        {
+          "word": "完了",
+          "reading": "かんりょう",
+          "en": "completion"
+        }
+      ],
+      "mnemonic": "A child with arms tucked in: finished."
+    },
+    {
+      "char": "延",
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "の.びる",
+        "の.べる",
+        "の.べ",
+        "の.ばす"
+      ],
+      "meaning_en": "extend, postpone",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "延期",
+          "reading": "えんき",
+          "en": "postponement"
+        },
+        {
+          "word": "延ばす",
+          "reading": "のばす",
+          "en": "to extend"
+        }
+      ],
+      "mnemonic": "Walking (廴) on and on (正)."
+    },
+    {
+      "char": "替",
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "か.える",
+        "か.え-",
+        "か.わる"
+      ],
+      "meaning_en": "exchange",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "着替える",
+          "reading": "きがえる",
+          "en": "to change clothes"
+        },
+        {
+          "word": "両替",
+          "reading": "りょうがえ",
+          "en": "money exchange"
+        }
+      ],
+      "mnemonic": "Two men (夫夫) swapping places in the sun (日)."
+    },
+    {
+      "char": "移",
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [
+        "うつ.る",
+        "うつ.す"
+      ],
+      "meaning_en": "move, shift",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "移動",
+          "reading": "いどう",
+          "en": "moving"
+        },
+        {
+          "word": "移る",
+          "reading": "うつる",
+          "en": "to move"
+        }
+      ],
+      "mnemonic": "Grain (禾) carried in large amounts (多) elsewhere."
+    },
+    {
+      "char": "預",
+      "onyomi": [
+        "ヨ"
+      ],
+      "kunyomi": [
+        "あず.ける",
+        "あず.かる"
+      ],
+      "meaning_en": "deposit",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "預金",
+          "reading": "よきん",
+          "en": "deposit"
+        },
+        {
+          "word": "預ける",
+          "reading": "あずける",
+          "en": "to leave in care"
+        }
+      ],
+      "mnemonic": "Heads (頁) agreeing in advance (予)."
+    },
+    {
+      "char": "署",
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "sign; office",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "署名",
+          "reading": "しょめい",
+          "en": "signature"
+        },
+        {
+          "word": "警察署",
+          "reading": "けいさつしょ",
+          "en": "police station"
+        }
+      ],
+      "mnemonic": "A net (罒) over every person (者): an office."
+    },
+    {
+      "char": "帳",
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "とばり"
+      ],
+      "meaning_en": "notebook",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "手帳",
+          "reading": "てちょう",
+          "en": "diary"
+        },
+        {
+          "word": "通帳",
+          "reading": "つうちょう",
+          "en": "bankbook"
+        }
+      ],
+      "mnemonic": "Long (長) cloth (巾) pages."
+    },
+    {
+      "char": "票",
+      "onyomi": [
+        "ヒョウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "ballot, slip",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "投票",
+          "reading": "とうひょう",
+          "en": "vote"
+        },
+        {
+          "word": "伝票",
+          "reading": "でんぴょう",
+          "en": "slip"
+        }
+      ],
+      "mnemonic": "A slip held up in the open (示)."
+    }
+  ],
+  "reading": {
+    "genre": "Farewell notice",
+    "text_jp": "【<ruby>閉館<rt>へいかん</rt></ruby>のお<ruby>知<rt>し</rt></ruby>らせ】\n<ruby>市民<rt>しみん</rt></ruby><ruby>劇場<rt>げきじょう</rt></ruby>は、<ruby>昭和<rt>しょうわ</rt></ruby><ruby>三十年<rt>さんじゅうねん</rt></ruby>の<ruby>開館<rt>かいかん</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、<ruby>演劇<rt>えんげき</rt></ruby>から<ruby>子<rt>こ</rt></ruby>どもの<ruby>合唱<rt>がっしょう</rt></ruby>にいたるまで、<ruby>多<rt>おお</rt></ruby>くの<ruby>舞台<rt>ぶたい</rt></ruby>を<ruby>皆様<rt>みなさま</rt></ruby>にお<ruby>届<rt>とど</rt></ruby>けしてまいりました。\nしかし、<ruby>建物<rt>たてもの</rt></ruby>が<ruby>古<rt>ふる</rt></ruby>くなったため、<ruby>本年<rt>ほんねん</rt></ruby><ruby>三月<rt>さんがつ</rt></ruby><ruby>末<rt>まつ</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに<ruby>閉館<rt>へいかん</rt></ruby>することになりました。<ruby>最後<rt>さいご</rt></ruby>の<ruby>公演<rt>こうえん</rt></ruby>は、<ruby>市民<rt>しみん</rt></ruby>による<ruby>演奏会<rt>えんそうかい</rt></ruby>です。\nなお、<ruby>来年<rt>らいねん</rt></ruby><ruby>秋<rt>あき</rt></ruby>には、<ruby>駅前<rt>えきまえ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>劇場<rt>げきじょう</rt></ruby>が<ruby>完成<rt>かんせい</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。<ruby>開館<rt>かいかん</rt></ruby><ruby>記念<rt>きねん</rt></ruby>の<ruby>公演<rt>こうえん</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>再<rt>ふたた</rt></ruby>び<ruby>多<rt>おお</rt></ruby>くの<ruby>舞台<rt>ぶたい</rt></ruby>をお<ruby>届<rt>とど</rt></ruby>けいたします。",
+    "en_translation": "[Notice of closure]\nSince opening in 1955 (Showa 30), the Civic Theatre has brought you many performances, from drama all the way to children's choirs.\nHowever, as the building has grown old, it will close at the end of March this year. The final performance will be a concert by local residents.\nA new theatre is due to be completed by the station next autumn. Starting with an opening celebration, it will once again bring you many performances.",
+    "questions": [
+      {
+        "prompt": "Why is the theatre closing?",
+        "options": [
+          "Too few people came.",
+          "The building is old.",
+          "The city sold it.",
+          "There was a fire."
+        ],
+        "correct": "The building is old.",
+        "explanation": "<ruby>建物<rt>たてもの</rt></ruby>が<ruby>古<rt>ふる</rt></ruby>くなったため。"
+      },
+      {
+        "prompt": "What will the final performance be?",
+        "options": [
+          "A children's play",
+          "A famous actor's show",
+          "A concert by local residents",
+          "A dance festival"
+        ],
+        "correct": "A concert by local residents",
+        "explanation": "<ruby>最後<rt>さいご</rt></ruby>の<ruby>公演<rt>こうえん</rt></ruby>は、<ruby>市民<rt>しみん</rt></ruby>による<ruby>演奏会<rt>えんそうかい</rt></ruby>です。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The new theatre will be next to the old one.",
+        "answer": "false",
+        "explanation": "<ruby>駅前<rt>えきまえ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>劇場<rt>げきじょう</rt></ruby>が<ruby>完成<rt>かんせい</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>本年<rt>ほんねん</rt></ruby><ruby>三月<rt>さんがつ</rt></ruby><ruby>末<rt>まつ</rt></ruby>を___<ruby>閉館<rt>へいかん</rt></ruby>することになりました。",
+        "answers": [
+          "かぎりに"
+        ],
+        "explanation": "を<ruby>限<rt>かぎ</rt></ruby>りに: as of."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows the range of past performances?",
+        "explanation": "<ruby>演劇<rt>えんげき</rt></ruby>から<ruby>子<rt>こ</rt></ruby>どもの<ruby>合唱<rt>がっしょう</rt></ruby>にいたるまで、<ruby>多<rt>おお</rt></ruby>くの<ruby>舞台<rt>ぶたい</rt></ruby>を…",
+        "paragraph": 2,
+        "sentence": 1
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>今日<rt>きょう</rt></ruby>を＿＿、たばこをやめる。",
+      "options": [
+        "いたって",
+        "<ruby>限<rt>かぎ</rt></ruby>りに",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "そばから"
+      ],
+      "correct": "<ruby>限<rt>かぎ</rt></ruby>りに",
+      "explanation": "As of: を<ruby>限<rt>かぎ</rt></ruby>りに."
+    },
+    {
+      "prompt": "Complete: この<ruby>大会<rt>たいかい</rt></ruby>を＿＿、<ruby>引退<rt>いんたい</rt></ruby>する。",
+      "options": [
+        "いたるまで",
+        "そばから",
+        "<ruby>最後<rt>さいご</rt></ruby>に",
+        "なり"
+      ],
+      "correct": "<ruby>最後<rt>さいご</rt></ruby>に",
+      "explanation": "With … as the last: を<ruby>最後<rt>さいご</rt></ruby>に."
+    },
+    {
+      "prompt": "Which word means \"postponement\"?",
+      "options": [
+        "<ruby>終了<rt>しゅうりょう</rt></ruby>",
+        "<ruby>移動<rt>いどう</rt></ruby>",
+        "<ruby>両替<rt>りょうがえ</rt></ruby>",
+        "<ruby>延期<rt>えんき</rt></ruby>"
+      ],
+      "correct": "<ruby>延期<rt>えんき</rt></ruby>",
+      "explanation": "<ruby>延期<rt>えんき</rt></ruby>: postponement."
+    },
+    {
+      "prompt": "Which word means \"signature\"?",
+      "options": [
+        "<ruby>署名<rt>しょめい</rt></ruby>",
+        "<ruby>投票<rt>とうひょう</rt></ruby>",
+        "<ruby>手帳<rt>てちょう</rt></ruby>",
+        "<ruby>預金<rt>よきん</rt></ruby>"
+      ],
+      "correct": "<ruby>署名<rt>しょめい</rt></ruby>",
+      "explanation": "<ruby>署名<rt>しょめい</rt></ruby>: signature."
+    },
+    {
+      "prompt": "How is 両替⁠ read?",
+      "options": [
+        "りょうたい",
+        "りょうがえ",
+        "りょうかえ",
+        "りょがえ"
+      ],
+      "correct": "りょうがえ",
+      "explanation": "両替⁠ is read りょうがえ."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>子<rt>こ</rt></ruby>どもからお<ruby>年寄<rt>としよ</rt></ruby>りに＿＿、<ruby>楽<rt>たの</rt></ruby>しめる。",
+      "options": [
+        "<ruby>限<rt>かぎ</rt></ruby>りに",
+        "<ruby>最後<rt>さいご</rt></ruby>に",
+        "いたるまで",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに"
+      ],
+      "correct": "いたるまで",
+      "explanation": "Even down to: にいたるまで."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: その<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>に、<ruby>彼<rt>かれ</rt></ruby>かられんらくはない。",
+      "options": [
+        "His last letter arrived today.",
+        "He writes to me every week.",
+        "I sent him a final letter.",
+        "I haven't heard from him since that letter."
+      ],
+      "correct": "I haven't heard from him since that letter.",
+      "explanation": "を<ruby>最後<rt>さいご</rt></ruby>に: since that last time."
+    },
+    {
+      "prompt": "Which word means \"to change clothes\"?",
+      "options": [
+        "<ruby>着替<rt>きが</rt></ruby>える",
+        "<ruby>延<rt>の</rt></ruby>ばす",
+        "<ruby>移動<rt>いどう</rt></ruby>する",
+        "<ruby>署名<rt>しょめい</rt></ruby>する"
+      ],
+      "correct": "<ruby>着替<rt>きが</rt></ruby>える",
+      "explanation": "<ruby>着替<rt>きが</rt></ruby>える: to change clothes."
+    },
+    {
+      "prompt": "Read: <ruby>今月<rt>こんげつ</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに、この<ruby>番組<rt>ばんぐみ</rt></ruby>は<ruby>終了<rt>しゅうりょう</rt></ruby>します。",
+      "options": [
+        "This programme starts this month.",
+        "This programme ends at the end of the month.",
+        "This programme will run for a month.",
+        "This programme is shown monthly."
+      ],
+      "correct": "This programme ends at the end of the month.",
+      "explanation": "を<ruby>限<rt>かぎ</rt></ruby>りに: as of."
+    },
+    {
+      "prompt": "Read: <ruby>空港<rt>くうこう</rt></ruby>で<ruby>円<rt>えん</rt></ruby>をドルに<ruby>両替<rt>りょうがえ</rt></ruby>した。",
+      "options": [
+        "I lost my yen at the airport.",
+        "I paid in yen at the airport.",
+        "I changed yen into dollars at the airport.",
+        "I saved dollars in the bank."
+      ],
+      "correct": "I changed yen into dollars at the airport.",
+      "explanation": "<ruby>両替<rt>りょうがえ</rt></ruby>: money exchange."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-1-down-to"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

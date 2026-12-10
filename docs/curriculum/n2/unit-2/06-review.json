@@ -1,0 +1,289 @@
+{
+  "id": "japanese-n2-unit-2-review",
+  "slug": "n2-unit-2-review",
+  "unit": "Japanese N2 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 2 Review",
+  "title_jp": "ユニット2の ふくしゅう",
+  "objectives": [
+    "I can talk about conditions: what if, unless, even if, depending on and only after.",
+    "Choose between としたら, ないかぎり, たところで, しだい and てはじめて",
+    "Read a notice about an event and its conditions"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>内容<rt>ないよう</rt></ruby>",
+      "",
+      "content(s)"
+    ],
+    [
+      "<ruby>地元<rt>じもと</rt></ruby>",
+      "",
+      "local area, hometown"
+    ],
+    [
+      "<ruby>収入<rt>しゅうにゅう</rt></ruby>",
+      "",
+      "income"
+    ],
+    [
+      "<ruby>道具<rt>どうぐ</rt></ruby>",
+      "",
+      "tool"
+    ],
+    [
+      "<ruby>探<rt>さが</rt></ruby>す",
+      "",
+      "to look for"
+    ],
+    [
+      "<ruby>招待<rt>しょうたい</rt></ruby>",
+      "",
+      "invitation (+ する: to invite)"
+    ],
+    [
+      "<ruby>位置<rt>いち</rt></ruby>",
+      "",
+      "position, location"
+    ],
+    [
+      "<ruby>方向<rt>ほうこう</rt></ruby>",
+      "",
+      "direction"
+    ],
+    [
+      "<ruby>習慣<rt>しゅうかん</rt></ruby>",
+      "",
+      "habit, custom"
+    ],
+    [
+      "<ruby>慣<rt>な</rt></ruby>れる",
+      "",
+      "to get used to"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 2 together",
+    "text": "Conditions in five shapes:\n・としたら / とすれば: supposing (and what would follow)\n・ないかぎり: unless; かぎり: as long as\n・たところで: even if (it's no use)\n・N しだい: depends on; によっては: in some cases\n・てはじめて: only after; ないことには: not unless … first",
+    "examples": [
+      "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らないかぎり、<ruby>行<rt>い</rt></ruby>きます。",
+      "<ruby>行<rt>い</rt></ruby>くかどうかは<ruby>天気<rt>てんき</rt></ruby>しだいです。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>地元<rt>じもと</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るとしたら、どんな<ruby>仕事<rt>しごと</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しますか。",
+      "If you went back home, what kind of job would you look for?"
+    ],
+    [
+      "<ruby>収入<rt>しゅうにゅう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えないかぎり、<ruby>新<rt>あたら</rt></ruby>しい<ruby>道具<rt>どうぐ</rt></ruby>は<ruby>買<rt>か</rt></ruby>えない。",
+      "I can't buy new tools unless my income goes up."
+    ],
+    [
+      "<ruby>日本<rt>にほん</rt></ruby>の<ruby>習慣<rt>しゅうかん</rt></ruby>は、<ruby>住<rt>す</rt></ruby>んでみてはじめて<ruby>分<rt>わ</rt></ruby>かる。",
+      "You only understand Japanese customs once you live there."
+    ],
+    [
+      "<ruby>地図<rt>ちず</rt></ruby>で<ruby>位置<rt>いち</rt></ruby>と<ruby>方向<rt>ほうこう</rt></ruby>を<ruby>確<rt>たし</rt></ruby>かめた。",
+      "I checked our position and direction on the map."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "お<ruby>花見<rt>はなみ</rt></ruby>、<ruby>明日<rt>あした</rt></ruby>できるかな。",
+      "ゆき",
+      "<ruby>天気<rt>てんき</rt></ruby>しだいだね。<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らないかぎり、やろう。"
+    ],
+    [
+      "アナ",
+      "<ruby>招待<rt>しょうたい</rt></ruby>のメール、<ruby>内容<rt>ないよう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してもらえますか。",
+      "たなか",
+      "はい。でも、<ruby>読<rt>よ</rt></ruby>んでみないことには<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>えませんね。"
+    ],
+    [
+      "マイ",
+      "<ruby>今<rt>いま</rt></ruby>から<ruby>探<rt>さが</rt></ruby>しても、<ruby>見<rt>み</rt></ruby>つからないよ。",
+      "リー",
+      "そうだね。<ruby>暗<rt>くら</rt></ruby>いから、<ruby>探<rt>さが</rt></ruby>したところで<ruby>無理<rt>むり</rt></ruby>か。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Notice",
+    "text_jp": "<ruby>地元<rt>じもと</rt></ruby>の<ruby>夏祭<rt>なつまつ</rt></ruby>りのお<ruby>知<rt>し</rt></ruby>らせ\n<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏祭<rt>なつまつ</rt></ruby>りは、<ruby>八月<rt>はちがつ</rt></ruby><ruby>十日<rt>とおか</rt></ruby>に<ruby>駅前<rt>えきまえ</rt></ruby>の<ruby>広場<rt>ひろば</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>います。<ruby>大雨<rt>おおあめ</rt></ruby>にならないかぎり、<ruby>予定<rt>よてい</rt></ruby>どおり<ruby>行<rt>おこな</rt></ruby>います。ただし、<ruby>天気<rt>てんき</rt></ruby>しだいでは<ruby>時間<rt>じかん</rt></ruby>をみじかくすることがあります。\nおどりに<ruby>参加<rt>さんか</rt></ruby>したい<ruby>方<rt>かた</rt></ruby>は、<ruby>八月<rt>はちがつ</rt></ruby><ruby>一日<rt>ついたち</rt></ruby>までにお<ruby>申<rt>もう</rt></ruby>しこみください。おどりの<ruby>内容<rt>ないよう</rt></ruby>は、<ruby>練習会<rt>れんしゅうかい</rt></ruby>に<ruby>来<rt>き</rt></ruby>てはじめて<ruby>分<rt>わ</rt></ruby>かるように、<ruby>当日<rt>とうじつ</rt></ruby>までひみつです。\nなお、<ruby>会場<rt>かいじょう</rt></ruby>の<ruby>位置<rt>いち</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からない<ruby>方<rt>かた</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>の<ruby>案内所<rt>あんないじょ</rt></ruby>でお<ruby>聞<rt>き</rt></ruby>きください。",
+    "en_translation": "Notice of the local summer festival\nThis year's summer festival will be held on 10 August in the square in front of the station. It will go ahead as planned unless there is heavy rain. However, depending on the weather, it may be shortened.\nIf you would like to join the dance, please apply by 1 August. The dance itself is a secret until the day: you will only find out at the practice session.\nIf you don't know where the venue is, please ask at the station information desk.",
+    "questions": [
+      {
+        "prompt": "When will the festival be cancelled?",
+        "options": [
+          "If it is cloudy",
+          "Only if there is heavy rain",
+          "Never",
+          "If few people apply"
+        ],
+        "correct": "Only if there is heavy rain",
+        "explanation": "<ruby>大雨<rt>おおあめ</rt></ruby>にならないかぎり、<ruby>予定<rt>よてい</rt></ruby>どおり<ruby>行<rt>おこな</rt></ruby>います。"
+      },
+      {
+        "prompt": "What may change depending on the weather?",
+        "options": [
+          "The date",
+          "The place",
+          "The length of the festival",
+          "The dance"
+        ],
+        "correct": "The length of the festival",
+        "explanation": "<ruby>天気<rt>てんき</rt></ruby>しだいでは<ruby>時間<rt>じかん</rt></ruby>をみじかくすることがあります。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The dance is explained in this notice.",
+        "answer": "false",
+        "explanation": "おどりの<ruby>内容<rt>ないよう</rt></ruby>は…<ruby>当日<rt>とうじつ</rt></ruby>までひみつです。"
+      },
+      {
+        "type": "gap",
+        "sentence": "おどりに<ruby>参加<rt>さんか</rt></ruby>したい<ruby>方<rt>かた</rt></ruby>は、<ruby>八月<rt>はちがつ</rt></ruby><ruby>一日<rt>ついたち</rt></ruby>___にお<ruby>申<rt>もう</rt></ruby>しこみください。",
+        "answers": [
+          "まで"
+        ],
+        "explanation": "までに: by (a deadline)."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence tells you where to ask for directions?",
+        "explanation": "<ruby>駅<rt>えき</rt></ruby>の<ruby>案内所<rt>あんないじょ</rt></ruby>でお<ruby>聞<rt>き</rt></ruby>きください。",
+        "paragraph": 4,
+        "sentence": 1
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: いちおくえんある＿＿、<ruby>何<rt>なに</rt></ruby>をしますか。",
+      "options": [
+        "かぎり",
+        "しだい",
+        "としたら",
+        "ことには"
+      ],
+      "correct": "としたら",
+      "explanation": "Supposing: としたら."
+    },
+    {
+      "prompt": "Complete: <ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らない＿＿、<ruby>行<rt>い</rt></ruby>きます。",
+      "options": [
+        "ところで",
+        "としたら",
+        "はじめて",
+        "かぎり"
+      ],
+      "correct": "かぎり",
+      "explanation": "Unless: ないかぎり."
+    },
+    {
+      "prompt": "Complete: <ruby>今<rt>いま</rt></ruby>から<ruby>急<rt>いそ</rt></ruby>いだ＿＿、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない。",
+      "options": [
+        "ところで",
+        "かぎり",
+        "しだい",
+        "はじめて"
+      ],
+      "correct": "ところで",
+      "explanation": "No use even if: たところで."
+    },
+    {
+      "prompt": "Complete: <ruby>結果<rt>けっか</rt></ruby>は<ruby>努力<rt>どりょく</rt></ruby>＿＿だ。",
+      "options": [
+        "かぎり",
+        "しだい",
+        "ところ",
+        "ことに"
+      ],
+      "correct": "しだい",
+      "explanation": "Depends on: しだい."
+    },
+    {
+      "prompt": "Complete: <ruby>住<rt>す</rt></ruby>んでみて＿＿<ruby>分<rt>わ</rt></ruby>かった。",
+      "options": [
+        "ところで",
+        "しだい",
+        "はじめて",
+        "としたら"
+      ],
+      "correct": "はじめて",
+      "explanation": "Only after: てはじめて."
+    },
+    {
+      "prompt": "Which word means \"invitation\"?",
+      "options": [
+        "<ruby>内容<rt>ないよう</rt></ruby>",
+        "<ruby>収入<rt>しゅうにゅう</rt></ruby>",
+        "<ruby>位置<rt>いち</rt></ruby>",
+        "<ruby>招待<rt>しょうたい</rt></ruby>"
+      ],
+      "correct": "<ruby>招待<rt>しょうたい</rt></ruby>",
+      "explanation": "<ruby>招待<rt>しょうたい</rt></ruby>: invitation."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which しだい means \"as soon as\"?",
+      "options": [
+        "<ruby>着<rt>つ</rt></ruby>きしだい、<ruby>電話<rt>でんわ</rt></ruby>します。",
+        "<ruby>天気<rt>てんき</rt></ruby>しだいです。",
+        "<ruby>努力<rt>どりょく</rt></ruby>しだいだ。",
+        "<ruby>値段<rt>ねだん</rt></ruby>しだいでは<ruby>買<rt>か</rt></ruby>う。"
+      ],
+      "correct": "<ruby>着<rt>つ</rt></ruby>きしだい、<ruby>電話<rt>でんわ</rt></ruby>します。",
+      "explanation": "After a verb stem: as soon as."
+    },
+    {
+      "prompt": "Which sentence is wrong?",
+      "options": [
+        "<ruby>急<rt>いそ</rt></ruby>いだところで、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わないだろう。",
+        "<ruby>急<rt>いそ</rt></ruby>いだところで、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>った。",
+        "<ruby>急<rt>いそ</rt></ruby>がないかぎり、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない。",
+        "<ruby>急<rt>いそ</rt></ruby>いでみないことには、<ruby>分<rt>わ</rt></ruby>からない。"
+      ],
+      "correct": "<ruby>急<rt>いそ</rt></ruby>いだところで、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>った。",
+      "explanation": "たところで cannot lead to a good result."
+    },
+    {
+      "prompt": "Read: <ruby>店<rt>みせ</rt></ruby>によっては、カードが<ruby>使<rt>つか</rt></ruby>えない。",
+      "options": [
+        "No shops take cards.",
+        "Every shop takes cards.",
+        "Some shops don't take cards.",
+        "Cards depend on the shop's mood."
+      ],
+      "correct": "Some shops don't take cards.",
+      "explanation": "によっては: in some cases."
+    },
+    {
+      "prompt": "Which word means \"to get used to\"?",
+      "options": [
+        "<ruby>探<rt>さが</rt></ruby>す",
+        "<ruby>招<rt>まね</rt></ruby>く",
+        "<ruby>支<rt>ささ</rt></ruby>える",
+        "<ruby>慣<rt>な</rt></ruby>れる"
+      ],
+      "correct": "<ruby>慣<rt>な</rt></ruby>れる",
+      "explanation": "<ruby>慣<rt>な</rt></ruby>れる: to get used to."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-2-supposing",
+    "japanese-n2-unit-2-unless",
+    "japanese-n2-unit-2-even-if",
+    "japanese-n2-unit-2-depending-on",
+    "japanese-n2-unit-2-only-once"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

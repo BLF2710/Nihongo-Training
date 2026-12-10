@@ -65,11 +65,11 @@ const [base, shots] = process.argv.slice(2);
     await page.goto(base + '/listening?unit=japanese-n5-unit-3'); await badge('N5').waitFor();
     await page.goto(base + '/review?unit=level:N5'); await badge('N5').waitFor(); assert.equal((await optionTexts())[0].split(' —')[0], 'N5 cumulative review');
 
-    // ---- A level with no units yet.
-    await setLevel('N2'); await heading('N2 lessons are coming soon').waitFor();
-    await page.goto(base + '/vocabulary'); await page.getByText('N2 has no units yet.', { exact: false }).waitFor();
-    await page.goto(base + '/quizzes'); await page.getByText('N2 has no unit assessments yet.').waitFor();
-    await page.goto(base + '/reading'); await page.getByText('N2 has no reading passages yet. They arrive with its units.').waitFor();
+    // ---- N1: lessons and quizzes follow the (mocked) unit list, which has no N1 units; bundled content is there.
+    await setLevel('N1'); await heading('N1 lessons are coming soon').waitFor();
+    await page.goto(base + '/vocabulary'); await badge('N1').waitFor(); await page.getByText('Unit 1 vocabulary').waitFor(); assert.equal(await page.getByText('N1 has no units yet.', { exact: false }).count(), 0);
+    await page.goto(base + '/quizzes'); await page.getByText('N1 has no unit assessments yet.').waitFor();
+    await page.goto(base + '/reading'); await badge('N1').waitFor(); await page.getByRole('list', { name: 'Reading passages' }).locator('li').first().waitFor(); assert.equal(await page.getByText('N1 has no reading passages yet. They arrive with its units.').count(), 0);
     await page.goto(base + '/listening'); await page.getByText(/No unit is open for listening practice yet/).waitFor();
     // Change level returns to the page it was opened from.
     await page.goto(base + '/grammar'); await page.getByRole('link', { name: 'Change level' }).click(); await page.waitForURL(/\/levels\?next=%2Fgrammar/);

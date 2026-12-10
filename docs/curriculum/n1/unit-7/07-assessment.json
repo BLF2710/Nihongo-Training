@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n1-unit-7-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "naradewa",
+      "prompt": "Complete: これは<ruby>京都<rt>きょうと</rt></ruby>＿＿の<ruby>和菓子<rt>わがし</rt></ruby>だ。",
+      "options": [
+        "をおいて",
+        "ならでは",
+        "まみれ",
+        "ずくめ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Unique to: ならでは."
+    },
+    {
+      "id": "wo-oite",
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>を＿＿<ruby>他<rt>ほか</rt></ruby>にいない。",
+      "options": [
+        "ならでは",
+        "かぎって",
+        "めぐって",
+        "おいて"
+      ],
+      "correctIndex": 3,
+      "explanation": "No one but: をおいて<ruby>他<rt>ほか</rt></ruby>にいない."
+    },
+    {
+      "id": "ni-hoka-naranai",
+      "prompt": "Complete: <ruby>成功<rt>せいこう</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>に＿＿。",
+      "options": [
+        "ほかならない",
+        "ならでは",
+        "おいて",
+        "かぎらない"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nothing other than: にほかならない."
+    },
+    {
+      "id": "kara-ni-hoka",
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>が<ruby>勝<rt>か</rt></ruby>てたのは、<ruby>練習<rt>れんしゅう</rt></ruby>した＿＿にほかならない。",
+      "options": [
+        "ので",
+        "ため",
+        "から",
+        "ても"
+      ],
+      "correctIndex": 2,
+      "explanation": "Precisely because: からにほかならない."
+    },
+    {
+      "id": "taritomo",
+      "prompt": "Complete: <ruby>一日<rt>いちにち</rt></ruby>＿＿<ruby>練習<rt>れんしゅう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んだことはない。",
+      "options": [
+        "ならでは",
+        "にほかならない",
+        "をおいて",
+        "たりとも"
+      ],
+      "correctIndex": 3,
+      "explanation": "Not even one: たりとも."
+    },
+    {
+      "id": "taritomo-end",
+      "prompt": "Which ending fits <ruby>一円<rt>いちえん</rt></ruby>たりとも…?",
+      "options": [
+        "むだにしよう。",
+        "むだにはできない。",
+        "むだにしてもいい。",
+        "たくさん<ruby>使<rt>つか</rt></ruby>おう。"
+      ],
+      "correctIndex": 1,
+      "explanation": "たりとも + negative."
+    },
+    {
+      "id": "wa-oroka",
+      "prompt": "Complete: <ruby>泳<rt>およ</rt></ruby>ぐことは＿＿、<ruby>水<rt>みず</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ることもできない。",
+      "options": [
+        "おろか",
+        "さることながら",
+        "たりとも",
+        "ならでは"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let alone: はおろか."
+    },
+    {
+      "id": "saru-koto-nagara",
+      "prompt": "Complete: この<ruby>店<rt>みせ</rt></ruby>は<ruby>味<rt>あじ</rt></ruby>も＿＿、<ruby>景色<rt>けしき</rt></ruby>がすばらしい。",
+      "options": [
+        "おろか",
+        "たりとも",
+        "さることながら",
+        "ほかならない"
+      ],
+      "correctIndex": 2,
+      "explanation": "Not only, but also: もさることながら."
+    },
+    {
+      "id": "ni-shite",
+      "prompt": "Complete: <ruby>祖母<rt>そぼ</rt></ruby>は<ruby>八十歳<rt>はちじゅっさい</rt></ruby>＿＿、<ruby>大学<rt>だいがく</rt></ruby>に<ruby>入学<rt>にゅうがく</rt></ruby>した。",
+      "options": [
+        "はおろか",
+        "にして",
+        "たりとも",
+        "ならでは"
+      ],
+      "correctIndex": 1,
+      "explanation": "At the age of: にして."
+    },
+    {
+      "id": "ni-shite-hajimete",
+      "prompt": "Complete: <ruby>四十歳<rt>よんじゅっさい</rt></ruby>にして＿＿、<ruby>親<rt>おや</rt></ruby>の<ruby>苦労<rt>くろう</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かった。",
+      "options": [
+        "ばかり",
+        "だけ",
+        "まで",
+        "<ruby>初<rt>はじ</rt></ruby>めて"
+      ],
+      "correctIndex": 3,
+      "explanation": "Not until: にして<ruby>初<rt>はじ</rt></ruby>めて."
+    },
+    {
+      "id": "ni-shite-read",
+      "prompt": "Read: この<ruby>問題<rt>もんだい</rt></ruby>は、<ruby>専門家<rt>せんもんか</rt></ruby>にして<ruby>解<rt>と</rt></ruby>けなかった。",
+      "options": [
+        "Only the experts solved it.",
+        "It was easy for experts.",
+        "Even the experts couldn't solve it.",
+        "No experts were asked."
+      ],
+      "correctIndex": 2,
+      "explanation": "にして: even for."
+    },
+    {
+      "id": "vocab-tebukuro",
+      "prompt": "Which word means \"gloves\"?",
+      "options": [
+        "<ruby>手袋<rt>てぶくろ</rt></ruby>",
+        "<ruby>水筒<rt>すいとう</rt></ruby>",
+        "<ruby>香水<rt>こうすい</rt></ruby>",
+        "<ruby>花瓶<rt>かびん</rt></ruby>"
+      ],
+      "correctIndex": 0,
+      "explanation": "<ruby>手袋<rt>てぶくろ</rt></ruby>: gloves."
+    },
+    {
+      "id": "vocab-manchou",
+      "prompt": "Which word means \"high tide\"?",
+      "options": [
+        "<ruby>温泉<rt>おんせん</rt></ruby>",
+        "<ruby>運河<rt>うんが</rt></ruby>",
+        "<ruby>血液<rt>けつえき</rt></ruby>",
+        "<ruby>満潮<rt>まんちょう</rt></ruby>"
+      ],
+      "correctIndex": 3,
+      "explanation": "<ruby>満潮<rt>まんちょう</rt></ruby>: high tide."
+    },
+    {
+      "id": "kanji-shinzou",
+      "prompt": "How is 心臓⁠ read?",
+      "options": [
+        "しんそう",
+        "しんぞう",
+        "こころぞう",
+        "しんじょう"
+      ],
+      "correctIndex": 1,
+      "explanation": "心臓⁠ is read しんぞう."
+    },
+    {
+      "id": "kanji-jishaku",
+      "prompt": "How is 磁石⁠ read?",
+      "options": [
+        "じせき",
+        "じいし",
+        "じしゃく",
+        "しじゃく"
+      ],
+      "correctIndex": 2,
+      "explanation": "磁石⁠ is read じしゃく."
+    }
+  ]
+}

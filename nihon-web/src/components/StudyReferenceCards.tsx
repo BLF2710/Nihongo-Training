@@ -2,7 +2,7 @@ import { toPlain } from "../lib/furigana";
 import RubyText from "./RubyText";
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import type { GrammarPoint, StudyLesson, VocabularyItem } from "../data/japaneseUnit1Reference";
+import type { GrammarPoint, StudyLesson, VocabularyItem } from "../data/studyReference";
 import { speakJapanese, supportsJapaneseSpeech } from "../services/japaneseSpeech";
 import { VocabularyKanji } from "./KanjiReferences";
 

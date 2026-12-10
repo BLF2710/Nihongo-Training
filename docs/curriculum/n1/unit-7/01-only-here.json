@@ -1,0 +1,545 @@
+{
+  "id": "japanese-n1-unit-7-only-here",
+  "slug": "n1-unit-7-only-here",
+  "unit": "Japanese N1 Unit 7",
+  "unit_number": 7,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "Only in Kyoto",
+  "title_jp": "〜ならでは",
+  "objectives": [
+    "I can say something is only possible in one place or with one person.",
+    "Say \"unique to\" with N + ならでは",
+    "Say \"no one other than\" with N をおいて (<ruby>他<rt>ほか</rt></ruby>に〜ない)",
+    "Talk about sweets, scents, strong and weak flavours, bottles, cans, tubes and bags"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>和菓子<rt>わがし</rt></ruby>",
+      "",
+      "Japanese sweets"
+    ],
+    [
+      "<ruby>香<rt>かお</rt></ruby>り",
+      "",
+      "scent, aroma"
+    ],
+    [
+      "<ruby>香水<rt>こうすい</rt></ruby>",
+      "",
+      "perfume"
+    ],
+    [
+      "<ruby>濃<rt>こ</rt></ruby>い",
+      "",
+      "strong, thick, dark"
+    ],
+    [
+      "<ruby>薄<rt>うす</rt></ruby>い",
+      "",
+      "thin, weak, light"
+    ],
+    [
+      "<ruby>瓶<rt>びん</rt></ruby>",
+      "",
+      "bottle"
+    ],
+    [
+      "<ruby>缶<rt>かん</rt></ruby>",
+      "",
+      "can, tin"
+    ],
+    [
+      "<ruby>水筒<rt>すいとう</rt></ruby>",
+      "",
+      "water bottle, flask"
+    ],
+    [
+      "<ruby>手袋<rt>てぶくろ</rt></ruby>",
+      "",
+      "gloves"
+    ],
+    [
+      "〜ならでは",
+      "",
+      "unique to, only … can"
+    ],
+    [
+      "〜をおいて",
+      "",
+      "other than, apart from"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "和菓子",
+      "word_reading": "わがし"
+    },
+    {
+      "word_japanese": "香り",
+      "word_reading": "かおり"
+    },
+    {
+      "word_japanese": "香水",
+      "word_reading": "こうすい"
+    },
+    {
+      "word_japanese": "濃い",
+      "word_reading": "こい"
+    },
+    {
+      "word_japanese": "薄い",
+      "word_reading": "うすい"
+    },
+    {
+      "word_japanese": "瓶",
+      "word_reading": "びん"
+    },
+    {
+      "word_japanese": "缶",
+      "word_reading": "かん"
+    },
+    {
+      "word_japanese": "水筒",
+      "word_reading": "すいとう"
+    },
+    {
+      "word_japanese": "手袋",
+      "word_reading": "てぶくろ"
+    }
+  ],
+  "concept": {
+    "title": "Only here, only them",
+    "text": "N + ならでは (の N) praises something only that place or person can offer:\nこれは<ruby>京都<rt>きょうと</rt></ruby>ならではの<ruby>和菓子<rt>わがし</rt></ruby>だ。 These are sweets you can only get in Kyoto.\nIt is a compliment, never a criticism.\n\nN をおいて + <ruby>他<rt>ほか</rt></ruby>に〜ない says there is no one or nothing else:\nこの<ruby>仕事<rt>しごと</rt></ruby>を<ruby>任<rt>まか</rt></ruby>せられるのは、<ruby>彼<rt>かれ</rt></ruby>をおいて<ruby>他<rt>ほか</rt></ruby>にいない。 There is no one but him we can trust with this job.",
+    "examples": [
+      "<ruby>手作<rt>てづく</rt></ruby>りならではの<ruby>温<rt>あたた</rt></ruby>かさがある。",
+      "<ruby>会長<rt>かいちょう</rt></ruby>にふさわしい<ruby>人<rt>ひと</rt></ruby>は、<ruby>田中<rt>たなか</rt></ruby>さんをおいて<ruby>他<rt>ほか</rt></ruby>にいない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Unique to: 〜ならでは",
+      "pattern": "N + ならでは (の N / だ)",
+      "explanation": "Praise for what only N can offer.",
+      "examples": [
+        {
+          "japanese": "これは<ruby>京都<rt>きょうと</rt></ruby>ならではの<ruby>和菓子<rt>わがし</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "These are sweets you can only get in Kyoto."
+        },
+        {
+          "japanese": "<ruby>手作<rt>てづく</rt></ruby>りならではの<ruby>温<rt>あたた</rt></ruby>かさがある。",
+          "romaji": "",
+          "meaning": "It has a warmth only handmade things have."
+        },
+        {
+          "japanese": "この<ruby>濃<rt>こ</rt></ruby>い<ruby>味<rt>あじ</rt></ruby>は、しにせならではだ。",
+          "romaji": "",
+          "meaning": "This rich flavour is something only an old shop can make."
+        },
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもならではの<ruby>自由<rt>じゆう</rt></ruby>な<ruby>発想<rt>はっそう</rt></ruby>におどろいた。",
+          "romaji": "",
+          "meaning": "I was surprised by the free ideas only a child could have."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "No one other than: 〜をおいて",
+      "pattern": "N + をおいて + <ruby>他<rt>ほか</rt></ruby>に〜ない",
+      "explanation": "N is the only possible choice.",
+      "examples": [
+        {
+          "japanese": "この<ruby>仕事<rt>しごと</rt></ruby>を<ruby>任<rt>まか</rt></ruby>せられるのは、<ruby>彼<rt>かれ</rt></ruby>をおいて<ruby>他<rt>ほか</rt></ruby>にいない。",
+          "romaji": "",
+          "meaning": "There is no one but him we can trust with this job."
+        },
+        {
+          "japanese": "<ruby>会長<rt>かいちょう</rt></ruby>にふさわしい<ruby>人<rt>ひと</rt></ruby>は、<ruby>田中<rt>たなか</rt></ruby>さんをおいて<ruby>他<rt>ほか</rt></ruby>にいない。",
+          "romaji": "",
+          "meaning": "No one but Ms Tanaka is fit to be chair."
+        },
+        {
+          "japanese": "<ruby>桜<rt>さくら</rt></ruby>を<ruby>見<rt>み</rt></ruby>るなら、この<ruby>公園<rt>こうえん</rt></ruby>をおいて<ruby>他<rt>ほか</rt></ruby>にない。",
+          "romaji": "",
+          "meaning": "If you want to see cherry blossoms, there's nowhere like this park."
+        },
+        {
+          "japanese": "<ruby>今<rt>いま</rt></ruby>をおいて、チャンスはない。",
+          "romaji": "",
+          "meaning": "There is no chance other than now."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "お<ruby>茶<rt>ちゃ</rt></ruby>のいい<ruby>香<rt>かお</rt></ruby>りがする。",
+      "There's a lovely smell of tea."
+    ],
+    [
+      "このコーヒーは<ruby>私<rt>わたし</rt></ruby>には<ruby>濃<rt>こ</rt></ruby>すぎる。",
+      "This coffee is too strong for me."
+    ],
+    [
+      "<ruby>空<rt>あ</rt></ruby>き<ruby>瓶<rt>びん</rt></ruby>と<ruby>缶<rt>かん</rt></ruby>は<ruby>分<rt>わ</rt></ruby>けて<ruby>捨<rt>す</rt></ruby>ててください。",
+      "Please separate empty bottles and cans."
+    ],
+    [
+      "<ruby>寒<rt>さむ</rt></ruby>いので、<ruby>手袋<rt>てぶくろ</rt></ruby>をして<ruby>出<rt>で</rt></ruby>かけた。",
+      "It was cold, so I went out wearing gloves."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "このお<ruby>菓子<rt>かし</rt></ruby>、<ruby>初<rt>はじ</rt></ruby>めて<ruby>食<rt>た</rt></ruby>べた。",
+      "ゆき",
+      "この<ruby>町<rt>まち</rt></ruby>ならではの<ruby>和菓子<rt>わがし</rt></ruby>なんだよ。<ruby>他<rt>ほか</rt></ruby>では<ruby>買<rt>か</rt></ruby>えないの。"
+    ],
+    [
+      "アナ",
+      "<ruby>次<rt>つぎ</rt></ruby>のリーダーはだれがいいでしょう。",
+      "たなか",
+      "<ruby>経験<rt>けいけん</rt></ruby>から<ruby>考<rt>かんが</rt></ruby>えると、<ruby>山本<rt>やまもと</rt></ruby>さんをおいて<ruby>他<rt>ほか</rt></ruby>にいませんね。"
+    ],
+    [
+      "マイ",
+      "ハイキングに<ruby>水筒<rt>すいとう</rt></ruby><ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>く？",
+      "リー",
+      "うん。<ruby>薄<rt>うす</rt></ruby>いお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>入<rt>い</rt></ruby>れていくよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "菓",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "sweets",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "菓子",
+          "reading": "かし",
+          "en": "sweets"
+        },
+        {
+          "word": "和菓子",
+          "reading": "わがし",
+          "en": "Japanese sweets"
+        }
+      ],
+      "mnemonic": "Fruit (果) and plants (艹): treats."
+    },
+    {
+      "char": "香",
+      "onyomi": [
+        "コウ",
+        "キョウ"
+      ],
+      "kunyomi": [
+        "か",
+        "かお.り",
+        "かお.る"
+      ],
+      "meaning_en": "fragrance",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "香り",
+          "reading": "かおり",
+          "en": "scent"
+        },
+        {
+          "word": "香水",
+          "reading": "こうすい",
+          "en": "perfume"
+        }
+      ],
+      "mnemonic": "Grain (禾) warmed in the sun (日)."
+    },
+    {
+      "char": "濃",
+      "onyomi": [
+        "ノウ"
+      ],
+      "kunyomi": [
+        "こ.い"
+      ],
+      "meaning_en": "thick, strong",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "濃い",
+          "reading": "こい",
+          "en": "strong"
+        },
+        {
+          "word": "濃度",
+          "reading": "のうど",
+          "en": "concentration"
+        }
+      ],
+      "mnemonic": "Water (氵) as rich as a farmer's (農) soil."
+    },
+    {
+      "char": "薄",
+      "onyomi": [
+        "ハク"
+      ],
+      "kunyomi": [
+        "うす.い",
+        "うす-",
+        "-うす",
+        "うす.める",
+        "うす.まる",
+        "うす.らぐ",
+        "うす.ら-",
+        "うす.れる",
+        "すすき"
+      ],
+      "meaning_en": "thin, weak",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "薄い",
+          "reading": "うすい",
+          "en": "thin"
+        },
+        {
+          "word": "薄着",
+          "reading": "うすぎ",
+          "en": "light clothing"
+        }
+      ],
+      "mnemonic": "Grass (艹) spread thin over water (氵)."
+    },
+    {
+      "char": "瓶",
+      "onyomi": [
+        "ビン",
+        "ヘイ"
+      ],
+      "kunyomi": [
+        "かめ"
+      ],
+      "meaning_en": "bottle",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "瓶",
+          "reading": "びん",
+          "en": "bottle"
+        },
+        {
+          "word": "花瓶",
+          "reading": "かびん",
+          "en": "vase"
+        }
+      ],
+      "mnemonic": "A jar (瓦) used in pairs (并)."
+    },
+    {
+      "char": "缶",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "かま"
+      ],
+      "meaning_en": "can",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "缶",
+          "reading": "かん",
+          "en": "can"
+        },
+        {
+          "word": "缶詰",
+          "reading": "かんづめ",
+          "en": "canned food"
+        }
+      ],
+      "mnemonic": "A clay pot with a lid."
+    },
+    {
+      "char": "筒",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "つつ"
+      ],
+      "meaning_en": "tube",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "筒",
+          "reading": "つつ",
+          "en": "tube"
+        },
+        {
+          "word": "水筒",
+          "reading": "すいとう",
+          "en": "water bottle"
+        }
+      ],
+      "mnemonic": "Bamboo (竹) of the same (同) width all through."
+    },
+    {
+      "char": "袋",
+      "onyomi": [
+        "タイ",
+        "ダイ"
+      ],
+      "kunyomi": [
+        "ふくろ"
+      ],
+      "meaning_en": "bag",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "袋",
+          "reading": "ふくろ",
+          "en": "bag"
+        },
+        {
+          "word": "手袋",
+          "reading": "てぶくろ",
+          "en": "gloves"
+        }
+      ],
+      "mnemonic": "Clothes (衣) that take the place (代) of a box."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: これは<ruby>京都<rt>きょうと</rt></ruby>＿＿の<ruby>和菓子<rt>わがし</rt></ruby>だ。",
+      "options": [
+        "をおいて",
+        "ならでは",
+        "まみれ",
+        "ずくめ"
+      ],
+      "correct": "ならでは",
+      "explanation": "Unique to: ならでは."
+    },
+    {
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>を＿＿<ruby>他<rt>ほか</rt></ruby>にいない。",
+      "options": [
+        "ならでは",
+        "かぎって",
+        "おいて",
+        "めぐって"
+      ],
+      "correct": "おいて",
+      "explanation": "No one but: をおいて<ruby>他<rt>ほか</rt></ruby>にいない."
+    },
+    {
+      "prompt": "Is ならでは praise or criticism?",
+      "options": [
+        "Criticism",
+        "Neither",
+        "An apology",
+        "Praise"
+      ],
+      "correct": "Praise",
+      "explanation": "ならでは praises something special."
+    },
+    {
+      "prompt": "Which word means \"gloves\"?",
+      "options": [
+        "<ruby>手袋<rt>てぶくろ</rt></ruby>",
+        "<ruby>水筒<rt>すいとう</rt></ruby>",
+        "<ruby>香水<rt>こうすい</rt></ruby>",
+        "<ruby>花瓶<rt>かびん</rt></ruby>"
+      ],
+      "correct": "<ruby>手袋<rt>てぶくろ</rt></ruby>",
+      "explanation": "<ruby>手袋<rt>てぶくろ</rt></ruby>: gloves."
+    },
+    {
+      "prompt": "How is 和菓子⁠ read?",
+      "options": [
+        "わかし",
+        "わがし",
+        "わがこ",
+        "わかこ"
+      ],
+      "correct": "わがし",
+      "explanation": "和菓子⁠ is read わがし."
+    },
+    {
+      "prompt": "Review (Unit 6): complete <ruby>散歩<rt>さんぽ</rt></ruby>＿＿、<ruby>桜<rt>さくら</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+      "options": [
+        "ならでは",
+        "をおいて",
+        "がてら",
+        "まみれ"
+      ],
+      "correct": "がてら",
+      "explanation": "While: がてら."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>手作<rt>てづく</rt></ruby>りならではの<ruby>温<rt>あたた</rt></ruby>かさがある。",
+      "options": [
+        "Handmade things are cold.",
+        "It was made by a machine.",
+        "It is warm because it was heated.",
+        "It has a warmth only handmade things have."
+      ],
+      "correct": "It has a warmth only handmade things have.",
+      "explanation": "ならでは: unique to."
+    },
+    {
+      "prompt": "Which word means \"thin, weak\"?",
+      "options": [
+        "<ruby>薄<rt>うす</rt></ruby>い",
+        "<ruby>濃<rt>こ</rt></ruby>い",
+        "<ruby>甘<rt>あま</rt></ruby>い",
+        "<ruby>辛<rt>から</rt></ruby>い"
+      ],
+      "correct": "<ruby>薄<rt>うす</rt></ruby>い",
+      "explanation": "<ruby>薄<rt>うす</rt></ruby>い: thin, weak."
+    },
+    {
+      "prompt": "Read: <ruby>今<rt>いま</rt></ruby>をおいて、チャンスはない。",
+      "options": [
+        "There will be many chances.",
+        "Now is the only chance.",
+        "The chance is gone.",
+        "Wait for a better chance."
+      ],
+      "correct": "Now is the only chance.",
+      "explanation": "をおいて: other than."
+    },
+    {
+      "prompt": "Read: <ruby>空<rt>あ</rt></ruby>き<ruby>瓶<rt>びん</rt></ruby>と<ruby>缶<rt>かん</rt></ruby>は<ruby>分<rt>わ</rt></ruby>けて<ruby>捨<rt>す</rt></ruby>ててください。",
+      "options": [
+        "Put bottles and cans together.",
+        "Don't throw away cans.",
+        "Separate bottles and cans when throwing them out.",
+        "Buy bottles and cans."
+      ],
+      "correct": "Separate bottles and cans when throwing them out.",
+      "explanation": "<ruby>瓶<rt>びん</rt></ruby>, <ruby>缶<rt>かん</rt></ruby>: bottle, can."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-6-as-if-to-say"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

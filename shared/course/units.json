@@ -1,5 +1,63 @@
 [
   {
+    "id": "japanese-n5-unit-1",
+    "level": "N5",
+    "number": 1,
+    "sequence": 1,
+    "title": "Greetings & Introductions",
+    "titleJp": "あいさつと じこしょうかい",
+    "description": "Greetings, introductions, origin, questions, age, and everyday objects.",
+    "lessonIds": [
+      "japanese-n5-unit-1-hello",
+      "japanese-n5-unit-1-introductions",
+      "japanese-n5-unit-1-origin",
+      "japanese-n5-unit-1-questions",
+      "japanese-n5-unit-1-numbers-age",
+      "japanese-n5-unit-1-demonstratives"
+    ],
+    "assessmentId": "japanese-n5-unit-1-assessment",
+    "hasReviewLesson": false,
+    "published": true
+  },
+  {
+    "id": "japanese-n5-unit-2",
+    "level": "N5",
+    "number": 2,
+    "sequence": 2,
+    "title": "People, Family, Possession & Daily Preferences",
+    "titleJp": "かぞくと すきな もの",
+    "description": "Introduce family, say where you live, identify belongings, and describe food preferences and habits.",
+    "lessonIds": [
+      "japanese-n5-unit-2-family",
+      "japanese-n5-unit-2-living",
+      "japanese-n5-unit-2-belongings",
+      "japanese-n5-unit-2-preferences",
+      "japanese-n5-unit-2-eat-drink",
+      "japanese-n5-unit-2-review"
+    ],
+    "assessmentId": "japanese-n5-unit-2-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n5-unit-3",
+    "level": "N5",
+    "number": 3,
+    "sequence": 3,
+    "title": "Food, Places, Home & Locations",
+    "titleJp": "たべものと ばしょ",
+    "description": "Order food, make choices, describe your home, and locate people and everyday objects.",
+    "lessonIds": [
+      "japanese-n5-unit-3-ordering",
+      "japanese-n5-unit-3-choosing",
+      "japanese-n5-unit-3-home",
+      "japanese-n5-unit-3-locations",
+      "japanese-n5-unit-3-people-locations",
+      "japanese-n5-unit-3-review"
+    ],
+    "assessmentId": "japanese-n5-unit-3-assessment",
+    "published": true
+  },
+  {
     "id": "japanese-n5-unit-4",
     "level": "N5",
     "number": 4,
@@ -453,6 +511,348 @@
       "japanese-n3-unit-9-review"
     ],
     "assessmentId": "japanese-n3-unit-9-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n2-unit-1",
+    "level": "N2",
+    "number": 1,
+    "sequence": 28,
+    "title": "Change & Progress",
+    "titleJp": "へんかと すすみかた",
+    "description": "Say what happens straight after something else, how one change follows another, and when things turned.",
+    "lessonIds": [
+      "japanese-n2-unit-1-as-soon-as",
+      "japanese-n2-unit-1-no-sooner",
+      "japanese-n2-unit-1-along-with",
+      "japanese-n2-unit-1-more-and-more",
+      "japanese-n2-unit-1-turning-point",
+      "japanese-n2-unit-1-review"
+    ],
+    "assessmentId": "japanese-n2-unit-1-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n2-unit-2",
+    "level": "N2",
+    "number": 2,
+    "sequence": 29,
+    "title": "Conditions & Assumptions",
+    "titleJp": "じょうけんと かてい",
+    "description": "Imagine what would follow if something were true, set conditions, and say what holds whatever happens.",
+    "lessonIds": [
+      "japanese-n2-unit-2-supposing",
+      "japanese-n2-unit-2-unless",
+      "japanese-n2-unit-2-even-if",
+      "japanese-n2-unit-2-depending-on",
+      "japanese-n2-unit-2-only-once",
+      "japanese-n2-unit-2-review"
+    ],
+    "assessmentId": "japanese-n2-unit-2-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n2-unit-3",
+    "level": "N2",
+    "number": 3,
+    "sequence": 30,
+    "title": "Reasons & Feelings",
+    "titleJp": "りゆうと きもち",
+    "description": "Give reasons with feeling: now that, because of one unlucky thing, as you would expect, out of too much, and what you cannot help doing.",
+    "lessonIds": [
+      "japanese-n2-unit-3-now-that",
+      "japanese-n2-unit-3-just-because",
+      "japanese-n2-unit-3-as-expected",
+      "japanese-n2-unit-3-too-much",
+      "japanese-n2-unit-3-cant-help",
+      "japanese-n2-unit-3-review"
+    ],
+    "assessmentId": "japanese-n2-unit-3-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n2-unit-4",
+    "level": "N2",
+    "number": 4,
+    "sequence": 31,
+    "title": "Degree & Limits",
+    "titleJp": "ていどと げんど",
+    "description": "Say something is merely or exactly so, that a feeling is unbearable, not only one thing but more, far from it, and where limits lie.",
+    "lessonIds": [
+      "japanese-n2-unit-4-merely",
+      "japanese-n2-unit-4-unbearably",
+      "japanese-n2-unit-4-not-only",
+      "japanese-n2-unit-4-far-from",
+      "japanese-n2-unit-4-only-this-time",
+      "japanese-n2-unit-4-review"
+    ],
+    "assessmentId": "japanese-n2-unit-4-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n2-unit-5",
+    "level": "N2",
+    "number": 5,
+    "sequence": 32,
+    "title": "Viewpoints & Standards",
+    "titleJp": "たちばと きじゅん",
+    "description": "Judge from a point of view, compare against what you would expect, base work on sources, set conditions aside, and respond to demand.",
+    "lessonIds": [
+      "japanese-n2-unit-5-judging-from",
+      "japanese-n2-unit-5-for-a",
+      "japanese-n2-unit-5-based-on",
+      "japanese-n2-unit-5-regardless",
+      "japanese-n2-unit-5-in-response",
+      "japanese-n2-unit-5-review"
+    ],
+    "assessmentId": "japanese-n2-unit-5-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n2-unit-6",
+    "level": "N2",
+    "number": 6,
+    "sequence": 33,
+    "title": "Tendencies & Risks",
+    "titleJp": "けいこうと きけん",
+    "description": "Say what tends to happen, warn of risks, decline politely, say there is no other way, and describe things as if they were something else.",
+    "lessonIds": [
+      "japanese-n2-unit-6-tend-to",
+      "japanese-n2-unit-6-risk-of",
+      "japanese-n2-unit-6-unable-to",
+      "japanese-n2-unit-6-no-choice",
+      "japanese-n2-unit-6-as-if",
+      "japanese-n2-unit-6-review"
+    ],
+    "assessmentId": "japanese-n2-unit-6-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n2-unit-7",
+    "level": "N2",
+    "number": 7,
+    "sequence": 34,
+    "title": "Contrasts & Concessions",
+    "titleJp": "たいひと じょうほ",
+    "description": "Say something is true even though something else is, accept one thing whatever the case, weigh two sides, and stress the obvious and the extreme.",
+    "lessonIds": [
+      "japanese-n2-unit-7-although",
+      "japanese-n2-unit-7-whichever",
+      "japanese-n2-unit-7-other-side",
+      "japanese-n2-unit-7-not-to-mention",
+      "japanese-n2-unit-7-not-even",
+      "japanese-n2-unit-7-review"
+    ],
+    "assessmentId": "japanese-n2-unit-7-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n2-unit-8",
+    "level": "N2",
+    "number": 8,
+    "sequence": 35,
+    "title": "Formal Expressions",
+    "titleJp": "あらたまった ひょうげん",
+    "description": "Use the formal expressions of reports and notices: over an issue, over a period, in addition to, on behalf of, and on the occasion of.",
+    "lessonIds": [
+      "japanese-n2-unit-8-over-an-issue",
+      "japanese-n2-unit-8-throughout",
+      "japanese-n2-unit-8-in-addition",
+      "japanese-n2-unit-8-on-behalf",
+      "japanese-n2-unit-8-notices",
+      "japanese-n2-unit-8-review"
+    ],
+    "assessmentId": "japanese-n2-unit-8-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n2-unit-9",
+    "level": "N2",
+    "number": 9,
+    "sequence": 36,
+    "title": "Memories, News & Wishes",
+    "titleJp": "おもいでと つたえききと ねがい",
+    "description": "Look back on how things used to be, pass on what you heard, wish things had gone differently, give firm advice, and say what you hope for.",
+    "lessonIds": [
+      "japanese-n2-unit-9-used-to",
+      "japanese-n2-unit-9-i-heard",
+      "japanese-n2-unit-9-if-only",
+      "japanese-n2-unit-9-you-should",
+      "japanese-n2-unit-9-i-hope",
+      "japanese-n2-unit-9-review"
+    ],
+    "assessmentId": "japanese-n2-unit-9-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n1-unit-1",
+    "level": "N1",
+    "number": 1,
+    "sequence": 37,
+    "title": "Moments & Milestones",
+    "titleJp": "ときと ふしめ",
+    "description": "Say what happened the instant something else did, what keeps undoing itself, where a series began and ended, and how far something reached.",
+    "lessonIds": [
+      "japanese-n1-unit-1-the-instant",
+      "japanese-n1-unit-1-no-sooner-again",
+      "japanese-n1-unit-1-starting-with",
+      "japanese-n1-unit-1-down-to",
+      "japanese-n1-unit-1-as-of-today",
+      "japanese-n1-unit-1-review"
+    ],
+    "assessmentId": "japanese-n1-unit-1-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n1-unit-2",
+    "level": "N1",
+    "number": 2,
+    "sequence": 38,
+    "title": "Limits & Extremes",
+    "titleJp": "げんかいと きょくたん",
+    "description": "Describe things at their extreme: utterly rude, the height of honour, too painful to bear, indescribably cold, and reaching far beyond one place.",
+    "lessonIds": [
+      "japanese-n1-unit-2-utterly",
+      "japanese-n1-unit-2-height-of",
+      "japanese-n1-unit-2-unbearable",
+      "japanese-n1-unit-2-indescribably",
+      "japanese-n1-unit-2-not-just",
+      "japanese-n1-unit-2-review"
+    ],
+    "assessmentId": "japanese-n1-unit-2-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n1-unit-3",
+    "level": "N1",
+    "number": 3,
+    "sequence": 39,
+    "title": "Conditions & Assumptions",
+    "titleJp": "じょうけんと ぜんてい",
+    "description": "Set conditions and assumptions: if it is for someone, nothing without something, nothing until something, whatever happens, and what is taken as agreed.",
+    "lessonIds": [
+      "japanese-n1-unit-3-if-its-for",
+      "japanese-n1-unit-3-without",
+      "japanese-n1-unit-3-unless",
+      "japanese-n1-unit-3-whatever",
+      "japanese-n1-unit-3-taken-as",
+      "japanese-n1-unit-3-review"
+    ],
+    "assessmentId": "japanese-n1-unit-3-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n1-unit-4",
+    "level": "N1",
+    "number": 4,
+    "sequence": 40,
+    "title": "Reasons & Circumstances",
+    "titleJp": "りゆうと じじょう",
+    "description": "Give reasons in formal style: because of a special occasion, therefore, only because, since one is in a position, and using something as an excuse.",
+    "lessonIds": [
+      "japanese-n1-unit-4-because-it-is",
+      "japanese-n1-unit-4-therefore",
+      "japanese-n1-unit-4-only-because",
+      "japanese-n1-unit-4-since-i-said",
+      "japanese-n1-unit-4-as-an-excuse",
+      "japanese-n1-unit-4-review"
+    ],
+    "assessmentId": "japanese-n1-unit-4-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n1-unit-5",
+    "level": "N1",
+    "number": 5,
+    "sequence": 41,
+    "title": "Evaluation & Attitudes",
+    "titleJp": "ひょうかと たいど",
+    "description": "Judge worth and fitness: worth seeing, not even worth mentioning, unbecoming of someone, expected of someone in a position, and feelings one cannot hold back.",
+    "lessonIds": [
+      "japanese-n1-unit-5-worth-it",
+      "japanese-n1-unit-5-goes-without-saying",
+      "japanese-n1-unit-5-unbecoming",
+      "japanese-n1-unit-5-in-a-position",
+      "japanese-n1-unit-5-cannot-hold-back",
+      "japanese-n1-unit-5-review"
+    ],
+    "assessmentId": "japanese-n1-unit-5-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n1-unit-6",
+    "level": "N1",
+    "number": 6,
+    "sequence": 42,
+    "title": "Manner & Accompaniment",
+    "titleJp": "ようすと つけたし",
+    "description": "Describe how things are done: alongside other work, without ever doing something, in one's own way, covered in something, and as if to say something.",
+    "lessonIds": [
+      "japanese-n1-unit-6-alongside",
+      "japanese-n1-unit-6-never-did",
+      "japanese-n1-unit-6-own-way",
+      "japanese-n1-unit-6-covered-in",
+      "japanese-n1-unit-6-as-if-to-say",
+      "japanese-n1-unit-6-review"
+    ],
+    "assessmentId": "japanese-n1-unit-6-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n1-unit-7",
+    "level": "N1",
+    "number": 7,
+    "sequence": 43,
+    "title": "Emphasis & Restriction",
+    "titleJp": "きょうちょうと げんてい",
+    "description": "Stress that something is unique, nothing but one thing, not even one, let alone another, and only possible at a certain point.",
+    "lessonIds": [
+      "japanese-n1-unit-7-only-here",
+      "japanese-n1-unit-7-nothing-but",
+      "japanese-n1-unit-7-not-a-single",
+      "japanese-n1-unit-7-let-alone",
+      "japanese-n1-unit-7-only-at",
+      "japanese-n1-unit-7-review"
+    ],
+    "assessmentId": "japanese-n1-unit-7-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n1-unit-8",
+    "level": "N1",
+    "number": 8,
+    "sequence": 44,
+    "title": "Formal Written Style",
+    "titleJp": "かきことばの ひょうげん",
+    "description": "Read and write formal reports: judged against standards, depending on results, building on premises, in spite of obstacles, and even with the best means.",
+    "lessonIds": [
+      "japanese-n1-unit-8-in-light-of",
+      "japanese-n1-unit-8-depending-on",
+      "japanese-n1-unit-8-building-on",
+      "japanese-n1-unit-8-in-spite-of",
+      "japanese-n1-unit-8-even-with",
+      "japanese-n1-unit-8-review"
+    ],
+    "assessmentId": "japanese-n1-unit-8-assessment",
+    "published": true
+  },
+  {
+    "id": "japanese-n1-unit-9",
+    "level": "N1",
+    "number": 9,
+    "sequence": 45,
+    "title": "Conclusions & Regrets",
+    "titleJp": "けつろんと こうかい",
+    "description": "Close an argument and look back: what will surely happen, what one is forced into, that is all, it can't be, and what one wishes had gone differently.",
+    "lessonIds": [
+      "japanese-n1-unit-9-will-surely",
+      "japanese-n1-unit-9-forced-to",
+      "japanese-n1-unit-9-thats-all",
+      "japanese-n1-unit-9-surely-not",
+      "japanese-n1-unit-9-if-only-you-had",
+      "japanese-n1-unit-9-review"
+    ],
+    "assessmentId": "japanese-n1-unit-9-assessment",
     "published": true
   }
 ]

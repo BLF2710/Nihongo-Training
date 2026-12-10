@@ -1,0 +1,548 @@
+{
+  "id": "japanese-n1-unit-6-never-did",
+  "slug": "n1-unit-6-never-did",
+  "unit": "Japanese N1 Unit 6",
+  "unit_number": 6,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Never Got to Eat It",
+  "title_jp": "〜ずじまい",
+  "objectives": [
+    "I can say something ended without ever happening.",
+    "Say \"ended up never\" with V-ない (ず) + じまい",
+    "Say \"without (ever)\" with V-る + ことなく",
+    "Talk about grains, beans, eggs, milk, sugar, sweet and spicy food"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>穀物<rt>こくもつ</rt></ruby>",
+      "",
+      "grain, cereal"
+    ],
+    [
+      "<ruby>粒<rt>つぶ</rt></ruby>",
+      "",
+      "grain, drop"
+    ],
+    [
+      "<ruby>米粒<rt>こめつぶ</rt></ruby>",
+      "",
+      "grain of rice"
+    ],
+    [
+      "<ruby>豆<rt>まめ</rt></ruby>",
+      "",
+      "bean"
+    ],
+    [
+      "<ruby>大豆<rt>だいず</rt></ruby>",
+      "",
+      "soybean"
+    ],
+    [
+      "<ruby>卵<rt>たまご</rt></ruby>",
+      "",
+      "egg"
+    ],
+    [
+      "<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>",
+      "",
+      "milk"
+    ],
+    [
+      "<ruby>糖分<rt>とうぶん</rt></ruby>",
+      "",
+      "sugar content"
+    ],
+    [
+      "<ruby>甘<rt>あま</rt></ruby>い",
+      "",
+      "sweet"
+    ],
+    [
+      "<ruby>辛<rt>から</rt></ruby>い",
+      "",
+      "spicy, hot"
+    ],
+    [
+      "〜ずじまい",
+      "",
+      "ended up never"
+    ],
+    [
+      "〜ことなく",
+      "",
+      "without (ever)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "穀物",
+      "word_reading": "こくもつ"
+    },
+    {
+      "word_japanese": "粒",
+      "word_reading": "つぶ"
+    },
+    {
+      "word_japanese": "米粒",
+      "word_reading": "こめつぶ"
+    },
+    {
+      "word_japanese": "豆",
+      "word_reading": "まめ"
+    },
+    {
+      "word_japanese": "大豆",
+      "word_reading": "だいず"
+    },
+    {
+      "word_japanese": "卵",
+      "word_reading": "たまご"
+    },
+    {
+      "word_japanese": "牛乳",
+      "word_reading": "ぎゅうにゅう"
+    },
+    {
+      "word_japanese": "糖分",
+      "word_reading": "とうぶん"
+    },
+    {
+      "word_japanese": "甘い",
+      "word_reading": "あまい"
+    },
+    {
+      "word_japanese": "辛い",
+      "word_reading": "からい"
+    }
+  ],
+  "concept": {
+    "title": "Never did",
+    "text": "V-ない stem + ずじまい says something one meant to do never happened, with regret (する becomes せずじまい):\n<ruby>人気<rt>にんき</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>に<ruby>行<rt>い</rt></ruby>ったが、<ruby>混<rt>こ</rt></ruby>んでいて<ruby>食<rt>た</rt></ruby>べずじまいだった。 I went to the popular restaurant but it was packed, so I never got to eat.\n\nV-る + ことなく is a formal \"without\":\n<ruby>彼<rt>かれ</rt></ruby>は<ruby>一日<rt>いちにち</rt></ruby>も<ruby>休<rt>やす</rt></ruby>むことなく<ruby>働<rt>はたら</rt></ruby>いた。 He worked without taking a single day off.",
+    "examples": [
+      "<ruby>旅行<rt>りょこう</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>、<ruby>名物<rt>めいぶつ</rt></ruby>のとうふを<ruby>食<rt>た</rt></ruby>べずじまいだった。",
+      "あきらめることなく、<ruby>練習<rt>れんしゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けた。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Ended up never: 〜ずじまい",
+      "pattern": "V-ない stem + ずじまい (する → せずじまい)",
+      "explanation": "Something intended never happened.",
+      "examples": [
+        {
+          "japanese": "<ruby>人気<rt>にんき</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>に<ruby>行<rt>い</rt></ruby>ったが、<ruby>混<rt>こ</rt></ruby>んでいて<ruby>食<rt>た</rt></ruby>べずじまいだった。",
+          "romaji": "",
+          "meaning": "I went to the popular restaurant but it was packed, so I never got to eat."
+        },
+        {
+          "japanese": "<ruby>旅行<rt>りょこう</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>、<ruby>名物<rt>めいぶつ</rt></ruby>のとうふを<ruby>食<rt>た</rt></ruby>べずじまいだった。",
+          "romaji": "",
+          "meaning": "I never got round to eating the famous tofu on my trip."
+        },
+        {
+          "japanese": "<ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>結局<rt>けっきょく</rt></ruby><ruby>彼女<rt>かのじょ</rt></ruby>にれんらくせずじまいだった。",
+          "romaji": "",
+          "meaning": "I was busy and never did contact her in the end."
+        },
+        {
+          "japanese": "お<ruby>礼<rt>れい</rt></ruby>を<ruby>言<rt>い</rt></ruby>おうと<ruby>思<rt>おも</rt></ruby>っていたのに、<ruby>言<rt>い</rt></ruby>わずじまいになってしまった。",
+          "romaji": "",
+          "meaning": "I meant to thank him, but I never did."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Without (ever): 〜ことなく",
+      "pattern": "V-る + ことなく",
+      "explanation": "A formal \"without\", often with も.",
+      "examples": [
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>一日<rt>いちにち</rt></ruby>も<ruby>休<rt>やす</rt></ruby>むことなく<ruby>働<rt>はたら</rt></ruby>いた。",
+          "romaji": "",
+          "meaning": "He worked without taking a single day off."
+        },
+        {
+          "japanese": "あきらめることなく、<ruby>練習<rt>れんしゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けた。",
+          "romaji": "",
+          "meaning": "He kept practising without giving up."
+        },
+        {
+          "japanese": "この<ruby>店<rt>みせ</rt></ruby>は、さとうを<ruby>使<rt>つか</rt></ruby>うことなく<ruby>甘<rt>あま</rt></ruby>いおかしを<ruby>作<rt>つく</rt></ruby>っている。",
+          "romaji": "",
+          "meaning": "This shop makes sweet cakes without using sugar."
+        },
+        {
+          "japanese": "だれにも<ruby>知<rt>し</rt></ruby>られることなく、その<ruby>秘密<rt>ひみつ</rt></ruby>は<ruby>守<rt>まも</rt></ruby>られた。",
+          "romaji": "",
+          "meaning": "The secret was kept without anyone finding out."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "ご<ruby>飯<rt>はん</rt></ruby>は<ruby>米粒<rt>こめつぶ</rt></ruby><ruby>一<rt>ひと</rt></ruby>つ<ruby>残<rt>のこ</rt></ruby>さず<ruby>食<rt>た</rt></ruby>べなさい。",
+      "Eat your rice down to the last grain."
+    ],
+    [
+      "みそは<ruby>大豆<rt>だいず</rt></ruby>から<ruby>作<rt>つく</rt></ruby>られる。",
+      "Miso is made from soybeans."
+    ],
+    [
+      "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>卵<rt>たまご</rt></ruby>と<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>を<ruby>取<rt>と</rt></ruby>っている。",
+      "I have eggs and milk every morning."
+    ],
+    [
+      "このカレーは<ruby>辛<rt>から</rt></ruby>すぎて<ruby>食<rt>た</rt></ruby>べられない。",
+      "This curry is too spicy to eat."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>北海道<rt>ほっかいどう</rt></ruby>、どうだった？",
+      "ゆき",
+      "<ruby>楽<rt>たの</rt></ruby>しかったけど、<ruby>雨<rt>あめ</rt></ruby>で<ruby>有名<rt>ゆうめい</rt></ruby>なぼくじょうには<ruby>行<rt>い</rt></ruby>かずじまいだった。"
+    ],
+    [
+      "アナ",
+      "この<ruby>豆<rt>まめ</rt></ruby>、<ruby>甘<rt>あま</rt></ruby>いですね。",
+      "たなか",
+      "さとうは<ruby>使<rt>つか</rt></ruby>っていないんですよ。<ruby>豆<rt>まめ</rt></ruby>の<ruby>糖分<rt>とうぶん</rt></ruby>だけです。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>選手<rt>せんしゅ</rt></ruby>、すごいね。",
+      "リー",
+      "うん、<ruby>十年間<rt>じゅうねんかん</rt></ruby><ruby>一度<rt>いちど</rt></ruby>もけがをすることなく<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>てるんだ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "穀",
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [],
+      "meaning_en": "grain",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "穀物",
+          "reading": "こくもつ",
+          "en": "grain"
+        },
+        {
+          "word": "穀類",
+          "reading": "こくるい",
+          "en": "cereals"
+        }
+      ],
+      "mnemonic": "Grain (禾) beaten with a stick (殳)."
+    },
+    {
+      "char": "粒",
+      "onyomi": [
+        "リュウ"
+      ],
+      "kunyomi": [
+        "つぶ"
+      ],
+      "meaning_en": "grain, drop",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "粒",
+          "reading": "つぶ",
+          "en": "grain"
+        },
+        {
+          "word": "米粒",
+          "reading": "こめつぶ",
+          "en": "grain of rice"
+        }
+      ],
+      "mnemonic": "Rice (米) standing (立) one by one."
+    },
+    {
+      "char": "豆",
+      "onyomi": [
+        "トウ",
+        "ズ"
+      ],
+      "kunyomi": [
+        "まめ",
+        "まめ-"
+      ],
+      "meaning_en": "bean",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "豆",
+          "reading": "まめ",
+          "en": "bean"
+        },
+        {
+          "word": "大豆",
+          "reading": "だいず",
+          "en": "soybean"
+        }
+      ],
+      "mnemonic": "A tall dish on a stand."
+    },
+    {
+      "char": "卵",
+      "onyomi": [
+        "ラン"
+      ],
+      "kunyomi": [
+        "たまご"
+      ],
+      "meaning_en": "egg",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "卵",
+          "reading": "たまご",
+          "en": "egg"
+        },
+        {
+          "word": "生卵",
+          "reading": "なまたまご",
+          "en": "raw egg"
+        }
+      ],
+      "mnemonic": "Two eggs side by side."
+    },
+    {
+      "char": "乳",
+      "onyomi": [
+        "ニュウ"
+      ],
+      "kunyomi": [
+        "ちち",
+        "ち"
+      ],
+      "meaning_en": "milk",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "牛乳",
+          "reading": "ぎゅうにゅう",
+          "en": "milk"
+        },
+        {
+          "word": "母乳",
+          "reading": "ぼにゅう",
+          "en": "breast milk"
+        }
+      ],
+      "mnemonic": "A hand (爫) holding a child (子) to the breast."
+    },
+    {
+      "char": "糖",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "sugar",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "糖分",
+          "reading": "とうぶん",
+          "en": "sugar content"
+        },
+        {
+          "word": "果糖",
+          "reading": "かとう",
+          "en": "fructose"
+        }
+      ],
+      "mnemonic": "Rice (米) made sweet in the Tang (唐) way."
+    },
+    {
+      "char": "甘",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "あま.い",
+        "あま.える",
+        "あま.やかす",
+        "うま.い"
+      ],
+      "meaning_en": "sweet",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "甘い",
+          "reading": "あまい",
+          "en": "sweet"
+        },
+        {
+          "word": "甘口",
+          "reading": "あまくち",
+          "en": "mild, sweet"
+        }
+      ],
+      "mnemonic": "Something sweet held in the mouth."
+    },
+    {
+      "char": "辛",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "から.い",
+        "つら.い",
+        "-づら.い",
+        "かのと"
+      ],
+      "meaning_en": "spicy; bitter",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "辛い",
+          "reading": "からい",
+          "en": "spicy"
+        },
+        {
+          "word": "辛口",
+          "reading": "からくち",
+          "en": "dry, spicy"
+        }
+      ],
+      "mnemonic": "A needle (立 + 十) that stings."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>混<rt>こ</rt></ruby>んでいて<ruby>食<rt>た</rt></ruby>べ＿＿だった。",
+      "options": [
+        "ことなく",
+        "がてら",
+        "ずじまい",
+        "かたわら"
+      ],
+      "correct": "ずじまい",
+      "explanation": "Ended up never: ずじまい."
+    },
+    {
+      "prompt": "What is the ずじまい form of れんらくする?",
+      "options": [
+        "れんらくしずじまい",
+        "れんらくするずじまい",
+        "れんらくさずじまい",
+        "れんらくせずじまい"
+      ],
+      "correct": "れんらくせずじまい",
+      "explanation": "する becomes せず."
+    },
+    {
+      "prompt": "Complete: <ruby>一日<rt>いちにち</rt></ruby>も<ruby>休<rt>やす</rt></ruby>む＿＿<ruby>働<rt>はたら</rt></ruby>いた。",
+      "options": [
+        "ことなく",
+        "ずじまい",
+        "がてら",
+        "までもない"
+      ],
+      "correct": "ことなく",
+      "explanation": "Without: ことなく."
+    },
+    {
+      "prompt": "Which word means \"soybean\"?",
+      "options": [
+        "<ruby>穀物<rt>こくもつ</rt></ruby>",
+        "<ruby>大豆<rt>だいず</rt></ruby>",
+        "<ruby>米粒<rt>こめつぶ</rt></ruby>",
+        "<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>"
+      ],
+      "correct": "<ruby>大豆<rt>だいず</rt></ruby>",
+      "explanation": "<ruby>大豆<rt>だいず</rt></ruby>: soybean."
+    },
+    {
+      "prompt": "How is 牛乳⁠ read?",
+      "options": [
+        "ぎゅうにゅ",
+        "うしちち",
+        "ぎゅうにゅう",
+        "ぎゅうじゅう"
+      ],
+      "correct": "ぎゅうにゅう",
+      "explanation": "牛乳⁠ is read ぎゅうにゅう."
+    },
+    {
+      "prompt": "Review (lesson 1): complete <ruby>散歩<rt>さんぽ</rt></ruby>＿＿、<ruby>桜<rt>さくら</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+      "options": [
+        "ずじまい",
+        "ことなく",
+        "かたわら",
+        "がてら"
+      ],
+      "correct": "がてら",
+      "explanation": "While: がてら."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: お<ruby>礼<rt>れい</rt></ruby>を<ruby>言<rt>い</rt></ruby>おうと<ruby>思<rt>おも</rt></ruby>っていたのに、<ruby>言<rt>い</rt></ruby>わずじまいになってしまった。",
+      "options": [
+        "I meant to say thanks but never did.",
+        "I thanked him many times.",
+        "He thanked me.",
+        "I didn't want to thank him."
+      ],
+      "correct": "I meant to say thanks but never did.",
+      "explanation": "ずじまい: never did."
+    },
+    {
+      "prompt": "Which word means \"spicy\"?",
+      "options": [
+        "<ruby>甘<rt>あま</rt></ruby>い",
+        "<ruby>辛<rt>から</rt></ruby>い",
+        "<ruby>苦<rt>にが</rt></ruby>い",
+        "<ruby>酸<rt>す</rt></ruby>っぱい"
+      ],
+      "correct": "<ruby>辛<rt>から</rt></ruby>い",
+      "explanation": "<ruby>辛<rt>から</rt></ruby>い: spicy."
+    },
+    {
+      "prompt": "Read: だれにも<ruby>知<rt>し</rt></ruby>られることなく、その<ruby>秘密<rt>ひみつ</rt></ruby>は<ruby>守<rt>まも</rt></ruby>られた。",
+      "options": [
+        "Everyone knew the secret.",
+        "The secret was told to everyone.",
+        "The secret was kept without anyone knowing.",
+        "There was no secret."
+      ],
+      "correct": "The secret was kept without anyone knowing.",
+      "explanation": "ことなく: without."
+    },
+    {
+      "prompt": "Read: みそは<ruby>大豆<rt>だいず</rt></ruby>から<ruby>作<rt>つく</rt></ruby>られる。",
+      "options": [
+        "Miso is made from rice.",
+        "Miso is made from milk.",
+        "Miso is made from eggs.",
+        "Miso is made from soybeans."
+      ],
+      "correct": "Miso is made from soybeans.",
+      "explanation": "<ruby>大豆<rt>だいず</rt></ruby>: soybean."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-6-alongside"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

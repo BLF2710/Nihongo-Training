@@ -1,0 +1,525 @@
+{
+  "id": "japanese-n2-unit-1-no-sooner",
+  "slug": "n2-unit-1-no-sooner",
+  "unit": "Japanese N2 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "No Sooner Had It Started",
+  "title_jp": "〜かと おもうと",
+  "objectives": [
+    "I can say something happened no sooner than something else did.",
+    "Describe a sudden change with V-た かと<ruby>思<rt>おも</rt></ruby>うと / <ruby>思<rt>おも</rt></ruby>ったら",
+    "Recognise the literary V-る が<ruby>早<rt>はや</rt></ruby>いか",
+    "Talk about change, flowing, fading and scattering"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>変化<rt>へんか</rt></ruby>",
+      "",
+      "change (+ する: to change)"
+    ],
+    [
+      "<ruby>化学<rt>かがく</rt></ruby>",
+      "",
+      "chemistry"
+    ],
+    [
+      "<ruby>消<rt>き</rt></ruby>える",
+      "",
+      "to go out, disappear"
+    ],
+    [
+      "<ruby>消<rt>け</rt></ruby>す",
+      "",
+      "to turn off, put out; erase"
+    ],
+    [
+      "<ruby>流<rt>なが</rt></ruby>れる",
+      "",
+      "to flow"
+    ],
+    [
+      "<ruby>流行<rt>りゅうこう</rt></ruby>",
+      "",
+      "fashion, trend (+ する: to be in fashion)"
+    ],
+    [
+      "<ruby>浮<rt>う</rt></ruby>かぶ",
+      "",
+      "to float; to come to mind"
+    ],
+    [
+      "<ruby>散歩<rt>さんぽ</rt></ruby>",
+      "",
+      "walk, stroll (+ する)"
+    ],
+    [
+      "<ruby>散<rt>ち</rt></ruby>る",
+      "",
+      "to scatter; (petals) to fall"
+    ],
+    [
+      "<ruby>更<rt>さら</rt></ruby>に",
+      "",
+      "further, even more; moreover"
+    ],
+    [
+      "〜かと<ruby>思<rt>おも</rt></ruby>うと",
+      "",
+      "no sooner had … than"
+    ],
+    [
+      "〜が<ruby>早<rt>はや</rt></ruby>いか",
+      "",
+      "the moment (literary)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "変化",
+      "word_reading": "へんか"
+    },
+    {
+      "word_japanese": "化学",
+      "word_reading": "かがく"
+    },
+    {
+      "word_japanese": "消える",
+      "word_reading": "きえる"
+    },
+    {
+      "word_japanese": "消す",
+      "word_reading": "けす"
+    },
+    {
+      "word_japanese": "流れる",
+      "word_reading": "ながれる"
+    },
+    {
+      "word_japanese": "流行",
+      "word_reading": "りゅうこう"
+    },
+    {
+      "word_japanese": "浮かぶ",
+      "word_reading": "うかぶ"
+    },
+    {
+      "word_japanese": "散歩",
+      "word_reading": "さんぽ"
+    },
+    {
+      "word_japanese": "散る",
+      "word_reading": "ちる"
+    },
+    {
+      "word_japanese": "更に",
+      "word_reading": "さらに"
+    }
+  ],
+  "concept": {
+    "title": "No sooner than",
+    "text": "V-た かと<ruby>思<rt>おも</rt></ruby>うと (or かと<ruby>思<rt>おも</rt></ruby>ったら) says one thing happened and then, unexpectedly fast, another:\n<ruby>空<rt>そら</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>くなったかと<ruby>思<rt>おも</rt></ruby>うと、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。 No sooner had the sky gone dark than it started to rain.\n\nThe speaker is watching: it describes events or other people, not your own actions.\n\nV-る が<ruby>早<rt>はや</rt></ruby>いか means the same and is found in novels:\nドアが<ruby>開<rt>あ</rt></ruby>くが<ruby>早<rt>はや</rt></ruby>いか、<ruby>子<rt>こ</rt></ruby>どもたちは<ruby>外<rt>そと</rt></ruby>へ<ruby>走<rt>はし</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+    "examples": [
+      "<ruby>娘<rt>むすめ</rt></ruby>は<ruby>帰<rt>かえ</rt></ruby>ってきたかと<ruby>思<rt>おも</rt></ruby>ったら、またすぐ<ruby>出<rt>で</rt></ruby>かけた。",
+      "<ruby>花<rt>はな</rt></ruby>がさいたかと<ruby>思<rt>おも</rt></ruby>うと、もう<ruby>散<rt>ち</rt></ruby>ってしまった。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "No sooner than: V-た かと<ruby>思<rt>おも</rt></ruby>うと",
+      "pattern": "V-た かと<ruby>思<rt>おも</rt></ruby>うと / かと<ruby>思<rt>おも</rt></ruby>ったら、〜",
+      "explanation": "Two events follow each other surprisingly fast. The subject is someone else or a thing, never the speaker.",
+      "examples": [
+        {
+          "japanese": "<ruby>空<rt>そら</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>くなったかと<ruby>思<rt>おも</rt></ruby>うと、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "No sooner had the sky gone dark than it began to rain."
+        },
+        {
+          "japanese": "<ruby>娘<rt>むすめ</rt></ruby>は<ruby>帰<rt>かえ</rt></ruby>ってきたかと<ruby>思<rt>おも</rt></ruby>ったら、すぐまた<ruby>出<rt>で</rt></ruby>かけた。",
+          "romaji": "",
+          "meaning": "My daughter had barely come home before she went out again."
+        },
+        {
+          "japanese": "<ruby>花<rt>はな</rt></ruby>がさいたかと<ruby>思<rt>おも</rt></ruby>うと、もう<ruby>散<rt>ち</rt></ruby>ってしまった。",
+          "romaji": "",
+          "meaning": "The flowers had hardly bloomed before they fell."
+        },
+        {
+          "japanese": "<ruby>星<rt>ほし</rt></ruby>が<ruby>光<rt>ひか</rt></ruby>ったかと<ruby>思<rt>おも</rt></ruby>うと、すぐに<ruby>消<rt>き</rt></ruby>えた。",
+          "romaji": "",
+          "meaning": "A star flashed and was gone at once."
+        }
+      ],
+      "notes": [
+        "Not about yourself: ✗ <ruby>私<rt>わたし</rt></ruby>はすわったかと<ruby>思<rt>おも</rt></ruby>うと<ruby>寝<rt>ね</rt></ruby>た。"
+      ]
+    },
+    {
+      "title": "The moment (literary): V-る が<ruby>早<rt>はや</rt></ruby>いか",
+      "pattern": "V-る が<ruby>早<rt>はや</rt></ruby>いか、〜",
+      "explanation": "A written, rather old-fashioned way to say something followed at once. Recognise it in stories.",
+      "examples": [
+        {
+          "japanese": "ドアが<ruby>開<rt>あ</rt></ruby>くが<ruby>早<rt>はや</rt></ruby>いか、<ruby>子<rt>こ</rt></ruby>どもたちは<ruby>外<rt>そと</rt></ruby>へ<ruby>走<rt>はし</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "The moment the door opened, the children ran outside."
+        },
+        {
+          "japanese": "<ruby>給料<rt>きゅうりょう</rt></ruby>をもらうが<ruby>早<rt>はや</rt></ruby>いか、<ruby>彼<rt>かれ</rt></ruby>は<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>使<rt>つか</rt></ruby>ってしまった。",
+          "romaji": "",
+          "meaning": "He spent all his pay the moment he got it."
+        },
+        {
+          "japanese": "<ruby>授業<rt>じゅぎょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わるが<ruby>早<rt>はや</rt></ruby>いか、<ruby>学生<rt>がくせい</rt></ruby>たちは<ruby>教室<rt>きょうしつ</rt></ruby>を<ruby>出<rt>で</rt></ruby>た。",
+          "romaji": "",
+          "meaning": "The students left the classroom the moment the lesson ended."
+        },
+        {
+          "japanese": "<ruby>犬<rt>いぬ</rt></ruby>はえさを<ruby>見<rt>み</rt></ruby>るが<ruby>早<rt>はや</rt></ruby>いか、<ruby>走<rt>はし</rt></ruby>ってきた。",
+          "romaji": "",
+          "meaning": "The dog came running the moment it saw its food."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "この<ruby>町<rt>まち</rt></ruby>はこの<ruby>十年<rt>じゅうねん</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きく<ruby>変化<rt>へんか</rt></ruby>した。",
+      "This town has changed a great deal in the last ten years."
+    ],
+    [
+      "<ruby>部屋<rt>へや</rt></ruby>を<ruby>出<rt>で</rt></ruby>るときは、<ruby>電気<rt>でんき</rt></ruby>を<ruby>消<rt>け</rt></ruby>してください。",
+      "Please turn off the light when you leave the room."
+    ],
+    [
+      "<ruby>公園<rt>こうえん</rt></ruby>を<ruby>散歩<rt>さんぽ</rt></ruby>していたら、いいアイデアが<ruby>浮<rt>う</rt></ruby>かんだ。",
+      "A good idea came to me while I was walking in the park."
+    ],
+    [
+      "<ruby>川<rt>かわ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>がゆっくり<ruby>流<rt>なが</rt></ruby>れている。",
+      "The river is flowing slowly."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "さっきまで<ruby>晴<rt>は</rt></ruby>れてたのに。",
+      "ゆき",
+      "うん、<ruby>暗<rt>くら</rt></ruby>くなったかと<ruby>思<rt>おも</rt></ruby>ったら、<ruby>急<rt>きゅう</rt></ruby>に<ruby>降<rt>ふ</rt></ruby>ってきたね。"
+    ],
+    [
+      "アナ",
+      "<ruby>今年<rt>ことし</rt></ruby>の<ruby>流行<rt>りゅうこう</rt></ruby>の<ruby>色<rt>いろ</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか。",
+      "たなか",
+      "<ruby>流行<rt>りゅうこう</rt></ruby>は<ruby>変化<rt>へんか</rt></ruby>がはやいから、<ruby>来月<rt>らいげつ</rt></ruby>には<ruby>更<rt>さら</rt></ruby>に<ruby>変<rt>か</rt></ruby>わるかもしれませんね。"
+    ],
+    [
+      "マイ",
+      "さくら、もう<ruby>散<rt>ち</rt></ruby>っちゃったね。",
+      "リー",
+      "さいたかと<ruby>思<rt>おも</rt></ruby>うと、すぐ<ruby>散<rt>ち</rt></ruby>るからね。"
+    ],
+    [
+      "<ruby>母<rt>はは</rt></ruby>",
+      "また<ruby>出<rt>で</rt></ruby>かけるの？",
+      "けん",
+      "うん、ちょっと<ruby>散歩<rt>さんぽ</rt></ruby>してくる。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "化",
+      "onyomi": [
+        "カ",
+        "ケ"
+      ],
+      "kunyomi": [
+        "ば.ける",
+        "ば.かす",
+        "ふ.ける",
+        "け.する"
+      ],
+      "meaning_en": "change; -ize",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "変化",
+          "reading": "へんか",
+          "en": "change"
+        },
+        {
+          "word": "化学",
+          "reading": "かがく",
+          "en": "chemistry"
+        }
+      ],
+      "mnemonic": "A person (亻) beside a person turned upside down: changed."
+    },
+    {
+      "char": "消",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "き.える",
+        "け.す"
+      ],
+      "meaning_en": "put out; vanish",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "消える",
+          "reading": "きえる",
+          "en": "to disappear"
+        },
+        {
+          "word": "消す",
+          "reading": "けす",
+          "en": "to turn off"
+        }
+      ],
+      "mnemonic": "Water (氵) poured on a small flame puts it out."
+    },
+    {
+      "char": "流",
+      "onyomi": [
+        "リュウ",
+        "ル"
+      ],
+      "kunyomi": [
+        "なが.れる",
+        "なが.れ",
+        "なが.す",
+        "-なが.す"
+      ],
+      "meaning_en": "flow",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "流れる",
+          "reading": "ながれる",
+          "en": "to flow"
+        },
+        {
+          "word": "流行",
+          "reading": "りゅうこう",
+          "en": "fashion"
+        }
+      ],
+      "mnemonic": "Water (氵) carrying something away downstream."
+    },
+    {
+      "char": "浮",
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "う.く",
+        "う.かれる",
+        "う.かぶ",
+        "う.かべる"
+      ],
+      "meaning_en": "float",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "浮かぶ",
+          "reading": "うかぶ",
+          "en": "to float"
+        },
+        {
+          "word": "浮く",
+          "reading": "うく",
+          "en": "to float"
+        }
+      ],
+      "mnemonic": "A child (子) lifted by a hand above the water (氵)."
+    },
+    {
+      "char": "散",
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "ち.る",
+        "ち.らす",
+        "-ち.らす",
+        "ち.らかす",
+        "ち.らかる",
+        "ち.らばる",
+        "ばら",
+        "ばら.ける"
+      ],
+      "meaning_en": "scatter",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "散歩",
+          "reading": "さんぽ",
+          "en": "walk"
+        },
+        {
+          "word": "散る",
+          "reading": "ちる",
+          "en": "to scatter"
+        }
+      ],
+      "mnemonic": "Striking (攵) a bundle so that it flies apart."
+    },
+    {
+      "char": "更",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "さら",
+        "さら.に",
+        "ふ.ける",
+        "ふ.かす"
+      ],
+      "meaning_en": "further; renew",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "更に",
+          "reading": "さらに",
+          "en": "further"
+        },
+        {
+          "word": "変更",
+          "reading": "へんこう",
+          "en": "change of plan"
+        }
+      ],
+      "mnemonic": "A hand pressing down again and again: once more."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>空<rt>そら</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>くなった＿＿、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+      "options": [
+        "しだい",
+        "ばかりに",
+        "かと<ruby>思<rt>おも</rt></ruby>うと",
+        "うちに"
+      ],
+      "correct": "かと<ruby>思<rt>おも</rt></ruby>うと",
+      "explanation": "No sooner than: V-た かと<ruby>思<rt>おも</rt></ruby>うと."
+    },
+    {
+      "prompt": "Which sentence is wrong?",
+      "options": [
+        "<ruby>娘<rt>むすめ</rt></ruby>はすわったかと<ruby>思<rt>おも</rt></ruby>うと、<ruby>寝<rt>ね</rt></ruby>てしまった。",
+        "<ruby>雨<rt>あめ</rt></ruby>がやんだかと<ruby>思<rt>おも</rt></ruby>うと、また<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+        "<ruby>電気<rt>でんき</rt></ruby>がついたかと<ruby>思<rt>おも</rt></ruby>ったら、すぐ<ruby>消<rt>き</rt></ruby>えた。",
+        "<ruby>私<rt>わたし</rt></ruby>はすわったかと<ruby>思<rt>おも</rt></ruby>うと、<ruby>寝<rt>ね</rt></ruby>てしまった。"
+      ],
+      "correct": "<ruby>私<rt>わたし</rt></ruby>はすわったかと<ruby>思<rt>おも</rt></ruby>うと、<ruby>寝<rt>ね</rt></ruby>てしまった。",
+      "explanation": "かと<ruby>思<rt>おも</rt></ruby>うと describes others or events, not yourself."
+    },
+    {
+      "prompt": "What does ドアが<ruby>開<rt>あ</rt></ruby>くが<ruby>早<rt>はや</rt></ruby>いか mean?",
+      "options": [
+        "the moment the door opened",
+        "before the door opened",
+        "because the door opened quickly",
+        "even if the door opens"
+      ],
+      "correct": "the moment the door opened",
+      "explanation": "が<ruby>早<rt>はや</rt></ruby>いか: the moment."
+    },
+    {
+      "prompt": "Which word means \"trend, fashion\"?",
+      "options": [
+        "<ruby>変化<rt>へんか</rt></ruby>",
+        "<ruby>流行<rt>りゅうこう</rt></ruby>",
+        "<ruby>散歩<rt>さんぽ</rt></ruby>",
+        "<ruby>化学<rt>かがく</rt></ruby>"
+      ],
+      "correct": "<ruby>流行<rt>りゅうこう</rt></ruby>",
+      "explanation": "<ruby>流行<rt>りゅうこう</rt></ruby>: fashion."
+    },
+    {
+      "prompt": "How is 消⁠す read?",
+      "options": [
+        "きす",
+        "しょうす",
+        "けす",
+        "さす"
+      ],
+      "correct": "けす",
+      "explanation": "消⁠す is read けす; 消⁠える is きえる."
+    },
+    {
+      "prompt": "Review (lesson 1): complete ばしょが<ruby>決<rt>き</rt></ruby>まり＿＿、お<ruby>知<rt>し</rt></ruby>らせします。",
+      "options": [
+        "かと<ruby>思<rt>おも</rt></ruby>うと",
+        "が<ruby>早<rt>はや</rt></ruby>いか",
+        "とたん",
+        "しだい"
+      ],
+      "correct": "しだい",
+      "explanation": "A promise for the future: しだい."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>娘<rt>むすめ</rt></ruby>は<ruby>帰<rt>かえ</rt></ruby>ってきたかと<ruby>思<rt>おも</rt></ruby>ったら、すぐまた<ruby>出<rt>で</rt></ruby>かけた。 What did the daughter do?",
+      "options": [
+        "She went out again right after coming home.",
+        "She stayed home all day.",
+        "She came home late.",
+        "She didn't come home."
+      ],
+      "correct": "She went out again right after coming home.",
+      "explanation": "かと<ruby>思<rt>おも</rt></ruby>ったら: almost at once."
+    },
+    {
+      "prompt": "Which word means \"further, moreover\"?",
+      "options": [
+        "<ruby>急<rt>きゅう</rt></ruby>に",
+        "<ruby>更<rt>さら</rt></ruby>に",
+        "<ruby>共<rt>とも</rt></ruby>に",
+        "ひじょうに"
+      ],
+      "correct": "<ruby>更<rt>さら</rt></ruby>に",
+      "explanation": "<ruby>更<rt>さら</rt></ruby>に: further."
+    },
+    {
+      "prompt": "Read: <ruby>公園<rt>こうえん</rt></ruby>を<ruby>散歩<rt>さんぽ</rt></ruby>していたら、いいアイデアが<ruby>浮<rt>う</rt></ruby>かんだ。",
+      "options": [
+        "I floated in the park pond.",
+        "I lost my idea in the park.",
+        "A good idea came to me while I was walking in the park.",
+        "I walked to the park to swim."
+      ],
+      "correct": "A good idea came to me while I was walking in the park.",
+      "explanation": "<ruby>浮<rt>う</rt></ruby>かぶ: to come to mind."
+    },
+    {
+      "prompt": "Choose the sentence that fits a novel best.",
+      "options": [
+        "あいずを<ruby>聞<rt>き</rt></ruby>きしだい、<ruby>走<rt>はし</rt></ruby>ってください。",
+        "あいずを<ruby>聞<rt>き</rt></ruby>いたら<ruby>走<rt>はし</rt></ruby>ろうと<ruby>思<rt>おも</rt></ruby>う。",
+        "あいずを<ruby>聞<rt>き</rt></ruby>くか<ruby>聞<rt>き</rt></ruby>かないか、<ruby>分<rt>わ</rt></ruby>からない。",
+        "あいずを<ruby>聞<rt>き</rt></ruby>くが<ruby>早<rt>はや</rt></ruby>いか、<ruby>彼<rt>かれ</rt></ruby>は<ruby>走<rt>はし</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。"
+      ],
+      "correct": "あいずを<ruby>聞<rt>き</rt></ruby>くが<ruby>早<rt>はや</rt></ruby>いか、<ruby>彼<rt>かれ</rt></ruby>は<ruby>走<rt>はし</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+      "explanation": "が<ruby>早<rt>はや</rt></ruby>いか is literary narration."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-1-as-soon-as"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

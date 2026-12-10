@@ -1,0 +1,409 @@
+{
+  "id": "japanese-n5-unit-2-family",
+  "slug": "n5-unit-2-family",
+  "unit": "Japanese N5 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "Family & People",
+  "title_jp": "かぞく",
+  "objectives": [
+    "I can introduce family members and identify people in a photograph.",
+    "Name two people with と",
+    "Ask who someone is with あの ひとは だれですか"
+  ],
+  "vocabulary": [
+    [
+      "かぞく",
+      "kazoku",
+      "family"
+    ],
+    [
+      "ちち",
+      "chichi",
+      "my father"
+    ],
+    [
+      "はは",
+      "haha",
+      "my mother"
+    ],
+    [
+      "あに",
+      "ani",
+      "my older brother"
+    ],
+    [
+      "あね",
+      "ane",
+      "my older sister"
+    ],
+    [
+      "おとうと",
+      "otouto",
+      "younger brother"
+    ],
+    [
+      "いもうと",
+      "imouto",
+      "younger sister"
+    ],
+    [
+      "ともだち",
+      "tomodachi",
+      "friend"
+    ],
+    [
+      "ひと",
+      "hito",
+      "person"
+    ],
+    [
+      "しゃしん",
+      "shashin",
+      "photograph"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "父",
+      "word_reading": "ちち"
+    },
+    {
+      "word_japanese": "母",
+      "word_reading": "はは"
+    },
+    {
+      "word_japanese": "人",
+      "word_reading": "ひと"
+    }
+  ],
+  "concept": {
+    "title": "Talking about your family",
+    "text": "Japanese has two sets of family words. ちち, はは, あに and あね are for your own family when you talk to someone outside it. For someone else's family, use the polite words: おとうさん, おかあさん.\n\nと joins two nouns: ちちと はは is my father and mother.",
+    "examples": [
+      "ちちと ははです。— My father and mother.",
+      "あの ひとは だれですか。— Who is that person?",
+      "いもうとは 8さいです。— My younger sister is eight."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Name two people with と",
+      "pattern": "N1 と N2 です。",
+      "explanation": "Put と between two nouns to say and. Use ちち and はは when speaking about your own parents to someone outside your family. These are not the words for calling your parents.",
+      "examples": [
+        {
+          "japanese": "ちちと ははです。",
+          "romaji": "Chichi to haha desu.",
+          "meaning": "They are my father and mother."
+        },
+        {
+          "japanese": "あにと あねです。",
+          "romaji": "Ani to ane desu.",
+          "meaning": "They are my older brother and older sister."
+        },
+        {
+          "japanese": "おとうとと いもうとです。",
+          "romaji": "Otouto to imouto desu.",
+          "meaning": "They are my younger brother and younger sister."
+        },
+        {
+          "japanese": "ともだちと かぞくの しゃしんです。",
+          "romaji": "Tomodachi to kazoku no shashin desu.",
+          "meaning": "It is a photo of my friends and family."
+        }
+      ],
+      "notes": [
+        "For someone else's parents, おとうさん (otousan) and おかあさん (okaasan) are polite choices.",
+        "と joins nouns only, not sentences."
+      ]
+    },
+    {
+      "title": "Identify a person",
+      "pattern": "あの ひとは だれですか。",
+      "explanation": "Use あの ひと for that person over there, not あれ, when you talk about a person. In a family photo, point and ask だれですか. Ages use the Unit 1 pattern.",
+      "examples": [
+        {
+          "japanese": "あの ひとは だれですか。",
+          "romaji": "Ano hito wa dare desu ka.",
+          "meaning": "Who is that person over there?"
+        },
+        {
+          "japanese": "あにです。",
+          "romaji": "Ani desu.",
+          "meaning": "My older brother."
+        },
+        {
+          "japanese": "この ひとは ともだちです。",
+          "romaji": "Kono hito wa tomodachi desu.",
+          "meaning": "This person is my friend."
+        },
+        {
+          "japanese": "いもうとは 8さいです。",
+          "romaji": "Imouto wa hassai desu.",
+          "meaning": "My younger sister is eight."
+        }
+      ],
+      "notes": [
+        "この ひと and その ひと work the same way as あの ひと."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "これは かぞくの しゃしんです。",
+      "This is a photo of my family."
+    ],
+    [
+      "ちちと ははです。",
+      "My father and mother."
+    ],
+    [
+      "あには 20さいです。",
+      "My older brother is 20."
+    ],
+    [
+      "この ひとは ともだちの マリアさんです。",
+      "This person is my friend Maria."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "この しゃしんは？",
+      "アン",
+      "かぞくです。"
+    ],
+    [
+      "けん",
+      "だれですか。",
+      "アン",
+      "ちちと ははです。"
+    ],
+    [
+      "けん",
+      "あの ひとは だれですか。",
+      "アン",
+      "あねです。"
+    ],
+    [
+      "マリア",
+      "いもうとさんは なんさいですか。",
+      "さくら",
+      "いもうとは 8さいです。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "父",
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "ちち"
+      ],
+      "meaning_en": "father",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "父",
+          "reading": "ちち",
+          "en": "my father"
+        },
+        {
+          "word": "父母",
+          "reading": "ふぼ",
+          "en": "father and mother"
+        }
+      ],
+      "mnemonic": "Two crossed sticks: a father with his tools."
+    },
+    {
+      "char": "母",
+      "onyomi": [
+        "ボ"
+      ],
+      "kunyomi": [
+        "はは",
+        "も"
+      ],
+      "meaning_en": "mother",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "母",
+          "reading": "はは",
+          "en": "my mother"
+        },
+        {
+          "word": "母国",
+          "reading": "ぼこく",
+          "en": "home country"
+        }
+      ],
+      "mnemonic": "A woman (女) with two dots: a mother feeding her child."
+    },
+    {
+      "char": "人",
+      "onyomi": [
+        "ジン",
+        "ニン"
+      ],
+      "kunyomi": [
+        "ひと",
+        "-り",
+        "-と"
+      ],
+      "meaning_en": "person",
+      "stroke_count": 2,
+      "example_words": [
+        {
+          "word": "人",
+          "reading": "ひと",
+          "en": "person"
+        },
+        {
+          "word": "日本人",
+          "reading": "にほんじん",
+          "en": "Japanese person"
+        }
+      ],
+      "mnemonic": "Two legs walking: a person."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Which word means your own mother?",
+      "options": [
+        "ちち",
+        "はは",
+        "あに",
+        "あね"
+      ],
+      "correct": "はは",
+      "explanation": "はは is your mother when you talk about her."
+    },
+    {
+      "prompt": "Complete: ちち ___ ははです。 (father and mother)",
+      "options": [
+        "か",
+        "から",
+        "と",
+        "です"
+      ],
+      "correct": "と",
+      "explanation": "と joins nouns: father and mother."
+    },
+    {
+      "prompt": "Translate: あねです。",
+      "options": [
+        "She is my younger sister.",
+        "He is my older brother.",
+        "She is my mother.",
+        "She is my older sister."
+      ],
+      "correct": "She is my older sister.",
+      "explanation": "あね means your older sister."
+    },
+    {
+      "prompt": "Ask who a person in a photograph is.",
+      "options": [
+        "だれですか。",
+        "なんさいですか。",
+        "どこから きましたか。",
+        "これは なんですか。"
+      ],
+      "correct": "だれですか。",
+      "explanation": "だれ asks about a person's identity."
+    },
+    {
+      "prompt": "Read: いもうとは 8さいです。 Who is eight?",
+      "options": [
+        "My older sister",
+        "My younger sister",
+        "My younger brother",
+        "My friend"
+      ],
+      "correct": "My younger sister",
+      "explanation": "いもうと is a younger sister; 8さい is hassai."
+    },
+    {
+      "prompt": "What does しゃしん mean?",
+      "options": [
+        "family",
+        "friend",
+        "photograph",
+        "person"
+      ],
+      "correct": "photograph",
+      "explanation": "しゃしん is a photo."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which means family?",
+      "options": [
+        "くに",
+        "なまえ",
+        "しゃしん",
+        "かぞく"
+      ],
+      "correct": "かぞく",
+      "explanation": "かぞく means family."
+    },
+    {
+      "prompt": "Translate: おとうとです。",
+      "options": [
+        "He is my younger brother.",
+        "He is my father.",
+        "She is my younger sister.",
+        "He is my older brother."
+      ],
+      "correct": "He is my younger brother.",
+      "explanation": "おとうと is younger brother."
+    },
+    {
+      "prompt": "Choose: my older brother and older sister.",
+      "options": [
+        "あにか あね",
+        "あにと あね",
+        "あにから あね",
+        "あにです あね"
+      ],
+      "correct": "あにと あね",
+      "explanation": "と joins the two family-member nouns."
+    },
+    {
+      "prompt": "You point to an adult standing far away. Ask who they are.",
+      "options": [
+        "あれは なんですか。",
+        "あの ひとは どこですか。",
+        "あの ひとは だれですか。",
+        "これは ほんですか。"
+      ],
+      "correct": "あの ひとは だれですか。",
+      "explanation": "あの ひと is a person over there; だれ asks who."
+    },
+    {
+      "prompt": "Read: ちちと ははです。ともだちですか。— いいえ。 Who were introduced?",
+      "options": [
+        "Two friends",
+        "Two teachers",
+        "The speaker's siblings",
+        "The speaker's parents"
+      ],
+      "correct": "The speaker's parents",
+      "explanation": "ちち and はは are the speaker's father and mother."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

@@ -1,0 +1,566 @@
+{
+  "id": "japanese-n1-unit-6-covered-in",
+  "slug": "n1-unit-6-covered-in",
+  "unit": "Japanese N1 Unit 6",
+  "unit_number": 6,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Covered in Mud",
+  "title_jp": "〜まみれ・〜ずくめ",
+  "objectives": [
+    "I can say something is covered in or full of something.",
+    "Say \"covered in\" with N + まみれ",
+    "Say \"full of, nothing but\" with N + ずくめ",
+    "Talk about washing, dirt, mud, polishing, packing, touching, stabbing and containing"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>洗濯<rt>せんたく</rt></ruby>",
+      "",
+      "laundry (+ する)"
+    ],
+    [
+      "<ruby>汚<rt>きたな</rt></ruby>い",
+      "",
+      "dirty"
+    ],
+    [
+      "<ruby>汚<rt>よご</rt></ruby>れる",
+      "",
+      "to get dirty"
+    ],
+    [
+      "<ruby>泥<rt>どろ</rt></ruby>",
+      "",
+      "mud"
+    ],
+    [
+      "<ruby>泥棒<rt>どろぼう</rt></ruby>",
+      "",
+      "thief"
+    ],
+    [
+      "<ruby>磨<rt>みが</rt></ruby>く",
+      "",
+      "to polish, brush"
+    ],
+    [
+      "<ruby>詰<rt>つ</rt></ruby>める",
+      "",
+      "to pack, cram"
+    ],
+    [
+      "<ruby>触<rt>さわ</rt></ruby>る",
+      "",
+      "to touch"
+    ],
+    [
+      "さしみ",
+      "",
+      "sashimi"
+    ],
+    [
+      "<ruby>含<rt>ふく</rt></ruby>む",
+      "",
+      "to contain, include"
+    ],
+    [
+      "〜まみれ",
+      "",
+      "covered in"
+    ],
+    [
+      "〜ずくめ",
+      "",
+      "full of, nothing but"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "洗濯",
+      "word_reading": "せんたく"
+    },
+    {
+      "word_japanese": "汚い",
+      "word_reading": "きたない"
+    },
+    {
+      "word_japanese": "汚れる",
+      "word_reading": "よごれる"
+    },
+    {
+      "word_japanese": "泥",
+      "word_reading": "どろ"
+    },
+    {
+      "word_japanese": "泥棒",
+      "word_reading": "どろぼう"
+    },
+    {
+      "word_japanese": "磨く",
+      "word_reading": "みがく"
+    },
+    {
+      "word_japanese": "詰める",
+      "word_reading": "つめる"
+    },
+    {
+      "word_japanese": "触る",
+      "word_reading": "さわる"
+    },
+    {
+      "word_japanese": "刺身",
+      "word_reading": "さしみ"
+    },
+    {
+      "word_japanese": "含む",
+      "word_reading": "ふくむ"
+    }
+  ],
+  "concept": {
+    "title": "Covered and full",
+    "text": "N + まみれ says something is covered all over in something unpleasant and sticky (mud, sweat, blood, dust):\n<ruby>子<rt>こ</rt></ruby>どもたちは<ruby>泥<rt>どろ</rt></ruby>まみれになって<ruby>遊<rt>あそ</rt></ruby>んだ。 The children played until they were covered in mud.\n\nN + ずくめ says something is full of one thing, from head to toe or from start to finish:\n<ruby>黒<rt>くろ</rt></ruby>ずくめの<ruby>服<rt>ふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>た<ruby>男<rt>おとこ</rt></ruby> a man dressed all in black\nいいことずくめの<ruby>一年<rt>いちねん</rt></ruby> a year full of good things",
+    "examples": [
+      "<ruby>彼<rt>かれ</rt></ruby>はほこりまみれの<ruby>本<rt>ほん</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>いた。",
+      "<ruby>今日<rt>きょう</rt></ruby>はいいことずくめの<ruby>一日<rt>いちにち</rt></ruby>だった。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Covered in: 〜まみれ",
+      "pattern": "N + まみれ",
+      "explanation": "Covered all over, usually unpleasantly.",
+      "examples": [
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもたちは<ruby>泥<rt>どろ</rt></ruby>まみれになって<ruby>遊<rt>あそ</rt></ruby>んだ。",
+          "romaji": "",
+          "meaning": "The children played until they were covered in mud."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>はほこりまみれの<ruby>本<rt>ほん</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>いた。",
+          "romaji": "",
+          "meaning": "He wiped the dust-covered book clean."
+        },
+        {
+          "japanese": "<ruby>夏<rt>なつ</rt></ruby>の<ruby>練習<rt>れんしゅう</rt></ruby>で、<ruby>選手<rt>せんしゅ</rt></ruby>たちはあせまみれだった。",
+          "romaji": "",
+          "meaning": "The players were drenched in sweat at summer practice."
+        },
+        {
+          "japanese": "<ruby>借金<rt>しゃっきん</rt></ruby>まみれの<ruby>生活<rt>せいかつ</rt></ruby>から、やっと<ruby>抜<rt>ぬ</rt></ruby>け<ruby>出<rt>だ</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "I finally escaped a life buried in debt."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Full of: 〜ずくめ",
+      "pattern": "N + ずくめ (の N)",
+      "explanation": "Nothing but one thing, all through.",
+      "examples": [
+        {
+          "japanese": "<ruby>黒<rt>くろ</rt></ruby>ずくめの<ruby>服<rt>ふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>た<ruby>男<rt>おとこ</rt></ruby>が<ruby>立<rt>た</rt></ruby>っていた。",
+          "romaji": "",
+          "meaning": "A man dressed all in black was standing there."
+        },
+        {
+          "japanese": "<ruby>今日<rt>きょう</rt></ruby>はいいことずくめの<ruby>一日<rt>いちにち</rt></ruby>だった。",
+          "romaji": "",
+          "meaning": "Today was a day full of good things."
+        },
+        {
+          "japanese": "<ruby>規則<rt>きそく</rt></ruby>ずくめの<ruby>学校<rt>がっこう</rt></ruby>は、<ruby>息<rt>いき</rt></ruby>が<ruby>詰<rt>つ</rt></ruby>まる。",
+          "romaji": "",
+          "meaning": "A school with nothing but rules is suffocating."
+        },
+        {
+          "japanese": "この<ruby>料理<rt>りょうり</rt></ruby>は、<ruby>体<rt>からだ</rt></ruby>にいい<ruby>物<rt>もの</rt></ruby>ずくめだ。",
+          "romaji": "",
+          "meaning": "This dish is packed with things that are good for you."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は<ruby>洗濯<rt>せんたく</rt></ruby><ruby>物<rt>もの</rt></ruby>が<ruby>乾<rt>かわ</rt></ruby>かない。",
+      "Laundry doesn't dry on rainy days."
+    ],
+    [
+      "<ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>歯<rt>は</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>きなさい。",
+      "Brush your teeth before bed."
+    ],
+    [
+      "<ruby>展示品<rt>てんじひん</rt></ruby>に<ruby>触<rt>さわ</rt></ruby>らないでください。",
+      "Please don't touch the exhibits."
+    ],
+    [
+      "この<ruby>値段<rt>ねだん</rt></ruby>には<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>含<rt>ふく</rt></ruby>まれている。",
+      "This price includes tax."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "どうしたの、その<ruby>服<rt>ふく</rt></ruby>！",
+      "ゆき",
+      "サッカーしてたら<ruby>転<rt>ころ</rt></ruby>んで、<ruby>泥<rt>どろ</rt></ruby>まみれになっちゃった。"
+    ],
+    [
+      "アナ",
+      "<ruby>新<rt>あたら</rt></ruby>しい<ruby>仕事<rt>しごと</rt></ruby>はどうですか。",
+      "たなか",
+      "<ruby>給料<rt>きゅうりょう</rt></ruby>もいいし、<ruby>休<rt>やす</rt></ruby>みも<ruby>多<rt>おお</rt></ruby>いし、いいことずくめですよ。"
+    ],
+    [
+      "マイ",
+      "<ruby>昨日<rt>きのう</rt></ruby>、となりの<ruby>家<rt>いえ</rt></ruby>に<ruby>泥棒<rt>どろぼう</rt></ruby>が<ruby>入<rt>はい</rt></ruby>ったんだって。",
+      "リー",
+      "<ruby>怖<rt>こわ</rt></ruby>いね。<ruby>窓<rt>まど</rt></ruby>のかぎ、<ruby>確認<rt>かくにん</rt></ruby>しよう。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "濯",
+      "onyomi": [
+        "タク"
+      ],
+      "kunyomi": [
+        "すす.ぐ",
+        "ゆす.ぐ"
+      ],
+      "meaning_en": "wash",
+      "stroke_count": 17,
+      "example_words": [
+        {
+          "word": "洗濯",
+          "reading": "せんたく",
+          "en": "laundry"
+        },
+        {
+          "word": "洗濯機",
+          "reading": "せんたくき",
+          "en": "washing machine"
+        }
+      ],
+      "mnemonic": "Water (氵) beating feathers (翟) clean."
+    },
+    {
+      "char": "汚",
+      "onyomi": [
+        "オ"
+      ],
+      "kunyomi": [
+        "けが.す",
+        "けが.れる",
+        "けが.らわしい",
+        "よご.す",
+        "よご.れる",
+        "きたな.い"
+      ],
+      "meaning_en": "dirty",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "汚い",
+          "reading": "きたない",
+          "en": "dirty"
+        },
+        {
+          "word": "汚れる",
+          "reading": "よごれる",
+          "en": "to get dirty"
+        }
+      ],
+      "mnemonic": "Water (氵) gone foul."
+    },
+    {
+      "char": "泥",
+      "onyomi": [
+        "デイ",
+        "ナイ",
+        "デ",
+        "ニ"
+      ],
+      "kunyomi": [
+        "どろ",
+        "なず.む"
+      ],
+      "meaning_en": "mud",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "泥",
+          "reading": "どろ",
+          "en": "mud"
+        },
+        {
+          "word": "泥棒",
+          "reading": "どろぼう",
+          "en": "thief"
+        }
+      ],
+      "mnemonic": "Water (氵) and earth near a body (尼)."
+    },
+    {
+      "char": "磨",
+      "onyomi": [
+        "マ"
+      ],
+      "kunyomi": [
+        "みが.く",
+        "す.る"
+      ],
+      "meaning_en": "polish",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "磨く",
+          "reading": "みがく",
+          "en": "to polish"
+        },
+        {
+          "word": "研磨",
+          "reading": "けんま",
+          "en": "grinding"
+        }
+      ],
+      "mnemonic": "Stone (石) rubbed under a roof (麻)."
+    },
+    {
+      "char": "詰",
+      "onyomi": [
+        "キツ",
+        "キチ"
+      ],
+      "kunyomi": [
+        "つ.める",
+        "つ.め",
+        "-づ.め",
+        "つ.まる",
+        "つ.む"
+      ],
+      "meaning_en": "pack; blame",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "詰める",
+          "reading": "つめる",
+          "en": "to pack"
+        },
+        {
+          "word": "詰まる",
+          "reading": "つまる",
+          "en": "to be blocked"
+        }
+      ],
+      "mnemonic": "Words (言) crammed in tightly (吉)."
+    },
+    {
+      "char": "触",
+      "onyomi": [
+        "ショク"
+      ],
+      "kunyomi": [
+        "ふ.れる",
+        "さわ.る",
+        "さわ"
+      ],
+      "meaning_en": "touch",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "触る",
+          "reading": "さわる",
+          "en": "to touch"
+        },
+        {
+          "word": "感触",
+          "reading": "かんしょく",
+          "en": "feel, texture"
+        }
+      ],
+      "mnemonic": "A horn (角) felt by an insect (虫)."
+    },
+    {
+      "char": "刺",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "さ.す",
+        "さ.さる",
+        "さ.し",
+        "さし",
+        "とげ"
+      ],
+      "meaning_en": "stab, pierce",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "刺す",
+          "reading": "さす",
+          "en": "to stab"
+        },
+        {
+          "word": "刺身",
+          "reading": "さしみ",
+          "en": "sashimi"
+        }
+      ],
+      "mnemonic": "A knife (刂) piercing a thorn (朿)."
+    },
+    {
+      "char": "含",
+      "onyomi": [
+        "ガン"
+      ],
+      "kunyomi": [
+        "ふく.む",
+        "ふく.める"
+      ],
+      "meaning_en": "contain",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "含む",
+          "reading": "ふくむ",
+          "en": "to contain"
+        },
+        {
+          "word": "含める",
+          "reading": "ふくめる",
+          "en": "to include"
+        }
+      ],
+      "mnemonic": "Holding something now (今) in the mouth (口)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どもたちは<ruby>泥<rt>どろ</rt></ruby>＿＿になって<ruby>遊<rt>あそ</rt></ruby>んだ。",
+      "options": [
+        "まみれ",
+        "ずくめ",
+        "なりに",
+        "ながら"
+      ],
+      "correct": "まみれ",
+      "explanation": "Covered in: まみれ."
+    },
+    {
+      "prompt": "Complete: <ruby>今日<rt>きょう</rt></ruby>はいいこと＿＿の<ruby>一日<rt>いちにち</rt></ruby>だった。",
+      "options": [
+        "まみれ",
+        "ずくめ",
+        "ずじまい",
+        "がてら"
+      ],
+      "correct": "ずくめ",
+      "explanation": "Full of: ずくめ."
+    },
+    {
+      "prompt": "Which goes with まみれ?",
+      "options": [
+        "いいこと (good things)",
+        "<ruby>黒<rt>くろ</rt></ruby> (black clothes)",
+        "あせ (sweat)",
+        "<ruby>規則<rt>きそく</rt></ruby> (rules)"
+      ],
+      "correct": "あせ (sweat)",
+      "explanation": "まみれ is for things sticking all over."
+    },
+    {
+      "prompt": "Which word means \"thief\"?",
+      "options": [
+        "<ruby>洗濯<rt>せんたく</rt></ruby>",
+        "さしみ",
+        "<ruby>感触<rt>かんしょく</rt></ruby>",
+        "<ruby>泥棒<rt>どろぼう</rt></ruby>"
+      ],
+      "correct": "<ruby>泥棒<rt>どろぼう</rt></ruby>",
+      "explanation": "<ruby>泥棒<rt>どろぼう</rt></ruby>: thief."
+    },
+    {
+      "prompt": "How is 洗濯⁠ read?",
+      "options": [
+        "せんたく",
+        "せんだく",
+        "せんやく",
+        "あらたく"
+      ],
+      "correct": "せんたく",
+      "explanation": "洗濯⁠ is read せんたく."
+    },
+    {
+      "prompt": "Review (lesson 3): complete <ruby>私<rt>わたし</rt></ruby>＿＿がんばったつもりだ。",
+      "options": [
+        "まみれ",
+        "なりに",
+        "ずくめ",
+        "ながらに"
+      ],
+      "correct": "なりに",
+      "explanation": "In my own way: なりに."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>黒<rt>くろ</rt></ruby>ずくめの<ruby>服<rt>ふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>た<ruby>男<rt>おとこ</rt></ruby>が<ruby>立<rt>た</rt></ruby>っていた。",
+      "options": [
+        "A man in a white shirt stood there.",
+        "A man covered in mud stood there.",
+        "A man dressed all in black stood there.",
+        "A black dog was standing there."
+      ],
+      "correct": "A man dressed all in black stood there.",
+      "explanation": "ずくめ: all in."
+    },
+    {
+      "prompt": "Which word means \"to contain\"?",
+      "options": [
+        "<ruby>触<rt>さわ</rt></ruby>る",
+        "<ruby>磨<rt>みが</rt></ruby>く",
+        "<ruby>詰<rt>つ</rt></ruby>める",
+        "<ruby>含<rt>ふく</rt></ruby>む"
+      ],
+      "correct": "<ruby>含<rt>ふく</rt></ruby>む",
+      "explanation": "<ruby>含<rt>ふく</rt></ruby>む: to contain."
+    },
+    {
+      "prompt": "Read: <ruby>借金<rt>しゃっきん</rt></ruby>まみれの<ruby>生活<rt>せいかつ</rt></ruby>から、やっと<ruby>抜<rt>ぬ</rt></ruby>け<ruby>出<rt>だ</rt></ruby>した。",
+      "options": [
+        "I finally escaped a life buried in debt.",
+        "I lent a lot of money.",
+        "I've never had debt.",
+        "I'm still deep in debt."
+      ],
+      "correct": "I finally escaped a life buried in debt.",
+      "explanation": "まみれ: covered in."
+    },
+    {
+      "prompt": "Read: <ruby>展示品<rt>てんじひん</rt></ruby>に<ruby>触<rt>さわ</rt></ruby>らないでください。",
+      "options": [
+        "Please touch the exhibits.",
+        "Please don't touch the exhibits.",
+        "Please photograph the exhibits.",
+        "Please buy the exhibits."
+      ],
+      "correct": "Please don't touch the exhibits.",
+      "explanation": "<ruby>触<rt>さわ</rt></ruby>る: to touch."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-6-own-way"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

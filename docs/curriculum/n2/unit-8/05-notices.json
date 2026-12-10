@@ -1,0 +1,536 @@
+{
+  "id": "japanese-n2-unit-8-notices",
+  "slug": "n2-unit-8-notices",
+  "unit": "Japanese N2 Unit 8",
+  "unit_number": 8,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "Notice to All Customers",
+  "title_jp": "〜を もって・〜に さいして",
+  "objectives": [
+    "I can understand formal notices.",
+    "Read \"as of; by means of\" with N をもって",
+    "Read \"on the occasion of\" with N に<ruby>際<rt>さい</rt></ruby>して and \"because of\" with N につき",
+    "Talk about large numbers, units, each, equality and how many"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>一億<rt>いちおく</rt></ruby>",
+      "",
+      "a hundred million"
+    ],
+    [
+      "<ruby>一兆<rt>いっちょう</rt></ruby>",
+      "",
+      "a trillion"
+    ],
+    [
+      "<ruby>一個<rt>いっこ</rt></ruby>",
+      "",
+      "one (small object)"
+    ],
+    [
+      "<ruby>個人<rt>こじん</rt></ruby>",
+      "",
+      "individual, personal"
+    ],
+    [
+      "<ruby>各地<rt>かくち</rt></ruby>",
+      "",
+      "every region, various places"
+    ],
+    [
+      "<ruby>各自<rt>かくじ</rt></ruby>",
+      "",
+      "each person"
+    ],
+    [
+      "<ruby>平等<rt>びょうどう</rt></ruby>",
+      "",
+      "equality; equal"
+    ],
+    [
+      "<ruby>幾<rt>いく</rt></ruby>つ",
+      "",
+      "how many; how old"
+    ],
+    [
+      "〜をもって",
+      "",
+      "as of; by means of"
+    ],
+    [
+      "〜に<ruby>際<rt>さい</rt></ruby>して",
+      "",
+      "on the occasion of"
+    ],
+    [
+      "〜につき",
+      "",
+      "because of; per"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "一億",
+      "word_reading": "いちおく"
+    },
+    {
+      "word_japanese": "一兆",
+      "word_reading": "いっちょう"
+    },
+    {
+      "word_japanese": "一個",
+      "word_reading": "いっこ"
+    },
+    {
+      "word_japanese": "個人",
+      "word_reading": "こじん"
+    },
+    {
+      "word_japanese": "各地",
+      "word_reading": "かくち"
+    },
+    {
+      "word_japanese": "各自",
+      "word_reading": "かくじ"
+    },
+    {
+      "word_japanese": "平等",
+      "word_reading": "びょうどう"
+    },
+    {
+      "word_japanese": "幾つ",
+      "word_reading": "いくつ"
+    }
+  ],
+  "concept": {
+    "title": "The language of notices",
+    "text": "Formal notices use a small set of patterns:\n・N をもって: \"as of\" a date, or \"by means of\": <ruby>本日<rt>ほんじつ</rt></ruby>をもって<ruby>閉店<rt>へいてん</rt></ruby>いたします。 We close as of today.\n・N に<ruby>際<rt>さい</rt></ruby>して: \"on the occasion of, when\": ご<ruby>利用<rt>りよう</rt></ruby>に<ruby>際<rt>さい</rt></ruby>して、<ruby>注意<rt>ちゅうい</rt></ruby>をお<ruby>読<rt>よ</rt></ruby>みください。\n・N につき: \"because of\" on signs (<ruby>工事中<rt>こうじちゅう</rt></ruby>につき), or \"per\" (<ruby>一人<rt>ひとり</rt></ruby>につきにまい).",
+    "examples": [
+      "<ruby>工事中<rt>こうじちゅう</rt></ruby>につき、<ruby>通行<rt>つうこう</rt></ruby>できません。",
+      "お<ruby>一人様<rt>ひとりさま</rt></ruby>につき、<ruby>一個<rt>いっこ</rt></ruby>までです。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "As of; by means of: 〜をもって",
+      "pattern": "N + をもって",
+      "explanation": "With a date: the end point. With a method: the means. Very formal.",
+      "examples": [
+        {
+          "japanese": "<ruby>本日<rt>ほんじつ</rt></ruby>をもって<ruby>閉店<rt>へいてん</rt></ruby>いたします。",
+          "romaji": "",
+          "meaning": "We will close as of today."
+        },
+        {
+          "japanese": "<ruby>三月<rt>さんがつ</rt></ruby><ruby>末<rt>まつ</rt></ruby>をもって<ruby>退職<rt>たいしょく</rt></ruby>することになりました。",
+          "romaji": "",
+          "meaning": "I will be retiring at the end of March."
+        },
+        {
+          "japanese": "<ruby>結果<rt>けっか</rt></ruby>は<ruby>書面<rt>しょめん</rt></ruby>をもってお<ruby>知<rt>し</rt></ruby>らせします。",
+          "romaji": "",
+          "meaning": "The results will be sent to you in writing."
+        },
+        {
+          "japanese": "これをもちまして、<ruby>本日<rt>ほんじつ</rt></ruby>の<ruby>会<rt>かい</rt></ruby>をしゅうりょういたします。",
+          "romaji": "",
+          "meaning": "With this, today's meeting is closed."
+        }
+      ],
+      "notes": [
+        "をもちまして is the extra-polite form."
+      ]
+    },
+    {
+      "title": "On the occasion of / because of: 〜に<ruby>際<rt>さい</rt></ruby>して・〜につき",
+      "pattern": "N / V-る + に<ruby>際<rt>さい</rt></ruby>して; N + につき",
+      "explanation": "に<ruby>際<rt>さい</rt></ruby>して: at an important moment. につき: a reason on a sign, or \"per\".",
+      "examples": [
+        {
+          "japanese": "ご<ruby>利用<rt>りよう</rt></ruby>に<ruby>際<rt>さい</rt></ruby>して、<ruby>注意<rt>ちゅうい</rt></ruby>をよくお<ruby>読<rt>よ</rt></ruby>みください。",
+          "romaji": "",
+          "meaning": "Please read the notes carefully before use."
+        },
+        {
+          "japanese": "<ruby>出発<rt>しゅっぱつ</rt></ruby>に<ruby>際<rt>さい</rt></ruby>して、<ruby>各自<rt>かくじ</rt></ruby>パスポートを<ruby>確認<rt>かくにん</rt></ruby>してください。",
+          "romaji": "",
+          "meaning": "Before departure, each person please check your passport."
+        },
+        {
+          "japanese": "<ruby>工事中<rt>こうじちゅう</rt></ruby>につき、<ruby>通行<rt>つうこう</rt></ruby>できません。",
+          "romaji": "",
+          "meaning": "No entry: building work in progress."
+        },
+        {
+          "japanese": "お<ruby>一人様<rt>ひとりさま</rt></ruby>につき、<ruby>一個<rt>いっこ</rt></ruby>までです。",
+          "romaji": "",
+          "meaning": "Limited to one per person."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>日本<rt>にほん</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は<ruby>一億<rt>いちおく</rt></ruby><ruby>人<rt>にん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>だ。",
+      "Japan's population is over a hundred million."
+    ],
+    [
+      "<ruby>個人<rt>こじん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>守<rt>まも</rt></ruby>ります。",
+      "We take good care of personal information."
+    ],
+    [
+      "<ruby>全国<rt>ぜんこく</rt></ruby><ruby>各地<rt>かくち</rt></ruby>でさくらがさき<ruby>始<rt>はじ</rt></ruby>めた。",
+      "Cherry blossoms have started blooming all over the country."
+    ],
+    [
+      "ほうりつの<ruby>前<rt>まえ</rt></ruby>では、だれでも<ruby>平等<rt>びょうどう</rt></ruby>だ。",
+      "Everyone is equal before the law."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あのパン<ruby>屋<rt>や</rt></ruby>、<ruby>閉<rt>し</rt></ruby>まってるね。",
+      "ゆき",
+      "はり<ruby>紙<rt>がみ</rt></ruby>に「<ruby>三月<rt>さんがつ</rt></ruby><ruby>末<rt>まつ</rt></ruby>をもって<ruby>閉店<rt>へいてん</rt></ruby>」って<ruby>書<rt>か</rt></ruby>いてある。"
+    ],
+    [
+      "アナ",
+      "このりんご、<ruby>幾<rt>いく</rt></ruby>つ<ruby>買<rt>か</rt></ruby>えますか。",
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "<ruby>申<rt>もう</rt></ruby>しわけございません、お<ruby>一人様<rt>ひとりさま</rt></ruby>につき<ruby>二個<rt>にこ</rt></ruby>までです。"
+    ],
+    [
+      "マイ",
+      "この<ruby>道<rt>みち</rt></ruby>、<ruby>通<rt>とお</rt></ruby>れないの？",
+      "リー",
+      "うん、<ruby>工事中<rt>こうじちゅう</rt></ruby>につき、<ruby>通行止<rt>つうこうど</rt></ruby>めだって。"
+    ],
+    [
+      "ガイド",
+      "<ruby>出発<rt>しゅっぱつ</rt></ruby>に<ruby>際<rt>さい</rt></ruby>して、<ruby>各自<rt>かくじ</rt></ruby><ruby>忘<rt>わす</rt></ruby>れ<ruby>物<rt>もの</rt></ruby>がないか<ruby>確認<rt>かくにん</rt></ruby>してください。",
+      "けん",
+      "はい、だいじょうぶです。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "億",
+      "onyomi": [
+        "オク"
+      ],
+      "kunyomi": [],
+      "meaning_en": "hundred million",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "一億",
+          "reading": "いちおく",
+          "en": "a hundred million"
+        },
+        {
+          "word": "億万",
+          "reading": "おくまん",
+          "en": "millions and millions"
+        }
+      ],
+      "mnemonic": "A person (亻) imagining (意) a huge number."
+    },
+    {
+      "char": "兆",
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "きざ.す",
+        "きざ.し"
+      ],
+      "meaning_en": "trillion; sign",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "一兆",
+          "reading": "いっちょう",
+          "en": "a trillion"
+        },
+        {
+          "word": "兆候",
+          "reading": "ちょうこう",
+          "en": "sign, symptom"
+        }
+      ],
+      "mnemonic": "Cracks in a shell, read as signs."
+    },
+    {
+      "char": "個",
+      "onyomi": [
+        "コ",
+        "カ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "individual",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "一個",
+          "reading": "いっこ",
+          "en": "one (object)"
+        },
+        {
+          "word": "個人",
+          "reading": "こじん",
+          "en": "individual"
+        }
+      ],
+      "mnemonic": "A person (亻) firm (固) on their own."
+    },
+    {
+      "char": "各",
+      "onyomi": [
+        "カク"
+      ],
+      "kunyomi": [
+        "おのおの"
+      ],
+      "meaning_en": "each",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "各地",
+          "reading": "かくち",
+          "en": "every region"
+        },
+        {
+          "word": "各自",
+          "reading": "かくじ",
+          "en": "each person"
+        }
+      ],
+      "mnemonic": "A foot arriving at each mouth (口)."
+    },
+    {
+      "char": "等",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "ひと.しい",
+        "など",
+        "-ら"
+      ],
+      "meaning_en": "equal; class",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "平等",
+          "reading": "びょうどう",
+          "en": "equality"
+        },
+        {
+          "word": "等しい",
+          "reading": "ひとしい",
+          "en": "equal"
+        }
+      ],
+      "mnemonic": "Bamboo (竹) slips lined up at the temple (寺) in even rows."
+    },
+    {
+      "char": "幾",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "いく-",
+        "いく.つ",
+        "いく.ら"
+      ],
+      "meaning_en": "how many",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "幾つ",
+          "reading": "いくつ",
+          "en": "how many"
+        },
+        {
+          "word": "幾ら",
+          "reading": "いくら",
+          "en": "how much"
+        }
+      ],
+      "mnemonic": "Threads and a weapon: counting how many."
+    }
+  ],
+  "reading": {
+    "genre": "Shop notice",
+    "text_jp": "【<ruby>閉店<rt>へいてん</rt></ruby>のお<ruby>知<rt>し</rt></ruby>らせ】\n<ruby>日頃<rt>ひごろ</rt></ruby>より、ひかり<ruby>書店<rt>しょてん</rt></ruby>をご<ruby>利用<rt>りよう</rt></ruby>いただき、まことにありがとうございます。\n<ruby>当店<rt>とうてん</rt></ruby>は、<ruby>建物<rt>たてもの</rt></ruby>の<ruby>工事<rt>こうじ</rt></ruby>に<ruby>際<rt>さい</rt></ruby>して、<ruby>三月<rt>さんがつ</rt></ruby><ruby>三十一日<rt>さんじゅういちにち</rt></ruby>をもちまして<ruby>閉店<rt>へいてん</rt></ruby>することになりました。<ruby>五十年<rt>ごじゅうねん</rt></ruby>にわたってごあいこいただいた<ruby>皆様<rt>みなさま</rt></ruby>に、<ruby>店員<rt>てんいん</rt></ruby><ruby>一同<rt>いちどう</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>して、<ruby>心<rt>こころ</rt></ruby>よりお<ruby>礼<rt>れい</rt></ruby>を<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます。\nなお、<ruby>三月<rt>さんがつ</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>は<ruby>全<rt>ぜん</rt></ruby><ruby>商品<rt>しょうひん</rt></ruby>をはんがくではんばいいたします。ただし、こんざつが<ruby>予想<rt>よそう</rt></ruby>されるため、お<ruby>一人様<rt>ひとりさま</rt></ruby>につきじっさつまでとさせていただきます。",
+    "en_translation": "[Notice of closure]\nThank you very much for your continued custom at Hikari Bookshop.\nBecause of building work, the shop will close on 31 March. On behalf of all our staff, we sincerely thank everyone who has supported us over fifty years.\nThroughout March, all items will be sold at half price. However, as we expect crowds, purchases will be limited to ten books per person.",
+    "questions": [
+      {
+        "prompt": "Why is the shop closing?",
+        "options": [
+          "Because sales fell",
+          "Because of building work",
+          "Because the owner is retiring",
+          "Because of a fire"
+        ],
+        "correct": "Because of building work",
+        "explanation": "<ruby>建物<rt>たてもの</rt></ruby>の<ruby>工事<rt>こうじ</rt></ruby>に<ruby>際<rt>さい</rt></ruby>して。"
+      },
+      {
+        "prompt": "How long has the shop been open?",
+        "options": [
+          "Fifteen years",
+          "Five years",
+          "Fifty years",
+          "A hundred years"
+        ],
+        "correct": "Fifty years",
+        "explanation": "<ruby>五十年<rt>ごじゅうねん</rt></ruby>にわたって。"
+      },
+      {
+        "type": "true-false",
+        "statement": "You can buy as many books as you like in March.",
+        "answer": "false",
+        "explanation": "お<ruby>一人様<rt>ひとりさま</rt></ruby>につきじっさつまで。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>三月<rt>さんがつ</rt></ruby><ruby>三十一日<rt>さんじゅういちにち</rt></ruby>を___<ruby>閉店<rt>へいてん</rt></ruby>することになりました。",
+        "answers": [
+          "もちまして"
+        ],
+        "explanation": "をもちまして: as of (extra polite)."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence thanks the customers?",
+        "explanation": "<ruby>店員<rt>てんいん</rt></ruby><ruby>一同<rt>いちどう</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>して、<ruby>心<rt>こころ</rt></ruby>よりお<ruby>礼<rt>れい</rt></ruby>を<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます。",
+        "paragraph": 3,
+        "sentence": 2
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>本日<rt>ほんじつ</rt></ruby>を＿＿<ruby>閉店<rt>へいてん</rt></ruby>いたします。",
+      "options": [
+        "めぐって",
+        "もって",
+        "わたって",
+        "<ruby>代<rt>か</rt></ruby>わって"
+      ],
+      "correct": "もって",
+      "explanation": "As of: をもって."
+    },
+    {
+      "prompt": "Complete: ご<ruby>利用<rt>りよう</rt></ruby>に＿＿、<ruby>注意<rt>ちゅうい</rt></ruby>をよくお<ruby>読<rt>よ</rt></ruby>みください。",
+      "options": [
+        "つき",
+        "<ruby>加<rt>くわ</rt></ruby>えて",
+        "<ruby>際<rt>さい</rt></ruby>して",
+        "かけては"
+      ],
+      "correct": "<ruby>際<rt>さい</rt></ruby>して",
+      "explanation": "On the occasion of: に<ruby>際<rt>さい</rt></ruby>して."
+    },
+    {
+      "prompt": "Complete: <ruby>工事中<rt>こうじちゅう</rt></ruby>に＿＿、<ruby>通行<rt>つうこう</rt></ruby>できません。",
+      "options": [
+        "<ruby>際<rt>さい</rt></ruby>して",
+        "もって",
+        "わたって",
+        "つき"
+      ],
+      "correct": "つき",
+      "explanation": "Because of (on a sign): につき."
+    },
+    {
+      "prompt": "What does お<ruby>一人様<rt>ひとりさま</rt></ruby>につき<ruby>一個<rt>いっこ</rt></ruby> mean?",
+      "options": [
+        "one per person",
+        "one person only",
+        "one each day",
+        "one person for each item"
+      ],
+      "correct": "one per person",
+      "explanation": "につき: per."
+    },
+    {
+      "prompt": "How is 平等⁠ read?",
+      "options": [
+        "へいとう",
+        "びょうどう",
+        "ひらとう",
+        "びょうとう"
+      ],
+      "correct": "びょうどう",
+      "explanation": "平等⁠ is read びょうどう."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>社長<rt>しゃちょう</rt></ruby>に＿＿、<ruby>私<rt>わたし</rt></ruby>がごあいさつします。",
+      "options": [
+        "<ruby>際<rt>さい</rt></ruby>して",
+        "つき",
+        "<ruby>代<rt>か</rt></ruby>わって",
+        "もって"
+      ],
+      "correct": "<ruby>代<rt>か</rt></ruby>わって",
+      "explanation": "On behalf of: に<ruby>代<rt>か</rt></ruby>わって."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>結果<rt>けっか</rt></ruby>は<ruby>書面<rt>しょめん</rt></ruby>をもってお<ruby>知<rt>し</rt></ruby>らせします。",
+      "options": [
+        "The results will be read out.",
+        "The results are already written.",
+        "There are no results yet.",
+        "The results will be sent in writing."
+      ],
+      "correct": "The results will be sent in writing.",
+      "explanation": "をもって: by means of."
+    },
+    {
+      "prompt": "Which word means \"each person\"?",
+      "options": [
+        "<ruby>各自<rt>かくじ</rt></ruby>",
+        "<ruby>各地<rt>かくち</rt></ruby>",
+        "<ruby>個人<rt>こじん</rt></ruby>",
+        "<ruby>平等<rt>びょうどう</rt></ruby>"
+      ],
+      "correct": "<ruby>各自<rt>かくじ</rt></ruby>",
+      "explanation": "<ruby>各自<rt>かくじ</rt></ruby>: each person."
+    },
+    {
+      "prompt": "Read: <ruby>出発<rt>しゅっぱつ</rt></ruby>に<ruby>際<rt>さい</rt></ruby>して、<ruby>各自<rt>かくじ</rt></ruby>パスポートを<ruby>確認<rt>かくにん</rt></ruby>してください。",
+      "options": [
+        "After arriving, show your passport.",
+        "Before departure, everyone please check your passport.",
+        "The guide will keep everyone's passport.",
+        "Passports are not needed."
+      ],
+      "correct": "Before departure, everyone please check your passport.",
+      "explanation": "に<ruby>際<rt>さい</rt></ruby>して: on the occasion of."
+    },
+    {
+      "prompt": "Read: <ruby>日本<rt>にほん</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は<ruby>一億<rt>いちおく</rt></ruby><ruby>人<rt>にん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>だ。",
+      "options": [
+        "Japan has about ten million people.",
+        "Japan has a trillion people.",
+        "Japan has over a hundred million people.",
+        "Japan's population is falling to zero."
+      ],
+      "correct": "Japan has over a hundred million people.",
+      "explanation": "<ruby>一億<rt>いちおく</rt></ruby>: a hundred million."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-8-on-behalf"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

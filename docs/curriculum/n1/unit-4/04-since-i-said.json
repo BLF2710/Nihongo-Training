@@ -1,0 +1,522 @@
+{
+  "id": "japanese-n1-unit-4-since-i-said",
+  "slug": "n1-unit-4-since-i-said",
+  "unit": "Japanese N1 Unit 4",
+  "unit_number": 4,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Since I Said I Would",
+  "title_jp": "〜てまえ",
+  "objectives": [
+    "I can say I must act because of my position.",
+    "Say \"since, given my position\" with V-た / V-る + <ruby>手前<rt>てまえ</rt></ruby>",
+    "Talk about hiring, recruiting, employment, duties, teams, specialities and skills"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>雇<rt>やと</rt></ruby>う",
+      "",
+      "to employ"
+    ],
+    [
+      "<ruby>雇用<rt>こよう</rt></ruby>",
+      "",
+      "employment"
+    ],
+    [
+      "<ruby>募集<rt>ぼしゅう</rt></ruby>",
+      "",
+      "recruitment (+ する)"
+    ],
+    [
+      "<ruby>応募<rt>おうぼ</rt></ruby>",
+      "",
+      "application (+ する)"
+    ],
+    [
+      "<ruby>採用<rt>さいよう</rt></ruby>",
+      "",
+      "hiring, adoption (+ する)"
+    ],
+    [
+      "<ruby>就職<rt>しゅうしょく</rt></ruby>",
+      "",
+      "getting a job (+ する)"
+    ],
+    [
+      "<ruby>従<rt>したが</rt></ruby>う",
+      "",
+      "to follow, obey"
+    ],
+    [
+      "<ruby>従業員<rt>じゅうぎょういん</rt></ruby>",
+      "",
+      "employee"
+    ],
+    [
+      "<ruby>班<rt>はん</rt></ruby>",
+      "",
+      "group, team"
+    ],
+    [
+      "<ruby>専門<rt>せんもん</rt></ruby>",
+      "",
+      "speciality"
+    ],
+    [
+      "<ruby>技術<rt>ぎじゅつ</rt></ruby>",
+      "",
+      "technology, skill"
+    ],
+    [
+      "〜<ruby>手前<rt>てまえ</rt></ruby>",
+      "",
+      "since, given one's position"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "雇う",
+      "word_reading": "やとう"
+    },
+    {
+      "word_japanese": "雇用",
+      "word_reading": "こよう"
+    },
+    {
+      "word_japanese": "募集",
+      "word_reading": "ぼしゅう"
+    },
+    {
+      "word_japanese": "応募",
+      "word_reading": "おうぼ"
+    },
+    {
+      "word_japanese": "採用",
+      "word_reading": "さいよう"
+    },
+    {
+      "word_japanese": "就職",
+      "word_reading": "しゅうしょく"
+    },
+    {
+      "word_japanese": "従う",
+      "word_reading": "したがう"
+    },
+    {
+      "word_japanese": "従業員",
+      "word_reading": "じゅうぎょういん"
+    },
+    {
+      "word_japanese": "班",
+      "word_reading": "はん"
+    },
+    {
+      "word_japanese": "専門",
+      "word_reading": "せんもん"
+    },
+    {
+      "word_japanese": "技術",
+      "word_reading": "ぎじゅつ"
+    }
+  ],
+  "concept": {
+    "title": "Because of my position",
+    "text": "<ruby>手前<rt>てまえ</rt></ruby> literally means \"in front of\". After a verb it says: given what I said or did (in front of others), I must act this way to save face:\nやると<ruby>言<rt>い</rt></ruby>った<ruby>手前<rt>てまえ</rt></ruby>、<ruby>途中<rt>とちゅう</rt></ruby>でやめるわけにはいかない。 Since I said I'd do it, I can't give up halfway.\nThe second part is often わけにはいかない, なければならない or ざるを<ruby>得<rt>え</rt></ruby>ない.\n\nN の<ruby>手前<rt>てまえ</rt></ruby> means \"in front of\" someone whose eyes matter: <ruby>子<rt>こ</rt></ruby>どもの<ruby>手前<rt>てまえ</rt></ruby>.",
+    "examples": [
+      "<ruby>子<rt>こ</rt></ruby>どもの<ruby>手前<rt>てまえ</rt></ruby>、<ruby>親<rt>おや</rt></ruby>が<ruby>約束<rt>やくそく</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>るわけにはいかない。",
+      "すいせんした<ruby>手前<rt>てまえ</rt></ruby>、<ruby>彼<rt>かれ</rt></ruby>が<ruby>失敗<rt>しっぱい</rt></ruby>すると<ruby>私<rt>わたし</rt></ruby>も<ruby>困<rt>こま</rt></ruby>る。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Since, given my position: 〜<ruby>手前<rt>てまえ</rt></ruby>",
+      "pattern": "V-た / V-る / N の + <ruby>手前<rt>てまえ</rt></ruby>",
+      "explanation": "Face and position make one act a certain way.",
+      "examples": [
+        {
+          "japanese": "やると<ruby>言<rt>い</rt></ruby>った<ruby>手前<rt>てまえ</rt></ruby>、<ruby>途中<rt>とちゅう</rt></ruby>でやめるわけにはいかない。",
+          "romaji": "",
+          "meaning": "Since I said I'd do it, I can't give up halfway."
+        },
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもの<ruby>手前<rt>てまえ</rt></ruby>、<ruby>親<rt>おや</rt></ruby>が<ruby>約束<rt>やくそく</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>るわけにはいかない。",
+          "romaji": "",
+          "meaning": "In front of the children, parents can't break a promise."
+        },
+        {
+          "japanese": "<ruby>班長<rt>はんちょう</rt></ruby>である<ruby>手前<rt>てまえ</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>に<ruby>来<rt>こ</rt></ruby>なければならない。",
+          "romaji": "",
+          "meaning": "As the team leader, I have to be the first to arrive."
+        },
+        {
+          "japanese": "<ruby>自分<rt>じぶん</rt></ruby>が<ruby>採用<rt>さいよう</rt></ruby>した<ruby>手前<rt>てまえ</rt></ruby>、<ruby>彼<rt>かれ</rt></ruby>の<ruby>面倒<rt>めんどう</rt></ruby>を<ruby>見<rt>み</rt></ruby>ざるを<ruby>得<rt>え</rt></ruby>ない。",
+          "romaji": "",
+          "meaning": "Since I'm the one who hired him, I have no choice but to look after him."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "この<ruby>店<rt>みせ</rt></ruby>では、アルバイトを<ruby>募集<rt>ぼしゅう</rt></ruby>している。",
+      "This shop is recruiting part-timers."
+    ],
+    [
+      "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>銀行<rt>ぎんこう</rt></ruby>に<ruby>就職<rt>しゅうしょく</rt></ruby>した。",
+      "She got a job at a bank."
+    ],
+    [
+      "<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>規則<rt>きそく</rt></ruby>に<ruby>従<rt>したが</rt></ruby>ってください。",
+      "Please follow the company rules."
+    ],
+    [
+      "<ruby>日本<rt>にほん</rt></ruby>の<ruby>技術<rt>ぎじゅつ</rt></ruby>は<ruby>世界<rt>せかい</rt></ruby>で<ruby>高<rt>たか</rt></ruby>くひょうかされている。",
+      "Japanese technology is highly rated around the world."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あのマラソン、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>走<rt>はし</rt></ruby>るの？",
+      "ゆき",
+      "みんなの<ruby>前<rt>まえ</rt></ruby>で<ruby>走<rt>はし</rt></ruby>るって<ruby>言<rt>い</rt></ruby>った<ruby>手前<rt>てまえ</rt></ruby>、もう<ruby>引<rt>ひ</rt></ruby>けないよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>新<rt>あたら</rt></ruby>しい<ruby>仕事<rt>しごと</rt></ruby>に<ruby>応募<rt>おうぼ</rt></ruby>しました。",
+      "たなか",
+      "どんな<ruby>仕事<rt>しごと</rt></ruby>ですか。"
+    ],
+    [
+      "アナ",
+      "ITの<ruby>技術者<rt>ぎじゅつしゃ</rt></ruby>です。<ruby>大学<rt>だいがく</rt></ruby>の<ruby>専門<rt>せんもん</rt></ruby>を<ruby>生<rt>い</rt></ruby>かしたくて。",
+      "たなか",
+      "<ruby>採用<rt>さいよう</rt></ruby>されるといいですね。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "雇",
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "やと.う"
+      ],
+      "meaning_en": "employ",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "雇う",
+          "reading": "やとう",
+          "en": "to employ"
+        },
+        {
+          "word": "雇用",
+          "reading": "こよう",
+          "en": "employment"
+        }
+      ],
+      "mnemonic": "A bird (隹) kept behind the door (戸)."
+    },
+    {
+      "char": "募",
+      "onyomi": [
+        "ボ"
+      ],
+      "kunyomi": [
+        "つの.る"
+      ],
+      "meaning_en": "recruit",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "募集",
+          "reading": "ぼしゅう",
+          "en": "recruitment"
+        },
+        {
+          "word": "応募",
+          "reading": "おうぼ",
+          "en": "application"
+        }
+      ],
+      "mnemonic": "Calling for strength (力) as the sun sets (莫)."
+    },
+    {
+      "char": "採",
+      "onyomi": [
+        "サイ"
+      ],
+      "kunyomi": [
+        "と.る"
+      ],
+      "meaning_en": "take, hire",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "採用",
+          "reading": "さいよう",
+          "en": "hiring"
+        },
+        {
+          "word": "採る",
+          "reading": "とる",
+          "en": "to pick, hire"
+        }
+      ],
+      "mnemonic": "A hand (扌) picking fruit from a tree."
+    },
+    {
+      "char": "就",
+      "onyomi": [
+        "シュウ",
+        "ジュ"
+      ],
+      "kunyomi": [
+        "つ.く",
+        "つ.ける"
+      ],
+      "meaning_en": "take up (a post)",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "就職",
+          "reading": "しゅうしょく",
+          "en": "getting a job"
+        },
+        {
+          "word": "就く",
+          "reading": "つく",
+          "en": "to take up"
+        }
+      ],
+      "mnemonic": "Settling in the capital (京) with special skill (尤)."
+    },
+    {
+      "char": "従",
+      "onyomi": [
+        "ジュウ",
+        "ショウ",
+        "ジュ"
+      ],
+      "kunyomi": [
+        "したが.う",
+        "したが.える",
+        "より"
+      ],
+      "meaning_en": "follow",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "従う",
+          "reading": "したがう",
+          "en": "to follow"
+        },
+        {
+          "word": "従業員",
+          "reading": "じゅうぎょういん",
+          "en": "employee"
+        }
+      ],
+      "mnemonic": "Walking (彳) behind two people."
+    },
+    {
+      "char": "班",
+      "onyomi": [
+        "ハン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "group, squad",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "班",
+          "reading": "はん",
+          "en": "group"
+        },
+        {
+          "word": "班長",
+          "reading": "はんちょう",
+          "en": "group leader"
+        }
+      ],
+      "mnemonic": "A knife (刂) dividing two jewels (王王)."
+    },
+    {
+      "char": "専",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "もっぱ.ら"
+      ],
+      "meaning_en": "exclusive",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "専門",
+          "reading": "せんもん",
+          "en": "speciality"
+        },
+        {
+          "word": "専用",
+          "reading": "せんよう",
+          "en": "exclusive use"
+        }
+      ],
+      "mnemonic": "A hand (寸) holding one spindle."
+    },
+    {
+      "char": "技",
+      "onyomi": [
+        "ギ"
+      ],
+      "kunyomi": [
+        "わざ"
+      ],
+      "meaning_en": "skill",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "技術",
+          "reading": "ぎじゅつ",
+          "en": "technology"
+        },
+        {
+          "word": "演技",
+          "reading": "えんぎ",
+          "en": "acting"
+        }
+      ],
+      "mnemonic": "A hand (扌) holding a branch (支): skilled work."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: やると<ruby>言<rt>い</rt></ruby>った＿＿、<ruby>途中<rt>とちゅう</rt></ruby>でやめるわけにはいかない。",
+      "options": [
+        "てまえ",
+        "ばこそ",
+        "ゆえ",
+        "とあって"
+      ],
+      "correct": "てまえ",
+      "explanation": "Since I said: <ruby>手前<rt>てまえ</rt></ruby>."
+    },
+    {
+      "prompt": "Which second part fits <ruby>言<rt>い</rt></ruby>った<ruby>手前<rt>てまえ</rt></ruby>?",
+      "options": [
+        "やめてもかまわない。",
+        "やめるわけにはいかない。",
+        "やめたい<ruby>人<rt>ひと</rt></ruby>はいない。",
+        "やめることにした。"
+      ],
+      "correct": "やめるわけにはいかない。",
+      "explanation": "<ruby>手前<rt>てまえ</rt></ruby> is usually followed by わけにはいかない or a must."
+    },
+    {
+      "prompt": "Which word means \"to employ\"?",
+      "options": [
+        "<ruby>従<rt>したが</rt></ruby>う",
+        "<ruby>就<rt>つ</rt></ruby>く",
+        "<ruby>雇<rt>やと</rt></ruby>う",
+        "<ruby>採<rt>と</rt></ruby>る"
+      ],
+      "correct": "<ruby>雇<rt>やと</rt></ruby>う",
+      "explanation": "<ruby>雇<rt>やと</rt></ruby>う: to employ."
+    },
+    {
+      "prompt": "Which word means \"recruitment\"?",
+      "options": [
+        "<ruby>応募<rt>おうぼ</rt></ruby>",
+        "<ruby>就職<rt>しゅうしょく</rt></ruby>",
+        "<ruby>専門<rt>せんもん</rt></ruby>",
+        "<ruby>募集<rt>ぼしゅう</rt></ruby>"
+      ],
+      "correct": "<ruby>募集<rt>ぼしゅう</rt></ruby>",
+      "explanation": "<ruby>募集<rt>ぼしゅう</rt></ruby>: recruitment (by the company)."
+    },
+    {
+      "prompt": "How is 従業員⁠ read?",
+      "options": [
+        "じゅうぎょういん",
+        "じゅぎょういん",
+        "しょうぎょういん",
+        "じゅうごういん"
+      ],
+      "correct": "じゅうぎょういん",
+      "explanation": "従業員⁠ is read じゅうぎょういん."
+    },
+    {
+      "prompt": "Review (lesson 3): complete あなたのことを<ruby>思<rt>おも</rt></ruby>え＿＿、<ruby>厳<rt>きび</rt></ruby>しく<ruby>言<rt>い</rt></ruby>うのです。",
+      "options": [
+        "てまえ",
+        "ばこそ",
+        "ゆえ",
+        "あって"
+      ],
+      "correct": "ばこそ",
+      "explanation": "Precisely because: ばこそ."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>班長<rt>はんちょう</rt></ruby>である<ruby>手前<rt>てまえ</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>に<ruby>来<rt>こ</rt></ruby>なければならない。",
+      "options": [
+        "The team leader arrives last.",
+        "I don't want to be team leader.",
+        "As team leader, I have to arrive first.",
+        "Anyone can arrive first."
+      ],
+      "correct": "As team leader, I have to arrive first.",
+      "explanation": "<ruby>手前<rt>てまえ</rt></ruby>: given one's position."
+    },
+    {
+      "prompt": "Which word means \"speciality\"?",
+      "options": [
+        "<ruby>技術<rt>ぎじゅつ</rt></ruby>",
+        "<ruby>雇用<rt>こよう</rt></ruby>",
+        "<ruby>班<rt>はん</rt></ruby>",
+        "<ruby>専門<rt>せんもん</rt></ruby>"
+      ],
+      "correct": "<ruby>専門<rt>せんもん</rt></ruby>",
+      "explanation": "<ruby>専門<rt>せんもん</rt></ruby>: speciality."
+    },
+    {
+      "prompt": "Read: <ruby>子<rt>こ</rt></ruby>どもの<ruby>手前<rt>てまえ</rt></ruby>、<ruby>親<rt>おや</rt></ruby>が<ruby>約束<rt>やくそく</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>るわけにはいかない。",
+      "options": [
+        "Parents can't break promises in front of their children.",
+        "Children often break promises.",
+        "Parents may break promises.",
+        "The children promised something."
+      ],
+      "correct": "Parents can't break promises in front of their children.",
+      "explanation": "N の<ruby>手前<rt>てまえ</rt></ruby>: in front of."
+    },
+    {
+      "prompt": "Read: <ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>規則<rt>きそく</rt></ruby>に<ruby>従<rt>したが</rt></ruby>ってください。",
+      "options": [
+        "Please change the company rules.",
+        "Please follow the company rules.",
+        "There are no company rules.",
+        "Please write the company rules."
+      ],
+      "correct": "Please follow the company rules.",
+      "explanation": "<ruby>従<rt>したが</rt></ruby>う: to follow."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-4-only-because"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

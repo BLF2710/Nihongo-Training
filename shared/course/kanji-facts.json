@@ -8961,5 +8961,10909 @@
     ],
     "strokeCount": 9,
     "source": "https://kanjiapi.dev/v1/kanji/%E7%9B%B8"
+  },
+  "日": {
+    "meanings": [
+      "day",
+      "sun",
+      "Japan",
+      "counter for days"
+    ],
+    "onyomi": [
+      "ニチ",
+      "ジツ"
+    ],
+    "kunyomi": [
+      "ひ",
+      "-び",
+      "-か"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%97%A5"
+  },
+  "本": {
+    "meanings": [
+      "book",
+      "present",
+      "main",
+      "origin",
+      "true",
+      "real",
+      "counter for long cylindrical things"
+    ],
+    "onyomi": [
+      "ホン"
+    ],
+    "kunyomi": [
+      "もと"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9C%AC"
+  },
+  "人": {
+    "meanings": [
+      "person"
+    ],
+    "onyomi": [
+      "ジン",
+      "ニン"
+    ],
+    "kunyomi": [
+      "ひと",
+      "-り",
+      "-と"
+    ],
+    "strokeCount": 2,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BA%BA"
+  },
+  "水": {
+    "meanings": [
+      "water"
+    ],
+    "onyomi": [
+      "スイ"
+    ],
+    "kunyomi": [
+      "みず",
+      "みず-"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B0%B4"
+  },
+  "父": {
+    "meanings": [
+      "father"
+    ],
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [
+      "ちち"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%88%B6"
+  },
+  "母": {
+    "meanings": [
+      "mother"
+    ],
+    "onyomi": [
+      "ボ"
+    ],
+    "kunyomi": [
+      "はは",
+      "も"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%AF%8D"
+  },
+  "学": {
+    "meanings": [
+      "study",
+      "learning",
+      "science"
+    ],
+    "onyomi": [
+      "ガク"
+    ],
+    "kunyomi": [
+      "まな.ぶ"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AD%A6"
+  },
+  "生": {
+    "meanings": [
+      "life",
+      "genuine",
+      "birth"
+    ],
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "い.きる",
+      "い.かす",
+      "い.ける",
+      "う.まれる",
+      "うま.れる",
+      "う.まれ",
+      "うまれ",
+      "う.む",
+      "お.う",
+      "は.える",
+      "は.やす",
+      "き",
+      "なま",
+      "なま-",
+      "な.る",
+      "な.す",
+      "む.す",
+      "-う"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%94%9F"
+  },
+  "先": {
+    "meanings": [
+      "before",
+      "ahead",
+      "previous",
+      "future",
+      "precedence"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "さき",
+      "ま.ず"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%85%88"
+  },
+  "食": {
+    "meanings": [
+      "eat",
+      "food"
+    ],
+    "onyomi": [
+      "ショク",
+      "ジキ"
+    ],
+    "kunyomi": [
+      "く.う",
+      "く.らう",
+      "た.べる",
+      "は.む"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%A3%9F"
+  },
+  "私": {
+    "meanings": [
+      "private",
+      "I",
+      "me"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "わたくし",
+      "わたし"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A7%81"
+  },
+  "娘": {
+    "meanings": [
+      "daughter",
+      "girl"
+    ],
+    "onyomi": [
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "むすめ",
+      "こ"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A8%98"
+  },
+  "孫": {
+    "meanings": [
+      "grandchild",
+      "descendants"
+    ],
+    "onyomi": [
+      "ソン"
+    ],
+    "kunyomi": [
+      "まご"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AD%AB"
+  },
+  "児": {
+    "meanings": [
+      "newborn babe",
+      "child",
+      "young of animals"
+    ],
+    "onyomi": [
+      "ジ",
+      "ニ",
+      "ゲイ"
+    ],
+    "kunyomi": [
+      "こ",
+      "-こ",
+      "-っこ"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%85%90"
+  },
+  "童": {
+    "meanings": [
+      "juvenile",
+      "child"
+    ],
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [
+      "わらべ"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AB%A5"
+  },
+  "祖": {
+    "meanings": [
+      "ancestor",
+      "pioneer",
+      "founder"
+    ],
+    "onyomi": [
+      "ソ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A5%96"
+  },
+  "化": {
+    "meanings": [
+      "change",
+      "take the form of",
+      "influence",
+      "enchant",
+      "delude",
+      "-ization"
+    ],
+    "onyomi": [
+      "カ",
+      "ケ"
+    ],
+    "kunyomi": [
+      "ば.ける",
+      "ば.かす",
+      "ふ.ける",
+      "け.する"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8C%96"
+  },
+  "消": {
+    "meanings": [
+      "extinguish",
+      "blow out",
+      "turn off",
+      "neutralize",
+      "cancel"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "き.える",
+      "け.す"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B6%88"
+  },
+  "流": {
+    "meanings": [
+      "current",
+      "a sink",
+      "flow",
+      "forfeit"
+    ],
+    "onyomi": [
+      "リュウ",
+      "ル"
+    ],
+    "kunyomi": [
+      "なが.れる",
+      "なが.れ",
+      "なが.す",
+      "-なが.す"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B5%81"
+  },
+  "浮": {
+    "meanings": [
+      "floating",
+      "float",
+      "rise to surface"
+    ],
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [
+      "う.く",
+      "う.かれる",
+      "う.かぶ",
+      "う.かべる"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B5%AE"
+  },
+  "散": {
+    "meanings": [
+      "scatter",
+      "disperse",
+      "spend",
+      "squander"
+    ],
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "ち.る",
+      "ち.らす",
+      "-ち.らす",
+      "ち.らかす",
+      "ち.らかる",
+      "ち.らばる",
+      "ばら",
+      "ばら.ける"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%95%A3"
+  },
+  "更": {
+    "meanings": [
+      "grow late",
+      "night watch",
+      "sit up late",
+      "of course",
+      "renew",
+      "renovate",
+      "again",
+      "more and more",
+      "further"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "さら",
+      "さら.に",
+      "ふ.ける",
+      "ふ.かす"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9B%B4"
+  },
+  "仲": {
+    "meanings": [
+      "go-between",
+      "relationship"
+    ],
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [
+      "なか"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BB%B2"
+  },
+  "互": {
+    "meanings": [
+      "mutually",
+      "reciprocally",
+      "together"
+    ],
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "たが.い",
+      "かたみ.に"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BA%92"
+  },
+  "信": {
+    "meanings": [
+      "faith",
+      "truth",
+      "fidelity",
+      "trust"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BF%A1"
+  },
+  "合": {
+    "meanings": [
+      "fit",
+      "suit",
+      "join",
+      "0.1"
+    ],
+    "onyomi": [
+      "ゴウ",
+      "ガッ",
+      "カッ"
+    ],
+    "kunyomi": [
+      "あ.う",
+      "-あ.う",
+      "あ.い",
+      "あい-",
+      "-あ.い",
+      "-あい",
+      "あ.わす",
+      "あ.わせる",
+      "-あ.わせる"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%90%88"
+  },
+  "和": {
+    "meanings": [
+      "harmony",
+      "Japanese style",
+      "peace",
+      "soften",
+      "Japan"
+    ],
+    "onyomi": [
+      "ワ",
+      "オ",
+      "カ"
+    ],
+    "kunyomi": [
+      "やわ.らぐ",
+      "やわ.らげる",
+      "なご.む",
+      "なご.やか",
+      "あ.える"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%92%8C"
+  },
+  "好": {
+    "meanings": [
+      "fond",
+      "pleasing",
+      "like something"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "この.む",
+      "す.く",
+      "よ.い",
+      "い.い"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A5%BD"
+  },
+  "活": {
+    "meanings": [
+      "lively",
+      "resuscitation",
+      "being helped",
+      "living"
+    ],
+    "onyomi": [
+      "カツ"
+    ],
+    "kunyomi": [
+      "い.きる",
+      "い.かす",
+      "い.ける"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B4%BB"
+  },
+  "満": {
+    "meanings": [
+      "full",
+      "fullness",
+      "enough",
+      "satisfy"
+    ],
+    "onyomi": [
+      "マン",
+      "バン"
+    ],
+    "kunyomi": [
+      "み.ちる",
+      "み.つ",
+      "み.たす"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%BA%80"
+  },
+  "程": {
+    "meanings": [
+      "extent",
+      "degree",
+      "law",
+      "formula",
+      "distance",
+      "limits",
+      "amount"
+    ],
+    "onyomi": [
+      "テイ"
+    ],
+    "kunyomi": [
+      "ほど",
+      "-ほど"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A8%8B"
+  },
+  "積": {
+    "meanings": [
+      "volume",
+      "product (x*y)",
+      "acreage",
+      "contents",
+      "pile up",
+      "stack",
+      "load",
+      "amass"
+    ],
+    "onyomi": [
+      "セキ"
+    ],
+    "kunyomi": [
+      "つ.む",
+      "-づ.み",
+      "つ.もる",
+      "つ.もり"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A9%8D"
+  },
+  "緒": {
+    "meanings": [
+      "thong",
+      "beginning",
+      "inception",
+      "end",
+      "cord",
+      "strap",
+      "mental or emotional state"
+    ],
+    "onyomi": [
+      "ショ",
+      "チョ"
+    ],
+    "kunyomi": [
+      "お",
+      "いとぐち"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B7%92"
+  },
+  "欲": {
+    "meanings": [
+      "longing",
+      "covetousness",
+      "greed",
+      "passion",
+      "desire",
+      "craving"
+    ],
+    "onyomi": [
+      "ヨク"
+    ],
+    "kunyomi": [
+      "ほっ.する",
+      "ほ.しい"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%AC%B2"
+  },
+  "状": {
+    "meanings": [
+      "status quo",
+      "conditions",
+      "circumstances",
+      "form",
+      "appearance"
+    ],
+    "onyomi": [
+      "ジョウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%8A%B6"
+  },
+  "易": {
+    "meanings": [
+      "easy",
+      "ready to",
+      "simple",
+      "fortune-telling",
+      "divination"
+    ],
+    "onyomi": [
+      "エキ",
+      "イ"
+    ],
+    "kunyomi": [
+      "やさ.しい",
+      "やす.い"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%98%93"
+  },
+  "難": {
+    "meanings": [
+      "difficult",
+      "impossible",
+      "trouble",
+      "accident",
+      "defect"
+    ],
+    "onyomi": [
+      "ナン"
+    ],
+    "kunyomi": [
+      "かた.い",
+      "-がた.い",
+      "むずか.しい",
+      "むづか.しい",
+      "むつか.しい",
+      "-にく.い"
+    ],
+    "strokeCount": 18,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%9B%A3"
+  },
+  "非": {
+    "meanings": [
+      "un-",
+      "mistake",
+      "negative",
+      "injustice",
+      "non-"
+    ],
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [
+      "あら.ず"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%9D%9E"
+  },
+  "否": {
+    "meanings": [
+      "negate",
+      "no",
+      "noes",
+      "refuse",
+      "decline",
+      "deny"
+    ],
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [
+      "いな",
+      "いや"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%90%A6"
+  },
+  "良": {
+    "meanings": [
+      "good",
+      "pleasing",
+      "skilled"
+    ],
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [
+      "よ.い",
+      "-よ.い",
+      "い.い",
+      "-い.い"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%89%AF"
+  },
+  "内": {
+    "meanings": [
+      "inside",
+      "within",
+      "between",
+      "among",
+      "house",
+      "home"
+    ],
+    "onyomi": [
+      "ナイ",
+      "ダイ"
+    ],
+    "kunyomi": [
+      "うち"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%86%85"
+  },
+  "所": {
+    "meanings": [
+      "place",
+      "extent"
+    ],
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "ところ",
+      "-ところ",
+      "どころ",
+      "とこ"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%89%80"
+  },
+  "居": {
+    "meanings": [
+      "reside",
+      "to be",
+      "exist",
+      "live with"
+    ],
+    "onyomi": [
+      "キョ",
+      "コ"
+    ],
+    "kunyomi": [
+      "い.る",
+      "-い",
+      "お.る"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B1%85"
+  },
+  "元": {
+    "meanings": [
+      "beginning",
+      "former time",
+      "origin"
+    ],
+    "onyomi": [
+      "ゲン",
+      "ガン"
+    ],
+    "kunyomi": [
+      "もと"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%85%83"
+  },
+  "列": {
+    "meanings": [
+      "file",
+      "row",
+      "rank",
+      "tier",
+      "column"
+    ],
+    "onyomi": [
+      "レツ",
+      "レ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%88%97"
+  },
+  "囲": {
+    "meanings": [
+      "surround",
+      "besiege",
+      "store",
+      "paling",
+      "enclosure",
+      "encircle",
+      "preserve",
+      "keep"
+    ],
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [
+      "かこ.む",
+      "かこ.う",
+      "かこ.い"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%9B%B2"
+  },
+  "得": {
+    "meanings": [
+      "gain",
+      "get",
+      "find",
+      "earn",
+      "acquire",
+      "can",
+      "may",
+      "able to",
+      "profit",
+      "advantage",
+      "benefit"
+    ],
+    "onyomi": [
+      "トク"
+    ],
+    "kunyomi": [
+      "え.る",
+      "う.る"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BE%97"
+  },
+  "収": {
+    "meanings": [
+      "income",
+      "obtain",
+      "reap",
+      "pay",
+      "supply",
+      "store"
+    ],
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "おさ.める",
+      "おさ.まる"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8F%8E"
+  },
+  "支": {
+    "meanings": [
+      "branch",
+      "support",
+      "sustain",
+      "branch radical (no. 65)"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "ささ.える",
+      "つか.える",
+      "か.う"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%94%AF"
+  },
+  "備": {
+    "meanings": [
+      "equip",
+      "provision",
+      "preparation"
+    ],
+    "onyomi": [
+      "ビ"
+    ],
+    "kunyomi": [
+      "そな.える",
+      "そな.わる",
+      "つぶさ.に"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%82%99"
+  },
+  "具": {
+    "meanings": [
+      "tool",
+      "utensil",
+      "means",
+      "possess",
+      "ingredients",
+      "counter for armor, suits, sets of furniture"
+    ],
+    "onyomi": [
+      "グ"
+    ],
+    "kunyomi": [
+      "そな.える",
+      "つぶさ.に"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%85%B7"
+  },
+  "余": {
+    "meanings": [
+      "too much",
+      "myself",
+      "surplus",
+      "other",
+      "remainder"
+    ],
+    "onyomi": [
+      "ヨ"
+    ],
+    "kunyomi": [
+      "あま.る",
+      "あま.り",
+      "あま.す",
+      "あんま.り"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BD%99"
+  },
+  "取": {
+    "meanings": [
+      "take",
+      "fetch",
+      "take up"
+    ],
+    "onyomi": [
+      "シュ"
+    ],
+    "kunyomi": [
+      "と.る",
+      "と.り",
+      "と.り-",
+      "とり",
+      "-ど.り"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8F%96"
+  },
+  "拾": {
+    "meanings": [
+      "pick up",
+      "gather",
+      "find",
+      "go on foot",
+      "ten"
+    ],
+    "onyomi": [
+      "シュウ",
+      "ジュウ"
+    ],
+    "kunyomi": [
+      "ひろ.う"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8B%BE"
+  },
+  "探": {
+    "meanings": [
+      "grope",
+      "search",
+      "look for"
+    ],
+    "onyomi": [
+      "タン"
+    ],
+    "kunyomi": [
+      "さぐ.る",
+      "さが.す"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8E%A2"
+  },
+  "捕": {
+    "meanings": [
+      "catch",
+      "capture"
+    ],
+    "onyomi": [
+      "ホ"
+    ],
+    "kunyomi": [
+      "と.らえる",
+      "と.らわれる",
+      "と.る",
+      "とら.える",
+      "とら.われる",
+      "つか.まえる",
+      "つか.まる"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8D%95"
+  },
+  "抱": {
+    "meanings": [
+      "embrace",
+      "hug",
+      "hold in arms"
+    ],
+    "onyomi": [
+      "ホウ"
+    ],
+    "kunyomi": [
+      "だ.く",
+      "いだ.く",
+      "かか.える"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8A%B1"
+  },
+  "招": {
+    "meanings": [
+      "beckon",
+      "invite",
+      "summon",
+      "engage"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "まね.く"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8B%9B"
+  },
+  "位": {
+    "meanings": [
+      "rank",
+      "grade",
+      "throne",
+      "crown",
+      "about",
+      "some"
+    ],
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [
+      "くらい",
+      "ぐらい"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BD%8D"
+  },
+  "置": {
+    "meanings": [
+      "placement",
+      "put",
+      "set",
+      "deposit",
+      "leave behind",
+      "keep",
+      "employ",
+      "pawn"
+    ],
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "お.く",
+      "-お.き"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%BD%AE"
+  },
+  "横": {
+    "meanings": [
+      "sideways",
+      "side",
+      "horizontal",
+      "width",
+      "woof",
+      "unreasonable",
+      "perverse"
+    ],
+    "onyomi": [
+      "オウ"
+    ],
+    "kunyomi": [
+      "よこ"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A8%AA"
+  },
+  "側": {
+    "meanings": [
+      "side",
+      "lean",
+      "oppose",
+      "regret"
+    ],
+    "onyomi": [
+      "ソク"
+    ],
+    "kunyomi": [
+      "かわ",
+      "がわ",
+      "そば"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%81%B4"
+  },
+  "底": {
+    "meanings": [
+      "bottom",
+      "sole",
+      "depth",
+      "bottom price",
+      "base",
+      "kind",
+      "sort"
+    ],
+    "onyomi": [
+      "テイ"
+    ],
+    "kunyomi": [
+      "そこ"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BA%95"
+  },
+  "向": {
+    "meanings": [
+      "yonder",
+      "facing",
+      "beyond",
+      "confront",
+      "defy",
+      "tend toward",
+      "approach"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "む.く",
+      "む.い",
+      "-む.き",
+      "む.ける",
+      "-む.け",
+      "む.かう",
+      "む.かい",
+      "む.こう",
+      "む.こう-",
+      "むこ",
+      "むか.い"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%90%91"
+  },
+  "感": {
+    "meanings": [
+      "emotion",
+      "feeling",
+      "sensation"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%84%9F"
+  },
+  "念": {
+    "meanings": [
+      "wish",
+      "sense",
+      "idea",
+      "thought",
+      "feeling",
+      "desire",
+      "attention"
+    ],
+    "onyomi": [
+      "ネン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BF%B5"
+  },
+  "息": {
+    "meanings": [
+      "breath",
+      "respiration",
+      "son",
+      "interest (on money)",
+      "rest",
+      "coming to an end"
+    ],
+    "onyomi": [
+      "ソク"
+    ],
+    "kunyomi": [
+      "いき"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%81%AF"
+  },
+  "笑": {
+    "meanings": [
+      "laugh"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "わら.う",
+      "え.む"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AC%91"
+  },
+  "忙": {
+    "meanings": [
+      "busy",
+      "occupied",
+      "restless"
+    ],
+    "onyomi": [
+      "ボウ",
+      "モウ"
+    ],
+    "kunyomi": [
+      "いそが.しい",
+      "せわ.しい",
+      "おそ.れる",
+      "うれえるさま"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BF%99"
+  },
+  "慣": {
+    "meanings": [
+      "accustomed",
+      "get used to",
+      "become experienced"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "な.れる",
+      "な.らす"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%85%A3"
+  },
+  "労": {
+    "meanings": [
+      "labor",
+      "thank for",
+      "reward for",
+      "toil",
+      "trouble"
+    ],
+    "onyomi": [
+      "ロウ"
+    ],
+    "kunyomi": [
+      "ろう.する",
+      "いたわ.る",
+      "いた.ずき",
+      "ねぎら",
+      "つか.れる",
+      "ねぎら.う"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8A%B4"
+  },
+  "勤": {
+    "meanings": [
+      "diligence",
+      "become employed",
+      "serve"
+    ],
+    "onyomi": [
+      "キン",
+      "ゴン"
+    ],
+    "kunyomi": [
+      "つと.める",
+      "-づと.め",
+      "つと.まる",
+      "いそ.しむ"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8B%A4"
+  },
+  "役": {
+    "meanings": [
+      "duty",
+      "war",
+      "campaign",
+      "drafted labor",
+      "office",
+      "service",
+      "role"
+    ],
+    "onyomi": [
+      "ヤク",
+      "エキ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BD%B9"
+  },
+  "課": {
+    "meanings": [
+      "chapter",
+      "lesson",
+      "section",
+      "department",
+      "division",
+      "counter for chapters (of a book)"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%AA%B2"
+  },
+  "管": {
+    "meanings": [
+      "pipe",
+      "tube",
+      "wind instrument",
+      "drunken talk",
+      "control",
+      "jurisdiction"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "くだ"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AE%A1"
+  },
+  "委": {
+    "meanings": [
+      "committee",
+      "entrust to",
+      "leave to",
+      "devote",
+      "discard"
+    ],
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [
+      "ゆだ.ねる"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A7%94"
+  },
+  "喜": {
+    "meanings": [
+      "rejoice",
+      "take pleasure in"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "よろこ.ぶ",
+      "よろこ.ばす"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%96%9C"
+  },
+  "悲": {
+    "meanings": [
+      "grieve",
+      "sad",
+      "deplore",
+      "regret"
+    ],
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [
+      "かな.しい",
+      "かな.しむ"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%82%B2"
+  },
+  "苦": {
+    "meanings": [
+      "suffering",
+      "trial",
+      "worry",
+      "hardship",
+      "feel bitter",
+      "scowl"
+    ],
+    "onyomi": [
+      "ク"
+    ],
+    "kunyomi": [
+      "くる.しい",
+      "-ぐる.しい",
+      "くる.しむ",
+      "くる.しめる",
+      "にが.い",
+      "にが.る"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%8B%A6"
+  },
+  "困": {
+    "meanings": [
+      "quandary",
+      "become distressed",
+      "annoyed"
+    ],
+    "onyomi": [
+      "コン"
+    ],
+    "kunyomi": [
+      "こま.る"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%9B%B0"
+  },
+  "怖": {
+    "meanings": [
+      "dreadful",
+      "be frightened",
+      "fearful"
+    ],
+    "onyomi": [
+      "フ",
+      "ホ"
+    ],
+    "kunyomi": [
+      "こわ.い",
+      "こわ.がる",
+      "お.じる",
+      "おそ.れる"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%80%96"
+  },
+  "恥": {
+    "meanings": [
+      "shame",
+      "dishonor"
+    ],
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "は.じる",
+      "はじ",
+      "は.じらう",
+      "は.ずかしい"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%81%A5"
+  },
+  "偉": {
+    "meanings": [
+      "admirable",
+      "greatness",
+      "remarkable",
+      "conceited",
+      "famous",
+      "excellent"
+    ],
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [
+      "えら.い"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%81%89"
+  },
+  "賛": {
+    "meanings": [
+      "approve",
+      "praise",
+      "title or inscription on picture",
+      "assist",
+      "agree with"
+    ],
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "たす.ける",
+      "たた.える"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B3%9B"
+  },
+  "許": {
+    "meanings": [
+      "permit",
+      "approve"
+    ],
+    "onyomi": [
+      "キョ"
+    ],
+    "kunyomi": [
+      "ゆる.す",
+      "もと"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A8%B1"
+  },
+  "適": {
+    "meanings": [
+      "suitable",
+      "occasional",
+      "rare",
+      "qualified",
+      "capable"
+    ],
+    "onyomi": [
+      "テキ"
+    ],
+    "kunyomi": [
+      "かな.う"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%81%A9"
+  },
+  "精": {
+    "meanings": [
+      "refined",
+      "ghost",
+      "fairy",
+      "energy",
+      "vitality",
+      "semen",
+      "excellence",
+      "purity",
+      "skill"
+    ],
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "しら.げる",
+      "くわ.しい"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B2%BE"
+  },
+  "勇": {
+    "meanings": [
+      "courage",
+      "cheer up",
+      "be in high spirits",
+      "bravery",
+      "heroism"
+    ],
+    "onyomi": [
+      "ユウ"
+    ],
+    "kunyomi": [
+      "いさ.む"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8B%87"
+  },
+  "鼻": {
+    "meanings": [
+      "nose",
+      "snout"
+    ],
+    "onyomi": [
+      "ビ"
+    ],
+    "kunyomi": [
+      "はな"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%BC%BB"
+  },
+  "髪": {
+    "meanings": [
+      "hair of the head"
+    ],
+    "onyomi": [
+      "ハツ"
+    ],
+    "kunyomi": [
+      "かみ"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%AB%AA"
+  },
+  "背": {
+    "meanings": [
+      "stature",
+      "height",
+      "back",
+      "behind",
+      "disobey",
+      "defy",
+      "go back on",
+      "rebel"
+    ],
+    "onyomi": [
+      "ハイ"
+    ],
+    "kunyomi": [
+      "せ",
+      "せい",
+      "そむ.く",
+      "そむ.ける"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%83%8C"
+  },
+  "胃": {
+    "meanings": [
+      "stomach",
+      "paunch",
+      "crop",
+      "craw"
+    ],
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%83%83"
+  },
+  "血": {
+    "meanings": [
+      "blood"
+    ],
+    "onyomi": [
+      "ケツ"
+    ],
+    "kunyomi": [
+      "ち"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A1%80"
+  },
+  "皮": {
+    "meanings": [
+      "pelt",
+      "skin",
+      "hide",
+      "leather",
+      "skin radical (no. 107)"
+    ],
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [
+      "かわ"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%9A%AE"
+  },
+  "吸": {
+    "meanings": [
+      "suck",
+      "imbibe",
+      "inhale",
+      "sip"
+    ],
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "す.う"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%90%B8"
+  },
+  "吹": {
+    "meanings": [
+      "blow",
+      "breathe",
+      "puff",
+      "emit",
+      "smoke"
+    ],
+    "onyomi": [
+      "スイ"
+    ],
+    "kunyomi": [
+      "ふ.く"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%90%B9"
+  },
+  "毒": {
+    "meanings": [
+      "poison",
+      "virus",
+      "venom",
+      "germ",
+      "harm",
+      "injury",
+      "spite"
+    ],
+    "onyomi": [
+      "ドク"
+    ],
+    "kunyomi": [],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%AF%92"
+  },
+  "効": {
+    "meanings": [
+      "merit",
+      "efficacy",
+      "efficiency",
+      "benefit"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "き.く",
+      "ききめ",
+      "なら.う"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8A%B9"
+  },
+  "軽": {
+    "meanings": [
+      "lightly",
+      "trifling",
+      "unimportant"
+    ],
+    "onyomi": [
+      "ケイ",
+      "キョウ",
+      "キン"
+    ],
+    "kunyomi": [
+      "かる.い",
+      "かろ.やか",
+      "かろ.んじる"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%BB%BD"
+  },
+  "副": {
+    "meanings": [
+      "vice-",
+      "assistant",
+      "aide",
+      "duplicate",
+      "copy"
+    ],
+    "onyomi": [
+      "フク"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%89%AF"
+  },
+  "件": {
+    "meanings": [
+      "affair",
+      "case",
+      "matter",
+      "item"
+    ],
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "くだん"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BB%B6"
+  },
+  "処": {
+    "meanings": [
+      "dispose",
+      "manage",
+      "deal with",
+      "sentence",
+      "condemn",
+      "act",
+      "behave",
+      "place"
+    ],
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "ところ",
+      "-こ",
+      "お.る"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%87%A6"
+  },
+  "偶": {
+    "meanings": [
+      "accidentally",
+      "even number",
+      "couple",
+      "man & wife",
+      "same kind"
+    ],
+    "onyomi": [
+      "グウ"
+    ],
+    "kunyomi": [
+      "たま"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%81%B6"
+  },
+  "突": {
+    "meanings": [
+      "stab",
+      "protruding",
+      "thrust",
+      "pierce",
+      "prick",
+      "collision",
+      "sudden"
+    ],
+    "onyomi": [
+      "トツ",
+      "カ"
+    ],
+    "kunyomi": [
+      "つ.く"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AA%81"
+  },
+  "雑": {
+    "meanings": [
+      "miscellaneous"
+    ],
+    "onyomi": [
+      "ザツ",
+      "ゾウ"
+    ],
+    "kunyomi": [
+      "まじ.える",
+      "まじ.る"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%9B%91"
+  },
+  "極": {
+    "meanings": [
+      "extreme",
+      "pole",
+      "extremely",
+      "very",
+      "highly",
+      "most",
+      "end",
+      "settlement",
+      "conclusion",
+      "highest rank"
+    ],
+    "onyomi": [
+      "キョク",
+      "ゴク"
+    ],
+    "kunyomi": [
+      "きわ.める",
+      "きわ.まる",
+      "きわ.まり",
+      "きわ.み",
+      "き.める",
+      "-ぎ.め",
+      "き.まる"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A5%B5"
+  },
+  "牛": {
+    "meanings": [
+      "cow"
+    ],
+    "onyomi": [
+      "ギュウ"
+    ],
+    "kunyomi": [
+      "うし"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%89%9B"
+  },
+  "馬": {
+    "meanings": [
+      "horse"
+    ],
+    "onyomi": [
+      "バ",
+      "メ",
+      "マ",
+      "ボ",
+      "モ"
+    ],
+    "kunyomi": [
+      "うま",
+      "ま"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%A6%AC"
+  },
+  "猫": {
+    "meanings": [
+      "cat"
+    ],
+    "onyomi": [
+      "ビョウ"
+    ],
+    "kunyomi": [
+      "ねこ"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%8C%AB"
+  },
+  "羽": {
+    "meanings": [
+      "feathers",
+      "counter for birds, rabbits"
+    ],
+    "onyomi": [
+      "ウ"
+    ],
+    "kunyomi": [
+      "は",
+      "わ",
+      "はね"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%BE%BD"
+  },
+  "毛": {
+    "meanings": [
+      "fur",
+      "hair",
+      "feather",
+      "down"
+    ],
+    "onyomi": [
+      "モウ"
+    ],
+    "kunyomi": [
+      "け"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%AF%9B"
+  },
+  "鳴": {
+    "meanings": [
+      "chirp",
+      "cry",
+      "bark",
+      "sound",
+      "ring",
+      "echo",
+      "honk"
+    ],
+    "onyomi": [
+      "メイ"
+    ],
+    "kunyomi": [
+      "な.く",
+      "な.る",
+      "な.らす"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%B3%B4"
+  },
+  "米": {
+    "meanings": [
+      "rice",
+      "USA",
+      "metre"
+    ],
+    "onyomi": [
+      "ベイ",
+      "マイ",
+      "メエトル"
+    ],
+    "kunyomi": [
+      "こめ",
+      "よね"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B1%B3"
+  },
+  "麦": {
+    "meanings": [
+      "barley",
+      "wheat"
+    ],
+    "onyomi": [
+      "バク"
+    ],
+    "kunyomi": [
+      "むぎ"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%BA%A6"
+  },
+  "菜": {
+    "meanings": [
+      "vegetable",
+      "side dish",
+      "greens"
+    ],
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [
+      "な"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%8F%9C"
+  },
+  "塩": {
+    "meanings": [
+      "salt"
+    ],
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "しお"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A1%A9"
+  },
+  "粉": {
+    "meanings": [
+      "flour",
+      "powder",
+      "dust"
+    ],
+    "onyomi": [
+      "フン"
+    ],
+    "kunyomi": [
+      "デシメートル",
+      "こ",
+      "こな"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B2%89"
+  },
+  "酒": {
+    "meanings": [
+      "sake",
+      "alcohol"
+    ],
+    "onyomi": [
+      "シュ"
+    ],
+    "kunyomi": [
+      "さけ",
+      "さか-"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%85%92"
+  },
+  "資": {
+    "meanings": [
+      "assets",
+      "resources",
+      "capital",
+      "funds",
+      "data",
+      "be conducive to",
+      "contribute to"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B3%87"
+  },
+  "財": {
+    "meanings": [
+      "property",
+      "money",
+      "wealth",
+      "assets"
+    ],
+    "onyomi": [
+      "ザイ",
+      "サイ",
+      "ゾク"
+    ],
+    "kunyomi": [
+      "たから"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B2%A1"
+  },
+  "貨": {
+    "meanings": [
+      "freight",
+      "goods",
+      "property"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "たから"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B2%A8"
+  },
+  "貯": {
+    "meanings": [
+      "savings",
+      "store",
+      "lay in",
+      "keep",
+      "wear mustache"
+    ],
+    "onyomi": [
+      "チョ"
+    ],
+    "kunyomi": [
+      "た.める",
+      "たくわ.える"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B2%AF"
+  },
+  "栄": {
+    "meanings": [
+      "flourish",
+      "prosperity",
+      "honor",
+      "glory",
+      "splendor"
+    ],
+    "onyomi": [
+      "エイ",
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "さか.える",
+      "は.え",
+      "-ば.え",
+      "は.える",
+      "え"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A0%84"
+  },
+  "富": {
+    "meanings": [
+      "wealth",
+      "enrich",
+      "abundant"
+    ],
+    "onyomi": [
+      "フ",
+      "フウ"
+    ],
+    "kunyomi": [
+      "と.む",
+      "とみ"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AF%8C"
+  },
+  "昔": {
+    "meanings": [
+      "once upon a time",
+      "antiquity",
+      "old times"
+    ],
+    "onyomi": [
+      "セキ",
+      "シャク"
+    ],
+    "kunyomi": [
+      "むかし"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%98%94"
+  },
+  "末": {
+    "meanings": [
+      "end",
+      "close",
+      "tip",
+      "powder",
+      "posterity"
+    ],
+    "onyomi": [
+      "マツ",
+      "バツ"
+    ],
+    "kunyomi": [
+      "すえ",
+      "うら",
+      "うれ"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9C%AB"
+  },
+  "暮": {
+    "meanings": [
+      "evening",
+      "twilight",
+      "season's end",
+      "livelihood",
+      "make a living",
+      "spend time"
+    ],
+    "onyomi": [
+      "ボ"
+    ],
+    "kunyomi": [
+      "く.れる",
+      "く.らす"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9A%AE"
+  },
+  "刻": {
+    "meanings": [
+      "engrave",
+      "cut fine",
+      "chop",
+      "hash",
+      "mince",
+      "time",
+      "carving"
+    ],
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "きざ.む",
+      "きざ.み"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%88%BB"
+  },
+  "久": {
+    "meanings": [
+      "long time",
+      "old story"
+    ],
+    "onyomi": [
+      "キュウ",
+      "ク"
+    ],
+    "kunyomi": [
+      "ひさ.しい"
+    ],
+    "strokeCount": 3,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%B9%85"
+  },
+  "再": {
+    "meanings": [
+      "again",
+      "twice",
+      "second time"
+    ],
+    "onyomi": [
+      "サイ",
+      "サ"
+    ],
+    "kunyomi": [
+      "ふたた.び"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%86%8D"
+  },
+  "科": {
+    "meanings": [
+      "department",
+      "course",
+      "section"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A7%91"
+  },
+  "械": {
+    "meanings": [
+      "contraption",
+      "fetter",
+      "machine",
+      "instrument"
+    ],
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "かせ"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A2%B0"
+  },
+  "機": {
+    "meanings": [
+      "loom",
+      "mechanism",
+      "machine",
+      "airplane",
+      "opportunity",
+      "potency",
+      "efficacy",
+      "occasion"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "はた"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A9%9F"
+  },
+  "術": {
+    "meanings": [
+      "art",
+      "technique",
+      "skill",
+      "means",
+      "trick",
+      "resources",
+      "magic"
+    ],
+    "onyomi": [
+      "ジュツ"
+    ],
+    "kunyomi": [
+      "すべ"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A1%93"
+  },
+  "構": {
+    "meanings": [
+      "posture",
+      "stance",
+      "appearance",
+      "build",
+      "set up"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "かま.える",
+      "かま.う"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A7%8B"
+  },
+  "型": {
+    "meanings": [
+      "mould",
+      "type",
+      "model"
+    ],
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "かた",
+      "-がた"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%9E%8B"
+  },
+  "師": {
+    "meanings": [
+      "expert",
+      "teacher",
+      "master",
+      "model",
+      "exemplar",
+      "army (incl. counter)",
+      "war"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "いくさ"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B8%AB"
+  },
+  "徒": {
+    "meanings": [
+      "on foot",
+      "junior",
+      "emptiness",
+      "vanity",
+      "futility",
+      "uselessness",
+      "ephemeral thing",
+      "gang",
+      "set",
+      "party",
+      "people"
+    ],
+    "onyomi": [
+      "ト"
+    ],
+    "kunyomi": [
+      "いたずら",
+      "あだ"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BE%92"
+  },
+  "才": {
+    "meanings": [
+      "genius",
+      "years old",
+      "cubic shaku"
+    ],
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 3,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%89%8D"
+  },
+  "曲": {
+    "meanings": [
+      "bend",
+      "music",
+      "melody",
+      "composition",
+      "pleasure",
+      "injustice",
+      "fault",
+      "curve",
+      "crooked",
+      "perverse",
+      "lean"
+    ],
+    "onyomi": [
+      "キョク"
+    ],
+    "kunyomi": [
+      "ま.がる",
+      "ま.げる",
+      "くま"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9B%B2"
+  },
+  "形": {
+    "meanings": [
+      "shape",
+      "form",
+      "style"
+    ],
+    "onyomi": [
+      "ケイ",
+      "ギョウ"
+    ],
+    "kunyomi": [
+      "かた",
+      "-がた",
+      "かたち",
+      "なり"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BD%A2"
+  },
+  "黄": {
+    "meanings": [
+      "yellow"
+    ],
+    "onyomi": [
+      "コウ",
+      "オウ"
+    ],
+    "kunyomi": [
+      "き",
+      "こ-"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%BB%84"
+  },
+  "録": {
+    "meanings": [
+      "record"
+    ],
+    "onyomi": [
+      "ロク"
+    ],
+    "kunyomi": [
+      "しる.す",
+      "と.る"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%8C%B2"
+  },
+  "訓": {
+    "meanings": [
+      "instruction",
+      "Japanese character reading",
+      "explanation",
+      "read"
+    ],
+    "onyomi": [
+      "クン",
+      "キン"
+    ],
+    "kunyomi": [
+      "おし.える",
+      "よ.む",
+      "くん.ずる"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A8%93"
+  },
+  "識": {
+    "meanings": [
+      "discriminating",
+      "know",
+      "write"
+    ],
+    "onyomi": [
+      "シキ"
+    ],
+    "kunyomi": [
+      "し.る",
+      "しる.す"
+    ],
+    "strokeCount": 19,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%AD%98"
+  },
+  "覚": {
+    "meanings": [
+      "memorize",
+      "learn",
+      "remember",
+      "awake",
+      "sober up"
+    ],
+    "onyomi": [
+      "カク"
+    ],
+    "kunyomi": [
+      "おぼ.える",
+      "さ.ます",
+      "さ.める",
+      "さと.る"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A6%9A"
+  },
+  "談": {
+    "meanings": [
+      "discuss",
+      "talk"
+    ],
+    "onyomi": [
+      "ダン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%AB%87"
+  },
+  "訪": {
+    "meanings": [
+      "call on",
+      "visit",
+      "look up",
+      "offer sympathy"
+    ],
+    "onyomi": [
+      "ホウ"
+    ],
+    "kunyomi": [
+      "おとず.れる",
+      "たず.ねる",
+      "と.う"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A8%AA"
+  },
+  "競": {
+    "meanings": [
+      "emulate",
+      "compete with",
+      "bid",
+      "sell at auction",
+      "bout",
+      "contest",
+      "race"
+    ],
+    "onyomi": [
+      "キョウ",
+      "ケイ"
+    ],
+    "kunyomi": [
+      "きそ.う",
+      "せ.る",
+      "くら.べる"
+    ],
+    "strokeCount": 20,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AB%B6"
+  },
+  "陸": {
+    "meanings": [
+      "land",
+      "six"
+    ],
+    "onyomi": [
+      "リク",
+      "ロク"
+    ],
+    "kunyomi": [
+      "おか"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%99%B8"
+  },
+  "勢": {
+    "meanings": [
+      "forces",
+      "energy",
+      "military strength"
+    ],
+    "onyomi": [
+      "セイ",
+      "ゼイ"
+    ],
+    "kunyomi": [
+      "いきお.い",
+      "はずみ"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8B%A2"
+  },
+  "順": {
+    "meanings": [
+      "obey",
+      "order",
+      "turn",
+      "right",
+      "docility",
+      "occasion"
+    ],
+    "onyomi": [
+      "ジュン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%A0%86"
+  },
+  "券": {
+    "meanings": [
+      "ticket"
+    ],
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%88%B8"
+  },
+  "改": {
+    "meanings": [
+      "reformation",
+      "change",
+      "modify",
+      "mend",
+      "renew",
+      "examine",
+      "inspect",
+      "search"
+    ],
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "あらた.める",
+      "あらた.まる"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%94%B9"
+  },
+  "権": {
+    "meanings": [
+      "authority",
+      "power",
+      "rights"
+    ],
+    "onyomi": [
+      "ケン",
+      "ゴン"
+    ],
+    "kunyomi": [
+      "おもり",
+      "かり",
+      "はか.る"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A8%A9"
+  },
+  "制": {
+    "meanings": [
+      "system",
+      "law",
+      "rule"
+    ],
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%88%B6"
+  },
+  "判": {
+    "meanings": [
+      "judgement",
+      "judgment",
+      "signature",
+      "stamp",
+      "seal"
+    ],
+    "onyomi": [
+      "ハン",
+      "バン"
+    ],
+    "kunyomi": [
+      "わか.る"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%88%A4"
+  },
+  "官": {
+    "meanings": [
+      "bureaucrat",
+      "the government",
+      "organ"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AE%98"
+  },
+  "臣": {
+    "meanings": [
+      "retainer",
+      "subject"
+    ],
+    "onyomi": [
+      "シン",
+      "ジン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%87%A3"
+  },
+  "省": {
+    "meanings": [
+      "government ministry",
+      "conserve",
+      "omit"
+    ],
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "かえり.みる",
+      "はぶ.く"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%9C%81"
+  },
+  "氷": {
+    "meanings": [
+      "icicle",
+      "ice",
+      "hail",
+      "freeze",
+      "congeal"
+    ],
+    "onyomi": [
+      "ヒョウ"
+    ],
+    "kunyomi": [
+      "こおり",
+      "ひ",
+      "こお.る"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B0%B7"
+  },
+  "湯": {
+    "meanings": [
+      "hot water",
+      "bath",
+      "hot spring"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "ゆ"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B9%AF"
+  },
+  "浴": {
+    "meanings": [
+      "bathe",
+      "be favored with",
+      "bask in"
+    ],
+    "onyomi": [
+      "ヨク"
+    ],
+    "kunyomi": [
+      "あ.びる",
+      "あ.びせる"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B5%B4"
+  },
+  "清": {
+    "meanings": [
+      "pure",
+      "purify",
+      "cleanse",
+      "exorcise",
+      "Manchu dynasty"
+    ],
+    "onyomi": [
+      "セイ",
+      "ショウ",
+      "シン"
+    ],
+    "kunyomi": [
+      "きよ.い",
+      "きよ.まる",
+      "きよ.める"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B8%85"
+  },
+  "浅": {
+    "meanings": [
+      "shallow",
+      "superficial",
+      "frivolous",
+      "wretched",
+      "shameful"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "あさ.い"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B5%85"
+  },
+  "深": {
+    "meanings": [
+      "deep",
+      "heighten",
+      "intensify",
+      "strengthen"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "ふか.い",
+      "-ぶか.い",
+      "ふか.まる",
+      "ふか.める",
+      "み-"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B7%B1"
+  },
+  "炭": {
+    "meanings": [
+      "charcoal",
+      "coal"
+    ],
+    "onyomi": [
+      "タン"
+    ],
+    "kunyomi": [
+      "すみ"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%82%AD"
+  },
+  "油": {
+    "meanings": [
+      "oil",
+      "fat"
+    ],
+    "onyomi": [
+      "ユ",
+      "ユウ"
+    ],
+    "kunyomi": [
+      "あぶら"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B2%B9"
+  },
+  "灯": {
+    "meanings": [
+      "lamp",
+      "a light",
+      "light",
+      "counter for lights"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "ひ",
+      "ほ-",
+      "ともしび",
+      "とも.す",
+      "あかり"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%81%AF"
+  },
+  "焼": {
+    "meanings": [
+      "bake",
+      "burning"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "や.く",
+      "や.き",
+      "や.き-",
+      "-や.き",
+      "や.ける"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%84%BC"
+  },
+  "照": {
+    "meanings": [
+      "illuminate",
+      "shine",
+      "compare",
+      "bashful"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "て.る",
+      "て.らす",
+      "て.れる"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%85%A7"
+  },
+  "煙": {
+    "meanings": [
+      "smoke"
+    ],
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "けむ.る",
+      "けむり",
+      "けむ.い"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%85%99"
+  },
+  "荷": {
+    "meanings": [
+      "baggage",
+      "shoulder-pole load",
+      "bear (a burden)",
+      "shoulder (a gun)",
+      "load",
+      "cargo",
+      "freight"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "に"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%8D%B7"
+  },
+  "庫": {
+    "meanings": [
+      "warehouse",
+      "storehouse"
+    ],
+    "onyomi": [
+      "コ",
+      "ク"
+    ],
+    "kunyomi": [
+      "くら"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BA%AB"
+  },
+  "材": {
+    "meanings": [
+      "lumber",
+      "log",
+      "timber",
+      "wood",
+      "materials",
+      "ingredients",
+      "talent"
+    ],
+    "onyomi": [
+      "ザイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9D%90"
+  },
+  "包": {
+    "meanings": [
+      "wrap",
+      "pack up",
+      "cover",
+      "conceal"
+    ],
+    "onyomi": [
+      "ホウ"
+    ],
+    "kunyomi": [
+      "つつ.む",
+      "くる.む"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8C%85"
+  },
+  "帯": {
+    "meanings": [
+      "sash",
+      "belt",
+      "obi",
+      "zone",
+      "region"
+    ],
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [
+      "お.びる",
+      "おび"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B8%AF"
+  },
+  "衣": {
+    "meanings": [
+      "garment",
+      "clothes",
+      "dressing"
+    ],
+    "onyomi": [
+      "イ",
+      "エ"
+    ],
+    "kunyomi": [
+      "ころも",
+      "きぬ",
+      "-ぎ"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A1%A3"
+  },
+  "軍": {
+    "meanings": [
+      "army",
+      "force",
+      "troops",
+      "war",
+      "battle"
+    ],
+    "onyomi": [
+      "グン"
+    ],
+    "kunyomi": [
+      "いくさ"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%BB%8D"
+  },
+  "兵": {
+    "meanings": [
+      "soldier",
+      "private",
+      "troops",
+      "army",
+      "warfare",
+      "strategy",
+      "tactics"
+    ],
+    "onyomi": [
+      "ヘイ",
+      "ヒョウ"
+    ],
+    "kunyomi": [
+      "つわもの"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%85%B5"
+  },
+  "争": {
+    "meanings": [
+      "contend",
+      "dispute",
+      "argue"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "あらそ.う",
+      "いか.でか"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BA%89"
+  },
+  "破": {
+    "meanings": [
+      "rend",
+      "rip",
+      "tear",
+      "break",
+      "destroy",
+      "defeat",
+      "frustrate"
+    ],
+    "onyomi": [
+      "ハ"
+    ],
+    "kunyomi": [
+      "やぶ.る",
+      "やぶ.れる",
+      "わ.れる"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A0%B4"
+  },
+  "倒": {
+    "meanings": [
+      "overthrow",
+      "fall",
+      "collapse",
+      "drop",
+      "break down"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "たお.れる",
+      "-だお.れ",
+      "たお.す",
+      "さかさま",
+      "さかさ",
+      "さかしま"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%80%92"
+  },
+  "殺": {
+    "meanings": [
+      "kill",
+      "murder",
+      "butcher",
+      "slice off",
+      "split",
+      "diminish",
+      "reduce",
+      "spoil"
+    ],
+    "onyomi": [
+      "サツ",
+      "サイ",
+      "セツ"
+    ],
+    "kunyomi": [
+      "ころ.す",
+      "-ごろ.し",
+      "そ.ぐ",
+      "あや.める"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%AE%BA"
+  },
+  "演": {
+    "meanings": [
+      "performance",
+      "act",
+      "play",
+      "render",
+      "stage"
+    ],
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%BC%94"
+  },
+  "舞": {
+    "meanings": [
+      "dance",
+      "flit",
+      "circle",
+      "wheel"
+    ],
+    "onyomi": [
+      "ブ"
+    ],
+    "kunyomi": [
+      "ま.う",
+      "-ま.う",
+      "まい"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%88%9E"
+  },
+  "芸": {
+    "meanings": [
+      "technique",
+      "art",
+      "craft",
+      "performance",
+      "acting",
+      "trick",
+      "stunt"
+    ],
+    "onyomi": [
+      "ゲイ",
+      "ウン"
+    ],
+    "kunyomi": [
+      "う.える",
+      "のり",
+      "わざ"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%8A%B8"
+  },
+  "章": {
+    "meanings": [
+      "badge",
+      "chapter",
+      "composition",
+      "poem",
+      "design"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AB%A0"
+  },
+  "刊": {
+    "meanings": [
+      "publish",
+      "carve",
+      "engrave"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%88%8A"
+  },
+  "刷": {
+    "meanings": [
+      "printing",
+      "print",
+      "brush"
+    ],
+    "onyomi": [
+      "サツ"
+    ],
+    "kunyomi": [
+      "す.る",
+      "-ず.り",
+      "-ずり",
+      "は.く"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%88%B7"
+  },
+  "植": {
+    "meanings": [
+      "plant"
+    ],
+    "onyomi": [
+      "ショク"
+    ],
+    "kunyomi": [
+      "う.える",
+      "う.わる"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A4%8D"
+  },
+  "根": {
+    "meanings": [
+      "root",
+      "radical",
+      "head (pimple)"
+    ],
+    "onyomi": [
+      "コン"
+    ],
+    "kunyomi": [
+      "ね",
+      "-ね"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A0%B9"
+  },
+  "緑": {
+    "meanings": [
+      "green"
+    ],
+    "onyomi": [
+      "リョク",
+      "ロク"
+    ],
+    "kunyomi": [
+      "みどり"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B7%91"
+  },
+  "種": {
+    "meanings": [
+      "species",
+      "kind",
+      "class",
+      "variety",
+      "seed"
+    ],
+    "onyomi": [
+      "シュ"
+    ],
+    "kunyomi": [
+      "たね",
+      "-ぐさ"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A8%AE"
+  },
+  "産": {
+    "meanings": [
+      "products",
+      "bear",
+      "give birth",
+      "yield",
+      "childbirth",
+      "native",
+      "property"
+    ],
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "う.む",
+      "う.まれる",
+      "うぶ-",
+      "む.す"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%94%A3"
+  },
+  "育": {
+    "meanings": [
+      "bring up",
+      "grow up",
+      "raise",
+      "rear"
+    ],
+    "onyomi": [
+      "イク"
+    ],
+    "kunyomi": [
+      "そだ.つ",
+      "そだ.ち",
+      "そだ.てる",
+      "はぐく.む"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%82%B2"
+  },
+  "祝": {
+    "meanings": [
+      "celebrate",
+      "congratulate"
+    ],
+    "onyomi": [
+      "シュク",
+      "シュウ"
+    ],
+    "kunyomi": [
+      "いわ.う"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A5%9D"
+  },
+  "神": {
+    "meanings": [
+      "gods",
+      "mind",
+      "soul"
+    ],
+    "onyomi": [
+      "シン",
+      "ジン"
+    ],
+    "kunyomi": [
+      "かみ",
+      "かん-",
+      "こう-"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A5%9E"
+  },
+  "仏": {
+    "meanings": [
+      "Buddha",
+      "the dead",
+      "France"
+    ],
+    "onyomi": [
+      "ブツ",
+      "フツ"
+    ],
+    "kunyomi": [
+      "ほとけ"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BB%8F"
+  },
+  "御": {
+    "meanings": [
+      "honorable",
+      "manipulate",
+      "govern"
+    ],
+    "onyomi": [
+      "ギョ",
+      "ゴ"
+    ],
+    "kunyomi": [
+      "おん-",
+      "お-",
+      "み-"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BE%A1"
+  },
+  "寄": {
+    "meanings": [
+      "draw near",
+      "stop in",
+      "bring near",
+      "gather",
+      "collect",
+      "send",
+      "forward"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "よ.る",
+      "-よ.り",
+      "よ.せる"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AF%84"
+  },
+  "座": {
+    "meanings": [
+      "squat",
+      "seat",
+      "cushion",
+      "gathering",
+      "sit"
+    ],
+    "onyomi": [
+      "ザ"
+    ],
+    "kunyomi": [
+      "すわ.る"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BA%A7"
+  },
+  "亡": {
+    "meanings": [
+      "deceased",
+      "the late",
+      "dying",
+      "perish"
+    ],
+    "onyomi": [
+      "ボウ",
+      "モウ"
+    ],
+    "kunyomi": [
+      "な.い",
+      "な.き-",
+      "ほろ.びる",
+      "ほろ.ぶ",
+      "ほろ.ぼす"
+    ],
+    "strokeCount": 3,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BA%A1"
+  },
+  "供": {
+    "meanings": [
+      "submit",
+      "offer",
+      "present",
+      "serve (meal)",
+      "accompany"
+    ],
+    "onyomi": [
+      "キョウ",
+      "ク",
+      "クウ",
+      "グ"
+    ],
+    "kunyomi": [
+      "そな.える",
+      "とも",
+      "-ども"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BE%9B"
+  },
+  "候": {
+    "meanings": [
+      "climate",
+      "season",
+      "weather",
+      "wait for",
+      "expect"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "そうろう"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%80%99"
+  },
+  "与": {
+    "meanings": [
+      "bestow",
+      "participate in",
+      "give",
+      "award",
+      "impart",
+      "provide",
+      "cause",
+      "gift",
+      "godsend"
+    ],
+    "onyomi": [
+      "ヨ"
+    ],
+    "kunyomi": [
+      "あた.える",
+      "あずか.る",
+      "くみ.する",
+      "ともに"
+    ],
+    "strokeCount": 3,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%B8%8E"
+  },
+  "貧": {
+    "meanings": [
+      "poverty",
+      "poor"
+    ],
+    "onyomi": [
+      "ヒン",
+      "ビン"
+    ],
+    "kunyomi": [
+      "まず.しい"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B2%A7"
+  },
+  "過": {
+    "meanings": [
+      "overdo",
+      "exceed",
+      "go beyond",
+      "error"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "す.ぎる",
+      "す.ごす",
+      "あやま.ち",
+      "あやま.つ",
+      "よぎ.る",
+      "よ.ぎる"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%81%8E"
+  },
+  "竹": {
+    "meanings": [
+      "bamboo"
+    ],
+    "onyomi": [
+      "チク"
+    ],
+    "kunyomi": [
+      "たけ"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AB%B9"
+  },
+  "糸": {
+    "meanings": [
+      "thread"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "いと"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B3%B8"
+  },
+  "石": {
+    "meanings": [
+      "stone"
+    ],
+    "onyomi": [
+      "セキ",
+      "シャク",
+      "コク"
+    ],
+    "kunyomi": [
+      "いし"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%9F%B3"
+  },
+  "玉": {
+    "meanings": [
+      "jewel",
+      "ball"
+    ],
+    "onyomi": [
+      "ギョク"
+    ],
+    "kunyomi": [
+      "たま",
+      "たま-",
+      "-だま"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%8E%89"
+  },
+  "貝": {
+    "meanings": [
+      "shellfish"
+    ],
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [
+      "かい"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B2%9D"
+  },
+  "板": {
+    "meanings": [
+      "plank",
+      "board",
+      "plate",
+      "stage"
+    ],
+    "onyomi": [
+      "ハン",
+      "バン"
+    ],
+    "kunyomi": [
+      "いた"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9D%BF"
+  },
+  "陽": {
+    "meanings": [
+      "sunshine",
+      "yang principle",
+      "positive",
+      "male",
+      "heaven",
+      "daytime"
+    ],
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "ひ"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%99%BD"
+  },
+  "固": {
+    "meanings": [
+      "harden",
+      "set",
+      "clot",
+      "curdle"
+    ],
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "かた.める",
+      "かた.まる",
+      "かた.まり",
+      "かた.い"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%9B%BA"
+  },
+  "希": {
+    "meanings": [
+      "hope",
+      "beg",
+      "request",
+      "pray",
+      "beseech",
+      "Greece",
+      "dilute (acid)",
+      "rare",
+      "few",
+      "phenomenal"
+    ],
+    "onyomi": [
+      "キ",
+      "ケ"
+    ],
+    "kunyomi": [
+      "まれ",
+      "こいねが.う"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B8%8C"
+  },
+  "漁": {
+    "meanings": [
+      "fishing",
+      "fishery"
+    ],
+    "onyomi": [
+      "ギョ",
+      "リョウ"
+    ],
+    "kunyomi": [
+      "あさ.る"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%BC%81"
+  },
+  "象": {
+    "meanings": [
+      "elephant",
+      "pattern after",
+      "imitate",
+      "image",
+      "shape",
+      "sign (of the times)"
+    ],
+    "onyomi": [
+      "ショウ",
+      "ゾウ"
+    ],
+    "kunyomi": [
+      "かたど.る"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B1%A1"
+  },
+  "完": {
+    "meanings": [
+      "perfect",
+      "completion",
+      "end"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AE%8C"
+  },
+  "角": {
+    "meanings": [
+      "angle",
+      "corner",
+      "square",
+      "horn",
+      "antlers"
+    ],
+    "onyomi": [
+      "カク"
+    ],
+    "kunyomi": [
+      "かど",
+      "つの"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A7%92"
+  },
+  "線": {
+    "meanings": [
+      "line",
+      "track"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "すじ"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B7%9A"
+  },
+  "短": {
+    "meanings": [
+      "short",
+      "brevity",
+      "fault",
+      "defect",
+      "weak point"
+    ],
+    "onyomi": [
+      "タン"
+    ],
+    "kunyomi": [
+      "みじか.い"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%9F%AD"
+  },
+  "秒": {
+    "meanings": [
+      "second (1/60 minute)"
+    ],
+    "onyomi": [
+      "ビョウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A7%92"
+  },
+  "倍": {
+    "meanings": [
+      "double",
+      "twice",
+      "times",
+      "fold"
+    ],
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%80%8D"
+  },
+  "算": {
+    "meanings": [
+      "calculate",
+      "divining",
+      "number",
+      "abacus",
+      "probability"
+    ],
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "そろ"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AE%97"
+  },
+  "県": {
+    "meanings": [
+      "prefecture"
+    ],
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "か.ける"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%9C%8C"
+  },
+  "区": {
+    "meanings": [
+      "ward",
+      "district"
+    ],
+    "onyomi": [
+      "ク",
+      "オウ",
+      "コウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8C%BA"
+  },
+  "州": {
+    "meanings": [
+      "state",
+      "province"
+    ],
+    "onyomi": [
+      "シュウ",
+      "ス"
+    ],
+    "kunyomi": [
+      "す"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B7%9E"
+  },
+  "央": {
+    "meanings": [
+      "center",
+      "middle"
+    ],
+    "onyomi": [
+      "オウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A4%AE"
+  },
+  "辺": {
+    "meanings": [
+      "environs",
+      "boundary",
+      "border",
+      "vicinity"
+    ],
+    "onyomi": [
+      "ヘン"
+    ],
+    "kunyomi": [
+      "あた.り",
+      "ほと.り",
+      "-べ"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%BE%BA"
+  },
+  "周": {
+    "meanings": [
+      "circumference",
+      "circuit",
+      "lap"
+    ],
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "まわ.り"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%91%A8"
+  },
+  "船": {
+    "meanings": [
+      "ship",
+      "boat"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "ふね",
+      "ふな-"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%88%B9"
+  },
+  "航": {
+    "meanings": [
+      "navigate",
+      "sail",
+      "cruise",
+      "fly"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%88%AA"
+  },
+  "路": {
+    "meanings": [
+      "path",
+      "route",
+      "road",
+      "distance"
+    ],
+    "onyomi": [
+      "ロ",
+      "ル"
+    ],
+    "kunyomi": [
+      "-じ",
+      "みち"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B7%AF"
+  },
+  "途": {
+    "meanings": [
+      "route",
+      "way",
+      "road"
+    ],
+    "onyomi": [
+      "ト"
+    ],
+    "kunyomi": [
+      "みち"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%80%94"
+  },
+  "橋": {
+    "meanings": [
+      "bridge"
+    ],
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "はし"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A9%8B"
+  },
+  "輪": {
+    "meanings": [
+      "wheel",
+      "ring",
+      "circle",
+      "link",
+      "loop",
+      "counter for wheels and flowers"
+    ],
+    "onyomi": [
+      "リン"
+    ],
+    "kunyomi": [
+      "わ"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%BC%AA"
+  },
+  "迎": {
+    "meanings": [
+      "welcome",
+      "meet",
+      "greet"
+    ],
+    "onyomi": [
+      "ゲイ"
+    ],
+    "kunyomi": [
+      "むか.える"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%BF%8E"
+  },
+  "追": {
+    "meanings": [
+      "chase",
+      "drive away",
+      "follow",
+      "pursue",
+      "meanwhile"
+    ],
+    "onyomi": [
+      "ツイ"
+    ],
+    "kunyomi": [
+      "お.う"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%BF%BD"
+  },
+  "速": {
+    "meanings": [
+      "quick",
+      "fast"
+    ],
+    "onyomi": [
+      "ソク"
+    ],
+    "kunyomi": [
+      "はや.い",
+      "はや-",
+      "はや.める",
+      "すみ.やか"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%80%9F"
+  },
+  "連": {
+    "meanings": [
+      "take along",
+      "lead",
+      "join",
+      "connect",
+      "party",
+      "gang",
+      "clique"
+    ],
+    "onyomi": [
+      "レン"
+    ],
+    "kunyomi": [
+      "つら.なる",
+      "つら.ねる",
+      "つ.れる",
+      "-づ.れ"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%80%A3"
+  },
+  "進": {
+    "meanings": [
+      "advance",
+      "proceed",
+      "progress",
+      "promote"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "すす.む",
+      "すす.める"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%80%B2"
+  },
+  "遠": {
+    "meanings": [
+      "distant",
+      "far"
+    ],
+    "onyomi": [
+      "エン",
+      "オン"
+    ],
+    "kunyomi": [
+      "とお.い"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%81%A0"
+  },
+  "億": {
+    "meanings": [
+      "hundred million",
+      "10**8"
+    ],
+    "onyomi": [
+      "オク"
+    ],
+    "kunyomi": [],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%84%84"
+  },
+  "兆": {
+    "meanings": [
+      "portent",
+      "10**12",
+      "trillion",
+      "sign",
+      "omen",
+      "symptoms"
+    ],
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "きざ.す",
+      "きざ.し"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%85%86"
+  },
+  "個": {
+    "meanings": [
+      "individual",
+      "counter for articles"
+    ],
+    "onyomi": [
+      "コ",
+      "カ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%80%8B"
+  },
+  "各": {
+    "meanings": [
+      "each",
+      "every",
+      "either"
+    ],
+    "onyomi": [
+      "カク"
+    ],
+    "kunyomi": [
+      "おのおの"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%90%84"
+  },
+  "等": {
+    "meanings": [
+      "etc.",
+      "and so forth",
+      "class (first)",
+      "quality",
+      "equal",
+      "similar"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "ひと.しい",
+      "など",
+      "-ら"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AD%89"
+  },
+  "幾": {
+    "meanings": [
+      "how many",
+      "how much",
+      "how far",
+      "how long",
+      "some",
+      "several"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "いく-",
+      "いく.つ",
+      "いく.ら"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B9%BE"
+  },
+  "田": {
+    "meanings": [
+      "rice field",
+      "rice paddy"
+    ],
+    "onyomi": [
+      "デン"
+    ],
+    "kunyomi": [
+      "た"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%94%B0"
+  },
+  "野": {
+    "meanings": [
+      "plains",
+      "field",
+      "rustic",
+      "civilian life"
+    ],
+    "onyomi": [
+      "ヤ",
+      "ショ"
+    ],
+    "kunyomi": [
+      "の",
+      "の-"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%87%8E"
+  },
+  "林": {
+    "meanings": [
+      "grove",
+      "forest"
+    ],
+    "onyomi": [
+      "リン"
+    ],
+    "kunyomi": [
+      "はやし"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9E%97"
+  },
+  "森": {
+    "meanings": [
+      "forest",
+      "woods"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "もり"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A3%AE"
+  },
+  "草": {
+    "meanings": [
+      "grass",
+      "weeds",
+      "herbs",
+      "pasture",
+      "write",
+      "draft"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "くさ",
+      "くさ-",
+      "-ぐさ"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%8D%89"
+  },
+  "虫": {
+    "meanings": [
+      "insect",
+      "bug",
+      "temper"
+    ],
+    "onyomi": [
+      "チュウ",
+      "キ"
+    ],
+    "kunyomi": [
+      "むし"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%99%AB"
+  },
+  "池": {
+    "meanings": [
+      "pond",
+      "cistern",
+      "pool",
+      "reservoir"
+    ],
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "いけ"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B1%A0"
+  },
+  "湖": {
+    "meanings": [
+      "lake"
+    ],
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "みずうみ"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B9%96"
+  },
+  "岸": {
+    "meanings": [
+      "beach"
+    ],
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "きし"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B2%B8"
+  },
+  "岩": {
+    "meanings": [
+      "boulder",
+      "rock",
+      "cliff"
+    ],
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "いわ"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B2%A9"
+  },
+  "谷": {
+    "meanings": [
+      "valley"
+    ],
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "たに",
+      "きわ.まる"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B0%B7"
+  },
+  "坂": {
+    "meanings": [
+      "slope",
+      "incline",
+      "hill"
+    ],
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [
+      "さか"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%9D%82"
+  },
+  "渡": {
+    "meanings": [
+      "transit",
+      "ford",
+      "ferry",
+      "cross",
+      "import",
+      "deliver",
+      "diameter",
+      "migrate"
+    ],
+    "onyomi": [
+      "ト"
+    ],
+    "kunyomi": [
+      "わた.る",
+      "-わた.る",
+      "わた.す"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B8%A1"
+  },
+  "込": {
+    "meanings": [
+      "crowded",
+      "mixture",
+      "in bulk",
+      "included",
+      "(kokuji)"
+    ],
+    "onyomi": [],
+    "kunyomi": [
+      "-こ.む",
+      "こ.む",
+      "こ.み",
+      "-こ.み",
+      "こ.める"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%BE%BC"
+  },
+  "抜": {
+    "meanings": [
+      "slip out",
+      "extract",
+      "pull out",
+      "pilfer",
+      "quote",
+      "remove",
+      "omit"
+    ],
+    "onyomi": [
+      "バツ",
+      "ハツ",
+      "ハイ"
+    ],
+    "kunyomi": [
+      "ぬ.く",
+      "-ぬ.く",
+      "ぬ.き",
+      "ぬ.ける",
+      "ぬ.かす",
+      "ぬ.かる"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8A%9C"
+  },
+  "掛": {
+    "meanings": [
+      "hang",
+      "suspend",
+      "depend",
+      "arrive at",
+      "tax",
+      "pour"
+    ],
+    "onyomi": [
+      "カイ",
+      "ケイ"
+    ],
+    "kunyomi": [
+      "か.ける",
+      "-か.ける",
+      "か.け",
+      "-か.け",
+      "-が.け",
+      "か.かる",
+      "-か.かる",
+      "-が.かる",
+      "か.かり",
+      "-が.かり",
+      "かかり",
+      "-がかり"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8E%9B"
+  },
+  "折": {
+    "meanings": [
+      "fold",
+      "break",
+      "fracture",
+      "bend",
+      "yield",
+      "submit"
+    ],
+    "onyomi": [
+      "セツ",
+      "シャク"
+    ],
+    "kunyomi": [
+      "お.る",
+      "おり",
+      "お.り",
+      "-お.り",
+      "お.れる"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8A%98"
+  },
+  "登": {
+    "meanings": [
+      "ascend",
+      "climb up"
+    ],
+    "onyomi": [
+      "トウ",
+      "ト",
+      "ドウ",
+      "ショウ",
+      "チョウ"
+    ],
+    "kunyomi": [
+      "のぼ.る",
+      "あ.がる"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%99%BB"
+  },
+  "宅": {
+    "meanings": [
+      "home",
+      "house",
+      "residence",
+      "our house",
+      "my husband"
+    ],
+    "onyomi": [
+      "タク"
+    ],
+    "kunyomi": [],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AE%85"
+  },
+  "庭": {
+    "meanings": [
+      "courtyard",
+      "garden",
+      "yard"
+    ],
+    "onyomi": [
+      "テイ"
+    ],
+    "kunyomi": [
+      "にわ"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BA%AD"
+  },
+  "戸": {
+    "meanings": [
+      "door",
+      "counter for houses",
+      "door radical (no. 63)"
+    ],
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "と"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%88%B8"
+  },
+  "門": {
+    "meanings": [
+      "gate",
+      "counter for cannons"
+    ],
+    "onyomi": [
+      "モン"
+    ],
+    "kunyomi": [
+      "かど",
+      "と"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%96%80"
+  },
+  "柱": {
+    "meanings": [
+      "pillar",
+      "post",
+      "cylinder",
+      "support"
+    ],
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [
+      "はしら"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9F%B1"
+  },
+  "階": {
+    "meanings": [
+      "storey",
+      "stair",
+      "counter for storeys of a building"
+    ],
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "きざはし"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%9A%8E"
+  },
+  "箱": {
+    "meanings": [
+      "box",
+      "chest",
+      "case",
+      "bin",
+      "railway car"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はこ"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AE%B1"
+  },
+  "杯": {
+    "meanings": [
+      "counter for cupfuls",
+      "wine glass",
+      "glass",
+      "toast"
+    ],
+    "onyomi": [
+      "ハイ"
+    ],
+    "kunyomi": [
+      "さかずき"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9D%AF"
+  },
+  "靴": {
+    "meanings": [
+      "shoes"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "くつ"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%9D%B4"
+  },
+  "札": {
+    "meanings": [
+      "tag",
+      "paper money",
+      "counter for bonds",
+      "placard",
+      "bid"
+    ],
+    "onyomi": [
+      "サツ"
+    ],
+    "kunyomi": [
+      "ふだ"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9C%AD"
+  },
+  "筆": {
+    "meanings": [
+      "writing brush",
+      "writing",
+      "painting brush",
+      "handwriting"
+    ],
+    "onyomi": [
+      "ヒツ"
+    ],
+    "kunyomi": [
+      "ふで"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AD%86"
+  },
+  "丸": {
+    "meanings": [
+      "round",
+      "full (month)",
+      "perfection",
+      "-ship",
+      "pills",
+      "make round",
+      "roll up",
+      "curl up",
+      "seduce",
+      "explain away"
+    ],
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "まる",
+      "まる.める",
+      "まる.い"
+    ],
+    "strokeCount": 3,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%B8%B8"
+  },
+  "混": {
+    "meanings": [
+      "mix",
+      "blend",
+      "confuse"
+    ],
+    "onyomi": [
+      "コン"
+    ],
+    "kunyomi": [
+      "ま.じる",
+      "-ま.じり",
+      "ま.ざる",
+      "ま.ぜる",
+      "こ.む"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B7%B7"
+  },
+  "策": {
+    "meanings": [
+      "scheme",
+      "plan",
+      "policy",
+      "step",
+      "means"
+    ],
+    "onyomi": [
+      "サク"
+    ],
+    "kunyomi": [],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AD%96"
+  },
+  "激": {
+    "meanings": [
+      "violent",
+      "get excited",
+      "enraged",
+      "chafe",
+      "incite"
+    ],
+    "onyomi": [
+      "ゲキ"
+    ],
+    "kunyomi": [
+      "はげ.しい"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%BF%80"
+  },
+  "看": {
+    "meanings": [
+      "watch over",
+      "see"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "み.る"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%9C%8B"
+  },
+  "応": {
+    "meanings": [
+      "apply",
+      "answer",
+      "yes",
+      "OK",
+      "reply",
+      "accept"
+    ],
+    "onyomi": [
+      "オウ",
+      "ヨウ",
+      "-ノウ"
+    ],
+    "kunyomi": [
+      "あた.る",
+      "まさに",
+      "こた.える"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BF%9C"
+  },
+  "態": {
+    "meanings": [
+      "attitude",
+      "condition",
+      "figure",
+      "appearance",
+      "voice (of verbs)"
+    ],
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [
+      "わざ.と"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%85%8B"
+  },
+  "潔": {
+    "meanings": [
+      "undefiled",
+      "pure",
+      "clean",
+      "righteous",
+      "gallant"
+    ],
+    "onyomi": [
+      "ケツ"
+    ],
+    "kunyomi": [
+      "いさぎよ.い"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%BD%94"
+  },
+  "独": {
+    "meanings": [
+      "single",
+      "alone",
+      "spontaneously",
+      "Germany"
+    ],
+    "onyomi": [
+      "ドク",
+      "トク"
+    ],
+    "kunyomi": [
+      "ひと.り"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%8B%AC"
+  },
+  "詞": {
+    "meanings": [
+      "part of speech",
+      "words",
+      "poetry"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "ことば"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A9%9E"
+  },
+  "誌": {
+    "meanings": [
+      "document",
+      "records"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%AA%8C"
+  },
+  "冊": {
+    "meanings": [
+      "tome",
+      "counter for books",
+      "volume"
+    ],
+    "onyomi": [
+      "サツ",
+      "サク"
+    ],
+    "kunyomi": [
+      "ふみ"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%86%8A"
+  },
+  "句": {
+    "meanings": [
+      "phrase",
+      "clause",
+      "sentence",
+      "passage",
+      "paragraph",
+      "counter for haiku"
+    ],
+    "onyomi": [
+      "ク"
+    ],
+    "kunyomi": [],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8F%A5"
+  },
+  "詩": {
+    "meanings": [
+      "poem",
+      "poetry"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "うた"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A9%A9"
+  },
+  "典": {
+    "meanings": [
+      "code",
+      "ceremony",
+      "law",
+      "rule"
+    ],
+    "onyomi": [
+      "テン",
+      "デン"
+    ],
+    "kunyomi": [
+      "ふみ",
+      "のり"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%85%B8"
+  },
+  "簡": {
+    "meanings": [
+      "simplicity",
+      "brevity"
+    ],
+    "onyomi": [
+      "カン",
+      "ケン"
+    ],
+    "kunyomi": [
+      "えら.ぶ",
+      "ふだ"
+    ],
+    "strokeCount": 18,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B0%A1"
+  },
+  "講": {
+    "meanings": [
+      "lecture",
+      "club",
+      "association"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 17,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%AC%9B"
+  },
+  "劇": {
+    "meanings": [
+      "drama",
+      "play"
+    ],
+    "onyomi": [
+      "ゲキ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8A%87"
+  },
+  "奏": {
+    "meanings": [
+      "play music",
+      "speak to a ruler",
+      "complete"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "かな.でる"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A5%8F"
+  },
+  "唱": {
+    "meanings": [
+      "chant",
+      "recite",
+      "call upon",
+      "yell"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "とな.える"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%94%B1"
+  },
+  "踊": {
+    "meanings": [
+      "jump",
+      "dance",
+      "leap",
+      "skip"
+    ],
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "おど.る"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B8%8A"
+  },
+  "笛": {
+    "meanings": [
+      "flute",
+      "clarinet",
+      "pipe",
+      "whistle",
+      "bagpipe",
+      "piccolo"
+    ],
+    "onyomi": [
+      "テキ"
+    ],
+    "kunyomi": [
+      "ふえ"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AC%9B"
+  },
+  "俳": {
+    "meanings": [
+      "haiku",
+      "actor"
+    ],
+    "onyomi": [
+      "ハイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BF%B3"
+  },
+  "展": {
+    "meanings": [
+      "unfold",
+      "expand"
+    ],
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B1%95"
+  },
+  "幕": {
+    "meanings": [
+      "curtain",
+      "bunting",
+      "act of play"
+    ],
+    "onyomi": [
+      "マク",
+      "バク"
+    ],
+    "kunyomi": [
+      "とばり"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B9%95"
+  },
+  "昭": {
+    "meanings": [
+      "shining",
+      "bright"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%98%AD"
+  },
+  "皇": {
+    "meanings": [
+      "emperor"
+    ],
+    "onyomi": [
+      "コウ",
+      "オウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%9A%87"
+  },
+  "后": {
+    "meanings": [
+      "empress",
+      "queen",
+      "after",
+      "behind",
+      "back",
+      "later"
+    ],
+    "onyomi": [
+      "コウ",
+      "ゴ"
+    ],
+    "kunyomi": [
+      "きさき"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%90%8E"
+  },
+  "殿": {
+    "meanings": [
+      "Mr.",
+      "hall",
+      "mansion",
+      "palace",
+      "temple",
+      "lord"
+    ],
+    "onyomi": [
+      "デン",
+      "テン"
+    ],
+    "kunyomi": [
+      "との",
+      "-どの"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%AE%BF"
+  },
+  "宮": {
+    "meanings": [
+      "Shinto shrine",
+      "constellations",
+      "palace",
+      "princess"
+    ],
+    "onyomi": [
+      "キュウ",
+      "グウ",
+      "ク",
+      "クウ"
+    ],
+    "kunyomi": [
+      "みや"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AE%AE"
+  },
+  "紀": {
+    "meanings": [
+      "chronicle",
+      "account",
+      "narrative",
+      "history",
+      "annals",
+      "geologic period"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B4%80"
+  },
+  "墓": {
+    "meanings": [
+      "grave",
+      "tomb"
+    ],
+    "onyomi": [
+      "ボ"
+    ],
+    "kunyomi": [
+      "はか"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A2%93"
+  },
+  "跡": {
+    "meanings": [
+      "tracks",
+      "mark",
+      "print",
+      "impression"
+    ],
+    "onyomi": [
+      "セキ"
+    ],
+    "kunyomi": [
+      "あと"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B7%A1"
+  },
+  "了": {
+    "meanings": [
+      "complete",
+      "finish"
+    ],
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 2,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BA%86"
+  },
+  "延": {
+    "meanings": [
+      "prolong",
+      "stretching"
+    ],
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "の.びる",
+      "の.べる",
+      "の.べ",
+      "の.ばす"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BB%B6"
+  },
+  "替": {
+    "meanings": [
+      "exchange",
+      "spare",
+      "substitute",
+      "per-"
+    ],
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [
+      "か.える",
+      "か.え-",
+      "か.わる"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9B%BF"
+  },
+  "移": {
+    "meanings": [
+      "shift",
+      "move",
+      "change",
+      "drift",
+      "catch (cold, fire)",
+      "pass into"
+    ],
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [
+      "うつ.る",
+      "うつ.す"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A7%BB"
+  },
+  "預": {
+    "meanings": [
+      "deposit",
+      "custody",
+      "leave with",
+      "entrust to"
+    ],
+    "onyomi": [
+      "ヨ"
+    ],
+    "kunyomi": [
+      "あず.ける",
+      "あず.かる"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%A0%90"
+  },
+  "署": {
+    "meanings": [
+      "signature",
+      "govt office",
+      "police station"
+    ],
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%BD%B2"
+  },
+  "帳": {
+    "meanings": [
+      "notebook",
+      "account book",
+      "album",
+      "curtain",
+      "veil",
+      "net",
+      "tent"
+    ],
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "とばり"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B8%B3"
+  },
+  "票": {
+    "meanings": [
+      "ballot",
+      "label",
+      "ticket",
+      "sign"
+    ],
+    "onyomi": [
+      "ヒョウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A5%A8"
+  },
+  "敬": {
+    "meanings": [
+      "awe",
+      "respect",
+      "honor",
+      "revere"
+    ],
+    "onyomi": [
+      "ケイ",
+      "キョウ"
+    ],
+    "kunyomi": [
+      "うやま.う"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%95%AC"
+  },
+  "尊": {
+    "meanings": [
+      "revered",
+      "valuable",
+      "precious",
+      "noble",
+      "exalted"
+    ],
+    "onyomi": [
+      "ソン"
+    ],
+    "kunyomi": [
+      "たっと.い",
+      "とうと.い",
+      "たっと.ぶ",
+      "とうと.ぶ"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B0%8A"
+  },
+  "謝": {
+    "meanings": [
+      "apologize",
+      "thank",
+      "refuse"
+    ],
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "あやま.る"
+    ],
+    "strokeCount": 17,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%AC%9D"
+  },
+  "賀": {
+    "meanings": [
+      "congratulations",
+      "joy"
+    ],
+    "onyomi": [
+      "ガ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B3%80"
+  },
+  "恩": {
+    "meanings": [
+      "grace",
+      "kindness",
+      "goodness",
+      "favor",
+      "mercy",
+      "blessing",
+      "benefit"
+    ],
+    "onyomi": [
+      "オン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%81%A9"
+  },
+  "拝": {
+    "meanings": [
+      "worship",
+      "adore",
+      "pray to"
+    ],
+    "onyomi": [
+      "ハイ"
+    ],
+    "kunyomi": [
+      "おが.む",
+      "おろが.む"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8B%9D"
+  },
+  "伺": {
+    "meanings": [
+      "pay respects",
+      "visit",
+      "ask",
+      "inquire",
+      "question",
+      "implore"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "うかが.う"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BC%BA"
+  },
+  "召": {
+    "meanings": [
+      "seduce",
+      "call",
+      "send for",
+      "wear",
+      "put on",
+      "ride in",
+      "buy",
+      "eat",
+      "drink",
+      "catch (cold)"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "め.す"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8F%AC"
+  },
+  "功": {
+    "meanings": [
+      "achievement",
+      "merits",
+      "success",
+      "honor",
+      "credit"
+    ],
+    "onyomi": [
+      "コウ",
+      "ク"
+    ],
+    "kunyomi": [
+      "いさお"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8A%9F"
+  },
+  "績": {
+    "meanings": [
+      "exploits",
+      "achievements",
+      "unreeling cocoons"
+    ],
+    "onyomi": [
+      "セキ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 17,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B8%BE"
+  },
+  "博": {
+    "meanings": [
+      "Dr.",
+      "command",
+      "esteem",
+      "win acclaim",
+      "Ph.D.",
+      "exposition",
+      "fair"
+    ],
+    "onyomi": [
+      "ハク",
+      "バク"
+    ],
+    "kunyomi": [],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8D%9A"
+  },
+  "級": {
+    "meanings": [
+      "class",
+      "rank",
+      "grade"
+    ],
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B4%9A"
+  },
+  "第": {
+    "meanings": [
+      "No.",
+      "residence"
+    ],
+    "onyomi": [
+      "ダイ",
+      "テイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AC%AC"
+  },
+  "益": {
+    "meanings": [
+      "benefit",
+      "gain",
+      "profit",
+      "advantage"
+    ],
+    "onyomi": [
+      "エキ",
+      "ヤク"
+    ],
+    "kunyomi": [
+      "ま.す"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%9B%8A"
+  },
+  "盛": {
+    "meanings": [
+      "boom",
+      "prosper",
+      "copulate"
+    ],
+    "onyomi": [
+      "セイ",
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "も.る",
+      "さか.る",
+      "さか.ん"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%9B%9B"
+  },
+  "奮": {
+    "meanings": [
+      "stirred up",
+      "be invigorated",
+      "flourish"
+    ],
+    "onyomi": [
+      "フン"
+    ],
+    "kunyomi": [
+      "ふる.う"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A5%AE"
+  },
+  "恋": {
+    "meanings": [
+      "romance",
+      "in love",
+      "yearn for",
+      "miss",
+      "darling"
+    ],
+    "onyomi": [
+      "レン"
+    ],
+    "kunyomi": [
+      "こ.う",
+      "こい",
+      "こい.しい"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%81%8B"
+  },
+  "憎": {
+    "meanings": [
+      "hate",
+      "detest"
+    ],
+    "onyomi": [
+      "ゾウ"
+    ],
+    "kunyomi": [
+      "にく.む",
+      "にく.い",
+      "にく.らしい",
+      "にく.しみ"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%86%8E"
+  },
+  "悩": {
+    "meanings": [
+      "trouble",
+      "worry",
+      "in pain",
+      "distress",
+      "illness"
+    ],
+    "onyomi": [
+      "ノウ"
+    ],
+    "kunyomi": [
+      "なや.む",
+      "なや.ます",
+      "なや.ましい",
+      "なやみ"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%82%A9"
+  },
+  "涙": {
+    "meanings": [
+      "tears",
+      "sympathy"
+    ],
+    "onyomi": [
+      "ルイ",
+      "レイ"
+    ],
+    "kunyomi": [
+      "なみだ"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B6%99"
+  },
+  "泣": {
+    "meanings": [
+      "cry",
+      "weep",
+      "moan"
+    ],
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "な.く"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B3%A3"
+  },
+  "叫": {
+    "meanings": [
+      "shout",
+      "exclaim",
+      "yell"
+    ],
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "さけ.ぶ"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8F%AB"
+  },
+  "快": {
+    "meanings": [
+      "cheerful",
+      "pleasant",
+      "agreeable",
+      "comfortable"
+    ],
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "こころよ.い"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BF%AB"
+  },
+  "患": {
+    "meanings": [
+      "afflicted",
+      "disease",
+      "suffer from",
+      "be ill"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "わずら.う"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%82%A3"
+  },
+  "湿": {
+    "meanings": [
+      "damp",
+      "wet",
+      "moist"
+    ],
+    "onyomi": [
+      "シツ",
+      "シュウ"
+    ],
+    "kunyomi": [
+      "しめ.る",
+      "しめ.す",
+      "うるお.う",
+      "うるお.す"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B9%BF"
+  },
+  "乾": {
+    "meanings": [
+      "drought",
+      "dry",
+      "desiccate",
+      "drink up",
+      "heaven",
+      "emperor"
+    ],
+    "onyomi": [
+      "カン",
+      "ケン"
+    ],
+    "kunyomi": [
+      "かわ.く",
+      "かわ.かす",
+      "ほ.す",
+      "ひ.る",
+      "いぬい"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%B9%BE"
+  },
+  "燥": {
+    "meanings": [
+      "parch",
+      "dry up"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はしゃ.ぐ"
+    ],
+    "strokeCount": 17,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%87%A5"
+  },
+  "凍": {
+    "meanings": [
+      "frozen",
+      "congeal",
+      "refrigerate"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "こお.る",
+      "こご.える",
+      "こご.る",
+      "い.てる",
+      "し.みる"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%87%8D"
+  },
+  "沸": {
+    "meanings": [
+      "seethe",
+      "boil",
+      "ferment",
+      "uproar",
+      "breed"
+    ],
+    "onyomi": [
+      "フツ"
+    ],
+    "kunyomi": [
+      "わ.く",
+      "わ.かす"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B2%B8"
+  },
+  "蒸": {
+    "meanings": [
+      "steam",
+      "heat",
+      "sultry",
+      "foment",
+      "get musty"
+    ],
+    "onyomi": [
+      "ジョウ",
+      "セイ"
+    ],
+    "kunyomi": [
+      "む.す",
+      "む.れる",
+      "む.らす"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%92%B8"
+  },
+  "暖": {
+    "meanings": [
+      "warmth"
+    ],
+    "onyomi": [
+      "ダン",
+      "ノン"
+    ],
+    "kunyomi": [
+      "あたた.か",
+      "あたた.かい",
+      "あたた.まる",
+      "あたた.める"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9A%96"
+  },
+  "震": {
+    "meanings": [
+      "quake",
+      "shake",
+      "tremble",
+      "quiver",
+      "shiver"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "ふる.う",
+      "ふる.える",
+      "ふる.わせる",
+      "ふる.わす"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%9C%87"
+  },
+  "貿": {
+    "meanings": [
+      "trade",
+      "exchange"
+    ],
+    "onyomi": [
+      "ボウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B2%BF"
+  },
+  "輸": {
+    "meanings": [
+      "transport",
+      "send",
+      "be inferior"
+    ],
+    "onyomi": [
+      "ユ",
+      "シュ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%BC%B8"
+  },
+  "欧": {
+    "meanings": [
+      "Europe"
+    ],
+    "onyomi": [
+      "オウ"
+    ],
+    "kunyomi": [
+      "うた.う",
+      "は.く"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%AC%A7"
+  },
+  "域": {
+    "meanings": [
+      "range",
+      "region",
+      "limits",
+      "stage",
+      "level"
+    ],
+    "onyomi": [
+      "イキ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%9F%9F"
+  },
+  "境": {
+    "meanings": [
+      "boundary",
+      "border",
+      "region"
+    ],
+    "onyomi": [
+      "キョウ",
+      "ケイ"
+    ],
+    "kunyomi": [
+      "さかい"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A2%83"
+  },
+  "宇": {
+    "meanings": [
+      "eaves",
+      "roof",
+      "house",
+      "heaven"
+    ],
+    "onyomi": [
+      "ウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AE%87"
+  },
+  "宙": {
+    "meanings": [
+      "mid-air",
+      "air",
+      "space",
+      "sky",
+      "memorization",
+      "interval of time"
+    ],
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AE%99"
+  },
+  "巨": {
+    "meanings": [
+      "gigantic",
+      "big",
+      "large",
+      "great"
+    ],
+    "onyomi": [
+      "キョ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B7%A8"
+  },
+  "姓": {
+    "meanings": [
+      "surname"
+    ],
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A7%93"
+  },
+  "氏": {
+    "meanings": [
+      "family name",
+      "surname",
+      "clan"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "うじ",
+      "-うじ"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B0%8F"
+  },
+  "幼": {
+    "meanings": [
+      "infancy",
+      "childhood"
+    ],
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "おさな.い"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B9%BC"
+  },
+  "齢": {
+    "meanings": [
+      "age"
+    ],
+    "onyomi": [
+      "レイ"
+    ],
+    "kunyomi": [
+      "よわい",
+      "とし"
+    ],
+    "strokeCount": 17,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%BD%A2"
+  },
+  "介": {
+    "meanings": [
+      "jammed in",
+      "shellfish",
+      "mediate",
+      "concern oneself with"
+    ],
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BB%8B"
+  },
+  "依": {
+    "meanings": [
+      "reliant",
+      "depend on",
+      "consequently",
+      "therefore",
+      "due to"
+    ],
+    "onyomi": [
+      "イ",
+      "エ"
+    ],
+    "kunyomi": [
+      "よ.る"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BE%9D"
+  },
+  "双": {
+    "meanings": [
+      "pair",
+      "set",
+      "comparison",
+      "counter for pairs"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "ふた",
+      "たぐい",
+      "ならぶ",
+      "ふたつ"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8F%8C"
+  },
+  "己": {
+    "meanings": [
+      "self"
+    ],
+    "onyomi": [
+      "コ",
+      "キ"
+    ],
+    "kunyomi": [
+      "おのれ",
+      "つちのと",
+      "な"
+    ],
+    "strokeCount": 3,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B7%B1"
+  },
+  "護": {
+    "meanings": [
+      "safeguard",
+      "protect"
+    ],
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "まも.る"
+    ],
+    "strokeCount": 20,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%AD%B7"
+  },
+  "衛": {
+    "meanings": [
+      "defense",
+      "protection"
+    ],
+    "onyomi": [
+      "エイ",
+      "エ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A1%9B"
+  },
+  "救": {
+    "meanings": [
+      "salvation",
+      "save",
+      "help",
+      "rescue",
+      "reclaim"
+    ],
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "すく.う"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%95%91"
+  },
+  "防": {
+    "meanings": [
+      "ward off",
+      "defend",
+      "protect",
+      "resist"
+    ],
+    "onyomi": [
+      "ボウ"
+    ],
+    "kunyomi": [
+      "ふせ.ぐ"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%98%B2"
+  },
+  "保": {
+    "meanings": [
+      "protect",
+      "guarantee",
+      "keep",
+      "preserve",
+      "sustain",
+      "support"
+    ],
+    "onyomi": [
+      "ホ",
+      "ホウ"
+    ],
+    "kunyomi": [
+      "たも.つ"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BF%9D"
+  },
+  "養": {
+    "meanings": [
+      "foster",
+      "bring up",
+      "rear",
+      "develop",
+      "nurture"
+    ],
+    "onyomi": [
+      "ヨウ",
+      "リョウ"
+    ],
+    "kunyomi": [
+      "やしな.う"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%A4%8A"
+  },
+  "災": {
+    "meanings": [
+      "disaster",
+      "calamity",
+      "woe",
+      "curse",
+      "evil"
+    ],
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [
+      "わざわ.い"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%81%BD"
+  },
+  "隊": {
+    "meanings": [
+      "regiment",
+      "party",
+      "company",
+      "squad"
+    ],
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%9A%8A"
+  },
+  "査": {
+    "meanings": [
+      "investigate"
+    ],
+    "onyomi": [
+      "サ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9F%BB"
+  },
+  "検": {
+    "meanings": [
+      "examination",
+      "investigate"
+    ],
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "しら.べる"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A4%9C"
+  },
+  "証": {
+    "meanings": [
+      "evidence",
+      "proof",
+      "certificate"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "あかし"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A8%BC"
+  },
+  "測": {
+    "meanings": [
+      "fathom",
+      "plan",
+      "scheme",
+      "measure"
+    ],
+    "onyomi": [
+      "ソク"
+    ],
+    "kunyomi": [
+      "はか.る"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B8%AC"
+  },
+  "標": {
+    "meanings": [
+      "signpost",
+      "seal",
+      "mark",
+      "stamp",
+      "imprint",
+      "symbol",
+      "emblem",
+      "trademark",
+      "evidence",
+      "souvenir",
+      "target"
+    ],
+    "onyomi": [
+      "ヒョウ"
+    ],
+    "kunyomi": [
+      "しるべ",
+      "しるし"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A8%99"
+  },
+  "準": {
+    "meanings": [
+      "semi-",
+      "correspond to",
+      "proportionate to",
+      "conform",
+      "imitate"
+    ],
+    "onyomi": [
+      "ジュン"
+    ],
+    "kunyomi": [
+      "じゅん.じる",
+      "じゅん.ずる",
+      "なぞら.える",
+      "のり",
+      "ひと.しい",
+      "みずもり"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%BA%96"
+  },
+  "率": {
+    "meanings": [
+      "ratio",
+      "rate",
+      "proportion",
+      "%",
+      "factor",
+      "lead",
+      "spearhead",
+      "command"
+    ],
+    "onyomi": [
+      "ソツ",
+      "リツ",
+      "シュツ"
+    ],
+    "kunyomi": [
+      "ひき.いる"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%8E%87"
+  },
+  "統": {
+    "meanings": [
+      "overall",
+      "relationship",
+      "ruling",
+      "governing"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "す.べる"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B5%B1"
+  },
+  "党": {
+    "meanings": [
+      "party",
+      "faction",
+      "clique"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "なかま",
+      "むら"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%85%9A"
+  },
+  "批": {
+    "meanings": [
+      "criticism",
+      "strike"
+    ],
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%89%B9"
+  },
+  "評": {
+    "meanings": [
+      "evaluate",
+      "criticism",
+      "comment"
+    ],
+    "onyomi": [
+      "ヒョウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A9%95"
+  },
+  "憲": {
+    "meanings": [
+      "constitution",
+      "law"
+    ],
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%86%B2"
+  },
+  "律": {
+    "meanings": [
+      "rhythm",
+      "law",
+      "regulation",
+      "gauge",
+      "control"
+    ],
+    "onyomi": [
+      "リツ",
+      "リチ",
+      "レツ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BE%8B"
+  },
+  "条": {
+    "meanings": [
+      "article",
+      "clause",
+      "counter for articles, clauses, paragraphs, etc.",
+      "twig",
+      "item",
+      "stripe",
+      "streak"
+    ],
+    "onyomi": [
+      "ジョウ",
+      "チョウ",
+      "デキ"
+    ],
+    "kunyomi": [
+      "えだ",
+      "すじ"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9D%A1"
+  },
+  "宣": {
+    "meanings": [
+      "proclaim",
+      "say",
+      "announce"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "のたま.う"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AE%A3"
+  },
+  "義": {
+    "meanings": [
+      "righteousness",
+      "justice",
+      "morality",
+      "honor",
+      "loyalty",
+      "meaning"
+    ],
+    "onyomi": [
+      "ギ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%BE%A9"
+  },
+  "承": {
+    "meanings": [
+      "acquiesce",
+      "hear",
+      "listen to",
+      "be informed",
+      "receive"
+    ],
+    "onyomi": [
+      "ショウ",
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "うけたまわ.る",
+      "う.ける"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%89%BF"
+  },
+  "提": {
+    "meanings": [
+      "propose",
+      "take along",
+      "carry in hand"
+    ],
+    "onyomi": [
+      "テイ",
+      "チョウ",
+      "ダイ"
+    ],
+    "kunyomi": [
+      "さ.げる"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8F%90"
+  },
+  "属": {
+    "meanings": [
+      "belong",
+      "genus",
+      "subordinate official",
+      "affiliated"
+    ],
+    "onyomi": [
+      "ゾク",
+      "ショク"
+    ],
+    "kunyomi": [
+      "さかん",
+      "つく",
+      "やから"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B1%9E"
+  },
+  "序": {
+    "meanings": [
+      "preface",
+      "beginning",
+      "order",
+      "precedence",
+      "occasion",
+      "chance",
+      "incidentally"
+    ],
+    "onyomi": [
+      "ジョ"
+    ],
+    "kunyomi": [
+      "つい.で",
+      "ついで"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BA%8F"
+  },
+  "張": {
+    "meanings": [
+      "counter for bows & stringed instruments",
+      "stretch",
+      "spread",
+      "put up (tent)"
+    ],
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "は.る",
+      "-は.り",
+      "-ば.り"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BC%B5"
+  },
+  "弁": {
+    "meanings": [
+      "valve",
+      "petal",
+      "braid",
+      "speech",
+      "dialect",
+      "discrimination",
+      "dispose of",
+      "distinguish",
+      "conical cap"
+    ],
+    "onyomi": [
+      "ベン",
+      "ヘン"
+    ],
+    "kunyomi": [
+      "かんむり",
+      "わきま.える",
+      "わ.ける",
+      "はなびら",
+      "あらそ.う"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BC%81"
+  },
+  "庁": {
+    "meanings": [
+      "government office"
+    ],
+    "onyomi": [
+      "チョウ",
+      "テイ"
+    ],
+    "kunyomi": [
+      "やくしょ"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BA%81"
+  },
+  "司": {
+    "meanings": [
+      "director",
+      "official",
+      "govt office",
+      "rule",
+      "administer"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "つかさど.る"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8F%B8"
+  },
+  "群": {
+    "meanings": [
+      "flock",
+      "group",
+      "crowd",
+      "herd",
+      "swarm",
+      "cluster"
+    ],
+    "onyomi": [
+      "グン"
+    ],
+    "kunyomi": [
+      "む.れる",
+      "む.れ",
+      "むら",
+      "むら.がる"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%BE%A4"
+  },
+  "旗": {
+    "meanings": [
+      "flag",
+      "banner",
+      "standard"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "はた"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%97%97"
+  },
+  "祈": {
+    "meanings": [
+      "pray",
+      "wish"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "いの.る"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A5%88"
+  },
+  "宗": {
+    "meanings": [
+      "religion",
+      "sect",
+      "denomination",
+      "main point",
+      "origin",
+      "essence"
+    ],
+    "onyomi": [
+      "シュウ",
+      "ソウ"
+    ],
+    "kunyomi": [
+      "むね"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AE%97"
+  },
+  "聖": {
+    "meanings": [
+      "holy",
+      "saint",
+      "sage",
+      "master",
+      "priest"
+    ],
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "ひじり"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%81%96"
+  },
+  "塔": {
+    "meanings": [
+      "pagoda",
+      "tower",
+      "steeple"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A1%94"
+  },
+  "鏡": {
+    "meanings": [
+      "mirror",
+      "speculum",
+      "barrel-head",
+      "round rice-cake offering"
+    ],
+    "onyomi": [
+      "キョウ",
+      "ケイ"
+    ],
+    "kunyomi": [
+      "かがみ"
+    ],
+    "strokeCount": 19,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%8F%A1"
+  },
+  "珍": {
+    "meanings": [
+      "rare",
+      "curious",
+      "strange"
+    ],
+    "onyomi": [
+      "チン"
+    ],
+    "kunyomi": [
+      "めずら.しい",
+      "たから"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%8F%8D"
+  },
+  "素": {
+    "meanings": [
+      "elementary",
+      "principle",
+      "naked",
+      "uncovered"
+    ],
+    "onyomi": [
+      "ソ",
+      "ス"
+    ],
+    "kunyomi": [
+      "もと"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B4%A0"
+  },
+  "酸": {
+    "meanings": [
+      "acid",
+      "bitterness",
+      "sour",
+      "tart"
+    ],
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "す.い"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%85%B8"
+  },
+  "系": {
+    "meanings": [
+      "lineage",
+      "system"
+    ],
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B3%BB"
+  },
+  "異": {
+    "meanings": [
+      "uncommon",
+      "different",
+      "queerness",
+      "strangeness",
+      "wonderful",
+      "curious",
+      "unusual"
+    ],
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [
+      "こと",
+      "こと.なる",
+      "け"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%95%B0"
+  },
+  "秘": {
+    "meanings": [
+      "secret",
+      "conceal"
+    ],
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [
+      "ひ.める",
+      "ひそ.か",
+      "かく.す"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A7%98"
+  },
+  "密": {
+    "meanings": [
+      "secrecy",
+      "density (pop)",
+      "minuteness",
+      "carefulness"
+    ],
+    "onyomi": [
+      "ミツ"
+    ],
+    "kunyomi": [
+      "ひそ.か"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AF%86"
+  },
+  "源": {
+    "meanings": [
+      "source",
+      "origin"
+    ],
+    "onyomi": [
+      "ゲン"
+    ],
+    "kunyomi": [
+      "みなもと"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%BA%90"
+  },
+  "推": {
+    "meanings": [
+      "conjecture",
+      "infer",
+      "guess",
+      "suppose",
+      "support",
+      "push (for)"
+    ],
+    "onyomi": [
+      "スイ"
+    ],
+    "kunyomi": [
+      "お.す"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8E%A8"
+  },
+  "志": {
+    "meanings": [
+      "intention",
+      "plan",
+      "resolve",
+      "aspire",
+      "motive",
+      "hopes",
+      "shilling"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "シリング",
+      "こころざ.す",
+      "こころざし"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BF%97"
+  },
+  "徳": {
+    "meanings": [
+      "benevolence",
+      "virtue",
+      "goodness",
+      "commanding respect"
+    ],
+    "onyomi": [
+      "トク"
+    ],
+    "kunyomi": [],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BE%B3"
+  },
+  "善": {
+    "meanings": [
+      "virtuous",
+      "good",
+      "goodness"
+    ],
+    "onyomi": [
+      "ゼン"
+    ],
+    "kunyomi": [
+      "よ.い",
+      "い.い",
+      "よ.く",
+      "よし.とする"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%96%84"
+  },
+  "賢": {
+    "meanings": [
+      "intelligent",
+      "wise",
+      "wisdom",
+      "cleverness"
+    ],
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "かしこ.い"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B3%A2"
+  },
+  "仁": {
+    "meanings": [
+      "humanity",
+      "virtue",
+      "benevolence",
+      "charity",
+      "man",
+      "kernel"
+    ],
+    "onyomi": [
+      "ジン",
+      "ニ",
+      "ニン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BB%81"
+  },
+  "忠": {
+    "meanings": [
+      "loyalty",
+      "fidelity",
+      "faithfulness"
+    ],
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BF%A0"
+  },
+  "厳": {
+    "meanings": [
+      "stern",
+      "strictness",
+      "severity",
+      "rigidity"
+    ],
+    "onyomi": [
+      "ゲン",
+      "ゴン"
+    ],
+    "kunyomi": [
+      "おごそ.か",
+      "きび.しい",
+      "いか.めしい",
+      "いつくし"
+    ],
+    "strokeCount": 17,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8E%B3"
+  },
+  "純": {
+    "meanings": [
+      "genuine",
+      "purity",
+      "innocence",
+      "net (profit)"
+    ],
+    "onyomi": [
+      "ジュン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B4%94"
+  },
+  "雇": {
+    "meanings": [
+      "employ",
+      "hire"
+    ],
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "やと.う"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%9B%87"
+  },
+  "募": {
+    "meanings": [
+      "recruit",
+      "campaign",
+      "gather (contributions)",
+      "enlist",
+      "grow violent"
+    ],
+    "onyomi": [
+      "ボ"
+    ],
+    "kunyomi": [
+      "つの.る"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8B%9F"
+  },
+  "採": {
+    "meanings": [
+      "pick",
+      "take",
+      "fetch",
+      "take up"
+    ],
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [
+      "と.る"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8E%A1"
+  },
+  "就": {
+    "meanings": [
+      "concerning",
+      "settle",
+      "take position",
+      "depart",
+      "study",
+      "per"
+    ],
+    "onyomi": [
+      "シュウ",
+      "ジュ"
+    ],
+    "kunyomi": [
+      "つ.く",
+      "つ.ける"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B0%B1"
+  },
+  "従": {
+    "meanings": [
+      "accompany",
+      "obey",
+      "submit to",
+      "comply",
+      "follow",
+      "secondary",
+      "incidental",
+      "subordinate"
+    ],
+    "onyomi": [
+      "ジュウ",
+      "ショウ",
+      "ジュ"
+    ],
+    "kunyomi": [
+      "したが.う",
+      "したが.える",
+      "より"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BE%93"
+  },
+  "班": {
+    "meanings": [
+      "squad",
+      "corps",
+      "unit",
+      "group"
+    ],
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%8F%AD"
+  },
+  "専": {
+    "meanings": [
+      "specialty",
+      "exclusive",
+      "mainly",
+      "solely"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "もっぱ.ら"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B0%82"
+  },
+  "技": {
+    "meanings": [
+      "skill",
+      "art",
+      "craft",
+      "ability",
+      "feat",
+      "performance",
+      "vocation",
+      "arts"
+    ],
+    "onyomi": [
+      "ギ"
+    ],
+    "kunyomi": [
+      "わざ"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8A%80"
+  },
+  "税": {
+    "meanings": [
+      "tax",
+      "duty"
+    ],
+    "onyomi": [
+      "ゼイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A8%8E"
+  },
+  "額": {
+    "meanings": [
+      "forehead",
+      "tablet",
+      "plaque",
+      "framed picture",
+      "sum",
+      "amount",
+      "volume"
+    ],
+    "onyomi": [
+      "ガク"
+    ],
+    "kunyomi": [
+      "ひたい"
+    ],
+    "strokeCount": 18,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%A1%8D"
+  },
+  "銭": {
+    "meanings": [
+      "coin",
+      ".01 yen",
+      "money"
+    ],
+    "onyomi": [
+      "セン",
+      "ゼン"
+    ],
+    "kunyomi": [
+      "ぜに",
+      "すき"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%8A%AD"
+  },
+  "株": {
+    "meanings": [
+      "stocks",
+      "stump",
+      "shares",
+      "stock",
+      "counter for small plants"
+    ],
+    "onyomi": [
+      "シュ"
+    ],
+    "kunyomi": [
+      "かぶ"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A0%AA"
+  },
+  "価": {
+    "meanings": [
+      "value",
+      "price"
+    ],
+    "onyomi": [
+      "カ",
+      "ケ"
+    ],
+    "kunyomi": [
+      "あたい"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BE%A1"
+  },
+  "損": {
+    "meanings": [
+      "damage",
+      "loss",
+      "disadvantage",
+      "hurt",
+      "injure"
+    ],
+    "onyomi": [
+      "ソン"
+    ],
+    "kunyomi": [
+      "そこ.なう",
+      "そこな.う",
+      "-そこ.なう",
+      "そこ.ねる",
+      "-そこ.ねる"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%90%8D"
+  },
+  "販": {
+    "meanings": [
+      "marketing",
+      "sell",
+      "trade"
+    ],
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B2%A9"
+  },
+  "贈": {
+    "meanings": [
+      "presents",
+      "send",
+      "give to",
+      "award to",
+      "confer on",
+      "presenting something"
+    ],
+    "onyomi": [
+      "ゾウ",
+      "ソウ"
+    ],
+    "kunyomi": [
+      "おく.る"
+    ],
+    "strokeCount": 18,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B4%88"
+  },
+  "豊": {
+    "meanings": [
+      "bountiful",
+      "excellent",
+      "rich"
+    ],
+    "onyomi": [
+      "ホウ",
+      "ブ"
+    ],
+    "kunyomi": [
+      "ゆた.か",
+      "とよ"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B1%8A"
+  },
+  "宝": {
+    "meanings": [
+      "treasure",
+      "wealth",
+      "valuables"
+    ],
+    "onyomi": [
+      "ホウ"
+    ],
+    "kunyomi": [
+      "たから"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AE%9D"
+  },
+  "蔵": {
+    "meanings": [
+      "storehouse",
+      "hide",
+      "own",
+      "have",
+      "possess"
+    ],
+    "onyomi": [
+      "ゾウ",
+      "ソウ"
+    ],
+    "kunyomi": [
+      "くら",
+      "おさ.める",
+      "かく.れる"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%94%B5"
+  },
+  "倉": {
+    "meanings": [
+      "godown",
+      "warehouse",
+      "storehouse",
+      "cellar",
+      "treasury"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "くら"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%80%89"
+  },
+  "俵": {
+    "meanings": [
+      "bag",
+      "bale",
+      "sack",
+      "counter for bags"
+    ],
+    "onyomi": [
+      "ヒョウ"
+    ],
+    "kunyomi": [
+      "たわら"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BF%B5"
+  },
+  "肥": {
+    "meanings": [
+      "fertilizer",
+      "get fat",
+      "fertile",
+      "manure",
+      "pamper"
+    ],
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [
+      "こ.える",
+      "こえ",
+      "こ.やす",
+      "こ.やし",
+      "ふと.る"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%82%A5"
+  },
+  "興": {
+    "meanings": [
+      "entertain",
+      "revive",
+      "retrieve",
+      "interest",
+      "pleasure"
+    ],
+    "onyomi": [
+      "コウ",
+      "キョウ"
+    ],
+    "kunyomi": [
+      "おこ.る",
+      "おこ.す"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%88%88"
+  },
+  "熟": {
+    "meanings": [
+      "mellow",
+      "ripen",
+      "mature",
+      "acquire skill"
+    ],
+    "onyomi": [
+      "ジュク"
+    ],
+    "kunyomi": [
+      "う.れる"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%86%9F"
+  },
+  "旧": {
+    "meanings": [
+      "old times",
+      "old things",
+      "old friend",
+      "former",
+      "ex-"
+    ],
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "ふる.い",
+      "もと"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%97%A7"
+  },
+  "永": {
+    "meanings": [
+      "eternity",
+      "long",
+      "lengthy"
+    ],
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "なが.い"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B0%B8"
+  },
+  "翌": {
+    "meanings": [
+      "the following",
+      "next"
+    ],
+    "onyomi": [
+      "ヨク"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%BF%8C"
+  },
+  "昇": {
+    "meanings": [
+      "rise up"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "のぼ.る"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%98%87"
+  },
+  "況": {
+    "meanings": [
+      "condition",
+      "situation"
+    ],
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "まし.て",
+      "いわ.んや",
+      "おもむき"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B3%81"
+  },
+  "略": {
+    "meanings": [
+      "abbreviation",
+      "omission",
+      "outline",
+      "shorten",
+      "capture",
+      "plunder"
+    ],
+    "onyomi": [
+      "リャク"
+    ],
+    "kunyomi": [
+      "ほぼ",
+      "はぶ.く",
+      "おか.す",
+      "おさ.める",
+      "はかりごと",
+      "はか.る"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%95%A5"
+  },
+  "総": {
+    "meanings": [
+      "general",
+      "whole",
+      "all",
+      "full",
+      "total"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "す.べて",
+      "すべ.て",
+      "ふさ"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B7%8F"
+  },
+  "複": {
+    "meanings": [
+      "duplicate",
+      "double",
+      "compound",
+      "multiple"
+    ],
+    "onyomi": [
+      "フク"
+    ],
+    "kunyomi": [],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A4%87"
+  },
+  "布": {
+    "meanings": [
+      "linen",
+      "cloth",
+      "spread",
+      "distribute"
+    ],
+    "onyomi": [
+      "フ",
+      "ホ"
+    ],
+    "kunyomi": [
+      "ぬの",
+      "し.く",
+      "きれ"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B8%83"
+  },
+  "綿": {
+    "meanings": [
+      "cotton"
+    ],
+    "onyomi": [
+      "メン"
+    ],
+    "kunyomi": [
+      "わた"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B6%BF"
+  },
+  "絹": {
+    "meanings": [
+      "silk"
+    ],
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "きぬ"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B5%B9"
+  },
+  "織": {
+    "meanings": [
+      "weave",
+      "fabric"
+    ],
+    "onyomi": [
+      "ショク",
+      "シキ"
+    ],
+    "kunyomi": [
+      "お.る",
+      "お.り",
+      "おり",
+      "-おり",
+      "-お.り"
+    ],
+    "strokeCount": 18,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B9%94"
+  },
+  "染": {
+    "meanings": [
+      "dye",
+      "color",
+      "paint",
+      "stain",
+      "print"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "そ.める",
+      "そ.まる",
+      "し.みる",
+      "し.み"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9F%93"
+  },
+  "革": {
+    "meanings": [
+      "leather",
+      "skin",
+      "reform",
+      "become serious"
+    ],
+    "onyomi": [
+      "カク"
+    ],
+    "kunyomi": [
+      "かわ"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%9D%A9"
+  },
+  "帽": {
+    "meanings": [
+      "cap",
+      "headgear"
+    ],
+    "onyomi": [
+      "ボウ",
+      "モウ"
+    ],
+    "kunyomi": [
+      "ずきん",
+      "おお.う"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B8%BD"
+  },
+  "装": {
+    "meanings": [
+      "attire",
+      "dress",
+      "pretend",
+      "disguise",
+      "profess"
+    ],
+    "onyomi": [
+      "ソウ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "よそお.う",
+      "よそお.い"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A3%85"
+  },
+  "療": {
+    "meanings": [
+      "heal",
+      "cure"
+    ],
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 17,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%99%82"
+  },
+  "丁": {
+    "meanings": [
+      "street",
+      "ward",
+      "town",
+      "counter for guns, tools, leaves or cakes of something",
+      "even number",
+      "4th calendar sign"
+    ],
+    "onyomi": [
+      "チョウ",
+      "テイ",
+      "チン",
+      "トウ",
+      "チ"
+    ],
+    "kunyomi": [
+      "ひのと"
+    ],
+    "strokeCount": 2,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%B8%81"
+  },
+  "士": {
+    "meanings": [
+      "gentleman",
+      "scholar",
+      "samurai",
+      "samurai radical (no. 33)"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "さむらい"
+    ],
+    "strokeCount": 3,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A3%AB"
+  },
+  "挙": {
+    "meanings": [
+      "raise",
+      "plan",
+      "project",
+      "behavior",
+      "actions"
+    ],
+    "onyomi": [
+      "キョ"
+    ],
+    "kunyomi": [
+      "あ.げる",
+      "あ.がる",
+      "こぞ.る"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8C%99"
+  },
+  "郡": {
+    "meanings": [
+      "county",
+      "district"
+    ],
+    "onyomi": [
+      "グン"
+    ],
+    "kunyomi": [
+      "こおり"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%83%A1"
+  },
+  "傷": {
+    "meanings": [
+      "wound",
+      "hurt",
+      "injure",
+      "impair",
+      "pain",
+      "injury",
+      "cut",
+      "gash",
+      "scar",
+      "weak point"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "きず",
+      "いた.む",
+      "いた.める"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%82%B7"
+  },
+  "創": {
+    "meanings": [
+      "genesis",
+      "wound",
+      "injury",
+      "hurt",
+      "start",
+      "originate"
+    ],
+    "onyomi": [
+      "ソウ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "つく.る",
+      "はじ.める",
+      "きず",
+      "けず.しける"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%89%B5"
+  },
+  "我": {
+    "meanings": [
+      "ego",
+      "I",
+      "selfish",
+      "our",
+      "oneself"
+    ],
+    "onyomi": [
+      "ガ"
+    ],
+    "kunyomi": [
+      "われ",
+      "わ",
+      "わ.が-",
+      "わが-"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%88%91"
+  },
+  "武": {
+    "meanings": [
+      "warrior",
+      "military",
+      "chivalry",
+      "arms"
+    ],
+    "onyomi": [
+      "ブ",
+      "ム"
+    ],
+    "kunyomi": [
+      "たけ",
+      "たけ.し"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%AD%A6"
+  },
+  "刀": {
+    "meanings": [
+      "sword",
+      "saber",
+      "knife"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "かたな",
+      "そり"
+    ],
+    "strokeCount": 2,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%88%80"
+  },
+  "弓": {
+    "meanings": [
+      "bow",
+      "bow (archery, violin)"
+    ],
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "ゆみ"
+    ],
+    "strokeCount": 3,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BC%93"
+  },
+  "矢": {
+    "meanings": [
+      "dart",
+      "arrow"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "や"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%9F%A2"
+  },
+  "射": {
+    "meanings": [
+      "shoot",
+      "shine into",
+      "onto",
+      "archery"
+    ],
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "い.る",
+      "さ.す",
+      "う.つ"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B0%84"
+  },
+  "敵": {
+    "meanings": [
+      "enemy",
+      "foe",
+      "opponent"
+    ],
+    "onyomi": [
+      "テキ"
+    ],
+    "kunyomi": [
+      "かたき",
+      "あだ",
+      "かな.う"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%95%B5"
+  },
+  "暴": {
+    "meanings": [
+      "outburst",
+      "rave",
+      "fret",
+      "force",
+      "violence",
+      "cruelty",
+      "outrage"
+    ],
+    "onyomi": [
+      "ボウ",
+      "バク"
+    ],
+    "kunyomi": [
+      "あば.く",
+      "あば.れる"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9A%B4"
+  },
+  "乱": {
+    "meanings": [
+      "riot",
+      "war",
+      "disorder",
+      "disturb"
+    ],
+    "onyomi": [
+      "ラン",
+      "ロン"
+    ],
+    "kunyomi": [
+      "みだ.れる",
+      "みだ.る",
+      "みだ.す",
+      "みだ",
+      "おさ.める",
+      "わた.る"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%B9%B1"
+  },
+  "枝": {
+    "meanings": [
+      "bough",
+      "branch",
+      "twig",
+      "limb",
+      "counter for branches"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "えだ"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9E%9D"
+  },
+  "樹": {
+    "meanings": [
+      "timber",
+      "trees",
+      "wood",
+      "establish",
+      "set up"
+    ],
+    "onyomi": [
+      "ジュ"
+    ],
+    "kunyomi": [
+      "き"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A8%B9"
+  },
+  "松": {
+    "meanings": [
+      "pine tree"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "まつ"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9D%BE"
+  },
+  "梅": {
+    "meanings": [
+      "plum"
+    ],
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [
+      "うめ"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A2%85"
+  },
+  "桜": {
+    "meanings": [
+      "cherry"
+    ],
+    "onyomi": [
+      "オウ",
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "さくら"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A1%9C"
+  },
+  "芽": {
+    "meanings": [
+      "bud",
+      "sprout",
+      "spear",
+      "germ"
+    ],
+    "onyomi": [
+      "ガ"
+    ],
+    "kunyomi": [
+      "め"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%8A%BD"
+  },
+  "枯": {
+    "meanings": [
+      "wither",
+      "die",
+      "dry up",
+      "be seasoned"
+    ],
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "か.れる",
+      "か.らす"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9E%AF"
+  },
+  "耕": {
+    "meanings": [
+      "till",
+      "plow",
+      "cultivate"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "たがや.す"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%80%95"
+  },
+  "穀": {
+    "meanings": [
+      "cereals",
+      "grain"
+    ],
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A9%80"
+  },
+  "粒": {
+    "meanings": [
+      "grains",
+      "drop",
+      "counter for tiny particles"
+    ],
+    "onyomi": [
+      "リュウ"
+    ],
+    "kunyomi": [
+      "つぶ"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B2%92"
+  },
+  "豆": {
+    "meanings": [
+      "beans",
+      "pea",
+      "midget"
+    ],
+    "onyomi": [
+      "トウ",
+      "ズ"
+    ],
+    "kunyomi": [
+      "まめ",
+      "まめ-"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B1%86"
+  },
+  "卵": {
+    "meanings": [
+      "egg",
+      "ovum",
+      "spawn",
+      "roe"
+    ],
+    "onyomi": [
+      "ラン"
+    ],
+    "kunyomi": [
+      "たまご"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8D%B5"
+  },
+  "乳": {
+    "meanings": [
+      "milk",
+      "breasts"
+    ],
+    "onyomi": [
+      "ニュウ"
+    ],
+    "kunyomi": [
+      "ちち",
+      "ち"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%B9%B3"
+  },
+  "糖": {
+    "meanings": [
+      "sugar"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B3%96"
+  },
+  "甘": {
+    "meanings": [
+      "sweet",
+      "coax",
+      "pamper",
+      "be content",
+      "sugary"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "あま.い",
+      "あま.える",
+      "あま.やかす",
+      "うま.い"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%94%98"
+  },
+  "辛": {
+    "meanings": [
+      "spicy",
+      "bitter",
+      "hot",
+      "acrid"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "から.い",
+      "つら.い",
+      "-づら.い",
+      "かのと"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%BE%9B"
+  },
+  "机": {
+    "meanings": [
+      "desk",
+      "table"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "つくえ"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9C%BA"
+  },
+  "床": {
+    "meanings": [
+      "bed",
+      "counter for beds",
+      "floor",
+      "padding",
+      "tatami"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "とこ",
+      "ゆか"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BA%8A"
+  },
+  "畳": {
+    "meanings": [
+      "tatami mat",
+      "counter for tatami mats",
+      "fold",
+      "shut up",
+      "do away with"
+    ],
+    "onyomi": [
+      "ジョウ",
+      "チョウ"
+    ],
+    "kunyomi": [
+      "たた.む",
+      "たたみ",
+      "かさ.なる"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%95%B3"
+  },
+  "枚": {
+    "meanings": [
+      "sheet of...",
+      "counter for flat thin objects or sheets"
+    ],
+    "onyomi": [
+      "マイ",
+      "バイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9E%9A"
+  },
+  "棒": {
+    "meanings": [
+      "rod",
+      "stick",
+      "cane",
+      "pole",
+      "club",
+      "line"
+    ],
+    "onyomi": [
+      "ボウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A3%92"
+  },
+  "針": {
+    "meanings": [
+      "needle",
+      "pin",
+      "staple",
+      "stinger"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "はり"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%87%9D"
+  },
+  "塗": {
+    "meanings": [
+      "paint",
+      "plaster",
+      "daub",
+      "smear",
+      "coating"
+    ],
+    "onyomi": [
+      "ト"
+    ],
+    "kunyomi": [
+      "ぬ.る",
+      "ぬ.り",
+      "まみ.れる"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A1%97"
+  },
+  "並": {
+    "meanings": [
+      "row",
+      "and",
+      "besides",
+      "as well as",
+      "line up",
+      "rank with",
+      "rival",
+      "equal"
+    ],
+    "onyomi": [
+      "ヘイ",
+      "ホウ"
+    ],
+    "kunyomi": [
+      "な.み",
+      "なみ",
+      "なら.べる",
+      "なら.ぶ",
+      "なら.びに"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%B8%A6"
+  },
+  "濯": {
+    "meanings": [
+      "laundry",
+      "wash",
+      "pour on",
+      "rinse"
+    ],
+    "onyomi": [
+      "タク"
+    ],
+    "kunyomi": [
+      "すす.ぐ",
+      "ゆす.ぐ"
+    ],
+    "strokeCount": 17,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%BF%AF"
+  },
+  "汚": {
+    "meanings": [
+      "dirty",
+      "pollute",
+      "disgrace",
+      "rape",
+      "defile"
+    ],
+    "onyomi": [
+      "オ"
+    ],
+    "kunyomi": [
+      "けが.す",
+      "けが.れる",
+      "けが.らわしい",
+      "よご.す",
+      "よご.れる",
+      "きたな.い"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B1%9A"
+  },
+  "泥": {
+    "meanings": [
+      "mud",
+      "mire",
+      "adhere to",
+      "be attached to"
+    ],
+    "onyomi": [
+      "デイ",
+      "ナイ",
+      "デ",
+      "ニ"
+    ],
+    "kunyomi": [
+      "どろ",
+      "なず.む"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B3%A5"
+  },
+  "磨": {
+    "meanings": [
+      "grind",
+      "polish",
+      "scour",
+      "improve",
+      "brush (teeth)"
+    ],
+    "onyomi": [
+      "マ"
+    ],
+    "kunyomi": [
+      "みが.く",
+      "す.る"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A3%A8"
+  },
+  "詰": {
+    "meanings": [
+      "packed",
+      "close",
+      "pressed",
+      "reprove",
+      "rebuke",
+      "blame"
+    ],
+    "onyomi": [
+      "キツ",
+      "キチ"
+    ],
+    "kunyomi": [
+      "つ.める",
+      "つ.め",
+      "-づ.め",
+      "つ.まる",
+      "つ.む"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A9%B0"
+  },
+  "触": {
+    "meanings": [
+      "contact",
+      "touch",
+      "feel",
+      "hit",
+      "proclaim",
+      "announce",
+      "conflict"
+    ],
+    "onyomi": [
+      "ショク"
+    ],
+    "kunyomi": [
+      "ふ.れる",
+      "さわ.る",
+      "さわ"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A7%A6"
+  },
+  "刺": {
+    "meanings": [
+      "thorn",
+      "pierce",
+      "stab",
+      "prick",
+      "sting",
+      "calling card"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "さ.す",
+      "さ.さる",
+      "さ.し",
+      "さし",
+      "とげ"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%88%BA"
+  },
+  "含": {
+    "meanings": [
+      "contain",
+      "include",
+      "hold in the mouth",
+      "bear in mind",
+      "understand",
+      "cherish"
+    ],
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "ふく.む",
+      "ふく.める"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%90%AB"
+  },
+  "羊": {
+    "meanings": [
+      "sheep"
+    ],
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "ひつじ"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%BE%8A"
+  },
+  "畜": {
+    "meanings": [
+      "livestock",
+      "domestic fowl and animals"
+    ],
+    "onyomi": [
+      "チク"
+    ],
+    "kunyomi": [],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%95%9C"
+  },
+  "牧": {
+    "meanings": [
+      "breed",
+      "care for",
+      "shepherd",
+      "feed",
+      "pasture"
+    ],
+    "onyomi": [
+      "ボク"
+    ],
+    "kunyomi": [
+      "まき"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%89%A7"
+  },
+  "飼": {
+    "meanings": [
+      "domesticate",
+      "raise",
+      "keep",
+      "feed"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "か.う"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%A3%BC"
+  },
+  "巣": {
+    "meanings": [
+      "nest",
+      "rookery",
+      "hive",
+      "cobweb",
+      "den"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "す",
+      "す.くう"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B7%A3"
+  },
+  "隻": {
+    "meanings": [
+      "vessels",
+      "counter for ships",
+      "fish",
+      "birds",
+      "arrows",
+      "one of a pair"
+    ],
+    "onyomi": [
+      "セキ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%9A%BB"
+  },
+  "匹": {
+    "meanings": [
+      "equal",
+      "head",
+      "counter for small animals",
+      "roll of cloth"
+    ],
+    "onyomi": [
+      "ヒツ"
+    ],
+    "kunyomi": [
+      "ひき"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8C%B9"
+  },
+  "舟": {
+    "meanings": [
+      "boat",
+      "ship"
+    ],
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "ふね",
+      "ふな-",
+      "-ぶね"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%88%9F"
+  },
+  "菓": {
+    "meanings": [
+      "candy",
+      "cakes",
+      "fruit"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%8F%93"
+  },
+  "香": {
+    "meanings": [
+      "incense",
+      "smell",
+      "perfume"
+    ],
+    "onyomi": [
+      "コウ",
+      "キョウ"
+    ],
+    "kunyomi": [
+      "か",
+      "かお.り",
+      "かお.る"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%A6%99"
+  },
+  "濃": {
+    "meanings": [
+      "concentrated",
+      "thick",
+      "dark",
+      "undiluted"
+    ],
+    "onyomi": [
+      "ノウ"
+    ],
+    "kunyomi": [
+      "こ.い"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%BF%83"
+  },
+  "薄": {
+    "meanings": [
+      "dilute",
+      "thin",
+      "weak (tea)",
+      "pampas grass"
+    ],
+    "onyomi": [
+      "ハク"
+    ],
+    "kunyomi": [
+      "うす.い",
+      "うす-",
+      "-うす",
+      "うす.める",
+      "うす.まる",
+      "うす.らぐ",
+      "うす.ら-",
+      "うす.れる",
+      "すすき"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%96%84"
+  },
+  "瓶": {
+    "meanings": [
+      "bottle",
+      "vial",
+      "jar",
+      "jug",
+      "vat",
+      "urn"
+    ],
+    "onyomi": [
+      "ビン",
+      "ヘイ"
+    ],
+    "kunyomi": [
+      "かめ"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%93%B6"
+  },
+  "缶": {
+    "meanings": [
+      "tin can",
+      "container",
+      "jar radical (no. 121)"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "かま"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%BC%B6"
+  },
+  "筒": {
+    "meanings": [
+      "cylinder",
+      "pipe",
+      "tube",
+      "gun barrel",
+      "sleeve"
+    ],
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "つつ"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AD%92"
+  },
+  "袋": {
+    "meanings": [
+      "sack",
+      "bag",
+      "pouch"
+    ],
+    "onyomi": [
+      "タイ",
+      "ダイ"
+    ],
+    "kunyomi": [
+      "ふくろ"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A2%8B"
+  },
+  "胸": {
+    "meanings": [
+      "bosom",
+      "breast",
+      "chest",
+      "heart",
+      "feelings"
+    ],
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "むね",
+      "むな-"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%83%B8"
+  },
+  "脳": {
+    "meanings": [
+      "brain",
+      "memory"
+    ],
+    "onyomi": [
+      "ノウ",
+      "ドウ"
+    ],
+    "kunyomi": [
+      "のうずる"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%84%B3"
+  },
+  "臓": {
+    "meanings": [
+      "entrails",
+      "viscera",
+      "bowels"
+    ],
+    "onyomi": [
+      "ゾウ"
+    ],
+    "kunyomi": [
+      "はらわた"
+    ],
+    "strokeCount": 19,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%87%93"
+  },
+  "骨": {
+    "meanings": [
+      "skeleton",
+      "bone",
+      "remains",
+      "frame"
+    ],
+    "onyomi": [
+      "コツ"
+    ],
+    "kunyomi": [
+      "ほね"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%AA%A8"
+  },
+  "肌": {
+    "meanings": [
+      "texture",
+      "skin",
+      "body",
+      "grain"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "はだ"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%82%8C"
+  },
+  "肩": {
+    "meanings": [
+      "shoulder"
+    ],
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "かた"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%82%A9"
+  },
+  "腕": {
+    "meanings": [
+      "arm",
+      "ability",
+      "talent"
+    ],
+    "onyomi": [
+      "ワン"
+    ],
+    "kunyomi": [
+      "うで"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%85%95"
+  },
+  "腰": {
+    "meanings": [
+      "loins",
+      "hips",
+      "waist",
+      "low wainscoting"
+    ],
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "こし"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%85%B0"
+  },
+  "膚": {
+    "meanings": [
+      "skin",
+      "body",
+      "grain",
+      "texture",
+      "disposition"
+    ],
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [
+      "はだ"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%86%9A"
+  },
+  "脂": {
+    "meanings": [
+      "fat",
+      "grease",
+      "tallow",
+      "lard",
+      "rosin",
+      "gum",
+      "tar"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "あぶら"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%84%82"
+  },
+  "腸": {
+    "meanings": [
+      "intestines",
+      "guts",
+      "bowels",
+      "viscera"
+    ],
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "はらわた",
+      "わた"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%85%B8"
+  },
+  "脈": {
+    "meanings": [
+      "vein",
+      "pulse",
+      "hope"
+    ],
+    "onyomi": [
+      "ミャク"
+    ],
+    "kunyomi": [
+      "すじ"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%84%88"
+  },
+  "眼": {
+    "meanings": [
+      "eyeball"
+    ],
+    "onyomi": [
+      "ガン",
+      "ゲン"
+    ],
+    "kunyomi": [
+      "まなこ",
+      "め"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%9C%BC"
+  },
+  "舌": {
+    "meanings": [
+      "tongue",
+      "reed",
+      "clapper"
+    ],
+    "onyomi": [
+      "ゼツ"
+    ],
+    "kunyomi": [
+      "した"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%88%8C"
+  },
+  "筋": {
+    "meanings": [
+      "muscle",
+      "sinew",
+      "tendon",
+      "fiber",
+      "plot",
+      "plan",
+      "descent"
+    ],
+    "onyomi": [
+      "キン"
+    ],
+    "kunyomi": [
+      "すじ"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AD%8B"
+  },
+  "汗": {
+    "meanings": [
+      "sweat",
+      "perspire"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "あせ"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B1%97"
+  },
+  "泉": {
+    "meanings": [
+      "spring",
+      "fountain"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "いずみ"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B3%89"
+  },
+  "河": {
+    "meanings": [
+      "river"
+    ],
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "かわ"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B2%B3"
+  },
+  "湾": {
+    "meanings": [
+      "gulf",
+      "bay",
+      "inlet"
+    ],
+    "onyomi": [
+      "ワン"
+    ],
+    "kunyomi": [
+      "いりえ"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B9%BE"
+  },
+  "潮": {
+    "meanings": [
+      "tide",
+      "salt water",
+      "opportunity"
+    ],
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "しお",
+      "うしお"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%BD%AE"
+  },
+  "沈": {
+    "meanings": [
+      "sink",
+      "be submerged",
+      "subside",
+      "be depressed",
+      "aloes"
+    ],
+    "onyomi": [
+      "チン",
+      "ジン"
+    ],
+    "kunyomi": [
+      "しず.む",
+      "しず.める"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B2%88"
+  },
+  "滴": {
+    "meanings": [
+      "drip",
+      "drop"
+    ],
+    "onyomi": [
+      "テキ"
+    ],
+    "kunyomi": [
+      "しずく",
+      "したた.る"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%BB%B4"
+  },
+  "溶": {
+    "meanings": [
+      "melt",
+      "dissolve",
+      "thaw"
+    ],
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "と.ける",
+      "と.かす",
+      "と.く"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%BA%B6"
+  },
+  "液": {
+    "meanings": [
+      "fluid",
+      "liquid",
+      "juice",
+      "sap",
+      "secretion"
+    ],
+    "onyomi": [
+      "エキ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B6%B2"
+  },
+  "砂": {
+    "meanings": [
+      "sand"
+    ],
+    "onyomi": [
+      "サ",
+      "シャ"
+    ],
+    "kunyomi": [
+      "すな"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A0%82"
+  },
+  "灰": {
+    "meanings": [
+      "ashes",
+      "puckery juice",
+      "cremate"
+    ],
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "はい"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%81%B0"
+  },
+  "鉱": {
+    "meanings": [
+      "mineral",
+      "ore"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "あらがね"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%89%B1"
+  },
+  "銅": {
+    "meanings": [
+      "copper"
+    ],
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [
+      "あかがね"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%8A%85"
+  },
+  "磁": {
+    "meanings": [
+      "magnet",
+      "porcelain"
+    ],
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A3%81"
+  },
+  "穴": {
+    "meanings": [
+      "hole",
+      "aperture",
+      "slit",
+      "cave",
+      "den"
+    ],
+    "onyomi": [
+      "ケツ"
+    ],
+    "kunyomi": [
+      "あな"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A9%B4"
+  },
+  "埋": {
+    "meanings": [
+      "bury",
+      "be filled up",
+      "embedded"
+    ],
+    "onyomi": [
+      "マイ"
+    ],
+    "kunyomi": [
+      "う.める",
+      "う.まる",
+      "う.もれる",
+      "うず.める",
+      "うず.まる",
+      "い.ける"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%9F%8B"
+  },
+  "掘": {
+    "meanings": [
+      "dig",
+      "delve",
+      "excavate"
+    ],
+    "onyomi": [
+      "クツ"
+    ],
+    "kunyomi": [
+      "ほ.る"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8E%98"
+  },
+  "団": {
+    "meanings": [
+      "group",
+      "association"
+    ],
+    "onyomi": [
+      "ダン",
+      "トン"
+    ],
+    "kunyomi": [
+      "かたまり",
+      "まる.い"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%9B%A3"
+  },
+  "盟": {
+    "meanings": [
+      "alliance",
+      "oath"
+    ],
+    "onyomi": [
+      "メイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%9B%9F"
+  },
+  "派": {
+    "meanings": [
+      "faction",
+      "group",
+      "party",
+      "clique",
+      "sect",
+      "school"
+    ],
+    "onyomi": [
+      "ハ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B4%BE"
+  },
+  "籍": {
+    "meanings": [
+      "enroll",
+      "domiciliary register",
+      "membership"
+    ],
+    "onyomi": [
+      "セキ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 20,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B1%8D"
+  },
+  "紹": {
+    "meanings": [
+      "introduce",
+      "inherit",
+      "help"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B4%B9"
+  },
+  "絡": {
+    "meanings": [
+      "entwine",
+      "coil around",
+      "get caught in"
+    ],
+    "onyomi": [
+      "ラク"
+    ],
+    "kunyomi": [
+      "から.む",
+      "から.まる"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B5%A1"
+  },
+  "肯": {
+    "meanings": [
+      "agreement",
+      "consent",
+      "comply with"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "がえんじ.る"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%82%AF"
+  },
+  "般": {
+    "meanings": [
+      "carrier",
+      "carry",
+      "all",
+      "general",
+      "sort",
+      "kind"
+    ],
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%88%AC"
+  },
+  "圧": {
+    "meanings": [
+      "pressure",
+      "push",
+      "overwhelm",
+      "oppress",
+      "dominate"
+    ],
+    "onyomi": [
+      "アツ",
+      "エン",
+      "オウ"
+    ],
+    "kunyomi": [
+      "お.す",
+      "へ.す",
+      "おさ.える",
+      "お.さえる"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%9C%A7"
+  },
+  "爆": {
+    "meanings": [
+      "bomb",
+      "burst open",
+      "pop",
+      "split"
+    ],
+    "onyomi": [
+      "バク"
+    ],
+    "kunyomi": [
+      "は.ぜる"
+    ],
+    "strokeCount": 19,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%88%86"
+  },
+  "燃": {
+    "meanings": [
+      "burn",
+      "blaze",
+      "glow"
+    ],
+    "onyomi": [
+      "ネン"
+    ],
+    "kunyomi": [
+      "も.える",
+      "も.やす",
+      "も.す"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%87%83"
+  },
+  "汽": {
+    "meanings": [
+      "vapor",
+      "steam"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B1%BD"
+  },
+  "器": {
+    "meanings": [
+      "utensil",
+      "vessel",
+      "receptacle",
+      "implement",
+      "instrument",
+      "ability",
+      "container",
+      "tool",
+      "set"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "うつわ"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%99%A8"
+  },
+  "零": {
+    "meanings": [
+      "zero",
+      "spill",
+      "overflow",
+      "nothing",
+      "cipher"
+    ],
+    "onyomi": [
+      "レイ"
+    ],
+    "kunyomi": [
+      "ぜろ",
+      "こぼ.す",
+      "こぼ.れる"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%9B%B6"
+  },
+  "符": {
+    "meanings": [
+      "token",
+      "sign",
+      "mark",
+      "tally",
+      "charm"
+    ],
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AC%A6"
+  },
+  "模": {
+    "meanings": [
+      "imitation",
+      "copy",
+      "mock"
+    ],
+    "onyomi": [
+      "モ",
+      "ボ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%A8%A1"
+  },
+  "復": {
+    "meanings": [
+      "restore",
+      "return to",
+      "revert",
+      "resume"
+    ],
+    "onyomi": [
+      "フク"
+    ],
+    "kunyomi": [
+      "また"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BE%A9"
+  },
+  "修": {
+    "meanings": [
+      "discipline",
+      "conduct oneself well",
+      "study",
+      "master"
+    ],
+    "onyomi": [
+      "シュウ",
+      "シュ"
+    ],
+    "kunyomi": [
+      "おさ.める",
+      "おさ.まる"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BF%AE"
+  },
+  "補": {
+    "meanings": [
+      "supplement",
+      "supply",
+      "make good",
+      "offset",
+      "compensate",
+      "assistant",
+      "learner"
+    ],
+    "onyomi": [
+      "ホ"
+    ],
+    "kunyomi": [
+      "おぎな.う"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A3%9C"
+  },
+  "整": {
+    "meanings": [
+      "organize",
+      "arranging",
+      "tune",
+      "tone",
+      "meter",
+      "key (music)"
+    ],
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [
+      "ととの.える",
+      "ととの.う"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%95%B4"
+  },
+  "仮": {
+    "meanings": [
+      "sham",
+      "temporary",
+      "interim",
+      "assumed (name)",
+      "informal"
+    ],
+    "onyomi": [
+      "カ",
+      "ケ"
+    ],
+    "kunyomi": [
+      "かり",
+      "かり-"
+    ],
+    "strokeCount": 6,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BB%AE"
+  },
+  "基": {
+    "meanings": [
+      "fundamentals",
+      "radical (chem)",
+      "counter for machines",
+      "foundation"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "もと",
+      "もとい"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%9F%BA"
+  },
+  "幹": {
+    "meanings": [
+      "tree trunk",
+      "main part",
+      "talent",
+      "capability"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "みき"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B9%B9"
+  },
+  "拡": {
+    "meanings": [
+      "broaden",
+      "extend",
+      "expand",
+      "enlarge"
+    ],
+    "onyomi": [
+      "カク",
+      "コウ"
+    ],
+    "kunyomi": [
+      "ひろ.がる",
+      "ひろ.げる",
+      "ひろ.める"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8B%A1"
+  },
+  "厚": {
+    "meanings": [
+      "thick",
+      "heavy",
+      "rich",
+      "kind",
+      "cordial",
+      "brazen",
+      "shameless"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "あつ.い",
+      "あか"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8E%9A"
+  },
+  "硬": {
+    "meanings": [
+      "stiff",
+      "hard"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "かた.い"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%A1%AC"
+  },
+  "柔": {
+    "meanings": [
+      "tender",
+      "weakness",
+      "gentleness",
+      "softness"
+    ],
+    "onyomi": [
+      "ジュウ",
+      "ニュウ"
+    ],
+    "kunyomi": [
+      "やわ.らか",
+      "やわ.らかい",
+      "やわ",
+      "やわ.ら"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9F%94"
+  },
+  "軟": {
+    "meanings": [
+      "soft"
+    ],
+    "onyomi": [
+      "ナン"
+    ],
+    "kunyomi": [
+      "やわ.らか",
+      "やわ.らかい"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%BB%9F"
+  },
+  "鈍": {
+    "meanings": [
+      "dull",
+      "slow",
+      "foolish",
+      "blunt"
+    ],
+    "onyomi": [
+      "ドン"
+    ],
+    "kunyomi": [
+      "にぶ.い",
+      "にぶ.る",
+      "にぶ-",
+      "なま.る",
+      "なまく.ら"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%88%8D"
+  },
+  "鋭": {
+    "meanings": [
+      "pointed",
+      "sharpness",
+      "edge",
+      "weapon",
+      "sharp",
+      "violent"
+    ],
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "するど.い"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%8B%AD"
+  },
+  "荒": {
+    "meanings": [
+      "laid waste",
+      "rough",
+      "rude",
+      "wild"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "あ.らす",
+      "あ.れる",
+      "あら.い",
+      "すさ.ぶ",
+      "すさ.む",
+      "あ.らし"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%8D%92"
+  },
+  "超": {
+    "meanings": [
+      "transcend",
+      "super-",
+      "ultra-"
+    ],
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "こ.える",
+      "こ.す"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%B6%85"
+  },
+  "築": {
+    "meanings": [
+      "fabricate",
+      "build",
+      "construct"
+    ],
+    "onyomi": [
+      "チク"
+    ],
+    "kunyomi": [
+      "きず.く"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%AF%89"
+  },
+  "造": {
+    "meanings": [
+      "create",
+      "make",
+      "structure",
+      "physique"
+    ],
+    "onyomi": [
+      "ゾウ"
+    ],
+    "kunyomi": [
+      "つく.る",
+      "つく.り",
+      "-づく.り"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%80%A0"
+  },
+  "設": {
+    "meanings": [
+      "establishment",
+      "provision",
+      "prepare"
+    ],
+    "onyomi": [
+      "セツ"
+    ],
+    "kunyomi": [
+      "もう.ける"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A8%AD"
+  },
+  "層": {
+    "meanings": [
+      "stratum",
+      "social class",
+      "layer",
+      "story",
+      "floor"
+    ],
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B1%A4"
+  },
+  "幅": {
+    "meanings": [
+      "hanging scroll",
+      "width"
+    ],
+    "onyomi": [
+      "フク"
+    ],
+    "kunyomi": [
+      "はば"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B9%85"
+  },
+  "径": {
+    "meanings": [
+      "diameter",
+      "path",
+      "method"
+    ],
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "みち",
+      "こみち",
+      "さしわたし",
+      "ただちに"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BE%84"
+  },
+  "寸": {
+    "meanings": [
+      "measurement",
+      "tenth of a shaku",
+      "a little",
+      "small"
+    ],
+    "onyomi": [
+      "スン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 3,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%AF%B8"
+  },
+  "尺": {
+    "meanings": [
+      "shaku",
+      "Japanese foot",
+      "measure",
+      "scale",
+      "rule"
+    ],
+    "onyomi": [
+      "シャク",
+      "セキ"
+    ],
+    "kunyomi": [
+      "さし"
+    ],
+    "strokeCount": 4,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B0%BA"
+  },
+  "製": {
+    "meanings": [
+      "made in...",
+      "manufacture"
+    ],
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A3%BD"
+  },
+  "編": {
+    "meanings": [
+      "compilation",
+      "knit",
+      "plait",
+      "braid",
+      "twist",
+      "editing",
+      "completed poem",
+      "part of a book"
+    ],
+    "onyomi": [
+      "ヘン"
+    ],
+    "kunyomi": [
+      "あ.む",
+      "-あ.み"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B7%A8"
+  },
+  "版": {
+    "meanings": [
+      "printing block",
+      "printing plate",
+      "edition",
+      "impression",
+      "label"
+    ],
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%89%88"
+  },
+  "著": {
+    "meanings": [
+      "renowned",
+      "publish",
+      "write",
+      "remarkable",
+      "phenomenal",
+      "put on",
+      "don",
+      "wear",
+      "arrival",
+      "finish (race)",
+      "counter for suits of clothing",
+      "literary work"
+    ],
+    "onyomi": [
+      "チョ",
+      "チャク"
+    ],
+    "kunyomi": [
+      "あらわ.す",
+      "いちじる.しい"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%91%97"
+  },
+  "納": {
+    "meanings": [
+      "settlement",
+      "obtain",
+      "reap",
+      "pay",
+      "supply",
+      "store"
+    ],
+    "onyomi": [
+      "ノウ",
+      "ナッ",
+      "ナ",
+      "ナン",
+      "トウ"
+    ],
+    "kunyomi": [
+      "おさ.める",
+      "-おさ.める",
+      "おさ.まる"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B4%8D"
+  },
+  "縮": {
+    "meanings": [
+      "shrink",
+      "contract",
+      "shrivel",
+      "wrinkle",
+      "reduce"
+    ],
+    "onyomi": [
+      "シュク"
+    ],
+    "kunyomi": [
+      "ちぢ.む",
+      "ちぢ.まる",
+      "ちぢ.める",
+      "ちぢ.れる",
+      "ちぢ.らす"
+    ],
+    "strokeCount": 17,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B8%AE"
+  },
+  "巻": {
+    "meanings": [
+      "scroll",
+      "volume",
+      "book",
+      "part",
+      "roll up",
+      "wind up",
+      "tie",
+      "coil",
+      "counter for texts (or book scrolls)"
+    ],
+    "onyomi": [
+      "カン",
+      "ケン"
+    ],
+    "kunyomi": [
+      "ま.く",
+      "まき",
+      "ま.き"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B7%BB"
+  },
+  "縦": {
+    "meanings": [
+      "vertical",
+      "length",
+      "height",
+      "self-indulgent",
+      "wayward"
+    ],
+    "onyomi": [
+      "ジュウ"
+    ],
+    "kunyomi": [
+      "たて"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B8%A6"
+  },
+  "接": {
+    "meanings": [
+      "touch",
+      "contact",
+      "adjoin",
+      "piece together"
+    ],
+    "onyomi": [
+      "セツ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "つ.ぐ"
+    ],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8E%A5"
+  },
+  "挟": {
+    "meanings": [
+      "pinch",
+      "between"
+    ],
+    "onyomi": [
+      "キョウ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "はさ.む",
+      "はさ.まる",
+      "わきばさ.む",
+      "さしはさ.む"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8C%9F"
+  },
+  "捜": {
+    "meanings": [
+      "search",
+      "look for",
+      "locate"
+    ],
+    "onyomi": [
+      "ソウ",
+      "シュ",
+      "シュウ"
+    ],
+    "kunyomi": [
+      "さが.す"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8D%9C"
+  },
+  "占": {
+    "meanings": [
+      "fortune-telling",
+      "divining",
+      "forecasting",
+      "occupy",
+      "hold",
+      "have",
+      "get",
+      "take"
+    ],
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "し.める",
+      "うらな.う"
+    ],
+    "strokeCount": 5,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%8D%A0"
+  },
+  "封": {
+    "meanings": [
+      "seal",
+      "closing"
+    ],
+    "onyomi": [
+      "フウ",
+      "ホウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B0%81"
+  },
+  "被": {
+    "meanings": [
+      "incur",
+      "cover",
+      "veil",
+      "brood over",
+      "shelter",
+      "wear",
+      "put on",
+      "be exposed (film)",
+      "receiving"
+    ],
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [
+      "こうむ.る",
+      "おお.う",
+      "かぶ.る",
+      "かぶ.せる"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A2%AB"
+  },
+  "揮": {
+    "meanings": [
+      "brandish",
+      "wave",
+      "wag",
+      "swing",
+      "shake"
+    ],
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "ふる.う"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%8F%AE"
+  },
+  "操": {
+    "meanings": [
+      "maneuver",
+      "manipulate",
+      "operate",
+      "steer",
+      "chastity",
+      "virginity",
+      "fidelity"
+    ],
+    "onyomi": [
+      "ソウ",
+      "サン"
+    ],
+    "kunyomi": [
+      "みさお",
+      "あやつ.る"
+    ],
+    "strokeCount": 16,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%93%8D"
+  },
+  "述": {
+    "meanings": [
+      "mention",
+      "state",
+      "speak",
+      "relate"
+    ],
+    "onyomi": [
+      "ジュツ"
+    ],
+    "kunyomi": [
+      "の.べる"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%BF%B0"
+  },
+  "逆": {
+    "meanings": [
+      "inverted",
+      "reverse",
+      "opposite",
+      "wicked"
+    ],
+    "onyomi": [
+      "ギャク",
+      "ゲキ"
+    ],
+    "kunyomi": [
+      "さか",
+      "さか.さ",
+      "さか.らう"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%80%86"
+  },
+  "領": {
+    "meanings": [
+      "jurisdiction",
+      "dominion",
+      "territory",
+      "fief",
+      "reign"
+    ],
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [
+      "えり"
+    ],
+    "strokeCount": 14,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%A0%98"
+  },
+  "干": {
+    "meanings": [
+      "dry",
+      "parch",
+      "ebb",
+      "recede",
+      "interfere",
+      "intercede"
+    ],
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "ほ.す",
+      "ほ.し-",
+      "-ぼ.し",
+      "ひ.る"
+    ],
+    "strokeCount": 3,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%B9%B2"
+  },
+  "紅": {
+    "meanings": [
+      "crimson",
+      "deep red"
+    ],
+    "onyomi": [
+      "コウ",
+      "ク"
+    ],
+    "kunyomi": [
+      "べに",
+      "くれない",
+      "あか.い"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E7%B4%85"
+  },
+  "裏": {
+    "meanings": [
+      "back",
+      "amidst",
+      "in",
+      "reverse",
+      "inside",
+      "palm",
+      "sole",
+      "rear",
+      "lining",
+      "wrong side"
+    ],
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [
+      "うら"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A3%8F"
+  },
+  "諸": {
+    "meanings": [
+      "various",
+      "many",
+      "several",
+      "together"
+    ],
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "もろ"
+    ],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%AB%B8"
+  },
+  "伸": {
+    "meanings": [
+      "expand",
+      "stretch",
+      "extend",
+      "lengthen",
+      "increase"
+    ],
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "の.びる",
+      "の.ばす",
+      "の.べる",
+      "の.す"
+    ],
+    "strokeCount": 7,
+    "source": "https://kanjiapi.dev/v1/kanji/%E4%BC%B8"
+  },
+  "傾": {
+    "meanings": [
+      "lean",
+      "incline",
+      "tilt",
+      "trend",
+      "wane",
+      "sink",
+      "ruin",
+      "bias"
+    ],
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "かたむ.く",
+      "かたむ.ける",
+      "かたぶ.く",
+      "かた.げる",
+      "かし.げる"
+    ],
+    "strokeCount": 13,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%82%BE"
+  },
+  "咲": {
+    "meanings": [
+      "blossom",
+      "bloom"
+    ],
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "さ.く",
+      "-ざき"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%92%B2"
+  },
+  "喫": {
+    "meanings": [
+      "consume",
+      "eat",
+      "drink",
+      "smoke",
+      "receive (a blow)"
+    ],
+    "onyomi": [
+      "キツ"
+    ],
+    "kunyomi": [
+      "の.む"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%96%AB"
+  },
+  "奥": {
+    "meanings": [
+      "heart",
+      "interior"
+    ],
+    "onyomi": [
+      "オウ"
+    ],
+    "kunyomi": [
+      "おく",
+      "おく.まる",
+      "くま"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A5%A5"
+  },
+  "姿": {
+    "meanings": [
+      "figure",
+      "form",
+      "shape"
+    ],
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "すがた"
+    ],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%A7%BF"
+  },
+  "垂": {
+    "meanings": [
+      "droop",
+      "suspend",
+      "hang",
+      "slouch"
+    ],
+    "onyomi": [
+      "スイ"
+    ],
+    "kunyomi": [
+      "た.れる",
+      "た.らす",
+      "た.れ",
+      "-た.れ",
+      "なんなんと.す"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%9E%82"
+  },
+  "朗": {
+    "meanings": [
+      "melodious",
+      "clear",
+      "bright",
+      "serene",
+      "cheerful"
+    ],
+    "onyomi": [
+      "ロウ"
+    ],
+    "kunyomi": [
+      "ほが.らか",
+      "あき.らか"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%9C%97"
+  },
+  "沿": {
+    "meanings": [
+      "run alongside",
+      "follow along",
+      "run along",
+      "lie along"
+    ],
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "そ.う",
+      "-ぞ.い"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B2%BF"
+  },
+  "駐": {
+    "meanings": [
+      "stop-over",
+      "reside in",
+      "resident"
+    ],
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 15,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%A7%90"
+  },
+  "郊": {
+    "meanings": [
+      "outskirts",
+      "suburbs",
+      "rural area"
+    ],
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 9,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%83%8A"
+  },
+  "街": {
+    "meanings": [
+      "boulevard",
+      "street",
+      "town"
+    ],
+    "onyomi": [
+      "ガイ",
+      "カイ"
+    ],
+    "kunyomi": [
+      "まち"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%A1%97"
+  },
+  "郵": {
+    "meanings": [
+      "mail",
+      "stagecoach stop"
+    ],
+    "onyomi": [
+      "ユウ"
+    ],
+    "kunyomi": [],
+    "strokeCount": 11,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%83%B5"
+  },
+  "隅": {
+    "meanings": [
+      "corner",
+      "nook"
+    ],
+    "onyomi": [
+      "グウ"
+    ],
+    "kunyomi": [
+      "すみ"
+    ],
+    "strokeCount": 12,
+    "source": "https://kanjiapi.dev/v1/kanji/%E9%9A%85"
+  },
+  "軒": {
+    "meanings": [
+      "flats",
+      "counter for houses",
+      "eaves"
+    ],
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "のき"
+    ],
+    "strokeCount": 10,
+    "source": "https://kanjiapi.dev/v1/kanji/%E8%BB%92"
+  },
+  "泊": {
+    "meanings": [
+      "overnight stay",
+      "put up at",
+      "ride at anchor"
+    ],
+    "onyomi": [
+      "ハク"
+    ],
+    "kunyomi": [
+      "と.まる",
+      "と.める"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E6%B3%8A"
+  },
+  "往": {
+    "meanings": [
+      "journey",
+      "travel",
+      "chase away",
+      "let go",
+      "going",
+      "before",
+      "formerly"
+    ],
+    "onyomi": [
+      "オウ"
+    ],
+    "kunyomi": [
+      "い.く",
+      "いにしえ",
+      "さき.に",
+      "ゆ.く"
+    ],
+    "strokeCount": 8,
+    "source": "https://kanjiapi.dev/v1/kanji/%E5%BE%80"
   }
 }

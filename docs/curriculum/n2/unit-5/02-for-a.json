@@ -1,0 +1,510 @@
+{
+  "id": "japanese-n2-unit-5-for-a",
+  "slug": "n2-unit-5-for-a",
+  "unit": "Japanese N2 Unit 5",
+  "unit_number": 5,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Good, for a Beginner",
+  "title_jp": "〜に しては・〜わりに",
+  "objectives": [
+    "I can say something is surprising for what it is.",
+    "Say \"for (a beginner…)\" with 〜にしては",
+    "Say \"considering\" with 〜わりに",
+    "Talk about teachers, pupils, talent, music, shapes and colours"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>教師<rt>きょうし</rt></ruby>",
+      "",
+      "teacher (job)"
+    ],
+    [
+      "<ruby>医師<rt>いし</rt></ruby>",
+      "",
+      "doctor (formal)"
+    ],
+    [
+      "<ruby>生徒<rt>せいと</rt></ruby>",
+      "",
+      "pupil, school student"
+    ],
+    [
+      "<ruby>徒歩<rt>とほ</rt></ruby>",
+      "",
+      "on foot"
+    ],
+    [
+      "<ruby>天才<rt>てんさい</rt></ruby>",
+      "",
+      "genius"
+    ],
+    [
+      "<ruby>曲<rt>きょく</rt></ruby>",
+      "",
+      "piece of music, tune"
+    ],
+    [
+      "<ruby>曲<rt>ま</rt></ruby>がる",
+      "",
+      "to turn; to bend"
+    ],
+    [
+      "<ruby>形<rt>かたち</rt></ruby>",
+      "",
+      "shape"
+    ],
+    [
+      "<ruby>人形<rt>にんぎょう</rt></ruby>",
+      "",
+      "doll"
+    ],
+    [
+      "<ruby>黄色<rt>きいろ</rt></ruby>",
+      "",
+      "yellow"
+    ],
+    [
+      "〜にしては",
+      "",
+      "for (a …)"
+    ],
+    [
+      "〜わりに",
+      "",
+      "considering, for"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "教師",
+      "word_reading": "きょうし"
+    },
+    {
+      "word_japanese": "医師",
+      "word_reading": "いし"
+    },
+    {
+      "word_japanese": "生徒",
+      "word_reading": "せいと"
+    },
+    {
+      "word_japanese": "徒歩",
+      "word_reading": "とほ"
+    },
+    {
+      "word_japanese": "天才",
+      "word_reading": "てんさい"
+    },
+    {
+      "word_japanese": "曲",
+      "word_reading": "きょく"
+    },
+    {
+      "word_japanese": "曲がる",
+      "word_reading": "まがる"
+    },
+    {
+      "word_japanese": "形",
+      "word_reading": "かたち"
+    },
+    {
+      "word_japanese": "人形",
+      "word_reading": "にんぎょう"
+    },
+    {
+      "word_japanese": "黄色",
+      "word_reading": "きいろ"
+    }
+  ],
+  "concept": {
+    "title": "Surprising for what it is",
+    "text": "N / plain form + にしては says the result is not what you'd expect from that starting point:\n<ruby>初心者<rt>しょしんしゃ</rt></ruby>にしては、<ruby>上手<rt>じょうず</rt></ruby>だ。 For a beginner, she's good.\n\nN の / plain form + わりに is close but compares a degree: price, age, effort.\n<ruby>値段<rt>ねだん</rt></ruby>のわりに、<ruby>量<rt>りょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い。 There's a lot of food for the price.\n\nにしては usually needs a specific case; わりに can follow adjectives directly: <ruby>高<rt>たか</rt></ruby>いわりに.",
+    "examples": [
+      "<ruby>十二月<rt>じゅうにがつ</rt></ruby>にしては、あたたかい。",
+      "よく<ruby>勉強<rt>べんきょう</rt></ruby>したわりに、<ruby>点数<rt>てんすう</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かった。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "For a: 〜にしては",
+      "pattern": "N / plain form + にしては",
+      "explanation": "Measured against what you'd expect of N, the result is surprising, good or bad.",
+      "examples": [
+        {
+          "japanese": "<ruby>初心者<rt>しょしんしゃ</rt></ruby>にしては、<ruby>上手<rt>じょうず</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "For a beginner, she's good."
+        },
+        {
+          "japanese": "<ruby>十二月<rt>じゅうにがつ</rt></ruby>にしては、あたたかい<ruby>日<rt>ひ</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "It's a warm day for December."
+        },
+        {
+          "japanese": "<ruby>新人<rt>しんじん</rt></ruby>にしては、よくできている。",
+          "romaji": "",
+          "meaning": "It's well done for a newcomer."
+        },
+        {
+          "japanese": "<ruby>初<rt>はじ</rt></ruby>めて<ruby>作<rt>つく</rt></ruby>ったにしては、おいしい。",
+          "romaji": "",
+          "meaning": "It's tasty, considering it's your first try."
+        }
+      ],
+      "notes": [
+        "Not for yourself praising yourself in a formal setting."
+      ]
+    },
+    {
+      "title": "Considering: 〜わりに",
+      "pattern": "N の / plain form (な-adj な) + わりに(は)",
+      "explanation": "The degree doesn't match what you'd expect. Common in conversation.",
+      "examples": [
+        {
+          "japanese": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>値段<rt>ねだん</rt></ruby>のわりに、<ruby>量<rt>りょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い。",
+          "romaji": "",
+          "meaning": "This place gives you a lot for the price."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>年<rt>とし</rt></ruby>のわりに<ruby>若<rt>わか</rt></ruby>く<ruby>見<rt>み</rt></ruby>える。",
+          "romaji": "",
+          "meaning": "He looks young for his age."
+        },
+        {
+          "japanese": "よく<ruby>勉強<rt>べんきょう</rt></ruby>したわりに、<ruby>点数<rt>てんすう</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かった。",
+          "romaji": "",
+          "meaning": "My score was poor considering how hard I studied."
+        },
+        {
+          "japanese": "このカメラは<ruby>高<rt>たか</rt></ruby>いわりに、<ruby>使<rt>つか</rt></ruby>いにくい。",
+          "romaji": "",
+          "meaning": "This camera is hard to use for how expensive it is."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>母<rt>はは</rt></ruby>は<ruby>高校<rt>こうこう</rt></ruby>の<ruby>教師<rt>きょうし</rt></ruby>をしている。",
+      "My mother is a high-school teacher."
+    ],
+    [
+      "<ruby>学校<rt>がっこう</rt></ruby>まで<ruby>徒歩<rt>とほ</rt></ruby>で<ruby>十分<rt>じゅっぷん</rt></ruby>です。",
+      "It's a ten-minute walk to school."
+    ],
+    [
+      "<ruby>次<rt>つぎ</rt></ruby>のかどを<ruby>右<rt>みぎ</rt></ruby>に<ruby>曲<rt>ま</rt></ruby>がってください。",
+      "Please turn right at the next corner."
+    ],
+    [
+      "<ruby>娘<rt>むすめ</rt></ruby>は<ruby>黄色<rt>きいろ</rt></ruby>い<ruby>服<rt>ふく</rt></ruby>の<ruby>人形<rt>にんぎょう</rt></ruby>が<ruby>好<rt>す</rt></ruby>きだ。",
+      "My daughter likes the doll in the yellow dress."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "このケーキ、<ruby>初<rt>はじ</rt></ruby>めて<ruby>作<rt>つく</rt></ruby>ったの？",
+      "ゆき",
+      "うん。<ruby>初<rt>はじ</rt></ruby>めてにしては、うまくできたでしょう？"
+    ],
+    [
+      "アナ",
+      "このレストラン、<ruby>安<rt>やす</rt></ruby>いですね。",
+      "たなか",
+      "ええ、<ruby>値段<rt>ねだん</rt></ruby>のわりに、<ruby>料理<rt>りょうり</rt></ruby>がおいしいんです。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>子<rt>こ</rt></ruby>、ピアノの<ruby>天才<rt>てんさい</rt></ruby>だって。",
+      "リー",
+      "<ruby>本当<rt>ほんとう</rt></ruby>だ。<ruby>十歳<rt>じゅっさい</rt></ruby>にしては、<ruby>難<rt>むずか</rt></ruby>しい<ruby>曲<rt>きょく</rt></ruby>をひいてるね。"
+    ],
+    [
+      "<ruby>生徒<rt>せいと</rt></ruby>",
+      "<ruby>先生<rt>せんせい</rt></ruby>、<ruby>駅<rt>えき</rt></ruby>までどのくらいかかりますか。",
+      "<ruby>教師<rt>きょうし</rt></ruby>",
+      "<ruby>徒歩<rt>とほ</rt></ruby>で<ruby>十五分<rt>じゅうごふん</rt></ruby>ぐらいですよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "師",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "いくさ"
+      ],
+      "meaning_en": "teacher, master",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "教師",
+          "reading": "きょうし",
+          "en": "teacher"
+        },
+        {
+          "word": "医師",
+          "reading": "いし",
+          "en": "doctor"
+        }
+      ],
+      "mnemonic": "One who leads a crowd of followers: a master."
+    },
+    {
+      "char": "徒",
+      "onyomi": [
+        "ト"
+      ],
+      "kunyomi": [
+        "いたずら",
+        "あだ"
+      ],
+      "meaning_en": "follower; on foot",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "生徒",
+          "reading": "せいと",
+          "en": "pupil"
+        },
+        {
+          "word": "徒歩",
+          "reading": "とほ",
+          "en": "on foot"
+        }
+      ],
+      "mnemonic": "Going (彳) on foot (走) behind a leader."
+    },
+    {
+      "char": "才",
+      "onyomi": [
+        "サイ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "talent; years of age",
+      "stroke_count": 3,
+      "example_words": [
+        {
+          "word": "天才",
+          "reading": "てんさい",
+          "en": "genius"
+        },
+        {
+          "word": "才能",
+          "reading": "さいのう",
+          "en": "talent"
+        }
+      ],
+      "mnemonic": "A young shoot breaking out of the ground: natural ability."
+    },
+    {
+      "char": "曲",
+      "onyomi": [
+        "キョク"
+      ],
+      "kunyomi": [
+        "ま.がる",
+        "ま.げる",
+        "くま"
+      ],
+      "meaning_en": "bend; tune",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "曲",
+          "reading": "きょく",
+          "en": "tune"
+        },
+        {
+          "word": "曲がる",
+          "reading": "まがる",
+          "en": "to turn"
+        }
+      ],
+      "mnemonic": "A bent box: something curved, like a melody."
+    },
+    {
+      "char": "形",
+      "onyomi": [
+        "ケイ",
+        "ギョウ"
+      ],
+      "kunyomi": [
+        "かた",
+        "-がた",
+        "かたち",
+        "なり"
+      ],
+      "meaning_en": "shape",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "形",
+          "reading": "かたち",
+          "en": "shape"
+        },
+        {
+          "word": "人形",
+          "reading": "にんぎょう",
+          "en": "doll"
+        }
+      ],
+      "mnemonic": "A frame (开) drawn with brush strokes (彡): a shape."
+    },
+    {
+      "char": "黄",
+      "onyomi": [
+        "コウ",
+        "オウ"
+      ],
+      "kunyomi": [
+        "き",
+        "こ-"
+      ],
+      "meaning_en": "yellow",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "黄色",
+          "reading": "きいろ",
+          "en": "yellow"
+        },
+        {
+          "word": "黄金",
+          "reading": "おうごん",
+          "en": "gold"
+        }
+      ],
+      "mnemonic": "A field (田) of yellow grain under the sun."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>初心者<rt>しょしんしゃ</rt></ruby>に＿＿、<ruby>上手<rt>じょうず</rt></ruby>だ。",
+      "options": [
+        "して",
+        "<ruby>限<rt>かぎ</rt></ruby>って",
+        "しては",
+        "すぎず"
+      ],
+      "correct": "しては",
+      "explanation": "For a: にしては."
+    },
+    {
+      "prompt": "Complete: <ruby>値段<rt>ねだん</rt></ruby>の＿＿、<ruby>量<rt>りょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い。",
+      "options": [
+        "にしては",
+        "からして",
+        "ばかりか",
+        "わりに"
+      ],
+      "correct": "わりに",
+      "explanation": "Considering: N の わりに."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "このカメラは<ruby>高<rt>たか</rt></ruby>いわりに、<ruby>使<rt>つか</rt></ruby>いにくい。",
+        "このカメラは<ruby>高<rt>たか</rt></ruby>いにしては、<ruby>使<rt>つか</rt></ruby>いにくい。",
+        "このカメラは<ruby>高<rt>たか</rt></ruby>いのわりに、<ruby>使<rt>つか</rt></ruby>いにくい。",
+        "このカメラは<ruby>高<rt>たか</rt></ruby>いからして、<ruby>使<rt>つか</rt></ruby>いにくい。"
+      ],
+      "correct": "このカメラは<ruby>高<rt>たか</rt></ruby>いわりに、<ruby>使<rt>つか</rt></ruby>いにくい。",
+      "explanation": "Adjectives join わりに directly."
+    },
+    {
+      "prompt": "Which word means \"on foot\"?",
+      "options": [
+        "<ruby>生徒<rt>せいと</rt></ruby>",
+        "<ruby>徒歩<rt>とほ</rt></ruby>",
+        "<ruby>散歩<rt>さんぽ</rt></ruby>",
+        "<ruby>教師<rt>きょうし</rt></ruby>"
+      ],
+      "correct": "<ruby>徒歩<rt>とほ</rt></ruby>",
+      "explanation": "<ruby>徒歩<rt>とほ</rt></ruby>: on foot."
+    },
+    {
+      "prompt": "How is 人形⁠ read?",
+      "options": [
+        "じんけい",
+        "ひとかた",
+        "にんぎょう",
+        "にんけい"
+      ],
+      "correct": "にんぎょう",
+      "explanation": "人形⁠ is read にんぎょう."
+    },
+    {
+      "prompt": "Review (lesson 1): complete <ruby>経験<rt>けいけん</rt></ruby>から＿＿、この<ruby>方法<rt>ほうほう</rt></ruby>がいい。",
+      "options": [
+        "しては",
+        "わりに",
+        "して",
+        "<ruby>言<rt>い</rt></ruby>うと"
+      ],
+      "correct": "<ruby>言<rt>い</rt></ruby>うと",
+      "explanation": "From the point of view: から<ruby>言<rt>い</rt></ruby>うと."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>は<ruby>年<rt>とし</rt></ruby>のわりに<ruby>若<rt>わか</rt></ruby>く<ruby>見<rt>み</rt></ruby>える。",
+      "options": [
+        "He looks young for his age.",
+        "He looks older than he is.",
+        "He is young and looks young.",
+        "He doesn't know his age."
+      ],
+      "correct": "He looks young for his age.",
+      "explanation": "わりに: considering."
+    },
+    {
+      "prompt": "Which word means \"genius\"?",
+      "options": [
+        "<ruby>天気<rt>てんき</rt></ruby>",
+        "<ruby>天才<rt>てんさい</rt></ruby>",
+        "<ruby>教師<rt>きょうし</rt></ruby>",
+        "<ruby>医師<rt>いし</rt></ruby>"
+      ],
+      "correct": "<ruby>天才<rt>てんさい</rt></ruby>",
+      "explanation": "<ruby>天才<rt>てんさい</rt></ruby>: genius."
+    },
+    {
+      "prompt": "Read: よく<ruby>勉強<rt>べんきょう</rt></ruby>したわりに、<ruby>点数<rt>てんすう</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かった。",
+      "options": [
+        "The score was good because of study.",
+        "I didn't study and got a poor score.",
+        "The score was poor despite all the study.",
+        "I studied after the test."
+      ],
+      "correct": "The score was poor despite all the study.",
+      "explanation": "わりに: the result didn't match the effort."
+    },
+    {
+      "prompt": "Read: <ruby>次<rt>つぎ</rt></ruby>のかどを<ruby>右<rt>みぎ</rt></ruby>に<ruby>曲<rt>ま</rt></ruby>がってください。",
+      "options": [
+        "Please go straight past the corner.",
+        "Please turn left at the corner.",
+        "Please stop at the corner.",
+        "Please turn right at the next corner."
+      ],
+      "correct": "Please turn right at the next corner.",
+      "explanation": "<ruby>曲<rt>ま</rt></ruby>がる: to turn."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-5-judging-from"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

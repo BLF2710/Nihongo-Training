@@ -1,0 +1,516 @@
+{
+  "id": "japanese-n2-unit-1-more-and-more",
+  "slug": "n2-unit-1-more-and-more",
+  "unit": "Japanese N2 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "More and More",
+  "title_jp": "〜いっぽうだ・〜つつ ある",
+  "objectives": [
+    "I can say a change keeps going in one direction.",
+    "Say something keeps getting more so with V-る <ruby>一方<rt>いっぽう</rt></ruby>だ",
+    "Say a change is under way with V-stem + つつある",
+    "Talk about daily life, satisfaction and wants"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>生活<rt>せいかつ</rt></ruby>",
+      "",
+      "life, daily life"
+    ],
+    [
+      "<ruby>活動<rt>かつどう</rt></ruby>",
+      "",
+      "activity (+ する: to be active)"
+    ],
+    [
+      "<ruby>満足<rt>まんぞく</rt></ruby>",
+      "",
+      "satisfaction (+ する: to be satisfied)"
+    ],
+    [
+      "<ruby>不満<rt>ふまん</rt></ruby>",
+      "",
+      "dissatisfaction, complaint"
+    ],
+    [
+      "<ruby>程度<rt>ていど</rt></ruby>",
+      "",
+      "degree, extent"
+    ],
+    [
+      "<ruby>面積<rt>めんせき</rt></ruby>",
+      "",
+      "area (size)"
+    ],
+    [
+      "<ruby>積<rt>つ</rt></ruby>もる",
+      "",
+      "(snow, dust) to pile up"
+    ],
+    [
+      "<ruby>一緒<rt>いっしょ</rt></ruby>に",
+      "",
+      "together"
+    ],
+    [
+      "<ruby>欲<rt>ほ</rt></ruby>しい",
+      "",
+      "to want"
+    ],
+    [
+      "<ruby>食欲<rt>しょくよく</rt></ruby>",
+      "",
+      "appetite"
+    ],
+    [
+      "〜<ruby>一方<rt>いっぽう</rt></ruby>だ",
+      "",
+      "keeps getting (more and more)"
+    ],
+    [
+      "〜つつある",
+      "",
+      "is in the process of"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "生活",
+      "word_reading": "せいかつ"
+    },
+    {
+      "word_japanese": "活動",
+      "word_reading": "かつどう"
+    },
+    {
+      "word_japanese": "満足",
+      "word_reading": "まんぞく"
+    },
+    {
+      "word_japanese": "不満",
+      "word_reading": "ふまん"
+    },
+    {
+      "word_japanese": "程度",
+      "word_reading": "ていど"
+    },
+    {
+      "word_japanese": "面積",
+      "word_reading": "めんせき"
+    },
+    {
+      "word_japanese": "積もる",
+      "word_reading": "つもる"
+    },
+    {
+      "word_japanese": "一緒に",
+      "word_reading": "いっしょに"
+    },
+    {
+      "word_japanese": "欲しい",
+      "word_reading": "ほしい"
+    },
+    {
+      "word_japanese": "食欲",
+      "word_reading": "しょくよく"
+    }
+  ],
+  "concept": {
+    "title": "Only one way",
+    "text": "V-る <ruby>一方<rt>いっぽう</rt></ruby>だ says a change keeps going the same way, usually in a bad direction:\n<ruby>仕事<rt>しごと</rt></ruby>は<ruby>増<rt>ふ</rt></ruby>える<ruby>一方<rt>いっぽう</rt></ruby>だ。 My work just keeps growing.\n\nV-stem + つつある says a change is under way right now. It is formal and common in reports:\n<ruby>町<rt>まち</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>は<ruby>変<rt>か</rt></ruby>わりつつある。 Life in the town is changing.\n\nBoth go with change verbs: <ruby>増<rt>ふ</rt></ruby>える, <ruby>減<rt>へ</rt></ruby>る, <ruby>上<rt>あ</rt></ruby>がる, <ruby>変<rt>か</rt></ruby>わる.",
+    "examples": [
+      "<ruby>雪<rt>ゆき</rt></ruby>は<ruby>積<rt>つ</rt></ruby>もる<ruby>一方<rt>いっぽう</rt></ruby>だ。",
+      "<ruby>日本<rt>にほん</rt></ruby>に<ruby>住<rt>す</rt></ruby>む<ruby>外国人<rt>がいこくじん</rt></ruby>は<ruby>増<rt>ふ</rt></ruby>えつつある。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Keeps getting: V-る <ruby>一方<rt>いっぽう</rt></ruby>だ",
+      "pattern": "V-る (change verb) + <ruby>一方<rt>いっぽう</rt></ruby>だ",
+      "explanation": "The change only goes one way and shows no sign of stopping. The tone is usually worried.",
+      "examples": [
+        {
+          "japanese": "ぶっかは<ruby>上<rt>あ</rt></ruby>がる<ruby>一方<rt>いっぽう</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "Prices just keep rising."
+        },
+        {
+          "japanese": "<ruby>仕事<rt>しごと</rt></ruby>は<ruby>増<rt>ふ</rt></ruby>える<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>休<rt>やす</rt></ruby>む<ruby>時間<rt>じかん</rt></ruby>がない。",
+          "romaji": "",
+          "meaning": "My work keeps growing and I have no time to rest."
+        },
+        {
+          "japanese": "<ruby>雪<rt>ゆき</rt></ruby>は<ruby>積<rt>つ</rt></ruby>もる<ruby>一方<rt>いっぽう</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "The snow keeps piling up."
+        },
+        {
+          "japanese": "<ruby>祖父<rt>そふ</rt></ruby>の<ruby>食欲<rt>しょくよく</rt></ruby>は<ruby>落<rt>お</rt></ruby>ちる<ruby>一方<rt>いっぽう</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "My grandfather's appetite keeps getting worse."
+        }
+      ],
+      "notes": [
+        "Different from N3's <ruby>一方<rt>いっぽう</rt></ruby>で (while, on the other hand)."
+      ]
+    },
+    {
+      "title": "In the process of: V-stem + つつある",
+      "pattern": "V-stem + つつある",
+      "explanation": "A change is happening now and has not finished. Written or formal; in speech, V-て きている is more usual.",
+      "examples": [
+        {
+          "japanese": "<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>気温<rt>きおん</rt></ruby>は<ruby>上<rt>あ</rt></ruby>がりつつある。",
+          "romaji": "",
+          "meaning": "The earth's temperature is rising."
+        },
+        {
+          "japanese": "<ruby>町<rt>まち</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>変<rt>か</rt></ruby>わりつつある。",
+          "romaji": "",
+          "meaning": "Life in the town is gradually changing."
+        },
+        {
+          "japanese": "<ruby>台風<rt>たいふう</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づきつつある。",
+          "romaji": "",
+          "meaning": "A typhoon is approaching."
+        },
+        {
+          "japanese": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>住<rt>す</rt></ruby>む<ruby>外国人<rt>がいこくじん</rt></ruby>は<ruby>増<rt>ふ</rt></ruby>えつつある。",
+          "romaji": "",
+          "meaning": "The number of foreigners living in Japan is growing."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>今<rt>いま</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>に<ruby>満足<rt>まんぞく</rt></ruby>しています。",
+      "I am happy with my life now."
+    ],
+    [
+      "サークル<ruby>活動<rt>かつどう</rt></ruby>で<ruby>友達<rt>ともだち</rt></ruby>がたくさんできた。",
+      "I made lots of friends through club activities."
+    ],
+    [
+      "しゅうまつは<ruby>家族<rt>かぞく</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>にすごします。",
+      "I spend weekends with my family."
+    ],
+    [
+      "どの<ruby>程度<rt>ていど</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>が<ruby>話<rt>はな</rt></ruby>せますか。",
+      "How well can you speak Japanese?"
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>食欲<rt>しょくよく</rt></ruby>がないんだ。",
+      "ゆき",
+      "だいじょうぶ？ <ruby>仕事<rt>しごと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える<ruby>一方<rt>いっぽう</rt></ruby>だって<ruby>言<rt>い</rt></ruby>ってたよね。"
+    ],
+    [
+      "アナ",
+      "<ruby>雪<rt>ゆき</rt></ruby>、まだ<ruby>降<rt>ふ</rt></ruby>っていますか。",
+      "たなか",
+      "ええ、<ruby>積<rt>つ</rt></ruby>もる<ruby>一方<rt>いっぽう</rt></ruby>ですよ。<ruby>今日<rt>きょう</rt></ruby>は<ruby>出<rt>で</rt></ruby>かけないほうがいいですね。"
+    ],
+    [
+      "<ruby>記者<rt>きしゃ</rt></ruby>",
+      "<ruby>町<rt>まち</rt></ruby>の<ruby>様子<rt>ようす</rt></ruby>はどうですか。",
+      "<ruby>市長<rt>しちょう</rt></ruby>",
+      "<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>が<ruby>戻<rt>もど</rt></ruby>ってきて、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>変<rt>か</rt></ruby>わりつつあります。"
+    ],
+    [
+      "マイ",
+      "<ruby>新<rt>あたら</rt></ruby>しい<ruby>部屋<rt>へや</rt></ruby>、どう？",
+      "リー",
+      "<ruby>面積<rt>めんせき</rt></ruby>は<ruby>満足<rt>まんぞく</rt></ruby>だけど、<ruby>駅<rt>えき</rt></ruby>からとおいのが<ruby>不満<rt>ふまん</rt></ruby>かな。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "活",
+      "onyomi": [
+        "カツ"
+      ],
+      "kunyomi": [
+        "い.きる",
+        "い.かす",
+        "い.ける"
+      ],
+      "meaning_en": "lively; activity",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "生活",
+          "reading": "せいかつ",
+          "en": "life"
+        },
+        {
+          "word": "活動",
+          "reading": "かつどう",
+          "en": "activity"
+        }
+      ],
+      "mnemonic": "Water (氵) and a tongue (舌): lively."
+    },
+    {
+      "char": "満",
+      "onyomi": [
+        "マン",
+        "バン"
+      ],
+      "kunyomi": [
+        "み.ちる",
+        "み.つ",
+        "み.たす"
+      ],
+      "meaning_en": "full",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "満足",
+          "reading": "まんぞく",
+          "en": "satisfaction"
+        },
+        {
+          "word": "不満",
+          "reading": "ふまん",
+          "en": "dissatisfaction"
+        }
+      ],
+      "mnemonic": "Water (氵) filling a vessel to the brim."
+    },
+    {
+      "char": "程",
+      "onyomi": [
+        "テイ"
+      ],
+      "kunyomi": [
+        "ほど",
+        "-ほど"
+      ],
+      "meaning_en": "extent",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "程度",
+          "reading": "ていど",
+          "en": "degree"
+        },
+        {
+          "word": "日程",
+          "reading": "にってい",
+          "en": "schedule"
+        }
+      ],
+      "mnemonic": "Grain (禾) measured out to a set amount."
+    },
+    {
+      "char": "積",
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "つ.む",
+        "-づ.み",
+        "つ.もる",
+        "つ.もり"
+      ],
+      "meaning_en": "pile up",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "積もる",
+          "reading": "つもる",
+          "en": "to pile up"
+        },
+        {
+          "word": "面積",
+          "reading": "めんせき",
+          "en": "area"
+        }
+      ],
+      "mnemonic": "Grain (禾) heaped up like a debt (責)."
+    },
+    {
+      "char": "緒",
+      "onyomi": [
+        "ショ",
+        "チョ"
+      ],
+      "kunyomi": [
+        "お",
+        "いとぐち"
+      ],
+      "meaning_en": "cord; beginning",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "一緒",
+          "reading": "いっしょ",
+          "en": "together"
+        },
+        {
+          "word": "情緒",
+          "reading": "じょうちょ",
+          "en": "atmosphere"
+        }
+      ],
+      "mnemonic": "A thread (糸) tying people (者) together."
+    },
+    {
+      "char": "欲",
+      "onyomi": [
+        "ヨク"
+      ],
+      "kunyomi": [
+        "ほっ.する",
+        "ほ.しい"
+      ],
+      "meaning_en": "desire",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "欲しい",
+          "reading": "ほしい",
+          "en": "to want"
+        },
+        {
+          "word": "食欲",
+          "reading": "しょくよく",
+          "en": "appetite"
+        }
+      ],
+      "mnemonic": "A wide-open mouth (欠): longing."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: ぶっかは<ruby>上<rt>あ</rt></ruby>がる＿＿だ。",
+      "options": [
+        "<ruby>一方<rt>いっぽう</rt></ruby>",
+        "しだい",
+        "とともに",
+        "かと<ruby>思<rt>おも</rt></ruby>う"
+      ],
+      "correct": "<ruby>一方<rt>いっぽう</rt></ruby>",
+      "explanation": "Keeps rising: V-る <ruby>一方<rt>いっぽう</rt></ruby>だ."
+    },
+    {
+      "prompt": "Complete: <ruby>台風<rt>たいふう</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づき＿＿。",
+      "options": [
+        "<ruby>一方<rt>いっぽう</rt></ruby>だ",
+        "つつある",
+        "しだいだ",
+        "につれる"
+      ],
+      "correct": "つつある",
+      "explanation": "Under way: V-stem + つつある."
+    },
+    {
+      "prompt": "Which verb fits 〜<ruby>一方<rt>いっぽう</rt></ruby>だ?",
+      "options": [
+        "<ruby>食<rt>た</rt></ruby>べる",
+        "<ruby>会<rt>あ</rt></ruby>う",
+        "<ruby>減<rt>へ</rt></ruby>る",
+        "<ruby>行<rt>い</rt></ruby>く"
+      ],
+      "correct": "<ruby>減<rt>へ</rt></ruby>る",
+      "explanation": "<ruby>一方<rt>いっぽう</rt></ruby>だ needs a change verb."
+    },
+    {
+      "prompt": "Which word means \"appetite\"?",
+      "options": [
+        "<ruby>食事<rt>しょくじ</rt></ruby>",
+        "<ruby>食堂<rt>しょくどう</rt></ruby>",
+        "<ruby>食品<rt>しょくひん</rt></ruby>",
+        "<ruby>食欲<rt>しょくよく</rt></ruby>"
+      ],
+      "correct": "<ruby>食欲<rt>しょくよく</rt></ruby>",
+      "explanation": "<ruby>食欲<rt>しょくよく</rt></ruby>: appetite."
+    },
+    {
+      "prompt": "How is 面積⁠ read?",
+      "options": [
+        "めんせき",
+        "めんつみ",
+        "おもせき",
+        "めんしゃく"
+      ],
+      "correct": "めんせき",
+      "explanation": "面積⁠ is read めんせき."
+    },
+    {
+      "prompt": "Review (lesson 3): complete <ruby>練習<rt>れんしゅう</rt></ruby>する＿＿、<ruby>自信<rt>じしん</rt></ruby>がついてきた。",
+      "options": [
+        "<ruby>一方<rt>いっぽう</rt></ruby>で",
+        "につれて",
+        "しだい",
+        "が<ruby>早<rt>はや</rt></ruby>いか"
+      ],
+      "correct": "につれて",
+      "explanation": "Gradual change with another: につれて."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>仕事<rt>しごと</rt></ruby>は<ruby>増<rt>ふ</rt></ruby>える<ruby>一方<rt>いっぽう</rt></ruby>だ。 How does the speaker feel?",
+      "options": [
+        "Happy: there is less work.",
+        "Relieved: the work is finished.",
+        "Worried: the work keeps growing.",
+        "Unsure whether work will grow."
+      ],
+      "correct": "Worried: the work keeps growing.",
+      "explanation": "<ruby>一方<rt>いっぽう</rt></ruby>だ usually sounds worried."
+    },
+    {
+      "prompt": "Which sentence suits a newspaper report?",
+      "options": [
+        "<ruby>地球<rt>ちきゅう</rt></ruby>、<ruby>暑<rt>あつ</rt></ruby>くなってるよね。",
+        "<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>気温<rt>きおん</rt></ruby>、<ruby>上<rt>あ</rt></ruby>がりしだいだ。",
+        "<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>気温<rt>きおん</rt></ruby>は<ruby>上<rt>あ</rt></ruby>がったかと<ruby>思<rt>おも</rt></ruby>う。",
+        "<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>気温<rt>きおん</rt></ruby>は<ruby>上<rt>あ</rt></ruby>がりつつある。"
+      ],
+      "correct": "<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>気温<rt>きおん</rt></ruby>は<ruby>上<rt>あ</rt></ruby>がりつつある。",
+      "explanation": "つつある is formal."
+    },
+    {
+      "prompt": "Which word means \"dissatisfaction\"?",
+      "options": [
+        "<ruby>不満<rt>ふまん</rt></ruby>",
+        "<ruby>満足<rt>まんぞく</rt></ruby>",
+        "<ruby>不安<rt>ふあん</rt></ruby>",
+        "<ruby>不便<rt>ふべん</rt></ruby>"
+      ],
+      "correct": "<ruby>不満<rt>ふまん</rt></ruby>",
+      "explanation": "<ruby>不満<rt>ふまん</rt></ruby>: dissatisfaction."
+    },
+    {
+      "prompt": "Read: <ruby>面積<rt>めんせき</rt></ruby>は<ruby>満足<rt>まんぞく</rt></ruby>だけど、<ruby>駅<rt>えき</rt></ruby>からとおいのが<ruby>不満<rt>ふまん</rt></ruby>かな。 What does Lee dislike?",
+      "options": [
+        "The flat is too small.",
+        "The flat is far from the station.",
+        "The flat is too expensive.",
+        "The flat is noisy."
+      ],
+      "correct": "The flat is far from the station.",
+      "explanation": "<ruby>駅<rt>えき</rt></ruby>からとおい is the complaint."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-1-along-with",
+    "japanese-n3-unit-9-written-style"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

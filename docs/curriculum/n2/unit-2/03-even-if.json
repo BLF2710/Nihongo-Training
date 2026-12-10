@@ -1,0 +1,515 @@
+{
+  "id": "japanese-n2-unit-2-even-if",
+  "slug": "n2-unit-2-even-if",
+  "unit": "Japanese N2 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "Even If I Hurry",
+  "title_jp": "〜た ところで",
+  "objectives": [
+    "I can say even if something happens, it changes nothing.",
+    "Say \"it's no use even if\" with V-た ところで",
+    "Say \"even if\" casually with 〜たって / 〜だって",
+    "Talk about taking, picking up, searching and catching"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>取<rt>と</rt></ruby>る",
+      "",
+      "to take"
+    ],
+    [
+      "<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>る",
+      "",
+      "to receive"
+    ],
+    [
+      "<ruby>拾<rt>ひろ</rt></ruby>う",
+      "",
+      "to pick up"
+    ],
+    [
+      "<ruby>探<rt>さが</rt></ruby>す",
+      "",
+      "to look for"
+    ],
+    [
+      "たんけん",
+      "",
+      "exploration (+ する: to explore)"
+    ],
+    [
+      "<ruby>捕<rt>つか</rt></ruby>まえる",
+      "",
+      "to catch"
+    ],
+    [
+      "<ruby>抱<rt>だ</rt></ruby>く",
+      "",
+      "to hold in your arms, hug"
+    ],
+    [
+      "<ruby>抱<rt>かか</rt></ruby>える",
+      "",
+      "to carry in your arms; to have (problems)"
+    ],
+    [
+      "<ruby>招<rt>まね</rt></ruby>く",
+      "",
+      "to invite"
+    ],
+    [
+      "<ruby>招待<rt>しょうたい</rt></ruby>",
+      "",
+      "invitation (+ する: to invite)"
+    ],
+    [
+      "〜たところで",
+      "",
+      "even if (it's no use)"
+    ],
+    [
+      "〜たって",
+      "",
+      "even if (casual)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "取る",
+      "word_reading": "とる"
+    },
+    {
+      "word_japanese": "受け取る",
+      "word_reading": "うけとる"
+    },
+    {
+      "word_japanese": "拾う",
+      "word_reading": "ひろう"
+    },
+    {
+      "word_japanese": "探す",
+      "word_reading": "さがす"
+    },
+    {
+      "word_japanese": "探検",
+      "word_reading": "たんけん"
+    },
+    {
+      "word_japanese": "捕まえる",
+      "word_reading": "つかまえる"
+    },
+    {
+      "word_japanese": "抱く",
+      "word_reading": "だく"
+    },
+    {
+      "word_japanese": "抱える",
+      "word_reading": "かかえる"
+    },
+    {
+      "word_japanese": "招く",
+      "word_reading": "まねく"
+    },
+    {
+      "word_japanese": "招待",
+      "word_reading": "しょうたい"
+    }
+  ],
+  "concept": {
+    "title": "It's no use",
+    "text": "V-た ところで says even if you do something, it won't help. The second half is negative or a guess:\n<ruby>今<rt>いま</rt></ruby>から<ruby>急<rt>いそ</rt></ruby>いだところで、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない。 Even if we hurry now, we won't make it.\n\nIn conversation, V-たって (adjective-くたって, noun だって) says \"even if\" more lightly:\n<ruby>今<rt>いま</rt></ruby>から<ruby>走<rt>はし</rt></ruby>ったって、もう<ruby>遅<rt>おそ</rt></ruby>いよ。",
+    "examples": [
+      "いくら<ruby>探<rt>さが</rt></ruby>したところで、<ruby>見<rt>み</rt></ruby>つからないだろう。",
+      "<ruby>高<rt>たか</rt></ruby>くたって、<ruby>欲<rt>ほ</rt></ruby>しいものは<ruby>買<rt>か</rt></ruby>う。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "It's no use even if: V-た ところで",
+      "pattern": "(いくら / どんなに) V-た ところで、〜ない / 〜だろう",
+      "explanation": "The action would not change the result. いくら or どんなに often comes first for emphasis.",
+      "examples": [
+        {
+          "japanese": "<ruby>今<rt>いま</rt></ruby>から<ruby>急<rt>いそ</rt></ruby>いだところで、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない。",
+          "romaji": "",
+          "meaning": "Even if we hurry now, we won't make it."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>に<ruby>説明<rt>せつめい</rt></ruby>したところで、<ruby>分<rt>わ</rt></ruby>かってもらえないだろう。",
+          "romaji": "",
+          "meaning": "Even if I explain, he probably won't understand."
+        },
+        {
+          "japanese": "いくら<ruby>探<rt>さが</rt></ruby>したところで、なくしたゆびわは<ruby>見<rt>み</rt></ruby>つからない。",
+          "romaji": "",
+          "meaning": "However hard I look, I won't find the ring I lost."
+        },
+        {
+          "japanese": "<ruby>一日<rt>いちにち</rt></ruby><ruby>休<rt>やす</rt></ruby>んだところで、<ruby>仕事<rt>しごと</rt></ruby>は<ruby>減<rt>へ</rt></ruby>らない。",
+          "romaji": "",
+          "meaning": "Taking a day off won't make the work any less."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Even if (casual): 〜たって / 〜だって",
+      "pattern": "V-たって / adj-くたって / N・な-adj だって",
+      "explanation": "The everyday version of ても / でも, common with friends.",
+      "examples": [
+        {
+          "japanese": "<ruby>今<rt>いま</rt></ruby>から<ruby>走<rt>はし</rt></ruby>ったって、もう<ruby>遅<rt>おそ</rt></ruby>いよ。",
+          "romaji": "",
+          "meaning": "Even if you run now, it's too late."
+        },
+        {
+          "japanese": "<ruby>高<rt>たか</rt></ruby>くたって、<ruby>欲<rt>ほ</rt></ruby>しいものは<ruby>買<rt>か</rt></ruby>う。",
+          "romaji": "",
+          "meaning": "Even if it's expensive, I buy what I want."
+        },
+        {
+          "japanese": "<ruby>雨<rt>あめ</rt></ruby>だって、<ruby>行<rt>い</rt></ruby>くよ。",
+          "romaji": "",
+          "meaning": "I'm going even if it rains."
+        },
+        {
+          "japanese": "<ruby>何度<rt>なんど</rt></ruby><ruby>聞<rt>き</rt></ruby>いたって、<ruby>分<rt>わ</rt></ruby>からない。",
+          "romaji": "",
+          "meaning": "However many times I ask, I don't get it."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>道<rt>みち</rt></ruby>でさいふを<ruby>拾<rt>ひろ</rt></ruby>って、<ruby>交番<rt>こうばん</rt></ruby>に<ruby>届<rt>とど</rt></ruby>けた。",
+      "I picked up a wallet in the street and took it to the police box."
+    ],
+    [
+      "にもつは<ruby>受付<rt>うけつけ</rt></ruby>で<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>ってください。",
+      "Please collect your parcel at reception."
+    ],
+    [
+      "<ruby>友達<rt>ともだち</rt></ruby>の<ruby>結婚式<rt>けっこんしき</rt></ruby>に<ruby>招待<rt>しょうたい</rt></ruby>された。",
+      "I was invited to a friend's wedding."
+    ],
+    [
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きな<ruby>問題<rt>もんだい</rt></ruby>を<ruby>抱<rt>かか</rt></ruby>えている。",
+      "He has a big problem on his hands."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>急<rt>いそ</rt></ruby>げば、まだ<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>うかな。",
+      "ゆき",
+      "<ruby>今<rt>いま</rt></ruby>から<ruby>急<rt>いそ</rt></ruby>いだところで、<ruby>無理<rt>むり</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>うよ。"
+    ],
+    [
+      "アナ",
+      "ねこ、<ruby>見<rt>み</rt></ruby>つかりましたか。",
+      "たなか",
+      "いいえ。<ruby>家族<rt>かぞく</rt></ruby>みんなで<ruby>探<rt>さが</rt></ruby>したんですが、まだ<ruby>捕<rt>つか</rt></ruby>まらないんです。"
+    ],
+    [
+      "マイ",
+      "そのかばん、<ruby>高<rt>たか</rt></ruby>かったでしょう。",
+      "リー",
+      "<ruby>高<rt>たか</rt></ruby>くたって、<ruby>欲<rt>ほ</rt></ruby>しかったんだもん。"
+    ],
+    [
+      "<ruby>部長<rt>ぶちょう</rt></ruby>",
+      "<ruby>取引先<rt>とりひきさき</rt></ruby>をパーティーに<ruby>招<rt>まね</rt></ruby>こうと<ruby>思<rt>おも</rt></ruby>うんだ。",
+      "けん",
+      "では、<ruby>招待状<rt>しょうたいじょう</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "取",
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "と.る",
+        "と.り",
+        "と.り-",
+        "とり",
+        "-ど.り"
+      ],
+      "meaning_en": "take",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "取る",
+          "reading": "とる",
+          "en": "to take"
+        },
+        {
+          "word": "受け取る",
+          "reading": "うけとる",
+          "en": "to receive"
+        }
+      ],
+      "mnemonic": "A hand (又) taking hold of an ear (耳)."
+    },
+    {
+      "char": "拾",
+      "onyomi": [
+        "シュウ",
+        "ジュウ"
+      ],
+      "kunyomi": [
+        "ひろ.う"
+      ],
+      "meaning_en": "pick up",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "拾う",
+          "reading": "ひろう",
+          "en": "to pick up"
+        },
+        {
+          "word": "拾得物",
+          "reading": "しゅうとくぶつ",
+          "en": "found item"
+        }
+      ],
+      "mnemonic": "A hand (扌) picking things up together (合)."
+    },
+    {
+      "char": "探",
+      "onyomi": [
+        "タン"
+      ],
+      "kunyomi": [
+        "さぐ.る",
+        "さが.す"
+      ],
+      "meaning_en": "search",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "探す",
+          "reading": "さがす",
+          "en": "to look for"
+        },
+        {
+          "word": "探検",
+          "reading": "たんけん",
+          "en": "exploration"
+        }
+      ],
+      "mnemonic": "A hand (扌) reaching deep into a hole."
+    },
+    {
+      "char": "捕",
+      "onyomi": [
+        "ホ"
+      ],
+      "kunyomi": [
+        "と.らえる",
+        "と.らわれる",
+        "と.る",
+        "とら.える",
+        "とら.われる",
+        "つか.まえる",
+        "つか.まる"
+      ],
+      "meaning_en": "catch",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "捕まえる",
+          "reading": "つかまえる",
+          "en": "to catch"
+        },
+        {
+          "word": "逮捕",
+          "reading": "たいほ",
+          "en": "arrest"
+        }
+      ],
+      "mnemonic": "A hand (扌) seizing something."
+    },
+    {
+      "char": "抱",
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [
+        "だ.く",
+        "いだ.く",
+        "かか.える"
+      ],
+      "meaning_en": "embrace",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "抱く",
+          "reading": "だく",
+          "en": "to hug"
+        },
+        {
+          "word": "抱える",
+          "reading": "かかえる",
+          "en": "to hold"
+        }
+      ],
+      "mnemonic": "A hand (扌) wrapping (包) round something."
+    },
+    {
+      "char": "招",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "まね.く"
+      ],
+      "meaning_en": "invite",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "招く",
+          "reading": "まねく",
+          "en": "to invite"
+        },
+        {
+          "word": "招待",
+          "reading": "しょうたい",
+          "en": "invitation"
+        }
+      ],
+      "mnemonic": "A hand (扌) calling (召) someone over."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>今<rt>いま</rt></ruby>から<ruby>急<rt>いそ</rt></ruby>いだ＿＿、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない。",
+      "options": [
+        "かぎり",
+        "しだい",
+        "<ruby>一方<rt>いっぽう</rt></ruby>",
+        "ところで"
+      ],
+      "correct": "ところで",
+      "explanation": "No use even if: V-た ところで."
+    },
+    {
+      "prompt": "Which ending fits いくら<ruby>探<rt>さが</rt></ruby>したところで、＿＿?",
+      "options": [
+        "<ruby>見<rt>み</rt></ruby>つからないだろう",
+        "<ruby>見<rt>み</rt></ruby>つかった",
+        "<ruby>見<rt>み</rt></ruby>つけてください",
+        "<ruby>見<rt>み</rt></ruby>つけましょう"
+      ],
+      "correct": "<ruby>見<rt>み</rt></ruby>つからないだろう",
+      "explanation": "ところで leads to a negative result."
+    },
+    {
+      "prompt": "What is the casual form of <ruby>高<rt>たか</rt></ruby>くても?",
+      "options": [
+        "<ruby>高<rt>たか</rt></ruby>いたって",
+        "<ruby>高<rt>たか</rt></ruby>くたって",
+        "<ruby>高<rt>たか</rt></ruby>くだって",
+        "<ruby>高<rt>たか</rt></ruby>かって"
+      ],
+      "correct": "<ruby>高<rt>たか</rt></ruby>くたって",
+      "explanation": "Adjective: 〜くたって."
+    },
+    {
+      "prompt": "Which word means \"to pick up\"?",
+      "options": [
+        "<ruby>探<rt>さが</rt></ruby>す",
+        "<ruby>抱<rt>だ</rt></ruby>く",
+        "<ruby>拾<rt>ひろ</rt></ruby>う",
+        "<ruby>招<rt>まね</rt></ruby>く"
+      ],
+      "correct": "<ruby>拾<rt>ひろ</rt></ruby>う",
+      "explanation": "<ruby>拾<rt>ひろ</rt></ruby>う: to pick up."
+    },
+    {
+      "prompt": "How is 招待⁠ read?",
+      "options": [
+        "しょうだい",
+        "まねたい",
+        "じょうたい",
+        "しょうたい"
+      ],
+      "correct": "しょうたい",
+      "explanation": "招待⁠ is read しょうたい."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らない＿＿、<ruby>出発<rt>しゅっぱつ</rt></ruby>します。",
+      "options": [
+        "かぎり",
+        "ところで",
+        "たって",
+        "しだい"
+      ],
+      "correct": "かぎり",
+      "explanation": "Unless: ないかぎり."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>に<ruby>説明<rt>せつめい</rt></ruby>したところで、<ruby>分<rt>わ</rt></ruby>かってもらえないだろう。 What does the speaker think?",
+      "options": [
+        "He will understand once it is explained.",
+        "Explaining to him would be pointless.",
+        "He has already understood.",
+        "He wants an explanation."
+      ],
+      "correct": "Explaining to him would be pointless.",
+      "explanation": "ところで: it would be no use."
+    },
+    {
+      "prompt": "Which word means \"to receive\"?",
+      "options": [
+        "<ruby>取<rt>と</rt></ruby>り<ruby>消<rt>け</rt></ruby>す",
+        "<ruby>捕<rt>つか</rt></ruby>まえる",
+        "<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>る",
+        "<ruby>抱<rt>かか</rt></ruby>える"
+      ],
+      "correct": "<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>る",
+      "explanation": "<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>る: to receive."
+    },
+    {
+      "prompt": "Read: <ruby>雨<rt>あめ</rt></ruby>だって、<ruby>行<rt>い</rt></ruby>くよ。",
+      "options": [
+        "I'll go because it's raining.",
+        "I won't go if it rains.",
+        "It's raining, so let's go home.",
+        "I'll go even if it rains."
+      ],
+      "correct": "I'll go even if it rains.",
+      "explanation": "だって: even if (casual)."
+    },
+    {
+      "prompt": "Which sentence is wrong?",
+      "options": [
+        "<ruby>急<rt>いそ</rt></ruby>いだところで、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>った。",
+        "<ruby>急<rt>いそ</rt></ruby>いだところで、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わないだろう。",
+        "<ruby>急<rt>いそ</rt></ruby>いだって、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わないよ。",
+        "<ruby>急<rt>いそ</rt></ruby>げば、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>うかもしれない。"
+      ],
+      "correct": "<ruby>急<rt>いそ</rt></ruby>いだところで、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>った。",
+      "explanation": "ところで cannot lead to a good result that happened."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-2-unless"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

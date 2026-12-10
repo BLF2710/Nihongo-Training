@@ -1,0 +1,551 @@
+{
+  "id": "japanese-n1-unit-2-height-of",
+  "slug": "n1-unit-2-height-of",
+  "unit": "Japanese N1 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "The Height of Honour",
+  "title_jp": "〜の いたり・〜の きわみ",
+  "objectives": [
+    "I can express the very height of a feeling.",
+    "Say \"the height of\" with N のいたり",
+    "Say \"the utmost\" with N の<ruby>極<rt>きわ</rt></ruby>み",
+    "Talk about success, results, museums, grades, profit and enthusiasm"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>成功<rt>せいこう</rt></ruby>",
+      "",
+      "success (+ する)"
+    ],
+    [
+      "<ruby>功績<rt>こうせき</rt></ruby>",
+      "",
+      "achievement, contribution"
+    ],
+    [
+      "<ruby>成績<rt>せいせき</rt></ruby>",
+      "",
+      "results, grades"
+    ],
+    [
+      "<ruby>博物館<rt>はくぶつかん</rt></ruby>",
+      "",
+      "museum"
+    ],
+    [
+      "<ruby>上級<rt>じょうきゅう</rt></ruby>",
+      "",
+      "advanced level"
+    ],
+    [
+      "<ruby>高級<rt>こうきゅう</rt></ruby>",
+      "",
+      "high-class, luxury"
+    ],
+    [
+      "<ruby>第一<rt>だいいち</rt></ruby>",
+      "",
+      "first, foremost"
+    ],
+    [
+      "<ruby>利益<rt>りえき</rt></ruby>",
+      "",
+      "profit"
+    ],
+    [
+      "<ruby>盛<rt>さか</rt></ruby>ん",
+      "",
+      "thriving, popular"
+    ],
+    [
+      "<ruby>大盛<rt>おおも</rt></ruby>り",
+      "",
+      "large serving"
+    ],
+    [
+      "<ruby>奮発<rt>ふんぱつ</rt></ruby>",
+      "",
+      "splurging (+ する)"
+    ],
+    [
+      "〜のいたり",
+      "",
+      "the height of"
+    ],
+    [
+      "〜の<ruby>極<rt>きわ</rt></ruby>み",
+      "",
+      "the utmost, the peak of"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "成功",
+      "word_reading": "せいこう"
+    },
+    {
+      "word_japanese": "功績",
+      "word_reading": "こうせき"
+    },
+    {
+      "word_japanese": "成績",
+      "word_reading": "せいせき"
+    },
+    {
+      "word_japanese": "博物館",
+      "word_reading": "はくぶつかん"
+    },
+    {
+      "word_japanese": "上級",
+      "word_reading": "じょうきゅう"
+    },
+    {
+      "word_japanese": "高級",
+      "word_reading": "こうきゅう"
+    },
+    {
+      "word_japanese": "第一",
+      "word_reading": "だいいち"
+    },
+    {
+      "word_japanese": "利益",
+      "word_reading": "りえき"
+    },
+    {
+      "word_japanese": "盛ん",
+      "word_reading": "さかん"
+    },
+    {
+      "word_japanese": "大盛り",
+      "word_reading": "おおもり"
+    },
+    {
+      "word_japanese": "奮発",
+      "word_reading": "ふんぱつ"
+    }
+  ],
+  "concept": {
+    "title": "The very peak",
+    "text": "N のいたり expresses a feeling at its height, in formal speeches and letters:\nこのような<ruby>賞<rt>しょう</rt></ruby>をいただき、<ruby>光栄<rt>こうえい</rt></ruby>のいたりです。 Receiving such an award is the greatest honour.\nIt is used with a small set of nouns: <ruby>光栄<rt>こうえい</rt></ruby>, <ruby>感激<rt>かんげき</rt></ruby>, きょうしゅく. <ruby>若気<rt>わかげ</rt></ruby>のいたり means \"the folly of youth\".\n\nN の<ruby>極<rt>きわ</rt></ruby>み says something is at its utmost, good or bad:\n<ruby>疲労<rt>ひろう</rt></ruby>の<ruby>極<rt>きわ</rt></ruby>み (utter exhaustion), ぜいたくの<ruby>極<rt>きわ</rt></ruby>み (the height of luxury).",
+    "examples": [
+      "<ruby>皆様<rt>みなさま</rt></ruby>にお<ruby>祝<rt>いわ</rt></ruby>いいただき、<ruby>感激<rt>かんげき</rt></ruby>のいたりです。",
+      "<ruby>一日<rt>いちにち</rt></ruby><ruby>中<rt>じゅう</rt></ruby><ruby>歩<rt>ある</rt></ruby>いて、<ruby>疲労<rt>ひろう</rt></ruby>の<ruby>極<rt>きわ</rt></ruby>みだった。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "The height of: 〜のいたり",
+      "pattern": "N (<ruby>光栄<rt>こうえい</rt></ruby>, <ruby>感激<rt>かんげき</rt></ruby>, きょうしゅく…) + のいたり",
+      "explanation": "Formal speeches, thanks and apologies.",
+      "examples": [
+        {
+          "japanese": "このような<ruby>賞<rt>しょう</rt></ruby>をいただき、<ruby>光栄<rt>こうえい</rt></ruby>のいたりです。",
+          "romaji": "",
+          "meaning": "Receiving such an award is the greatest honour."
+        },
+        {
+          "japanese": "<ruby>皆様<rt>みなさま</rt></ruby>にお<ruby>祝<rt>いわ</rt></ruby>いいただき、<ruby>感激<rt>かんげき</rt></ruby>のいたりです。",
+          "romaji": "",
+          "meaning": "I am deeply moved by your congratulations."
+        },
+        {
+          "japanese": "お<ruby>忙<rt>いそが</rt></ruby>しいところお<ruby>越<rt>こ</rt></ruby>しいただき、きょうしゅくのいたりです。",
+          "romaji": "",
+          "meaning": "I am truly grateful that you came despite being so busy."
+        },
+        {
+          "japanese": "あんなことをしたのは、<ruby>若気<rt>わかげ</rt></ruby>のいたりだった。",
+          "romaji": "",
+          "meaning": "Doing that was just the folly of youth."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "The utmost: 〜の<ruby>極<rt>きわ</rt></ruby>み",
+      "pattern": "N + の<ruby>極<rt>きわ</rt></ruby>み",
+      "explanation": "A state at its peak, good or bad.",
+      "examples": [
+        {
+          "japanese": "<ruby>一日<rt>いちにち</rt></ruby><ruby>中<rt>じゅう</rt></ruby><ruby>歩<rt>ある</rt></ruby>いて、<ruby>疲労<rt>ひろう</rt></ruby>の<ruby>極<rt>きわ</rt></ruby>みだった。",
+          "romaji": "",
+          "meaning": "After walking all day, I was utterly exhausted."
+        },
+        {
+          "japanese": "<ruby>高級<rt>こうきゅう</rt></ruby>ホテルで<ruby>休日<rt>きゅうじつ</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごすのは、ぜいたくの<ruby>極<rt>きわ</rt></ruby>みだ。",
+          "romaji": "",
+          "meaning": "Spending a holiday in a luxury hotel is the height of luxury."
+        },
+        {
+          "japanese": "<ruby>家族<rt>かぞく</rt></ruby>を<ruby>失<rt>うしな</rt></ruby>い、<ruby>彼<rt>かれ</rt></ruby>は<ruby>悲<rt>かな</rt></ruby>しみの<ruby>極<rt>きわ</rt></ruby>みにあった。",
+          "romaji": "",
+          "meaning": "Having lost his family, he was in the depths of grief."
+        },
+        {
+          "japanese": "あの<ruby>決定<rt>けってい</rt></ruby>は、<ruby>無責任<rt>むせきにん</rt></ruby>の<ruby>極<rt>きわ</rt></ruby>みだ。",
+          "romaji": "",
+          "meaning": "That decision is irresponsibility itself."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>彼<rt>かれ</rt></ruby>の<ruby>功績<rt>こうせき</rt></ruby>は<ruby>町<rt>まち</rt></ruby>の<ruby>博物館<rt>はくぶつかん</rt></ruby>でしょうかいされている。",
+      "His achievements are presented in the town museum."
+    ],
+    [
+      "<ruby>今学期<rt>こんがっき</rt></ruby>は<ruby>成績<rt>せいせき</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がった。",
+      "My grades went up this term."
+    ],
+    [
+      "この<ruby>町<rt>まち</rt></ruby>は<ruby>昔<rt>むかし</rt></ruby>から<ruby>漁業<rt>ぎょぎょう</rt></ruby>が<ruby>盛<rt>さか</rt></ruby>んだ。",
+      "Fishing has thrived in this town for a long time."
+    ],
+    [
+      "たんじょうびなので、<ruby>奮発<rt>ふんぱつ</rt></ruby>して<ruby>高級<rt>こうきゅう</rt></ruby>な<ruby>店<rt>みせ</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+      "It was my birthday, so I splurged on a fancy restaurant."
+    ]
+  ],
+  "dialogue": [
+    [
+      "しかい",
+      "<ruby>受賞<rt>じゅしょう</rt></ruby>おめでとうございます。<ruby>一言<rt>ひとこと</rt></ruby>お<ruby>願<rt>ねが</rt></ruby>いします。",
+      "<ruby>受賞者<rt>じゅしょうしゃ</rt></ruby>",
+      "このような<ruby>賞<rt>しょう</rt></ruby>をいただき、<ruby>光栄<rt>こうえい</rt></ruby>のいたりです。"
+    ],
+    [
+      "けん",
+      "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>山登<rt>やまのぼ</rt></ruby>り、どうだった？",
+      "ゆき",
+      "<ruby>十時間<rt>じゅうじかん</rt></ruby><ruby>歩<rt>ある</rt></ruby>いて、<ruby>疲労<rt>ひろう</rt></ruby>の<ruby>極<rt>きわ</rt></ruby>みだったよ。"
+    ],
+    [
+      "アナ",
+      "このラーメン、<ruby>大盛<rt>おおも</rt></ruby>りにしますか。",
+      "けん",
+      "うん。<ruby>今日<rt>きょう</rt></ruby>は<ruby>奮発<rt>ふんぱつ</rt></ruby>しよう。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "功",
+      "onyomi": [
+        "コウ",
+        "ク"
+      ],
+      "kunyomi": [
+        "いさお"
+      ],
+      "meaning_en": "merit, success",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "成功",
+          "reading": "せいこう",
+          "en": "success"
+        },
+        {
+          "word": "功績",
+          "reading": "こうせき",
+          "en": "achievement"
+        }
+      ],
+      "mnemonic": "Work (工) done with strength (力)."
+    },
+    {
+      "char": "績",
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "achievement; spinning",
+      "stroke_count": 17,
+      "example_words": [
+        {
+          "word": "成績",
+          "reading": "せいせき",
+          "en": "results"
+        },
+        {
+          "word": "功績",
+          "reading": "こうせき",
+          "en": "achievement"
+        }
+      ],
+      "mnemonic": "Threads (糸) piled up (責) over time."
+    },
+    {
+      "char": "博",
+      "onyomi": [
+        "ハク",
+        "バク"
+      ],
+      "kunyomi": [],
+      "meaning_en": "broad; exposition",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "博物館",
+          "reading": "はくぶつかん",
+          "en": "museum"
+        },
+        {
+          "word": "博覧会",
+          "reading": "はくらんかい",
+          "en": "exposition"
+        }
+      ],
+      "mnemonic": "Ten (十) kinds of knowledge spread wide."
+    },
+    {
+      "char": "級",
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "grade, class",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "上級",
+          "reading": "じょうきゅう",
+          "en": "advanced"
+        },
+        {
+          "word": "高級",
+          "reading": "こうきゅう",
+          "en": "luxury"
+        }
+      ],
+      "mnemonic": "Threads (糸) reaching (及) the next level."
+    },
+    {
+      "char": "第",
+      "onyomi": [
+        "ダイ",
+        "テイ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "ordinal prefix",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "第一",
+          "reading": "だいいち",
+          "en": "first"
+        },
+        {
+          "word": "次第",
+          "reading": "しだい",
+          "en": "depending on"
+        }
+      ],
+      "mnemonic": "Bamboo (竹) slips set in order."
+    },
+    {
+      "char": "益",
+      "onyomi": [
+        "エキ",
+        "ヤク"
+      ],
+      "kunyomi": [
+        "ま.す"
+      ],
+      "meaning_en": "benefit",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "利益",
+          "reading": "りえき",
+          "en": "profit"
+        },
+        {
+          "word": "有益",
+          "reading": "ゆうえき",
+          "en": "useful"
+        }
+      ],
+      "mnemonic": "Water overflowing a dish (皿): gain."
+    },
+    {
+      "char": "盛",
+      "onyomi": [
+        "セイ",
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "も.る",
+        "さか.る",
+        "さか.ん"
+      ],
+      "meaning_en": "prosper; heap up",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "盛ん",
+          "reading": "さかん",
+          "en": "thriving"
+        },
+        {
+          "word": "大盛り",
+          "reading": "おおもり",
+          "en": "large serving"
+        }
+      ],
+      "mnemonic": "A dish (皿) piled until complete (成)."
+    },
+    {
+      "char": "奮",
+      "onyomi": [
+        "フン"
+      ],
+      "kunyomi": [
+        "ふる.う"
+      ],
+      "meaning_en": "rouse",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "奮発",
+          "reading": "ふんぱつ",
+          "en": "splurging"
+        },
+        {
+          "word": "奮う",
+          "reading": "ふるう",
+          "en": "to rouse"
+        }
+      ],
+      "mnemonic": "A big (大) bird (隹) flapping up from a field (田)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: このような<ruby>賞<rt>しょう</rt></ruby>をいただき、<ruby>光栄<rt>こうえい</rt></ruby>の＿＿です。",
+      "options": [
+        "<ruby>極<rt>きわ</rt></ruby>まり",
+        "<ruby>限<rt>かぎ</rt></ruby>り",
+        "いたり",
+        "そば"
+      ],
+      "correct": "いたり",
+      "explanation": "The height of: のいたり."
+    },
+    {
+      "prompt": "Complete: <ruby>一日<rt>いちにち</rt></ruby><ruby>中<rt>じゅう</rt></ruby><ruby>歩<rt>ある</rt></ruby>いて、<ruby>疲労<rt>ひろう</rt></ruby>の＿＿だった。",
+      "options": [
+        "いたって",
+        "<ruby>皮切<rt>かわき</rt></ruby>り",
+        "<ruby>限<rt>かぎ</rt></ruby>り",
+        "<ruby>極<rt>きわ</rt></ruby>み"
+      ],
+      "correct": "<ruby>極<rt>きわ</rt></ruby>み",
+      "explanation": "The utmost: の<ruby>極<rt>きわ</rt></ruby>み."
+    },
+    {
+      "prompt": "What does <ruby>若気<rt>わかげ</rt></ruby>のいたり mean?",
+      "options": [
+        "the folly of youth",
+        "the height of honour",
+        "a young genius",
+        "the end of youth"
+      ],
+      "correct": "the folly of youth",
+      "explanation": "<ruby>若気<rt>わかげ</rt></ruby>のいたり: youthful folly."
+    },
+    {
+      "prompt": "Which word means \"profit\"?",
+      "options": [
+        "<ruby>成績<rt>せいせき</rt></ruby>",
+        "<ruby>利益<rt>りえき</rt></ruby>",
+        "<ruby>功績<rt>こうせき</rt></ruby>",
+        "<ruby>上級<rt>じょうきゅう</rt></ruby>"
+      ],
+      "correct": "<ruby>利益<rt>りえき</rt></ruby>",
+      "explanation": "<ruby>利益<rt>りえき</rt></ruby>: profit."
+    },
+    {
+      "prompt": "How is 博物館⁠ read?",
+      "options": [
+        "はくもつかん",
+        "ばくぶつかん",
+        "はくぶつかん",
+        "はくぶっかん"
+      ],
+      "correct": "はくぶつかん",
+      "explanation": "博物館⁠ is read はくぶつかん."
+    },
+    {
+      "prompt": "Review (lesson 1): complete <ruby>失礼<rt>しつれい</rt></ruby>＿＿<ruby>態度<rt>たいど</rt></ruby>だ。",
+      "options": [
+        "のいたり",
+        "の<ruby>極<rt>きわ</rt></ruby>み",
+        "を<ruby>限<rt>かぎ</rt></ruby>りに",
+        "<ruby>極<rt>きわ</rt></ruby>まりない"
+      ],
+      "correct": "<ruby>極<rt>きわ</rt></ruby>まりない",
+      "explanation": "Utterly: <ruby>極<rt>きわ</rt></ruby>まりない."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>皆様<rt>みなさま</rt></ruby>にお<ruby>祝<rt>いわ</rt></ruby>いいただき、<ruby>感激<rt>かんげき</rt></ruby>のいたりです。",
+      "options": [
+        "I'm deeply moved by your congratulations.",
+        "I'm disappointed by the celebration.",
+        "I congratulate everyone.",
+        "The celebration has ended."
+      ],
+      "correct": "I'm deeply moved by your congratulations.",
+      "explanation": "のいたり: the height of."
+    },
+    {
+      "prompt": "Which word means \"thriving, popular\"?",
+      "options": [
+        "<ruby>高級<rt>こうきゅう</rt></ruby>",
+        "<ruby>盛<rt>さか</rt></ruby>ん",
+        "<ruby>奮発<rt>ふんぱつ</rt></ruby>",
+        "<ruby>第一<rt>だいいち</rt></ruby>"
+      ],
+      "correct": "<ruby>盛<rt>さか</rt></ruby>ん",
+      "explanation": "<ruby>盛<rt>さか</rt></ruby>ん: thriving."
+    },
+    {
+      "prompt": "Read: あの<ruby>決定<rt>けってい</rt></ruby>は、<ruby>無責任<rt>むせきにん</rt></ruby>の<ruby>極<rt>きわ</rt></ruby>みだ。",
+      "options": [
+        "That decision was very responsible.",
+        "Nobody made that decision.",
+        "That decision is utterly irresponsible.",
+        "That decision was the last one."
+      ],
+      "correct": "That decision is utterly irresponsible.",
+      "explanation": "の<ruby>極<rt>きわ</rt></ruby>み: the utmost."
+    },
+    {
+      "prompt": "Read: <ruby>今学期<rt>こんがっき</rt></ruby>は<ruby>成績<rt>せいせき</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がった。",
+      "options": [
+        "My grades fell this term.",
+        "I didn't take any tests.",
+        "Prices went up this term.",
+        "My grades went up this term."
+      ],
+      "correct": "My grades went up this term.",
+      "explanation": "<ruby>成績<rt>せいせき</rt></ruby>: grades."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-2-utterly"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

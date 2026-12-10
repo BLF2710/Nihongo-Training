@@ -1,0 +1,555 @@
+{
+  "id": "japanese-n1-unit-9-will-surely",
+  "slug": "n1-unit-9-will-surely",
+  "unit": "Japanese N1 Unit 9",
+  "unit_number": 9,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "It Will Surely Move You",
+  "title_jp": "〜ずには おかない",
+  "objectives": [
+    "I can say something will surely have an effect.",
+    "Say \"will surely (cause)\" with V-ない (ず) + にはおかない",
+    "Say \"will not leave it without\" with V-ない + ではおかない",
+    "Talk about products, editing, publishing, authors, being convinced, shrinking, rolling and vertical writing"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>製品<rt>せいひん</rt></ruby>",
+      "",
+      "product"
+    ],
+    [
+      "<ruby>日本製<rt>にほんせい</rt></ruby>",
+      "",
+      "made in Japan"
+    ],
+    [
+      "<ruby>編<rt>あ</rt></ruby>む",
+      "",
+      "to knit"
+    ],
+    [
+      "<ruby>編集<rt>へんしゅう</rt></ruby>",
+      "",
+      "editing (+ する)"
+    ],
+    [
+      "<ruby>出版<rt>しゅっぱん</rt></ruby>",
+      "",
+      "publishing (+ する)"
+    ],
+    [
+      "<ruby>著者<rt>ちょしゃ</rt></ruby>",
+      "",
+      "author"
+    ],
+    [
+      "<ruby>納得<rt>なっとく</rt></ruby>",
+      "",
+      "being convinced (+ する)"
+    ],
+    [
+      "<ruby>縮<rt>ちぢ</rt></ruby>む",
+      "",
+      "to shrink"
+    ],
+    [
+      "<ruby>巻<rt>ま</rt></ruby>く",
+      "",
+      "to roll, wind"
+    ],
+    [
+      "<ruby>縦書<rt>たてが</rt></ruby>き",
+      "",
+      "vertical writing"
+    ],
+    [
+      "〜ずにはおかない",
+      "",
+      "will surely (cause)"
+    ],
+    [
+      "〜ないではおかない",
+      "",
+      "will surely, won't leave it"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "製品",
+      "word_reading": "せいひん"
+    },
+    {
+      "word_japanese": "日本製",
+      "word_reading": "にほんせい"
+    },
+    {
+      "word_japanese": "編む",
+      "word_reading": "あむ"
+    },
+    {
+      "word_japanese": "編集",
+      "word_reading": "へんしゅう"
+    },
+    {
+      "word_japanese": "出版",
+      "word_reading": "しゅっぱん"
+    },
+    {
+      "word_japanese": "著者",
+      "word_reading": "ちょしゃ"
+    },
+    {
+      "word_japanese": "納得",
+      "word_reading": "なっとく"
+    },
+    {
+      "word_japanese": "縮む",
+      "word_reading": "ちぢむ"
+    },
+    {
+      "word_japanese": "巻く",
+      "word_reading": "まく"
+    },
+    {
+      "word_japanese": "縦書き",
+      "word_reading": "たてがき"
+    }
+  ],
+  "concept": {
+    "title": "It will surely",
+    "text": "V-ない stem + ずにはおかない (する → せずにはおかない) says something will inevitably cause a feeling or action:\nこの<ruby>映画<rt>えいが</rt></ruby>は<ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>を<ruby>感動<rt>かんどう</rt></ruby>させずにはおかない。 This film is sure to move everyone who sees it.\nThe subject is often a work, event or situation, and the verb is often causative (〜させる).\n\nWith a person as the subject, it shows strong determination:\n<ruby>犯人<rt>はんにん</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけないではおかない。 I will find the culprit, no matter what.",
+    "examples": [
+      "<ruby>彼<rt>かれ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>は、<ruby>聞<rt>き</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>を<ruby>納得<rt>なっとく</rt></ruby>させずにはおかない。",
+      "この<ruby>本<rt>ほん</rt></ruby>は、<ruby>読者<rt>どくしゃ</rt></ruby>に<ruby>考<rt>かんが</rt></ruby>えさせずにはおかない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Will surely cause: 〜ずにはおかない",
+      "pattern": "V-ない stem + ずにはおかない (する → せずにはおかない)",
+      "explanation": "Something inevitably produces an effect.",
+      "examples": [
+        {
+          "japanese": "この<ruby>映画<rt>えいが</rt></ruby>は<ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>を<ruby>感動<rt>かんどう</rt></ruby>させずにはおかない。",
+          "romaji": "",
+          "meaning": "This film is sure to move everyone who sees it."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>は、<ruby>聞<rt>き</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>を<ruby>納得<rt>なっとく</rt></ruby>させずにはおかない。",
+          "romaji": "",
+          "meaning": "His words are bound to convince anyone who hears them."
+        },
+        {
+          "japanese": "この<ruby>本<rt>ほん</rt></ruby>は、<ruby>読者<rt>どくしゃ</rt></ruby>に<ruby>考<rt>かんが</rt></ruby>えさせずにはおかない。",
+          "romaji": "",
+          "meaning": "This book is sure to make its readers think."
+        },
+        {
+          "japanese": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>事件<rt>じけん</rt></ruby>は、<ruby>社会<rt>しゃかい</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きなえいきょうを<ruby>与<rt>あた</rt></ruby>えずにはおかないだろう。",
+          "romaji": "",
+          "meaning": "This incident will surely have a big impact on society."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Won't leave it: 〜ないではおかない",
+      "pattern": "V-ない + ではおかない",
+      "explanation": "Strong determination, or an inevitable effect.",
+      "examples": [
+        {
+          "japanese": "<ruby>犯人<rt>はんにん</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけないではおかない。",
+          "romaji": "",
+          "meaning": "I will find the culprit, no matter what."
+        },
+        {
+          "japanese": "こんなひどいことをしたら、<ruby>親<rt>おや</rt></ruby>はしからないではおかないだろう。",
+          "romaji": "",
+          "meaning": "If you do something this bad, your parents will certainly scold you."
+        },
+        {
+          "japanese": "あの<ruby>著者<rt>ちょしゃ</rt></ruby>の<ruby>新作<rt>しんさく</rt></ruby>は、<ruby>話題<rt>わだい</rt></ruby>にならないではおかない。",
+          "romaji": "",
+          "meaning": "That author's new work is bound to become a talking point."
+        },
+        {
+          "japanese": "<ruby>真実<rt>しんじつ</rt></ruby>を<ruby>明<rt>あき</rt></ruby>らかにしないではおかない。",
+          "romaji": "",
+          "meaning": "We will not rest until the truth comes out."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "この<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>製品<rt>せいひん</rt></ruby>は<ruby>品質<rt>ひんしつ</rt></ruby>がいい。",
+      "This company's products are high quality."
+    ],
+    [
+      "<ruby>母<rt>はは</rt></ruby>がセーターを<ruby>編<rt>あ</rt></ruby>んでくれた。",
+      "My mother knitted me a sweater."
+    ],
+    [
+      "<ruby>洗濯<rt>せんたく</rt></ruby>したら、シャツが<ruby>縮<rt>ちぢ</rt></ruby>んでしまった。",
+      "My shirt shrank in the wash."
+    ],
+    [
+      "<ruby>寒<rt>さむ</rt></ruby>いので、<ruby>首<rt>くび</rt></ruby>にマフラーを<ruby>巻<rt>ま</rt></ruby>いた。",
+      "It was cold, so I wrapped a scarf round my neck."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>小説<rt>しょうせつ</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>になるんだって。",
+      "ゆき",
+      "あの<ruby>話<rt>はなし</rt></ruby>なら、<ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>を<ruby>泣<rt>な</rt></ruby>かせずにはおかないだろうね。"
+    ],
+    [
+      "アナ",
+      "<ruby>本<rt>ほん</rt></ruby>を<ruby>出版<rt>しゅっぱん</rt></ruby>するんですか。",
+      "たなか",
+      "ええ。<ruby>今<rt>いま</rt></ruby>、<ruby>編集<rt>へんしゅう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>にげんこうを<ruby>直<rt>なお</rt></ruby>しています。"
+    ],
+    [
+      "マイ",
+      "<ruby>日本<rt>にほん</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>って、<ruby>縦書<rt>たてが</rt></ruby>きが<ruby>多<rt>おお</rt></ruby>いね。",
+      "リー",
+      "うん、<ruby>小説<rt>しょうせつ</rt></ruby>は<ruby>特<rt>とく</rt></ruby>にそうだね。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "製",
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "manufacture",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "製品",
+          "reading": "せいひん",
+          "en": "product"
+        },
+        {
+          "word": "日本製",
+          "reading": "にほんせい",
+          "en": "made in Japan"
+        }
+      ],
+      "mnemonic": "Cutting (制) cloth (衣) to make things."
+    },
+    {
+      "char": "編",
+      "onyomi": [
+        "ヘン"
+      ],
+      "kunyomi": [
+        "あ.む",
+        "-あ.み"
+      ],
+      "meaning_en": "knit, edit",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "編む",
+          "reading": "あむ",
+          "en": "to knit"
+        },
+        {
+          "word": "編集",
+          "reading": "へんしゅう",
+          "en": "editing"
+        }
+      ],
+      "mnemonic": "Threads (糸) laid flat (扁) and joined."
+    },
+    {
+      "char": "版",
+      "onyomi": [
+        "ハン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "printing block",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "出版",
+          "reading": "しゅっぱん",
+          "en": "publishing"
+        },
+        {
+          "word": "版",
+          "reading": "はん",
+          "en": "edition"
+        }
+      ],
+      "mnemonic": "A slice of wood (片) turned over (反) to print."
+    },
+    {
+      "char": "著",
+      "onyomi": [
+        "チョ",
+        "チャク"
+      ],
+      "kunyomi": [
+        "あらわ.す",
+        "いちじる.しい"
+      ],
+      "meaning_en": "author; notable",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "著者",
+          "reading": "ちょしゃ",
+          "en": "author"
+        },
+        {
+          "word": "著名",
+          "reading": "ちょめい",
+          "en": "famous"
+        }
+      ],
+      "mnemonic": "Grass (艹) over a person (者) who stands out."
+    },
+    {
+      "char": "納",
+      "onyomi": [
+        "ノウ",
+        "ナッ",
+        "ナ",
+        "ナン",
+        "トウ"
+      ],
+      "kunyomi": [
+        "おさ.める",
+        "-おさ.める",
+        "おさ.まる"
+      ],
+      "meaning_en": "settle, pay",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "納得",
+          "reading": "なっとく",
+          "en": "being convinced"
+        },
+        {
+          "word": "納める",
+          "reading": "おさめる",
+          "en": "to pay, deliver"
+        }
+      ],
+      "mnemonic": "Threads (糸) put inside (内)."
+    },
+    {
+      "char": "縮",
+      "onyomi": [
+        "シュク"
+      ],
+      "kunyomi": [
+        "ちぢ.む",
+        "ちぢ.まる",
+        "ちぢ.める",
+        "ちぢ.れる",
+        "ちぢ.らす"
+      ],
+      "meaning_en": "shrink",
+      "stroke_count": 17,
+      "example_words": [
+        {
+          "word": "縮む",
+          "reading": "ちぢむ",
+          "en": "to shrink"
+        },
+        {
+          "word": "短縮",
+          "reading": "たんしゅく",
+          "en": "shortening"
+        }
+      ],
+      "mnemonic": "Threads (糸) pulled into a house (宿)."
+    },
+    {
+      "char": "巻",
+      "onyomi": [
+        "カン",
+        "ケン"
+      ],
+      "kunyomi": [
+        "ま.く",
+        "まき",
+        "ま.き"
+      ],
+      "meaning_en": "roll; volume",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "巻く",
+          "reading": "まく",
+          "en": "to roll"
+        },
+        {
+          "word": "一巻",
+          "reading": "いっかん",
+          "en": "volume one"
+        }
+      ],
+      "mnemonic": "Two hands rolling up a scroll (己)."
+    },
+    {
+      "char": "縦",
+      "onyomi": [
+        "ジュウ"
+      ],
+      "kunyomi": [
+        "たて"
+      ],
+      "meaning_en": "vertical",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "縦",
+          "reading": "たて",
+          "en": "length, vertical"
+        },
+        {
+          "word": "縦書き",
+          "reading": "たてがき",
+          "en": "vertical writing"
+        }
+      ],
+      "mnemonic": "Threads (糸) following (従) top to bottom."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: この<ruby>映画<rt>えいが</rt></ruby>は<ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>を<ruby>感動<rt>かんどう</rt></ruby>させずには＿＿。",
+      "options": [
+        "いられない",
+        "おかない",
+        "すまない",
+        "ならない"
+      ],
+      "correct": "おかない",
+      "explanation": "Will surely: ずにはおかない."
+    },
+    {
+      "prompt": "What is the ずにはおかない form of <ruby>心配<rt>しんぱい</rt></ruby>させる?",
+      "options": [
+        "<ruby>心配<rt>しんぱい</rt></ruby>しずにはおかない",
+        "<ruby>心配<rt>しんぱい</rt></ruby>させないにはおかない",
+        "<ruby>心配<rt>しんぱい</rt></ruby>させずにはおかない",
+        "<ruby>心配<rt>しんぱい</rt></ruby>するずにはおかない"
+      ],
+      "correct": "<ruby>心配<rt>しんぱい</rt></ruby>させずにはおかない",
+      "explanation": "させる → させず."
+    },
+    {
+      "prompt": "Complete: <ruby>犯人<rt>はんにん</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけないでは＿＿。",
+      "options": [
+        "いない",
+        "すまない",
+        "なかった",
+        "おかない"
+      ],
+      "correct": "おかない",
+      "explanation": "Determination: ないではおかない."
+    },
+    {
+      "prompt": "Which word means \"author\"?",
+      "options": [
+        "<ruby>著者<rt>ちょしゃ</rt></ruby>",
+        "<ruby>編集<rt>へんしゅう</rt></ruby>",
+        "<ruby>出版<rt>しゅっぱん</rt></ruby>",
+        "<ruby>製品<rt>せいひん</rt></ruby>"
+      ],
+      "correct": "<ruby>著者<rt>ちょしゃ</rt></ruby>",
+      "explanation": "<ruby>著者<rt>ちょしゃ</rt></ruby>: author."
+    },
+    {
+      "prompt": "How is 納得⁠ read?",
+      "options": [
+        "のうとく",
+        "なっとく",
+        "なとく",
+        "なっどく"
+      ],
+      "correct": "なっとく",
+      "explanation": "納得⁠ is read なっとく."
+    },
+    {
+      "prompt": "Review (Unit 8): complete <ruby>最新<rt>さいしん</rt></ruby>の<ruby>科学<rt>かがく</rt></ruby>をもって＿＿、<ruby>分<rt>わ</rt></ruby>からない。",
+      "options": [
+        "すれば",
+        "おかない",
+        "しても",
+        "いかん"
+      ],
+      "correct": "しても",
+      "explanation": "Even with: をもってしても."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: この<ruby>本<rt>ほん</rt></ruby>は、<ruby>読者<rt>どくしゃ</rt></ruby>に<ruby>考<rt>かんが</rt></ruby>えさせずにはおかない。",
+      "options": [
+        "Nobody reads this book.",
+        "This book is easy and light.",
+        "Readers don't need to think.",
+        "This book is sure to make readers think."
+      ],
+      "correct": "This book is sure to make readers think.",
+      "explanation": "ずにはおかない: will surely."
+    },
+    {
+      "prompt": "Which word means \"to shrink\"?",
+      "options": [
+        "<ruby>縮<rt>ちぢ</rt></ruby>む",
+        "<ruby>巻<rt>ま</rt></ruby>く",
+        "<ruby>編<rt>あ</rt></ruby>む",
+        "<ruby>納<rt>おさ</rt></ruby>める"
+      ],
+      "correct": "<ruby>縮<rt>ちぢ</rt></ruby>む",
+      "explanation": "<ruby>縮<rt>ちぢ</rt></ruby>む: to shrink."
+    },
+    {
+      "prompt": "Read: あの<ruby>著者<rt>ちょしゃ</rt></ruby>の<ruby>新作<rt>しんさく</rt></ruby>は、<ruby>話題<rt>わだい</rt></ruby>にならないではおかない。",
+      "options": [
+        "Nobody will talk about it.",
+        "That author's new book is bound to be talked about.",
+        "The author stopped writing.",
+        "The book has been forgotten."
+      ],
+      "correct": "That author's new book is bound to be talked about.",
+      "explanation": "ないではおかない."
+    },
+    {
+      "prompt": "Read: <ruby>母<rt>はは</rt></ruby>がセーターを<ruby>編<rt>あ</rt></ruby>んでくれた。",
+      "options": [
+        "My mother bought a sweater.",
+        "I knitted my mother a sweater.",
+        "My mother knitted me a sweater.",
+        "My mother washed my sweater."
+      ],
+      "correct": "My mother knitted me a sweater.",
+      "explanation": "<ruby>編<rt>あ</rt></ruby>む: to knit."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-8-even-with"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

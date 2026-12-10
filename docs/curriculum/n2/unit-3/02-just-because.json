@@ -1,0 +1,517 @@
+{
+  "id": "japanese-n2-unit-3-just-because",
+  "slug": "n2-unit-3-just-because",
+  "unit": "Japanese N2 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Just Because I Said It",
+  "title_jp": "〜ばかりに・〜だけに",
+  "objectives": [
+    "I can say one small thing caused a bad result.",
+    "Blame one small cause with 〜ばかりに",
+    "Say \"all the more because\" with 〜だけに",
+    "Talk about joy, sadness, pain, trouble, fear and embarrassment"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>喜<rt>よろこ</rt></ruby>ぶ",
+      "",
+      "to be glad"
+    ],
+    [
+      "<ruby>喜<rt>よろこ</rt></ruby>び",
+      "",
+      "joy"
+    ],
+    [
+      "<ruby>悲<rt>かな</rt></ruby>しい",
+      "",
+      "sad"
+    ],
+    [
+      "<ruby>悲<rt>かな</rt></ruby>しむ",
+      "",
+      "to grieve, be sad"
+    ],
+    [
+      "<ruby>苦<rt>くる</rt></ruby>しい",
+      "",
+      "painful, hard"
+    ],
+    [
+      "<ruby>苦手<rt>にがて</rt></ruby>",
+      "",
+      "weak at, not fond of"
+    ],
+    [
+      "<ruby>困<rt>こま</rt></ruby>る",
+      "",
+      "to be in trouble, be at a loss"
+    ],
+    [
+      "<ruby>困難<rt>こんなん</rt></ruby>",
+      "",
+      "difficulty, hardship"
+    ],
+    [
+      "<ruby>怖<rt>こわ</rt></ruby>い",
+      "",
+      "scary; scared"
+    ],
+    [
+      "<ruby>恥<rt>は</rt></ruby>ずかしい",
+      "",
+      "embarrassed, ashamed"
+    ],
+    [
+      "〜ばかりに",
+      "",
+      "just because (bad result)"
+    ],
+    [
+      "〜だけに",
+      "",
+      "all the more because"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "喜ぶ",
+      "word_reading": "よろこぶ"
+    },
+    {
+      "word_japanese": "喜び",
+      "word_reading": "よろこび"
+    },
+    {
+      "word_japanese": "悲しい",
+      "word_reading": "かなしい"
+    },
+    {
+      "word_japanese": "悲しむ",
+      "word_reading": "かなしむ"
+    },
+    {
+      "word_japanese": "苦しい",
+      "word_reading": "くるしい"
+    },
+    {
+      "word_japanese": "苦手",
+      "word_reading": "にがて"
+    },
+    {
+      "word_japanese": "困る",
+      "word_reading": "こまる"
+    },
+    {
+      "word_japanese": "困難",
+      "word_reading": "こんなん"
+    },
+    {
+      "word_japanese": "怖い",
+      "word_reading": "こわい"
+    },
+    {
+      "word_japanese": "恥ずかしい",
+      "word_reading": "はずかしい"
+    }
+  ],
+  "concept": {
+    "title": "One cause, strong feelings",
+    "text": "Plain form + ばかりに blames one small cause for a bad, regretted result:\n<ruby>一言<rt>ひとこと</rt></ruby><ruby>言<rt>い</rt></ruby>ったばかりに、<ruby>彼女<rt>かのじょ</rt></ruby>を<ruby>怒<rt>おこ</rt></ruby>らせてしまった。 Just one word from me made her angry.\n\nPlain form + だけに says: because of this, the result is all the more so, or as you would expect:\n<ruby>期待<rt>きたい</rt></ruby>していただけに、<ruby>負<rt>ま</rt></ruby>けて<ruby>悲<rt>かな</rt></ruby>しい。 I'd had high hopes, so losing is all the sadder.",
+    "examples": [
+      "お<ruby>金<rt>かね</rt></ruby>がないばかりに、<ruby>大学<rt>だいがく</rt></ruby>に<ruby>行<rt>い</rt></ruby>けなかった。",
+      "<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>店<rt>みせ</rt></ruby>だけに、いつもこんでいる。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Just because: 〜ばかりに",
+      "pattern": "plain form (N である / な-adj な・である) + ばかりに、(bad result)",
+      "explanation": "The speaker regrets that a single cause led to something bad.",
+      "examples": [
+        {
+          "japanese": "<ruby>一言<rt>ひとこと</rt></ruby><ruby>言<rt>い</rt></ruby>ったばかりに、<ruby>彼女<rt>かのじょ</rt></ruby>を<ruby>怒<rt>おこ</rt></ruby>らせてしまった。",
+          "romaji": "",
+          "meaning": "Just because of one thing I said, I made her angry."
+        },
+        {
+          "japanese": "お<ruby>金<rt>かね</rt></ruby>がないばかりに、<ruby>大学<rt>だいがく</rt></ruby>に<ruby>行<rt>い</rt></ruby>けなかった。",
+          "romaji": "",
+          "meaning": "Simply because we had no money, I couldn't go to university."
+        },
+        {
+          "japanese": "ねぼうしたばかりに、<ruby>大事<rt>だいじ</rt></ruby>な<ruby>試験<rt>しけん</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れた。",
+          "romaji": "",
+          "meaning": "Just because I overslept, I was late for an important exam."
+        },
+        {
+          "japanese": "<ruby>私<rt>わたし</rt></ruby>が<ruby>道<rt>みち</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えたばかりに、みんなに<ruby>迷惑<rt>めいわく</rt></ruby>をかけた。",
+          "romaji": "",
+          "meaning": "Because I took the wrong road, I caused everyone trouble."
+        }
+      ],
+      "notes": [
+        "Not for good results: ✗ <ruby>練習<rt>れんしゅう</rt></ruby>したばかりに<ruby>勝<rt>か</rt></ruby>った。"
+      ]
+    },
+    {
+      "title": "All the more because: 〜だけに",
+      "pattern": "plain form (N / な-adj な) + だけに、〜",
+      "explanation": "The reason makes the result stronger, or makes it what you would expect.",
+      "examples": [
+        {
+          "japanese": "<ruby>期待<rt>きたい</rt></ruby>していただけに、<ruby>負<rt>ま</rt></ruby>けて<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>悲<rt>かな</rt></ruby>しい。",
+          "romaji": "",
+          "meaning": "I had such high hopes that losing is all the sadder."
+        },
+        {
+          "japanese": "<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>店<rt>みせ</rt></ruby>だけに、いつもこんでいる。",
+          "romaji": "",
+          "meaning": "Being a famous shop, it's always crowded."
+        },
+        {
+          "japanese": "いっしょうけんめい<ruby>練習<rt>れんしゅう</rt></ruby>しただけに、<ruby>優勝<rt>ゆうしょう</rt></ruby>の<ruby>喜<rt>よろこ</rt></ruby>びも<ruby>大<rt>おお</rt></ruby>きい。",
+          "romaji": "",
+          "meaning": "We trained so hard that winning feels all the better."
+        },
+        {
+          "japanese": "<ruby>若<rt>わか</rt></ruby>いだけに、かいふくも<ruby>早<rt>はや</rt></ruby>い。",
+          "romaji": "",
+          "meaning": "Being young, she's recovering quickly too."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>合格<rt>ごうかく</rt></ruby>の<ruby>知<rt>し</rt></ruby>らせを<ruby>聞<rt>き</rt></ruby>いて、<ruby>家族<rt>かぞく</rt></ruby>はとても<ruby>喜<rt>よろこ</rt></ruby>んだ。",
+      "My family were overjoyed to hear I had passed."
+    ],
+    [
+      "<ruby>私<rt>わたし</rt></ruby>は<ruby>人前<rt>ひとまえ</rt></ruby>で<ruby>話<rt>はな</rt></ruby>すのが<ruby>苦手<rt>にがて</rt></ruby>だ。",
+      "I'm not good at speaking in front of people."
+    ],
+    [
+      "<ruby>夜<rt>よる</rt></ruby>の<ruby>山道<rt>やまみち</rt></ruby>は<ruby>暗<rt>くら</rt></ruby>くて<ruby>怖<rt>こわ</rt></ruby>かった。",
+      "The mountain path at night was dark and frightening."
+    ],
+    [
+      "みんなの<ruby>前<rt>まえ</rt></ruby>で<ruby>転<rt>ころ</rt></ruby>んで、<ruby>恥<rt>は</rt></ruby>ずかしかった。",
+      "I fell over in front of everyone and was embarrassed."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>元気<rt>げんき</rt></ruby>ないね。どうしたの？",
+      "ゆき",
+      "ねぼうしたばかりに、めんせつに<ruby>遅<rt>おく</rt></ruby>れちゃって。"
+    ],
+    [
+      "アナ",
+      "<ruby>決勝<rt>けっしょう</rt></ruby>、<ruby>残念<rt>ざんねん</rt></ruby>でしたね。",
+      "たなか",
+      "ええ。ずっと<ruby>練習<rt>れんしゅう</rt></ruby>してきただけに、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>悲<rt>かな</rt></ruby>しいです。"
+    ],
+    [
+      "マイ",
+      "<ruby>何<rt>なに</rt></ruby>か<ruby>困<rt>こま</rt></ruby>っていることある？",
+      "リー",
+      "うん、けいごが<ruby>苦手<rt>にがて</rt></ruby>で、<ruby>電話<rt>でんわ</rt></ruby>が<ruby>怖<rt>こわ</rt></ruby>いんだ。"
+    ],
+    [
+      "たなか",
+      "あの<ruby>店<rt>みせ</rt></ruby>、またならんでるね。",
+      "けん",
+      "テレビでしょうかいされただけに、<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いね。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "喜",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "よろこ.ぶ",
+        "よろこ.ばす"
+      ],
+      "meaning_en": "joy",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "喜ぶ",
+          "reading": "よろこぶ",
+          "en": "to be glad"
+        },
+        {
+          "word": "喜劇",
+          "reading": "きげき",
+          "en": "comedy"
+        }
+      ],
+      "mnemonic": "A drum and a mouth (口) singing: joy."
+    },
+    {
+      "char": "悲",
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "かな.しい",
+        "かな.しむ"
+      ],
+      "meaning_en": "sad",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "悲しい",
+          "reading": "かなしい",
+          "en": "sad"
+        },
+        {
+          "word": "悲劇",
+          "reading": "ひげき",
+          "en": "tragedy"
+        }
+      ],
+      "mnemonic": "A heart (心) torn apart (非)."
+    },
+    {
+      "char": "苦",
+      "onyomi": [
+        "ク"
+      ],
+      "kunyomi": [
+        "くる.しい",
+        "-ぐる.しい",
+        "くる.しむ",
+        "くる.しめる",
+        "にが.い",
+        "にが.る"
+      ],
+      "meaning_en": "bitter, painful",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "苦しい",
+          "reading": "くるしい",
+          "en": "painful"
+        },
+        {
+          "word": "苦手",
+          "reading": "にがて",
+          "en": "weak at"
+        }
+      ],
+      "mnemonic": "Old (古) grass (艹) that tastes bitter."
+    },
+    {
+      "char": "困",
+      "onyomi": [
+        "コン"
+      ],
+      "kunyomi": [
+        "こま.る"
+      ],
+      "meaning_en": "troubled",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "困る",
+          "reading": "こまる",
+          "en": "to be in trouble"
+        },
+        {
+          "word": "困難",
+          "reading": "こんなん",
+          "en": "difficulty"
+        }
+      ],
+      "mnemonic": "A tree (木) boxed in (囗) with no room to grow."
+    },
+    {
+      "char": "怖",
+      "onyomi": [
+        "フ",
+        "ホ"
+      ],
+      "kunyomi": [
+        "こわ.い",
+        "こわ.がる",
+        "お.じる",
+        "おそ.れる"
+      ],
+      "meaning_en": "fear",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "怖い",
+          "reading": "こわい",
+          "en": "scary"
+        },
+        {
+          "word": "恐怖",
+          "reading": "きょうふ",
+          "en": "terror"
+        }
+      ],
+      "mnemonic": "A heart (忄) that spreads (布) with fear."
+    },
+    {
+      "char": "恥",
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "は.じる",
+        "はじ",
+        "は.じらう",
+        "は.ずかしい"
+      ],
+      "meaning_en": "shame",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "恥ずかしい",
+          "reading": "はずかしい",
+          "en": "embarrassed"
+        },
+        {
+          "word": "恥",
+          "reading": "はじ",
+          "en": "shame"
+        }
+      ],
+      "mnemonic": "An ear (耳) burning and a heart (心) that feels it."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: ねぼうした＿＿、<ruby>試験<rt>しけん</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れた。",
+      "options": [
+        "からには",
+        "<ruby>以上<rt>いじょう</rt></ruby>",
+        "ばかりに",
+        "だけあって"
+      ],
+      "correct": "ばかりに",
+      "explanation": "Just because (bad result): ばかりに."
+    },
+    {
+      "prompt": "Complete: <ruby>期待<rt>きたい</rt></ruby>していた＿＿、<ruby>負<rt>ま</rt></ruby>けて<ruby>悲<rt>かな</rt></ruby>しい。",
+      "options": [
+        "ばかりに",
+        "からには",
+        "しだいで",
+        "だけに"
+      ],
+      "correct": "だけに",
+      "explanation": "All the more because: だけに."
+    },
+    {
+      "prompt": "Which sentence is wrong?",
+      "options": [
+        "<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>したばかりに、<ruby>優勝<rt>ゆうしょう</rt></ruby>できた。",
+        "<ruby>一言<rt>ひとこと</rt></ruby><ruby>言<rt>い</rt></ruby>ったばかりに、<ruby>怒<rt>おこ</rt></ruby>らせた。",
+        "<ruby>道<rt>みち</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えたばかりに、<ruby>遅<rt>おく</rt></ruby>れた。",
+        "お<ruby>金<rt>かね</rt></ruby>がないばかりに、<ruby>行<rt>い</rt></ruby>けなかった。"
+      ],
+      "correct": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>したばかりに、<ruby>優勝<rt>ゆうしょう</rt></ruby>できた。",
+      "explanation": "ばかりに is for bad results."
+    },
+    {
+      "prompt": "Which word means \"weak at, not fond of\"?",
+      "options": [
+        "<ruby>困難<rt>こんなん</rt></ruby>",
+        "<ruby>苦手<rt>にがて</rt></ruby>",
+        "<ruby>怖<rt>こわ</rt></ruby>い",
+        "<ruby>悲<rt>かな</rt></ruby>しい"
+      ],
+      "correct": "<ruby>苦手<rt>にがて</rt></ruby>",
+      "explanation": "<ruby>苦手<rt>にがて</rt></ruby>: not good at."
+    },
+    {
+      "prompt": "How is 困難⁠ read?",
+      "options": [
+        "こまなん",
+        "こんだん",
+        "こんなん",
+        "こんなに"
+      ],
+      "correct": "こんなん",
+      "explanation": "困難⁠ is read こんなん."
+    },
+    {
+      "prompt": "Review (lesson 1): complete やると<ruby>決<rt>き</rt></ruby>めた＿＿、<ruby>最後<rt>さいご</rt></ruby>までがんばる。",
+      "options": [
+        "ばかりに",
+        "だけに",
+        "ところで",
+        "からには"
+      ],
+      "correct": "からには",
+      "explanation": "Resolve: からには."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: お<ruby>金<rt>かね</rt></ruby>がないばかりに、<ruby>大学<rt>だいがく</rt></ruby>に<ruby>行<rt>い</rt></ruby>けなかった。 How does the speaker feel?",
+      "options": [
+        "Regretful that money stopped them",
+        "Glad they saved money",
+        "Proud of not going",
+        "Unsure why they didn't go"
+      ],
+      "correct": "Regretful that money stopped them",
+      "explanation": "ばかりに expresses regret."
+    },
+    {
+      "prompt": "Which word means \"embarrassed\"?",
+      "options": [
+        "<ruby>怖<rt>こわ</rt></ruby>い",
+        "<ruby>恥<rt>は</rt></ruby>ずかしい",
+        "<ruby>苦<rt>くる</rt></ruby>しい",
+        "<ruby>悲<rt>かな</rt></ruby>しい"
+      ],
+      "correct": "<ruby>恥<rt>は</rt></ruby>ずかしい",
+      "explanation": "<ruby>恥<rt>は</rt></ruby>ずかしい: embarrassed."
+    },
+    {
+      "prompt": "Read: <ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>店<rt>みせ</rt></ruby>だけに、いつもこんでいる。",
+      "options": [
+        "Only famous people go to the shop.",
+        "The shop is famous but empty.",
+        "Being famous, the shop is always crowded.",
+        "The shop is only crowded on weekends."
+      ],
+      "correct": "Being famous, the shop is always crowded.",
+      "explanation": "だけに: as you would expect, because."
+    },
+    {
+      "prompt": "Read: <ruby>合格<rt>ごうかく</rt></ruby>の<ruby>知<rt>し</rt></ruby>らせを<ruby>聞<rt>き</rt></ruby>いて、<ruby>家族<rt>かぞく</rt></ruby>はとても<ruby>喜<rt>よろこ</rt></ruby>んだ。",
+      "options": [
+        "My family were sad about the result.",
+        "My family didn't hear the news.",
+        "My family failed the test.",
+        "My family were overjoyed to hear I'd passed."
+      ],
+      "correct": "My family were overjoyed to hear I'd passed.",
+      "explanation": "<ruby>喜<rt>よろこ</rt></ruby>ぶ: to be glad."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-3-now-that"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

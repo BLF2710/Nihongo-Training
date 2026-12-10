@@ -1,0 +1,567 @@
+{
+  "id": "japanese-n1-unit-5-unbecoming",
+  "slug": "n1-unit-5-unbecoming",
+  "unit": "Japanese N1 Unit 5",
+  "unit_number": 5,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "Unlike a Teacher",
+  "title_jp": "〜らしからぬ",
+  "objectives": [
+    "I can say behaviour is unbecoming of someone.",
+    "Say \"unbecoming of, unlike\" with N + らしからぬ",
+    "Say \"befitting\" with N にふさわしい",
+    "Talk about cloth, cotton, silk, weaving, dyeing, leather, hats and clothing"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>布<rt>ぬの</rt></ruby>",
+      "",
+      "cloth"
+    ],
+    [
+      "<ruby>毛布<rt>もうふ</rt></ruby>",
+      "",
+      "blanket"
+    ],
+    [
+      "<ruby>木綿<rt>もめん</rt></ruby>",
+      "",
+      "cotton"
+    ],
+    [
+      "<ruby>絹<rt>きぬ</rt></ruby>",
+      "",
+      "silk"
+    ],
+    [
+      "<ruby>組織<rt>そしき</rt></ruby>",
+      "",
+      "organisation"
+    ],
+    [
+      "<ruby>織<rt>お</rt></ruby>る",
+      "",
+      "to weave"
+    ],
+    [
+      "<ruby>染<rt>そ</rt></ruby>める",
+      "",
+      "to dye"
+    ],
+    [
+      "<ruby>革<rt>かわ</rt></ruby>",
+      "",
+      "leather"
+    ],
+    [
+      "<ruby>改革<rt>かいかく</rt></ruby>",
+      "",
+      "reform (+ する)"
+    ],
+    [
+      "<ruby>帽子<rt>ぼうし</rt></ruby>",
+      "",
+      "hat"
+    ],
+    [
+      "<ruby>服装<rt>ふくそう</rt></ruby>",
+      "",
+      "clothing, dress"
+    ],
+    [
+      "〜らしからぬ",
+      "",
+      "unbecoming of, unlike"
+    ],
+    [
+      "〜にふさわしい",
+      "",
+      "befitting, suitable for"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "布",
+      "word_reading": "ぬの"
+    },
+    {
+      "word_japanese": "毛布",
+      "word_reading": "もうふ"
+    },
+    {
+      "word_japanese": "木綿",
+      "word_reading": "もめん"
+    },
+    {
+      "word_japanese": "絹",
+      "word_reading": "きぬ"
+    },
+    {
+      "word_japanese": "組織",
+      "word_reading": "そしき"
+    },
+    {
+      "word_japanese": "織る",
+      "word_reading": "おる"
+    },
+    {
+      "word_japanese": "染める",
+      "word_reading": "そめる"
+    },
+    {
+      "word_japanese": "革",
+      "word_reading": "かわ"
+    },
+    {
+      "word_japanese": "改革",
+      "word_reading": "かいかく"
+    },
+    {
+      "word_japanese": "帽子",
+      "word_reading": "ぼうし"
+    },
+    {
+      "word_japanese": "服装",
+      "word_reading": "ふくそう"
+    }
+  ],
+  "concept": {
+    "title": "Unbecoming and befitting",
+    "text": "N + らしからぬ is the formal opposite of らしい: \"not like, unbecoming of\":\n<ruby>先生<rt>せんせい</rt></ruby>らしからぬ<ruby>言葉<rt>ことば</rt></ruby>に、<ruby>生徒<rt>せいと</rt></ruby>たちはおどろいた。 The students were shocked by words so unlike a teacher.\nぬ is an old form of ない; らしからぬ comes before a noun.\n\nN にふさわしい says something suits or is worthy of N:\n<ruby>結婚式<rt>けっこんしき</rt></ruby>にふさわしい<ruby>服装<rt>ふくそう</rt></ruby>で<ruby>来<rt>き</rt></ruby>てください。 Please come in clothing suitable for a wedding.",
+    "examples": [
+      "<ruby>彼<rt>かれ</rt></ruby>らしからぬ<ruby>失敗<rt>しっぱい</rt></ruby>だった。",
+      "<ruby>彼女<rt>かのじょ</rt></ruby>こそ、リーダーにふさわしい<ruby>人<rt>ひと</rt></ruby>だ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Unbecoming of: 〜らしからぬ",
+      "pattern": "N + らしからぬ + N",
+      "explanation": "Behaviour that doesn't fit what someone is.",
+      "examples": [
+        {
+          "japanese": "<ruby>先生<rt>せんせい</rt></ruby>らしからぬ<ruby>言葉<rt>ことば</rt></ruby>に、<ruby>生徒<rt>せいと</rt></ruby>たちはおどろいた。",
+          "romaji": "",
+          "meaning": "The students were shocked by words so unlike a teacher."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>らしからぬ<ruby>失敗<rt>しっぱい</rt></ruby>だった。",
+          "romaji": "",
+          "meaning": "It was a mistake quite unlike him."
+        },
+        {
+          "japanese": "<ruby>大人<rt>おとな</rt></ruby>らしからぬ<ruby>態度<rt>たいど</rt></ruby>で、<ruby>周<rt>まわ</rt></ruby>りを<ruby>困<rt>こま</rt></ruby>らせた。",
+          "romaji": "",
+          "meaning": "He troubled everyone with behaviour unworthy of an adult."
+        },
+        {
+          "japanese": "<ruby>十二月<rt>じゅうにがつ</rt></ruby>らしからぬ<ruby>暖<rt>あたた</rt></ruby>かい<ruby>日<rt>ひ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いている。",
+          "romaji": "",
+          "meaning": "We're having warm days quite unlike December."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Befitting: 〜にふさわしい",
+      "pattern": "N + にふさわしい",
+      "explanation": "Suitable for, worthy of N.",
+      "examples": [
+        {
+          "japanese": "<ruby>結婚式<rt>けっこんしき</rt></ruby>にふさわしい<ruby>服装<rt>ふくそう</rt></ruby>で<ruby>来<rt>き</rt></ruby>てください。",
+          "romaji": "",
+          "meaning": "Please come in clothing suitable for a wedding."
+        },
+        {
+          "japanese": "<ruby>彼女<rt>かのじょ</rt></ruby>こそ、リーダーにふさわしい<ruby>人<rt>ひと</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "She is the one fit to be leader."
+        },
+        {
+          "japanese": "この<ruby>絹<rt>きぬ</rt></ruby>の<ruby>着物<rt>きもの</rt></ruby>は、<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>日<rt>ひ</rt></ruby>にふさわしい。",
+          "romaji": "",
+          "meaning": "This silk kimono suits a special day."
+        },
+        {
+          "japanese": "その<ruby>行動<rt>こうどう</rt></ruby>は、<ruby>大臣<rt>だいじん</rt></ruby>にふさわしくない。",
+          "romaji": "",
+          "meaning": "That behaviour is not befitting a minister."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>寒<rt>さむ</rt></ruby>いので、<ruby>毛布<rt>もうふ</rt></ruby>をもういちまいください。",
+      "It's cold, so please give me one more blanket."
+    ],
+    [
+      "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>昔<rt>むかし</rt></ruby>、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>布<rt>ぬの</rt></ruby>を<ruby>織<rt>お</rt></ruby>っていた。",
+      "My grandmother used to weave her own cloth."
+    ],
+    [
+      "<ruby>髪<rt>かみ</rt></ruby>を<ruby>茶色<rt>ちゃいろ</rt></ruby>に<ruby>染<rt>そ</rt></ruby>めた。",
+      "I dyed my hair brown."
+    ],
+    [
+      "<ruby>父<rt>ちち</rt></ruby>は<ruby>革<rt>かわ</rt></ruby>のかばんを<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>っている。",
+      "My father takes good care of his leather bag."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>部長<rt>ぶちょう</rt></ruby>、<ruby>今日<rt>きょう</rt></ruby>は<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>遅刻<rt>ちこく</rt></ruby>したね。",
+      "ゆき",
+      "いつも<ruby>時間<rt>じかん</rt></ruby>に<ruby>厳<rt>きび</rt></ruby>しい<ruby>部長<rt>ぶちょう</rt></ruby>らしからぬことだね。"
+    ],
+    [
+      "アナ",
+      "めんせつにはどんな<ruby>服装<rt>ふくそう</rt></ruby>がいいですか。",
+      "たなか",
+      "めんせつにふさわしい、<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いた<ruby>色<rt>いろ</rt></ruby>のスーツがいいですよ。"
+    ],
+    [
+      "マイ",
+      "この<ruby>帽子<rt>ぼうし</rt></ruby>、<ruby>木綿<rt>もめん</rt></ruby>？",
+      "リー",
+      "ううん、<ruby>絹<rt>きぬ</rt></ruby>だよ。<ruby>軽<rt>かる</rt></ruby>いでしょう。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "布",
+      "onyomi": [
+        "フ",
+        "ホ"
+      ],
+      "kunyomi": [
+        "ぬの",
+        "し.く",
+        "きれ"
+      ],
+      "meaning_en": "cloth",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "布",
+          "reading": "ぬの",
+          "en": "cloth"
+        },
+        {
+          "word": "毛布",
+          "reading": "もうふ",
+          "en": "blanket"
+        }
+      ],
+      "mnemonic": "A hand (𠂇) holding a towel (巾)."
+    },
+    {
+      "char": "綿",
+      "onyomi": [
+        "メン"
+      ],
+      "kunyomi": [
+        "わた"
+      ],
+      "meaning_en": "cotton",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "綿",
+          "reading": "わた",
+          "en": "cotton wool"
+        },
+        {
+          "word": "木綿",
+          "reading": "もめん",
+          "en": "cotton"
+        }
+      ],
+      "mnemonic": "Thread (糸) as white (白) as a towel (巾)."
+    },
+    {
+      "char": "絹",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "きぬ"
+      ],
+      "meaning_en": "silk",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "絹",
+          "reading": "きぬ",
+          "en": "silk"
+        },
+        {
+          "word": "絹糸",
+          "reading": "きぬいと",
+          "en": "silk thread"
+        }
+      ],
+      "mnemonic": "Thread (糸) from a silkworm's mouth (口) and body (月)."
+    },
+    {
+      "char": "織",
+      "onyomi": [
+        "ショク",
+        "シキ"
+      ],
+      "kunyomi": [
+        "お.る",
+        "お.り",
+        "おり",
+        "-おり",
+        "-お.り"
+      ],
+      "meaning_en": "weave",
+      "stroke_count": 18,
+      "example_words": [
+        {
+          "word": "組織",
+          "reading": "そしき",
+          "en": "organisation"
+        },
+        {
+          "word": "織る",
+          "reading": "おる",
+          "en": "to weave"
+        }
+      ],
+      "mnemonic": "Threads (糸) and sounds (音) of a loom (戈)."
+    },
+    {
+      "char": "染",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "そ.める",
+        "そ.まる",
+        "し.みる",
+        "し.み"
+      ],
+      "meaning_en": "dye",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "染める",
+          "reading": "そめる",
+          "en": "to dye"
+        },
+        {
+          "word": "感染",
+          "reading": "かんせん",
+          "en": "infection"
+        }
+      ],
+      "mnemonic": "Water (氵) soaked nine (九) times into wood (木)."
+    },
+    {
+      "char": "革",
+      "onyomi": [
+        "カク"
+      ],
+      "kunyomi": [
+        "かわ"
+      ],
+      "meaning_en": "leather; reform",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "革",
+          "reading": "かわ",
+          "en": "leather"
+        },
+        {
+          "word": "改革",
+          "reading": "かいかく",
+          "en": "reform"
+        }
+      ],
+      "mnemonic": "An animal hide stretched out to dry."
+    },
+    {
+      "char": "帽",
+      "onyomi": [
+        "ボウ",
+        "モウ"
+      ],
+      "kunyomi": [
+        "ずきん",
+        "おお.う"
+      ],
+      "meaning_en": "hat",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "帽子",
+          "reading": "ぼうし",
+          "en": "hat"
+        },
+        {
+          "word": "野球帽",
+          "reading": "やきゅうぼう",
+          "en": "baseball cap"
+        }
+      ],
+      "mnemonic": "Cloth (巾) covering the head (冒)."
+    },
+    {
+      "char": "装",
+      "onyomi": [
+        "ソウ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "よそお.う",
+        "よそお.い"
+      ],
+      "meaning_en": "dress; equip",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "服装",
+          "reading": "ふくそう",
+          "en": "clothing"
+        },
+        {
+          "word": "装置",
+          "reading": "そうち",
+          "en": "device"
+        }
+      ],
+      "mnemonic": "Clothes (衣) worn by a strong man (壮)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>先生<rt>せんせい</rt></ruby>＿＿<ruby>言葉<rt>ことば</rt></ruby>に、<ruby>生徒<rt>せいと</rt></ruby>たちはおどろいた。",
+      "options": [
+        "にふさわしい",
+        "までもない",
+        "に<ruby>値<rt>あたい</rt></ruby>する",
+        "らしからぬ"
+      ],
+      "correct": "らしからぬ",
+      "explanation": "Unbecoming of: らしからぬ."
+    },
+    {
+      "prompt": "Complete: <ruby>結婚式<rt>けっこんしき</rt></ruby>に＿＿<ruby>服装<rt>ふくそう</rt></ruby>で<ruby>来<rt>き</rt></ruby>てください。",
+      "options": [
+        "ふさわしい",
+        "らしからぬ",
+        "かぎる",
+        "たりない"
+      ],
+      "correct": "ふさわしい",
+      "explanation": "Befitting: にふさわしい."
+    },
+    {
+      "prompt": "What is ぬ in らしからぬ?",
+      "options": [
+        "A past tense",
+        "An old form of ない",
+        "A polite ending",
+        "A question marker"
+      ],
+      "correct": "An old form of ない",
+      "explanation": "ぬ is the classical negative."
+    },
+    {
+      "prompt": "Which word means \"silk\"?",
+      "options": [
+        "<ruby>木綿<rt>もめん</rt></ruby>",
+        "<ruby>革<rt>かわ</rt></ruby>",
+        "<ruby>絹<rt>きぬ</rt></ruby>",
+        "<ruby>布<rt>ぬの</rt></ruby>"
+      ],
+      "correct": "<ruby>絹<rt>きぬ</rt></ruby>",
+      "explanation": "<ruby>絹<rt>きぬ</rt></ruby>: silk."
+    },
+    {
+      "prompt": "How is 組織⁠ read?",
+      "options": [
+        "くみしき",
+        "そしょく",
+        "そおり",
+        "そしき"
+      ],
+      "correct": "そしき",
+      "explanation": "組織⁠ is read そしき."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>言<rt>い</rt></ruby>う＿＿、<ruby>健康<rt>けんこう</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+      "options": [
+        "までもなく",
+        "らしからぬ",
+        "にふさわしく",
+        "に<ruby>値<rt>あたい</rt></ruby>して"
+      ],
+      "correct": "までもなく",
+      "explanation": "Needless to say: <ruby>言<rt>い</rt></ruby>うまでもなく."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>らしからぬ<ruby>失敗<rt>しっぱい</rt></ruby>だった。",
+      "options": [
+        "He often makes this mistake.",
+        "It was a mistake quite unlike him.",
+        "He made no mistakes.",
+        "The mistake was typical of him."
+      ],
+      "correct": "It was a mistake quite unlike him.",
+      "explanation": "らしからぬ: unlike."
+    },
+    {
+      "prompt": "Which word means \"to dye\"?",
+      "options": [
+        "<ruby>織<rt>お</rt></ruby>る",
+        "<ruby>改革<rt>かいかく</rt></ruby>する",
+        "<ruby>染<rt>そ</rt></ruby>める",
+        "<ruby>省略<rt>しょうりゃく</rt></ruby>する"
+      ],
+      "correct": "<ruby>染<rt>そ</rt></ruby>める",
+      "explanation": "<ruby>染<rt>そ</rt></ruby>める: to dye."
+    },
+    {
+      "prompt": "Read: その<ruby>行動<rt>こうどう</rt></ruby>は、<ruby>大臣<rt>だいじん</rt></ruby>にふさわしくない。",
+      "options": [
+        "That minister behaves perfectly.",
+        "The minister praised the behaviour.",
+        "Ministers should act like that.",
+        "That behaviour doesn't befit a minister."
+      ],
+      "correct": "That behaviour doesn't befit a minister.",
+      "explanation": "にふさわしくない: not befitting."
+    },
+    {
+      "prompt": "Read: <ruby>寒<rt>さむ</rt></ruby>いので、<ruby>毛布<rt>もうふ</rt></ruby>をもういちまいください。",
+      "options": [
+        "It's cold, so one more blanket, please.",
+        "It's hot, so take a blanket away.",
+        "Please give me a hat.",
+        "I don't need a blanket."
+      ],
+      "correct": "It's cold, so one more blanket, please.",
+      "explanation": "<ruby>毛布<rt>もうふ</rt></ruby>: blanket."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-5-goes-without-saying"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

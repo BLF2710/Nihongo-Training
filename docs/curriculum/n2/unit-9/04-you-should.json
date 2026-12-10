@@ -1,0 +1,505 @@
+{
+  "id": "japanese-n2-unit-9-you-should",
+  "slug": "n2-unit-9-you-should",
+  "unit": "Japanese N2 Unit 9",
+  "unit_number": 9,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "You Should Rest",
+  "title_jp": "〜ことだ・〜ことは ない",
+  "objectives": [
+    "I can give firm advice and say something is not necessary.",
+    "Give advice with V-る / V-ない + ことだ",
+    "Say \"no need to\" with V-る ことはない",
+    "Stress feelings with 〜ことに, and talk about homes, gardens, doors, gates, pillars and floors"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>自宅<rt>じたく</rt></ruby>",
+      "",
+      "one's home"
+    ],
+    [
+      "<ruby>帰宅<rt>きたく</rt></ruby>",
+      "",
+      "going home (+ する)"
+    ],
+    [
+      "<ruby>庭<rt>にわ</rt></ruby>",
+      "",
+      "garden"
+    ],
+    [
+      "<ruby>家庭<rt>かてい</rt></ruby>",
+      "",
+      "household, home"
+    ],
+    [
+      "<ruby>雨戸<rt>あまど</rt></ruby>",
+      "",
+      "storm shutter"
+    ],
+    [
+      "<ruby>門<rt>もん</rt></ruby>",
+      "",
+      "gate"
+    ],
+    [
+      "<ruby>校門<rt>こうもん</rt></ruby>",
+      "",
+      "school gate"
+    ],
+    [
+      "<ruby>柱<rt>はしら</rt></ruby>",
+      "",
+      "pillar, post"
+    ],
+    [
+      "<ruby>電柱<rt>でんちゅう</rt></ruby>",
+      "",
+      "telephone pole"
+    ],
+    [
+      "<ruby>二階<rt>にかい</rt></ruby>",
+      "",
+      "second floor, upstairs"
+    ],
+    [
+      "〜ことだ",
+      "",
+      "you should"
+    ],
+    [
+      "〜ことはない",
+      "",
+      "there's no need to"
+    ],
+    [
+      "〜ことに",
+      "",
+      "(surprisingly, sadly) …"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "自宅",
+      "word_reading": "じたく"
+    },
+    {
+      "word_japanese": "帰宅",
+      "word_reading": "きたく"
+    },
+    {
+      "word_japanese": "庭",
+      "word_reading": "にわ"
+    },
+    {
+      "word_japanese": "家庭",
+      "word_reading": "かてい"
+    },
+    {
+      "word_japanese": "雨戸",
+      "word_reading": "あまど"
+    },
+    {
+      "word_japanese": "門",
+      "word_reading": "もん"
+    },
+    {
+      "word_japanese": "校門",
+      "word_reading": "こうもん"
+    },
+    {
+      "word_japanese": "柱",
+      "word_reading": "はしら"
+    },
+    {
+      "word_japanese": "電柱",
+      "word_reading": "でんちゅう"
+    },
+    {
+      "word_japanese": "二階",
+      "word_reading": "にかい"
+    }
+  ],
+  "concept": {
+    "title": "Firm advice",
+    "text": "V-る / V-ない + ことだ gives direct advice, usually from someone older or more experienced:\n<ruby>上手<rt>じょうず</rt></ruby>になりたければ、<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>することだ。 If you want to improve, practise every day.\n\nV-る + ことはない says \"there's no need to\", often to comfort someone:\nそんなに<ruby>心配<rt>しんぱい</rt></ruby>することはないよ。 There's no need to worry so much.\n\nAdjective / V-た + ことに puts your feeling first:\nおどろいたことに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>家<rt>いえ</rt></ruby>を<ruby>建<rt>た</rt></ruby>てた。 To my surprise, he built the house by himself.",
+    "examples": [
+      "<ruby>風邪<rt>かぜ</rt></ruby>を<ruby>早<rt>はや</rt></ruby>く<ruby>治<rt>なお</rt></ruby>したいなら、よく<ruby>寝<rt>ね</rt></ruby>ることだ。",
+      "<ruby>残念<rt>ざんねん</rt></ruby>なことに、<ruby>雨<rt>あめ</rt></ruby>で<ruby>試合<rt>しあい</rt></ruby>は<ruby>中止<rt>ちゅうし</rt></ruby>になった。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "You should: 〜ことだ",
+      "pattern": "V-る / V-ない + ことだ",
+      "explanation": "Firm advice. Not for people above you.",
+      "examples": [
+        {
+          "japanese": "<ruby>上手<rt>じょうず</rt></ruby>になりたければ、<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>することだ。",
+          "romaji": "",
+          "meaning": "If you want to improve, practise every day."
+        },
+        {
+          "japanese": "<ruby>風邪<rt>かぜ</rt></ruby>を<ruby>早<rt>はや</rt></ruby>く<ruby>治<rt>なお</rt></ruby>したいなら、よく<ruby>寝<rt>ね</rt></ruby>ることだ。",
+          "romaji": "",
+          "meaning": "If you want to get over your cold quickly, get plenty of sleep."
+        },
+        {
+          "japanese": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>は、<ruby>無理<rt>むり</rt></ruby>をしないことだ。",
+          "romaji": "",
+          "meaning": "Don't push yourself before the exam."
+        },
+        {
+          "japanese": "<ruby>道<rt>みち</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からなかったら、<ruby>人<rt>ひと</rt></ruby>に<ruby>聞<rt>き</rt></ruby>くことだ。",
+          "romaji": "",
+          "meaning": "If you don't know the way, ask someone."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "No need to / to my …: 〜ことはない・〜ことに",
+      "pattern": "V-る + ことはない; adj / V-た + ことに",
+      "explanation": "ことはない: reassurance. ことに: your feeling about what follows.",
+      "examples": [
+        {
+          "japanese": "そんなに<ruby>心配<rt>しんぱい</rt></ruby>することはないよ。",
+          "romaji": "",
+          "meaning": "There's no need to worry so much."
+        },
+        {
+          "japanese": "わざわざ<ruby>来<rt>く</rt></ruby>ることはない。<ruby>電話<rt>でんわ</rt></ruby>で<ruby>十分<rt>じゅうぶん</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "There's no need to come all the way. A call is enough."
+        },
+        {
+          "japanese": "おどろいたことに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>家<rt>いえ</rt></ruby>を<ruby>建<rt>た</rt></ruby>てた。",
+          "romaji": "",
+          "meaning": "To my surprise, he built the house by himself."
+        },
+        {
+          "japanese": "<ruby>残念<rt>ざんねん</rt></ruby>なことに、<ruby>雨<rt>あめ</rt></ruby>で<ruby>試合<rt>しあい</rt></ruby>は<ruby>中止<rt>ちゅうし</rt></ruby>になった。",
+          "romaji": "",
+          "meaning": "Sadly, the match was cancelled because of rain."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>今日<rt>きょう</rt></ruby>は<ruby>自宅<rt>じたく</rt></ruby>で<ruby>仕事<rt>しごと</rt></ruby>をしている。",
+      "I'm working from home today."
+    ],
+    [
+      "<ruby>父<rt>ちち</rt></ruby>はいつも<ruby>七時<rt>しちじ</rt></ruby>ごろ<ruby>帰宅<rt>きたく</rt></ruby>する。",
+      "My father always gets home around seven."
+    ],
+    [
+      "<ruby>台風<rt>たいふう</rt></ruby>が<ruby>来<rt>く</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、<ruby>雨戸<rt>あまど</rt></ruby>を<ruby>閉<rt>し</rt></ruby>めた。",
+      "We closed the storm shutters before the typhoon came."
+    ],
+    [
+      "<ruby>校門<rt>こうもん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>で<ruby>友<rt>とも</rt></ruby>だちを<ruby>待<rt>ま</rt></ruby>った。",
+      "I waited for my friend in front of the school gate."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>疲<rt>つか</rt></ruby>れが<ruby>取<rt>と</rt></ruby>れないんだ。",
+      "<ruby>先輩<rt>せんぱい</rt></ruby>",
+      "それなら、<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>ることだね。"
+    ],
+    [
+      "アナ",
+      "<ruby>明日<rt>あした</rt></ruby>のめんせつ、きんちょうします。",
+      "たなか",
+      "そんなに<ruby>心配<rt>しんぱい</rt></ruby>することはないですよ。いつも<ruby>通<rt>どお</rt></ruby>りでだいじょうぶ。"
+    ],
+    [
+      "マイ",
+      "<ruby>台風<rt>たいふう</rt></ruby>、だいじょうぶだった？",
+      "リー",
+      "うん。でもおどろいたことに、<ruby>家<rt>いえ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>の<ruby>電柱<rt>でんちゅう</rt></ruby>が<ruby>倒<rt>たお</rt></ruby>れてたんだ。"
+    ],
+    [
+      "けん",
+      "<ruby>庭<rt>にわ</rt></ruby>のある<ruby>家<rt>いえ</rt></ruby>っていいね。",
+      "ゆき",
+      "うん。でも<ruby>二階<rt>にかい</rt></ruby>の<ruby>掃除<rt>そうじ</rt></ruby>が<ruby>大変<rt>たいへん</rt></ruby>なんだ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "宅",
+      "onyomi": [
+        "タク"
+      ],
+      "kunyomi": [],
+      "meaning_en": "home",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "自宅",
+          "reading": "じたく",
+          "en": "one's home"
+        },
+        {
+          "word": "帰宅",
+          "reading": "きたく",
+          "en": "going home"
+        }
+      ],
+      "mnemonic": "A roof (宀) over where you settle."
+    },
+    {
+      "char": "庭",
+      "onyomi": [
+        "テイ"
+      ],
+      "kunyomi": [
+        "にわ"
+      ],
+      "meaning_en": "garden",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "庭",
+          "reading": "にわ",
+          "en": "garden"
+        },
+        {
+          "word": "家庭",
+          "reading": "かてい",
+          "en": "household"
+        }
+      ],
+      "mnemonic": "A courtyard (廷) under a roof (广)."
+    },
+    {
+      "char": "戸",
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "と"
+      ],
+      "meaning_en": "door",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "戸",
+          "reading": "と",
+          "en": "door"
+        },
+        {
+          "word": "雨戸",
+          "reading": "あまど",
+          "en": "storm shutter"
+        }
+      ],
+      "mnemonic": "One wing of a door."
+    },
+    {
+      "char": "門",
+      "onyomi": [
+        "モン"
+      ],
+      "kunyomi": [
+        "かど",
+        "と"
+      ],
+      "meaning_en": "gate",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "門",
+          "reading": "もん",
+          "en": "gate"
+        },
+        {
+          "word": "校門",
+          "reading": "こうもん",
+          "en": "school gate"
+        }
+      ],
+      "mnemonic": "Two doors (戸) side by side: a gate."
+    },
+    {
+      "char": "柱",
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "はしら"
+      ],
+      "meaning_en": "pillar",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "柱",
+          "reading": "はしら",
+          "en": "pillar"
+        },
+        {
+          "word": "電柱",
+          "reading": "でんちゅう",
+          "en": "telephone pole"
+        }
+      ],
+      "mnemonic": "The main (主) tree (木) holding up the house."
+    },
+    {
+      "char": "階",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "きざはし"
+      ],
+      "meaning_en": "floor, storey",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "二階",
+          "reading": "にかい",
+          "en": "second floor"
+        },
+        {
+          "word": "階",
+          "reading": "かい",
+          "en": "floor"
+        }
+      ],
+      "mnemonic": "Steps up a hill (阝) side by side (皆)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>上手<rt>じょうず</rt></ruby>になりたければ、<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>する＿＿。",
+      "options": [
+        "ことだ",
+        "ものだ",
+        "ことはない",
+        "とか"
+      ],
+      "correct": "ことだ",
+      "explanation": "Advice: ことだ."
+    },
+    {
+      "prompt": "Complete: そんなに<ruby>心配<rt>しんぱい</rt></ruby>する＿＿よ。",
+      "options": [
+        "ことだ",
+        "ことはない",
+        "ものなら",
+        "とのことだ"
+      ],
+      "correct": "ことはない",
+      "explanation": "No need to: ことはない."
+    },
+    {
+      "prompt": "Complete: おどろいた＿＿、<ruby>彼<rt>かれ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>家<rt>いえ</rt></ruby>を<ruby>建<rt>た</rt></ruby>てた。",
+      "options": [
+        "ものの",
+        "とか",
+        "ことに",
+        "ことだ"
+      ],
+      "correct": "ことに",
+      "explanation": "To my surprise: ことに."
+    },
+    {
+      "prompt": "Which word means \"household\"?",
+      "options": [
+        "<ruby>自宅<rt>じたく</rt></ruby>",
+        "<ruby>庭<rt>にわ</rt></ruby>",
+        "<ruby>校門<rt>こうもん</rt></ruby>",
+        "<ruby>家庭<rt>かてい</rt></ruby>"
+      ],
+      "correct": "<ruby>家庭<rt>かてい</rt></ruby>",
+      "explanation": "<ruby>家庭<rt>かてい</rt></ruby>: household."
+    },
+    {
+      "prompt": "How is 帰宅⁠ read?",
+      "options": [
+        "きたく",
+        "かえりたく",
+        "きいえ",
+        "きだく"
+      ],
+      "correct": "きたく",
+      "explanation": "帰宅⁠ is read きたく."
+    },
+    {
+      "prompt": "Review (lesson 3): complete できる＿＿、もう<ruby>一度<rt>いちど</rt></ruby><ruby>若<rt>わか</rt></ruby>くなりたい。",
+      "options": [
+        "ことだ",
+        "ものなら",
+        "ことに",
+        "ことはない"
+      ],
+      "correct": "ものなら",
+      "explanation": "If only I could: ものなら."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: わざわざ<ruby>来<rt>く</rt></ruby>ることはない。<ruby>電話<rt>でんわ</rt></ruby>で<ruby>十分<rt>じゅうぶん</rt></ruby>だ。",
+      "options": [
+        "You must come in person.",
+        "Phone calls aren't allowed.",
+        "No need to come; a call is enough.",
+        "Come, but don't call."
+      ],
+      "correct": "No need to come; a call is enough.",
+      "explanation": "ことはない: no need to."
+    },
+    {
+      "prompt": "Which word means \"telephone pole\"?",
+      "options": [
+        "<ruby>柱<rt>はしら</rt></ruby>",
+        "<ruby>門<rt>もん</rt></ruby>",
+        "<ruby>雨戸<rt>あまど</rt></ruby>",
+        "<ruby>電柱<rt>でんちゅう</rt></ruby>"
+      ],
+      "correct": "<ruby>電柱<rt>でんちゅう</rt></ruby>",
+      "explanation": "<ruby>電柱<rt>でんちゅう</rt></ruby>: telephone pole."
+    },
+    {
+      "prompt": "Read: <ruby>残念<rt>ざんねん</rt></ruby>なことに、<ruby>雨<rt>あめ</rt></ruby>で<ruby>試合<rt>しあい</rt></ruby>は<ruby>中止<rt>ちゅうし</rt></ruby>になった。",
+      "options": [
+        "Sadly, the match was cancelled because of rain.",
+        "Luckily, it didn't rain.",
+        "The match went on in the rain.",
+        "The rain was cancelled."
+      ],
+      "correct": "Sadly, the match was cancelled because of rain.",
+      "explanation": "ことに: (sadly) …"
+    },
+    {
+      "prompt": "Read: <ruby>試験<rt>しけん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>は、<ruby>無理<rt>むり</rt></ruby>をしないことだ。",
+      "options": [
+        "Study as hard as you can before the exam.",
+        "Don't push yourself before the exam.",
+        "There's no exam.",
+        "Push yourself after the exam."
+      ],
+      "correct": "Don't push yourself before the exam.",
+      "explanation": "V-ないことだ: advice not to."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-9-if-only"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

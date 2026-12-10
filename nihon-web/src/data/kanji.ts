@@ -1,5 +1,5 @@
 import catalog from "../../../shared/kanji.json";
-import type { VocabularyItem } from "./japaneseUnit1Reference";
+import type { VocabularyItem } from "./studyReference";
 export const KANJI = catalog.kanji;
 export const KANJI_SOURCE = catalog.source;
 export type Kanji = typeof KANJI[number];

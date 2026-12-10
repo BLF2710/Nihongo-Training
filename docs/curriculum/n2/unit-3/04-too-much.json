@@ -1,0 +1,493 @@
+{
+  "id": "japanese-n2-unit-3-too-much",
+  "slug": "n2-unit-3-too-much",
+  "unit": "Japanese N2 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Out of Worry",
+  "title_jp": "〜あまり",
+  "objectives": [
+    "I can say someone did something out of too much feeling.",
+    "Say \"out of too much\" with N の / V-た あまり",
+    "Say \"so … that\" with あまりの N に",
+    "Talk about the body: nose, hair, back, stomach, blood and skin"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>鼻<rt>はな</rt></ruby>",
+      "",
+      "nose"
+    ],
+    [
+      "<ruby>鼻水<rt>はなみず</rt></ruby>",
+      "",
+      "runny nose"
+    ],
+    [
+      "<ruby>髪<rt>かみ</rt></ruby>",
+      "",
+      "hair (on the head)"
+    ],
+    [
+      "<ruby>背<rt>せ</rt></ruby>",
+      "",
+      "height (<ruby>背<rt>せ</rt></ruby>が<ruby>高<rt>たか</rt></ruby>い: tall)"
+    ],
+    [
+      "<ruby>背中<rt>せなか</rt></ruby>",
+      "",
+      "back (of the body)"
+    ],
+    [
+      "<ruby>胃<rt>い</rt></ruby>",
+      "",
+      "stomach"
+    ],
+    [
+      "<ruby>血<rt>ち</rt></ruby>",
+      "",
+      "blood"
+    ],
+    [
+      "<ruby>出血<rt>しゅっけつ</rt></ruby>",
+      "",
+      "bleeding (+ する: to bleed)"
+    ],
+    [
+      "<ruby>皮<rt>かわ</rt></ruby>",
+      "",
+      "skin, peel"
+    ],
+    [
+      "〜あまり",
+      "",
+      "out of too much"
+    ],
+    [
+      "あまりの〜に",
+      "",
+      "so (extreme) that"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "鼻",
+      "word_reading": "はな"
+    },
+    {
+      "word_japanese": "鼻水",
+      "word_reading": "はなみず"
+    },
+    {
+      "word_japanese": "髪",
+      "word_reading": "かみ"
+    },
+    {
+      "word_japanese": "背",
+      "word_reading": "せ"
+    },
+    {
+      "word_japanese": "背中",
+      "word_reading": "せなか"
+    },
+    {
+      "word_japanese": "胃",
+      "word_reading": "い"
+    },
+    {
+      "word_japanese": "血",
+      "word_reading": "ち"
+    },
+    {
+      "word_japanese": "出血",
+      "word_reading": "しゅっけつ"
+    },
+    {
+      "word_japanese": "皮",
+      "word_reading": "かわ"
+    }
+  ],
+  "concept": {
+    "title": "Too much",
+    "text": "N の あまり or V-た あまり says a feeling or action went so far that it caused something, usually unwanted:\n<ruby>心配<rt>しんぱい</rt></ruby>のあまり、<ruby>夜<rt>よる</rt></ruby>も<ruby>眠<rt>ねむ</rt></ruby>れなかった。 I was so worried I couldn't sleep.\n\nあまりの N に (N is usually an adjective made into a noun, like <ruby>寒<rt>さむ</rt></ruby>さ) says the same about a situation:\nあまりの<ruby>寒<rt>さむ</rt></ruby>さに、<ruby>鼻<rt>はな</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>くなった。 It was so cold my nose went red.",
+    "examples": [
+      "うれしさのあまり、ないてしまった。",
+      "あまりの<ruby>痛<rt>いた</rt></ruby>さに、<ruby>立<rt>た</rt></ruby>てなかった。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Out of too much: 〜あまり",
+      "pattern": "N の / V-た + あまり、〜",
+      "explanation": "The feeling or action went too far. The result is usually not what the person wanted.",
+      "examples": [
+        {
+          "japanese": "<ruby>心配<rt>しんぱい</rt></ruby>のあまり、<ruby>夜<rt>よる</rt></ruby>も<ruby>眠<rt>ねむ</rt></ruby>れなかった。",
+          "romaji": "",
+          "meaning": "I was so worried that I couldn't sleep at night."
+        },
+        {
+          "japanese": "きんちょうのあまり、<ruby>声<rt>こえ</rt></ruby>が<ruby>出<rt>で</rt></ruby>なくなった。",
+          "romaji": "",
+          "meaning": "I was so nervous my voice wouldn't come out."
+        },
+        {
+          "japanese": "うれしさのあまり、ないてしまった。",
+          "romaji": "",
+          "meaning": "I was so happy I cried."
+        },
+        {
+          "japanese": "<ruby>仕事<rt>しごと</rt></ruby>を<ruby>急<rt>いそ</rt></ruby>いだあまり、<ruby>間違<rt>まちが</rt></ruby>いが<ruby>多<rt>おお</rt></ruby>くなった。",
+          "romaji": "",
+          "meaning": "I rushed the work so much that I made a lot of mistakes."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "So … that: あまりの N に",
+      "pattern": "あまりの + N (<ruby>寒<rt>さむ</rt></ruby>さ, <ruby>痛<rt>いた</rt></ruby>さ…) + に、〜",
+      "explanation": "The situation was so extreme that it caused a reaction.",
+      "examples": [
+        {
+          "japanese": "あまりの<ruby>寒<rt>さむ</rt></ruby>さに、<ruby>鼻<rt>はな</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>くなった。",
+          "romaji": "",
+          "meaning": "It was so cold my nose went red."
+        },
+        {
+          "japanese": "あまりの<ruby>痛<rt>いた</rt></ruby>さに、<ruby>背中<rt>せなか</rt></ruby>をのばすこともできなかった。",
+          "romaji": "",
+          "meaning": "It hurt so much I couldn't even straighten my back."
+        },
+        {
+          "japanese": "あまりの<ruby>暑<rt>あつ</rt></ruby>さに、<ruby>食欲<rt>しょくよく</rt></ruby>がなくなった。",
+          "romaji": "",
+          "meaning": "It was so hot I lost my appetite."
+        },
+        {
+          "japanese": "あまりの<ruby>値段<rt>ねだん</rt></ruby>の<ruby>高<rt>たか</rt></ruby>さに、おどろいた。",
+          "romaji": "",
+          "meaning": "I was shocked at how expensive it was."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>風邪<rt>かぜ</rt></ruby>をひいて、<ruby>鼻水<rt>はなみず</rt></ruby>が<ruby>止<rt>と</rt></ruby>まらない。",
+      "I've caught a cold and my nose won't stop running."
+    ],
+    [
+      "<ruby>髪<rt>かみ</rt></ruby>をみじかく<ruby>切<rt>き</rt></ruby>った。",
+      "I had my hair cut short."
+    ],
+    [
+      "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>より<ruby>背<rt>せ</rt></ruby>が<ruby>高<rt>たか</rt></ruby>い。",
+      "My younger brother is taller than me."
+    ],
+    [
+      "りんごは<ruby>皮<rt>かわ</rt></ruby>をむいて<ruby>食<rt>た</rt></ruby>べる。",
+      "I peel apples before eating them."
+    ]
+  ],
+  "dialogue": [
+    [
+      "<ruby>医者<rt>いしゃ</rt></ruby>",
+      "どうしましたか。",
+      "けん",
+      "<ruby>昨日<rt>きのう</rt></ruby>から<ruby>胃<rt>い</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>くて…。<ruby>心配<rt>しんぱい</rt></ruby>のあまり、<ruby>眠<rt>ねむ</rt></ruby>れませんでした。"
+    ],
+    [
+      "アナ",
+      "<ruby>発表<rt>はっぴょう</rt></ruby>、どうでした？",
+      "たなか",
+      "きんちょうのあまり、<ruby>何<rt>なに</rt></ruby>を<ruby>話<rt>はな</rt></ruby>したかおぼえていないんです。"
+    ],
+    [
+      "マイ",
+      "<ruby>指<rt>ゆび</rt></ruby>から<ruby>血<rt>ち</rt></ruby>が<ruby>出<rt>で</rt></ruby>てるよ。",
+      "リー",
+      "あ、やさいの<ruby>皮<rt>かわ</rt></ruby>をむいていて<ruby>切<rt>き</rt></ruby>っちゃった。<ruby>少<rt>すこ</rt></ruby>し<ruby>出血<rt>しゅっけつ</rt></ruby>しただけだよ。"
+    ],
+    [
+      "ゆき",
+      "<ruby>髪<rt>かみ</rt></ruby>、<ruby>切<rt>き</rt></ruby>ったの？",
+      "けん",
+      "うん。あまりの<ruby>暑<rt>あつ</rt></ruby>さに、みじかくしたんだ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "鼻",
+      "onyomi": [
+        "ビ"
+      ],
+      "kunyomi": [
+        "はな"
+      ],
+      "meaning_en": "nose",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "鼻",
+          "reading": "はな",
+          "en": "nose"
+        },
+        {
+          "word": "鼻水",
+          "reading": "はなみず",
+          "en": "runny nose"
+        }
+      ],
+      "mnemonic": "Your own (自) face above a bowl: the nose."
+    },
+    {
+      "char": "髪",
+      "onyomi": [
+        "ハツ"
+      ],
+      "kunyomi": [
+        "かみ"
+      ],
+      "meaning_en": "hair",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "髪",
+          "reading": "かみ",
+          "en": "hair"
+        },
+        {
+          "word": "髪型",
+          "reading": "かみがた",
+          "en": "hairstyle"
+        }
+      ],
+      "mnemonic": "Long (長-like) strands (彡) on the head."
+    },
+    {
+      "char": "背",
+      "onyomi": [
+        "ハイ"
+      ],
+      "kunyomi": [
+        "せ",
+        "せい",
+        "そむ.く",
+        "そむ.ける"
+      ],
+      "meaning_en": "back; height",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "背中",
+          "reading": "せなか",
+          "en": "back"
+        },
+        {
+          "word": "背",
+          "reading": "せ",
+          "en": "height"
+        }
+      ],
+      "mnemonic": "Two people back to back (北) above the body (月)."
+    },
+    {
+      "char": "胃",
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "stomach",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "胃",
+          "reading": "い",
+          "en": "stomach"
+        },
+        {
+          "word": "胃薬",
+          "reading": "いぐすり",
+          "en": "stomach medicine"
+        }
+      ],
+      "mnemonic": "A field (田) of food inside the body (月)."
+    },
+    {
+      "char": "血",
+      "onyomi": [
+        "ケツ"
+      ],
+      "kunyomi": [
+        "ち"
+      ],
+      "meaning_en": "blood",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "血",
+          "reading": "ち",
+          "en": "blood"
+        },
+        {
+          "word": "出血",
+          "reading": "しゅっけつ",
+          "en": "bleeding"
+        }
+      ],
+      "mnemonic": "A drop falling into a dish (皿)."
+    },
+    {
+      "char": "皮",
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "かわ"
+      ],
+      "meaning_en": "skin",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "皮",
+          "reading": "かわ",
+          "en": "skin, peel"
+        },
+        {
+          "word": "皮肉",
+          "reading": "ひにく",
+          "en": "irony"
+        }
+      ],
+      "mnemonic": "A hand (又) pulling the skin off a hide."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>心配<rt>しんぱい</rt></ruby>の＿＿、<ruby>夜<rt>よる</rt></ruby>も<ruby>眠<rt>ねむ</rt></ruby>れなかった。",
+      "options": [
+        "あまり",
+        "ばかり",
+        "だけ",
+        "<ruby>以上<rt>いじょう</rt></ruby>"
+      ],
+      "correct": "あまり",
+      "explanation": "Out of too much: N の あまり."
+    },
+    {
+      "prompt": "Complete: ＿＿<ruby>寒<rt>さむ</rt></ruby>さに、<ruby>鼻<rt>はな</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>くなった。",
+      "options": [
+        "あまりに",
+        "あまりの",
+        "あまり",
+        "あまりで"
+      ],
+      "correct": "あまりの",
+      "explanation": "So cold that: あまりの N に."
+    },
+    {
+      "prompt": "What does うれしさのあまり、ないてしまった mean?",
+      "options": [
+        "I cried because I was sad.",
+        "I was not very happy.",
+        "I was so happy I cried.",
+        "I was happy that I didn't cry."
+      ],
+      "correct": "I was so happy I cried.",
+      "explanation": "あまり: out of too much (joy)."
+    },
+    {
+      "prompt": "Which word means \"back (of the body)\"?",
+      "options": [
+        "<ruby>胃<rt>い</rt></ruby>",
+        "<ruby>鼻<rt>はな</rt></ruby>",
+        "<ruby>髪<rt>かみ</rt></ruby>",
+        "<ruby>背中<rt>せなか</rt></ruby>"
+      ],
+      "correct": "<ruby>背中<rt>せなか</rt></ruby>",
+      "explanation": "<ruby>背中<rt>せなか</rt></ruby>: back."
+    },
+    {
+      "prompt": "How is 出血⁠ read?",
+      "options": [
+        "しゅっけつ",
+        "しゅつち",
+        "でけつ",
+        "しゅっち"
+      ],
+      "correct": "しゅっけつ",
+      "explanation": "出血⁠ is read しゅっけつ."
+    },
+    {
+      "prompt": "Review (lesson 3): complete さすがプロ＿＿、<ruby>上手<rt>じょうず</rt></ruby>だ。",
+      "options": [
+        "あまり",
+        "だけあって",
+        "ばかりに",
+        "<ruby>以上<rt>いじょう</rt></ruby>"
+      ],
+      "correct": "だけあって",
+      "explanation": "As expected: だけあって."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>仕事<rt>しごと</rt></ruby>を<ruby>急<rt>いそ</rt></ruby>いだあまり、<ruby>間違<rt>まちが</rt></ruby>いが<ruby>多<rt>おお</rt></ruby>くなった。",
+      "options": [
+        "Working slowly led to mistakes.",
+        "I made no mistakes because I hurried.",
+        "Rushing too much led to many mistakes.",
+        "I didn't have enough work."
+      ],
+      "correct": "Rushing too much led to many mistakes.",
+      "explanation": "V-た あまり: too much."
+    },
+    {
+      "prompt": "Which word means \"stomach\"?",
+      "options": [
+        "<ruby>血<rt>ち</rt></ruby>",
+        "<ruby>皮<rt>かわ</rt></ruby>",
+        "<ruby>背<rt>せ</rt></ruby>",
+        "<ruby>胃<rt>い</rt></ruby>"
+      ],
+      "correct": "<ruby>胃<rt>い</rt></ruby>",
+      "explanation": "<ruby>胃<rt>い</rt></ruby>: stomach."
+    },
+    {
+      "prompt": "Read: <ruby>弟<rt>おとうと</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>より<ruby>背<rt>せ</rt></ruby>が<ruby>高<rt>たか</rt></ruby>い。",
+      "options": [
+        "My younger brother is taller than me.",
+        "My younger brother is older than me.",
+        "My back hurts more than my brother's.",
+        "My brother is shorter than me."
+      ],
+      "correct": "My younger brother is taller than me.",
+      "explanation": "<ruby>背<rt>せ</rt></ruby>が<ruby>高<rt>たか</rt></ruby>い: tall."
+    },
+    {
+      "prompt": "Choose the natural sentence.",
+      "options": [
+        "あまりの<ruby>痛<rt>いた</rt></ruby>さに、<ruby>元気<rt>げんき</rt></ruby>に<ruby>走<rt>はし</rt></ruby>った。",
+        "あまりの<ruby>痛<rt>いた</rt></ruby>さに、<ruby>立<rt>た</rt></ruby>てなかった。",
+        "<ruby>痛<rt>いた</rt></ruby>いあまりの、<ruby>立<rt>た</rt></ruby>てなかった。",
+        "あまりの<ruby>痛<rt>いた</rt></ruby>いに、<ruby>立<rt>た</rt></ruby>てなかった。"
+      ],
+      "correct": "あまりの<ruby>痛<rt>いた</rt></ruby>さに、<ruby>立<rt>た</rt></ruby>てなかった。",
+      "explanation": "あまりの + noun (<ruby>痛<rt>いた</rt></ruby>さ) + に."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-3-as-expected"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

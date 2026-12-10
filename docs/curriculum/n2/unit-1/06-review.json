@@ -1,0 +1,293 @@
+{
+  "id": "japanese-n2-unit-1-review",
+  "slug": "n2-unit-1-review",
+  "unit": "Japanese N2 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 1 Review",
+  "title_jp": "ユニット1の ふくしゅう",
+  "objectives": [
+    "I can describe how things change over time and what set them off.",
+    "Choose between しだい, かと<ruby>思<rt>おも</rt></ruby>うと, につれて, <ruby>一方<rt>いっぽう</rt></ruby>だ and きっかけ",
+    "Read a short news item about a changing town"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>祖父<rt>そふ</rt></ruby>",
+      "",
+      "(my) grandfather"
+    ],
+    [
+      "<ruby>孫<rt>まご</rt></ruby>",
+      "",
+      "grandchild"
+    ],
+    [
+      "<ruby>変化<rt>へんか</rt></ruby>",
+      "",
+      "change (+ する: to change)"
+    ],
+    [
+      "<ruby>流行<rt>りゅうこう</rt></ruby>",
+      "",
+      "fashion, trend (+ する: to be in fashion)"
+    ],
+    [
+      "<ruby>仲間<rt>なかま</rt></ruby>",
+      "",
+      "friend, companion, teammate"
+    ],
+    [
+      "<ruby>自信<rt>じしん</rt></ruby>",
+      "",
+      "confidence"
+    ],
+    [
+      "<ruby>生活<rt>せいかつ</rt></ruby>",
+      "",
+      "life, daily life"
+    ],
+    [
+      "<ruby>満足<rt>まんぞく</rt></ruby>",
+      "",
+      "satisfaction (+ する: to be satisfied)"
+    ],
+    [
+      "<ruby>非常<rt>ひじょう</rt></ruby>に",
+      "",
+      "extremely"
+    ],
+    [
+      "きっかけ",
+      "",
+      "trigger, opportunity, start"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 1 together",
+    "text": "Five ways to talk about change and timing:\n・しだい: as soon as (a plan)\n・かと<ruby>思<rt>おも</rt></ruby>うと: no sooner than (something you saw)\n・につれて / とともに: as one thing changes, so does another\n・<ruby>一方<rt>いっぽう</rt></ruby>だ / つつある: keeps getting more so / is changing now\n・をきっかけに / をさかいに: what started it / from that point on",
+    "examples": [
+      "<ruby>結果<rt>けっか</rt></ruby>が<ruby>出<rt>で</rt></ruby>しだい、お<ruby>知<rt>し</rt></ruby>らせします。",
+      "<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるにつれて、<ruby>町<rt>まち</rt></ruby>は<ruby>変化<rt>へんか</rt></ruby>した。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>孫<rt>まご</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれたのをきっかけに、たばこをやめた。",
+      "My grandfather gave up smoking when his grandchild was born."
+    ],
+    [
+      "<ruby>流行<rt>りゅうこう</rt></ruby>は<ruby>変化<rt>へんか</rt></ruby>する<ruby>一方<rt>いっぽう</rt></ruby>だ。",
+      "Fashions just keep changing."
+    ],
+    [
+      "<ruby>仲間<rt>なかま</rt></ruby>とともに<ruby>練習<rt>れんしゅう</rt></ruby>するにつれて、<ruby>自信<rt>じしん</rt></ruby>がついてきた。",
+      "Practising with my teammates, I gained confidence."
+    ],
+    [
+      "<ruby>今<rt>いま</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>には<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>満足<rt>まんぞく</rt></ruby>しています。",
+      "I am extremely happy with my life now."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "この<ruby>町<rt>まち</rt></ruby>、ずいぶん<ruby>変<rt>か</rt></ruby>わったね。",
+      "ゆき",
+      "うん。<ruby>駅<rt>えき</rt></ruby>ができたのをきっかけに、<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える<ruby>一方<rt>いっぽう</rt></ruby>なんだ。"
+    ],
+    [
+      "アナ",
+      "<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>、もう<ruby>出<rt>で</rt></ruby>た？",
+      "リー",
+      "まだ。<ruby>分<rt>わ</rt></ruby>かりしだい、れんらくするね。"
+    ],
+    [
+      "マイ",
+      "<ruby>空<rt>そら</rt></ruby>、<ruby>暗<rt>くら</rt></ruby>くなってきたね。",
+      "けん",
+      "あ、<ruby>暗<rt>くら</rt></ruby>くなったかと<ruby>思<rt>おも</rt></ruby>ったら、もう<ruby>降<rt>ふ</rt></ruby>ってきた。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Local news",
+    "text_jp": "やまだ<ruby>町<rt>まち</rt></ruby>では、<ruby>十年前<rt>じゅうねんまえ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>駅<rt>えき</rt></ruby>ができたのをきっかけに、<ruby>生活<rt>せいかつ</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>変化<rt>へんか</rt></ruby>しました。\n<ruby>駅<rt>えき</rt></ruby>ができた<ruby>年<rt>とし</rt></ruby>をさかいに、<ruby>若<rt>わか</rt></ruby>い<ruby>家族<rt>かぞく</rt></ruby>が<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>してくるようになりました。<ruby>人口<rt>じんこう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるにつれて、<ruby>店<rt>みせ</rt></ruby>や<ruby>学校<rt>がっこう</rt></ruby>も<ruby>増<rt>ふ</rt></ruby>えました。\n<ruby>一方<rt>いっぽう</rt></ruby>、むかしからの<ruby>住民<rt>じゅうみん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には「<ruby>町<rt>まち</rt></ruby>がさわがしくなる<ruby>一方<rt>いっぽう</rt></ruby>だ」という<ruby>声<rt>こえ</rt></ruby>もあります。<ruby>町<rt>まち</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>新<rt>あたら</rt></ruby>しい<ruby>住民<rt>じゅうみん</rt></ruby>と<ruby>古<rt>ふる</rt></ruby>い<ruby>住民<rt>じゅうみん</rt></ruby>が<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>できる<ruby>祭<rt>まつ</rt></ruby>りを<ruby>計画<rt>けいかく</rt></ruby>しつつあります。",
+    "en_translation": "In Yamada Town, the opening of a new station ten years ago brought big changes to daily life.\nFrom the year the station opened, young families began to move in. As the population grew, so did the number of shops and schools.\nOn the other hand, some long-time residents say \"the town just keeps getting noisier\". The town is now planning a festival that new and old residents can take part in together.",
+    "questions": [
+      {
+        "prompt": "What started the changes in Yamada Town?",
+        "options": [
+          "A new school opened.",
+          "A new station opened.",
+          "A festival was held.",
+          "Young families left."
+        ],
+        "correct": "A new station opened.",
+        "explanation": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>駅<rt>えき</rt></ruby>ができたのをきっかけに。"
+      },
+      {
+        "prompt": "What happened as the population grew?",
+        "options": [
+          "The station closed.",
+          "Old residents moved away.",
+          "Shops and schools increased.",
+          "The festival was cancelled."
+        ],
+        "correct": "Shops and schools increased.",
+        "explanation": "<ruby>人口<rt>じんこう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるにつれて、<ruby>店<rt>みせ</rt></ruby>や<ruby>学校<rt>がっこう</rt></ruby>も<ruby>増<rt>ふ</rt></ruby>えました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "All the long-time residents are happy with the changes.",
+        "answer": "false",
+        "explanation": "「<ruby>町<rt>まち</rt></ruby>がさわがしくなる<ruby>一方<rt>いっぽう</rt></ruby>だ」という<ruby>声<rt>こえ</rt></ruby>もあります。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>駅<rt>えき</rt></ruby>ができた<ruby>年<rt>とし</rt></ruby>を___に、<ruby>若<rt>わか</rt></ruby>い<ruby>家族<rt>かぞく</rt></ruby>が<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>してくるようになりました。",
+        "answers": [
+          "さかい"
+        ],
+        "explanation": "をさかいに: from that year on."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the events in order.",
+        "steps": [
+          "A new station opened",
+          "Young families moved in",
+          "Shops and schools increased",
+          "The town began planning a festival"
+        ],
+        "explanation": "<ruby>駅<rt>えき</rt></ruby> → <ruby>若<rt>わか</rt></ruby>い<ruby>家族<rt>かぞく</rt></ruby> → <ruby>店<rt>みせ</rt></ruby>や<ruby>学校<rt>がっこう</rt></ruby> → <ruby>祭<rt>まつ</rt></ruby>り."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: じゅんびができ＿＿、<ruby>始<rt>はじ</rt></ruby>めます。",
+      "options": [
+        "<ruby>一方<rt>いっぽう</rt></ruby>",
+        "かと<ruby>思<rt>おも</rt></ruby>うと",
+        "しだい",
+        "につれて"
+      ],
+      "correct": "しだい",
+      "explanation": "A plan, as soon as: しだい."
+    },
+    {
+      "prompt": "Complete: <ruby>空<rt>そら</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>くなった＿＿、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ってきた。",
+      "options": [
+        "しだい",
+        "<ruby>一方<rt>いっぽう</rt></ruby>で",
+        "をさかいに",
+        "かと<ruby>思<rt>おも</rt></ruby>ったら"
+      ],
+      "correct": "かと<ruby>思<rt>おも</rt></ruby>ったら",
+      "explanation": "Something seen happening fast: かと<ruby>思<rt>おも</rt></ruby>ったら."
+    },
+    {
+      "prompt": "Complete: <ruby>年<rt>とし</rt></ruby>をとる＿＿、<ruby>好<rt>この</rt></ruby>みも<ruby>変<rt>か</rt></ruby>わる。",
+      "options": [
+        "につれて",
+        "しだい",
+        "きっかけで",
+        "が<ruby>早<rt>はや</rt></ruby>いか"
+      ],
+      "correct": "につれて",
+      "explanation": "Gradual change: につれて."
+    },
+    {
+      "prompt": "Complete: <ruby>町<rt>まち</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は<ruby>減<rt>へ</rt></ruby>る＿＿だ。",
+      "options": [
+        "しだい",
+        "<ruby>一方<rt>いっぽう</rt></ruby>",
+        "さかい",
+        "とも"
+      ],
+      "correct": "<ruby>一方<rt>いっぽう</rt></ruby>",
+      "explanation": "Keeps falling: <ruby>一方<rt>いっぽう</rt></ruby>だ."
+    },
+    {
+      "prompt": "Complete: <ruby>入院<rt>にゅういん</rt></ruby>を＿＿に、たばこをやめた。",
+      "options": [
+        "<ruby>一方<rt>いっぽう</rt></ruby>",
+        "しだい",
+        "きっかけ",
+        "つれ"
+      ],
+      "correct": "きっかけ",
+      "explanation": "The trigger: きっかけ."
+    },
+    {
+      "prompt": "Which word means \"confidence\"?",
+      "options": [
+        "<ruby>仲間<rt>なかま</rt></ruby>",
+        "<ruby>変化<rt>へんか</rt></ruby>",
+        "<ruby>満足<rt>まんぞく</rt></ruby>",
+        "<ruby>自信<rt>じしん</rt></ruby>"
+      ],
+      "correct": "<ruby>自信<rt>じしん</rt></ruby>",
+      "explanation": "<ruby>自信<rt>じしん</rt></ruby>: confidence."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which sentence is wrong?",
+      "options": [
+        "<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きしだい、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+        "<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きしだい、<ruby>電話<rt>でんわ</rt></ruby>します。",
+        "<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたとたん、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+        "<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたかと<ruby>思<rt>おも</rt></ruby>うと、<ruby>彼<rt>かれ</rt></ruby>はまた<ruby>出<rt>で</rt></ruby>て<ruby>行<rt>い</rt></ruby>った。"
+      ],
+      "correct": "<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きしだい、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+      "explanation": "しだい is not for past events."
+    },
+    {
+      "prompt": "Which is the most formal?",
+      "options": [
+        "<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えて、<ruby>家<rt>いえ</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないよね。",
+        "<ruby>人口<rt>じんこう</rt></ruby>の<ruby>増加<rt>ぞうか</rt></ruby>にともない、じゅうたくが<ruby>不足<rt>ふそく</rt></ruby>しつつある。",
+        "<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたら、<ruby>家<rt>いえ</rt></ruby>が<ruby>足<rt>た</rt></ruby>りなくなるかも。",
+        "<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたかと<ruby>思<rt>おも</rt></ruby>ったら、<ruby>家<rt>いえ</rt></ruby>がない。"
+      ],
+      "correct": "<ruby>人口<rt>じんこう</rt></ruby>の<ruby>増加<rt>ぞうか</rt></ruby>にともない、じゅうたくが<ruby>不足<rt>ふそく</rt></ruby>しつつある。",
+      "explanation": "にともない and つつある are written style."
+    },
+    {
+      "prompt": "Read: <ruby>祖父<rt>そふ</rt></ruby>は<ruby>孫<rt>まご</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれたのをきっかけに、たばこをやめた。 Why did he stop smoking?",
+      "options": [
+        "He fell ill.",
+        "Cigarettes became expensive.",
+        "His grandchild was born.",
+        "His doctor told him to."
+      ],
+      "correct": "His grandchild was born.",
+      "explanation": "きっかけ: the trigger."
+    },
+    {
+      "prompt": "Which word means \"fashion, trend\"?",
+      "options": [
+        "<ruby>変化<rt>へんか</rt></ruby>",
+        "<ruby>生活<rt>せいかつ</rt></ruby>",
+        "<ruby>仲間<rt>なかま</rt></ruby>",
+        "<ruby>流行<rt>りゅうこう</rt></ruby>"
+      ],
+      "correct": "<ruby>流行<rt>りゅうこう</rt></ruby>",
+      "explanation": "<ruby>流行<rt>りゅうこう</rt></ruby>: fashion."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-1-as-soon-as",
+    "japanese-n2-unit-1-no-sooner",
+    "japanese-n2-unit-1-along-with",
+    "japanese-n2-unit-1-more-and-more",
+    "japanese-n2-unit-1-turning-point"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

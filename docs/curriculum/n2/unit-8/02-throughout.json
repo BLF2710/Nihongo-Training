@@ -1,0 +1,502 @@
+{
+  "id": "japanese-n2-unit-8-throughout",
+  "slug": "n2-unit-8-throughout",
+  "unit": "Japanese N2 Unit 8",
+  "unit_number": 8,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Across the Whole Region",
+  "title_jp": "〜に わたって",
+  "objectives": [
+    "I can say how long or how widely something lasts or spreads.",
+    "Say \"over, throughout\" with N にわたって",
+    "Say \"from … to\" with N から N にかけて",
+    "Talk about prefectures, wards, regions, the centre and surroundings"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>県<rt>けん</rt></ruby>",
+      "",
+      "prefecture"
+    ],
+    [
+      "<ruby>県内<rt>けんない</rt></ruby>",
+      "",
+      "within the prefecture"
+    ],
+    [
+      "<ruby>区役所<rt>くやくしょ</rt></ruby>",
+      "",
+      "ward office"
+    ],
+    [
+      "<ruby>地区<rt>ちく</rt></ruby>",
+      "",
+      "district"
+    ],
+    [
+      "<ruby>九州<rt>きゅうしゅう</rt></ruby>",
+      "",
+      "Kyushu"
+    ],
+    [
+      "<ruby>本州<rt>ほんしゅう</rt></ruby>",
+      "",
+      "Honshu"
+    ],
+    [
+      "<ruby>中央<rt>ちゅうおう</rt></ruby>",
+      "",
+      "centre"
+    ],
+    [
+      "この<ruby>辺<rt>へん</rt></ruby>",
+      "",
+      "around here"
+    ],
+    [
+      "<ruby>周<rt>まわ</rt></ruby>り",
+      "",
+      "surroundings, around"
+    ],
+    [
+      "<ruby>一周<rt>いっしゅう</rt></ruby>",
+      "",
+      "one lap, a trip around (+ する)"
+    ],
+    [
+      "〜にわたって",
+      "",
+      "over, throughout"
+    ],
+    [
+      "〜から〜にかけて",
+      "",
+      "from … to"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "県",
+      "word_reading": "けん"
+    },
+    {
+      "word_japanese": "県内",
+      "word_reading": "けんない"
+    },
+    {
+      "word_japanese": "区役所",
+      "word_reading": "くやくしょ"
+    },
+    {
+      "word_japanese": "地区",
+      "word_reading": "ちく"
+    },
+    {
+      "word_japanese": "九州",
+      "word_reading": "きゅうしゅう"
+    },
+    {
+      "word_japanese": "本州",
+      "word_reading": "ほんしゅう"
+    },
+    {
+      "word_japanese": "中央",
+      "word_reading": "ちゅうおう"
+    },
+    {
+      "word_japanese": "この辺",
+      "word_reading": "このへん"
+    },
+    {
+      "word_japanese": "周り",
+      "word_reading": "まわり"
+    },
+    {
+      "word_japanese": "一周",
+      "word_reading": "いっしゅう"
+    }
+  ],
+  "concept": {
+    "title": "Across time and space",
+    "text": "N にわたって says something covers the whole of a period, distance or range:\n<ruby>三日間<rt>みっかかん</rt></ruby>にわたって、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われた。 The conference ran over three days.\nN is usually a number or a range: <ruby>十年<rt>じゅうねん</rt></ruby>, <ruby>全国<rt>ぜんこく</rt></ruby>, <ruby>広<rt>ひろ</rt></ruby>いはんい.\nBefore a noun: にわたる N.\n\nN から N にかけて gives a looser start and end, often for weather:\n<ruby>関東<rt>かんとう</rt></ruby>から<ruby>九州<rt>きゅうしゅう</rt></ruby>にかけて、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る。",
+    "examples": [
+      "<ruby>十年<rt>じゅうねん</rt></ruby>にわたる<ruby>研究<rt>けんきゅう</rt></ruby>が<ruby>完成<rt>かんせい</rt></ruby>した。",
+      "<ruby>今夜<rt>こんや</rt></ruby>から<ruby>明日<rt>あした</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>にかけて、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Over, throughout: 〜にわたって",
+      "pattern": "N (period / place / range) + にわたって / にわたる N",
+      "explanation": "Emphasises how long or how wide.",
+      "examples": [
+        {
+          "japanese": "<ruby>三日間<rt>みっかかん</rt></ruby>にわたって、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われた。",
+          "romaji": "",
+          "meaning": "The conference was held over three days."
+        },
+        {
+          "japanese": "<ruby>十年<rt>じゅうねん</rt></ruby>にわたる<ruby>研究<rt>けんきゅう</rt></ruby>が<ruby>完成<rt>かんせい</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "Ten years of research has been completed."
+        },
+        {
+          "japanese": "<ruby>台風<rt>たいふう</rt></ruby>で、<ruby>県内<rt>けんない</rt></ruby>の<ruby>広<rt>ひろ</rt></ruby>いはんいにわたって<ruby>停電<rt>ていでん</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "Because of the typhoon, power went out across a wide area of the prefecture."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>五時間<rt>ごじかん</rt></ruby>にわたって<ruby>話<rt>はな</rt></ruby>し<ruby>続<rt>つづ</rt></ruby>けた。",
+          "romaji": "",
+          "meaning": "He kept talking for five hours."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "From … to: 〜から〜にかけて",
+      "pattern": "N から N にかけて",
+      "explanation": "A rough start and end in time or space.",
+      "examples": [
+        {
+          "japanese": "<ruby>関東<rt>かんとう</rt></ruby>から<ruby>九州<rt>きゅうしゅう</rt></ruby>にかけて、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るでしょう。",
+          "romaji": "",
+          "meaning": "It will rain from Kanto to Kyushu."
+        },
+        {
+          "japanese": "<ruby>今夜<rt>こんや</rt></ruby>から<ruby>明日<rt>あした</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>にかけて、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る。",
+          "romaji": "",
+          "meaning": "Snow will fall from tonight until tomorrow morning."
+        },
+        {
+          "japanese": "<ruby>三月<rt>さんがつ</rt></ruby>から<ruby>五月<rt>ごがつ</rt></ruby>にかけて、<ruby>花<rt>はな</rt></ruby>がきれいだ。",
+          "romaji": "",
+          "meaning": "The flowers are lovely from March to May."
+        },
+        {
+          "japanese": "<ruby>駅<rt>えき</rt></ruby>の<ruby>周<rt>まわ</rt></ruby>りから<ruby>中央<rt>ちゅうおう</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>にかけて、<ruby>店<rt>みせ</rt></ruby>がならんでいる。",
+          "romaji": "",
+          "meaning": "Shops line the way from around the station to Central Park."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>したので、<ruby>区役所<rt>くやくしょ</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+      "I moved, so I went to the ward office."
+    ],
+    [
+      "この<ruby>地区<rt>ちく</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かで<ruby>住<rt>す</rt></ruby>みやすい。",
+      "This district is quiet and easy to live in."
+    ],
+    [
+      "この<ruby>辺<rt>へん</rt></ruby>においしいラーメン<ruby>屋<rt>や</rt></ruby>はありますか。",
+      "Is there a good ramen place around here?"
+    ],
+    [
+      "<ruby>自転車<rt>じてんしゃ</rt></ruby>でみずうみを<ruby>一周<rt>いっしゅう</rt></ruby>した。",
+      "I cycled all the way around the lake."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>明日<rt>あした</rt></ruby>の<ruby>天気<rt>てんき</rt></ruby>、どう？",
+      "ゆき",
+      "<ruby>九州<rt>きゅうしゅう</rt></ruby>から<ruby>本州<rt>ほんしゅう</rt></ruby>にかけて、<ruby>大雨<rt>おおあめ</rt></ruby>だって。"
+    ],
+    [
+      "アナ",
+      "このお<ruby>祭<rt>まつ</rt></ruby>りは<ruby>何日間<rt>なんにちかん</rt></ruby>ですか。",
+      "たなか",
+      "<ruby>一週間<rt>いっしゅうかん</rt></ruby>にわたって、<ruby>町<rt>まち</rt></ruby>の<ruby>中央<rt>ちゅうおう</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われます。"
+    ],
+    [
+      "マイ",
+      "この<ruby>辺<rt>へん</rt></ruby>、<ruby>昔<rt>むかし</rt></ruby>は<ruby>何<rt>なに</rt></ruby>があったの？",
+      "リー",
+      "この<ruby>地区<rt>ちく</rt></ruby>は、<ruby>百年<rt>ひゃくねん</rt></ruby>にわたって<ruby>港<rt>みなと</rt></ruby>の<ruby>町<rt>まち</rt></ruby>だったんだよ。"
+    ],
+    [
+      "けん",
+      "<ruby>県内<rt>けんない</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きいみずうみ、<ruby>一周<rt>いっしゅう</rt></ruby>したことある？",
+      "ゆき",
+      "あるよ。<ruby>周<rt>まわ</rt></ruby>りの<ruby>道<rt>みち</rt></ruby>を<ruby>自転車<rt>じてんしゃ</rt></ruby>で<ruby>三時間<rt>さんじかん</rt></ruby>かかった。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "県",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "か.ける"
+      ],
+      "meaning_en": "prefecture",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "県",
+          "reading": "けん",
+          "en": "prefecture"
+        },
+        {
+          "word": "県内",
+          "reading": "けんない",
+          "en": "within the prefecture"
+        }
+      ],
+      "mnemonic": "A head hung upside down on a post: a district's mark."
+    },
+    {
+      "char": "区",
+      "onyomi": [
+        "ク",
+        "オウ",
+        "コウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "ward, district",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "区役所",
+          "reading": "くやくしょ",
+          "en": "ward office"
+        },
+        {
+          "word": "地区",
+          "reading": "ちく",
+          "en": "district"
+        }
+      ],
+      "mnemonic": "A box (匚) with things sorted (㐅) inside."
+    },
+    {
+      "char": "州",
+      "onyomi": [
+        "シュウ",
+        "ス"
+      ],
+      "kunyomi": [
+        "す"
+      ],
+      "meaning_en": "state, province",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "九州",
+          "reading": "きゅうしゅう",
+          "en": "Kyushu"
+        },
+        {
+          "word": "本州",
+          "reading": "ほんしゅう",
+          "en": "Honshu"
+        }
+      ],
+      "mnemonic": "Islands between the lines of a river."
+    },
+    {
+      "char": "央",
+      "onyomi": [
+        "オウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "centre",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "中央",
+          "reading": "ちゅうおう",
+          "en": "centre"
+        },
+        {
+          "word": "中央線",
+          "reading": "ちゅうおうせん",
+          "en": "Chuo line"
+        }
+      ],
+      "mnemonic": "A person standing in the middle of a frame."
+    },
+    {
+      "char": "辺",
+      "onyomi": [
+        "ヘン"
+      ],
+      "kunyomi": [
+        "あた.り",
+        "ほと.り",
+        "-べ"
+      ],
+      "meaning_en": "area, side",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "この辺",
+          "reading": "このへん",
+          "en": "around here"
+        },
+        {
+          "word": "周辺",
+          "reading": "しゅうへん",
+          "en": "surroundings"
+        }
+      ],
+      "mnemonic": "Moving (辶) to the edge, cut off by a blade (刀)."
+    },
+    {
+      "char": "周",
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "まわ.り"
+      ],
+      "meaning_en": "around, circuit",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "周り",
+          "reading": "まわり",
+          "en": "surroundings"
+        },
+        {
+          "word": "一周",
+          "reading": "いっしゅう",
+          "en": "one lap"
+        }
+      ],
+      "mnemonic": "A field enclosed on every side."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>三日間<rt>みっかかん</rt></ruby>に＿＿、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われた。",
+      "options": [
+        "かけては",
+        "めぐって",
+        "わたって",
+        "<ruby>反<rt>はん</rt></ruby>して"
+      ],
+      "correct": "わたって",
+      "explanation": "Over a period: にわたって."
+    },
+    {
+      "prompt": "Complete: <ruby>関東<rt>かんとう</rt></ruby>から<ruby>九州<rt>きゅうしゅう</rt></ruby>に＿＿、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る。",
+      "options": [
+        "わたって",
+        "めぐって",
+        "とって",
+        "かけて"
+      ],
+      "correct": "かけて",
+      "explanation": "From … to: から〜にかけて."
+    },
+    {
+      "prompt": "Which fits <ruby>十年<rt>じゅうねん</rt></ruby>に＿＿<ruby>研究<rt>けんきゅう</rt></ruby>?",
+      "options": [
+        "わたる",
+        "わたって",
+        "かけては",
+        "めぐって"
+      ],
+      "correct": "わたる",
+      "explanation": "Before a noun: にわたる N."
+    },
+    {
+      "prompt": "Which word means \"district\"?",
+      "options": [
+        "<ruby>県<rt>けん</rt></ruby>",
+        "<ruby>地区<rt>ちく</rt></ruby>",
+        "<ruby>中央<rt>ちゅうおう</rt></ruby>",
+        "<ruby>一周<rt>いっしゅう</rt></ruby>"
+      ],
+      "correct": "<ruby>地区<rt>ちく</rt></ruby>",
+      "explanation": "<ruby>地区<rt>ちく</rt></ruby>: district."
+    },
+    {
+      "prompt": "How is 区役所⁠ read?",
+      "options": [
+        "くえきしょ",
+        "くやくじょ",
+        "くやくしょ",
+        "くやくどころ"
+      ],
+      "correct": "くやくしょ",
+      "explanation": "区役所⁠ is read くやくしょ."
+    },
+    {
+      "prompt": "Review (lesson 1): complete <ruby>予算<rt>よさん</rt></ruby>を＿＿、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>長引<rt>ながび</rt></ruby>いた。",
+      "options": [
+        "わたって",
+        "かけて",
+        "もとより",
+        "めぐって"
+      ],
+      "correct": "めぐって",
+      "explanation": "Over an issue: をめぐって."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>は<ruby>五時間<rt>ごじかん</rt></ruby>にわたって<ruby>話<rt>はな</rt></ruby>し<ruby>続<rt>つづ</rt></ruby>けた。",
+      "options": [
+        "He kept talking for five hours.",
+        "He talked five times.",
+        "He stopped after five minutes.",
+        "He talked about five hours ago."
+      ],
+      "correct": "He kept talking for five hours.",
+      "explanation": "にわたって: over a period."
+    },
+    {
+      "prompt": "Which word means \"around here\"?",
+      "options": [
+        "<ruby>中央<rt>ちゅうおう</rt></ruby>",
+        "この<ruby>辺<rt>へん</rt></ruby>",
+        "<ruby>県内<rt>けんない</rt></ruby>",
+        "<ruby>本州<rt>ほんしゅう</rt></ruby>"
+      ],
+      "correct": "この<ruby>辺<rt>へん</rt></ruby>",
+      "explanation": "この<ruby>辺<rt>へん</rt></ruby>: around here."
+    },
+    {
+      "prompt": "Read: <ruby>今夜<rt>こんや</rt></ruby>から<ruby>明日<rt>あした</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>にかけて、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る。",
+      "options": [
+        "It snowed last night.",
+        "It will snow only tomorrow night.",
+        "It will snow from tonight to tomorrow morning.",
+        "It won't snow tonight."
+      ],
+      "correct": "It will snow from tonight to tomorrow morning.",
+      "explanation": "から〜にかけて: from … to."
+    },
+    {
+      "prompt": "Read: <ruby>自転車<rt>じてんしゃ</rt></ruby>でみずうみを<ruby>一周<rt>いっしゅう</rt></ruby>した。",
+      "options": [
+        "I cycled into the lake.",
+        "I cycled once a week.",
+        "I walked to the lake.",
+        "I cycled all the way around the lake."
+      ],
+      "correct": "I cycled all the way around the lake.",
+      "explanation": "<ruby>一周<rt>いっしゅう</rt></ruby>: one lap."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-8-over-an-issue"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

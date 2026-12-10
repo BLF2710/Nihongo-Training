@@ -1,0 +1,313 @@
+{
+  "id": "japanese-n5-unit-3-choosing",
+  "slug": "n5-unit-3-choosing",
+  "unit": "Japanese N5 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "What Would You Like?",
+  "title_jp": "なにに しますか",
+  "objectives": [
+    "I can choose an order and ask whether an item is available.",
+    "Say what you choose with にします",
+    "Ask whether there is something with ありますか"
+  ],
+  "vocabulary": [
+    [
+      "にします",
+      "ni shimasu",
+      "choose / decide on"
+    ],
+    [
+      "ありますか",
+      "arimasu ka",
+      "is there? / do you have?"
+    ],
+    [
+      "あります",
+      "arimasu",
+      "there is / there are"
+    ],
+    [
+      "ありません",
+      "arimasen",
+      "there is not / there are not"
+    ],
+    [
+      "なに",
+      "nani",
+      "what"
+    ],
+    [
+      "ジュース",
+      "juusu",
+      "juice"
+    ],
+    [
+      "コーヒー",
+      "koohii",
+      "coffee"
+    ],
+    [
+      "では",
+      "dewa",
+      "well then"
+    ],
+    [
+      "ケーキ",
+      "keeki",
+      "cake"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Choosing and checking",
+    "text": "にします means you decide on an option: カレーに します is I'll have curry. Ask なにに しますか when choosing together.\n\nTo check whether something is available, ask N は ありますか. Answer あります (yes) or ありません (no).",
+    "examples": [
+      "わたしは カレーに します。— I'll have curry.",
+      "ジュースは ありますか。— Do you have juice?",
+      "いいえ、ありません。— No, we don't."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Say what you choose",
+      "pattern": "N に します。 / なにに しますか。",
+      "explanation": "にします means you decide on an option. It is a choice, not the same as saying you like something.",
+      "examples": [
+        {
+          "japanese": "わたしは カレーに します。",
+          "romaji": "Watashi wa karee ni shimasu.",
+          "meaning": "I will have curry."
+        },
+        {
+          "japanese": "なにに しますか。",
+          "romaji": "Nani ni shimasu ka.",
+          "meaning": "What will you have?"
+        },
+        {
+          "japanese": "では、おちゃに します。",
+          "romaji": "Dewa, ocha ni shimasu.",
+          "meaning": "Then I'll have tea."
+        },
+        {
+          "japanese": "ケーキに します。",
+          "romaji": "Keeki ni shimasu.",
+          "meaning": "I'll have the cake."
+        }
+      ],
+      "notes": [
+        "では (well then) often comes before a decision."
+      ]
+    },
+    {
+      "title": "Check availability",
+      "pattern": "N は ありますか。",
+      "explanation": "Use は ありますか to ask whether an item is available. Answer あります for yes or ありません for no. You will use あります for things in a home next.",
+      "examples": [
+        {
+          "japanese": "ジュースは ありますか。",
+          "romaji": "Juusu wa arimasu ka.",
+          "meaning": "Do you have juice?"
+        },
+        {
+          "japanese": "いいえ、ありません。",
+          "romaji": "Iie, arimasen.",
+          "meaning": "No, we do not."
+        },
+        {
+          "japanese": "はい、あります。",
+          "romaji": "Hai, arimasu.",
+          "meaning": "Yes, we do."
+        },
+        {
+          "japanese": "ケーキは ありますか。",
+          "romaji": "Keeki wa arimasu ka.",
+          "meaning": "Do you have cake?"
+        }
+      ],
+      "notes": [
+        "あります is for things, not people."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "なにに しますか。",
+      "What will you have?"
+    ],
+    [
+      "コーヒーは ありますか。",
+      "Do you have coffee?"
+    ],
+    [
+      "では、ジュースに します。",
+      "Then I'll have juice."
+    ],
+    [
+      "ケーキは ありません。",
+      "There is no cake."
+    ]
+  ],
+  "dialogue": [
+    [
+      "アン",
+      "ジュースは ありますか。",
+      "みせの ひと",
+      "いいえ、ありません。"
+    ],
+    [
+      "アン",
+      "では、おちゃに します。おちゃ、ひとつ おねがいします。",
+      "みせの ひと",
+      "はい。"
+    ],
+    [
+      "けん",
+      "なにに しますか。",
+      "マリア",
+      "わたしは ケーキに します。"
+    ],
+    [
+      "マリア",
+      "けんさんは？",
+      "けん",
+      "コーヒーに します。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Choose the meaning of にします in an order.",
+      "options": [
+        "live in",
+        "belong to",
+        "decide on",
+        "come from"
+      ],
+      "correct": "decide on",
+      "explanation": "にします expresses a choice."
+    },
+    {
+      "prompt": "Complete: コーヒー ___ します。",
+      "options": [
+        "が",
+        "を",
+        "と",
+        "に"
+      ],
+      "correct": "に",
+      "explanation": "Use N にします for deciding on something."
+    },
+    {
+      "prompt": "Ask whether tea is available.",
+      "options": [
+        "おちゃは ありますか。",
+        "おちゃは だれですか。",
+        "おちゃに すんでいますか。",
+        "おちゃを たべますか。"
+      ],
+      "correct": "おちゃは ありますか。",
+      "explanation": "ありますか asks about availability."
+    },
+    {
+      "prompt": "What does ありません mean here?",
+      "options": [
+        "I will have it.",
+        "There is none / we do not have it.",
+        "It is mine.",
+        "There are two."
+      ],
+      "correct": "There is none / we do not have it.",
+      "explanation": "ません makes あります negative."
+    },
+    {
+      "prompt": "A friend asks なにに しますか。 Choose a direct answer.",
+      "options": [
+        "うどんは どこですか。",
+        "うどんは だれのですか。",
+        "うどんに します。",
+        "うどんが すきですか。"
+      ],
+      "correct": "うどんに します。",
+      "explanation": "State your choice with にします."
+    },
+    {
+      "prompt": "What does では mean before にします?",
+      "options": [
+        "but",
+        "and",
+        "because",
+        "well then"
+      ],
+      "correct": "well then",
+      "explanation": "では introduces a decision after what came before."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which means juice?",
+      "options": [
+        "ジュース",
+        "コーヒー",
+        "おちゃ",
+        "みず"
+      ],
+      "correct": "ジュース",
+      "explanation": "ジュース is juice."
+    },
+    {
+      "prompt": "Read: わたしは おちゃに します。",
+      "options": [
+        "I live in a tea shop.",
+        "I will have tea.",
+        "I do not like tea.",
+        "Do you have tea?"
+      ],
+      "correct": "I will have tea.",
+      "explanation": "にします is the speaker's choice."
+    },
+    {
+      "prompt": "Complete: カレーは ___。 (Do you have curry?)",
+      "options": [
+        "あります",
+        "ありません",
+        "ありますか",
+        "にします"
+      ],
+      "correct": "ありますか",
+      "explanation": "A question needs か."
+    },
+    {
+      "prompt": "Reply no when asked ジュースは ありますか。",
+      "options": [
+        "はい、あります。",
+        "はい、すきです。",
+        "いいえ、にします。",
+        "いいえ、ありません。"
+      ],
+      "correct": "いいえ、ありません。",
+      "explanation": "ありません is the negative reply."
+    },
+    {
+      "prompt": "Read: ジュースは ありますか。— いいえ、ありません。— では、おちゃに します。 What is chosen?",
+      "options": [
+        "Tea",
+        "Juice",
+        "Coffee",
+        "Water"
+      ],
+      "correct": "Tea",
+      "explanation": "The last sentence names tea."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

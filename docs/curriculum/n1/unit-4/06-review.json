@@ -1,0 +1,289 @@
+{
+  "id": "japanese-n1-unit-4-review",
+  "slug": "n1-unit-4-review",
+  "unit": "Japanese N1 Unit 4",
+  "unit_number": 4,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 4 Review",
+  "title_jp": "ユニット4の ふくしゅう",
+  "objectives": [
+    "I can give and judge reasons in formal Japanese.",
+    "Choose between とあって, ゆえに, ばこそ, <ruby>手前<rt>てまえ</rt></ruby> and にかこつけて",
+    "Read a news article about a festival"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>国旗<rt>こっき</rt></ruby>",
+      "",
+      "national flag"
+    ],
+    [
+      "<ruby>珍<rt>めずら</rt></ruby>しい",
+      "",
+      "rare, unusual"
+    ],
+    [
+      "<ruby>資源<rt>しげん</rt></ruby>",
+      "",
+      "resources"
+    ],
+    [
+      "<ruby>秘密<rt>ひみつ</rt></ruby>",
+      "",
+      "secret"
+    ],
+    [
+      "<ruby>厳<rt>きび</rt></ruby>しい",
+      "",
+      "strict, severe"
+    ],
+    [
+      "<ruby>改善<rt>かいぜん</rt></ruby>",
+      "",
+      "improvement (+ する)"
+    ],
+    [
+      "<ruby>採用<rt>さいよう</rt></ruby>",
+      "",
+      "hiring, adoption (+ する)"
+    ],
+    [
+      "<ruby>技術<rt>ぎじゅつ</rt></ruby>",
+      "",
+      "technology, skill"
+    ],
+    [
+      "<ruby>価格<rt>かかく</rt></ruby>",
+      "",
+      "price"
+    ],
+    [
+      "<ruby>販売<rt>はんばい</rt></ruby>",
+      "",
+      "sales (+ する)"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 4 together",
+    "text": "Reasons and circumstances:\n・とあって: because it is (a special occasion)\n・ゆえ(に) / それゆえ: because, therefore (written)\n・ばこそ / からこそ: precisely because\n・<ruby>手前<rt>てまえ</rt></ruby>: since, given one's position\n・にかこつけて: using as an excuse; をいいことに: taking advantage of",
+    "examples": [
+      "<ruby>連休<rt>れんきゅう</rt></ruby>とあって、<ruby>混<rt>こ</rt></ruby>んでいた。",
+      "<ruby>言<rt>い</rt></ruby>った<ruby>手前<rt>てまえ</rt></ruby>、やるしかない。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "その<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>採用<rt>さいよう</rt></ruby>した。",
+      "That company adopted the new technology."
+    ],
+    [
+      "サービスの<ruby>改善<rt>かいぜん</rt></ruby>のため、<ruby>価格<rt>かかく</rt></ruby>を<ruby>少<rt>すこ</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げた。",
+      "We raised prices a little to improve the service."
+    ],
+    [
+      "この<ruby>地域<rt>ちいき</rt></ruby>は<ruby>資源<rt>しげん</rt></ruby>がゆたかだ。",
+      "This area is rich in resources."
+    ],
+    [
+      "<ruby>限定<rt>げんてい</rt></ruby><ruby>販売<rt>はんばい</rt></ruby>の<ruby>珍<rt>めずら</rt></ruby>しいおかしを<ruby>買<rt>か</rt></ruby>った。",
+      "I bought rare sweets sold in limited numbers."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あのお<ruby>店<rt>みせ</rt></ruby>、すごい<ruby>行列<rt>ぎょうれつ</rt></ruby>だね。",
+      "ゆき",
+      "<ruby>今日<rt>きょう</rt></ruby>だけの<ruby>限定<rt>げんてい</rt></ruby><ruby>販売<rt>はんばい</rt></ruby>とあって、みんな<ruby>朝<rt>あさ</rt></ruby>からならんでるんだ。"
+    ],
+    [
+      "アナ",
+      "<ruby>厳<rt>きび</rt></ruby>しいコーチですね。",
+      "たなか",
+      "<ruby>選手<rt>せんしゅ</rt></ruby>を<ruby>信<rt>しん</rt></ruby>じていればこそ、<ruby>厳<rt>きび</rt></ruby>しいんですよ。"
+    ],
+    [
+      "マイ",
+      "<ruby>会議<rt>かいぎ</rt></ruby>にかこつけて、また<ruby>昼寝<rt>ひるね</rt></ruby>？",
+      "リー",
+      "<ruby>違<rt>ちが</rt></ruby>うよ！<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>準備<rt>じゅんび</rt></ruby>をしてたんだ。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Newspaper article",
+    "text_jp": "<ruby>百年<rt>ひゃくねん</rt></ruby>に<ruby>一度<rt>いちど</rt></ruby>の<ruby>大祭<rt>たいさい</rt></ruby>とあって、<ruby>週末<rt>しゅうまつ</rt></ruby>の<ruby>港町<rt>みなとまち</rt></ruby>は、<ruby>全国<rt>ぜんこく</rt></ruby>から<ruby>来<rt>き</rt></ruby>た<ruby>観光客<rt>かんこうきゃく</rt></ruby>でうめつくされた。\n<ruby>通<rt>とお</rt></ruby>りには<ruby>色<rt>いろ</rt></ruby>とりどりの<ruby>旗<rt>はた</rt></ruby>がかざられ、<ruby>五重塔<rt>ごじゅうのとう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>ではひとびとが<ruby>静<rt>しず</rt></ruby>かに<ruby>祈<rt>いの</rt></ruby>っていた。<ruby>祭<rt>まつ</rt></ruby>りの<ruby>中心<rt>ちゅうしん</rt></ruby>となる<ruby>古<rt>ふる</rt></ruby>い<ruby>鏡<rt>かがみ</rt></ruby>は、<ruby>神聖<rt>しんせい</rt></ruby>なものであるがゆえに、<ruby>普段<rt>ふだん</rt></ruby>はだれも<ruby>見<rt>み</rt></ruby>ることができない。\n<ruby>地元<rt>じもと</rt></ruby>の<ruby>商店会<rt>しょうてんかい</rt></ruby>の<ruby>会長<rt>かいちょう</rt></ruby>は「<ruby>町<rt>まち</rt></ruby>を<ruby>愛<rt>あい</rt></ruby>すればこそ、この<ruby>祭<rt>まつ</rt></ruby>りを<ruby>守<rt>まも</rt></ruby>りたい。<ruby>準備<rt>じゅんび</rt></ruby>は<ruby>大変<rt>たいへん</rt></ruby>だったが、<ruby>成功<rt>せいこう</rt></ruby>させると<ruby>約束<rt>やくそく</rt></ruby>した<ruby>手前<rt>てまえ</rt></ruby>、<ruby>休<rt>やす</rt></ruby>むわけにはいかなかった」と<ruby>笑顔<rt>えがお</rt></ruby>で<ruby>話<rt>はな</rt></ruby>した。",
+    "en_translation": "With the great festival held only once every hundred years, the port town was packed at the weekend with tourists from all over the country.\nColourful flags lined the streets, and people prayed quietly in front of the five-storey pagoda. The old mirror at the heart of the festival is sacred, and for that reason no one can normally see it.\nThe head of the local shopkeepers' association said with a smile, \"Precisely because I love this town, I want to protect this festival. The preparation was hard, but since I had promised to make it a success, I couldn't take a break.\"",
+    "questions": [
+      {
+        "prompt": "Why was the town so crowded?",
+        "options": [
+          "It was a national holiday.",
+          "It was a festival held once a century.",
+          "A famous singer came.",
+          "The shops were having a sale."
+        ],
+        "correct": "It was a festival held once a century.",
+        "explanation": "<ruby>百年<rt>ひゃくねん</rt></ruby>に<ruby>一度<rt>いちど</rt></ruby>の<ruby>大祭<rt>たいさい</rt></ruby>とあって。"
+      },
+      {
+        "prompt": "Why can't people normally see the mirror?",
+        "options": [
+          "Because it is broken",
+          "Because it is too small",
+          "Because it is sacred",
+          "Because it was lost"
+        ],
+        "correct": "Because it is sacred",
+        "explanation": "<ruby>神聖<rt>しんせい</rt></ruby>なものであるがゆえに。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The association head says he couldn't rest because he had made a promise.",
+        "answer": "true",
+        "explanation": "<ruby>成功<rt>せいこう</rt></ruby>させると<ruby>約束<rt>やくそく</rt></ruby>した<ruby>手前<rt>てまえ</rt></ruby>、<ruby>休<rt>やす</rt></ruby>むわけにはいかなかった。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>町<rt>まち</rt></ruby>を<ruby>愛<rt>あい</rt></ruby>すれば___、この<ruby>祭<rt>まつ</rt></ruby>りを<ruby>守<rt>まも</rt></ruby>りたい。",
+        "answers": [
+          "こそ"
+        ],
+        "explanation": "ばこそ: precisely because."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which phrase tells you where people were praying?",
+        "explanation": "<ruby>五重塔<rt>ごじゅうのとう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>ではひとびとが<ruby>静<rt>しず</rt></ruby>かに<ruby>祈<rt>いの</rt></ruby>っていた。",
+        "paragraph": 2,
+        "sentence": 1
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>連休<rt>れんきゅう</rt></ruby>と＿＿、<ruby>駅<rt>えき</rt></ruby>は<ruby>混<rt>こ</rt></ruby>み<ruby>合<rt>あ</rt></ruby>っていた。",
+      "options": [
+        "いえば",
+        "すれば",
+        "あって",
+        "なれば"
+      ],
+      "correct": "あって",
+      "explanation": "Because it is: とあって."
+    },
+    {
+      "prompt": "Complete: <ruby>若<rt>わか</rt></ruby>さ＿＿の<ruby>失敗<rt>しっぱい</rt></ruby>だった。",
+      "options": [
+        "てまえ",
+        "こそ",
+        "あって",
+        "ゆえ"
+      ],
+      "correct": "ゆえ",
+      "explanation": "Because of: ゆえ."
+    },
+    {
+      "prompt": "Complete: <ruby>思<rt>おも</rt></ruby>え＿＿、<ruby>厳<rt>きび</rt></ruby>しく<ruby>言<rt>い</rt></ruby>うのです。",
+      "options": [
+        "ばこそ",
+        "ゆえ",
+        "てまえ",
+        "あって"
+      ],
+      "correct": "ばこそ",
+      "explanation": "Precisely because: ばこそ."
+    },
+    {
+      "prompt": "Complete: <ruby>約束<rt>やくそく</rt></ruby>した＿＿、<ruby>休<rt>やす</rt></ruby>むわけにはいかない。",
+      "options": [
+        "ばこそ",
+        "てまえ",
+        "かこつけて",
+        "あって"
+      ],
+      "correct": "てまえ",
+      "explanation": "Since I promised: <ruby>手前<rt>てまえ</rt></ruby>."
+    },
+    {
+      "prompt": "Complete: <ruby>出張<rt>しゅっちょう</rt></ruby>に＿＿、<ruby>観光<rt>かんこう</rt></ruby>した。",
+      "options": [
+        "いいことに",
+        "あって",
+        "かこつけて",
+        "ゆえに"
+      ],
+      "correct": "かこつけて",
+      "explanation": "As an excuse: にかこつけて."
+    },
+    {
+      "prompt": "Which word means \"secret\"?",
+      "options": [
+        "<ruby>資源<rt>しげん</rt></ruby>",
+        "<ruby>国旗<rt>こっき</rt></ruby>",
+        "<ruby>技術<rt>ぎじゅつ</rt></ruby>",
+        "<ruby>秘密<rt>ひみつ</rt></ruby>"
+      ],
+      "correct": "<ruby>秘密<rt>ひみつ</rt></ruby>",
+      "explanation": "<ruby>秘密<rt>ひみつ</rt></ruby>: secret."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>自由<rt>じゆう</rt></ruby>であるがゆえに、<ruby>責任<rt>せきにん</rt></ruby>も<ruby>大<rt>おお</rt></ruby>きい。",
+      "options": [
+        "Because we're free, our responsibility is also great.",
+        "Freedom has no responsibility.",
+        "Responsibility takes away freedom.",
+        "We are not free."
+      ],
+      "correct": "Because we're free, our responsibility is also great.",
+      "explanation": "がゆえに: because."
+    },
+    {
+      "prompt": "Read: だれも<ruby>見<rt>み</rt></ruby>ていないのをいいことに、ごみを<ruby>捨<rt>す</rt></ruby>てる<ruby>人<rt>ひと</rt></ruby>がいる。",
+      "options": [
+        "Everyone is watching the rubbish.",
+        "Some people dump rubbish when no one is watching.",
+        "Nobody dumps rubbish.",
+        "People pick up rubbish."
+      ],
+      "correct": "Some people dump rubbish when no one is watching.",
+      "explanation": "をいいことに: taking advantage of."
+    },
+    {
+      "prompt": "Which word means \"improvement\"?",
+      "options": [
+        "<ruby>採用<rt>さいよう</rt></ruby>",
+        "<ruby>販売<rt>はんばい</rt></ruby>",
+        "<ruby>改善<rt>かいぜん</rt></ruby>",
+        "<ruby>価格<rt>かかく</rt></ruby>"
+      ],
+      "correct": "<ruby>改善<rt>かいぜん</rt></ruby>",
+      "explanation": "<ruby>改善<rt>かいぜん</rt></ruby>: improvement."
+    },
+    {
+      "prompt": "Read: <ruby>珍<rt>めずら</rt></ruby>しい<ruby>鳥<rt>とり</rt></ruby>が<ruby>見<rt>み</rt></ruby>られるとあって、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まった。",
+      "options": [
+        "A common bird flew away.",
+        "Nobody came to see the bird.",
+        "People caught a rare bird.",
+        "Many people gathered because a rare bird could be seen."
+      ],
+      "correct": "Many people gathered because a rare bird could be seen.",
+      "explanation": "とあって: because it is."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-4-because-it-is",
+    "japanese-n1-unit-4-therefore",
+    "japanese-n1-unit-4-only-because",
+    "japanese-n1-unit-4-since-i-said",
+    "japanese-n1-unit-4-as-an-excuse"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

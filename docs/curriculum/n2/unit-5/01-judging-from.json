@@ -1,0 +1,501 @@
+{
+  "id": "japanese-n2-unit-5-judging-from",
+  "slug": "n2-unit-5-judging-from",
+  "unit": "Japanese N2 Unit 5",
+  "unit_number": 5,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "Judging From the Look of It",
+  "title_jp": "〜から いうと・〜から して",
+  "objectives": [
+    "I can judge something from a point of view.",
+    "Give a point of view with 〜から<ruby>言<rt>い</rt></ruby>うと / 〜から<ruby>見<rt>み</rt></ruby>ると",
+    "Judge from one sign with 〜からして",
+    "Talk about science, machines, technique and types"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>科学<rt>かがく</rt></ruby>",
+      "",
+      "science"
+    ],
+    [
+      "<ruby>教科書<rt>きょうかしょ</rt></ruby>",
+      "",
+      "textbook"
+    ],
+    [
+      "<ruby>機械<rt>きかい</rt></ruby>",
+      "",
+      "machine"
+    ],
+    [
+      "<ruby>機会<rt>きかい</rt></ruby>",
+      "",
+      "opportunity, chance"
+    ],
+    [
+      "<ruby>美術<rt>びじゅつ</rt></ruby>",
+      "",
+      "art, fine arts"
+    ],
+    [
+      "<ruby>手術<rt>しゅじゅつ</rt></ruby>",
+      "",
+      "surgery, operation"
+    ],
+    [
+      "<ruby>構<rt>かま</rt></ruby>わない",
+      "",
+      "don't mind, it's all right"
+    ],
+    [
+      "<ruby>結構<rt>けっこう</rt></ruby>",
+      "",
+      "quite; fine; no, thank you"
+    ],
+    [
+      "<ruby>型<rt>かた</rt></ruby>",
+      "",
+      "type, model, pattern"
+    ],
+    [
+      "<ruby>大型<rt>おおがた</rt></ruby>",
+      "",
+      "large-size"
+    ],
+    [
+      "〜から<ruby>言<rt>い</rt></ruby>うと",
+      "",
+      "from the point of view of"
+    ],
+    [
+      "〜からして",
+      "",
+      "judging from; even"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "科学",
+      "word_reading": "かがく"
+    },
+    {
+      "word_japanese": "教科書",
+      "word_reading": "きょうかしょ"
+    },
+    {
+      "word_japanese": "機械",
+      "word_reading": "きかい"
+    },
+    {
+      "word_japanese": "機会",
+      "word_reading": "きかい"
+    },
+    {
+      "word_japanese": "美術",
+      "word_reading": "びじゅつ"
+    },
+    {
+      "word_japanese": "手術",
+      "word_reading": "しゅじゅつ"
+    },
+    {
+      "word_japanese": "構わない",
+      "word_reading": "かまわない"
+    },
+    {
+      "word_japanese": "結構",
+      "word_reading": "けっこう"
+    },
+    {
+      "word_japanese": "型",
+      "word_reading": "かた"
+    },
+    {
+      "word_japanese": "大型",
+      "word_reading": "おおがた"
+    }
+  ],
+  "concept": {
+    "title": "From a point of view",
+    "text": "N から<ruby>言<rt>い</rt></ruby>うと / から<ruby>見<rt>み</rt></ruby>ると / からすると gives the angle you judge from:\n<ruby>経験<rt>けいけん</rt></ruby>から<ruby>言<rt>い</rt></ruby>うと、この<ruby>方法<rt>ほうほう</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>いい。 From experience, this method is best.\n\nN からして has two uses. One is \"judging from\" a single sign:\n<ruby>名前<rt>なまえ</rt></ruby>からして、<ruby>強<rt>つよ</rt></ruby>そうだ。 Judging from the name alone, it sounds strong.\nThe other is \"even, to begin with\": <ruby>先生<rt>せんせい</rt></ruby>からして<ruby>遅刻<rt>ちこく</rt></ruby>する (even the teacher is late).",
+    "examples": [
+      "<ruby>子<rt>こ</rt></ruby>どもの<ruby>目<rt>め</rt></ruby>から<ruby>見<rt>み</rt></ruby>ると、<ruby>大人<rt>おとな</rt></ruby>の<ruby>世界<rt>せかい</rt></ruby>は<ruby>不思議<rt>ふしぎ</rt></ruby>だ。",
+      "<ruby>彼<rt>かれ</rt></ruby>の<ruby>話<rt>はな</rt></ruby>し<ruby>方<rt>かた</rt></ruby>からして、<ruby>関西<rt>かんさい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>だろう。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "From the point of view of: 〜から<ruby>言<rt>い</rt></ruby>うと / 〜から<ruby>見<rt>み</rt></ruby>ると",
+      "pattern": "N + から<ruby>言<rt>い</rt></ruby>うと / から<ruby>見<rt>み</rt></ruby>ると / からすると",
+      "explanation": "The judgement depends on the viewpoint: experience, price, a child's eyes, and so on.",
+      "examples": [
+        {
+          "japanese": "<ruby>経験<rt>けいけん</rt></ruby>から<ruby>言<rt>い</rt></ruby>うと、この<ruby>方法<rt>ほうほう</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>いい。",
+          "romaji": "",
+          "meaning": "From experience, this is the best method."
+        },
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもの<ruby>目<rt>め</rt></ruby>から<ruby>見<rt>み</rt></ruby>ると、<ruby>大人<rt>おとな</rt></ruby>の<ruby>世界<rt>せかい</rt></ruby>は<ruby>不思議<rt>ふしぎ</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "Through a child's eyes, the adult world is strange."
+        },
+        {
+          "japanese": "ぎじゅつの<ruby>面<rt>めん</rt></ruby>から<ruby>言<rt>い</rt></ruby>うと、この<ruby>機械<rt>きかい</rt></ruby>は<ruby>最新<rt>さいしん</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "In terms of technology, this machine is the latest."
+        },
+        {
+          "japanese": "<ruby>値段<rt>ねだん</rt></ruby>から<ruby>見<rt>み</rt></ruby>ると、こちらのほうが<ruby>得<rt>とく</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "Looking at the price, this one is the better deal."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Judging from; even: 〜からして",
+      "pattern": "N + からして",
+      "explanation": "One detail already tells you a lot, or even the most basic thing is so.",
+      "examples": [
+        {
+          "japanese": "<ruby>名前<rt>なまえ</rt></ruby>からして、<ruby>強<rt>つよ</rt></ruby>そうな<ruby>犬<rt>いぬ</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "Judging from its name alone, it must be a fierce dog."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>話<rt>はな</rt></ruby>し<ruby>方<rt>かた</rt></ruby>からして、<ruby>関西<rt>かんさい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>だろう。",
+          "romaji": "",
+          "meaning": "Judging from the way he talks, he must be from Kansai."
+        },
+        {
+          "japanese": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>入口<rt>いりぐち</rt></ruby>からしておしゃれだ。",
+          "romaji": "",
+          "meaning": "Even the entrance of this shop is stylish."
+        },
+        {
+          "japanese": "<ruby>先生<rt>せんせい</rt></ruby>からして<ruby>遅刻<rt>ちこく</rt></ruby>するのだから、<ruby>学生<rt>がくせい</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れるのも<ruby>無理<rt>むり</rt></ruby>はない。",
+          "romaji": "",
+          "meaning": "If even the teacher is late, no wonder the students are too."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>科学<rt>かがく</rt></ruby>のしんぽで、<ruby>生活<rt>せいかつ</rt></ruby>は<ruby>便利<rt>べんり</rt></ruby>になった。",
+      "Progress in science has made life more convenient."
+    ],
+    [
+      "この<ruby>機械<rt>きかい</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてください。",
+      "Please show me how to use this machine."
+    ],
+    [
+      "<ruby>留学<rt>りゅうがく</rt></ruby>は、<ruby>自分<rt>じぶん</rt></ruby>を<ruby>変<rt>か</rt></ruby>えるいい<ruby>機会<rt>きかい</rt></ruby>だ。",
+      "Studying abroad is a good chance to change yourself."
+    ],
+    [
+      "<ruby>来週<rt>らいしゅう</rt></ruby>、<ruby>祖父<rt>そふ</rt></ruby>は<ruby>目<rt>め</rt></ruby>の<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける。",
+      "My grandfather is having an eye operation next week."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>新<rt>あたら</rt></ruby>しいカフェ、どう<ruby>思<rt>おも</rt></ruby>う？",
+      "ゆき",
+      "<ruby>外<rt>そと</rt></ruby>から<ruby>見<rt>み</rt></ruby>ると、<ruby>結構<rt>けっこう</rt></ruby>おしゃれだね。"
+    ],
+    [
+      "アナ",
+      "この<ruby>型<rt>かた</rt></ruby>のパソコン、どうですか。",
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "<ruby>値段<rt>ねだん</rt></ruby>から<ruby>言<rt>い</rt></ruby>うと、こちらの<ruby>大型<rt>おおがた</rt></ruby>のほうがお<ruby>得<rt>とく</rt></ruby>ですよ。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>人<rt>ひと</rt></ruby>、どこのしゅっしんかな。",
+      "リー",
+      "<ruby>話<rt>はな</rt></ruby>し<ruby>方<rt>かた</rt></ruby>からして、おおさかの<ruby>人<rt>ひと</rt></ruby>じゃない？"
+    ],
+    [
+      "たなか",
+      "<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けても<ruby>構<rt>かま</rt></ruby>いませんか。",
+      "けん",
+      "ええ、<ruby>構<rt>かま</rt></ruby>いませんよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "科",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "subject; department",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "科学",
+          "reading": "かがく",
+          "en": "science"
+        },
+        {
+          "word": "教科書",
+          "reading": "きょうかしょ",
+          "en": "textbook"
+        }
+      ],
+      "mnemonic": "Grain (禾) measured with a ladle (斗): sorted into kinds."
+    },
+    {
+      "char": "械",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "かせ"
+      ],
+      "meaning_en": "machine",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "機械",
+          "reading": "きかい",
+          "en": "machine"
+        },
+        {
+          "word": "器械",
+          "reading": "きかい",
+          "en": "instrument"
+        }
+      ],
+      "mnemonic": "A wooden (木) frame with weapons (戒) fitted to it."
+    },
+    {
+      "char": "機",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "はた"
+      ],
+      "meaning_en": "machine; opportunity",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "機械",
+          "reading": "きかい",
+          "en": "machine"
+        },
+        {
+          "word": "機会",
+          "reading": "きかい",
+          "en": "opportunity"
+        }
+      ],
+      "mnemonic": "A wooden (木) loom with fine threads: a machine."
+    },
+    {
+      "char": "術",
+      "onyomi": [
+        "ジュツ"
+      ],
+      "kunyomi": [
+        "すべ"
+      ],
+      "meaning_en": "technique, art",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "美術",
+          "reading": "びじゅつ",
+          "en": "art"
+        },
+        {
+          "word": "手術",
+          "reading": "しゅじゅつ",
+          "en": "surgery"
+        }
+      ],
+      "mnemonic": "A skilled path (行) with a plant growing in it."
+    },
+    {
+      "char": "構",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "かま.える",
+        "かま.う"
+      ],
+      "meaning_en": "build; care about",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "構わない",
+          "reading": "かまわない",
+          "en": "don't mind"
+        },
+        {
+          "word": "結構",
+          "reading": "けっこう",
+          "en": "quite; fine"
+        }
+      ],
+      "mnemonic": "Wood (木) fitted together into a frame."
+    },
+    {
+      "char": "型",
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [
+        "かた",
+        "-がた"
+      ],
+      "meaning_en": "model, mould",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "型",
+          "reading": "かた",
+          "en": "type"
+        },
+        {
+          "word": "大型",
+          "reading": "おおがた",
+          "en": "large-size"
+        }
+      ],
+      "mnemonic": "A mould (刑) pressed into earth (土)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>経験<rt>けいけん</rt></ruby>から＿＿、この<ruby>方法<rt>ほうほう</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>いい。",
+      "options": [
+        "して",
+        "<ruby>言<rt>い</rt></ruby>うと",
+        "<ruby>限<rt>かぎ</rt></ruby>って",
+        "すぎず"
+      ],
+      "correct": "<ruby>言<rt>い</rt></ruby>うと",
+      "explanation": "From the point of view of: から<ruby>言<rt>い</rt></ruby>うと."
+    },
+    {
+      "prompt": "Complete: <ruby>名前<rt>なまえ</rt></ruby>＿＿、<ruby>強<rt>つよ</rt></ruby>そうな<ruby>犬<rt>いぬ</rt></ruby>だ。",
+      "options": [
+        "から<ruby>言<rt>い</rt></ruby>うと",
+        "に<ruby>限<rt>かぎ</rt></ruby>って",
+        "からして",
+        "どころか"
+      ],
+      "correct": "からして",
+      "explanation": "Judging from one sign: からして."
+    },
+    {
+      "prompt": "What does <ruby>先生<rt>せんせい</rt></ruby>からして<ruby>遅刻<rt>ちこく</rt></ruby>する mean?",
+      "options": [
+        "The teacher is late because of the students.",
+        "The teacher is never late.",
+        "From the teacher's view, it's late.",
+        "Even the teacher is late."
+      ],
+      "correct": "Even the teacher is late.",
+      "explanation": "からして: even."
+    },
+    {
+      "prompt": "Which word means \"opportunity\"?",
+      "options": [
+        "<ruby>機会<rt>きかい</rt></ruby>",
+        "<ruby>機械<rt>きかい</rt></ruby>",
+        "<ruby>教科書<rt>きょうかしょ</rt></ruby>",
+        "<ruby>手術<rt>しゅじゅつ</rt></ruby>"
+      ],
+      "correct": "<ruby>機会<rt>きかい</rt></ruby>",
+      "explanation": "<ruby>機会<rt>きかい</rt></ruby>: chance. <ruby>機械<rt>きかい</rt></ruby>: machine."
+    },
+    {
+      "prompt": "How is 美術⁠ read?",
+      "options": [
+        "びじつ",
+        "びじゅつ",
+        "みじゅつ",
+        "びしゅつ"
+      ],
+      "correct": "びじゅつ",
+      "explanation": "美術⁠ is read びじゅつ."
+    },
+    {
+      "prompt": "Review (Unit 4): complete <ruby>子<rt>こ</rt></ruby>どもに＿＿、<ruby>大人<rt>おとな</rt></ruby>にも<ruby>人気<rt>にんき</rt></ruby>がある。",
+      "options": [
+        "からして",
+        "から<ruby>言<rt>い</rt></ruby>うと",
+        "<ruby>限<rt>かぎ</rt></ruby>らず",
+        "<ruby>限<rt>かぎ</rt></ruby>って"
+      ],
+      "correct": "<ruby>限<rt>かぎ</rt></ruby>らず",
+      "explanation": "Not only: に<ruby>限<rt>かぎ</rt></ruby>らず."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>子<rt>こ</rt></ruby>どもの<ruby>目<rt>め</rt></ruby>から<ruby>見<rt>み</rt></ruby>ると、<ruby>大人<rt>おとな</rt></ruby>の<ruby>世界<rt>せかい</rt></ruby>は<ruby>不思議<rt>ふしぎ</rt></ruby>だ。",
+      "options": [
+        "Children's eyes are strange.",
+        "Adults find children strange.",
+        "Children can't see the adult world.",
+        "To a child, the adult world seems strange."
+      ],
+      "correct": "To a child, the adult world seems strange.",
+      "explanation": "から<ruby>見<rt>み</rt></ruby>ると: from the viewpoint of."
+    },
+    {
+      "prompt": "Which can mean \"no, thank you\"?",
+      "options": [
+        "<ruby>結構<rt>けっこう</rt></ruby>です。",
+        "<ruby>構<rt>かま</rt></ruby>いません。",
+        "<ruby>大型<rt>おおがた</rt></ruby>です。",
+        "<ruby>機会<rt>きかい</rt></ruby>です。"
+      ],
+      "correct": "<ruby>結構<rt>けっこう</rt></ruby>です。",
+      "explanation": "<ruby>結構<rt>けっこう</rt></ruby>です can politely decline."
+    },
+    {
+      "prompt": "Read: <ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けても<ruby>構<rt>かま</rt></ruby>いませんか。",
+      "options": [
+        "Can you open the window for me?",
+        "Do you mind if I open the window?",
+        "Is the window broken?",
+        "Why is the window open?"
+      ],
+      "correct": "Do you mind if I open the window?",
+      "explanation": "<ruby>構<rt>かま</rt></ruby>わない: don't mind."
+    },
+    {
+      "prompt": "Which sentence judges from one sign?",
+      "options": [
+        "<ruby>関西<rt>かんさい</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る。",
+        "<ruby>関西<rt>かんさい</rt></ruby>どころか、きゅうしゅうにも<ruby>行<rt>い</rt></ruby>った。",
+        "<ruby>話<rt>はな</rt></ruby>し<ruby>方<rt>かた</rt></ruby>からして、<ruby>関西<rt>かんさい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>だろう。",
+        "<ruby>関西<rt>かんさい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>にすぎない。"
+      ],
+      "correct": "<ruby>話<rt>はな</rt></ruby>し<ruby>方<rt>かた</rt></ruby>からして、<ruby>関西<rt>かんさい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>だろう。",
+      "explanation": "からして: judging from."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-4-only-this-time"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

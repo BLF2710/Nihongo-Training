@@ -1,0 +1,458 @@
+{
+  "id": "japanese-n5-unit-3-people-locations",
+  "slug": "n5-unit-3-people-locations",
+  "unit": "Japanese N5 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "Where Is Everyone?",
+  "title_jp": "どこに いますか",
+  "objectives": [
+    "I can ask where someone is and understand a simple answer.",
+    "Use います for people and animals",
+    "Say someone is not there, and use みぎ / ひだり"
+  ],
+  "vocabulary": [
+    [
+      "います",
+      "imasu",
+      "is / are present (people and animals)"
+    ],
+    [
+      "いません",
+      "imasen",
+      "is / are not present (people and animals)"
+    ],
+    [
+      "きょうしつ",
+      "kyoushitsu",
+      "classroom"
+    ],
+    [
+      "しょくどう",
+      "shokudou",
+      "dining hall / cafeteria"
+    ],
+    [
+      "かいしゃ",
+      "kaisha",
+      "company / workplace"
+    ],
+    [
+      "みぎ",
+      "migi",
+      "right"
+    ],
+    [
+      "ひだり",
+      "hidari",
+      "left"
+    ],
+    [
+      "せんせい",
+      "sensei",
+      "teacher"
+    ],
+    [
+      "がくせい",
+      "gakusei",
+      "student"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "学生",
+      "word_reading": "がくせい"
+    },
+    {
+      "word_japanese": "先生",
+      "word_reading": "せんせい"
+    }
+  ],
+  "concept": {
+    "title": "People use います",
+    "text": "Things are あります; people and animals are います. Ask N は どこに いますか for where someone is, not だれですか, which asks who.\n\nいません means someone is not there. みぎ (right) and ひだり (left) work like the other position words: つくえの みぎ.",
+    "examples": [
+      "せんせいは きょうしつに います。— The teacher is in the classroom.",
+      "たなかさんは どこに いますか。— Where is Tanaka?",
+      "トイレは しょくどうの ひだりです。— The toilet is to the left of the cafeteria."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Find a person",
+      "pattern": "Person は Place に います。 / どこに いますか。",
+      "explanation": "Use います for people and animals, and あります for objects. どこに いますか asks where someone is.",
+      "examples": [
+        {
+          "japanese": "せんせいは きょうしつに います。",
+          "romaji": "Sensei wa kyoushitsu ni imasu.",
+          "meaning": "The teacher is in the classroom."
+        },
+        {
+          "japanese": "たなかさんは どこに いますか。",
+          "romaji": "Tanaka-san wa doko ni imasu ka.",
+          "meaning": "Where is Tanaka?"
+        },
+        {
+          "japanese": "しょくどうに がくせいが います。",
+          "romaji": "Shokudou ni gakusei ga imasu.",
+          "meaning": "There is a student in the cafeteria."
+        },
+        {
+          "japanese": "ちちは かいしゃに います。",
+          "romaji": "Chichi wa kaisha ni imasu.",
+          "meaning": "My father is at work."
+        }
+      ],
+      "notes": [
+        "どこですか is also fine when it is clear who you mean."
+      ]
+    },
+    {
+      "title": "Absence, right and left",
+      "pattern": "Person は Place に いません。 / N の みぎ / ひだり",
+      "explanation": "いません means someone is not there. Use the same の + position pattern with みぎ (right) and ひだり (left).",
+      "examples": [
+        {
+          "japanese": "せんせいは きょうしつに いません。",
+          "romaji": "Sensei wa kyoushitsu ni imasen.",
+          "meaning": "The teacher is not in the classroom."
+        },
+        {
+          "japanese": "たなかさんは つくえの みぎに います。",
+          "romaji": "Tanaka-san wa tsukue no migi ni imasu.",
+          "meaning": "Tanaka is to the right of the desk."
+        },
+        {
+          "japanese": "トイレは しょくどうの ひだりです。",
+          "romaji": "Toire wa shokudou no hidari desu.",
+          "meaning": "The restroom is to the left of the cafeteria."
+        },
+        {
+          "japanese": "がくせいは しょくどうに いません。",
+          "romaji": "Gakusei wa shokudou ni imasen.",
+          "meaning": "The students are not in the cafeteria."
+        }
+      ],
+      "notes": [
+        "Right and left here are from your own point of view."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "せんせいは どこに いますか。",
+      "Where is the teacher?"
+    ],
+    [
+      "がくせいは きょうしつに います。",
+      "The students are in the classroom."
+    ],
+    [
+      "ははは かいしゃに いません。",
+      "My mother is not at work."
+    ],
+    [
+      "きょうしつは しょくどうの みぎです。",
+      "The classroom is to the right of the cafeteria."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "せんせいは きょうしつに いますか。",
+      "アン",
+      "いいえ、いません。"
+    ],
+    [
+      "けん",
+      "どこに いますか。",
+      "アン",
+      "しょくどうに います。"
+    ],
+    [
+      "マリア",
+      "しょくどうは どこですか。",
+      "さくら",
+      "きょうしつの ひだりです。"
+    ],
+    [
+      "さくら",
+      "たなかさんは？",
+      "マリア",
+      "かいしゃに います。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "学",
+      "onyomi": [
+        "ガク"
+      ],
+      "kunyomi": [
+        "まな.ぶ"
+      ],
+      "meaning_en": "study, learning",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "学生",
+          "reading": "がくせい",
+          "en": "student"
+        },
+        {
+          "word": "大学",
+          "reading": "だいがく",
+          "en": "university"
+        }
+      ],
+      "mnemonic": "A child (子) under a roof, learning."
+    },
+    {
+      "char": "生",
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "い.きる",
+        "い.かす",
+        "い.ける",
+        "う.まれる",
+        "うま.れる",
+        "う.まれ",
+        "うまれ",
+        "う.む",
+        "お.う",
+        "は.える",
+        "は.やす",
+        "き",
+        "なま",
+        "なま-",
+        "な.る",
+        "な.す",
+        "む.す",
+        "-う"
+      ],
+      "meaning_en": "life, birth",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "学生",
+          "reading": "がくせい",
+          "en": "student"
+        },
+        {
+          "word": "先生",
+          "reading": "せんせい",
+          "en": "teacher"
+        }
+      ],
+      "mnemonic": "A plant pushing up out of the ground: life."
+    },
+    {
+      "char": "先",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "さき",
+        "ま.ず"
+      ],
+      "meaning_en": "ahead, previous",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "先生",
+          "reading": "せんせい",
+          "en": "teacher"
+        },
+        {
+          "word": "先週",
+          "reading": "せんしゅう",
+          "en": "last week"
+        }
+      ],
+      "mnemonic": "A person walking ahead: the one who went before you."
+    }
+  ],
+  "reading": {
+    "genre": "At school",
+    "text_jp": "いま、きょうしつに たなかせんせいが います。がくせいが います。\nマリアさんは きょうしつに いません。しょくどうに います。しょくどうは きょうしつの ひだりです。トイレは しょくどうの みぎです。\nマリアさんの かばんは きょうしつの いすの したに あります。",
+    "en_translation": "Right now Ms Tanaka, the teacher, is in the classroom. There are students.\nMaria is not in the classroom. She is in the cafeteria. The cafeteria is to the left of the classroom. The toilet is to the right of the cafeteria.\nMaria's bag is under a chair in the classroom.",
+    "questions": [
+      {
+        "prompt": "Where is Maria?",
+        "options": [
+          "In the classroom",
+          "In the cafeteria",
+          "In the toilet",
+          "At work"
+        ],
+        "correct": "In the cafeteria",
+        "explanation": "しょくどうに います。"
+      },
+      {
+        "prompt": "Where is the toilet?",
+        "options": [
+          "To the left of the cafeteria",
+          "In the classroom",
+          "To the right of the cafeteria",
+          "Behind the classroom"
+        ],
+        "correct": "To the right of the cafeteria",
+        "explanation": "トイレは しょくどうの みぎです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Maria's bag is in the cafeteria.",
+        "answer": "false",
+        "explanation": "かばんは きょうしつの いすの したに あります。"
+      },
+      {
+        "type": "gap",
+        "sentence": "しょくどうは きょうしつの ___です。",
+        "answers": [
+          "ひだり"
+        ],
+        "explanation": "しょくどうは きょうしつの ひだりです。"
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence tells you where Maria's bag is?",
+        "explanation": "マリアさんの かばんは きょうしつの いすの したに あります。",
+        "paragraph": 3,
+        "sentence": 1
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Which means classroom?",
+      "options": [
+        "しょくどう",
+        "きょうしつ",
+        "だいどころ",
+        "トイレ"
+      ],
+      "correct": "きょうしつ",
+      "explanation": "きょうしつ is a classroom."
+    },
+    {
+      "prompt": "Complete: ともだちは かいしゃに ___。",
+      "options": [
+        "あります",
+        "のみます",
+        "います",
+        "ください"
+      ],
+      "correct": "います",
+      "explanation": "A friend is a person, so use います."
+    },
+    {
+      "prompt": "Ask where Tanaka is.",
+      "options": [
+        "たなかさんは だれのですか。",
+        "たなかさんは なんさいですか。",
+        "たなかさんは なんですか。",
+        "たなかさんは どこに いますか。"
+      ],
+      "correct": "たなかさんは どこに いますか。",
+      "explanation": "どこに いますか asks where a person is."
+    },
+    {
+      "prompt": "Read: せんせいは きょうしつに いません。",
+      "options": [
+        "The teacher is not in the classroom.",
+        "The teacher is in the classroom.",
+        "There is no desk in the classroom.",
+        "The teacher dislikes the classroom."
+      ],
+      "correct": "The teacher is not in the classroom.",
+      "explanation": "いません is the negative of います."
+    },
+    {
+      "prompt": "Which is to the left of the desk?",
+      "options": [
+        "つくえの みぎ",
+        "つくえの ひだり",
+        "つくえの うえ",
+        "つくえの した"
+      ],
+      "correct": "つくえの ひだり",
+      "explanation": "ひだり is left, みぎ is right."
+    },
+    {
+      "prompt": "What does がくせい mean?",
+      "options": [
+        "teacher",
+        "company",
+        "student",
+        "classroom"
+      ],
+      "correct": "student",
+      "explanation": "がくせい is a student."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which means cafeteria?",
+      "options": [
+        "かいしゃ",
+        "いえ",
+        "きょうしつ",
+        "しょくどう"
+      ],
+      "correct": "しょくどう",
+      "explanation": "しょくどう is a dining hall or cafeteria."
+    },
+    {
+      "prompt": "Choose the verb for a teacher being somewhere.",
+      "options": [
+        "います",
+        "あります",
+        "のみます",
+        "たべます"
+      ],
+      "correct": "います",
+      "explanation": "Use います for people."
+    },
+    {
+      "prompt": "Complete: きょうしつに がくせい ___ います。",
+      "options": [
+        "を",
+        "が",
+        "から",
+        "です"
+      ],
+      "correct": "が",
+      "explanation": "が introduces who is there; に marks the place."
+    },
+    {
+      "prompt": "Read: たなかさんは つくえの みぎに います。 Where is Tanaka?",
+      "options": [
+        "To the left of the desk",
+        "Under the desk",
+        "To the right of the desk",
+        "Behind the desk"
+      ],
+      "correct": "To the right of the desk",
+      "explanation": "みぎ means right."
+    },
+    {
+      "prompt": "Read: せんせいは きょうしつに いません。しょくどうに います。つくえは きょうしつに あります。 Which is correct?",
+      "options": [
+        "The teacher and desk are both in the classroom.",
+        "The teacher is not in the cafeteria.",
+        "The desk is in the cafeteria.",
+        "The teacher is in the cafeteria; the desk is in the classroom."
+      ],
+      "correct": "The teacher is in the cafeteria; the desk is in the classroom.",
+      "explanation": "います for the teacher, あります for the desk."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

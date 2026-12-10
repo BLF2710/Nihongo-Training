@@ -2,7 +2,7 @@ import { enrollSrsItems } from "../api/srs";
 import type { SrsItem } from "../api/srs";
 import type { CourseUnit } from "../api/units";
 import { introducedKanji, KANJI, kanjiLevel } from "../data/kanji";
-import type { VocabularyItem } from "../data/japaneseUnit1Reference";
+import type { VocabularyItem } from "../data/studyReference";
 import { JAPANESE_STUDY_UNITS } from "../data/japaneseStudyUnits";
 import { getUserHandle } from "./authStorage";
 import { toPlain } from "./furigana";

@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n2-unit-7-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "monono",
+      "prompt": "Complete: <ruby>種<rt>たね</rt></ruby>を<ruby>植<rt>う</rt></ruby>えた＿＿、めが<ruby>出<rt>で</rt></ruby>ない。",
+      "options": [
+        "くせに",
+        "ものの",
+        "がちで",
+        "ほかなく"
+      ],
+      "correctIndex": 1,
+      "explanation": "Although: ものの."
+    },
+    {
+      "id": "kuse-ni",
+      "prompt": "Complete: <ruby>知<rt>し</rt></ruby>っている＿＿、<ruby>教<rt>おし</rt></ruby>えてくれない。",
+      "options": [
+        "ものの",
+        "わりに",
+        "からして",
+        "くせに"
+      ],
+      "correctIndex": 3,
+      "explanation": "Critical even though: くせに."
+    },
+    {
+      "id": "kuse-ni-use",
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>子<rt>こ</rt></ruby>どものくせに、<ruby>生意気<rt>なまいき</rt></ruby>だ。",
+        "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>のくせに、<ruby>勉強<rt>べんきょう</rt></ruby>しない。",
+        "<ruby>先生<rt>せんせい</rt></ruby>、<ruby>知<rt>し</rt></ruby>っているくせに<ruby>教<rt>おし</rt></ruby>えてください。",
+        "<ruby>子<rt>こ</rt></ruby>どものくせに、とてもすなおでいい<ruby>子<rt>こ</rt></ruby>だ。"
+      ],
+      "correctIndex": 0,
+      "explanation": "くせに criticises someone else."
+    },
+    {
+      "id": "ni-shitemo",
+      "prompt": "Complete: じょうだんに＿＿、<ruby>言<rt>い</rt></ruby>い<ruby>過<rt>す</rt></ruby>ぎだ。",
+      "options": [
+        "して",
+        "ものの",
+        "しても",
+        "くせに"
+      ],
+      "correctIndex": 2,
+      "explanation": "Even granting that: にしても."
+    },
+    {
+      "id": "ni-seyo",
+      "prompt": "Complete: <ruby>理由<rt>りゆう</rt></ruby>は<ruby>何<rt>なん</rt></ruby>に＿＿、<ruby>遅刻<rt>ちこく</rt></ruby>はよくない。",
+      "options": [
+        "しては",
+        "<ruby>限<rt>かぎ</rt></ruby>り",
+        "くせに",
+        "せよ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Whatever: <ruby>何<rt>なん</rt></ruby>にせよ."
+    },
+    {
+      "id": "shitemo-shitemo",
+      "prompt": "Read: <ruby>電車<rt>でんしゃ</rt></ruby>にしろバスにしろ、<ruby>一時間<rt>いちじかん</rt></ruby>はかかる。",
+      "options": [
+        "The train is an hour faster.",
+        "Train or bus, it takes an hour.",
+        "Only the bus takes an hour.",
+        "Neither train nor bus goes there."
+      ],
+      "correctIndex": 1,
+      "explanation": "AにしろBにしろ: whether A or B."
+    },
+    {
+      "id": "hanmen",
+      "prompt": "Complete: スマホは<ruby>便利<rt>べんり</rt></ruby>な＿＿、<ruby>時間<rt>じかん</rt></ruby>を<ruby>取<rt>と</rt></ruby>られる。",
+      "options": [
+        "<ruby>反面<rt>はんめん</rt></ruby>",
+        "くせに",
+        "にしても",
+        "に<ruby>反<rt>はん</rt></ruby>して"
+      ],
+      "correctIndex": 0,
+      "explanation": "On the other hand: <ruby>反面<rt>はんめん</rt></ruby>."
+    },
+    {
+      "id": "ni-hanshite",
+      "prompt": "Complete: <ruby>予想<rt>よそう</rt></ruby>に＿＿、<ruby>試合<rt>しあい</rt></ruby>に<ruby>負<rt>ま</rt></ruby>けた。",
+      "options": [
+        "しては",
+        "しても",
+        "<ruby>反<rt>はん</rt></ruby>して",
+        "おうじて"
+      ],
+      "correctIndex": 2,
+      "explanation": "Contrary to: に<ruby>反<rt>はん</rt></ruby>して."
+    },
+    {
+      "id": "mochiron",
+      "prompt": "Complete: この<ruby>店<rt>みせ</rt></ruby>は<ruby>味<rt>あじ</rt></ruby>は＿＿、<ruby>値段<rt>ねだん</rt></ruby>も<ruby>安<rt>やす</rt></ruby>い。",
+      "options": [
+        "<ruby>反面<rt>はんめん</rt></ruby>",
+        "もちろん",
+        "くせに",
+        "ものの"
+      ],
+      "correctIndex": 1,
+      "explanation": "Of course: はもちろん."
+    },
+    {
+      "id": "motoyori",
+      "prompt": "Read: <ruby>国内<rt>こくない</rt></ruby>はもとより、<ruby>世界中<rt>せかいじゅう</rt></ruby>から<ruby>客<rt>きゃく</rt></ruby>が<ruby>来<rt>く</rt></ruby>る。",
+      "options": [
+        "Only local visitors come.",
+        "Nobody comes from abroad.",
+        "The world has no visitors.",
+        "Visitors come from all over the world, not just at home."
+      ],
+      "correctIndex": 3,
+      "explanation": "はもとより: not to mention."
+    },
+    {
+      "id": "sura",
+      "prompt": "Complete: <ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>水<rt>みず</rt></ruby>＿＿<ruby>飲<rt>の</rt></ruby>めなかった。",
+      "options": [
+        "もちろん",
+        "<ruby>反面<rt>はんめん</rt></ruby>",
+        "すら",
+        "くせに"
+      ],
+      "correctIndex": 2,
+      "explanation": "Even: すら."
+    },
+    {
+      "id": "de-sae",
+      "prompt": "Complete: <ruby>先生<rt>せんせい</rt></ruby>＿＿、この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>解<rt>と</rt></ruby>けなかった。",
+      "options": [
+        "でさえ",
+        "はもとより",
+        "にしても",
+        "ものの"
+      ],
+      "correctIndex": 0,
+      "explanation": "Even (a person): でさえ."
+    },
+    {
+      "id": "sura-negative",
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "その<ruby>村<rt>むら</rt></ruby>には<ruby>電気<rt>でんき</rt></ruby>すらあった。",
+        "その<ruby>村<rt>むら</rt></ruby>は<ruby>電気<rt>でんき</rt></ruby>すら、もちろんある。",
+        "その<ruby>村<rt>むら</rt></ruby>には<ruby>電気<rt>でんき</rt></ruby>のすらなかった。",
+        "その<ruby>村<rt>むら</rt></ruby>には<ruby>電気<rt>でんき</rt></ruby>すらなかった。"
+      ],
+      "correctIndex": 3,
+      "explanation": "すら usually goes with a negative."
+    },
+    {
+      "id": "vocab-kikou",
+      "prompt": "Which word means \"climate\"?",
+      "options": [
+        "<ruby>天候<rt>てんこう</rt></ruby>",
+        "<ruby>気候<rt>きこう</rt></ruby>",
+        "<ruby>過去<rt>かこ</rt></ruby>",
+        "<ruby>死亡<rt>しぼう</rt></ruby>"
+      ],
+      "correctIndex": 1,
+      "explanation": "<ruby>気候<rt>きこう</rt></ruby>: climate."
+    },
+    {
+      "id": "kanji-ryoushi",
+      "prompt": "How is 漁師⁠ read?",
+      "options": [
+        "ぎょし",
+        "りょうじ",
+        "りょうし",
+        "ぎょうし"
+      ],
+      "correctIndex": 2,
+      "explanation": "漁師⁠ is read りょうし."
+    }
+  ]
+}

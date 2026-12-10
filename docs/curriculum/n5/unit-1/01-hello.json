@@ -1,0 +1,310 @@
+{
+  "id": "japanese-n5-unit-1-hello",
+  "slug": "n5-unit-1-hello",
+  "unit": "Japanese N5 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "How to Say Hello",
+  "title_jp": "こんにちは",
+  "objectives": [
+    "I can greet people at different times of day.",
+    "Choose polite or casual greetings",
+    "Say thank you, excuse me and see you"
+  ],
+  "vocabulary": [
+    [
+      "おはよう",
+      "ohayou",
+      "good morning (casual)"
+    ],
+    [
+      "おはようございます",
+      "ohayou gozaimasu",
+      "good morning (polite)"
+    ],
+    [
+      "こんにちは",
+      "konnichiwa",
+      "hello / good afternoon"
+    ],
+    [
+      "こんばんは",
+      "konbanwa",
+      "good evening"
+    ],
+    [
+      "ありがとう",
+      "arigatou",
+      "thank you (casual)"
+    ],
+    [
+      "ありがとうございます",
+      "arigatou gozaimasu",
+      "thank you (polite)"
+    ],
+    [
+      "すみません",
+      "sumimasen",
+      "excuse me / sorry"
+    ],
+    [
+      "またね",
+      "mata ne",
+      "see you (casual)"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Greetings change with the time and the person",
+    "text": "Japanese greetings depend on the time of day: おはようございます in the morning, こんにちは during the day and こんばんは in the evening.\n\nThey also depend on who you are talking to. With friends, short casual forms are fine: おはよう, ありがとう, またね. With teachers and people you do not know well, use the longer polite forms: おはようございます, ありがとうございます.",
+    "examples": [
+      "おはようございます (morning)",
+      "こんにちは (daytime)",
+      "こんばんは (evening)",
+      "ありがとう → ありがとうございます"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Greet by the time of day",
+      "pattern": "おはようございます / こんにちは / こんばんは",
+      "explanation": "Choose the greeting for the time: おはようございます until late morning, こんにちは for the rest of the day, and こんばんは once it is dark. Add the person's name with さん to make it warmer.",
+      "examples": [
+        {
+          "japanese": "おはようございます。",
+          "romaji": "Ohayou gozaimasu.",
+          "meaning": "Good morning."
+        },
+        {
+          "japanese": "こんにちは。",
+          "romaji": "Konnichiwa.",
+          "meaning": "Hello. / Good afternoon."
+        },
+        {
+          "japanese": "こんばんは。",
+          "romaji": "Konbanwa.",
+          "meaning": "Good evening."
+        },
+        {
+          "japanese": "たなかさん、こんにちは。",
+          "romaji": "Tanaka-san, konnichiwa.",
+          "meaning": "Hello, Ms Tanaka."
+        }
+      ],
+      "notes": [
+        "The final は in こんにちは and こんばんは is read wa.",
+        "こんにちは is not used with your own family at home."
+      ]
+    },
+    {
+      "title": "Polite or casual",
+      "pattern": "ありがとう → ありがとうございます / おはよう → おはようございます",
+      "explanation": "Adding ございます makes a greeting or a thank-you polite. Use the short forms with friends and the long forms with teachers, staff and people you have just met. すみません is polite on its own; またね is only for friends.",
+      "examples": [
+        {
+          "japanese": "ありがとうございます。",
+          "romaji": "Arigatou gozaimasu.",
+          "meaning": "Thank you. (polite)"
+        },
+        {
+          "japanese": "ありがとう。",
+          "romaji": "Arigatou.",
+          "meaning": "Thanks. (casual)"
+        },
+        {
+          "japanese": "すみません。",
+          "romaji": "Sumimasen.",
+          "meaning": "Excuse me. / Sorry."
+        },
+        {
+          "japanese": "またね。",
+          "romaji": "Mata ne.",
+          "meaning": "See you!"
+        }
+      ],
+      "notes": [
+        "すみません can get someone's attention, say sorry, or even say thank you when someone has gone to trouble for you."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "おはようございます。",
+      "Good morning."
+    ],
+    [
+      "こんばんは。",
+      "Good evening."
+    ],
+    [
+      "ありがとうございます。",
+      "Thank you."
+    ],
+    [
+      "すみません。",
+      "Excuse me."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "おはよう。",
+      "さくら",
+      "おはよう。"
+    ],
+    [
+      "マリア",
+      "たなかさん、こんにちは。",
+      "たなか",
+      "こんにちは。"
+    ],
+    [
+      "アン",
+      "すみません。",
+      "たなか",
+      "はい。"
+    ],
+    [
+      "さくら",
+      "ありがとう。またね。",
+      "けん",
+      "またね。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "What does おはようございます mean?",
+      "options": [
+        "Good evening",
+        "Good morning",
+        "Thank you",
+        "See you"
+      ],
+      "correct": "Good morning",
+      "explanation": "おはようございます means good morning."
+    },
+    {
+      "prompt": "You meet your teacher in the morning. What should you say?",
+      "options": [
+        "おはよう",
+        "こんばんは",
+        "おはようございます",
+        "またね"
+      ],
+      "correct": "おはようございます",
+      "explanation": "Use the polite greeting おはようございます with a teacher."
+    },
+    {
+      "prompt": "Which is more polite?",
+      "options": [
+        "ありがとう",
+        "またね",
+        "おはよう",
+        "ありがとうございます"
+      ],
+      "correct": "ありがとうございます",
+      "explanation": "ありがとうございます is the polite thank-you."
+    },
+    {
+      "prompt": "Translate: Good evening.",
+      "options": [
+        "こんばんは",
+        "こんにちは",
+        "おはようございます",
+        "ありがとう"
+      ],
+      "correct": "こんばんは",
+      "explanation": "こんばんは is the evening greeting."
+    },
+    {
+      "prompt": "How is the last は of こんにちは read?",
+      "options": [
+        "ha",
+        "wa",
+        "ka",
+        "na"
+      ],
+      "correct": "wa",
+      "explanation": "In greetings like こんにちは, the final は is read wa."
+    },
+    {
+      "prompt": "You want to get a shop assistant's attention. What do you say?",
+      "options": [
+        "またね",
+        "おはよう",
+        "すみません",
+        "ありがとう"
+      ],
+      "correct": "すみません",
+      "explanation": "すみません politely gets someone's attention."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "What does すみません mean?",
+      "options": [
+        "See you",
+        "Good morning",
+        "Thank you",
+        "Excuse me / Sorry"
+      ],
+      "correct": "Excuse me / Sorry",
+      "explanation": "すみません is excuse me or sorry."
+    },
+    {
+      "prompt": "You greet a friend in the morning. Choose the casual option.",
+      "options": [
+        "おはよう",
+        "おはようございます",
+        "こんばんは",
+        "すみません"
+      ],
+      "correct": "おはよう",
+      "explanation": "おはよう is the casual morning greeting."
+    },
+    {
+      "prompt": "Which expression is a polite thank-you?",
+      "options": [
+        "ありがとう",
+        "ありがとうございます",
+        "またね",
+        "こんにちは"
+      ],
+      "correct": "ありがとうございます",
+      "explanation": "ございます makes it polite."
+    },
+    {
+      "prompt": "Translate: Hello / Good afternoon.",
+      "options": [
+        "こんばんは",
+        "おはよう",
+        "こんにちは",
+        "またね"
+      ],
+      "correct": "こんにちは",
+      "explanation": "こんにちは is the daytime greeting."
+    },
+    {
+      "prompt": "You leave a friend after class. What do you say?",
+      "options": [
+        "おはようございます",
+        "こんばんは",
+        "すみません",
+        "またね"
+      ],
+      "correct": "またね",
+      "explanation": "またね is a casual see you."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

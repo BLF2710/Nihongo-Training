@@ -50,11 +50,11 @@ test("an export applied to the course files replaces the edited fields and lists
   const { applyLessonEdits } = require("../../scripts/course-import/apply-lesson-edits.mjs");
   const [first, second] = lessons;
   const edit = { ...editable(first), title: "Edited", grammar: undefined };
-  const result = applyLessonEdits([first, second], { [first.id]: edit, "japanese-n5-unit-1-introductions": editable(first) });
+  const result = applyLessonEdits([first, second], { [first.id]: edit, "japanese-n5-unit-99-not-a-lesson": editable(first) });
   assert.equal(result.lessons[0].title, "Edited"); assert.equal(result.lessons[0].slug, first.slug, "ids, slugs and units are kept");
   assert.equal("grammar" in result.lessons[0], false, "a field the edit removed is removed");
   assert.equal(result.lessons[1], second, "other lessons are untouched");
-  assert.deepEqual([result.applied, result.missing], [[first.id], ["japanese-n5-unit-1-introductions"]]);
+  assert.deepEqual([result.applied, result.missing], [[first.id], ["japanese-n5-unit-99-not-a-lesson"]]);
 });
 
 // English lessons, checked by the English course's rules.

@@ -4,8 +4,7 @@ import { useSearchParams } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import { GrammarCard, VocabularyCard } from "../components/StudyReferenceCards";
 import VocabularyFlashcards from "../components/VocabularyFlashcard";
-import type { StudyUnit } from "../data/japaneseUnit1Reference";
-import { JAPANESE_UNIT_1_REFERENCE } from "../data/japaneseUnit1Reference";
+import type { StudyUnit } from "../data/studyReference";
 import { JAPANESE_STUDY_UNITS } from "../data/japaneseStudyUnits";
 import { KanjiAttribution } from "../components/KanjiReferences";
 import LevelSwitch from "../components/LevelSwitch";
@@ -13,12 +12,12 @@ import { inLevel, useShownLevel } from "../lib/courseLevel";
 import type { CourseLevel } from "../lib/courseLevel";
 import { IslandBoard, SHEET } from "../components/theme/IslandBoard";
 
-export default function StudyReferencePage({ kind, unit: defaultUnit = JAPANESE_UNIT_1_REFERENCE }: { kind: "vocabulary" | "grammar"; unit?: StudyUnit }) {
+export default function StudyReferencePage({ kind, unit: defaultUnit = JAPANESE_STUDY_UNITS[0] }: { kind: "vocabulary" | "grammar"; unit?: StudyUnit }) {
   const [params, setParams] = useSearchParams();
   // Unit numbers restart at each level, so the unit list shows one level at a time.
   const level = useShownLevel(params.get("unit"));
   const units = JAPANESE_STUDY_UNITS.filter(inLevel(level));
-  const unit = units.find(item => item.id === params.get("unit")) ?? (inLevel(level)(defaultUnit) ? defaultUnit : units[0]);
+  const unit = units.find(item => item.id === params.get("unit")) ?? (defaultUnit && inLevel(level)(defaultUnit) ? defaultUnit : units[0]);
   if (!unit) return <NoUnits kind={kind} level={level} />;
   return <StudyReferenceContent key={`${kind}:${unit.id}`} kind={kind} unit={unit} level={level} units={units}
     initialLesson={params.get("lesson") ?? "all"} onUnitChange={id => setParams({ unit: id })} />;

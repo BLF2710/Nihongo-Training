@@ -1,0 +1,513 @@
+{
+  "id": "japanese-n2-unit-5-based-on",
+  "slug": "n2-unit-5-based-on",
+  "unit": "Japanese N2 Unit 5",
+  "unit_number": 5,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "Based on a True Story",
+  "title_jp": "〜に もとづいて",
+  "objectives": [
+    "I can say what something is based on.",
+    "Say \"based on\" with 〜にもとづいて",
+    "Use 〜をもとに and 〜にそって",
+    "Talk about records, training, knowledge, memory, advice and visits"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>記録<rt>きろく</rt></ruby>",
+      "",
+      "record (+ する: to record)"
+    ],
+    [
+      "<ruby>録音<rt>ろくおん</rt></ruby>",
+      "",
+      "audio recording (+ する)"
+    ],
+    [
+      "<ruby>訓練<rt>くんれん</rt></ruby>",
+      "",
+      "training, drill (+ する)"
+    ],
+    [
+      "<ruby>訓読<rt>くんよ</rt></ruby>み",
+      "",
+      "kun reading (native Japanese reading)"
+    ],
+    [
+      "<ruby>知識<rt>ちしき</rt></ruby>",
+      "",
+      "knowledge"
+    ],
+    [
+      "<ruby>意識<rt>いしき</rt></ruby>",
+      "",
+      "consciousness, awareness (+ する: to be aware of)"
+    ],
+    [
+      "<ruby>覚<rt>おぼ</rt></ruby>える",
+      "",
+      "to memorise, remember"
+    ],
+    [
+      "<ruby>覚<rt>さ</rt></ruby>める",
+      "",
+      "to wake up"
+    ],
+    [
+      "<ruby>相談<rt>そうだん</rt></ruby>",
+      "",
+      "consultation, advice (+ する: to consult)"
+    ],
+    [
+      "<ruby>訪<rt>たず</rt></ruby>ねる",
+      "",
+      "to visit"
+    ],
+    [
+      "<ruby>訪問<rt>ほうもん</rt></ruby>",
+      "",
+      "visit (+ する)"
+    ],
+    [
+      "〜にもとづいて",
+      "",
+      "based on"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "記録",
+      "word_reading": "きろく"
+    },
+    {
+      "word_japanese": "録音",
+      "word_reading": "ろくおん"
+    },
+    {
+      "word_japanese": "訓練",
+      "word_reading": "くんれん"
+    },
+    {
+      "word_japanese": "訓読み",
+      "word_reading": "くんよみ"
+    },
+    {
+      "word_japanese": "知識",
+      "word_reading": "ちしき"
+    },
+    {
+      "word_japanese": "意識",
+      "word_reading": "いしき"
+    },
+    {
+      "word_japanese": "覚える",
+      "word_reading": "おぼえる"
+    },
+    {
+      "word_japanese": "覚める",
+      "word_reading": "さめる"
+    },
+    {
+      "word_japanese": "相談",
+      "word_reading": "そうだん"
+    },
+    {
+      "word_japanese": "訪ねる",
+      "word_reading": "たずねる"
+    },
+    {
+      "word_japanese": "訪問",
+      "word_reading": "ほうもん"
+    }
+  ],
+  "concept": {
+    "title": "Based on",
+    "text": "N にもとづいて says something rests firmly on facts, data or rules:\nこの<ruby>映画<rt>えいが</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>にもとづいている。 This film is based on a true story.\n\nN をもとに(して) says N is the source material you started from:\n<ruby>祖母<rt>そぼ</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>をもとに、<ruby>小説<rt>しょうせつ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いた。\n\nN にそって means \"following, along\" a plan, a river or a road.",
+    "examples": [
+      "データにもとづいて、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てる。",
+      "<ruby>計画<rt>けいかく</rt></ruby>にそって、<ruby>工事<rt>こうじ</rt></ruby>をすすめます。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Based on: 〜にもとづいて",
+      "pattern": "N + にもとづいて / にもとづく N",
+      "explanation": "Facts, data, rules or experience are the solid basis. Before a noun: にもとづいた or にもとづく.",
+      "examples": [
+        {
+          "japanese": "この<ruby>映画<rt>えいが</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>にもとづいて<ruby>作<rt>つく</rt></ruby>られた。",
+          "romaji": "",
+          "meaning": "This film was made based on a true story."
+        },
+        {
+          "japanese": "データにもとづいて、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てる。",
+          "romaji": "",
+          "meaning": "We make plans based on the data."
+        },
+        {
+          "japanese": "ほうりつにもとづいたはんだんをする。",
+          "romaji": "",
+          "meaning": "We make decisions based on the law."
+        },
+        {
+          "japanese": "ちょうさの<ruby>記録<rt>きろく</rt></ruby>にもとづいて、<ruby>報告書<rt>ほうこくしょ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いた。",
+          "romaji": "",
+          "meaning": "I wrote the report based on the survey records."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "From, along: 〜をもとに / 〜にそって",
+      "pattern": "N + をもとに(して) / にそって",
+      "explanation": "をもとに: N is the material something new was made from. にそって: following a plan or a line.",
+      "examples": [
+        {
+          "japanese": "<ruby>祖母<rt>そぼ</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>をもとに、<ruby>小説<rt>しょうせつ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いた。",
+          "romaji": "",
+          "meaning": "I wrote a novel based on my grandmother's stories."
+        },
+        {
+          "japanese": "アンケートの<ruby>結果<rt>けっか</rt></ruby>をもとにして、<ruby>新<rt>あたら</rt></ruby>しい<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えた。",
+          "romaji": "",
+          "meaning": "We came up with a new product from the survey results."
+        },
+        {
+          "japanese": "<ruby>計画<rt>けいかく</rt></ruby>にそって、<ruby>工事<rt>こうじ</rt></ruby>をすすめます。",
+          "romaji": "",
+          "meaning": "The work will go ahead according to the plan."
+        },
+        {
+          "japanese": "<ruby>川<rt>かわ</rt></ruby>にそって、さくらの<ruby>木<rt>き</rt></ruby>がならんでいる。",
+          "romaji": "",
+          "meaning": "Cherry trees line the river."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>百<rt>ひゃく</rt></ruby>メートル<ruby>走<rt>そう</rt></ruby>で<ruby>新<rt>しん</rt></ruby><ruby>記録<rt>きろく</rt></ruby>を<ruby>出<rt>だ</rt></ruby>した。",
+      "He set a new record in the hundred metres."
+    ],
+    [
+      "<ruby>授業<rt>じゅぎょう</rt></ruby>を<ruby>録音<rt>ろくおん</rt></ruby>してもいいですか。",
+      "May I record the lesson?"
+    ],
+    [
+      "<ruby>困<rt>こま</rt></ruby>ったことがあったら、いつでも<ruby>相談<rt>そうだん</rt></ruby>してください。",
+      "If you have a problem, come and talk to me any time."
+    ],
+    [
+      "<ruby>週末<rt>しゅうまつ</rt></ruby>、<ruby>昔<rt>むかし</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>を<ruby>訪<rt>たず</rt></ruby>ねた。",
+      "At the weekend I visited my old teacher."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "この<ruby>映画<rt>えいが</rt></ruby>、<ruby>本当<rt>ほんとう</rt></ruby>にあった<ruby>話<rt>はなし</rt></ruby>？",
+      "ゆき",
+      "うん、<ruby>実際<rt>じっさい</rt></ruby>の<ruby>事件<rt>じけん</rt></ruby>にもとづいているんだって。"
+    ],
+    [
+      "アナ",
+      "<ruby>漢字<rt>かんじ</rt></ruby>の<ruby>訓読<rt>くんよ</rt></ruby>み、なかなか<ruby>覚<rt>おぼ</rt></ruby>えられません。",
+      "たなか",
+      "<ruby>例文<rt>れいぶん</rt></ruby>をもとに<ruby>覚<rt>おぼ</rt></ruby>えると、<ruby>意識<rt>いしき</rt></ruby>しなくても<ruby>使<rt>つか</rt></ruby>えるようになりますよ。"
+    ],
+    [
+      "マイ",
+      "じしんの<ruby>訓練<rt>くんれん</rt></ruby>、<ruby>明日<rt>あした</rt></ruby>だよね。",
+      "リー",
+      "うん。マニュアルにそって、<ruby>外<rt>そと</rt></ruby>に<ruby>出<rt>で</rt></ruby>るんだよね。"
+    ],
+    [
+      "<ruby>課長<rt>かちょう</rt></ruby>",
+      "<ruby>来週<rt>らいしゅう</rt></ruby>のお<ruby>客様<rt>きゃくさま</rt></ruby><ruby>訪問<rt>ほうもん</rt></ruby>、<ruby>資料<rt>しりょう</rt></ruby>はできた？",
+      "けん",
+      "はい。<ruby>先月<rt>せんげつ</rt></ruby>の<ruby>記録<rt>きろく</rt></ruby>にもとづいて<ruby>作<rt>つく</rt></ruby>りました。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "録",
+      "onyomi": [
+        "ロク"
+      ],
+      "kunyomi": [
+        "しる.す",
+        "と.る"
+      ],
+      "meaning_en": "record",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "記録",
+          "reading": "きろく",
+          "en": "record"
+        },
+        {
+          "word": "録音",
+          "reading": "ろくおん",
+          "en": "recording"
+        }
+      ],
+      "mnemonic": "Metal (金) carved to keep a record."
+    },
+    {
+      "char": "訓",
+      "onyomi": [
+        "クン",
+        "キン"
+      ],
+      "kunyomi": [
+        "おし.える",
+        "よ.む",
+        "くん.ずる"
+      ],
+      "meaning_en": "instruction; kun reading",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "訓練",
+          "reading": "くんれん",
+          "en": "training"
+        },
+        {
+          "word": "訓読み",
+          "reading": "くんよみ",
+          "en": "kun reading"
+        }
+      ],
+      "mnemonic": "Words (言) that flow like a river (川): teaching."
+    },
+    {
+      "char": "識",
+      "onyomi": [
+        "シキ"
+      ],
+      "kunyomi": [
+        "し.る",
+        "しる.す"
+      ],
+      "meaning_en": "know",
+      "stroke_count": 19,
+      "example_words": [
+        {
+          "word": "知識",
+          "reading": "ちしき",
+          "en": "knowledge"
+        },
+        {
+          "word": "意識",
+          "reading": "いしき",
+          "en": "consciousness"
+        }
+      ],
+      "mnemonic": "Words (言) marked so you can recognise them."
+    },
+    {
+      "char": "覚",
+      "onyomi": [
+        "カク"
+      ],
+      "kunyomi": [
+        "おぼ.える",
+        "さ.ます",
+        "さ.める",
+        "さと.る"
+      ],
+      "meaning_en": "remember; wake",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "覚える",
+          "reading": "おぼえる",
+          "en": "to memorise"
+        },
+        {
+          "word": "覚める",
+          "reading": "さめる",
+          "en": "to wake up"
+        }
+      ],
+      "mnemonic": "Seeing (見) under a roof: becoming aware."
+    },
+    {
+      "char": "談",
+      "onyomi": [
+        "ダン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "talk",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "相談",
+          "reading": "そうだん",
+          "en": "consultation"
+        },
+        {
+          "word": "冗談",
+          "reading": "じょうだん",
+          "en": "joke"
+        }
+      ],
+      "mnemonic": "Words (言) around a warm fire (炎)."
+    },
+    {
+      "char": "訪",
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [
+        "おとず.れる",
+        "たず.ねる",
+        "と.う"
+      ],
+      "meaning_en": "visit",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "訪ねる",
+          "reading": "たずねる",
+          "en": "to visit"
+        },
+        {
+          "word": "訪問",
+          "reading": "ほうもん",
+          "en": "visit"
+        }
+      ],
+      "mnemonic": "Words (言) in every direction (方): asking at doors."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: この<ruby>映画<rt>えいが</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>に＿＿<ruby>作<rt>つく</rt></ruby>られた。",
+      "options": [
+        "そって",
+        "しては",
+        "<ruby>限<rt>かぎ</rt></ruby>って",
+        "もとづいて"
+      ],
+      "correct": "もとづいて",
+      "explanation": "Based on: にもとづいて."
+    },
+    {
+      "prompt": "Complete: <ruby>祖母<rt>そぼ</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>を＿＿、<ruby>小説<rt>しょうせつ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いた。",
+      "options": [
+        "もとに",
+        "もとづいて",
+        "そって",
+        "わりに"
+      ],
+      "correct": "もとに",
+      "explanation": "Source material: をもとに."
+    },
+    {
+      "prompt": "Complete: <ruby>川<rt>かわ</rt></ruby>に＿＿、さくらの<ruby>木<rt>き</rt></ruby>がならんでいる。",
+      "options": [
+        "もとづいて",
+        "そって",
+        "もとに",
+        "しては"
+      ],
+      "correct": "そって",
+      "explanation": "Along: にそって."
+    },
+    {
+      "prompt": "Which word means \"knowledge\"?",
+      "options": [
+        "<ruby>意識<rt>いしき</rt></ruby>",
+        "<ruby>記録<rt>きろく</rt></ruby>",
+        "<ruby>知識<rt>ちしき</rt></ruby>",
+        "<ruby>訓練<rt>くんれん</rt></ruby>"
+      ],
+      "correct": "<ruby>知識<rt>ちしき</rt></ruby>",
+      "explanation": "<ruby>知識<rt>ちしき</rt></ruby>: knowledge."
+    },
+    {
+      "prompt": "How is 訪問⁠ read?",
+      "options": [
+        "ほもん",
+        "たずもん",
+        "ぼうもん",
+        "ほうもん"
+      ],
+      "correct": "ほうもん",
+      "explanation": "訪問⁠ is read ほうもん."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>初心者<rt>しょしんしゃ</rt></ruby>に＿＿、<ruby>上手<rt>じょうず</rt></ruby>だ。",
+      "options": [
+        "しては",
+        "もとづいて",
+        "そって",
+        "もとに"
+      ],
+      "correct": "しては",
+      "explanation": "For a: にしては."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: データにもとづいて、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てる。",
+      "options": [
+        "We make plans without data.",
+        "We make plans based on the data.",
+        "We collect data after the plan.",
+        "The data is based on the plan."
+      ],
+      "correct": "We make plans based on the data.",
+      "explanation": "にもとづいて: based on."
+    },
+    {
+      "prompt": "Which word means \"to wake up\"?",
+      "options": [
+        "<ruby>覚<rt>おぼ</rt></ruby>える",
+        "<ruby>訪<rt>たず</rt></ruby>ねる",
+        "<ruby>覚<rt>さ</rt></ruby>める",
+        "<ruby>相談<rt>そうだん</rt></ruby>する"
+      ],
+      "correct": "<ruby>覚<rt>さ</rt></ruby>める",
+      "explanation": "<ruby>覚<rt>さ</rt></ruby>める: to wake up."
+    },
+    {
+      "prompt": "Read: <ruby>困<rt>こま</rt></ruby>ったことがあったら、いつでも<ruby>相談<rt>そうだん</rt></ruby>してください。",
+      "options": [
+        "Don't tell me about your problems.",
+        "Problems never happen here.",
+        "Talk to me only on weekends.",
+        "Come and talk to me any time you have a problem."
+      ],
+      "correct": "Come and talk to me any time you have a problem.",
+      "explanation": "<ruby>相談<rt>そうだん</rt></ruby>: advice."
+    },
+    {
+      "prompt": "Read: <ruby>計画<rt>けいかく</rt></ruby>にそって、<ruby>工事<rt>こうじ</rt></ruby>をすすめます。",
+      "options": [
+        "The work will follow the plan.",
+        "The work has no plan.",
+        "The plan was changed for the work.",
+        "The work is along the river."
+      ],
+      "correct": "The work will follow the plan.",
+      "explanation": "にそって: following."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-5-for-a"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

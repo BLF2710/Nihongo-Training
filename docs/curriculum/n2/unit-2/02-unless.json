@@ -1,0 +1,514 @@
+{
+  "id": "japanese-n2-unit-2-unless",
+  "slug": "n2-unit-2-unless",
+  "unit": "Japanese N2 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Unless It Rains",
+  "title_jp": "〜ない かぎり",
+  "objectives": [
+    "I can say something holds as long as, or unless, a condition is met.",
+    "Say \"unless\" with V-ない かぎり",
+    "Say \"as long as\" and \"as far as\" with 〜かぎり / 〜かぎりでは",
+    "Talk about income, preparation, tools and what is left over"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>得<rt>え</rt></ruby>る",
+      "",
+      "to get, gain (written)"
+    ],
+    [
+      "<ruby>得<rt>とく</rt></ruby>",
+      "",
+      "profit, gain (<ruby>得<rt>とく</rt></ruby>をする: to benefit)"
+    ],
+    [
+      "<ruby>収入<rt>しゅうにゅう</rt></ruby>",
+      "",
+      "income"
+    ],
+    [
+      "<ruby>支<rt>ささ</rt></ruby>える",
+      "",
+      "to support"
+    ],
+    [
+      "<ruby>支店<rt>してん</rt></ruby>",
+      "",
+      "branch office"
+    ],
+    [
+      "<ruby>備<rt>そな</rt></ruby>える",
+      "",
+      "to prepare for, provide"
+    ],
+    [
+      "<ruby>道具<rt>どうぐ</rt></ruby>",
+      "",
+      "tool"
+    ],
+    [
+      "<ruby>具体的<rt>ぐたいてき</rt></ruby>",
+      "",
+      "concrete, specific"
+    ],
+    [
+      "<ruby>余<rt>あま</rt></ruby>る",
+      "",
+      "to be left over"
+    ],
+    [
+      "<ruby>余計<rt>よけい</rt></ruby>",
+      "",
+      "extra, unnecessary"
+    ],
+    [
+      "〜ないかぎり",
+      "",
+      "unless"
+    ],
+    [
+      "〜かぎりでは",
+      "",
+      "as far as"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "得る",
+      "word_reading": "える"
+    },
+    {
+      "word_japanese": "得",
+      "word_reading": "とく"
+    },
+    {
+      "word_japanese": "収入",
+      "word_reading": "しゅうにゅう"
+    },
+    {
+      "word_japanese": "支える",
+      "word_reading": "ささえる"
+    },
+    {
+      "word_japanese": "支店",
+      "word_reading": "してん"
+    },
+    {
+      "word_japanese": "備える",
+      "word_reading": "そなえる"
+    },
+    {
+      "word_japanese": "道具",
+      "word_reading": "どうぐ"
+    },
+    {
+      "word_japanese": "具体的",
+      "word_reading": "ぐたいてき"
+    },
+    {
+      "word_japanese": "余る",
+      "word_reading": "あまる"
+    },
+    {
+      "word_japanese": "余計",
+      "word_reading": "よけい"
+    }
+  ],
+  "concept": {
+    "title": "Limits of a condition",
+    "text": "V-ない かぎり means \"unless\": the result holds until the condition changes.\n<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らないかぎり、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>います。 Unless it rains, the match goes ahead.\n\nV-る かぎり means \"as long as\":\n<ruby>体<rt>からだ</rt></ruby>が<ruby>動<rt>うご</rt></ruby>くかぎり、<ruby>働<rt>はたら</rt></ruby>きたい。 As long as my body works, I want to work.\n\nV-た / V-ている かぎりでは means \"as far as\" what you know or saw:\n<ruby>私<rt>わたし</rt></ruby>が<ruby>知<rt>し</rt></ruby>っているかぎりでは… As far as I know…",
+    "examples": [
+      "<ruby>収入<rt>しゅうにゅう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えないかぎり、<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しは<ruby>無理<rt>むり</rt></ruby>だ。",
+      "<ruby>調<rt>しら</rt></ruby>べたかぎりでは、この<ruby>道具<rt>どうぐ</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>安<rt>やす</rt></ruby>い。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Unless: V-ない かぎり",
+      "pattern": "V-ない + かぎり、〜",
+      "explanation": "The second half stays true as long as the condition does not happen. It sounds firmer than なければ.",
+      "examples": [
+        {
+          "japanese": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らないかぎり、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>います。",
+          "romaji": "",
+          "meaning": "Unless it rains, the match will be held."
+        },
+        {
+          "japanese": "<ruby>努力<rt>どりょく</rt></ruby>しないかぎり、<ruby>上手<rt>じょうず</rt></ruby>にはならない。",
+          "romaji": "",
+          "meaning": "You won't improve unless you put in the effort."
+        },
+        {
+          "japanese": "<ruby>収入<rt>しゅうにゅう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えないかぎり、<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しは<ruby>無理<rt>むり</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "Unless my income goes up, moving is out of the question."
+        },
+        {
+          "japanese": "<ruby>本人<rt>ほんにん</rt></ruby>が<ruby>来<rt>こ</rt></ruby>ないかぎり、<ruby>書類<rt>しょるい</rt></ruby>はわたせません。",
+          "romaji": "",
+          "meaning": "We can't hand over the papers unless the person comes in person."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "As long as / as far as: 〜かぎり / 〜かぎりでは",
+      "pattern": "V-る かぎり (as long as) / V-た・V-ている かぎりでは (as far as)",
+      "explanation": "かぎり sets a limit in time or knowledge. With かぎりでは, the speaker admits they may not know everything.",
+      "examples": [
+        {
+          "japanese": "<ruby>体<rt>からだ</rt></ruby>が<ruby>動<rt>うご</rt></ruby>くかぎり、<ruby>働<rt>はたら</rt></ruby>き<ruby>続<rt>つづ</rt></ruby>けたい。",
+          "romaji": "",
+          "meaning": "I want to keep working as long as my body lets me."
+        },
+        {
+          "japanese": "<ruby>家族<rt>かぞく</rt></ruby>が<ruby>支<rt>ささ</rt></ruby>えてくれるかぎり、がんばれる。",
+          "romaji": "",
+          "meaning": "As long as my family supports me, I can keep going."
+        },
+        {
+          "japanese": "<ruby>私<rt>わたし</rt></ruby>が<ruby>知<rt>し</rt></ruby>っているかぎりでは、<ruby>彼<rt>かれ</rt></ruby>はどくしんだ。",
+          "romaji": "",
+          "meaning": "As far as I know, he is single."
+        },
+        {
+          "japanese": "<ruby>調<rt>しら</rt></ruby>べたかぎりでは、この<ruby>道具<rt>どうぐ</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>安<rt>やす</rt></ruby>い。",
+          "romaji": "",
+          "meaning": "As far as I could find, this tool is the cheapest."
+        }
+      ],
+      "notes": [
+        "N3's 〜とは<ruby>限<rt>かぎ</rt></ruby>らない (not necessarily) uses the same kanji."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "じしんに<ruby>備<rt>そな</rt></ruby>えて、<ruby>水<rt>みず</rt></ruby>を<ruby>買<rt>か</rt></ruby>っておいた。",
+      "I bought water in case of an earthquake."
+    ],
+    [
+      "もっと<ruby>具体的<rt>ぐたいてき</rt></ruby>に<ruby>説明<rt>せつめい</rt></ruby>してください。",
+      "Please explain more specifically."
+    ],
+    [
+      "<ruby>料理<rt>りょうり</rt></ruby>が<ruby>余<rt>あま</rt></ruby>ったので、となりの<ruby>人<rt>ひと</rt></ruby>にあげた。",
+      "There was food left over, so I gave it to my neighbour."
+    ],
+    [
+      "<ruby>余計<rt>よけい</rt></ruby>なことは<ruby>言<rt>い</rt></ruby>わないほうがいい。",
+      "Better not to say anything unnecessary."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>明日<rt>あした</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>だったらどうなる？",
+      "コーチ",
+      "<ruby>大雨<rt>おおあめ</rt></ruby>にならないかぎり、やるよ。"
+    ],
+    [
+      "アナ",
+      "あの<ruby>二人<rt>ふたり</rt></ruby>、<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>っているんですか。",
+      "たなか",
+      "<ruby>私<rt>わたし</rt></ruby>が<ruby>知<rt>し</rt></ruby>っているかぎりでは、ただの<ruby>友達<rt>ともだち</rt></ruby>ですよ。"
+    ],
+    [
+      "マイ",
+      "この<ruby>道具<rt>どうぐ</rt></ruby>、どこで<ruby>買<rt>か</rt></ruby>ったの？",
+      "リー",
+      "<ruby>駅前<rt>えきまえ</rt></ruby>の<ruby>支店<rt>してん</rt></ruby>。ほかの<ruby>店<rt>みせ</rt></ruby>より<ruby>安<rt>やす</rt></ruby>くて<ruby>得<rt>とく</rt></ruby>だったよ。"
+    ],
+    [
+      "<ruby>部長<rt>ぶちょう</rt></ruby>",
+      "<ruby>計画<rt>けいかく</rt></ruby>をもう<ruby>少<rt>すこ</rt></ruby>し<ruby>具体的<rt>ぐたいてき</rt></ruby>に<ruby>話<rt>はな</rt></ruby>してくれる？",
+      "けん",
+      "はい。<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>道具<rt>どうぐ</rt></ruby>とよさんをまとめます。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "得",
+      "onyomi": [
+        "トク"
+      ],
+      "kunyomi": [
+        "え.る",
+        "う.る"
+      ],
+      "meaning_en": "gain",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "得る",
+          "reading": "える",
+          "en": "to gain"
+        },
+        {
+          "word": "得意",
+          "reading": "とくい",
+          "en": "good at"
+        }
+      ],
+      "mnemonic": "Going step by step (彳) to pick up something valuable."
+    },
+    {
+      "char": "収",
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "おさ.める",
+        "おさ.まる"
+      ],
+      "meaning_en": "obtain, collect",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "収入",
+          "reading": "しゅうにゅう",
+          "en": "income"
+        },
+        {
+          "word": "回収",
+          "reading": "かいしゅう",
+          "en": "collection"
+        }
+      ],
+      "mnemonic": "A hand gathering in what is owed."
+    },
+    {
+      "char": "支",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "ささ.える",
+        "つか.える",
+        "か.う"
+      ],
+      "meaning_en": "support; branch",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "支える",
+          "reading": "ささえる",
+          "en": "to support"
+        },
+        {
+          "word": "支店",
+          "reading": "してん",
+          "en": "branch office"
+        }
+      ],
+      "mnemonic": "A hand (又) holding up a branch (十)."
+    },
+    {
+      "char": "備",
+      "onyomi": [
+        "ビ"
+      ],
+      "kunyomi": [
+        "そな.える",
+        "そな.わる",
+        "つぶさ.に"
+      ],
+      "meaning_en": "prepare",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "備える",
+          "reading": "そなえる",
+          "en": "to prepare"
+        },
+        {
+          "word": "準備",
+          "reading": "じゅんび",
+          "en": "preparation"
+        }
+      ],
+      "mnemonic": "A person (亻) with a quiver of arrows ready."
+    },
+    {
+      "char": "具",
+      "onyomi": [
+        "グ"
+      ],
+      "kunyomi": [
+        "そな.える",
+        "つぶさ.に"
+      ],
+      "meaning_en": "tool; detail",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "道具",
+          "reading": "どうぐ",
+          "en": "tool"
+        },
+        {
+          "word": "具体的",
+          "reading": "ぐたいてき",
+          "en": "specific"
+        }
+      ],
+      "mnemonic": "Two hands holding up a vessel: equipment."
+    },
+    {
+      "char": "余",
+      "onyomi": [
+        "ヨ"
+      ],
+      "kunyomi": [
+        "あま.る",
+        "あま.り",
+        "あま.す",
+        "あんま.り"
+      ],
+      "meaning_en": "surplus",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "余る",
+          "reading": "あまる",
+          "en": "to be left over"
+        },
+        {
+          "word": "余計",
+          "reading": "よけい",
+          "en": "unnecessary"
+        }
+      ],
+      "mnemonic": "A roof over extra stock: what is left over."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らない＿＿、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>います。",
+      "options": [
+        "としたら",
+        "しだい",
+        "かぎり",
+        "<ruby>一方<rt>いっぽう</rt></ruby>"
+      ],
+      "correct": "かぎり",
+      "explanation": "Unless: V-ない かぎり."
+    },
+    {
+      "prompt": "Complete: <ruby>私<rt>わたし</rt></ruby>が<ruby>知<rt>し</rt></ruby>っている＿＿、<ruby>彼<rt>かれ</rt></ruby>はどくしんだ。",
+      "options": [
+        "としたら",
+        "しだいで",
+        "かと<ruby>思<rt>おも</rt></ruby>うと",
+        "かぎりでは"
+      ],
+      "correct": "かぎりでは",
+      "explanation": "As far as I know: かぎりでは."
+    },
+    {
+      "prompt": "What does <ruby>体<rt>からだ</rt></ruby>が<ruby>動<rt>うご</rt></ruby>くかぎり、<ruby>働<rt>はたら</rt></ruby>きたい mean?",
+      "options": [
+        "I want to work as long as my body works.",
+        "I want to work until I am ill.",
+        "I can't work because my body hurts.",
+        "I want to move my body at work."
+      ],
+      "correct": "I want to work as long as my body works.",
+      "explanation": "V-る かぎり: as long as."
+    },
+    {
+      "prompt": "Which word means \"income\"?",
+      "options": [
+        "<ruby>支店<rt>してん</rt></ruby>",
+        "<ruby>収入<rt>しゅうにゅう</rt></ruby>",
+        "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "<ruby>余計<rt>よけい</rt></ruby>"
+      ],
+      "correct": "<ruby>収入<rt>しゅうにゅう</rt></ruby>",
+      "explanation": "<ruby>収入<rt>しゅうにゅう</rt></ruby>: income."
+    },
+    {
+      "prompt": "How is 備⁠える read?",
+      "options": [
+        "びえる",
+        "まなえる",
+        "そなえる",
+        "そろえる"
+      ],
+      "correct": "そなえる",
+      "explanation": "備⁠える is read そなえる."
+    },
+    {
+      "prompt": "Review (lesson 1): complete かりに<ruby>失敗<rt>しっぱい</rt></ruby>した＿＿、こうかいはしない。",
+      "options": [
+        "としたら",
+        "かぎり",
+        "しだい",
+        "としても"
+      ],
+      "correct": "としても",
+      "explanation": "Even supposing: としても."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>本人<rt>ほんにん</rt></ruby>が<ruby>来<rt>こ</rt></ruby>ないかぎり、<ruby>書類<rt>しょるい</rt></ruby>はわたせません。 When can the papers be handed over?",
+      "options": [
+        "Only when the person comes in person",
+        "Any time",
+        "Only by post",
+        "Never"
+      ],
+      "correct": "Only when the person comes in person",
+      "explanation": "ないかぎり: unless."
+    },
+    {
+      "prompt": "Which word means \"to support\"?",
+      "options": [
+        "<ruby>備<rt>そな</rt></ruby>える",
+        "<ruby>支<rt>ささ</rt></ruby>える",
+        "<ruby>余<rt>あま</rt></ruby>る",
+        "<ruby>得<rt>え</rt></ruby>る"
+      ],
+      "correct": "<ruby>支<rt>ささ</rt></ruby>える",
+      "explanation": "<ruby>支<rt>ささ</rt></ruby>える: to support."
+    },
+    {
+      "prompt": "Read: じしんに<ruby>備<rt>そな</rt></ruby>えて、<ruby>水<rt>みず</rt></ruby>を<ruby>買<rt>か</rt></ruby>っておいた。 Why did the speaker buy water?",
+      "options": [
+        "Because there was an earthquake",
+        "To make tea",
+        "To be ready for an earthquake",
+        "Because it was cheap"
+      ],
+      "correct": "To be ready for an earthquake",
+      "explanation": "<ruby>備<rt>そな</rt></ruby>える: prepare for."
+    },
+    {
+      "prompt": "Which sentence admits the speaker may not know everything?",
+      "options": [
+        "この<ruby>店<rt>みせ</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>安<rt>やす</rt></ruby>いに<ruby>決<rt>き</rt></ruby>まっている。",
+        "この<ruby>店<rt>みせ</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>安<rt>やす</rt></ruby>いに<ruby>違<rt>ちが</rt></ruby>いない。",
+        "この<ruby>店<rt>みせ</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>安<rt>やす</rt></ruby>いはずだ。",
+        "<ruby>調<rt>しら</rt></ruby>べたかぎりでは、この<ruby>店<rt>みせ</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>安<rt>やす</rt></ruby>い。"
+      ],
+      "correct": "<ruby>調<rt>しら</rt></ruby>べたかぎりでは、この<ruby>店<rt>みせ</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>安<rt>やす</rt></ruby>い。",
+      "explanation": "かぎりでは: as far as (I found)."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-2-supposing",
+    "japanese-n3-unit-2-not-always"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

@@ -1,0 +1,504 @@
+{
+  "id": "japanese-n1-unit-1-starting-with",
+  "slug": "n1-unit-1-starting-with",
+  "unit": "Japanese N1 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "Starting With Tokyo",
+  "title_jp": "〜を かわきりに",
+  "objectives": [
+    "I can say where a series of events began.",
+    "Say \"starting with\" with N を<ruby>皮切<rt>かわき</rt></ruby>りに",
+    "Talk about theatre, music, singing, dance, exhibitions and the curtain"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>演劇<rt>えんげき</rt></ruby>",
+      "",
+      "theatre, drama"
+    ],
+    [
+      "<ruby>劇場<rt>げきじょう</rt></ruby>",
+      "",
+      "theatre (building)"
+    ],
+    [
+      "<ruby>演奏<rt>えんそう</rt></ruby>",
+      "",
+      "musical performance (+ する)"
+    ],
+    [
+      "<ruby>合唱<rt>がっしょう</rt></ruby>",
+      "",
+      "chorus, choir (+ する)"
+    ],
+    [
+      "<ruby>踊<rt>おど</rt></ruby>る",
+      "",
+      "to dance"
+    ],
+    [
+      "<ruby>踊<rt>おど</rt></ruby>り",
+      "",
+      "dance"
+    ],
+    [
+      "<ruby>口笛<rt>くちぶえ</rt></ruby>",
+      "",
+      "whistle (with the lips)"
+    ],
+    [
+      "<ruby>俳優<rt>はいゆう</rt></ruby>",
+      "",
+      "actor"
+    ],
+    [
+      "てんらんかい",
+      "",
+      "exhibition"
+    ],
+    [
+      "<ruby>幕<rt>まく</rt></ruby>",
+      "",
+      "curtain; act"
+    ],
+    [
+      "〜を<ruby>皮切<rt>かわき</rt></ruby>りに",
+      "",
+      "starting with"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "演劇",
+      "word_reading": "えんげき"
+    },
+    {
+      "word_japanese": "劇場",
+      "word_reading": "げきじょう"
+    },
+    {
+      "word_japanese": "演奏",
+      "word_reading": "えんそう"
+    },
+    {
+      "word_japanese": "合唱",
+      "word_reading": "がっしょう"
+    },
+    {
+      "word_japanese": "踊る",
+      "word_reading": "おどる"
+    },
+    {
+      "word_japanese": "踊り",
+      "word_reading": "おどり"
+    },
+    {
+      "word_japanese": "口笛",
+      "word_reading": "くちぶえ"
+    },
+    {
+      "word_japanese": "俳優",
+      "word_reading": "はいゆう"
+    },
+    {
+      "word_japanese": "展覧会",
+      "word_reading": "てんらんかい"
+    },
+    {
+      "word_japanese": "幕",
+      "word_reading": "まく"
+    }
+  ],
+  "concept": {
+    "title": "Starting with",
+    "text": "N を<ruby>皮切<rt>かわき</rt></ruby>りに(して) names the first event in a series that then spreads or continues:\n<ruby>東京<rt>とうきょう</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>全国<rt>ぜんこく</rt></ruby>でコンサートを<ruby>行<rt>おこな</rt></ruby>う。 Starting in Tokyo, concerts will be held across the country.\nThe series usually grows bigger or wider. It is not used for a simple first step in a routine (まず is better there).",
+    "examples": [
+      "<ruby>彼<rt>かれ</rt></ruby>の<ruby>発言<rt>はつげん</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>多<rt>おお</rt></ruby>くの<ruby>意見<rt>いけん</rt></ruby>が<ruby>出<rt>で</rt></ruby>た。",
+      "この<ruby>店<rt>みせ</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>駅前<rt>えきまえ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>店<rt>みせ</rt></ruby>がつぎつぎとできた。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Starting with: 〜を<ruby>皮切<rt>かわき</rt></ruby>りに",
+      "pattern": "N + を<ruby>皮切<rt>かわき</rt></ruby>りに(して) / を<ruby>皮切<rt>かわき</rt></ruby>りとして",
+      "explanation": "The first in a growing series of events.",
+      "examples": [
+        {
+          "japanese": "<ruby>東京<rt>とうきょう</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>全国<rt>ぜんこく</rt></ruby>でコンサートを<ruby>行<rt>おこな</rt></ruby>う。",
+          "romaji": "",
+          "meaning": "Starting in Tokyo, concerts will be held across the country."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>発言<rt>はつげん</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>多<rt>おお</rt></ruby>くの<ruby>意見<rt>いけん</rt></ruby>が<ruby>出<rt>で</rt></ruby>た。",
+          "romaji": "",
+          "meaning": "Starting with his remark, many opinions came out."
+        },
+        {
+          "japanese": "この<ruby>店<rt>みせ</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>駅前<rt>えきまえ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>店<rt>みせ</rt></ruby>がつぎつぎとできた。",
+          "romaji": "",
+          "meaning": "Starting with this shop, new shops opened one after another by the station."
+        },
+        {
+          "japanese": "おおさか<ruby>公演<rt>こうえん</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りとして、<ruby>世界<rt>せかい</rt></ruby>ツアーが<ruby>始<rt>はじ</rt></ruby>まる。",
+          "romaji": "",
+          "meaning": "The world tour begins with the Osaka performance."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>週末<rt>しゅうまつ</rt></ruby>、<ruby>劇場<rt>げきじょう</rt></ruby>で<ruby>演劇<rt>えんげき</rt></ruby>を<ruby>見<rt>み</rt></ruby>た。",
+      "At the weekend I saw a play at the theatre."
+    ],
+    [
+      "<ruby>娘<rt>むすめ</rt></ruby>はピアノの<ruby>演奏<rt>えんそう</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>だ。",
+      "My daughter plays the piano well."
+    ],
+    [
+      "<ruby>夏祭<rt>なつまつ</rt></ruby>りでは、みんなで<ruby>踊<rt>おど</rt></ruby>りを<ruby>踊<rt>おど</rt></ruby>る。",
+      "At the summer festival, everyone dances together."
+    ],
+    [
+      "<ruby>幕<rt>まく</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がると、<ruby>俳優<rt>はいゆう</rt></ruby>たちが<ruby>現<rt>あらわ</rt></ruby>れた。",
+      "When the curtain went up, the actors appeared."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あのバンド、またツアーをするんだって。",
+      "ゆき",
+      "うん。<ruby>来月<rt>らいげつ</rt></ruby>の<ruby>東京<rt>とうきょう</rt></ruby><ruby>公演<rt>こうえん</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>十<rt>じゅう</rt></ruby>の<ruby>町<rt>まち</rt></ruby>を<ruby>回<rt>まわ</rt></ruby>るらしいよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>学校<rt>がっこう</rt></ruby>の<ruby>合唱<rt>がっしょう</rt></ruby>コンクール、どうでしたか。",
+      "たなか",
+      "<ruby>一年生<rt>いちねんせい</rt></ruby>の<ruby>演奏<rt>えんそう</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、すばらしい<ruby>歌<rt>うた</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>きましたよ。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>俳優<rt>はいゆう</rt></ruby>、てんらんかいも<ruby>開<rt>ひら</rt></ruby>くの？",
+      "リー",
+      "うん、<ruby>絵<rt>え</rt></ruby>もかくんだって。<ruby>多才<rt>たさい</rt></ruby>だね。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "劇",
+      "onyomi": [
+        "ゲキ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "drama",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "演劇",
+          "reading": "えんげき",
+          "en": "theatre"
+        },
+        {
+          "word": "劇場",
+          "reading": "げきじょう",
+          "en": "theatre"
+        }
+      ],
+      "mnemonic": "A tiger and a boar fighting with a knife (刂): drama."
+    },
+    {
+      "char": "奏",
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "かな.でる"
+      ],
+      "meaning_en": "play (music)",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "演奏",
+          "reading": "えんそう",
+          "en": "performance"
+        },
+        {
+          "word": "合奏",
+          "reading": "がっそう",
+          "en": "ensemble"
+        }
+      ],
+      "mnemonic": "Hands raised to offer music to heaven."
+    },
+    {
+      "char": "唱",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "とな.える"
+      ],
+      "meaning_en": "sing, chant",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "合唱",
+          "reading": "がっしょう",
+          "en": "chorus"
+        },
+        {
+          "word": "唱える",
+          "reading": "となえる",
+          "en": "to chant"
+        }
+      ],
+      "mnemonic": "A mouth (口) singing out brightly (昌)."
+    },
+    {
+      "char": "踊",
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "おど.る"
+      ],
+      "meaning_en": "dance",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "踊る",
+          "reading": "おどる",
+          "en": "to dance"
+        },
+        {
+          "word": "踊り",
+          "reading": "おどり",
+          "en": "dance"
+        }
+      ],
+      "mnemonic": "Feet (足) leaping up (甬)."
+    },
+    {
+      "char": "笛",
+      "onyomi": [
+        "テキ"
+      ],
+      "kunyomi": [
+        "ふえ"
+      ],
+      "meaning_en": "flute, whistle",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "口笛",
+          "reading": "くちぶえ",
+          "en": "whistle"
+        },
+        {
+          "word": "汽笛",
+          "reading": "きてき",
+          "en": "steam whistle"
+        }
+      ],
+      "mnemonic": "A bamboo (竹) pipe from the field (由)."
+    },
+    {
+      "char": "俳",
+      "onyomi": [
+        "ハイ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "actor; haiku",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "俳優",
+          "reading": "はいゆう",
+          "en": "actor"
+        },
+        {
+          "word": "俳句",
+          "reading": "はいく",
+          "en": "haiku"
+        }
+      ],
+      "mnemonic": "A person (亻) who is not (非) himself on stage."
+    },
+    {
+      "char": "展",
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "unfold, display",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "展覧会",
+          "reading": "てんらんかい",
+          "en": "exhibition"
+        },
+        {
+          "word": "発展",
+          "reading": "はってん",
+          "en": "development"
+        }
+      ],
+      "mnemonic": "Clothes laid out flat under a roof."
+    },
+    {
+      "char": "幕",
+      "onyomi": [
+        "マク",
+        "バク"
+      ],
+      "kunyomi": [
+        "とばり"
+      ],
+      "meaning_en": "curtain",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "幕",
+          "reading": "まく",
+          "en": "curtain"
+        },
+        {
+          "word": "開幕",
+          "reading": "かいまく",
+          "en": "opening"
+        }
+      ],
+      "mnemonic": "A large cloth (巾) hung at sunset (莫)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>東京<rt>とうきょう</rt></ruby>を＿＿、<ruby>全国<rt>ぜんこく</rt></ruby>でコンサートを<ruby>行<rt>おこな</rt></ruby>う。",
+      "options": [
+        "そばから",
+        "なり",
+        "や<ruby>否<rt>いな</rt></ruby>や",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに"
+      ],
+      "correct": "<ruby>皮切<rt>かわき</rt></ruby>りに",
+      "explanation": "Starting with: を<ruby>皮切<rt>かわき</rt></ruby>りに."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "おおさかを<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>店<rt>みせ</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>いた。",
+        "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>歯<rt>は</rt></ruby>をみがく。",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに、まず<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>う。",
+        "<ruby>一<rt>ひと</rt></ruby>つの<ruby>店<rt>みせ</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>閉<rt>し</rt></ruby>めた。"
+      ],
+      "correct": "おおさかを<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>店<rt>みせ</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>いた。",
+      "explanation": "を<ruby>皮切<rt>かわき</rt></ruby>りに: the first of a growing series."
+    },
+    {
+      "prompt": "Which word means \"actor\"?",
+      "options": [
+        "<ruby>演奏<rt>えんそう</rt></ruby>",
+        "<ruby>俳優<rt>はいゆう</rt></ruby>",
+        "<ruby>合唱<rt>がっしょう</rt></ruby>",
+        "<ruby>劇場<rt>げきじょう</rt></ruby>"
+      ],
+      "correct": "<ruby>俳優<rt>はいゆう</rt></ruby>",
+      "explanation": "<ruby>俳優<rt>はいゆう</rt></ruby>: actor."
+    },
+    {
+      "prompt": "Which word means \"exhibition\"?",
+      "options": [
+        "<ruby>演劇<rt>えんげき</rt></ruby>",
+        "<ruby>講演<rt>こうえん</rt></ruby>",
+        "てんらんかい",
+        "<ruby>幕<rt>まく</rt></ruby>"
+      ],
+      "correct": "てんらんかい",
+      "explanation": "てんらんかい: exhibition."
+    },
+    {
+      "prompt": "How is 口笛⁠ read?",
+      "options": [
+        "こうてき",
+        "くちてき",
+        "こうぶえ",
+        "くちぶえ"
+      ],
+      "correct": "くちぶえ",
+      "explanation": "口笛⁠ is read くちぶえ."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>覚<rt>おぼ</rt></ruby>える＿＿<ruby>忘<rt>わす</rt></ruby>れてしまう。",
+      "options": [
+        "そばから",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "なり",
+        "や<ruby>否<rt>いな</rt></ruby>や"
+      ],
+      "correct": "そばから",
+      "explanation": "Again and again: そばから."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>の<ruby>発言<rt>はつげん</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>多<rt>おお</rt></ruby>くの<ruby>意見<rt>いけん</rt></ruby>が<ruby>出<rt>で</rt></ruby>た。",
+      "options": [
+        "Only he gave an opinion.",
+        "After his remark, many others gave opinions.",
+        "Nobody spoke after him.",
+        "He spoke last."
+      ],
+      "correct": "After his remark, many others gave opinions.",
+      "explanation": "を<ruby>皮切<rt>かわき</rt></ruby>りに: starting with."
+    },
+    {
+      "prompt": "Which word means \"to dance\"?",
+      "options": [
+        "<ruby>演奏<rt>えんそう</rt></ruby>する",
+        "<ruby>合唱<rt>がっしょう</rt></ruby>する",
+        "<ruby>踊<rt>おど</rt></ruby>る",
+        "てんらんする"
+      ],
+      "correct": "<ruby>踊<rt>おど</rt></ruby>る",
+      "explanation": "<ruby>踊<rt>おど</rt></ruby>る: to dance."
+    },
+    {
+      "prompt": "Read: <ruby>幕<rt>まく</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がると、<ruby>俳優<rt>はいゆう</rt></ruby>たちが<ruby>現<rt>あらわ</rt></ruby>れた。",
+      "options": [
+        "The actors left when the curtain fell.",
+        "The curtain was torn by actors.",
+        "There were no actors on stage.",
+        "When the curtain rose, the actors appeared."
+      ],
+      "correct": "When the curtain rose, the actors appeared.",
+      "explanation": "<ruby>幕<rt>まく</rt></ruby>: curtain."
+    },
+    {
+      "prompt": "Read: <ruby>娘<rt>むすめ</rt></ruby>はピアノの<ruby>演奏<rt>えんそう</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>だ。",
+      "options": [
+        "My daughter plays the piano well.",
+        "My daughter sings well.",
+        "My daughter doesn't like the piano.",
+        "My daughter sells pianos."
+      ],
+      "correct": "My daughter plays the piano well.",
+      "explanation": "<ruby>演奏<rt>えんそう</rt></ruby>: performance."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-1-no-sooner-again"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

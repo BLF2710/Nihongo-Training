@@ -1,0 +1,292 @@
+{
+  "id": "japanese-n1-unit-1-review",
+  "slug": "n1-unit-1-review",
+  "unit": "Japanese N1 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 1 Review",
+  "title_jp": "ユニット1の ふくしゅう",
+  "objectives": [
+    "I can talk about moments, series and endings.",
+    "Choose between なり, や<ruby>否<rt>いな</rt></ruby>や, そばから, を<ruby>皮切<rt>かわき</rt></ruby>りに, にいたるまで and を<ruby>限<rt>かぎ</rt></ruby>りに",
+    "Read a magazine column"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>態度<rt>たいど</rt></ruby>",
+      "",
+      "attitude, manner"
+    ],
+    [
+      "<ruby>反応<rt>はんのう</rt></ruby>",
+      "",
+      "reaction (+ する)"
+    ],
+    [
+      "<ruby>雑誌<rt>ざっし</rt></ruby>",
+      "",
+      "magazine"
+    ],
+    [
+      "こうぎ",
+      "",
+      "lecture"
+    ],
+    [
+      "<ruby>俳優<rt>はいゆう</rt></ruby>",
+      "",
+      "actor"
+    ],
+    [
+      "<ruby>劇場<rt>げきじょう</rt></ruby>",
+      "",
+      "theatre (building)"
+    ],
+    [
+      "<ruby>世紀<rt>せいき</rt></ruby>",
+      "",
+      "century"
+    ],
+    [
+      "いせき",
+      "",
+      "ruins, historic site"
+    ],
+    [
+      "<ruby>延期<rt>えんき</rt></ruby>",
+      "",
+      "postponement (+ する)"
+    ],
+    [
+      "<ruby>署名<rt>しょめい</rt></ruby>",
+      "",
+      "signature (+ する)"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 1 together",
+    "text": "Moments and milestones:\n・なり: the instant (same subject); や<ruby>否<rt>いな</rt></ruby>や: no sooner than (written)\n・そばから: undone again as soon as done\n・を<ruby>皮切<rt>かわき</rt></ruby>りに: starting with (a growing series)\n・にいたるまで: even down to; にいたって: only when it came to\n・を<ruby>限<rt>かぎ</rt></ruby>りに / を<ruby>最後<rt>さいご</rt></ruby>に: as of, for the last time",
+    "examples": [
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るなり<ruby>寝<rt>ね</rt></ruby>た。",
+      "<ruby>今日<rt>きょう</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに、やめる。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "その<ruby>俳優<rt>はいゆう</rt></ruby>は<ruby>劇場<rt>げきじょう</rt></ruby>に<ruby>着<rt>つ</rt></ruby>くなり、<ruby>舞台<rt>ぶたい</rt></ruby>のじゅんびを<ruby>始<rt>はじ</rt></ruby>めた。",
+      "The actor started preparing the stage the moment he arrived at the theatre."
+    ],
+    [
+      "<ruby>雑誌<rt>ざっし</rt></ruby>の<ruby>記事<rt>きじ</rt></ruby>を<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>反応<rt>はんのう</rt></ruby>があった。",
+      "Starting with a magazine article, there were reactions all over the world."
+    ],
+    [
+      "こうぎは、<ruby>十二世紀<rt>じゅうにせいき</rt></ruby>のいせきについて<ruby>話<rt>はな</rt></ruby>すことから<ruby>始<rt>はじ</rt></ruby>まった。",
+      "The lecture began with a talk about twelfth-century ruins."
+    ],
+    [
+      "<ruby>工事<rt>こうじ</rt></ruby>は<ruby>延期<rt>えんき</rt></ruby>になり、<ruby>住民<rt>じゅうみん</rt></ruby>の<ruby>署名<rt>しょめい</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>められた。",
+      "The work was postponed, and residents' signatures were collected."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>先生<rt>せんせい</rt></ruby>のこうぎ、どう？",
+      "ゆき",
+      "<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くそばから<ruby>眠<rt>ねむ</rt></ruby>くなっちゃうんだ。"
+    ],
+    [
+      "アナ",
+      "<ruby>部長<rt>ぶちょう</rt></ruby>の<ruby>態度<rt>たいど</rt></ruby>、<ruby>変<rt>か</rt></ruby>わりましたね。",
+      "たなか",
+      "ええ、<ruby>大<rt>おお</rt></ruby>きな<ruby>失敗<rt>しっぱい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きるにいたって、やっと<ruby>変<rt>か</rt></ruby>わったんです。"
+    ],
+    [
+      "マイ",
+      "このドラマ、もう<ruby>終<rt>お</rt></ruby>わるの？",
+      "リー",
+      "うん、<ruby>来週<rt>らいしゅう</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに<ruby>終了<rt>しゅうりょう</rt></ruby>だって。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Magazine column",
+    "text_jp": "<ruby>先日<rt>せんじつ</rt></ruby>、ある<ruby>俳優<rt>はいゆう</rt></ruby>が<ruby>雑誌<rt>ざっし</rt></ruby>のインタビューで、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>舞台<rt>ぶたい</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>に<ruby>引退<rt>いんたい</rt></ruby>すると<ruby>発表<rt>はっぴょう</rt></ruby>した。<ruby>記事<rt>きじ</rt></ruby>が<ruby>出<rt>で</rt></ruby>るや<ruby>否<rt>いな</rt></ruby>や、ファンから<ruby>激<rt>はげ</rt></ruby>しい<ruby>反応<rt>はんのう</rt></ruby>があった。\n<ruby>彼<rt>かれ</rt></ruby>は<ruby>二十歳<rt>はたち</rt></ruby>で<ruby>劇場<rt>げきじょう</rt></ruby>の<ruby>舞台<rt>ぶたい</rt></ruby>に<ruby>立<rt>た</rt></ruby>ったのを<ruby>皮切<rt>かわき</rt></ruby>りに、<ruby>四十年<rt>よんじゅうねん</rt></ruby>にわたってかつやくしてきた。えんぎはもちろん、ファンへの<ruby>態度<rt>たいど</rt></ruby>からふくそうにいたるまで、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>の<ruby>手本<rt>てほん</rt></ruby>だった。\n「<ruby>辞<rt>や</rt></ruby>めないでほしい」という<ruby>署名<rt>しょめい</rt></ruby>も<ruby>集<rt>あつ</rt></ruby>まっているが、<ruby>本人<rt>ほんにん</rt></ruby>は「<ruby>次<rt>つぎ</rt></ruby>の<ruby>世代<rt>せだい</rt></ruby>に<ruby>舞台<rt>ぶたい</rt></ruby>をゆずりたい」と<ruby>話<rt>はな</rt></ruby>している。",
+    "en_translation": "Recently, an actor announced in a magazine interview that he will retire after next year's stage production. No sooner had the article come out than there was a fierce reaction from fans.\nStarting with his first appearance on a theatre stage at twenty, he has been active for forty years. Not only his acting but everything from his attitude to fans down to his clothes has been a model for many people.\nSignatures asking him not to quit are being collected, but he says, \"I want to hand the stage over to the next generation.\"",
+    "questions": [
+      {
+        "prompt": "What did the actor announce?",
+        "options": [
+          "He will start acting next year.",
+          "He will retire after next year's production.",
+          "He will move abroad.",
+          "He will write a magazine."
+        ],
+        "correct": "He will retire after next year's production.",
+        "explanation": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>舞台<rt>ぶたい</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>に<ruby>引退<rt>いんたい</rt></ruby>する。"
+      },
+      {
+        "prompt": "How long has he been acting?",
+        "options": [
+          "Twenty years",
+          "Four years",
+          "Forty years",
+          "Fourteen years"
+        ],
+        "correct": "Forty years",
+        "explanation": "<ruby>四十年<rt>よんじゅうねん</rt></ruby>にわたってかつやくしてきた。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Fans reacted calmly to the news.",
+        "answer": "false",
+        "explanation": "ファンから<ruby>激<rt>はげ</rt></ruby>しい<ruby>反応<rt>はんのう</rt></ruby>があった。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>記事<rt>きじ</rt></ruby>が<ruby>出<rt>で</rt></ruby>るや___、ファンから<ruby>激<rt>はげ</rt></ruby>しい<ruby>反応<rt>はんのう</rt></ruby>があった。",
+        "answers": [
+          "いなや"
+        ],
+        "explanation": "や<ruby>否<rt>いな</rt></ruby>や: no sooner than."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the actor's story in order.",
+        "steps": [
+          "He first appeared on stage at twenty.",
+          "He announced his retirement in a magazine.",
+          "Fans began collecting signatures."
+        ],
+        "explanation": "Debut, announcement, reaction."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>父<rt>ちち</rt></ruby>は<ruby>帰<rt>かえ</rt></ruby>る＿＿、<ruby>寝<rt>ね</rt></ruby>てしまった。",
+      "options": [
+        "そばから",
+        "<ruby>限<rt>かぎ</rt></ruby>りに",
+        "なり",
+        "いたって"
+      ],
+      "correct": "なり",
+      "explanation": "The instant: なり."
+    },
+    {
+      "prompt": "Complete: <ruby>覚<rt>おぼ</rt></ruby>える＿＿<ruby>忘<rt>わす</rt></ruby>れてしまう。",
+      "options": [
+        "なり",
+        "<ruby>限<rt>かぎ</rt></ruby>りに",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "そばから"
+      ],
+      "correct": "そばから",
+      "explanation": "Again and again: そばから."
+    },
+    {
+      "prompt": "Complete: <ruby>東京<rt>とうきょう</rt></ruby>を＿＿、<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>公演<rt>こうえん</rt></ruby>する。",
+      "options": [
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "<ruby>限<rt>かぎ</rt></ruby>りに",
+        "いたるまで",
+        "なり"
+      ],
+      "correct": "<ruby>皮切<rt>かわき</rt></ruby>りに",
+      "explanation": "Starting with: を<ruby>皮切<rt>かわき</rt></ruby>りに."
+    },
+    {
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どもからお<ruby>年寄<rt>としよ</rt></ruby>りに＿＿<ruby>楽<rt>たの</rt></ruby>しめる。",
+      "options": [
+        "<ruby>限<rt>かぎ</rt></ruby>りに",
+        "いたるまで",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "そばから"
+      ],
+      "correct": "いたるまで",
+      "explanation": "Even down to: にいたるまで."
+    },
+    {
+      "prompt": "Complete: <ruby>今日<rt>きょう</rt></ruby>を＿＿、たばこをやめる。",
+      "options": [
+        "いたって",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "<ruby>限<rt>かぎ</rt></ruby>りに",
+        "なり"
+      ],
+      "correct": "<ruby>限<rt>かぎ</rt></ruby>りに",
+      "explanation": "As of: を<ruby>限<rt>かぎ</rt></ruby>りに."
+    },
+    {
+      "prompt": "Which word means \"ruins\"?",
+      "options": [
+        "<ruby>世紀<rt>せいき</rt></ruby>",
+        "<ruby>劇場<rt>げきじょう</rt></ruby>",
+        "こうぎ",
+        "いせき"
+      ],
+      "correct": "いせき",
+      "explanation": "いせき: ruins."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "ベルが<ruby>鳴<rt>な</rt></ruby>るや<ruby>否<rt>いな</rt></ruby>や、<ruby>学生<rt>がくせい</rt></ruby>は<ruby>教室<rt>きょうしつ</rt></ruby>を<ruby>出<rt>で</rt></ruby>た。",
+        "ベルが<ruby>鳴<rt>な</rt></ruby>るや<ruby>否<rt>いな</rt></ruby>や、<ruby>教室<rt>きょうしつ</rt></ruby>を<ruby>出<rt>で</rt></ruby>なさい。",
+        "ベルが<ruby>鳴<rt>な</rt></ruby>ったや<ruby>否<rt>いな</rt></ruby>や、<ruby>学生<rt>がくせい</rt></ruby>は<ruby>出<rt>で</rt></ruby>た。",
+        "<ruby>私<rt>わたし</rt></ruby>はベルが<ruby>鳴<rt>な</rt></ruby>るや<ruby>否<rt>いな</rt></ruby>や、<ruby>出<rt>で</rt></ruby>るつもりだ。"
+      ],
+      "correct": "ベルが<ruby>鳴<rt>な</rt></ruby>るや<ruby>否<rt>いな</rt></ruby>や、<ruby>学生<rt>がくせい</rt></ruby>は<ruby>教室<rt>きょうしつ</rt></ruby>を<ruby>出<rt>で</rt></ruby>た。",
+      "explanation": "や<ruby>否<rt>いな</rt></ruby>や: past facts, V-る, not commands or plans."
+    },
+    {
+      "prompt": "Read: <ruby>事故<rt>じこ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きるにいたって、ようやく<ruby>対策<rt>たいさく</rt></ruby>が<ruby>取<rt>と</rt></ruby>られた。",
+      "options": [
+        "Measures prevented the accident.",
+        "Measures were taken only after an accident.",
+        "No measures were ever taken.",
+        "The accident happened after the measures."
+      ],
+      "correct": "Measures were taken only after an accident.",
+      "explanation": "にいたって: only when."
+    },
+    {
+      "prompt": "Which word means \"reaction\"?",
+      "options": [
+        "<ruby>態度<rt>たいど</rt></ruby>",
+        "<ruby>署名<rt>しょめい</rt></ruby>",
+        "<ruby>反応<rt>はんのう</rt></ruby>",
+        "<ruby>延期<rt>えんき</rt></ruby>"
+      ],
+      "correct": "<ruby>反応<rt>はんのう</rt></ruby>",
+      "explanation": "<ruby>反応<rt>はんのう</rt></ruby>: reaction."
+    },
+    {
+      "prompt": "Read: <ruby>本日<rt>ほんじつ</rt></ruby>を<ruby>限<rt>かぎ</rt></ruby>りに<ruby>閉店<rt>へいてん</rt></ruby>いたします。",
+      "options": [
+        "We open today.",
+        "We are closed only today.",
+        "We close early today.",
+        "We close for good after today."
+      ],
+      "correct": "We close for good after today.",
+      "explanation": "を<ruby>限<rt>かぎ</rt></ruby>りに: as of."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-1-the-instant",
+    "japanese-n1-unit-1-no-sooner-again",
+    "japanese-n1-unit-1-starting-with",
+    "japanese-n1-unit-1-down-to",
+    "japanese-n1-unit-1-as-of-today"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

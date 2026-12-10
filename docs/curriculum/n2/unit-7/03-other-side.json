@@ -1,0 +1,520 @@
+{
+  "id": "japanese-n2-unit-7-other-side",
+  "slug": "n2-unit-7-other-side",
+  "unit": "Japanese N2 Unit 7",
+  "unit_number": 7,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "On the Other Side",
+  "title_jp": "〜はんめん・〜に はんして",
+  "objectives": [
+    "I can describe the other side of something.",
+    "Give the other side with plain form + <ruby>反面<rt>はんめん</rt></ruby>",
+    "Say \"contrary to\" with N に<ruby>反<rt>はん</rt></ruby>して",
+    "Talk about death, offering, climate, giving, poverty and the past"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>亡<rt>な</rt></ruby>くなる",
+      "",
+      "to pass away"
+    ],
+    [
+      "<ruby>死亡<rt>しぼう</rt></ruby>",
+      "",
+      "death"
+    ],
+    [
+      "<ruby>子供<rt>こども</rt></ruby>",
+      "",
+      "child"
+    ],
+    [
+      "お<ruby>供<rt>とも</rt></ruby>",
+      "",
+      "going along with someone (+ する)"
+    ],
+    [
+      "<ruby>天候<rt>てんこう</rt></ruby>",
+      "",
+      "weather"
+    ],
+    [
+      "<ruby>気候<rt>きこう</rt></ruby>",
+      "",
+      "climate"
+    ],
+    [
+      "<ruby>与<rt>あた</rt></ruby>える",
+      "",
+      "to give, cause"
+    ],
+    [
+      "<ruby>貧<rt>まず</rt></ruby>しい",
+      "",
+      "poor"
+    ],
+    [
+      "<ruby>過<rt>す</rt></ruby>ぎる",
+      "",
+      "to pass; to go past"
+    ],
+    [
+      "<ruby>過去<rt>かこ</rt></ruby>",
+      "",
+      "the past"
+    ],
+    [
+      "〜<ruby>反面<rt>はんめん</rt></ruby>",
+      "",
+      "on the other hand"
+    ],
+    [
+      "〜に<ruby>反<rt>はん</rt></ruby>して",
+      "",
+      "contrary to"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "亡くなる",
+      "word_reading": "なくなる"
+    },
+    {
+      "word_japanese": "死亡",
+      "word_reading": "しぼう"
+    },
+    {
+      "word_japanese": "子供",
+      "word_reading": "こども"
+    },
+    {
+      "word_japanese": "お供",
+      "word_reading": "おとも"
+    },
+    {
+      "word_japanese": "天候",
+      "word_reading": "てんこう"
+    },
+    {
+      "word_japanese": "気候",
+      "word_reading": "きこう"
+    },
+    {
+      "word_japanese": "与える",
+      "word_reading": "あたえる"
+    },
+    {
+      "word_japanese": "貧しい",
+      "word_reading": "まずしい"
+    },
+    {
+      "word_japanese": "過ぎる",
+      "word_reading": "すぎる"
+    },
+    {
+      "word_japanese": "過去",
+      "word_reading": "かこ"
+    }
+  ],
+  "concept": {
+    "title": "Two sides",
+    "text": "Plain form (な-adj な / N である) + <ruby>反面<rt>はんめん</rt></ruby> gives the opposite side of the same thing:\nスマホは<ruby>便利<rt>べんり</rt></ruby>な<ruby>反面<rt>はんめん</rt></ruby>、<ruby>時間<rt>じかん</rt></ruby>を<ruby>取<rt>と</rt></ruby>られる。 Smartphones are handy, but they eat up your time.\n\nN に<ruby>反<rt>はん</rt></ruby>して says the result went against what was expected or wanted:\n<ruby>予想<rt>よそう</rt></ruby>に<ruby>反<rt>はん</rt></ruby>して、<ruby>試合<rt>しあい</rt></ruby>に<ruby>負<rt>ま</rt></ruby>けた。 Contrary to expectations, we lost.\nBefore a noun: に<ruby>反<rt>はん</rt></ruby>する N.",
+    "examples": [
+      "<ruby>都会<rt>とかい</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>は<ruby>楽<rt>たの</rt></ruby>しい<ruby>反面<rt>はんめん</rt></ruby>、お<ruby>金<rt>かね</rt></ruby>がかかる。",
+      "<ruby>親<rt>おや</rt></ruby>のきぼうに<ruby>反<rt>はん</rt></ruby>して、<ruby>彼<rt>かれ</rt></ruby>は<ruby>歌手<rt>かしゅ</rt></ruby>になった。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "On the other hand: 〜<ruby>反面<rt>はんめん</rt></ruby>",
+      "pattern": "plain form (な-adj な / N である) + <ruby>反面<rt>はんめん</rt></ruby>",
+      "explanation": "One thing has two opposite sides.",
+      "examples": [
+        {
+          "japanese": "スマホは<ruby>便利<rt>べんり</rt></ruby>な<ruby>反面<rt>はんめん</rt></ruby>、<ruby>時間<rt>じかん</rt></ruby>を<ruby>取<rt>と</rt></ruby>られる。",
+          "romaji": "",
+          "meaning": "Smartphones are handy, but they eat up your time."
+        },
+        {
+          "japanese": "<ruby>都会<rt>とかい</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>は<ruby>楽<rt>たの</rt></ruby>しい<ruby>反面<rt>はんめん</rt></ruby>、お<ruby>金<rt>かね</rt></ruby>がかかる。",
+          "romaji": "",
+          "meaning": "City life is fun, but it costs money."
+        },
+        {
+          "japanese": "この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>給料<rt>きゅうりょう</rt></ruby>がいい<ruby>反面<rt>はんめん</rt></ruby>、<ruby>休<rt>やす</rt></ruby>みが<ruby>少<rt>すく</rt></ruby>ない。",
+          "romaji": "",
+          "meaning": "This job pays well, but there are few days off."
+        },
+        {
+          "japanese": "あたたかい<ruby>気候<rt>きこう</rt></ruby>は<ruby>過<rt>す</rt></ruby>ごしやすい<ruby>反面<rt>はんめん</rt></ruby>、むしが<ruby>多<rt>おお</rt></ruby>い。",
+          "romaji": "",
+          "meaning": "A warm climate is easy to live in, but there are lots of insects."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Contrary to: 〜に<ruby>反<rt>はん</rt></ruby>して",
+      "pattern": "N (<ruby>予想<rt>よそう</rt></ruby>, <ruby>期待<rt>きたい</rt></ruby>, きぼう…) + に<ruby>反<rt>はん</rt></ruby>して / に<ruby>反<rt>はん</rt></ruby>する N",
+      "explanation": "Against an expectation, a wish, or a rule.",
+      "examples": [
+        {
+          "japanese": "<ruby>予想<rt>よそう</rt></ruby>に<ruby>反<rt>はん</rt></ruby>して、<ruby>試合<rt>しあい</rt></ruby>に<ruby>負<rt>ま</rt></ruby>けた。",
+          "romaji": "",
+          "meaning": "Contrary to expectations, we lost the match."
+        },
+        {
+          "japanese": "<ruby>親<rt>おや</rt></ruby>のきぼうに<ruby>反<rt>はん</rt></ruby>して、<ruby>彼<rt>かれ</rt></ruby>は<ruby>歌手<rt>かしゅ</rt></ruby>になった。",
+          "romaji": "",
+          "meaning": "Against his parents' wishes, he became a singer."
+        },
+        {
+          "japanese": "<ruby>天気予報<rt>てんきよほう</rt></ruby>に<ruby>反<rt>はん</rt></ruby>して、<ruby>天候<rt>てんこう</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby>から<ruby>悪<rt>わる</rt></ruby>かった。",
+          "romaji": "",
+          "meaning": "Contrary to the forecast, the weather was bad from the morning."
+        },
+        {
+          "japanese": "<ruby>規則<rt>きそく</rt></ruby>に<ruby>反<rt>はん</rt></ruby>する<ruby>行動<rt>こうどう</rt></ruby>はやめてください。",
+          "romaji": "",
+          "meaning": "Please stop any behaviour that breaks the rules."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>、<ruby>九十歳<rt>きゅうじゅっさい</rt></ruby>で<ruby>亡<rt>な</rt></ruby>くなった。",
+      "My grandfather passed away last year at ninety."
+    ],
+    [
+      "<ruby>子供<rt>こども</rt></ruby>のころ、<ruby>貧<rt>まず</rt></ruby>しかったが<ruby>幸<rt>しあわ</rt></ruby>せだった。",
+      "As a child we were poor, but happy."
+    ],
+    [
+      "<ruby>台風<rt>たいふう</rt></ruby>は<ruby>農家<rt>のうか</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きなひがいを<ruby>与<rt>あた</rt></ruby>えた。",
+      "The typhoon did great damage to farmers."
+    ],
+    [
+      "<ruby>過去<rt>かこ</rt></ruby>のことは<ruby>忘<rt>わす</rt></ruby>れて、<ruby>前<rt>まえ</rt></ruby>を<ruby>向<rt>む</rt></ruby>こう。",
+      "Let's forget the past and look ahead."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>一人暮<rt>ひとりぐ</rt></ruby>らし、どう？",
+      "ゆき",
+      "<ruby>自由<rt>じゆう</rt></ruby>な<ruby>反面<rt>はんめん</rt></ruby>、ちょっとさびしいかな。"
+    ],
+    [
+      "アナ",
+      "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>、<ruby>勝<rt>か</rt></ruby>ちましたか。",
+      "たなか",
+      "いいえ、<ruby>予想<rt>よそう</rt></ruby>に<ruby>反<rt>はん</rt></ruby>して<ruby>負<rt>ま</rt></ruby>けてしまいました。"
+    ],
+    [
+      "マイ",
+      "おきなわの<ruby>気候<rt>きこう</rt></ruby>って、どう？",
+      "リー",
+      "あたたかい<ruby>反面<rt>はんめん</rt></ruby>、<ruby>台風<rt>たいふう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いんだ。"
+    ],
+    [
+      "<ruby>社長<rt>しゃちょう</rt></ruby>",
+      "<ruby>明日<rt>あした</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>、お<ruby>供<rt>とも</rt></ruby>してくれますか。",
+      "けん",
+      "はい、<ruby>喜<rt>よろこ</rt></ruby>んでお<ruby>供<rt>とも</rt></ruby>します。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "亡",
+      "onyomi": [
+        "ボウ",
+        "モウ"
+      ],
+      "kunyomi": [
+        "な.い",
+        "な.き-",
+        "ほろ.びる",
+        "ほろ.ぶ",
+        "ほろ.ぼす"
+      ],
+      "meaning_en": "die, lost",
+      "stroke_count": 3,
+      "example_words": [
+        {
+          "word": "亡くなる",
+          "reading": "なくなる",
+          "en": "to pass away"
+        },
+        {
+          "word": "死亡",
+          "reading": "しぼう",
+          "en": "death"
+        }
+      ],
+      "mnemonic": "A person hidden behind a wall: gone."
+    },
+    {
+      "char": "供",
+      "onyomi": [
+        "キョウ",
+        "ク",
+        "クウ",
+        "グ"
+      ],
+      "kunyomi": [
+        "そな.える",
+        "とも",
+        "-ども"
+      ],
+      "meaning_en": "offer; companion",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "子供",
+          "reading": "こども",
+          "en": "child"
+        },
+        {
+          "word": "お供",
+          "reading": "おとも",
+          "en": "accompanying"
+        }
+      ],
+      "mnemonic": "A person (亻) holding something out together (共)."
+    },
+    {
+      "char": "候",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "そうろう"
+      ],
+      "meaning_en": "weather; season",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "天候",
+          "reading": "てんこう",
+          "en": "weather"
+        },
+        {
+          "word": "気候",
+          "reading": "きこう",
+          "en": "climate"
+        }
+      ],
+      "mnemonic": "A person (亻) watching the sky for signs."
+    },
+    {
+      "char": "与",
+      "onyomi": [
+        "ヨ"
+      ],
+      "kunyomi": [
+        "あた.える",
+        "あずか.る",
+        "くみ.する",
+        "ともに"
+      ],
+      "meaning_en": "give",
+      "stroke_count": 3,
+      "example_words": [
+        {
+          "word": "与える",
+          "reading": "あたえる",
+          "en": "to give"
+        },
+        {
+          "word": "給与",
+          "reading": "きゅうよ",
+          "en": "salary"
+        }
+      ],
+      "mnemonic": "One hand passing something to another."
+    },
+    {
+      "char": "貧",
+      "onyomi": [
+        "ヒン",
+        "ビン"
+      ],
+      "kunyomi": [
+        "まず.しい"
+      ],
+      "meaning_en": "poor",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "貧しい",
+          "reading": "まずしい",
+          "en": "poor"
+        },
+        {
+          "word": "貧富",
+          "reading": "ひんぷ",
+          "en": "rich and poor"
+        }
+      ],
+      "mnemonic": "Money (貝) divided (分) until little is left."
+    },
+    {
+      "char": "過",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "す.ぎる",
+        "す.ごす",
+        "あやま.ち",
+        "あやま.つ",
+        "よぎ.る",
+        "よ.ぎる"
+      ],
+      "meaning_en": "pass; excess",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "過ぎる",
+          "reading": "すぎる",
+          "en": "to pass"
+        },
+        {
+          "word": "過去",
+          "reading": "かこ",
+          "en": "the past"
+        }
+      ],
+      "mnemonic": "Moving (辶) past a bone."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: スマホは<ruby>便利<rt>べんり</rt></ruby>な＿＿、<ruby>時間<rt>じかん</rt></ruby>を<ruby>取<rt>と</rt></ruby>られる。",
+      "options": [
+        "くせに",
+        "にしても",
+        "に<ruby>反<rt>はん</rt></ruby>して",
+        "<ruby>反面<rt>はんめん</rt></ruby>"
+      ],
+      "correct": "<ruby>反面<rt>はんめん</rt></ruby>",
+      "explanation": "On the other hand: <ruby>反面<rt>はんめん</rt></ruby>."
+    },
+    {
+      "prompt": "Complete: <ruby>予想<rt>よそう</rt></ruby>に＿＿、<ruby>試合<rt>しあい</rt></ruby>に<ruby>負<rt>ま</rt></ruby>けた。",
+      "options": [
+        "<ruby>反<rt>はん</rt></ruby>して",
+        "しては",
+        "しても",
+        "おうじて"
+      ],
+      "correct": "<ruby>反<rt>はん</rt></ruby>して",
+      "explanation": "Contrary to: に<ruby>反<rt>はん</rt></ruby>して."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>親<rt>おや</rt></ruby>のきぼうの<ruby>反面<rt>はんめん</rt></ruby>、<ruby>歌手<rt>かしゅ</rt></ruby>になった。",
+        "<ruby>親<rt>おや</rt></ruby>のきぼうに<ruby>反<rt>はん</rt></ruby>して、<ruby>歌手<rt>かしゅ</rt></ruby>になった。",
+        "<ruby>親<rt>おや</rt></ruby>のきぼうに<ruby>反面<rt>はんめん</rt></ruby>して、<ruby>歌手<rt>かしゅ</rt></ruby>になった。",
+        "<ruby>親<rt>おや</rt></ruby>のきぼうくせに、<ruby>歌手<rt>かしゅ</rt></ruby>になった。"
+      ],
+      "correct": "<ruby>親<rt>おや</rt></ruby>のきぼうに<ruby>反<rt>はん</rt></ruby>して、<ruby>歌手<rt>かしゅ</rt></ruby>になった。",
+      "explanation": "Against a wish: に<ruby>反<rt>はん</rt></ruby>して."
+    },
+    {
+      "prompt": "Which word means \"climate\"?",
+      "options": [
+        "<ruby>天候<rt>てんこう</rt></ruby>",
+        "<ruby>過去<rt>かこ</rt></ruby>",
+        "<ruby>気候<rt>きこう</rt></ruby>",
+        "<ruby>死亡<rt>しぼう</rt></ruby>"
+      ],
+      "correct": "<ruby>気候<rt>きこう</rt></ruby>",
+      "explanation": "<ruby>気候<rt>きこう</rt></ruby>: climate."
+    },
+    {
+      "prompt": "How is 過去⁠ read?",
+      "options": [
+        "かきょ",
+        "すぎさ",
+        "かご",
+        "かこ"
+      ],
+      "correct": "かこ",
+      "explanation": "過去⁠ is read かこ."
+    },
+    {
+      "prompt": "Review (lesson 2): complete じょうだんに＿＿、<ruby>言<rt>い</rt></ruby>い<ruby>過<rt>す</rt></ruby>ぎだ。",
+      "options": [
+        "しても",
+        "<ruby>反<rt>はん</rt></ruby>して",
+        "<ruby>反面<rt>はんめん</rt></ruby>",
+        "くせに"
+      ],
+      "correct": "しても",
+      "explanation": "Even granting that: にしても."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>給料<rt>きゅうりょう</rt></ruby>がいい<ruby>反面<rt>はんめん</rt></ruby>、<ruby>休<rt>やす</rt></ruby>みが<ruby>少<rt>すく</rt></ruby>ない。",
+      "options": [
+        "The job pays badly and has few days off.",
+        "The job pays well but has few days off.",
+        "The job has many holidays.",
+        "The pay is low but the holidays are long."
+      ],
+      "correct": "The job pays well but has few days off.",
+      "explanation": "<ruby>反面<rt>はんめん</rt></ruby>: the other side."
+    },
+    {
+      "prompt": "Which word means \"to give, cause\"?",
+      "options": [
+        "<ruby>過<rt>す</rt></ruby>ぎる",
+        "<ruby>亡<rt>な</rt></ruby>くなる",
+        "<ruby>与<rt>あた</rt></ruby>える",
+        "<ruby>貧<rt>まず</rt></ruby>しい"
+      ],
+      "correct": "<ruby>与<rt>あた</rt></ruby>える",
+      "explanation": "<ruby>与<rt>あた</rt></ruby>える: to give."
+    },
+    {
+      "prompt": "Read: <ruby>天気予報<rt>てんきよほう</rt></ruby>に<ruby>反<rt>はん</rt></ruby>して、<ruby>天候<rt>てんこう</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby>から<ruby>悪<rt>わる</rt></ruby>かった。",
+      "options": [
+        "The forecast was right about bad weather.",
+        "The weather was good as forecast.",
+        "There was no forecast.",
+        "Against the forecast, the weather was bad all morning."
+      ],
+      "correct": "Against the forecast, the weather was bad all morning.",
+      "explanation": "に<ruby>反<rt>はん</rt></ruby>して: contrary to."
+    },
+    {
+      "prompt": "Read: <ruby>子供<rt>こども</rt></ruby>のころ、<ruby>貧<rt>まず</rt></ruby>しかったが<ruby>幸<rt>しあわ</rt></ruby>せだった。",
+      "options": [
+        "As a child I was poor but happy.",
+        "As a child I was rich and sad.",
+        "Children today are poor.",
+        "I was unhappy because I was poor."
+      ],
+      "correct": "As a child I was poor but happy.",
+      "explanation": "<ruby>貧<rt>まず</rt></ruby>しい: poor."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-7-whichever"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

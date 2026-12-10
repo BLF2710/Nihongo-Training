@@ -1,0 +1,522 @@
+{
+  "id": "japanese-n2-unit-7-although",
+  "slug": "n2-unit-7-although",
+  "unit": "Japanese N2 Unit 7",
+  "unit_number": 7,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "Although I Planted Them",
+  "title_jp": "〜ものの・〜くせに",
+  "objectives": [
+    "I can say something is true although it seems it shouldn't be.",
+    "Say \"although\" with plain form + ものの",
+    "Criticise with 〜くせに",
+    "Talk about plants, roots, green, seeds, products and raising"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>植<rt>う</rt></ruby>える",
+      "",
+      "to plant"
+    ],
+    [
+      "<ruby>植物<rt>しょくぶつ</rt></ruby>",
+      "",
+      "plant"
+    ],
+    [
+      "<ruby>根<rt>ね</rt></ruby>",
+      "",
+      "root"
+    ],
+    [
+      "<ruby>大根<rt>だいこん</rt></ruby>",
+      "",
+      "daikon radish"
+    ],
+    [
+      "<ruby>緑<rt>みどり</rt></ruby>",
+      "",
+      "green; greenery"
+    ],
+    [
+      "<ruby>種<rt>たね</rt></ruby>",
+      "",
+      "seed"
+    ],
+    [
+      "<ruby>種類<rt>しゅるい</rt></ruby>",
+      "",
+      "kind, type"
+    ],
+    [
+      "<ruby>生産<rt>せいさん</rt></ruby>",
+      "",
+      "production (+ する: to produce)"
+    ],
+    [
+      "お<ruby>土産<rt>みやげ</rt></ruby>",
+      "",
+      "souvenir"
+    ],
+    [
+      "<ruby>育<rt>そだ</rt></ruby>てる",
+      "",
+      "to raise, grow"
+    ],
+    [
+      "<ruby>教育<rt>きょういく</rt></ruby>",
+      "",
+      "education"
+    ],
+    [
+      "〜ものの",
+      "",
+      "although"
+    ],
+    [
+      "〜くせに",
+      "",
+      "even though (critical)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "植える",
+      "word_reading": "うえる"
+    },
+    {
+      "word_japanese": "植物",
+      "word_reading": "しょくぶつ"
+    },
+    {
+      "word_japanese": "根",
+      "word_reading": "ね"
+    },
+    {
+      "word_japanese": "大根",
+      "word_reading": "だいこん"
+    },
+    {
+      "word_japanese": "緑",
+      "word_reading": "みどり"
+    },
+    {
+      "word_japanese": "種",
+      "word_reading": "たね"
+    },
+    {
+      "word_japanese": "種類",
+      "word_reading": "しゅるい"
+    },
+    {
+      "word_japanese": "生産",
+      "word_reading": "せいさん"
+    },
+    {
+      "word_japanese": "お土産",
+      "word_reading": "おみやげ"
+    },
+    {
+      "word_japanese": "育てる",
+      "word_reading": "そだてる"
+    },
+    {
+      "word_japanese": "教育",
+      "word_reading": "きょういく"
+    }
+  ],
+  "concept": {
+    "title": "Although",
+    "text": "Plain form (な-adj な / N である) + ものの says \"it's true that…, but\" the expected result didn't follow. It is written and a little formal:\n<ruby>種<rt>たね</rt></ruby>を<ruby>植<rt>う</rt></ruby>えたものの、めが<ruby>出<rt>で</rt></ruby>ない。 I planted the seeds, but no shoots have come up.\n\nN の / plain form + くせに also means \"even though\", but it criticises someone, usually not yourself:\n<ruby>知<rt>し</rt></ruby>っているくせに、<ruby>教<rt>おし</rt></ruby>えてくれない。 He knows, yet he won't tell me.\nIt is spoken, and can sound rude.",
+    "examples": [
+      "めんきょは<ruby>取<rt>と</rt></ruby>ったものの、まだ<ruby>運転<rt>うんてん</rt></ruby>していない。",
+      "<ruby>子<rt>こ</rt></ruby>どものくせに、<ruby>生意気<rt>なまいき</rt></ruby>だ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Although: 〜ものの",
+      "pattern": "plain form (な-adj な / N である) + ものの",
+      "explanation": "You admit the first part, then say the natural result did not follow.",
+      "examples": [
+        {
+          "japanese": "<ruby>種<rt>たね</rt></ruby>を<ruby>植<rt>う</rt></ruby>えたものの、めが<ruby>出<rt>で</rt></ruby>ない。",
+          "romaji": "",
+          "meaning": "I planted the seeds, but nothing has come up."
+        },
+        {
+          "japanese": "めんきょは<ruby>取<rt>と</rt></ruby>ったものの、まだ<ruby>運転<rt>うんてん</rt></ruby>していない。",
+          "romaji": "",
+          "meaning": "I got my licence, but I haven't driven yet."
+        },
+        {
+          "japanese": "<ruby>大学<rt>だいがく</rt></ruby>を<ruby>出<rt>で</rt></ruby>たものの、<ruby>仕事<rt>しごと</rt></ruby>が<ruby>見<rt>み</rt></ruby>つからない。",
+          "romaji": "",
+          "meaning": "I graduated, but I can't find a job."
+        },
+        {
+          "japanese": "<ruby>体<rt>からだ</rt></ruby>に<ruby>悪<rt>わる</rt></ruby>いと<ruby>分<rt>わ</rt></ruby>かってはいるものの、やめられない。",
+          "romaji": "",
+          "meaning": "I know it's bad for me, but I can't stop."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Even though (critical): 〜くせに",
+      "pattern": "N の / plain form (な-adj な) + くせに",
+      "explanation": "Shows the speaker's irritation or contempt. Same subject in both parts.",
+      "examples": [
+        {
+          "japanese": "<ruby>知<rt>し</rt></ruby>っているくせに、<ruby>教<rt>おし</rt></ruby>えてくれない。",
+          "romaji": "",
+          "meaning": "He knows, but he won't tell me."
+        },
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どものくせに、<ruby>生意気<rt>なまいき</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "He's just a kid, but he's so cheeky."
+        },
+        {
+          "japanese": "<ruby>自分<rt>じぶん</rt></ruby>は<ruby>何<rt>なに</rt></ruby>もしないくせに、もんくばかり<ruby>言<rt>い</rt></ruby>う。",
+          "romaji": "",
+          "meaning": "She never does anything herself, but she always complains."
+        },
+        {
+          "japanese": "<ruby>下手<rt>へた</rt></ruby>なくせに、<ruby>歌<rt>うた</rt></ruby>いたがる。",
+          "romaji": "",
+          "meaning": "He's no good, but he always wants to sing."
+        }
+      ],
+      "notes": [
+        "Not for your own actions, and not in polite speech."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "にわに<ruby>花<rt>はな</rt></ruby>を<ruby>植<rt>う</rt></ruby>えた。",
+      "I planted flowers in the garden."
+    ],
+    [
+      "この<ruby>町<rt>まち</rt></ruby>は<ruby>緑<rt>みどり</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて、<ruby>気持<rt>きも</rt></ruby>ちがいい。",
+      "This town has lots of greenery and feels pleasant."
+    ],
+    [
+      "この<ruby>店<rt>みせ</rt></ruby>にはいろいろな<ruby>種類<rt>しゅるい</rt></ruby>のパンがある。",
+      "This shop has many kinds of bread."
+    ],
+    [
+      "<ruby>京都<rt>きょうと</rt></ruby>でお<ruby>土産<rt>みやげ</rt></ruby>を<ruby>買<rt>か</rt></ruby>った。",
+      "I bought souvenirs in Kyoto."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "ベランダのトマト、どう？",
+      "ゆき",
+      "<ruby>種<rt>たね</rt></ruby>は<ruby>植<rt>う</rt></ruby>えたものの、まだ<ruby>何<rt>なに</rt></ruby>も<ruby>出<rt>で</rt></ruby>てこないんだ。"
+    ],
+    [
+      "マイ",
+      "<ruby>弟<rt>おとうと</rt></ruby>がまたゲームしてる。",
+      "リー",
+      "<ruby>宿題<rt>しゅくだい</rt></ruby>がたくさんあるくせにね。"
+    ],
+    [
+      "アナ",
+      "この<ruby>大根<rt>だいこん</rt></ruby>、どこで<ruby>作<rt>つく</rt></ruby>られたんですか。",
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "この<ruby>村<rt>むら</rt></ruby>で<ruby>生産<rt>せいさん</rt></ruby>されたものですよ。"
+    ],
+    [
+      "たなか",
+      "<ruby>子<rt>こ</rt></ruby>どもを<ruby>育<rt>そだ</rt></ruby>てるのは<ruby>大変<rt>たいへん</rt></ruby>ですか。",
+      "けん",
+      "<ruby>大変<rt>たいへん</rt></ruby>だものの、<ruby>毎日<rt>まいにち</rt></ruby><ruby>楽<rt>たの</rt></ruby>しいですよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "植",
+      "onyomi": [
+        "ショク"
+      ],
+      "kunyomi": [
+        "う.える",
+        "う.わる"
+      ],
+      "meaning_en": "plant",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "植える",
+          "reading": "うえる",
+          "en": "to plant"
+        },
+        {
+          "word": "植物",
+          "reading": "しょくぶつ",
+          "en": "plant"
+        }
+      ],
+      "mnemonic": "A tree (木) set straight (直) in the ground."
+    },
+    {
+      "char": "根",
+      "onyomi": [
+        "コン"
+      ],
+      "kunyomi": [
+        "ね",
+        "-ね"
+      ],
+      "meaning_en": "root",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "根",
+          "reading": "ね",
+          "en": "root"
+        },
+        {
+          "word": "大根",
+          "reading": "だいこん",
+          "en": "daikon"
+        }
+      ],
+      "mnemonic": "The part of a tree (木) that stays put."
+    },
+    {
+      "char": "緑",
+      "onyomi": [
+        "リョク",
+        "ロク"
+      ],
+      "kunyomi": [
+        "みどり"
+      ],
+      "meaning_en": "green",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "緑",
+          "reading": "みどり",
+          "en": "green"
+        },
+        {
+          "word": "緑茶",
+          "reading": "りょくちゃ",
+          "en": "green tea"
+        }
+      ],
+      "mnemonic": "Thread (糸) dyed the colour of leaves."
+    },
+    {
+      "char": "種",
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "たね",
+        "-ぐさ"
+      ],
+      "meaning_en": "seed; kind",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "種",
+          "reading": "たね",
+          "en": "seed"
+        },
+        {
+          "word": "種類",
+          "reading": "しゅるい",
+          "en": "kind"
+        }
+      ],
+      "mnemonic": "Heavy (重) grain (禾): the seed."
+    },
+    {
+      "char": "産",
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "う.む",
+        "う.まれる",
+        "うぶ-",
+        "む.す"
+      ],
+      "meaning_en": "produce, give birth",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "生産",
+          "reading": "せいさん",
+          "en": "production"
+        },
+        {
+          "word": "お土産",
+          "reading": "おみやげ",
+          "en": "souvenir"
+        }
+      ],
+      "mnemonic": "Something born (生) under a cliff (厂)."
+    },
+    {
+      "char": "育",
+      "onyomi": [
+        "イク"
+      ],
+      "kunyomi": [
+        "そだ.つ",
+        "そだ.ち",
+        "そだ.てる",
+        "はぐく.む"
+      ],
+      "meaning_en": "raise, grow",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "育てる",
+          "reading": "そだてる",
+          "en": "to raise"
+        },
+        {
+          "word": "教育",
+          "reading": "きょういく",
+          "en": "education"
+        }
+      ],
+      "mnemonic": "A baby turned head down, then given flesh (月)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>種<rt>たね</rt></ruby>を<ruby>植<rt>う</rt></ruby>えた＿＿、めが<ruby>出<rt>で</rt></ruby>ない。",
+      "options": [
+        "くせに",
+        "ものの",
+        "がちで",
+        "ほかなく"
+      ],
+      "correct": "ものの",
+      "explanation": "Although: ものの."
+    },
+    {
+      "prompt": "Complete: <ruby>知<rt>し</rt></ruby>っている＿＿、<ruby>教<rt>おし</rt></ruby>えてくれない。",
+      "options": [
+        "ものの",
+        "わりに",
+        "くせに",
+        "からして"
+      ],
+      "correct": "くせに",
+      "explanation": "Critical \"even though\": くせに."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>のくせに、<ruby>勉強<rt>べんきょう</rt></ruby>しない。",
+        "<ruby>先生<rt>せんせい</rt></ruby>、<ruby>知<rt>し</rt></ruby>っているくせに<ruby>教<rt>おし</rt></ruby>えてください。",
+        "<ruby>子<rt>こ</rt></ruby>どものくせに、とてもすなおでいい<ruby>子<rt>こ</rt></ruby>だ。",
+        "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>子<rt>こ</rt></ruby>どものくせに、<ruby>生意気<rt>なまいき</rt></ruby>だ。"
+      ],
+      "correct": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>子<rt>こ</rt></ruby>どものくせに、<ruby>生意気<rt>なまいき</rt></ruby>だ。",
+      "explanation": "くせに criticises someone else."
+    },
+    {
+      "prompt": "Which word means \"kind, type\"?",
+      "options": [
+        "<ruby>種類<rt>しゅるい</rt></ruby>",
+        "<ruby>種<rt>たね</rt></ruby>",
+        "<ruby>植物<rt>しょくぶつ</rt></ruby>",
+        "<ruby>教育<rt>きょういく</rt></ruby>"
+      ],
+      "correct": "<ruby>種類<rt>しゅるい</rt></ruby>",
+      "explanation": "<ruby>種類<rt>しゅるい</rt></ruby>: kind."
+    },
+    {
+      "prompt": "How is お土産⁠ read?",
+      "options": [
+        "おどさん",
+        "おみやげ",
+        "おつちさん",
+        "おみあげ"
+      ],
+      "correct": "おみやげ",
+      "explanation": "お土産⁠ is read おみやげ."
+    },
+    {
+      "prompt": "Review (Unit 6): complete <ruby>雨<rt>あめ</rt></ruby>がひどいので、<ruby>中止<rt>ちゅうし</rt></ruby>せ＿＿。",
+      "options": [
+        "ものの",
+        "くせに",
+        "ざるを<ruby>得<rt>え</rt></ruby>ない",
+        "がちだ"
+      ],
+      "correct": "ざるを<ruby>得<rt>え</rt></ruby>ない",
+      "explanation": "No choice but to: せざるを<ruby>得<rt>え</rt></ruby>ない."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>大学<rt>だいがく</rt></ruby>を<ruby>出<rt>で</rt></ruby>たものの、<ruby>仕事<rt>しごと</rt></ruby>が<ruby>見<rt>み</rt></ruby>つからない。",
+      "options": [
+        "I found a job before graduating.",
+        "I left university to work.",
+        "I don't want a job after university.",
+        "I graduated, but I can't find a job."
+      ],
+      "correct": "I graduated, but I can't find a job.",
+      "explanation": "ものの: although."
+    },
+    {
+      "prompt": "Which word means \"to raise, grow\"?",
+      "options": [
+        "<ruby>育<rt>そだ</rt></ruby>てる",
+        "<ruby>植<rt>う</rt></ruby>える",
+        "<ruby>生産<rt>せいさん</rt></ruby>する",
+        "<ruby>教育<rt>きょういく</rt></ruby>"
+      ],
+      "correct": "<ruby>育<rt>そだ</rt></ruby>てる",
+      "explanation": "<ruby>育<rt>そだ</rt></ruby>てる: to raise."
+    },
+    {
+      "prompt": "Read: <ruby>自分<rt>じぶん</rt></ruby>は<ruby>何<rt>なに</rt></ruby>もしないくせに、もんくばかり<ruby>言<rt>い</rt></ruby>う。",
+      "options": [
+        "She does everything and never complains.",
+        "She does nothing herself but always complains.",
+        "She complains about doing nothing.",
+        "She asks me to complain."
+      ],
+      "correct": "She does nothing herself but always complains.",
+      "explanation": "くせに: critical even though."
+    },
+    {
+      "prompt": "Read: この<ruby>町<rt>まち</rt></ruby>は<ruby>緑<rt>みどり</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて、<ruby>気持<rt>きも</rt></ruby>ちがいい。",
+      "options": [
+        "This town is painted green.",
+        "This town has no trees.",
+        "This town has lots of greenery and feels pleasant.",
+        "This town makes me feel ill."
+      ],
+      "correct": "This town has lots of greenery and feels pleasant.",
+      "explanation": "<ruby>緑<rt>みどり</rt></ruby>: greenery."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-6-as-if"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

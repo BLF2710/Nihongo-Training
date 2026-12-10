@@ -1,0 +1,529 @@
+{
+  "id": "japanese-n2-unit-9-if-only",
+  "slug": "n2-unit-9-if-only",
+  "unit": "Japanese N2 Unit 9",
+  "unit_number": 9,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "If Only I Could",
+  "title_jp": "〜ものなら",
+  "objectives": [
+    "I can say what I would do if only I could.",
+    "Wish for the impossible with V-potential + ものなら",
+    "Warn with V-volitional + ものなら",
+    "Talk about crossing, crowds, pulling out, hanging, folding and climbing"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>渡<rt>わた</rt></ruby>る",
+      "",
+      "to cross"
+    ],
+    [
+      "<ruby>渡<rt>わた</rt></ruby>す",
+      "",
+      "to hand over"
+    ],
+    [
+      "<ruby>込<rt>こ</rt></ruby>む",
+      "",
+      "to be crowded"
+    ],
+    [
+      "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む",
+      "",
+      "to apply"
+    ],
+    [
+      "<ruby>抜<rt>ぬ</rt></ruby>く",
+      "",
+      "to pull out; to skip"
+    ],
+    [
+      "<ruby>抜<rt>ぬ</rt></ruby>ける",
+      "",
+      "to come out, fall out"
+    ],
+    [
+      "<ruby>掛<rt>か</rt></ruby>ける",
+      "",
+      "to hang; to sit down"
+    ],
+    [
+      "<ruby>折<rt>お</rt></ruby>る",
+      "",
+      "to fold; to break (a bone)"
+    ],
+    [
+      "<ruby>登<rt>のぼ</rt></ruby>る",
+      "",
+      "to climb"
+    ],
+    [
+      "<ruby>登山<rt>とざん</rt></ruby>",
+      "",
+      "mountain climbing"
+    ],
+    [
+      "〜ものなら",
+      "",
+      "if I could; if you dare"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "渡る",
+      "word_reading": "わたる"
+    },
+    {
+      "word_japanese": "渡す",
+      "word_reading": "わたす"
+    },
+    {
+      "word_japanese": "込む",
+      "word_reading": "こむ"
+    },
+    {
+      "word_japanese": "申し込む",
+      "word_reading": "もうしこむ"
+    },
+    {
+      "word_japanese": "抜く",
+      "word_reading": "ぬく"
+    },
+    {
+      "word_japanese": "抜ける",
+      "word_reading": "ぬける"
+    },
+    {
+      "word_japanese": "掛ける",
+      "word_reading": "かける"
+    },
+    {
+      "word_japanese": "折る",
+      "word_reading": "おる"
+    },
+    {
+      "word_japanese": "登る",
+      "word_reading": "のぼる"
+    },
+    {
+      "word_japanese": "登山",
+      "word_reading": "とざん"
+    }
+  ],
+  "concept": {
+    "title": "If only",
+    "text": "V-potential + ものなら says \"if I could (but I probably can't)\". It wishes for something hard or impossible:\nできるものなら、もう<ruby>一度<rt>いちど</rt></ruby><ruby>若<rt>わか</rt></ruby>くなりたい。 If only I could be young again.\n\nV-volitional (〜よう) + ものなら warns that something bad would happen \"if you dared\":\n<ruby>授業<rt>じゅぎょう</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れようものなら、<ruby>先生<rt>せんせい</rt></ruby>にひどく<ruby>怒<rt>おこ</rt></ruby>られる。 If you're late for class, the teacher will be furious.",
+    "examples": [
+      "<ruby>行<rt>い</rt></ruby>けるものなら、<ruby>今<rt>いま</rt></ruby>すぐ<ruby>海<rt>うみ</rt></ruby>を<ruby>渡<rt>わた</rt></ruby>って<ruby>会<rt>あ</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きたい。",
+      "あの<ruby>店<rt>みせ</rt></ruby>でもんくを<ruby>言<rt>い</rt></ruby>おうものなら、<ruby>二度<rt>にど</rt></ruby>と<ruby>入<rt>はい</rt></ruby>れない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "If only I could: 〜ものなら",
+      "pattern": "V-potential + ものなら",
+      "explanation": "A wish for something unlikely. Second part: たい, てみろ, etc.",
+      "examples": [
+        {
+          "japanese": "できるものなら、もう<ruby>一度<rt>いちど</rt></ruby><ruby>若<rt>わか</rt></ruby>くなりたい。",
+          "romaji": "",
+          "meaning": "If only I could be young again."
+        },
+        {
+          "japanese": "<ruby>行<rt>い</rt></ruby>けるものなら、<ruby>今<rt>いま</rt></ruby>すぐ<ruby>海<rt>うみ</rt></ruby>を<ruby>渡<rt>わた</rt></ruby>って<ruby>会<rt>あ</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きたい。",
+          "romaji": "",
+          "meaning": "If I could, I'd cross the sea and go to see you right now."
+        },
+        {
+          "japanese": "<ruby>休<rt>やす</rt></ruby>めるものなら、<ruby>一週間<rt>いっしゅうかん</rt></ruby><ruby>休<rt>やす</rt></ruby>みたい。",
+          "romaji": "",
+          "meaning": "If only I could take a week off."
+        },
+        {
+          "japanese": "やれるものなら、やってみろ。",
+          "romaji": "",
+          "meaning": "Go on, do it if you can."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "If you dare: 〜ようものなら",
+      "pattern": "V-volitional + ものなら",
+      "explanation": "If you did that, something terrible would follow.",
+      "examples": [
+        {
+          "japanese": "<ruby>授業<rt>じゅぎょう</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れようものなら、<ruby>先生<rt>せんせい</rt></ruby>にひどく<ruby>怒<rt>おこ</rt></ruby>られる。",
+          "romaji": "",
+          "meaning": "If you're late for class, the teacher will be furious."
+        },
+        {
+          "japanese": "あの<ruby>店<rt>みせ</rt></ruby>でもんくを<ruby>言<rt>い</rt></ruby>おうものなら、<ruby>二度<rt>にど</rt></ruby>と<ruby>入<rt>はい</rt></ruby>れない。",
+          "romaji": "",
+          "meaning": "Complain in that shop and you'll never be let back in."
+        },
+        {
+          "japanese": "<ruby>一日<rt>いちにち</rt></ruby>でも<ruby>練習<rt>れんしゅう</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>こうものなら、すぐ<ruby>下手<rt>へた</rt></ruby>になる。",
+          "romaji": "",
+          "meaning": "Skip practice even for a day and you'll get worse right away."
+        },
+        {
+          "japanese": "<ruby>母<rt>はは</rt></ruby>に<ruby>話<rt>はな</rt></ruby>そうものなら、<ruby>町中<rt>まちじゅう</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がってしまう。",
+          "romaji": "",
+          "meaning": "If I told my mother, it would spread all over town."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>信号<rt>しんごう</rt></ruby>が<ruby>青<rt>あお</rt></ruby>になってから、<ruby>道<rt>みち</rt></ruby>を<ruby>渡<rt>わた</rt></ruby>ってください。",
+      "Please cross the road after the light turns green."
+    ],
+    [
+      "<ruby>朝<rt>あさ</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>はとても<ruby>込<rt>こ</rt></ruby>んでいる。",
+      "Morning trains are very crowded."
+    ],
+    [
+      "スキーで<ruby>転<rt>ころ</rt></ruby>んで、<ruby>足<rt>あし</rt></ruby>のほねを<ruby>折<rt>お</rt></ruby>った。",
+      "I fell skiing and broke my leg."
+    ],
+    [
+      "<ruby>来年<rt>らいねん</rt></ruby>、<ruby>友<rt>とも</rt></ruby>だちとふじさんに<ruby>登<rt>のぼ</rt></ruby>るつもりだ。",
+      "I plan to climb Mount Fuji with friends next year."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "また<ruby>残業<rt>ざんぎょう</rt></ruby>？",
+      "ゆき",
+      "うん。<ruby>休<rt>やす</rt></ruby>めるものなら、<ruby>一週間<rt>いっしゅうかん</rt></ruby>ぐらい<ruby>休<rt>やす</rt></ruby>みたいよ。"
+    ],
+    [
+      "アナ",
+      "あのコーチ、きびしいですか。",
+      "たなか",
+      "ええ、<ruby>練習<rt>れんしゅう</rt></ruby>を<ruby>抜<rt>ぬ</rt></ruby>こうものなら、すごく<ruby>怒<rt>おこ</rt></ruby>られますよ。"
+    ],
+    [
+      "マイ",
+      "<ruby>登山<rt>とざん</rt></ruby><ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>んだよ。",
+      "リー",
+      "いいね。<ruby>山<rt>やま</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>れるものなら、<ruby>私<rt>わたし</rt></ruby>も<ruby>行<rt>い</rt></ruby>きたいな。"
+    ],
+    [
+      "けん",
+      "あ、ボタンが<ruby>抜<rt>ぬ</rt></ruby>けちゃった。",
+      "ゆき",
+      "これに<ruby>掛<rt>か</rt></ruby>けて<ruby>待<rt>ま</rt></ruby>ってて。すぐ<ruby>付<rt>つ</rt></ruby>けてあげる。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "渡",
+      "onyomi": [
+        "ト"
+      ],
+      "kunyomi": [
+        "わた.る",
+        "-わた.る",
+        "わた.す"
+      ],
+      "meaning_en": "cross; hand over",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "渡る",
+          "reading": "わたる",
+          "en": "to cross"
+        },
+        {
+          "word": "渡す",
+          "reading": "わたす",
+          "en": "to hand over"
+        }
+      ],
+      "mnemonic": "Crossing water (氵) by measure (度)."
+    },
+    {
+      "char": "込",
+      "onyomi": [],
+      "kunyomi": [
+        "-こ.む",
+        "こ.む",
+        "こ.み",
+        "-こ.み",
+        "こ.める"
+      ],
+      "meaning_en": "crowded; into",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "込む",
+          "reading": "こむ",
+          "en": "to be crowded"
+        },
+        {
+          "word": "申し込む",
+          "reading": "もうしこむ",
+          "en": "to apply"
+        }
+      ],
+      "mnemonic": "Moving (辶) into (入) a crowd."
+    },
+    {
+      "char": "抜",
+      "onyomi": [
+        "バツ",
+        "ハツ",
+        "ハイ"
+      ],
+      "kunyomi": [
+        "ぬ.く",
+        "-ぬ.く",
+        "ぬ.き",
+        "ぬ.ける",
+        "ぬ.かす",
+        "ぬ.かる"
+      ],
+      "meaning_en": "pull out",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "抜く",
+          "reading": "ぬく",
+          "en": "to pull out"
+        },
+        {
+          "word": "抜ける",
+          "reading": "ぬける",
+          "en": "to come out"
+        }
+      ],
+      "mnemonic": "A hand (扌) pulling something out."
+    },
+    {
+      "char": "掛",
+      "onyomi": [
+        "カイ",
+        "ケイ"
+      ],
+      "kunyomi": [
+        "か.ける",
+        "-か.ける",
+        "か.け",
+        "-か.け",
+        "-が.け",
+        "か.かる",
+        "-か.かる",
+        "-が.かる",
+        "か.かり",
+        "-が.かり",
+        "かかり",
+        "-がかり"
+      ],
+      "meaning_en": "hang",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "掛ける",
+          "reading": "かける",
+          "en": "to hang"
+        },
+        {
+          "word": "掛け算",
+          "reading": "かけざん",
+          "en": "multiplication"
+        }
+      ],
+      "mnemonic": "A hand (扌) hanging things on a peg."
+    },
+    {
+      "char": "折",
+      "onyomi": [
+        "セツ",
+        "シャク"
+      ],
+      "kunyomi": [
+        "お.る",
+        "おり",
+        "お.り",
+        "-お.り",
+        "お.れる"
+      ],
+      "meaning_en": "fold, break",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "折る",
+          "reading": "おる",
+          "en": "to fold"
+        },
+        {
+          "word": "折れる",
+          "reading": "おれる",
+          "en": "to break"
+        }
+      ],
+      "mnemonic": "A hand (扌) and an axe (斤) snapping a branch."
+    },
+    {
+      "char": "登",
+      "onyomi": [
+        "トウ",
+        "ト",
+        "ドウ",
+        "ショウ",
+        "チョウ"
+      ],
+      "kunyomi": [
+        "のぼ.る",
+        "あ.がる"
+      ],
+      "meaning_en": "climb",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "登る",
+          "reading": "のぼる",
+          "en": "to climb"
+        },
+        {
+          "word": "登山",
+          "reading": "とざん",
+          "en": "mountain climbing"
+        }
+      ],
+      "mnemonic": "Feet (癶) climbing up to the altar (豆)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: できる＿＿、もう<ruby>一度<rt>いちど</rt></ruby><ruby>若<rt>わか</rt></ruby>くなりたい。",
+      "options": [
+        "ものだ",
+        "とか",
+        "ことに",
+        "ものなら"
+      ],
+      "correct": "ものなら",
+      "explanation": "If only I could: V-potential + ものなら."
+    },
+    {
+      "prompt": "Complete: <ruby>授業<rt>じゅぎょう</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れよう＿＿、ひどく<ruby>怒<rt>おこ</rt></ruby>られる。",
+      "options": [
+        "ものなら",
+        "ものの",
+        "とか",
+        "ことだ"
+      ],
+      "correct": "ものなら",
+      "explanation": "If you dare: V-volitional + ものなら."
+    },
+    {
+      "prompt": "Which form goes before ものなら for a wish?",
+      "options": [
+        "<ruby>休<rt>やす</rt></ruby>もう",
+        "<ruby>休<rt>やす</rt></ruby>める",
+        "<ruby>休<rt>やす</rt></ruby>む",
+        "<ruby>休<rt>やす</rt></ruby>んだ"
+      ],
+      "correct": "<ruby>休<rt>やす</rt></ruby>める",
+      "explanation": "Wish: potential form + ものなら."
+    },
+    {
+      "prompt": "Which word means \"to apply\"?",
+      "options": [
+        "<ruby>込<rt>こ</rt></ruby>む",
+        "<ruby>渡<rt>わた</rt></ruby>す",
+        "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む",
+        "<ruby>掛<rt>か</rt></ruby>ける"
+      ],
+      "correct": "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む",
+      "explanation": "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>む: to apply."
+    },
+    {
+      "prompt": "How is 登山⁠ read?",
+      "options": [
+        "とうさん",
+        "のぼりやま",
+        "とやま",
+        "とざん"
+      ],
+      "correct": "とざん",
+      "explanation": "登山⁠ is read とざん."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おく</rt></ruby>れる＿＿です。",
+      "options": [
+        "とのこと",
+        "ものなら",
+        "もの",
+        "とか"
+      ],
+      "correct": "とのこと",
+      "explanation": "I was told: とのことです."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: あの<ruby>店<rt>みせ</rt></ruby>でもんくを<ruby>言<rt>い</rt></ruby>おうものなら、<ruby>二度<rt>にど</rt></ruby>と<ruby>入<rt>はい</rt></ruby>れない。",
+      "options": [
+        "You can complain there freely.",
+        "Complain there and you'll never get back in.",
+        "The shop complained about me.",
+        "I said nothing and was let in."
+      ],
+      "correct": "Complain there and you'll never get back in.",
+      "explanation": "ようものなら: if you dare."
+    },
+    {
+      "prompt": "Which word means \"to be crowded\"?",
+      "options": [
+        "<ruby>抜<rt>ぬ</rt></ruby>ける",
+        "<ruby>折<rt>お</rt></ruby>る",
+        "<ruby>込<rt>こ</rt></ruby>む",
+        "<ruby>渡<rt>わた</rt></ruby>る"
+      ],
+      "correct": "<ruby>込<rt>こ</rt></ruby>む",
+      "explanation": "<ruby>込<rt>こ</rt></ruby>む: to be crowded."
+    },
+    {
+      "prompt": "Read: <ruby>行<rt>い</rt></ruby>けるものなら、<ruby>今<rt>いま</rt></ruby>すぐ<ruby>会<rt>あ</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きたい。",
+      "options": [
+        "I'm going to see you right now.",
+        "I don't want to see you.",
+        "You must come and see me.",
+        "If only I could go and see you now."
+      ],
+      "correct": "If only I could go and see you now.",
+      "explanation": "ものなら: if only I could."
+    },
+    {
+      "prompt": "Read: スキーで<ruby>転<rt>ころ</rt></ruby>んで、<ruby>足<rt>あし</rt></ruby>のほねを<ruby>折<rt>お</rt></ruby>った。",
+      "options": [
+        "I fell skiing and broke my leg.",
+        "I folded my skis.",
+        "I skied without falling.",
+        "I hurt my arm climbing."
+      ],
+      "correct": "I fell skiing and broke my leg.",
+      "explanation": "<ruby>折<rt>お</rt></ruby>る: to break (a bone)."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-9-i-heard"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

@@ -1,0 +1,289 @@
+{
+  "id": "japanese-n1-unit-5-review",
+  "slug": "n1-unit-5-review",
+  "unit": "Japanese N1 Unit 5",
+  "unit_number": 5,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 5 Review",
+  "title_jp": "ユニット5の ふくしゅう",
+  "objectives": [
+    "I can evaluate people and things and express strong attitudes.",
+    "Choose between に<ruby>値<rt>あたい</rt></ruby>する, までもない, らしからぬ, ともあろう and を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない",
+    "Read a film review"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>国宝<rt>こくほう</rt></ruby>",
+      "",
+      "national treasure"
+    ],
+    [
+      "<ruby>興味<rt>きょうみ</rt></ruby>",
+      "",
+      "interest"
+    ],
+    [
+      "<ruby>状況<rt>じょうきょう</rt></ruby>",
+      "",
+      "situation"
+    ],
+    [
+      "<ruby>複雑<rt>ふくざつ</rt></ruby>",
+      "",
+      "complicated"
+    ],
+    [
+      "<ruby>服装<rt>ふくそう</rt></ruby>",
+      "",
+      "clothing, dress"
+    ],
+    [
+      "<ruby>組織<rt>そしき</rt></ruby>",
+      "",
+      "organisation"
+    ],
+    [
+      "<ruby>治療<rt>ちりょう</rt></ruby>",
+      "",
+      "medical treatment (+ する)"
+    ],
+    [
+      "<ruby>選挙<rt>せんきょ</rt></ruby>",
+      "",
+      "election"
+    ],
+    [
+      "<ruby>武士<rt>ぶし</rt></ruby>",
+      "",
+      "samurai"
+    ],
+    [
+      "<ruby>暴力<rt>ぼうりょく</rt></ruby>",
+      "",
+      "violence"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 5 together",
+    "text": "Evaluation and attitudes:\n・に<ruby>値<rt>あたい</rt></ruby>する: worth; に<ruby>足<rt>た</rt></ruby>る: worthy of\n・までもない / までもなく: no need to\n・らしからぬ: unbecoming of; にふさわしい: befitting\n・ともあろう: someone of such standing; たる: one who is\n・を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない: cannot help feeling; ないではすまない: will have to",
+    "examples": [
+      "<ruby>一見<rt>いっけん</rt></ruby>に<ruby>値<rt>あたい</rt></ruby>する。",
+      "<ruby>言<rt>い</rt></ruby>うまでもない。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "その<ruby>組織<rt>そしき</rt></ruby>は、<ruby>複雑<rt>ふくざつ</rt></ruby>な<ruby>状況<rt>じょうきょう</rt></ruby>にある。",
+      "That organisation is in a complicated situation."
+    ],
+    [
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>武士<rt>ぶし</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>に<ruby>興味<rt>きょうみ</rt></ruby>がある。",
+      "He is interested in the history of the samurai."
+    ],
+    [
+      "<ruby>選挙<rt>せんきょ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>投票<rt>とうひょう</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+      "Many people went to vote on election day."
+    ],
+    [
+      "<ruby>暴力<rt>ぼうりょく</rt></ruby>で<ruby>問題<rt>もんだい</rt></ruby>は<ruby>解決<rt>かいけつ</rt></ruby>しない。",
+      "Violence solves nothing."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "この<ruby>本<rt>ほん</rt></ruby>、<ruby>読<rt>よ</rt></ruby>む<ruby>価値<rt>かち</rt></ruby>ある？",
+      "ゆき",
+      "<ruby>言<rt>い</rt></ruby>うまでもないよ。<ruby>今年<rt>ことし</rt></ruby><ruby>一番<rt>いちばん</rt></ruby>、<ruby>一読<rt>いちどく</rt></ruby>に<ruby>値<rt>あたい</rt></ruby>する<ruby>本<rt>ほん</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>う。"
+    ],
+    [
+      "アナ",
+      "<ruby>社長<rt>しゃちょう</rt></ruby>ともあろう<ruby>人<rt>ひと</rt></ruby>が、<ruby>会議<rt>かいぎ</rt></ruby>で<ruby>寝<rt>ね</rt></ruby>ていたんですよ。",
+      "たなか",
+      "それは<ruby>社長<rt>しゃちょう</rt></ruby>らしからぬ<ruby>態度<rt>たいど</rt></ruby>ですね。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>映画<rt>えいが</rt></ruby>の<ruby>最後<rt>さいご</rt></ruby>、どうだった？",
+      "リー",
+      "<ruby>涙<rt>なみだ</rt></ruby>を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>なかったよ。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Film review",
+    "text_jp": "【<ruby>映画評<rt>えいがひょう</rt></ruby>】『<ruby>最後<rt>さいご</rt></ruby>の<ruby>武士<rt>ぶし</rt></ruby>たち』\nえど<ruby>時代<rt>じだい</rt></ruby>の<ruby>終<rt>お</rt></ruby>わり、<ruby>混乱<rt>こんらん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>生<rt>い</rt></ruby>きた<ruby>若<rt>わか</rt></ruby>い<ruby>武士<rt>ぶし</rt></ruby>の<ruby>物語<rt>ものがたり</rt></ruby>だ。<ruby>主人公<rt>しゅじんこう</rt></ruby>は<ruby>刀<rt>かたな</rt></ruby>を<ruby>持<rt>も</rt></ruby>ちながらも、<ruby>暴力<rt>ぼうりょく</rt></ruby>をきらう。その<ruby>武士<rt>ぶし</rt></ruby>らしからぬ<ruby>優<rt>やさ</rt></ruby>しさが、この<ruby>映画<rt>えいが</rt></ruby>のみりょくである。\n<ruby>衣装<rt>いしょう</rt></ruby>も<ruby>素晴<rt>すば</rt></ruby>らしい。<ruby>当時<rt>とうじ</rt></ruby>の<ruby>布<rt>ぬの</rt></ruby>や<ruby>染<rt>そ</rt></ruby>め<ruby>方<rt>かた</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べて<ruby>作<rt>つく</rt></ruby>られた<ruby>服装<rt>ふくそう</rt></ruby>は、<ruby>時代劇<rt>じだいげき</rt></ruby>にふさわしい<ruby>本物<rt>ほんもの</rt></ruby>の<ruby>美<rt>うつく</rt></ruby>しさがある。\n<ruby>説明<rt>せつめい</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なく、<ruby>話<rt>はなし</rt></ruby>がやや<ruby>複雑<rt>ふくざつ</rt></ruby>な<ruby>点<rt>てん</rt></ruby>は<ruby>残念<rt>ざんねん</rt></ruby>だが、<ruby>最後<rt>さいご</rt></ruby>の<ruby>場面<rt>ばめん</rt></ruby>には<ruby>涙<rt>なみだ</rt></ruby>を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>なかった。<ruby>言<rt>い</rt></ruby>うまでもなく、<ruby>映画館<rt>えいがかん</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>画面<rt>がめん</rt></ruby>で<ruby>見<rt>み</rt></ruby>るに<ruby>値<rt>あたい</rt></ruby>する<ruby>作品<rt>さくひん</rt></ruby>だ。",
+    "en_translation": "[Film review] The Last Samurai Warriors\nThis is the story of a young samurai who lived through the chaos at the end of the Edo period. The hero carries a sword but hates violence. That gentleness, so unlike a samurai, is what makes the film appealing.\nThe costumes are wonderful too. The clothing, made after researching the cloth and dyeing methods of the time, has a genuine beauty befitting a period drama.\nIt's a pity that there is little explanation and the story is somewhat complicated, but I could not hold back my tears in the final scene. Needless to say, it is a work worth seeing on a big cinema screen.",
+    "questions": [
+      {
+        "prompt": "What makes the film appealing, according to the review?",
+        "options": [
+          "The violent fight scenes",
+          "The hero's gentleness, unusual for a samurai",
+          "The famous actors",
+          "The short running time"
+        ],
+        "correct": "The hero's gentleness, unusual for a samurai",
+        "explanation": "その<ruby>武士<rt>ぶし</rt></ruby>らしからぬ<ruby>優<rt>やさ</rt></ruby>しさが、この<ruby>映画<rt>えいが</rt></ruby>のみりょくである。"
+      },
+      {
+        "prompt": "What weakness does the reviewer mention?",
+        "options": [
+          "The costumes are poor.",
+          "The ending is boring.",
+          "The story is somewhat complicated.",
+          "The film is too short."
+        ],
+        "correct": "The story is somewhat complicated.",
+        "explanation": "<ruby>話<rt>はなし</rt></ruby>がやや<ruby>複雑<rt>ふくざつ</rt></ruby>な<ruby>点<rt>てん</rt></ruby>は<ruby>残念<rt>ざんねん</rt></ruby>だ。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The reviewer recommends watching it at the cinema.",
+        "answer": "true",
+        "explanation": "<ruby>映画館<rt>えいがかん</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>画面<rt>がめん</rt></ruby>で<ruby>見<rt>み</rt></ruby>るに<ruby>値<rt>あたい</rt></ruby>する。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>最後<rt>さいご</rt></ruby>の<ruby>場面<rt>ばめん</rt></ruby>には<ruby>涙<rt>なみだ</rt></ruby>を___。",
+        "answers": [
+          "きんじえなかった"
+        ],
+        "explanation": "を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない: cannot help."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which phrase praises the costumes as suitable?",
+        "explanation": "<ruby>時代劇<rt>じだいげき</rt></ruby>にふさわしい<ruby>本物<rt>ほんもの</rt></ruby>の<ruby>美<rt>うつく</rt></ruby>しさがある。",
+        "paragraph": 3,
+        "sentence": 2
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: この<ruby>映画<rt>えいが</rt></ruby>は<ruby>一見<rt>いっけん</rt></ruby>に＿＿。",
+      "options": [
+        "すまない",
+        "たる",
+        "あたいする",
+        "ふさわしい"
+      ],
+      "correct": "あたいする",
+      "explanation": "Worth: に<ruby>値<rt>あたい</rt></ruby>する."
+    },
+    {
+      "prompt": "Complete: <ruby>説明<rt>せつめい</rt></ruby>する＿＿。",
+      "options": [
+        "に<ruby>値<rt>あたい</rt></ruby>しない",
+        "らしからぬ",
+        "たる",
+        "までもない"
+      ],
+      "correct": "までもない",
+      "explanation": "No need to: までもない."
+    },
+    {
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>＿＿<ruby>失敗<rt>しっぱい</rt></ruby>だった。",
+      "options": [
+        "らしからぬ",
+        "たる",
+        "ともあろう",
+        "までもない"
+      ],
+      "correct": "らしからぬ",
+      "explanation": "Unlike him: らしからぬ."
+    },
+    {
+      "prompt": "Complete: <ruby>医者<rt>いしゃ</rt></ruby>とも＿＿<ruby>者<rt>もの</rt></ruby>が、そんな<ruby>間違<rt>まちが</rt></ruby>いをするなんて。",
+      "options": [
+        "ある",
+        "あろう",
+        "あって",
+        "あれ"
+      ],
+      "correct": "あろう",
+      "explanation": "ともあろう."
+    },
+    {
+      "prompt": "Complete: <ruby>怒<rt>いか</rt></ruby>りを＿＿。",
+      "options": [
+        "すまない",
+        "たりない",
+        "きんじえない",
+        "あたいする"
+      ],
+      "correct": "きんじえない",
+      "explanation": "を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない."
+    },
+    {
+      "prompt": "Which word means \"situation\"?",
+      "options": [
+        "<ruby>組織<rt>そしき</rt></ruby>",
+        "<ruby>治療<rt>ちりょう</rt></ruby>",
+        "<ruby>服装<rt>ふくそう</rt></ruby>",
+        "<ruby>状況<rt>じょうきょう</rt></ruby>"
+      ],
+      "correct": "<ruby>状況<rt>じょうきょう</rt></ruby>",
+      "explanation": "<ruby>状況<rt>じょうきょう</rt></ruby>: situation."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>は<ruby>信頼<rt>しんらい</rt></ruby>するに<ruby>足<rt>た</rt></ruby>る<ruby>人物<rt>じんぶつ</rt></ruby>だ。",
+      "options": [
+        "He is someone worthy of trust.",
+        "He can't be trusted.",
+        "He trusts everyone.",
+        "He has many friends."
+      ],
+      "correct": "He is someone worthy of trust.",
+      "explanation": "に<ruby>足<rt>た</rt></ruby>る: worthy of."
+    },
+    {
+      "prompt": "Read: <ruby>謝<rt>あやま</rt></ruby>らないではすまない。",
+      "options": [
+        "There's no need to apologise.",
+        "You'll have to apologise.",
+        "You've already apologised.",
+        "Apologising won't help."
+      ],
+      "correct": "You'll have to apologise.",
+      "explanation": "ないではすまない."
+    },
+    {
+      "prompt": "Which word means \"medical treatment\"?",
+      "options": [
+        "<ruby>選挙<rt>せんきょ</rt></ruby>",
+        "<ruby>国宝<rt>こくほう</rt></ruby>",
+        "<ruby>治療<rt>ちりょう</rt></ruby>",
+        "<ruby>興味<rt>きょうみ</rt></ruby>"
+      ],
+      "correct": "<ruby>治療<rt>ちりょう</rt></ruby>",
+      "explanation": "<ruby>治療<rt>ちりょう</rt></ruby>: treatment."
+    },
+    {
+      "prompt": "Read: <ruby>結婚式<rt>けっこんしき</rt></ruby>にふさわしい<ruby>服装<rt>ふくそう</rt></ruby>で<ruby>来<rt>き</rt></ruby>てください。",
+      "options": [
+        "Please wear anything you like.",
+        "The wedding is cancelled.",
+        "Please don't come to the wedding.",
+        "Please wear clothes suitable for a wedding."
+      ],
+      "correct": "Please wear clothes suitable for a wedding.",
+      "explanation": "にふさわしい: befitting."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-5-worth-it",
+    "japanese-n1-unit-5-goes-without-saying",
+    "japanese-n1-unit-5-unbecoming",
+    "japanese-n1-unit-5-in-a-position",
+    "japanese-n1-unit-5-cannot-hold-back"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

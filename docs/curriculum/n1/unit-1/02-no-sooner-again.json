@@ -1,0 +1,513 @@
+{
+  "id": "japanese-n1-unit-1-no-sooner-again",
+  "slug": "n1-unit-1-no-sooner-again",
+  "unit": "Japanese N1 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Forgotten as Soon as Learned",
+  "title_jp": "〜そばから",
+  "objectives": [
+    "I can say something keeps being undone as soon as it is done.",
+    "Say \"no sooner … than (again and again)\" with V-る / V-た + そばから",
+    "Talk about words, magazines, books, phrases, poems and lectures"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>品詞<rt>ひんし</rt></ruby>",
+      "",
+      "part of speech"
+    ],
+    [
+      "<ruby>歌詞<rt>かし</rt></ruby>",
+      "",
+      "lyrics"
+    ],
+    [
+      "<ruby>雑誌<rt>ざっし</rt></ruby>",
+      "",
+      "magazine"
+    ],
+    [
+      "<ruby>一冊<rt>いっさつ</rt></ruby>",
+      "",
+      "one (book)"
+    ],
+    [
+      "<ruby>文句<rt>もんく</rt></ruby>",
+      "",
+      "complaint; phrase"
+    ],
+    [
+      "はいく",
+      "",
+      "haiku"
+    ],
+    [
+      "<ruby>詩<rt>し</rt></ruby>",
+      "",
+      "poem"
+    ],
+    [
+      "<ruby>辞典<rt>じてん</rt></ruby>",
+      "",
+      "dictionary"
+    ],
+    [
+      "<ruby>簡単<rt>かんたん</rt></ruby>",
+      "",
+      "simple, easy"
+    ],
+    [
+      "こうぎ",
+      "",
+      "lecture"
+    ],
+    [
+      "<ruby>講演<rt>こうえん</rt></ruby>",
+      "",
+      "public lecture, talk (+ する)"
+    ],
+    [
+      "〜そばから",
+      "",
+      "no sooner … than (again)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "品詞",
+      "word_reading": "ひんし"
+    },
+    {
+      "word_japanese": "歌詞",
+      "word_reading": "かし"
+    },
+    {
+      "word_japanese": "雑誌",
+      "word_reading": "ざっし"
+    },
+    {
+      "word_japanese": "一冊",
+      "word_reading": "いっさつ"
+    },
+    {
+      "word_japanese": "文句",
+      "word_reading": "もんく"
+    },
+    {
+      "word_japanese": "詩",
+      "word_reading": "し"
+    },
+    {
+      "word_japanese": "辞典",
+      "word_reading": "じてん"
+    },
+    {
+      "word_japanese": "簡単",
+      "word_reading": "かんたん"
+    },
+    {
+      "word_japanese": "講義",
+      "word_reading": "こうぎ"
+    },
+    {
+      "word_japanese": "講演",
+      "word_reading": "こうえん"
+    }
+  ],
+  "concept": {
+    "title": "Undone again and again",
+    "text": "V-る / V-た + そばから says that as soon as something is done, it is undone, and this keeps happening. The speaker is usually frustrated:\n<ruby>覚<rt>おぼ</rt></ruby>えるそばから<ruby>忘<rt>わす</rt></ruby>れてしまう。 I forget things as soon as I learn them.\n<ruby>片付<rt>かたづ</rt></ruby>けたそばから、<ruby>子<rt>こ</rt></ruby>どもが<ruby>散<rt>ち</rt></ruby>らかす。 No sooner have I tidied up than the kids make a mess.\nIt describes a repeated pattern, not a single event.",
+    "examples": [
+      "<ruby>作<rt>つく</rt></ruby>るそばから<ruby>食<rt>た</rt></ruby>べられてしまう。",
+      "<ruby>注意<rt>ちゅうい</rt></ruby>したそばから、また<ruby>同<rt>おな</rt></ruby>じ<ruby>間違<rt>まちが</rt></ruby>いをする。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "No sooner … than (again and again): 〜そばから",
+      "pattern": "V-る / V-た + そばから",
+      "explanation": "A frustrating, repeated pattern. Not for a single event.",
+      "examples": [
+        {
+          "japanese": "<ruby>単語<rt>たんご</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>えるそばから<ruby>忘<rt>わす</rt></ruby>れてしまう。",
+          "romaji": "",
+          "meaning": "I forget words as soon as I learn them."
+        },
+        {
+          "japanese": "<ruby>片付<rt>かたづ</rt></ruby>けたそばから、<ruby>子<rt>こ</rt></ruby>どもが<ruby>散<rt>ち</rt></ruby>らかす。",
+          "romaji": "",
+          "meaning": "No sooner have I tidied up than the kids make a mess."
+        },
+        {
+          "japanese": "<ruby>料理<rt>りょうり</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るそばから<ruby>食<rt>た</rt></ruby>べられてしまう。",
+          "romaji": "",
+          "meaning": "The food gets eaten as soon as I make it."
+        },
+        {
+          "japanese": "<ruby>注意<rt>ちゅうい</rt></ruby>したそばから、また<ruby>同<rt>おな</rt></ruby>じ<ruby>間違<rt>まちが</rt></ruby>いをする。",
+          "romaji": "",
+          "meaning": "He makes the same mistake again right after being warned."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>品詞<rt>ひんし</rt></ruby>は<ruby>英語<rt>えいご</rt></ruby>と<ruby>少<rt>すこ</rt></ruby>し<ruby>違<rt>ちが</rt></ruby>う。",
+      "Japanese parts of speech are a little different from English ones."
+    ],
+    [
+      "<ruby>駅<rt>えき</rt></ruby>で<ruby>雑誌<rt>ざっし</rt></ruby>を<ruby>一冊<rt>いっさつ</rt></ruby><ruby>買<rt>か</rt></ruby>った。",
+      "I bought a magazine at the station."
+    ],
+    [
+      "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby>、はいくを<ruby>作<rt>つく</rt></ruby>る。",
+      "My grandfather writes a haiku every morning."
+    ],
+    [
+      "<ruby>明日<rt>あした</rt></ruby>のこうぎは<ruby>九時<rt>くじ</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まる。",
+      "Tomorrow's lecture starts at nine."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>漢字<rt>かんじ</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>、どう？",
+      "ゆき",
+      "<ruby>覚<rt>おぼ</rt></ruby>えるそばから<ruby>忘<rt>わす</rt></ruby>れちゃって、<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>進<rt>すす</rt></ruby>まないよ。"
+    ],
+    [
+      "アナ",
+      "この<ruby>歌<rt>うた</rt></ruby>の<ruby>歌詞<rt>かし</rt></ruby>、<ruby>難<rt>むずか</rt></ruby>しいですね。",
+      "たなか",
+      "<ruby>詩<rt>し</rt></ruby>のような<ruby>言葉<rt>ことば</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いですからね。<ruby>辞典<rt>じてん</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うといいですよ。"
+    ],
+    [
+      "マイ",
+      "<ruby>部屋<rt>へや</rt></ruby>、きれいになった？",
+      "リー",
+      "<ruby>片付<rt>かたづ</rt></ruby>けたそばから、<ruby>弟<rt>おとうと</rt></ruby>が<ruby>散<rt>ち</rt></ruby>らかすんだ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "詞",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "ことば"
+      ],
+      "meaning_en": "word, part of speech",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "品詞",
+          "reading": "ひんし",
+          "en": "part of speech"
+        },
+        {
+          "word": "歌詞",
+          "reading": "かし",
+          "en": "lyrics"
+        }
+      ],
+      "mnemonic": "Words (言) that someone in charge (司) chose."
+    },
+    {
+      "char": "誌",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "magazine; record",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "雑誌",
+          "reading": "ざっし",
+          "en": "magazine"
+        },
+        {
+          "word": "日誌",
+          "reading": "にっし",
+          "en": "journal"
+        }
+      ],
+      "mnemonic": "Words (言) written down with intent (志)."
+    },
+    {
+      "char": "冊",
+      "onyomi": [
+        "サツ",
+        "サク"
+      ],
+      "kunyomi": [
+        "ふみ"
+      ],
+      "meaning_en": "counter for books",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "一冊",
+          "reading": "いっさつ",
+          "en": "one book"
+        },
+        {
+          "word": "冊子",
+          "reading": "さっし",
+          "en": "booklet"
+        }
+      ],
+      "mnemonic": "Bamboo strips tied together into a book."
+    },
+    {
+      "char": "句",
+      "onyomi": [
+        "ク"
+      ],
+      "kunyomi": [],
+      "meaning_en": "phrase",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "文句",
+          "reading": "もんく",
+          "en": "complaint"
+        },
+        {
+          "word": "俳句",
+          "reading": "はいく",
+          "en": "haiku"
+        }
+      ],
+      "mnemonic": "A mouth (口) wrapped (勹) around a phrase."
+    },
+    {
+      "char": "詩",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "うた"
+      ],
+      "meaning_en": "poem",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "詩",
+          "reading": "し",
+          "en": "poem"
+        },
+        {
+          "word": "詩人",
+          "reading": "しじん",
+          "en": "poet"
+        }
+      ],
+      "mnemonic": "Words (言) kept at the temple (寺)."
+    },
+    {
+      "char": "典",
+      "onyomi": [
+        "テン",
+        "デン"
+      ],
+      "kunyomi": [
+        "ふみ",
+        "のり"
+      ],
+      "meaning_en": "code, classic",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "辞典",
+          "reading": "じてん",
+          "en": "dictionary"
+        },
+        {
+          "word": "古典",
+          "reading": "こてん",
+          "en": "classics"
+        }
+      ],
+      "mnemonic": "Books placed on a stand."
+    },
+    {
+      "char": "簡",
+      "onyomi": [
+        "カン",
+        "ケン"
+      ],
+      "kunyomi": [
+        "えら.ぶ",
+        "ふだ"
+      ],
+      "meaning_en": "simple",
+      "stroke_count": 18,
+      "example_words": [
+        {
+          "word": "簡単",
+          "reading": "かんたん",
+          "en": "simple"
+        },
+        {
+          "word": "簡潔",
+          "reading": "かんけつ",
+          "en": "concise"
+        }
+      ],
+      "mnemonic": "Bamboo (竹) slips with gaps (間) between: brief."
+    },
+    {
+      "char": "講",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "lecture",
+      "stroke_count": 17,
+      "example_words": [
+        {
+          "word": "講義",
+          "reading": "こうぎ",
+          "en": "lecture"
+        },
+        {
+          "word": "講演",
+          "reading": "こうえん",
+          "en": "public talk"
+        }
+      ],
+      "mnemonic": "Words (言) built up (冓) into a talk."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>単語<rt>たんご</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>える＿＿<ruby>忘<rt>わす</rt></ruby>れてしまう。",
+      "options": [
+        "なり",
+        "や<ruby>否<rt>いな</rt></ruby>や",
+        "そばから",
+        "ものの"
+      ],
+      "correct": "そばから",
+      "explanation": "Again and again: そばから."
+    },
+    {
+      "prompt": "Which use of そばから is natural?",
+      "options": [
+        "<ruby>昨日<rt>きのう</rt></ruby><ruby>一度<rt>いちど</rt></ruby>だけ、<ruby>片付<rt>かたづ</rt></ruby>けたそばから<ruby>散<rt>ち</rt></ruby>らかした。",
+        "<ruby>片付<rt>かたづ</rt></ruby>けるそばから、<ruby>手伝<rt>てつだ</rt></ruby>ってください。",
+        "<ruby>片付<rt>かたづ</rt></ruby>けたそばから、きれいになった。",
+        "<ruby>片付<rt>かたづ</rt></ruby>けたそばから、<ruby>子<rt>こ</rt></ruby>どもが<ruby>散<rt>ち</rt></ruby>らかす。"
+      ],
+      "correct": "<ruby>片付<rt>かたづ</rt></ruby>けたそばから、<ruby>子<rt>こ</rt></ruby>どもが<ruby>散<rt>ち</rt></ruby>らかす。",
+      "explanation": "そばから: a repeated, frustrating pattern."
+    },
+    {
+      "prompt": "Which word means \"magazine\"?",
+      "options": [
+        "<ruby>雑誌<rt>ざっし</rt></ruby>",
+        "<ruby>辞典<rt>じてん</rt></ruby>",
+        "<ruby>歌詞<rt>かし</rt></ruby>",
+        "こうぎ"
+      ],
+      "correct": "<ruby>雑誌<rt>ざっし</rt></ruby>",
+      "explanation": "<ruby>雑誌<rt>ざっし</rt></ruby>: magazine."
+    },
+    {
+      "prompt": "Which word means \"haiku\"?",
+      "options": [
+        "<ruby>文句<rt>もんく</rt></ruby>",
+        "はいく",
+        "<ruby>詩<rt>し</rt></ruby>",
+        "<ruby>品詞<rt>ひんし</rt></ruby>"
+      ],
+      "correct": "はいく",
+      "explanation": "はいく: haiku."
+    },
+    {
+      "prompt": "How is 講演⁠ read?",
+      "options": [
+        "こうえい",
+        "こえん",
+        "こうえん",
+        "こうげん"
+      ],
+      "correct": "こうえん",
+      "explanation": "講演⁠ is read こうえん."
+    },
+    {
+      "prompt": "Review (lesson 1): complete <ruby>彼<rt>かれ</rt></ruby>は<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る＿＿、<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けた。",
+      "options": [
+        "そばから",
+        "ものの",
+        "とか",
+        "なり"
+      ],
+      "correct": "なり",
+      "explanation": "The instant: なり."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>注意<rt>ちゅうい</rt></ruby>したそばから、また<ruby>同<rt>おな</rt></ruby>じ<ruby>間違<rt>まちが</rt></ruby>いをする。",
+      "options": [
+        "He makes the same mistake right after being warned.",
+        "He never makes mistakes after a warning.",
+        "He warns others about mistakes.",
+        "He made one mistake long ago."
+      ],
+      "correct": "He makes the same mistake right after being warned.",
+      "explanation": "そばから: repeated pattern."
+    },
+    {
+      "prompt": "Which word means \"simple\"?",
+      "options": [
+        "<ruby>講演<rt>こうえん</rt></ruby>",
+        "<ruby>簡単<rt>かんたん</rt></ruby>",
+        "<ruby>文句<rt>もんく</rt></ruby>",
+        "<ruby>一冊<rt>いっさつ</rt></ruby>"
+      ],
+      "correct": "<ruby>簡単<rt>かんたん</rt></ruby>",
+      "explanation": "<ruby>簡単<rt>かんたん</rt></ruby>: simple."
+    },
+    {
+      "prompt": "Read: <ruby>料理<rt>りょうり</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るそばから<ruby>食<rt>た</rt></ruby>べられてしまう。",
+      "options": [
+        "Nobody eats the food.",
+        "I eat while I cook.",
+        "The food is eaten as soon as it's made.",
+        "The food was made yesterday."
+      ],
+      "correct": "The food is eaten as soon as it's made.",
+      "explanation": "そばから: no sooner … than."
+    },
+    {
+      "prompt": "Read: <ruby>明日<rt>あした</rt></ruby>のこうぎは<ruby>九時<rt>くじ</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まる。",
+      "options": [
+        "The lecture ended at nine.",
+        "There's no lecture tomorrow.",
+        "The lecture lasts nine hours.",
+        "Tomorrow's lecture starts at nine."
+      ],
+      "correct": "Tomorrow's lecture starts at nine.",
+      "explanation": "こうぎ: lecture."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-1-the-instant"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

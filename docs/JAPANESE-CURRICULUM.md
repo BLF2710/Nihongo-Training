@@ -1,4 +1,4 @@
-# Japanese N5 Units 2–3
+# Japanese N5 Units 1–3
 
 ## Curriculum reference
 
@@ -34,40 +34,20 @@ IRODORI or an official JLPT coverage/certification claim.
 
 ## Content and progression
 
-Frontend content is in `nihon-web/src/data/japaneseN5Units23.ts`, using the existing
-`N5Lesson` shape. `japaneseStudyUnits.ts` derives reference cards from the same vocabulary
-and grammar. It does not maintain a second set of word meanings.
+Since 2026-12-08 Units 1–3 use the same system as every other Japanese unit. Their sources are
+`docs/curriculum/n5/sources/unit-1.cjs` … `unit-3.cjs`; `node docs/curriculum/n5/sources/unit-N.cjs` writes the
+lesson and assessment JSON to `docs/curriculum/n5/unit-N/`, and `scripts/import-course.mjs` checks it and adds it to
+`shared/course/` and the API's assessment keys, like Units 4–9. The blueprint (`docs/curriculum/blueprint-n5.json`)
+lists them as sequences 1–3. Unit 1 is the one unit with six content lessons and no review lesson
+(`has_review_lesson: false`).
 
-Server metadata is in `nihon-api/src/data/unit23-lessons.ts`; assessment keys are in
-`unit23-assessments.ts` and stay on the server. Catalog/content alignment is tested.
-Existing Unit 1 lesson content and assessment questions are unchanged.
+When they moved, the vocabulary was kept word for word, so saved flashcards (`lessonId:word`) still match, and the
+assessment question ids are unchanged. Each lesson gained grammar examples, dialogue, practice and readings to meet
+the importer's rules: two readings per unit, as in later units. Lesson 1 (hello) keeps its own page; its content in
+the course files feeds the vocabulary reference and practice tools.
 
-Unit 2 remains Level 3 + Unit 1 complete. Unit 3 remains Level 5 + Unit 2 complete.
-Some learners may need existing practice XP to meet a level requirement; assessments
-do not award XP. No thresholds, reward formulas, or completion semantics were changed.
+Unit access is now the same as for imported units: complete the unit before. The old level gates (Unit 2 at Level 3,
+Unit 3 at Level 5, Lesson 2 at Level 2) are gone.
 
-No database migration is needed: existing lesson IDs and assessment IDs are stored in
-the current progress tables. A content review by a Japanese teacher is recommended
-before describing the course as professionally reviewed.
-
-## Implementation file list
-
-Added:
-
-- `nihon-web/src/data/japaneseN5Units23.ts`
-- `nihon-web/src/data/japaneseStudyUnits.ts`
-- `nihon-api/src/data/unit23-lessons.ts`
-- `nihon-api/src/data/unit23-assessments.ts`
-- `docs/JAPANESE-CURRICULUM.md`
-
-Updated:
-
-- `nihon-web/src/data/japaneseN5Lessons.ts` — extends the existing lesson type/catalog without changing Unit 1 content.
-- `nihon-web/src/pages/JapaneseN5LessonPage.tsx` — unit-aware labels, return links, reference links, and per-lesson session reset.
-- `nihon-web/src/pages/StudyReferencePage.tsx` — unit selection with existing cards, filters, and flashcards.
-- `nihon-web/src/App.tsx` — lazy-load the shared lesson/reference pages.
-- `nihon-api/src/data/units.ts` — replace placeholders with real lesson and assessment IDs.
-- `nihon-api/src/data/unit-assessments.ts` — register the new server-side assessments.
-- `nihon-api/src/services/lesson.service.ts` — register the new lesson metadata, preserving eligibility logic.
-- `nihon-api/scripts/verify-unit-assessments.cjs` — expand API/database/browser regression coverage.
-- `nihon-api/UNIT-PROGRESSION.md` and `README.md` — reflect the implemented units.
+No database migration is needed: lesson and assessment ids are unchanged. A content review by a Japanese teacher is
+recommended before describing the course as professionally reviewed.

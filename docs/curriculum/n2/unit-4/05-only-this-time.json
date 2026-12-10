@@ -1,0 +1,554 @@
+{
+  "id": "japanese-n2-unit-4-only-this-time",
+  "slug": "n2-unit-4-only-this-time",
+  "unit": "Japanese N2 Unit 4",
+  "unit_number": 4,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "Only This Time",
+  "title_jp": "〜に かぎって・〜に かぎらず",
+  "objectives": [
+    "I can say \"only in this case\" and \"not only in this case\".",
+    "Say \"just when, of all times\" with N に<ruby>限<rt>かぎ</rt></ruby>って",
+    "Say \"not only\" with N に<ruby>限<rt>かぎ</rt></ruby>らず",
+    "Talk about the past, weekends, living, lateness and doing things again"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>昔<rt>むかし</rt></ruby>",
+      "",
+      "long ago, the old days"
+    ],
+    [
+      "<ruby>昔話<rt>むかしばなし</rt></ruby>",
+      "",
+      "folk tale, old story"
+    ],
+    [
+      "<ruby>週末<rt>しゅうまつ</rt></ruby>",
+      "",
+      "weekend"
+    ],
+    [
+      "<ruby>年末<rt>ねんまつ</rt></ruby>",
+      "",
+      "end of the year"
+    ],
+    [
+      "<ruby>暮<rt>く</rt></ruby>らす",
+      "",
+      "to live, make a living"
+    ],
+    [
+      "<ruby>暮<rt>く</rt></ruby>らし",
+      "",
+      "living, way of life"
+    ],
+    [
+      "<ruby>遅刻<rt>ちこく</rt></ruby>",
+      "",
+      "lateness (+ する: to be late)"
+    ],
+    [
+      "<ruby>時刻<rt>じこく</rt></ruby>",
+      "",
+      "time (on a clock), hour"
+    ],
+    [
+      "<ruby>久<rt>ひさ</rt></ruby>しぶり",
+      "",
+      "after a long time"
+    ],
+    [
+      "<ruby>再<rt>ふたた</rt></ruby>び",
+      "",
+      "again (written)"
+    ],
+    [
+      "〜に<ruby>限<rt>かぎ</rt></ruby>って",
+      "",
+      "only, just when (unluckily)"
+    ],
+    [
+      "〜に<ruby>限<rt>かぎ</rt></ruby>らず",
+      "",
+      "not only, not limited to"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "昔",
+      "word_reading": "むかし"
+    },
+    {
+      "word_japanese": "昔話",
+      "word_reading": "むかしばなし"
+    },
+    {
+      "word_japanese": "週末",
+      "word_reading": "しゅうまつ"
+    },
+    {
+      "word_japanese": "年末",
+      "word_reading": "ねんまつ"
+    },
+    {
+      "word_japanese": "暮らす",
+      "word_reading": "くらす"
+    },
+    {
+      "word_japanese": "暮らし",
+      "word_reading": "くらし"
+    },
+    {
+      "word_japanese": "遅刻",
+      "word_reading": "ちこく"
+    },
+    {
+      "word_japanese": "時刻",
+      "word_reading": "じこく"
+    },
+    {
+      "word_japanese": "久しぶり",
+      "word_reading": "ひさしぶり"
+    },
+    {
+      "word_japanese": "再び",
+      "word_reading": "ふたたび"
+    }
+  ],
+  "concept": {
+    "title": "Only this, or not only this",
+    "text": "N に<ruby>限<rt>かぎ</rt></ruby>って says \"just when / of all times\", usually with bad luck:\n<ruby>急<rt>いそ</rt></ruby>いでいる<ruby>時<rt>とき</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れる。 The train is late just when I'm in a hurry.\nIt also says strong trust: うちの<ruby>子<rt>こ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って (not my child!).\nIn notices, に<ruby>限<rt>かぎ</rt></ruby>り means \"only\": <ruby>本日<rt>ほんじつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>り (today only).\n\nN に<ruby>限<rt>かぎ</rt></ruby>らず says \"not only N\": the wider group is included.",
+    "examples": [
+      "かさを<ruby>持<rt>も</rt></ruby>っていない<ruby>日<rt>ひ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る。",
+      "<ruby>子<rt>こ</rt></ruby>どもに<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>大人<rt>おとな</rt></ruby>にも<ruby>人気<rt>にんき</rt></ruby>がある。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Just when: N に<ruby>限<rt>かぎ</rt></ruby>って",
+      "pattern": "N (<ruby>時<rt>とき</rt></ruby>, <ruby>日<rt>ひ</rt></ruby>…) + に<ruby>限<rt>かぎ</rt></ruby>って / に<ruby>限<rt>かぎ</rt></ruby>り",
+      "explanation": "Of all times, something bad happens right then. Also: \"I'm sure X wouldn't\", and \"only\" in notices.",
+      "examples": [
+        {
+          "japanese": "<ruby>急<rt>いそ</rt></ruby>いでいる<ruby>時<rt>とき</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れる。",
+          "romaji": "",
+          "meaning": "The train is always late just when I'm in a hurry."
+        },
+        {
+          "japanese": "かさを<ruby>持<rt>も</rt></ruby>っていない<ruby>日<rt>ひ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る。",
+          "romaji": "",
+          "meaning": "It always rains on the day I don't have an umbrella."
+        },
+        {
+          "japanese": "うちの<ruby>子<rt>こ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って、そんなことはしない。",
+          "romaji": "",
+          "meaning": "My child, of all people, would never do that."
+        },
+        {
+          "japanese": "<ruby>本日<rt>ほんじつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>り、<ruby>全品<rt>ぜんぴん</rt></ruby>はんがくです。",
+          "romaji": "",
+          "meaning": "Today only, everything is half price."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Not only: N に<ruby>限<rt>かぎ</rt></ruby>らず",
+      "pattern": "N + に<ruby>限<rt>かぎ</rt></ruby>らず、〜も",
+      "explanation": "Not limited to N: others are included too.",
+      "examples": [
+        {
+          "japanese": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>週末<rt>しゅうまつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、いつもこんでいる。",
+          "romaji": "",
+          "meaning": "This shop is crowded all the time, not just at weekends."
+        },
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもに<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>大人<rt>おとな</rt></ruby>にも<ruby>人気<rt>にんき</rt></ruby>がある。",
+          "romaji": "",
+          "meaning": "It's popular not only with children but with adults too."
+        },
+        {
+          "japanese": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>多<rt>おお</rt></ruby>くの<ruby>国<rt>くに</rt></ruby>で<ruby>人口<rt>じんこう</rt></ruby>が<ruby>減<rt>へ</rt></ruby>っている。",
+          "romaji": "",
+          "meaning": "Populations are falling not only in Japan but in many countries."
+        },
+        {
+          "japanese": "<ruby>昔話<rt>むかしばなし</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>祖母<rt>そぼ</rt></ruby>はいろいろな<ruby>話<rt>はなし</rt></ruby>を<ruby>知<rt>し</rt></ruby>っている。",
+          "romaji": "",
+          "meaning": "My grandmother knows all kinds of stories, not just folk tales."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>昔<rt>むかし</rt></ruby>、このへんははたけだった。",
+      "Long ago, this area was farmland."
+    ],
+    [
+      "<ruby>年末<rt>ねんまつ</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>が<ruby>忙<rt>いそが</rt></ruby>しい。",
+      "Work is busy at the end of the year."
+    ],
+    [
+      "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まって、<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>遅刻<rt>ちこく</rt></ruby>した。",
+      "The trains stopped and I was late for work."
+    ],
+    [
+      "<ruby>久<rt>ひさ</rt></ruby>しぶりにこきょうに<ruby>帰<rt>かえ</rt></ruby>った。",
+      "I went back to my hometown for the first time in ages."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "また<ruby>電車<rt>でんしゃ</rt></ruby>、<ruby>遅<rt>おく</rt></ruby>れてる。",
+      "ゆき",
+      "<ruby>大事<rt>だいじ</rt></ruby>な<ruby>日<rt>ひ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って、こうなるんだよね。"
+    ],
+    [
+      "アナ",
+      "<ruby>久<rt>ひさ</rt></ruby>しぶり！ <ruby>元気<rt>げんき</rt></ruby>だった？",
+      "リー",
+      "うん！ いなかでの<ruby>暮<rt>く</rt></ruby>らしにも、やっと<ruby>慣<rt>な</rt></ruby>れたよ。"
+    ],
+    [
+      "<ruby>客<rt>きゃく</rt></ruby>",
+      "このセール、<ruby>週末<rt>しゅうまつ</rt></ruby>だけですか。",
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "いいえ、<ruby>週末<rt>しゅうまつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、<ruby>今月<rt>こんげつ</rt></ruby>いっぱい<ruby>行<rt>おこな</rt></ruby>っております。"
+    ],
+    [
+      "<ruby>駅員<rt>えきいん</rt></ruby>",
+      "<ruby>発車<rt>はっしゃ</rt></ruby><ruby>時刻<rt>じこく</rt></ruby>が<ruby>変更<rt>へんこう</rt></ruby>になりました。",
+      "マイ",
+      "え、<ruby>何時<rt>なんじ</rt></ruby>に<ruby>出<rt>で</rt></ruby>ますか。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "昔",
+      "onyomi": [
+        "セキ",
+        "シャク"
+      ],
+      "kunyomi": [
+        "むかし"
+      ],
+      "meaning_en": "long ago",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "昔",
+          "reading": "むかし",
+          "en": "long ago"
+        },
+        {
+          "word": "昔話",
+          "reading": "むかしばなし",
+          "en": "folk tale"
+        }
+      ],
+      "mnemonic": "Days (日) piled up under many layers: long ago."
+    },
+    {
+      "char": "末",
+      "onyomi": [
+        "マツ",
+        "バツ"
+      ],
+      "kunyomi": [
+        "すえ",
+        "うら",
+        "うれ"
+      ],
+      "meaning_en": "end",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "週末",
+          "reading": "しゅうまつ",
+          "en": "weekend"
+        },
+        {
+          "word": "年末",
+          "reading": "ねんまつ",
+          "en": "end of the year"
+        }
+      ],
+      "mnemonic": "A tree (木) with a long top stroke: the tip, the end."
+    },
+    {
+      "char": "暮",
+      "onyomi": [
+        "ボ"
+      ],
+      "kunyomi": [
+        "く.れる",
+        "く.らす"
+      ],
+      "meaning_en": "live; evening",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "暮らす",
+          "reading": "くらす",
+          "en": "to live"
+        },
+        {
+          "word": "暮らし",
+          "reading": "くらし",
+          "en": "way of life"
+        }
+      ],
+      "mnemonic": "The sun (日) sinking into the grass (莫): evening, and the days of a life."
+    },
+    {
+      "char": "刻",
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [
+        "きざ.む",
+        "きざ.み"
+      ],
+      "meaning_en": "carve; moment",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "遅刻",
+          "reading": "ちこく",
+          "en": "lateness"
+        },
+        {
+          "word": "時刻",
+          "reading": "じこく",
+          "en": "time"
+        }
+      ],
+      "mnemonic": "A knife (刂) carving marks for each hour."
+    },
+    {
+      "char": "久",
+      "onyomi": [
+        "キュウ",
+        "ク"
+      ],
+      "kunyomi": [
+        "ひさ.しい"
+      ],
+      "meaning_en": "long time",
+      "stroke_count": 3,
+      "example_words": [
+        {
+          "word": "久しぶり",
+          "reading": "ひさしぶり",
+          "en": "after a long time"
+        },
+        {
+          "word": "永久",
+          "reading": "えいきゅう",
+          "en": "eternity"
+        }
+      ],
+      "mnemonic": "A person dragging their feet for a long time."
+    },
+    {
+      "char": "再",
+      "onyomi": [
+        "サイ",
+        "サ"
+      ],
+      "kunyomi": [
+        "ふたた.び"
+      ],
+      "meaning_en": "again",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "再び",
+          "reading": "ふたたび",
+          "en": "again"
+        },
+        {
+          "word": "再来週",
+          "reading": "さらいしゅう",
+          "en": "week after next"
+        }
+      ],
+      "mnemonic": "A frame built up one more time."
+    }
+  ],
+  "reading": {
+    "genre": "Essay",
+    "text_jp": "「<ruby>急<rt>いそ</rt></ruby>いでいる<ruby>時<rt>とき</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って、<ruby>信号<rt>しんごう</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>になる」と<ruby>感<rt>かん</rt></ruby>じたことはないだろうか。<ruby>私<rt>わたし</rt></ruby>はよくある。かさを<ruby>持<rt>も</rt></ruby>っていない<ruby>日<rt>ひ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るし、<ruby>大事<rt>だいじ</rt></ruby>な<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まる。\nしかし、これは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>運<rt>うん</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いのだろうか。<ruby>実<rt>じつ</rt></ruby>は、うまくいった<ruby>日<rt>ひ</rt></ruby>のことは<ruby>忘<rt>わす</rt></ruby>れてしまい、<ruby>困<rt>こま</rt></ruby>った<ruby>日<rt>ひ</rt></ruby>のことだけをおぼえているにすぎない、と<ruby>言<rt>い</rt></ruby>われている。\nこれは<ruby>私<rt>わたし</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、だれにでもあることだそうだ。そう<ruby>考<rt>かんが</rt></ruby>えると、<ruby>少<rt>すこ</rt></ruby>し<ruby>気持<rt>きも</rt></ruby>ちが<ruby>軽<rt>かる</rt></ruby>くなる。",
+    "en_translation": "Have you ever felt that \"the light always turns red just when I'm in a hurry\"? I often do. It rains on the very day I have no umbrella, and the trains stop on the very day of an important meeting.\nBut is this really bad luck? In fact, it is said that we simply forget the days that went well and remember only the days we had trouble.\nApparently this happens not just to me but to everyone. Thinking of it that way makes me feel a little lighter.",
+    "questions": [
+      {
+        "prompt": "What happens on the day of an important meeting, according to the writer?",
+        "options": [
+          "It snows.",
+          "The trains stop.",
+          "The meeting is cancelled.",
+          "The writer oversleeps."
+        ],
+        "correct": "The trains stop.",
+        "explanation": "<ruby>大事<rt>だいじ</rt></ruby>な<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まる。"
+      },
+      {
+        "prompt": "What is the real reason, according to what is said?",
+        "options": [
+          "Some people really are unlucky.",
+          "Trains stop more on important days.",
+          "We only remember the days that went badly.",
+          "The weather changes on Mondays."
+        ],
+        "correct": "We only remember the days that went badly.",
+        "explanation": "<ruby>困<rt>こま</rt></ruby>った<ruby>日<rt>ひ</rt></ruby>のことだけをおぼえているにすぎない。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer thinks this happens only to them.",
+        "answer": "false",
+        "explanation": "これは<ruby>私<rt>わたし</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、だれにでもあることだそうだ。"
+      },
+      {
+        "type": "gap",
+        "sentence": "かさを<ruby>持<rt>も</rt></ruby>っていない<ruby>日<rt>ひ</rt></ruby>に___<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る。",
+        "answers": [
+          "限⁠って",
+          "かぎって"
+        ],
+        "explanation": "に<ruby>限<rt>かぎ</rt></ruby>って: just on that day."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows how the writer feels at the end?",
+        "explanation": "そう<ruby>考<rt>かんが</rt></ruby>えると、<ruby>少<rt>すこ</rt></ruby>し<ruby>気持<rt>きも</rt></ruby>ちが<ruby>軽<rt>かる</rt></ruby>くなる。",
+        "paragraph": 3,
+        "sentence": 2
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>急<rt>いそ</rt></ruby>いでいる<ruby>時<rt>とき</rt></ruby>に＿＿、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れる。",
+      "options": [
+        "<ruby>限<rt>かぎ</rt></ruby>らず",
+        "<ruby>限<rt>かぎ</rt></ruby>って",
+        "すぎず",
+        "ほかならず"
+      ],
+      "correct": "<ruby>限<rt>かぎ</rt></ruby>って",
+      "explanation": "Just when: に<ruby>限<rt>かぎ</rt></ruby>って."
+    },
+    {
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どもに＿＿、<ruby>大人<rt>おとな</rt></ruby>にも<ruby>人気<rt>にんき</rt></ruby>がある。",
+      "options": [
+        "<ruby>限<rt>かぎ</rt></ruby>って",
+        "すぎず",
+        "<ruby>限<rt>かぎ</rt></ruby>らず",
+        "どころか"
+      ],
+      "correct": "<ruby>限<rt>かぎ</rt></ruby>らず",
+      "explanation": "Not only: に<ruby>限<rt>かぎ</rt></ruby>らず."
+    },
+    {
+      "prompt": "What does <ruby>本日<rt>ほんじつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>り mean in a shop?",
+      "options": [
+        "not today",
+        "from today",
+        "until today",
+        "today only"
+      ],
+      "correct": "today only",
+      "explanation": "に<ruby>限<rt>かぎ</rt></ruby>り: only (in notices)."
+    },
+    {
+      "prompt": "Which word means \"lateness\"?",
+      "options": [
+        "<ruby>遅刻<rt>ちこく</rt></ruby>",
+        "<ruby>時刻<rt>じこく</rt></ruby>",
+        "<ruby>週末<rt>しゅうまつ</rt></ruby>",
+        "<ruby>年末<rt>ねんまつ</rt></ruby>"
+      ],
+      "correct": "<ruby>遅刻<rt>ちこく</rt></ruby>",
+      "explanation": "<ruby>遅刻<rt>ちこく</rt></ruby>: being late."
+    },
+    {
+      "prompt": "How is 再⁠び read?",
+      "options": [
+        "さいび",
+        "ふたたび",
+        "ふただび",
+        "またび"
+      ],
+      "correct": "ふたたび",
+      "explanation": "再⁠び is read ふたたび."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>旅行<rt>りょこう</rt></ruby>＿＿ではない。",
+      "options": [
+        "<ruby>限<rt>かぎ</rt></ruby>り",
+        "ばかり",
+        "どころ",
+        "のみ"
+      ],
+      "correct": "どころ",
+      "explanation": "In no state to: どころではない."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: うちの<ruby>子<rt>こ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>って、そんなことはしない。",
+      "options": [
+        "Only my child does that.",
+        "My child does that sometimes.",
+        "Children are limited in what they do.",
+        "My child, of all people, would never do that."
+      ],
+      "correct": "My child, of all people, would never do that.",
+      "explanation": "に<ruby>限<rt>かぎ</rt></ruby>って: strong trust."
+    },
+    {
+      "prompt": "Which word means \"after a long time\"?",
+      "options": [
+        "<ruby>久<rt>ひさ</rt></ruby>しぶり",
+        "<ruby>再<rt>ふたた</rt></ruby>び",
+        "<ruby>昔<rt>むかし</rt></ruby>",
+        "<ruby>暮<rt>く</rt></ruby>らし"
+      ],
+      "correct": "<ruby>久<rt>ひさ</rt></ruby>しぶり",
+      "explanation": "<ruby>久<rt>ひさ</rt></ruby>しぶり: for the first time in ages."
+    },
+    {
+      "prompt": "Read: この<ruby>店<rt>みせ</rt></ruby>は<ruby>週末<rt>しゅうまつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>らず、いつもこんでいる。",
+      "options": [
+        "The shop is only crowded at weekends.",
+        "The shop is always crowded, not just at weekends.",
+        "The shop is closed at weekends.",
+        "The shop is never crowded."
+      ],
+      "correct": "The shop is always crowded, not just at weekends.",
+      "explanation": "に<ruby>限<rt>かぎ</rt></ruby>らず: not only."
+    },
+    {
+      "prompt": "Read: いなかでの<ruby>暮<rt>く</rt></ruby>らしにも、やっと<ruby>慣<rt>な</rt></ruby>れた。",
+      "options": [
+        "I can't get used to the countryside.",
+        "I'm moving to the countryside.",
+        "I've finally got used to life in the countryside.",
+        "Life in the city is easier."
+      ],
+      "correct": "I've finally got used to life in the countryside.",
+      "explanation": "<ruby>暮<rt>く</rt></ruby>らし: way of life."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-4-far-from"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

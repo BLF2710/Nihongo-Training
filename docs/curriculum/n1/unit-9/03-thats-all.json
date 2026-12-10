@@ -1,0 +1,555 @@
+{
+  "id": "japanese-n1-unit-9-thats-all",
+  "slug": "n1-unit-9-thats-all",
+  "unit": "Japanese N1 Unit 9",
+  "unit_number": 9,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "That's All There Is to It",
+  "title_jp": "〜までだ",
+  "objectives": [
+    "I can say that is all there is to it.",
+    "Say \"I'll just\" with V-る + までだ",
+    "Say \"that's the end of it\" with V-ば + それまでだ",
+    "Talk about stating, reversing, territory, drying, crimson, the back side, various and stretching"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>述<rt>の</rt></ruby>べる",
+      "",
+      "to state"
+    ],
+    [
+      "<ruby>逆<rt>ぎゃく</rt></ruby>",
+      "",
+      "reverse, opposite"
+    ],
+    [
+      "<ruby>逆<rt>さか</rt></ruby>らう",
+      "",
+      "to go against"
+    ],
+    [
+      "<ruby>大統領<rt>だいとうりょう</rt></ruby>",
+      "",
+      "president (of a country)"
+    ],
+    [
+      "<ruby>干<rt>ほ</rt></ruby>す",
+      "",
+      "to dry, hang out"
+    ],
+    [
+      "<ruby>紅茶<rt>こうちゃ</rt></ruby>",
+      "",
+      "black tea"
+    ],
+    [
+      "<ruby>紅葉<rt>こうよう</rt></ruby>",
+      "",
+      "autumn leaves"
+    ],
+    [
+      "<ruby>裏<rt>うら</rt></ruby>",
+      "",
+      "back, reverse side"
+    ],
+    [
+      "<ruby>諸国<rt>しょこく</rt></ruby>",
+      "",
+      "various countries"
+    ],
+    [
+      "<ruby>伸<rt>の</rt></ruby>びる",
+      "",
+      "to stretch, grow"
+    ],
+    [
+      "〜までだ",
+      "",
+      "I'll just; only"
+    ],
+    [
+      "〜ばそれまでだ",
+      "",
+      "that's the end of it"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "述べる",
+      "word_reading": "のべる"
+    },
+    {
+      "word_japanese": "逆",
+      "word_reading": "ぎゃく"
+    },
+    {
+      "word_japanese": "逆らう",
+      "word_reading": "さからう"
+    },
+    {
+      "word_japanese": "大統領",
+      "word_reading": "だいとうりょう"
+    },
+    {
+      "word_japanese": "干す",
+      "word_reading": "ほす"
+    },
+    {
+      "word_japanese": "紅茶",
+      "word_reading": "こうちゃ"
+    },
+    {
+      "word_japanese": "紅葉",
+      "word_reading": "こうよう"
+    },
+    {
+      "word_japanese": "裏",
+      "word_reading": "うら"
+    },
+    {
+      "word_japanese": "諸国",
+      "word_reading": "しょこく"
+    },
+    {
+      "word_japanese": "伸びる",
+      "word_reading": "のびる"
+    }
+  ],
+  "concept": {
+    "title": "That's all",
+    "text": "V-る + までだ says that if one way fails, one will simply do the next thing, with calm resolve:\nバスがなければ、<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>るまでだ。 If there's no bus, I'll just walk home.\nV-た + までだ says one only did it, no more:\n<ruby>思<rt>おも</rt></ruby>ったことを<ruby>述<rt>の</rt></ruby>べたまでです。 I only said what I thought.\n\nV-ば + それまでだ says that if something happens, everything ends there:\nいくらお<ruby>金<rt>かね</rt></ruby>があっても、<ruby>死<rt>し</rt></ruby>んでしまえばそれまでだ。 However much money you have, once you die that's the end of it.",
+    "examples": [
+      "だめなら、もう<ruby>一度<rt>いちど</rt></ruby>やり<ruby>直<rt>なお</rt></ruby>すまでだ。",
+      "せっかく<ruby>作<rt>つく</rt></ruby>っても、<ruby>使<rt>つか</rt></ruby>わなければそれまでだ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "I'll just: 〜までだ",
+      "pattern": "V-る + までだ / V-た + までだ",
+      "explanation": "The simple next step; or \"I only did\".",
+      "examples": [
+        {
+          "japanese": "バスがなければ、<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>るまでだ。",
+          "romaji": "",
+          "meaning": "If there's no bus, I'll just walk home."
+        },
+        {
+          "japanese": "だめなら、もう<ruby>一度<rt>いちど</rt></ruby>やり<ruby>直<rt>なお</rt></ruby>すまでだ。",
+          "romaji": "",
+          "meaning": "If it doesn't work, I'll simply start again."
+        },
+        {
+          "japanese": "<ruby>思<rt>おも</rt></ruby>ったことを<ruby>述<rt>の</rt></ruby>べたまでです。",
+          "romaji": "",
+          "meaning": "I only said what I thought."
+        },
+        {
+          "japanese": "だれも<ruby>手伝<rt>てつだ</rt></ruby>ってくれないなら、<ruby>一人<rt>ひとり</rt></ruby>でやるまでだ。",
+          "romaji": "",
+          "meaning": "If nobody will help, I'll just do it alone."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "That's the end of it: 〜ばそれまでだ",
+      "pattern": "V-ば + それまでだ",
+      "explanation": "Once that happens, it's all over.",
+      "examples": [
+        {
+          "japanese": "いくらお<ruby>金<rt>かね</rt></ruby>があっても、<ruby>死<rt>し</rt></ruby>んでしまえばそれまでだ。",
+          "romaji": "",
+          "meaning": "However much money you have, once you die that's it."
+        },
+        {
+          "japanese": "せっかく<ruby>作<rt>つく</rt></ruby>っても、<ruby>使<rt>つか</rt></ruby>わなければそれまでだ。",
+          "romaji": "",
+          "meaning": "Even if you make it, if you don't use it, it's pointless."
+        },
+        {
+          "japanese": "どんなにいい<ruby>計画<rt>けいかく</rt></ruby>も、<ruby>実行<rt>じっこう</rt></ruby>しなければそれまでだ。",
+          "romaji": "",
+          "meaning": "Even the best plan is nothing if you don't carry it out."
+        },
+        {
+          "japanese": "これを<ruby>落<rt>お</rt></ruby>としたらそれまでだから、<ruby>気<rt>き</rt></ruby>をつけて。",
+          "romaji": "",
+          "meaning": "If you drop this, that's the end of it, so be careful."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>会議<rt>かいぎ</rt></ruby>で<ruby>自分<rt>じぶん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>を<ruby>述<rt>の</rt></ruby>べた。",
+      "I stated my opinion at the meeting."
+    ],
+    [
+      "<ruby>親<rt>おや</rt></ruby>に<ruby>逆<rt>さか</rt></ruby>らって、<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>た。",
+      "I went against my parents and left home."
+    ],
+    [
+      "<ruby>晴<rt>は</rt></ruby>れたので、<ruby>布団<rt>ふとん</rt></ruby>を<ruby>干<rt>ほ</rt></ruby>した。",
+      "It was sunny, so I aired the futon."
+    ],
+    [
+      "<ruby>紙<rt>かみ</rt></ruby>の<ruby>裏<rt>うら</rt></ruby>に<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてください。",
+      "Please write your name on the back of the paper."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>明日<rt>あした</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>、<ruby>落<rt>お</rt></ruby>ちたらどうする？",
+      "ゆき",
+      "そのときは、<ruby>来年<rt>らいねん</rt></ruby>また<ruby>受<rt>う</rt></ruby>けるまでだよ。"
+    ],
+    [
+      "アナ",
+      "どうしてあんなことを<ruby>言<rt>い</rt></ruby>ったんですか。",
+      "たなか",
+      "<ruby>事実<rt>じじつ</rt></ruby>を<ruby>述<rt>の</rt></ruby>べたまでです。"
+    ],
+    [
+      "マイ",
+      "<ruby>紅葉<rt>こうよう</rt></ruby>、もう<ruby>始<rt>はじ</rt></ruby>まった？",
+      "リー",
+      "<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>のほうはきれいだって。<ruby>紅茶<rt>こうちゃ</rt></ruby>でも<ruby>持<rt>も</rt></ruby>って<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>こうか。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "述",
+      "onyomi": [
+        "ジュツ"
+      ],
+      "kunyomi": [
+        "の.べる"
+      ],
+      "meaning_en": "state",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "述べる",
+          "reading": "のべる",
+          "en": "to state"
+        },
+        {
+          "word": "記述",
+          "reading": "きじゅつ",
+          "en": "description"
+        }
+      ],
+      "mnemonic": "Walking (辶) through a field of millet (朮): telling the way."
+    },
+    {
+      "char": "逆",
+      "onyomi": [
+        "ギャク",
+        "ゲキ"
+      ],
+      "kunyomi": [
+        "さか",
+        "さか.さ",
+        "さか.らう"
+      ],
+      "meaning_en": "reverse",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "逆",
+          "reading": "ぎゃく",
+          "en": "opposite"
+        },
+        {
+          "word": "逆らう",
+          "reading": "さからう",
+          "en": "to go against"
+        }
+      ],
+      "mnemonic": "Walking (辶) the wrong way, upside down (屰)."
+    },
+    {
+      "char": "領",
+      "onyomi": [
+        "リョウ"
+      ],
+      "kunyomi": [
+        "えり"
+      ],
+      "meaning_en": "territory; receive",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "大統領",
+          "reading": "だいとうりょう",
+          "en": "president"
+        },
+        {
+          "word": "領収書",
+          "reading": "りょうしゅうしょ",
+          "en": "receipt"
+        }
+      ],
+      "mnemonic": "A head (頁) that gives orders (令)."
+    },
+    {
+      "char": "干",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "ほ.す",
+        "ほ.し-",
+        "-ぼ.し",
+        "ひ.る"
+      ],
+      "meaning_en": "dry",
+      "stroke_count": 3,
+      "example_words": [
+        {
+          "word": "干す",
+          "reading": "ほす",
+          "en": "to dry"
+        },
+        {
+          "word": "干物",
+          "reading": "ひもの",
+          "en": "dried fish"
+        }
+      ],
+      "mnemonic": "A pole for drying things."
+    },
+    {
+      "char": "紅",
+      "onyomi": [
+        "コウ",
+        "ク"
+      ],
+      "kunyomi": [
+        "べに",
+        "くれない",
+        "あか.い"
+      ],
+      "meaning_en": "crimson",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "紅茶",
+          "reading": "こうちゃ",
+          "en": "black tea"
+        },
+        {
+          "word": "紅葉",
+          "reading": "こうよう",
+          "en": "autumn leaves"
+        }
+      ],
+      "mnemonic": "Threads (糸) dyed by craft (工)."
+    },
+    {
+      "char": "裏",
+      "onyomi": [
+        "リ"
+      ],
+      "kunyomi": [
+        "うら"
+      ],
+      "meaning_en": "back",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "裏",
+          "reading": "うら",
+          "en": "back"
+        },
+        {
+          "word": "裏切る",
+          "reading": "うらぎる",
+          "en": "to betray"
+        }
+      ],
+      "mnemonic": "The inside (里) of clothes (衣)."
+    },
+    {
+      "char": "諸",
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "もろ"
+      ],
+      "meaning_en": "various",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "諸国",
+          "reading": "しょこく",
+          "en": "various countries"
+        },
+        {
+          "word": "諸島",
+          "reading": "しょとう",
+          "en": "islands"
+        }
+      ],
+      "mnemonic": "Words (言) from all those people (者)."
+    },
+    {
+      "char": "伸",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "の.びる",
+        "の.ばす",
+        "の.べる",
+        "の.す"
+      ],
+      "meaning_en": "stretch",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "伸びる",
+          "reading": "のびる",
+          "en": "to stretch"
+        },
+        {
+          "word": "伸ばす",
+          "reading": "のばす",
+          "en": "to extend"
+        }
+      ],
+      "mnemonic": "A person (亻) stretching like a bolt of lightning (申)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: バスがなければ、<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>る＿＿。",
+      "options": [
+        "までもない",
+        "ずにはおかない",
+        "ものを",
+        "までだ"
+      ],
+      "correct": "までだ",
+      "explanation": "I'll just: までだ."
+    },
+    {
+      "prompt": "Complete: <ruby>死<rt>し</rt></ruby>んでしまえば＿＿。",
+      "options": [
+        "それまでだ",
+        "それほどだ",
+        "それだけだ",
+        "そればかりだ"
+      ],
+      "correct": "それまでだ",
+      "explanation": "That's the end of it: ばそれまでだ."
+    },
+    {
+      "prompt": "What does <ruby>思<rt>おも</rt></ruby>ったことを<ruby>述<rt>の</rt></ruby>べたまでです mean?",
+      "options": [
+        "I won't say what I think.",
+        "I only said what I thought.",
+        "I'll say it later.",
+        "I forgot what I thought."
+      ],
+      "correct": "I only said what I thought.",
+      "explanation": "V-た + までだ: only did."
+    },
+    {
+      "prompt": "Which word means \"to go against\"?",
+      "options": [
+        "<ruby>述<rt>の</rt></ruby>べる",
+        "<ruby>干<rt>ほ</rt></ruby>す",
+        "<ruby>逆<rt>さか</rt></ruby>らう",
+        "<ruby>伸<rt>の</rt></ruby>びる"
+      ],
+      "correct": "<ruby>逆<rt>さか</rt></ruby>らう",
+      "explanation": "<ruby>逆<rt>さか</rt></ruby>らう: to go against."
+    },
+    {
+      "prompt": "How is 紅茶⁠ read?",
+      "options": [
+        "べにちゃ",
+        "くちゃ",
+        "こちゃ",
+        "こうちゃ"
+      ],
+      "correct": "こうちゃ",
+      "explanation": "紅茶⁠ is read こうちゃ."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>大会<rt>たいかい</rt></ruby>は<ruby>中止<rt>ちゅうし</rt></ruby>をよぎなく＿＿。",
+      "options": [
+        "された",
+        "させた",
+        "までだ",
+        "おかない"
+      ],
+      "correct": "された",
+      "explanation": "Be forced to: をよぎなくされる."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: だれも<ruby>手伝<rt>てつだ</rt></ruby>ってくれないなら、<ruby>一人<rt>ひとり</rt></ruby>でやるまでだ。",
+      "options": [
+        "I won't do it alone.",
+        "If nobody helps, I'll just do it alone.",
+        "Everyone will help me.",
+        "I'll ask someone else to do it."
+      ],
+      "correct": "If nobody helps, I'll just do it alone.",
+      "explanation": "までだ: I'll just."
+    },
+    {
+      "prompt": "Which word means \"back, reverse side\"?",
+      "options": [
+        "<ruby>逆<rt>ぎゃく</rt></ruby>",
+        "<ruby>諸国<rt>しょこく</rt></ruby>",
+        "<ruby>裏<rt>うら</rt></ruby>",
+        "<ruby>紅葉<rt>こうよう</rt></ruby>"
+      ],
+      "correct": "<ruby>裏<rt>うら</rt></ruby>",
+      "explanation": "<ruby>裏<rt>うら</rt></ruby>: back."
+    },
+    {
+      "prompt": "Read: どんなにいい<ruby>計画<rt>けいかく</rt></ruby>も、<ruby>実行<rt>じっこう</rt></ruby>しなければそれまでだ。",
+      "options": [
+        "Good plans always succeed.",
+        "Plans don't need action.",
+        "We carried out the plan.",
+        "Even a good plan is nothing if not carried out."
+      ],
+      "correct": "Even a good plan is nothing if not carried out.",
+      "explanation": "ばそれまでだ: that's the end of it."
+    },
+    {
+      "prompt": "Read: <ruby>晴<rt>は</rt></ruby>れたので、<ruby>布団<rt>ふとん</rt></ruby>を<ruby>干<rt>ほ</rt></ruby>した。",
+      "options": [
+        "It was sunny, so I aired the futon.",
+        "It rained on the futon.",
+        "I bought a new futon.",
+        "I slept all day."
+      ],
+      "correct": "It was sunny, so I aired the futon.",
+      "explanation": "<ruby>干<rt>ほ</rt></ruby>す: to dry."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-9-forced-to"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

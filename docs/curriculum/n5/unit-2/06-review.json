@@ -1,0 +1,284 @@
+{
+  "id": "japanese-n5-unit-2-review",
+  "slug": "n5-unit-2-review",
+  "unit": "Japanese N5 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 2 Review",
+  "title_jp": "ユニット2の ふくしゅう",
+  "objectives": [
+    "I can understand a short introduction about family, home, belongings, and eating habits.",
+    "Use と, の and に すんでいます together",
+    "Keep likes (すきです) apart from habits (たべます / のみます)"
+  ],
+  "vocabulary": [
+    [
+      "かぞく",
+      "kazoku",
+      "family"
+    ],
+    [
+      "わたしの",
+      "watashi no",
+      "my / mine"
+    ],
+    [
+      "すんでいます",
+      "sunde imasu",
+      "live / be living"
+    ],
+    [
+      "すき",
+      "suki",
+      "liked / favourite"
+    ],
+    [
+      "よく",
+      "yoku",
+      "often"
+    ],
+    [
+      "あまり",
+      "amari",
+      "not often / not much (with a negative)"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Putting Unit 2 together",
+    "text": "と lists people and things: ちちと はは. の links an owner or a place to a thing: あねの かばん, にほんの まち. に すんでいます says where someone lives.\n\nすきです tells what you like; たべます and のみます tell what you do. For not often, use あまり with ません.",
+    "examples": [
+      "ちちと ははは ベトナムに すんでいます。",
+      "この かばんは あねのです。",
+      "おちゃが すきです。よく おちゃを のみます。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "ちちと ははは ベトナムに すんでいます。",
+      "My father and mother live in Vietnam."
+    ],
+    [
+      "この かばんは あねのです。",
+      "This bag is my older sister's."
+    ],
+    [
+      "おちゃが すきです。よく おちゃを のみます。",
+      "I like tea. I often drink tea."
+    ],
+    [
+      "にくは あまり たべません。",
+      "I don't eat much meat."
+    ]
+  ],
+  "dialogue": [
+    [
+      "たなか",
+      "どこに すんでいますか。",
+      "アン",
+      "おおさかに すんでいます。"
+    ],
+    [
+      "たなか",
+      "あさごはんは なにを たべますか。",
+      "アン",
+      "パンと たまごを たべます。"
+    ],
+    [
+      "けん",
+      "その かさは だれのですか。",
+      "マリア",
+      "ははのです。"
+    ],
+    [
+      "マリア",
+      "けんさんは おちゃが すきですか。",
+      "けん",
+      "はい、よく のみます。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "A family photo",
+    "text_jp": "これは わたしの かぞくの しゃしんです。\nこの ひとは ちちです。ちちは おおさかに すんでいます。コーヒーが すきです。\nこの ひとは あねです。あねは とうきょうの アパートに すんでいます。その かばんは あねのです。あねは やさいが すきです。にくは あまり たべません。\nこの ひとは いもうとです。いもうとは 10さいです。",
+    "en_translation": "This is a photo of my family.\nThis is my father. My father lives in Osaka. He likes coffee.\nThis is my older sister. My older sister lives in an apartment in Tokyo. That bag is my older sister's. She likes vegetables. She doesn't eat much meat.\nThis is my younger sister. My younger sister is ten.",
+    "questions": [
+      {
+        "prompt": "Where does the father live?",
+        "options": [
+          "Tokyo",
+          "Osaka",
+          "Kyoto",
+          "Vietnam"
+        ],
+        "correct": "Osaka",
+        "explanation": "ちちは おおさかに すんでいます。"
+      },
+      {
+        "prompt": "Whose is the bag?",
+        "options": [
+          "The father's",
+          "The younger sister's",
+          "The older sister's",
+          "The writer's"
+        ],
+        "correct": "The older sister's",
+        "explanation": "その かばんは あねのです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The older sister often eats meat.",
+        "answer": "false",
+        "explanation": "にくは あまり たべません。"
+      },
+      {
+        "type": "gap",
+        "sentence": "いもうとは ___さいです。",
+        "answers": [
+          "10"
+        ],
+        "explanation": "いもうとは 10さいです。"
+      },
+      {
+        "type": "order",
+        "prompt": "Put the people in the order the writer shows them.",
+        "steps": [
+          "Father",
+          "Older sister",
+          "Younger sister"
+        ],
+        "explanation": "ちち → あね → いもうと."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: あに ___ あねです。 (older brother and older sister)",
+      "options": [
+        "を",
+        "に",
+        "と",
+        "か"
+      ],
+      "correct": "と",
+      "explanation": "と lists two nouns."
+    },
+    {
+      "prompt": "Read: この かさは ははのです。 Whose umbrella?",
+      "options": [
+        "My father's",
+        "My friend's",
+        "Mine",
+        "My mother's"
+      ],
+      "correct": "My mother's",
+      "explanation": "ははの means your mother's."
+    },
+    {
+      "prompt": "Choose: My family lives in Japan.",
+      "options": [
+        "かぞくは にほんに すんでいます。",
+        "かぞくは にほんから きました。",
+        "かぞくは にほんのです。",
+        "かぞくは にほんを のみます。"
+      ],
+      "correct": "かぞくは にほんに すんでいます。",
+      "explanation": "に すんでいます describes where someone lives."
+    },
+    {
+      "prompt": "Complete: やさい ___ すきです。",
+      "options": [
+        "を",
+        "が",
+        "に",
+        "と"
+      ],
+      "correct": "が",
+      "explanation": "Use が with すきです."
+    },
+    {
+      "prompt": "Read: にくは あまり たべません。",
+      "options": [
+        "I always eat meat.",
+        "I like meat.",
+        "I don't eat much meat.",
+        "I never drink water."
+      ],
+      "correct": "I don't eat much meat.",
+      "explanation": "あまり with a negative means not much, not never."
+    },
+    {
+      "prompt": "Choose: a town in Japan.",
+      "options": [
+        "にほんと まち",
+        "まちの にほん",
+        "にほんに まち",
+        "にほんの まち"
+      ],
+      "correct": "にほんの まち",
+      "explanation": "の links the place to the main noun."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which question asks whose bag it is?",
+      "options": [
+        "だれの かばんですか。",
+        "どこに すんでいますか。",
+        "かばんが すきですか。",
+        "かばんは なんさいですか。"
+      ],
+      "correct": "だれの かばんですか。",
+      "explanation": "だれの asks whose."
+    },
+    {
+      "prompt": "Choose: I often drink tea.",
+      "options": [
+        "よく おちゃを たべます。",
+        "よく おちゃを のみます。",
+        "あまり おちゃを のみます。",
+        "おちゃに すんでいます。"
+      ],
+      "correct": "よく おちゃを のみます。",
+      "explanation": "Tea takes のみます; よく is often."
+    },
+    {
+      "prompt": "Read: わたしは おおさかに すんでいます。ははは とうきょうに すんでいます。 Where does the mother live?",
+      "options": [
+        "Osaka",
+        "Vietnam",
+        "Tokyo",
+        "Not stated"
+      ],
+      "correct": "Tokyo",
+      "explanation": "The second sentence is about はは."
+    },
+    {
+      "prompt": "You are offered meat but would rather not. What do you say?",
+      "options": [
+        "にくが すきです。",
+        "にくを よく たべます。",
+        "にくは だれのですか。",
+        "にくは ちょっと…。"
+      ],
+      "correct": "にくは ちょっと…。",
+      "explanation": "Trailing off with ちょっと softens a refusal."
+    },
+    {
+      "prompt": "Read: あねの かばんです。あねは ベトナムに すんでいます。やさいが すきです。 Choose the matching summary.",
+      "options": [
+        "The bag is the older sister's; she lives in Vietnam and likes vegetables.",
+        "The bag is the mother's; she lives in Japan.",
+        "The younger sister owns the bag and dislikes vegetables.",
+        "The older brother owns the bag and drinks tea."
+      ],
+      "correct": "The bag is the older sister's; she lives in Vietnam and likes vegetables.",
+      "explanation": "あねの gives the owner; に gives where she lives; が すきです gives what she likes."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

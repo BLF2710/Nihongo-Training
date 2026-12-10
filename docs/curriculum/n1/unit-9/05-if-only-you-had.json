@@ -1,0 +1,572 @@
+{
+  "id": "japanese-n1-unit-9-if-only-you-had",
+  "slug": "n1-unit-9-if-only-you-had",
+  "unit": "Japanese N1 Unit 9",
+  "unit_number": 9,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "If Only You Had Told Me",
+  "title_jp": "〜ものを・〜て やまない",
+  "objectives": [
+    "I can say I wish something had gone differently, and what I hope for.",
+    "Express regret with plain form + ものを",
+    "Say \"wish deeply\" with V-て + やまない",
+    "Talk about parking, suburbs, streets, post, corners, houses, staying overnight and return trips"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>",
+      "",
+      "car park"
+    ],
+    [
+      "<ruby>郊外<rt>こうがい</rt></ruby>",
+      "",
+      "suburbs"
+    ],
+    [
+      "<ruby>街<rt>まち</rt></ruby>",
+      "",
+      "town, streets"
+    ],
+    [
+      "<ruby>商店街<rt>しょうてんがい</rt></ruby>",
+      "",
+      "shopping street"
+    ],
+    [
+      "<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>",
+      "",
+      "post office"
+    ],
+    [
+      "<ruby>隅<rt>すみ</rt></ruby>",
+      "",
+      "corner"
+    ],
+    [
+      "〜<ruby>軒<rt>けん</rt></ruby>",
+      "",
+      "counter for houses"
+    ],
+    [
+      "<ruby>泊<rt>と</rt></ruby>まる",
+      "",
+      "to stay overnight"
+    ],
+    [
+      "<ruby>往復<rt>おうふく</rt></ruby>",
+      "",
+      "round trip (+ する)"
+    ],
+    [
+      "〜ものを",
+      "",
+      "if only, but (regret)"
+    ],
+    [
+      "〜てやまない",
+      "",
+      "never stop (wishing)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "駐車場",
+      "word_reading": "ちゅうしゃじょう"
+    },
+    {
+      "word_japanese": "郊外",
+      "word_reading": "こうがい"
+    },
+    {
+      "word_japanese": "街",
+      "word_reading": "まち"
+    },
+    {
+      "word_japanese": "商店街",
+      "word_reading": "しょうてんがい"
+    },
+    {
+      "word_japanese": "郵便局",
+      "word_reading": "ゆうびんきょく"
+    },
+    {
+      "word_japanese": "隅",
+      "word_reading": "すみ"
+    },
+    {
+      "word_japanese": "泊まる",
+      "word_reading": "とまる"
+    },
+    {
+      "word_japanese": "往復",
+      "word_reading": "おうふく"
+    }
+  ],
+  "concept": {
+    "title": "Regret and wishes",
+    "text": "Plain form + ものを expresses regret or complaint that something didn't happen, \"if only, but\":\n<ruby>言<rt>い</rt></ruby>ってくれれば<ruby>手伝<rt>てつだ</rt></ruby>ったものを。 If only you had told me, I'd have helped.\nIt often follows 〜ば / 〜たら and ends the sentence, with the rest left unsaid.\n\nV-て + やまない expresses a deep, lasting wish or feeling (formal):\n<ruby>皆様<rt>みなさま</rt></ruby>のご<ruby>健康<rt>けんこう</rt></ruby>を<ruby>願<rt>ねが</rt></ruby>ってやみません。 I sincerely wish you all good health.\nCommon verbs: <ruby>願<rt>ねが</rt></ruby>う, <ruby>祈<rt>いの</rt></ruby>る, <ruby>愛<rt>あい</rt></ruby>する, <ruby>期待<rt>きたい</rt></ruby>する.",
+    "examples": [
+      "<ruby>早<rt>はや</rt></ruby>く<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>けば、すぐ<ruby>治<rt>なお</rt></ruby>ったものを。",
+      "<ruby>子<rt>こ</rt></ruby>どもたちの<ruby>幸<rt>しあわ</rt></ruby>せを<ruby>祈<rt>いの</rt></ruby>ってやまない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "If only: 〜ものを",
+      "pattern": "plain form + ものを",
+      "explanation": "Regret or complaint about what didn't happen.",
+      "examples": [
+        {
+          "japanese": "<ruby>言<rt>い</rt></ruby>ってくれれば<ruby>手伝<rt>てつだ</rt></ruby>ったものを。",
+          "romaji": "",
+          "meaning": "If only you had told me, I'd have helped."
+        },
+        {
+          "japanese": "<ruby>早<rt>はや</rt></ruby>く<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>けば、すぐ<ruby>治<rt>なお</rt></ruby>ったものを。",
+          "romaji": "",
+          "meaning": "If you'd gone to hospital earlier, it would have healed quickly."
+        },
+        {
+          "japanese": "<ruby>電話<rt>でんわ</rt></ruby>してくれたら、<ruby>駅<rt>えき</rt></ruby>まで<ruby>迎<rt>むか</rt></ruby>えに<ruby>行<rt>い</rt></ruby>ったものを。",
+          "romaji": "",
+          "meaning": "If you'd called, I would have picked you up at the station."
+        },
+        {
+          "japanese": "だまっていればいいものを、<ruby>彼<rt>かれ</rt></ruby>は<ruby>余計<rt>よけい</rt></ruby>なことを<ruby>言<rt>い</rt></ruby>った。",
+          "romaji": "",
+          "meaning": "He should have kept quiet, but he said something unnecessary."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Wish deeply: 〜てやまない",
+      "pattern": "V-て + やまない",
+      "explanation": "A deep, lasting feeling, in formal speech and writing.",
+      "examples": [
+        {
+          "japanese": "<ruby>皆様<rt>みなさま</rt></ruby>のご<ruby>健康<rt>けんこう</rt></ruby>を<ruby>願<rt>ねが</rt></ruby>ってやみません。",
+          "romaji": "",
+          "meaning": "I sincerely wish you all good health."
+        },
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもたちの<ruby>幸<rt>しあわ</rt></ruby>せを<ruby>祈<rt>いの</rt></ruby>ってやまない。",
+          "romaji": "",
+          "meaning": "I pray constantly for the children's happiness."
+        },
+        {
+          "japanese": "<ruby>私<rt>わたし</rt></ruby>が<ruby>愛<rt>あい</rt></ruby>してやまないこきょうの<ruby>街<rt>まち</rt></ruby>。",
+          "romaji": "",
+          "meaning": "The hometown I will always love."
+        },
+        {
+          "japanese": "<ruby>若<rt>わか</rt></ruby>い<ruby>皆<rt>みな</rt></ruby>さんのかつやくを<ruby>期待<rt>きたい</rt></ruby>してやみません。",
+          "romaji": "",
+          "meaning": "I have the highest hopes for you young people."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>駅前<rt>えきまえ</rt></ruby>の<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>はいつもいっぱいだ。",
+      "The car park in front of the station is always full."
+    ],
+    [
+      "<ruby>郊外<rt>こうがい</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>を<ruby>買<rt>か</rt></ruby>った。",
+      "I bought a house in the suburbs."
+    ],
+    [
+      "<ruby>部屋<rt>へや</rt></ruby>の<ruby>隅<rt>すみ</rt></ruby>に<ruby>古<rt>ふる</rt></ruby>い<ruby>机<rt>つくえ</rt></ruby>がある。",
+      "There's an old desk in the corner of the room."
+    ],
+    [
+      "<ruby>京都<rt>きょうと</rt></ruby>のホテルに<ruby>二泊<rt>にはく</rt></ruby>した。",
+      "I stayed two nights at a hotel in Kyoto."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>飲<rt>の</rt></ruby>み<ruby>会<rt>かい</rt></ruby>、<ruby>楽<rt>たの</rt></ruby>しかったよ。",
+      "ゆき",
+      "えっ、さそってくれれば<ruby>行<rt>い</rt></ruby>ったものを。"
+    ],
+    [
+      "アナ",
+      "<ruby>卒業式<rt>そつぎょうしき</rt></ruby>のあいさつ、<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>えばいいでしょう。",
+      "たなか",
+      "「<ruby>皆<rt>みな</rt></ruby>さんのかつやくを<ruby>願<rt>ねが</rt></ruby>ってやみません」で<ruby>終<rt>お</rt></ruby>わるといいですよ。"
+    ],
+    [
+      "マイ",
+      "<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>はどこ？",
+      "リー",
+      "<ruby>商店街<rt>しょうてんがい</rt></ruby>の<ruby>奥<rt>おく</rt></ruby>だよ。<ruby>三軒目<rt>さんけんめ</rt></ruby>。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "駐",
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "stop, station",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "駐車",
+          "reading": "ちゅうしゃ",
+          "en": "parking"
+        },
+        {
+          "word": "駐車場",
+          "reading": "ちゅうしゃじょう",
+          "en": "car park"
+        }
+      ],
+      "mnemonic": "A horse (馬) standing still by its master (主)."
+    },
+    {
+      "char": "郊",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "suburbs",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "郊外",
+          "reading": "こうがい",
+          "en": "suburbs"
+        },
+        {
+          "word": "近郊",
+          "reading": "きんこう",
+          "en": "outskirts"
+        }
+      ],
+      "mnemonic": "Where towns (阝) meet (交) the country."
+    },
+    {
+      "char": "街",
+      "onyomi": [
+        "ガイ",
+        "カイ"
+      ],
+      "kunyomi": [
+        "まち"
+      ],
+      "meaning_en": "street, town",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "街",
+          "reading": "まち",
+          "en": "town"
+        },
+        {
+          "word": "商店街",
+          "reading": "しょうてんがい",
+          "en": "shopping street"
+        }
+      ],
+      "mnemonic": "Walking (行) through blocks of land (圭)."
+    },
+    {
+      "char": "郵",
+      "onyomi": [
+        "ユウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "mail",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "郵便",
+          "reading": "ゆうびん",
+          "en": "post"
+        },
+        {
+          "word": "郵便局",
+          "reading": "ゆうびんきょく",
+          "en": "post office"
+        }
+      ],
+      "mnemonic": "Hanging (垂) bags sent from town (阝) to town."
+    },
+    {
+      "char": "隅",
+      "onyomi": [
+        "グウ"
+      ],
+      "kunyomi": [
+        "すみ"
+      ],
+      "meaning_en": "corner",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "隅",
+          "reading": "すみ",
+          "en": "corner"
+        },
+        {
+          "word": "片隅",
+          "reading": "かたすみ",
+          "en": "corner, nook"
+        }
+      ],
+      "mnemonic": "A hill (阝) bending into a corner (禺)."
+    },
+    {
+      "char": "軒",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "のき"
+      ],
+      "meaning_en": "house; eaves",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "一軒",
+          "reading": "いっけん",
+          "en": "one house"
+        },
+        {
+          "word": "軒",
+          "reading": "のき",
+          "en": "eaves"
+        }
+      ],
+      "mnemonic": "A cart (車) parked under a roof (干)."
+    },
+    {
+      "char": "泊",
+      "onyomi": [
+        "ハク"
+      ],
+      "kunyomi": [
+        "と.まる",
+        "と.める"
+      ],
+      "meaning_en": "stay overnight",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "泊まる",
+          "reading": "とまる",
+          "en": "to stay"
+        },
+        {
+          "word": "一泊",
+          "reading": "いっぱく",
+          "en": "one night"
+        }
+      ],
+      "mnemonic": "Water (氵) where white (白) boats rest."
+    },
+    {
+      "char": "往",
+      "onyomi": [
+        "オウ"
+      ],
+      "kunyomi": [
+        "い.く",
+        "いにしえ",
+        "さき.に",
+        "ゆ.く"
+      ],
+      "meaning_en": "go",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "往復",
+          "reading": "おうふく",
+          "en": "round trip"
+        },
+        {
+          "word": "往来",
+          "reading": "おうらい",
+          "en": "traffic"
+        }
+      ],
+      "mnemonic": "Walking (彳) towards the master (主)."
+    }
+  ],
+  "reading": {
+    "genre": "Letter",
+    "text_jp": "はいけい　<ruby>紅葉<rt>こうよう</rt></ruby>の<ruby>美<rt>うつく</rt></ruby>しい<ruby>季節<rt>きせつ</rt></ruby>となりました。\n<ruby>先日<rt>せんじつ</rt></ruby>、あなたが<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>辞<rt>や</rt></ruby>めて<ruby>田舎<rt>いなか</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ったと<ruby>聞<rt>き</rt></ruby>き、おどろきました。<ruby>体<rt>からだ</rt></ruby>をこわして、<ruby>退職<rt>たいしょく</rt></ruby>をよぎなくされたそうですね。<ruby>相談<rt>そうだん</rt></ruby>してくれれば、<ruby>何<rt>なに</rt></ruby>か<ruby>力<rt>ちから</rt></ruby>になれたものを。それだけが<ruby>残念<rt>ざんねん</rt></ruby>でなりません。\nでも、あなたのことだから、きっと「<ruby>休<rt>やす</rt></ruby>んで、また<ruby>始<rt>はじ</rt></ruby>めるまでだ」と<ruby>考<rt>かんが</rt></ruby>えているでしょう。<ruby>子<rt>こ</rt></ruby>どもではあるまいし、<ruby>私<rt>わたし</rt></ruby>が<ruby>心配<rt>しんぱい</rt></ruby>しすぎることもあるまいと<ruby>思<rt>おも</rt></ruby>っています。\n<ruby>郊外<rt>こうがい</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しい<ruby>家<rt>いえ</rt></ruby>には、いつか<ruby>泊<rt>と</rt></ruby>まりに<ruby>行<rt>い</rt></ruby>かせてください。<ruby>一日<rt>いちにち</rt></ruby>も<ruby>早<rt>はや</rt></ruby>い<ruby>回復<rt>かいふく</rt></ruby>を<ruby>願<rt>ねが</rt></ruby>ってやみません。\n<ruby>敬具<rt>けいぐ</rt></ruby>",
+    "en_translation": "Dear friend, it is now the season of beautiful autumn leaves.\nThe other day I was surprised to hear that you had left your company and gone back to the countryside. I hear you were forced to resign after your health broke down. If only you had talked to me, I could have helped somehow. That alone I deeply regret.\nBut knowing you, I'm sure you're thinking, \"I'll just rest and start again.\" You're not a child, and I think I surely need not worry too much.\nPlease let me come and stay at your new house in the suburbs someday. I sincerely wish you a speedy recovery.\nYours sincerely",
+    "questions": [
+      {
+        "prompt": "Why did the friend leave the company?",
+        "options": [
+          "They found a better job.",
+          "Their health broke down.",
+          "They wanted to travel.",
+          "The company closed."
+        ],
+        "correct": "Their health broke down.",
+        "explanation": "<ruby>体<rt>からだ</rt></ruby>をこわして、<ruby>退職<rt>たいしょく</rt></ruby>をよぎなくされた。"
+      },
+      {
+        "prompt": "What does the writer regret?",
+        "options": [
+          "That they quit their own job",
+          "That they moved to the countryside",
+          "That the friend didn't ask for help",
+          "That they forgot to write"
+        ],
+        "correct": "That the friend didn't ask for help",
+        "explanation": "<ruby>相談<rt>そうだん</rt></ruby>してくれれば、<ruby>何<rt>なに</rt></ruby>か<ruby>力<rt>ちから</rt></ruby>になれたものを。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer wants to visit the friend's new home.",
+        "answer": "true",
+        "explanation": "いつか<ruby>泊<rt>と</rt></ruby>まりに<ruby>行<rt>い</rt></ruby>かせてください。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The letter was written in spring.",
+        "answer": "false",
+        "explanation": "<ruby>紅葉<rt>こうよう</rt></ruby>の<ruby>美<rt>うつく</rt></ruby>しい<ruby>季節<rt>きせつ</rt></ruby> — autumn."
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>一日<rt>いちにち</rt></ruby>も<ruby>早<rt>はや</rt></ruby>い<ruby>回復<rt>かいふく</rt></ruby>を<ruby>願<rt>ねが</rt></ruby>って___。",
+        "answers": [
+          "やみません"
+        ],
+        "explanation": "てやまない: wish deeply."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>言<rt>い</rt></ruby>ってくれれば<ruby>手伝<rt>てつだ</rt></ruby>った＿＿。",
+      "options": [
+        "までだ",
+        "ものを",
+        "まい",
+        "ものとする"
+      ],
+      "correct": "ものを",
+      "explanation": "If only: ものを."
+    },
+    {
+      "prompt": "Complete: <ruby>皆様<rt>みなさま</rt></ruby>のご<ruby>健康<rt>けんこう</rt></ruby>を<ruby>願<rt>ねが</rt></ruby>って＿＿。",
+      "options": [
+        "おきません",
+        "すみません",
+        "やみません",
+        "なりません"
+      ],
+      "correct": "やみません",
+      "explanation": "Wish deeply: てやまない."
+    },
+    {
+      "prompt": "Which verb is most common with てやまない?",
+      "options": [
+        "<ruby>食<rt>た</rt></ruby>べる",
+        "<ruby>走<rt>はし</rt></ruby>る",
+        "<ruby>寝<rt>ね</rt></ruby>る",
+        "<ruby>願<rt>ねが</rt></ruby>う"
+      ],
+      "correct": "<ruby>願<rt>ねが</rt></ruby>う",
+      "explanation": "<ruby>願<rt>ねが</rt></ruby>う, <ruby>祈<rt>いの</rt></ruby>る, <ruby>愛<rt>あい</rt></ruby>する."
+    },
+    {
+      "prompt": "Which word means \"suburbs\"?",
+      "options": [
+        "<ruby>郊外<rt>こうがい</rt></ruby>",
+        "<ruby>商店街<rt>しょうてんがい</rt></ruby>",
+        "<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>",
+        "<ruby>往復<rt>おうふく</rt></ruby>"
+      ],
+      "correct": "<ruby>郊外<rt>こうがい</rt></ruby>",
+      "explanation": "<ruby>郊外<rt>こうがい</rt></ruby>: suburbs."
+    },
+    {
+      "prompt": "How is 郵便局⁠ read?",
+      "options": [
+        "ゆびんきょく",
+        "ゆうびんきょく",
+        "ゆうべんきょく",
+        "ゆうびんぎょく"
+      ],
+      "correct": "ゆうびんきょく",
+      "explanation": "郵便局⁠ is read ゆうびんきょく."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>子<rt>こ</rt></ruby>どもでは＿＿、<ruby>自分<rt>じぶん</rt></ruby>でやりなさい。",
+      "options": [
+        "ものを",
+        "やまない",
+        "あるまいし",
+        "までだ"
+      ],
+      "correct": "あるまいし",
+      "explanation": "It's not as if: ではあるまいし."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>電話<rt>でんわ</rt></ruby>してくれたら、<ruby>駅<rt>えき</rt></ruby>まで<ruby>迎<rt>むか</rt></ruby>えに<ruby>行<rt>い</rt></ruby>ったものを。",
+      "options": [
+        "You called and I picked you up.",
+        "I don't drive to the station.",
+        "Please call me tomorrow.",
+        "If you'd called, I'd have picked you up."
+      ],
+      "correct": "If you'd called, I'd have picked you up.",
+      "explanation": "ものを: if only."
+    },
+    {
+      "prompt": "Which word means \"to stay overnight\"?",
+      "options": [
+        "<ruby>泊<rt>と</rt></ruby>まる",
+        "<ruby>往復<rt>おうふく</rt></ruby>する",
+        "<ruby>沿<rt>そ</rt></ruby>う",
+        "<ruby>咲<rt>さ</rt></ruby>く"
+      ],
+      "correct": "<ruby>泊<rt>と</rt></ruby>まる",
+      "explanation": "<ruby>泊<rt>と</rt></ruby>まる: to stay overnight."
+    },
+    {
+      "prompt": "Read: <ruby>私<rt>わたし</rt></ruby>が<ruby>愛<rt>あい</rt></ruby>してやまないこきょうの<ruby>街<rt>まち</rt></ruby>。",
+      "options": [
+        "A town I dislike.",
+        "The hometown I will always love.",
+        "A town I visited once.",
+        "A town I want to leave."
+      ],
+      "correct": "The hometown I will always love.",
+      "explanation": "てやまない: never stop."
+    },
+    {
+      "prompt": "Read: <ruby>部屋<rt>へや</rt></ruby>の<ruby>隅<rt>すみ</rt></ruby>に<ruby>古<rt>ふる</rt></ruby>い<ruby>机<rt>つくえ</rt></ruby>がある。",
+      "options": [
+        "There's a new desk in the middle.",
+        "There's no desk.",
+        "There's an old desk in the corner.",
+        "The desk is outside."
+      ],
+      "correct": "There's an old desk in the corner.",
+      "explanation": "<ruby>隅<rt>すみ</rt></ruby>: corner."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-9-surely-not"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

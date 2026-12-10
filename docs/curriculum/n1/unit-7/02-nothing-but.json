@@ -1,0 +1,540 @@
+{
+  "id": "japanese-n1-unit-7-nothing-but",
+  "slug": "n1-unit-7-nothing-but",
+  "unit": "Japanese N1 Unit 7",
+  "unit_number": 7,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Nothing But Hard Work",
+  "title_jp": "〜に ほかならない",
+  "objectives": [
+    "I can say something is nothing other than something else.",
+    "Say \"nothing other than\" with N / plain form + にほかならない",
+    "Say \"precisely because\" with 〜からにほかならない",
+    "Talk about the chest, brain, organs, bones, skin, shoulders, arms and back"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>胸<rt>むね</rt></ruby>",
+      "",
+      "chest"
+    ],
+    [
+      "<ruby>脳<rt>のう</rt></ruby>",
+      "",
+      "brain"
+    ],
+    [
+      "<ruby>心臓<rt>しんぞう</rt></ruby>",
+      "",
+      "heart"
+    ],
+    [
+      "<ruby>内臓<rt>ないぞう</rt></ruby>",
+      "",
+      "internal organs"
+    ],
+    [
+      "<ruby>骨<rt>ほね</rt></ruby>",
+      "",
+      "bone"
+    ],
+    [
+      "<ruby>骨折<rt>こっせつ</rt></ruby>",
+      "",
+      "fracture (+ する)"
+    ],
+    [
+      "<ruby>肌<rt>はだ</rt></ruby>",
+      "",
+      "skin"
+    ],
+    [
+      "<ruby>肩<rt>かた</rt></ruby>",
+      "",
+      "shoulder"
+    ],
+    [
+      "<ruby>腕<rt>うで</rt></ruby>",
+      "",
+      "arm; skill"
+    ],
+    [
+      "<ruby>腰<rt>こし</rt></ruby>",
+      "",
+      "lower back"
+    ],
+    [
+      "〜にほかならない",
+      "",
+      "nothing other than"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "胸",
+      "word_reading": "むね"
+    },
+    {
+      "word_japanese": "脳",
+      "word_reading": "のう"
+    },
+    {
+      "word_japanese": "心臓",
+      "word_reading": "しんぞう"
+    },
+    {
+      "word_japanese": "内臓",
+      "word_reading": "ないぞう"
+    },
+    {
+      "word_japanese": "骨",
+      "word_reading": "ほね"
+    },
+    {
+      "word_japanese": "骨折",
+      "word_reading": "こっせつ"
+    },
+    {
+      "word_japanese": "肌",
+      "word_reading": "はだ"
+    },
+    {
+      "word_japanese": "肩",
+      "word_reading": "かた"
+    },
+    {
+      "word_japanese": "腕",
+      "word_reading": "うで"
+    },
+    {
+      "word_japanese": "腰",
+      "word_reading": "こし"
+    }
+  ],
+  "concept": {
+    "title": "Nothing other than",
+    "text": "N / plain form + にほかならない states firmly that something is exactly that and nothing else:\n<ruby>成功<rt>せいこう</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>にほかならない。 Success is nothing other than the result of daily effort.\n\nWith reasons: 〜からにほかならない (it is precisely because):\n<ruby>彼<rt>かれ</rt></ruby>が<ruby>勝<rt>か</rt></ruby>てたのは、だれよりも<ruby>練習<rt>れんしゅう</rt></ruby>したからにほかならない。 He won precisely because he trained harder than anyone.\nIt is formal and common in essays and speeches.",
+    "examples": [
+      "この<ruby>賞<rt>しょう</rt></ruby>は、<ruby>皆<rt>みな</rt></ruby>さんの<ruby>支<rt>ささ</rt></ruby>えのおかげにほかならない。",
+      "<ruby>厳<rt>きび</rt></ruby>しく<ruby>言<rt>い</rt></ruby>うのは、<ruby>君<rt>きみ</rt></ruby>に<ruby>期待<rt>きたい</rt></ruby>しているからにほかならない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Nothing other than: 〜にほかならない",
+      "pattern": "N / plain form + にほかならない",
+      "explanation": "A firm, formal statement.",
+      "examples": [
+        {
+          "japanese": "<ruby>成功<rt>せいこう</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>にほかならない。",
+          "romaji": "",
+          "meaning": "Success is nothing other than the result of daily effort."
+        },
+        {
+          "japanese": "この<ruby>賞<rt>しょう</rt></ruby>は、<ruby>皆<rt>みな</rt></ruby>さんの<ruby>支<rt>ささ</rt></ruby>えのおかげにほかならない。",
+          "romaji": "",
+          "meaning": "This award is entirely thanks to your support."
+        },
+        {
+          "japanese": "<ruby>肩<rt>かた</rt></ruby>や<ruby>腰<rt>こし</rt></ruby>の<ruby>痛<rt>いた</rt></ruby>みは、<ruby>体<rt>からだ</rt></ruby>からの<ruby>警告<rt>けいこく</rt></ruby>にほかならない。",
+          "romaji": "",
+          "meaning": "Shoulder and back pain is nothing but a warning from your body."
+        },
+        {
+          "japanese": "<ruby>脳<rt>のう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うことは、<ruby>心<rt>こころ</rt></ruby>の<ruby>健康<rt>けんこう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ることにほかならない。",
+          "romaji": "",
+          "meaning": "Using your brain is nothing other than protecting your mental health."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Precisely because: 〜からにほかならない",
+      "pattern": "plain form + からにほかならない",
+      "explanation": "The one real reason.",
+      "examples": [
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>が<ruby>勝<rt>か</rt></ruby>てたのは、だれよりも<ruby>練習<rt>れんしゅう</rt></ruby>したからにほかならない。",
+          "romaji": "",
+          "meaning": "He won precisely because he trained harder than anyone."
+        },
+        {
+          "japanese": "<ruby>厳<rt>きび</rt></ruby>しく<ruby>言<rt>い</rt></ruby>うのは、<ruby>君<rt>きみ</rt></ruby>に<ruby>期待<rt>きたい</rt></ruby>しているからにほかならない。",
+          "romaji": "",
+          "meaning": "I'm strict with you precisely because I expect a lot of you."
+        },
+        {
+          "japanese": "<ruby>肌<rt>はだ</rt></ruby>がきれいなのは、よく<ruby>寝<rt>ね</rt></ruby>ているからにほかならない。",
+          "romaji": "",
+          "meaning": "Her skin is lovely precisely because she sleeps well."
+        },
+        {
+          "japanese": "<ruby>骨折<rt>こっせつ</rt></ruby>が<ruby>早<rt>はや</rt></ruby>く<ruby>治<rt>なお</rt></ruby>ったのは、<ruby>医者<rt>いしゃ</rt></ruby>の<ruby>腕<rt>うで</rt></ruby>がよかったからにほかならない。",
+          "romaji": "",
+          "meaning": "The fracture healed quickly precisely because the doctor was skilled."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>試験<rt>しけん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>は、<ruby>胸<rt>むね</rt></ruby>がどきどきする。",
+      "My heart pounds before exams."
+    ],
+    [
+      "<ruby>心臓<rt>しんぞう</rt></ruby>は<ruby>一日<rt>いちにち</rt></ruby>に<ruby>約<rt>やく</rt></ruby><ruby>十万回<rt>じゅうまんかい</rt></ruby><ruby>動<rt>うご</rt></ruby>く。",
+      "The heart beats about a hundred thousand times a day."
+    ],
+    [
+      "スキーで<ruby>足<rt>あし</rt></ruby>の<ruby>骨<rt>ほね</rt></ruby>を<ruby>折<rt>お</rt></ruby>った。",
+      "I broke a bone in my leg skiing."
+    ],
+    [
+      "あのシェフは<ruby>腕<rt>うで</rt></ruby>がいい。",
+      "That chef is very skilled."
+    ]
+  ],
+  "dialogue": [
+    [
+      "<ruby>記者<rt>きしゃ</rt></ruby>",
+      "<ruby>優勝<rt>ゆうしょう</rt></ruby>おめでとうございます。",
+      "<ruby>選手<rt>せんしゅ</rt></ruby>",
+      "ありがとうございます。これはチームの<ruby>力<rt>ちから</rt></ruby>にほかなりません。"
+    ],
+    [
+      "けん",
+      "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>肩<rt>かた</rt></ruby>と<ruby>腰<rt>こし</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>くて。",
+      "ゆき",
+      "<ruby>一日中<rt>いちにちじゅう</rt></ruby><ruby>座<rt>すわ</rt></ruby>っているからにほかならないよ。<ruby>少<rt>すこ</rt></ruby>し<ruby>歩<rt>ある</rt></ruby>いたら？"
+    ],
+    [
+      "アナ",
+      "このけしょうひん、<ruby>肌<rt>はだ</rt></ruby>にやさしいですか。",
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "はい、<ruby>自然<rt>しぜん</rt></ruby>の<ruby>素材<rt>そざい</rt></ruby>だけで<ruby>作<rt>つく</rt></ruby>っています。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "胸",
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "むね",
+        "むな-"
+      ],
+      "meaning_en": "chest",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "胸",
+          "reading": "むね",
+          "en": "chest"
+        },
+        {
+          "word": "度胸",
+          "reading": "どきょう",
+          "en": "courage"
+        }
+      ],
+      "mnemonic": "A body (月) wrapped (勹) around its centre."
+    },
+    {
+      "char": "脳",
+      "onyomi": [
+        "ノウ",
+        "ドウ"
+      ],
+      "kunyomi": [
+        "のうずる"
+      ],
+      "meaning_en": "brain",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "脳",
+          "reading": "のう",
+          "en": "brain"
+        },
+        {
+          "word": "首脳",
+          "reading": "しゅのう",
+          "en": "leader, summit"
+        }
+      ],
+      "mnemonic": "Flesh (月) under a head of hair."
+    },
+    {
+      "char": "臓",
+      "onyomi": [
+        "ゾウ"
+      ],
+      "kunyomi": [
+        "はらわた"
+      ],
+      "meaning_en": "internal organ",
+      "stroke_count": 19,
+      "example_words": [
+        {
+          "word": "心臓",
+          "reading": "しんぞう",
+          "en": "heart"
+        },
+        {
+          "word": "内臓",
+          "reading": "ないぞう",
+          "en": "internal organs"
+        }
+      ],
+      "mnemonic": "Flesh (月) stored away (蔵) inside."
+    },
+    {
+      "char": "骨",
+      "onyomi": [
+        "コツ"
+      ],
+      "kunyomi": [
+        "ほね"
+      ],
+      "meaning_en": "bone",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "骨",
+          "reading": "ほね",
+          "en": "bone"
+        },
+        {
+          "word": "骨折",
+          "reading": "こっせつ",
+          "en": "fracture"
+        }
+      ],
+      "mnemonic": "Flesh (月) on a frame of joints."
+    },
+    {
+      "char": "肌",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "はだ"
+      ],
+      "meaning_en": "skin",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "肌",
+          "reading": "はだ",
+          "en": "skin"
+        },
+        {
+          "word": "素肌",
+          "reading": "すはだ",
+          "en": "bare skin"
+        }
+      ],
+      "mnemonic": "Flesh (月) as smooth as a desk (几)."
+    },
+    {
+      "char": "肩",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "かた"
+      ],
+      "meaning_en": "shoulder",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "肩",
+          "reading": "かた",
+          "en": "shoulder"
+        },
+        {
+          "word": "肩書き",
+          "reading": "かたがき",
+          "en": "title, position"
+        }
+      ],
+      "mnemonic": "A door (戸) of flesh (月) on top of the arm."
+    },
+    {
+      "char": "腕",
+      "onyomi": [
+        "ワン"
+      ],
+      "kunyomi": [
+        "うで"
+      ],
+      "meaning_en": "arm",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "腕",
+          "reading": "うで",
+          "en": "arm"
+        },
+        {
+          "word": "腕時計",
+          "reading": "うでどけい",
+          "en": "wristwatch"
+        }
+      ],
+      "mnemonic": "Flesh (月) that bends (宛)."
+    },
+    {
+      "char": "腰",
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "こし"
+      ],
+      "meaning_en": "lower back",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "腰",
+          "reading": "こし",
+          "en": "lower back"
+        },
+        {
+          "word": "腰痛",
+          "reading": "ようつう",
+          "en": "back pain"
+        }
+      ],
+      "mnemonic": "The important (要) part of the body (月)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>成功<rt>せいこう</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>に＿＿。",
+      "options": [
+        "ならでは",
+        "おいて",
+        "ほかならない",
+        "かぎらない"
+      ],
+      "correct": "ほかならない",
+      "explanation": "Nothing other than: にほかならない."
+    },
+    {
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>が<ruby>勝<rt>か</rt></ruby>てたのは、<ruby>練習<rt>れんしゅう</rt></ruby>した＿＿にほかならない。",
+      "options": [
+        "ので",
+        "ため",
+        "ても",
+        "から"
+      ],
+      "correct": "から",
+      "explanation": "Precisely because: からにほかならない."
+    },
+    {
+      "prompt": "What tone does にほかならない have?",
+      "options": [
+        "Firm and formal",
+        "Casual and joking",
+        "Unsure",
+        "Rude"
+      ],
+      "correct": "Firm and formal",
+      "explanation": "It's a firm statement."
+    },
+    {
+      "prompt": "Which word means \"fracture\"?",
+      "options": [
+        "<ruby>心臓<rt>しんぞう</rt></ruby>",
+        "<ruby>骨折<rt>こっせつ</rt></ruby>",
+        "<ruby>内臓<rt>ないぞう</rt></ruby>",
+        "<ruby>腰痛<rt>ようつう</rt></ruby>"
+      ],
+      "correct": "<ruby>骨折<rt>こっせつ</rt></ruby>",
+      "explanation": "<ruby>骨折<rt>こっせつ</rt></ruby>: fracture."
+    },
+    {
+      "prompt": "How is 心臓⁠ read?",
+      "options": [
+        "しんそう",
+        "こころぞう",
+        "しんぞう",
+        "しんじょう"
+      ],
+      "correct": "しんぞう",
+      "explanation": "心臓⁠ is read しんぞう."
+    },
+    {
+      "prompt": "Review (lesson 1): complete これは<ruby>京都<rt>きょうと</rt></ruby>＿＿の<ruby>和菓子<rt>わがし</rt></ruby>だ。",
+      "options": [
+        "にほかならない",
+        "をおいて",
+        "まみれ",
+        "ならでは"
+      ],
+      "correct": "ならでは",
+      "explanation": "Unique to: ならでは."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: この<ruby>賞<rt>しょう</rt></ruby>は、<ruby>皆<rt>みな</rt></ruby>さんの<ruby>支<rt>ささ</rt></ruby>えのおかげにほかならない。",
+      "options": [
+        "This award is entirely thanks to your support.",
+        "I won this alone.",
+        "Nobody supported me.",
+        "The award was given to everyone."
+      ],
+      "correct": "This award is entirely thanks to your support.",
+      "explanation": "にほかならない: nothing other than."
+    },
+    {
+      "prompt": "Which word means \"shoulder\"?",
+      "options": [
+        "<ruby>腕<rt>うで</rt></ruby>",
+        "<ruby>肩<rt>かた</rt></ruby>",
+        "<ruby>腰<rt>こし</rt></ruby>",
+        "<ruby>胸<rt>むね</rt></ruby>"
+      ],
+      "correct": "<ruby>肩<rt>かた</rt></ruby>",
+      "explanation": "<ruby>肩<rt>かた</rt></ruby>: shoulder."
+    },
+    {
+      "prompt": "Read: <ruby>肌<rt>はだ</rt></ruby>がきれいなのは、よく<ruby>寝<rt>ね</rt></ruby>ているからにほかならない。",
+      "options": [
+        "She doesn't sleep much.",
+        "Her skin is bad.",
+        "Her skin is lovely precisely because she sleeps well.",
+        "Sleep doesn't affect skin."
+      ],
+      "correct": "Her skin is lovely precisely because she sleeps well.",
+      "explanation": "からにほかならない: precisely because."
+    },
+    {
+      "prompt": "Read: あのシェフは<ruby>腕<rt>うで</rt></ruby>がいい。",
+      "options": [
+        "That chef has strong arms.",
+        "That chef hurt his arm.",
+        "That chef is new.",
+        "That chef is skilled."
+      ],
+      "correct": "That chef is skilled.",
+      "explanation": "<ruby>腕<rt>うで</rt></ruby>がいい: skilled."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-7-only-here"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

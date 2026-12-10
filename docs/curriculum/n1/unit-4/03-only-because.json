@@ -1,0 +1,528 @@
+{
+  "id": "japanese-n1-unit-4-only-because",
+  "slug": "n1-unit-4-only-because",
+  "unit": "Japanese N1 Unit 4",
+  "unit_number": 4,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "Only Because I Care",
+  "title_jp": "〜ばこそ",
+  "objectives": [
+    "I can say I do something only because I care.",
+    "Say \"precisely because\" with V-ば + こそ",
+    "Review 〜からこそ",
+    "Talk about ambition, virtue, goodness, wisdom, kindness, loyalty, strictness and purity"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>志望<rt>しぼう</rt></ruby>",
+      "",
+      "aspiration, first choice (+ する)"
+    ],
+    [
+      "<ruby>意志<rt>いし</rt></ruby>",
+      "",
+      "will"
+    ],
+    [
+      "<ruby>道徳<rt>どうとく</rt></ruby>",
+      "",
+      "morals"
+    ],
+    [
+      "<ruby>改善<rt>かいぜん</rt></ruby>",
+      "",
+      "improvement (+ する)"
+    ],
+    [
+      "<ruby>賢<rt>かしこ</rt></ruby>い",
+      "",
+      "wise, clever"
+    ],
+    [
+      "<ruby>忠告<rt>ちゅうこく</rt></ruby>",
+      "",
+      "advice, warning (+ する)"
+    ],
+    [
+      "<ruby>厳<rt>きび</rt></ruby>しい",
+      "",
+      "strict, severe"
+    ],
+    [
+      "<ruby>単純<rt>たんじゅん</rt></ruby>",
+      "",
+      "simple"
+    ],
+    [
+      "〜ばこそ",
+      "",
+      "precisely because"
+    ],
+    [
+      "〜からこそ",
+      "",
+      "precisely because"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "志望",
+      "word_reading": "しぼう"
+    },
+    {
+      "word_japanese": "意志",
+      "word_reading": "いし"
+    },
+    {
+      "word_japanese": "道徳",
+      "word_reading": "どうとく"
+    },
+    {
+      "word_japanese": "改善",
+      "word_reading": "かいぜん"
+    },
+    {
+      "word_japanese": "賢い",
+      "word_reading": "かしこい"
+    },
+    {
+      "word_japanese": "忠告",
+      "word_reading": "ちゅうこく"
+    },
+    {
+      "word_japanese": "厳しい",
+      "word_reading": "きびしい"
+    },
+    {
+      "word_japanese": "単純",
+      "word_reading": "たんじゅん"
+    }
+  ],
+  "concept": {
+    "title": "Precisely because",
+    "text": "V-ば + こそ stresses that the reason is the only real reason, often a positive one:\nあなたのことを<ruby>思<rt>おも</rt></ruby>えばこそ、<ruby>厳<rt>きび</rt></ruby>しく<ruby>言<rt>い</rt></ruby>うのです。 I'm strict with you precisely because I care about you.\nThe sentence often ends in のだ / のです.\n\nIt means the same as 〜からこそ, which you met at N2, but sounds more formal and literary.",
+    "examples": [
+      "<ruby>健康<rt>けんこう</rt></ruby>であればこそ、<ruby>好<rt>す</rt></ruby>きな<ruby>仕事<rt>しごと</rt></ruby>ができる。",
+      "<ruby>信頼<rt>しんらい</rt></ruby>しているからこそ、<ruby>任<rt>まか</rt></ruby>せたのだ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Precisely because: 〜ばこそ",
+      "pattern": "V-ば / い-adj ければ / N・な-adj であれば + こそ",
+      "explanation": "The one true reason, often with のだ.",
+      "examples": [
+        {
+          "japanese": "あなたのことを<ruby>思<rt>おも</rt></ruby>えばこそ、<ruby>厳<rt>きび</rt></ruby>しく<ruby>言<rt>い</rt></ruby>うのです。",
+          "romaji": "",
+          "meaning": "I'm strict with you precisely because I care about you."
+        },
+        {
+          "japanese": "<ruby>健康<rt>けんこう</rt></ruby>であればこそ、<ruby>好<rt>す</rt></ruby>きな<ruby>仕事<rt>しごと</rt></ruby>ができる。",
+          "romaji": "",
+          "meaning": "It's precisely because you're healthy that you can do the work you love."
+        },
+        {
+          "japanese": "<ruby>家族<rt>かぞく</rt></ruby>を<ruby>愛<rt>あい</rt></ruby>すればこそ、<ruby>遠<rt>とお</rt></ruby>くで<ruby>働<rt>はたら</rt></ruby>いているのだ。",
+          "romaji": "",
+          "meaning": "It's precisely because I love my family that I work far away."
+        },
+        {
+          "japanese": "<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>将来<rt>しょうらい</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えればこそ、<ruby>改善<rt>かいぜん</rt></ruby>を<ruby>提案<rt>ていあん</rt></ruby>したのだ。",
+          "romaji": "",
+          "meaning": "I proposed improvements precisely because I care about the company's future."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Precisely because (review): 〜からこそ",
+      "pattern": "plain form + からこそ",
+      "explanation": "The everyday version of ばこそ.",
+      "examples": [
+        {
+          "japanese": "<ruby>信頼<rt>しんらい</rt></ruby>しているからこそ、<ruby>任<rt>まか</rt></ruby>せたのだ。",
+          "romaji": "",
+          "meaning": "I left it to you precisely because I trust you."
+        },
+        {
+          "japanese": "<ruby>難<rt>むずか</rt></ruby>しいからこそ、ちょうせんするかちがある。",
+          "romaji": "",
+          "meaning": "It's worth trying precisely because it's difficult."
+        },
+        {
+          "japanese": "<ruby>友達<rt>ともだち</rt></ruby>だからこそ、<ruby>忠告<rt>ちゅうこく</rt></ruby>したんだよ。",
+          "romaji": "",
+          "meaning": "I warned you precisely because you're my friend."
+        },
+        {
+          "japanese": "<ruby>失敗<rt>しっぱい</rt></ruby>したからこそ、<ruby>学<rt>まな</rt></ruby>べたこともある。",
+          "romaji": "",
+          "meaning": "There are things I learned precisely because I failed."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>第一<rt>だいいち</rt></ruby><ruby>志望<rt>しぼう</rt></ruby>の<ruby>大学<rt>だいがく</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>した。",
+      "I passed the entrance exam for my first-choice university."
+    ],
+    [
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>強<rt>つよ</rt></ruby>い<ruby>意志<rt>いし</rt></ruby>を<ruby>持<rt>も</rt></ruby>っている。",
+      "He has a strong will."
+    ],
+    [
+      "あの<ruby>子<rt>こ</rt></ruby>は<ruby>年<rt>とし</rt></ruby>のわりに<ruby>賢<rt>かしこ</rt></ruby>い。",
+      "That child is clever for her age."
+    ],
+    [
+      "<ruby>答<rt>こた</rt></ruby>えは<ruby>意外<rt>いがい</rt></ruby>と<ruby>単純<rt>たんじゅん</rt></ruby>だった。",
+      "The answer was surprisingly simple."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>部長<rt>ぶちょう</rt></ruby>、いつもぼくにだけ<ruby>厳<rt>きび</rt></ruby>しいんだ。",
+      "ゆき",
+      "<ruby>期待<rt>きたい</rt></ruby>していればこそだよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>忠告<rt>ちゅうこく</rt></ruby>、<ruby>聞<rt>き</rt></ruby>いておけばよかった。",
+      "たなか",
+      "<ruby>先生<rt>せんせい</rt></ruby>は、あなたのためを<ruby>思<rt>おも</rt></ruby>えばこそ<ruby>言<rt>い</rt></ruby>ったんですよ。"
+    ],
+    [
+      "マイ",
+      "<ruby>道徳<rt>どうとく</rt></ruby>の<ruby>授業<rt>じゅぎょう</rt></ruby>って、<ruby>何<rt>なに</rt></ruby>をするの？",
+      "リー",
+      "<ruby>正<rt>ただ</rt></ruby>しいことについて、みんなで<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>うんだ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "志",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "シリング",
+        "こころざ.す",
+        "こころざし"
+      ],
+      "meaning_en": "will, aim",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "志望",
+          "reading": "しぼう",
+          "en": "aspiration"
+        },
+        {
+          "word": "意志",
+          "reading": "いし",
+          "en": "will"
+        }
+      ],
+      "mnemonic": "The heart (心) of a samurai (士)."
+    },
+    {
+      "char": "徳",
+      "onyomi": [
+        "トク"
+      ],
+      "kunyomi": [],
+      "meaning_en": "virtue",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "道徳",
+          "reading": "どうとく",
+          "en": "morals"
+        },
+        {
+          "word": "人徳",
+          "reading": "じんとく",
+          "en": "personal virtue"
+        }
+      ],
+      "mnemonic": "Walking (彳) with a straight heart (心)."
+    },
+    {
+      "char": "善",
+      "onyomi": [
+        "ゼン"
+      ],
+      "kunyomi": [
+        "よ.い",
+        "い.い",
+        "よ.く",
+        "よし.とする"
+      ],
+      "meaning_en": "good",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "改善",
+          "reading": "かいぜん",
+          "en": "improvement"
+        },
+        {
+          "word": "善意",
+          "reading": "ぜんい",
+          "en": "good will"
+        }
+      ],
+      "mnemonic": "A sheep (羊) and words: kind speech."
+    },
+    {
+      "char": "賢",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "かしこ.い"
+      ],
+      "meaning_en": "wise",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "賢い",
+          "reading": "かしこい",
+          "en": "wise"
+        },
+        {
+          "word": "賢明",
+          "reading": "けんめい",
+          "en": "sensible"
+        }
+      ],
+      "mnemonic": "A loyal servant (臣) with a hand (又) on money (貝)."
+    },
+    {
+      "char": "仁",
+      "onyomi": [
+        "ジン",
+        "ニ",
+        "ニン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "benevolence",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "仁",
+          "reading": "じん",
+          "en": "benevolence"
+        },
+        {
+          "word": "仁義",
+          "reading": "じんぎ",
+          "en": "humanity and justice"
+        }
+      ],
+      "mnemonic": "A person (亻) with two (二): kindness between people."
+    },
+    {
+      "char": "忠",
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "loyalty",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "忠告",
+          "reading": "ちゅうこく",
+          "en": "advice"
+        },
+        {
+          "word": "忠実",
+          "reading": "ちゅうじつ",
+          "en": "faithful"
+        }
+      ],
+      "mnemonic": "A heart (心) kept in the centre (中)."
+    },
+    {
+      "char": "厳",
+      "onyomi": [
+        "ゲン",
+        "ゴン"
+      ],
+      "kunyomi": [
+        "おごそ.か",
+        "きび.しい",
+        "いか.めしい",
+        "いつくし"
+      ],
+      "meaning_en": "strict",
+      "stroke_count": 17,
+      "example_words": [
+        {
+          "word": "厳しい",
+          "reading": "きびしい",
+          "en": "strict"
+        },
+        {
+          "word": "厳重",
+          "reading": "げんじゅう",
+          "en": "strict, tight"
+        }
+      ],
+      "mnemonic": "A cliff (厂) with stern words on top."
+    },
+    {
+      "char": "純",
+      "onyomi": [
+        "ジュン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "pure",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "単純",
+          "reading": "たんじゅん",
+          "en": "simple"
+        },
+        {
+          "word": "純金",
+          "reading": "じゅんきん",
+          "en": "pure gold"
+        }
+      ],
+      "mnemonic": "Threads (糸) fresh as a young sprout (屯)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: あなたのことを<ruby>思<rt>おも</rt></ruby>え＿＿、<ruby>厳<rt>きび</rt></ruby>しく<ruby>言<rt>い</rt></ruby>うのです。",
+      "options": [
+        "ゆえに",
+        "とあって",
+        "ことには",
+        "ばこそ"
+      ],
+      "correct": "ばこそ",
+      "explanation": "Precisely because: ばこそ."
+    },
+    {
+      "prompt": "What is the ばこそ form of <ruby>健康<rt>けんこう</rt></ruby>だ?",
+      "options": [
+        "<ruby>健康<rt>けんこう</rt></ruby>であればこそ",
+        "<ruby>健康<rt>けんこう</rt></ruby>ならばこそ",
+        "<ruby>健康<rt>けんこう</rt></ruby>だればこそ",
+        "<ruby>健康<rt>けんこう</rt></ruby>でばこそ"
+      ],
+      "correct": "<ruby>健康<rt>けんこう</rt></ruby>であればこそ",
+      "explanation": "N / な-adj + であればこそ."
+    },
+    {
+      "prompt": "Which is closest in meaning to ばこそ?",
+      "options": [
+        "ものの",
+        "からこそ",
+        "ながら",
+        "くせに"
+      ],
+      "correct": "からこそ",
+      "explanation": "Both mean \"precisely because\"."
+    },
+    {
+      "prompt": "Which word means \"strict\"?",
+      "options": [
+        "<ruby>賢<rt>かしこ</rt></ruby>い",
+        "<ruby>単純<rt>たんじゅん</rt></ruby>な",
+        "<ruby>厳<rt>きび</rt></ruby>しい",
+        "<ruby>珍<rt>めずら</rt></ruby>しい"
+      ],
+      "correct": "<ruby>厳<rt>きび</rt></ruby>しい",
+      "explanation": "<ruby>厳<rt>きび</rt></ruby>しい: strict."
+    },
+    {
+      "prompt": "How is 改善⁠ read?",
+      "options": [
+        "かいせん",
+        "がいぜん",
+        "かいぜ",
+        "かいぜん"
+      ],
+      "correct": "かいぜん",
+      "explanation": "改善⁠ is read かいぜん."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>資源<rt>しげん</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない＿＿、<ruby>輸入<rt>ゆにゅう</rt></ruby>に<ruby>頼<rt>たよ</rt></ruby>っている。",
+      "options": [
+        "ゆえに",
+        "ばこそ",
+        "とあれば",
+        "ものとする"
+      ],
+      "correct": "ゆえに",
+      "explanation": "Because (formal): ゆえに."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>家族<rt>かぞく</rt></ruby>を<ruby>愛<rt>あい</rt></ruby>すればこそ、<ruby>遠<rt>とお</rt></ruby>くで<ruby>働<rt>はたら</rt></ruby>いているのだ。",
+      "options": [
+        "I work far away because I don't like my family.",
+        "I work far away precisely because I love my family.",
+        "My family works far away.",
+        "I want to work near my family."
+      ],
+      "correct": "I work far away precisely because I love my family.",
+      "explanation": "ばこそ: precisely because."
+    },
+    {
+      "prompt": "Which word means \"advice, warning\"?",
+      "options": [
+        "<ruby>道徳<rt>どうとく</rt></ruby>",
+        "<ruby>意志<rt>いし</rt></ruby>",
+        "<ruby>忠告<rt>ちゅうこく</rt></ruby>",
+        "<ruby>志望<rt>しぼう</rt></ruby>"
+      ],
+      "correct": "<ruby>忠告<rt>ちゅうこく</rt></ruby>",
+      "explanation": "<ruby>忠告<rt>ちゅうこく</rt></ruby>: advice."
+    },
+    {
+      "prompt": "Read: <ruby>難<rt>むずか</rt></ruby>しいからこそ、ちょうせんするかちがある。",
+      "options": [
+        "It's too hard to try.",
+        "Only easy things are worth trying.",
+        "It's not hard at all.",
+        "It's worth trying precisely because it's hard."
+      ],
+      "correct": "It's worth trying precisely because it's hard.",
+      "explanation": "からこそ: precisely because."
+    },
+    {
+      "prompt": "Read: <ruby>答<rt>こた</rt></ruby>えは<ruby>意外<rt>いがい</rt></ruby>と<ruby>単純<rt>たんじゅん</rt></ruby>だった。",
+      "options": [
+        "The answer was surprisingly simple.",
+        "The answer was very complicated.",
+        "There was no answer.",
+        "The answer was wrong."
+      ],
+      "correct": "The answer was surprisingly simple.",
+      "explanation": "<ruby>単純<rt>たんじゅん</rt></ruby>: simple."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-4-therefore"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

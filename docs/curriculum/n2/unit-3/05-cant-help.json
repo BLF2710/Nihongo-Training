@@ -1,0 +1,542 @@
+{
+  "id": "japanese-n2-unit-3-cant-help",
+  "slug": "n2-unit-3-cant-help",
+  "unit": "Japanese N2 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "I Couldn't Help Laughing",
+  "title_jp": "〜ずには いられない",
+  "objectives": [
+    "I can say I cannot help doing something.",
+    "Say \"I can't help doing\" with V-ない stem + ずにはいられない",
+    "Use the softer V-ないではいられない",
+    "Talk about breathing, wind, poison, effects and side effects"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>吸<rt>す</rt></ruby>う",
+      "",
+      "to breathe in; to smoke"
+    ],
+    [
+      "<ruby>呼吸<rt>こきゅう</rt></ruby>",
+      "",
+      "breathing (+ する: to breathe)"
+    ],
+    [
+      "<ruby>吹<rt>ふ</rt></ruby>く",
+      "",
+      "(wind) to blow; to blow (on)"
+    ],
+    [
+      "<ruby>毒<rt>どく</rt></ruby>",
+      "",
+      "poison"
+    ],
+    [
+      "<ruby>気<rt>き</rt></ruby>の<ruby>毒<rt>どく</rt></ruby>",
+      "",
+      "pitiful, a shame (for someone)"
+    ],
+    [
+      "<ruby>効果<rt>こうか</rt></ruby>",
+      "",
+      "effect"
+    ],
+    [
+      "<ruby>効<rt>き</rt></ruby>く",
+      "",
+      "to be effective, work"
+    ],
+    [
+      "<ruby>軽<rt>かる</rt></ruby>い",
+      "",
+      "light"
+    ],
+    [
+      "<ruby>気軽<rt>きがる</rt></ruby>",
+      "",
+      "casual, without hesitation"
+    ],
+    [
+      "<ruby>副作用<rt>ふくさよう</rt></ruby>",
+      "",
+      "side effect"
+    ],
+    [
+      "〜ずにはいられない",
+      "",
+      "can't help doing"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "吸う",
+      "word_reading": "すう"
+    },
+    {
+      "word_japanese": "呼吸",
+      "word_reading": "こきゅう"
+    },
+    {
+      "word_japanese": "吹く",
+      "word_reading": "ふく"
+    },
+    {
+      "word_japanese": "毒",
+      "word_reading": "どく"
+    },
+    {
+      "word_japanese": "気の毒",
+      "word_reading": "きのどく"
+    },
+    {
+      "word_japanese": "効果",
+      "word_reading": "こうか"
+    },
+    {
+      "word_japanese": "効く",
+      "word_reading": "きく"
+    },
+    {
+      "word_japanese": "軽い",
+      "word_reading": "かるい"
+    },
+    {
+      "word_japanese": "気軽",
+      "word_reading": "きがる"
+    },
+    {
+      "word_japanese": "副作用",
+      "word_reading": "ふくさよう"
+    }
+  ],
+  "concept": {
+    "title": "Can't help it",
+    "text": "V-ない stem + ずにはいられない says a feeling is so strong you cannot stop yourself:\nその<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>笑<rt>わら</rt></ruby>わずにはいられなかった。 I couldn't help laughing at that story.\nする becomes せずには: <ruby>感動<rt>かんどう</rt></ruby>せずにはいられない.\n\nV-ない ではいられない means the same and sounds a little softer.\n\nThey describe the speaker's own feelings, or a third person's with ようだ or らしい.",
+    "examples": [
+      "<ruby>困<rt>こま</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、<ruby>助<rt>たす</rt></ruby>けずにはいられない。",
+      "<ruby>心配<rt>しんぱい</rt></ruby>で、<ruby>電話<rt>でんわ</rt></ruby>しないではいられなかった。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Can't help: V-ない stem + ずにはいられない",
+      "pattern": "V-ない stem + ずにはいられない (する → せずにはいられない)",
+      "explanation": "An emotion or urge makes it impossible not to do something. Written and spoken.",
+      "examples": [
+        {
+          "japanese": "その<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>笑<rt>わら</rt></ruby>わずにはいられなかった。",
+          "romaji": "",
+          "meaning": "I couldn't help laughing when I heard that story."
+        },
+        {
+          "japanese": "<ruby>困<rt>こま</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、<ruby>助<rt>たす</rt></ruby>けずにはいられない。",
+          "romaji": "",
+          "meaning": "When I see someone in trouble, I can't help helping."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>歌<rt>うた</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くと、<ruby>感動<rt>かんどう</rt></ruby>せずにはいられない。",
+          "romaji": "",
+          "meaning": "You can't help being moved when you hear him sing."
+        },
+        {
+          "japanese": "<ruby>新<rt>あたら</rt></ruby>しいゲームが<ruby>出<rt>で</rt></ruby>たら、<ruby>買<rt>か</rt></ruby>わずにはいられない。",
+          "romaji": "",
+          "meaning": "When a new game comes out, I just have to buy it."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Can't help (softer): V-ないではいられない",
+      "pattern": "V-ない + ではいられない",
+      "explanation": "The same meaning, a little more conversational.",
+      "examples": [
+        {
+          "japanese": "あまいものを<ruby>見<rt>み</rt></ruby>ると、<ruby>食<rt>た</rt></ruby>べないではいられない。",
+          "romaji": "",
+          "meaning": "When I see something sweet, I can't resist eating it."
+        },
+        {
+          "japanese": "<ruby>心配<rt>しんぱい</rt></ruby>で、<ruby>電話<rt>でんわ</rt></ruby>しないではいられなかった。",
+          "romaji": "",
+          "meaning": "I was so worried I had to phone."
+        },
+        {
+          "japanese": "<ruby>気<rt>き</rt></ruby>の<ruby>毒<rt>どく</rt></ruby>で、<ruby>声<rt>こえ</rt></ruby>をかけないではいられなかった。",
+          "romaji": "",
+          "meaning": "I felt so sorry for her that I had to say something."
+        },
+        {
+          "japanese": "あまりにおかしくて、<ruby>笑<rt>わら</rt></ruby>わないではいられなかった。",
+          "romaji": "",
+          "meaning": "It was so funny I couldn't help laughing."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "ここではたばこを<ruby>吸<rt>す</rt></ruby>わないでください。",
+      "Please don't smoke here."
+    ],
+    [
+      "<ruby>今日<rt>きょう</rt></ruby>は<ruby>風<rt>かぜ</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>く<ruby>吹<rt>ふ</rt></ruby>いている。",
+      "The wind is blowing hard today."
+    ],
+    [
+      "この<ruby>薬<rt>くすり</rt></ruby>は<ruby>頭痛<rt>ずつう</rt></ruby>によく<ruby>効<rt>き</rt></ruby>く。",
+      "This medicine works well for headaches."
+    ],
+    [
+      "<ruby>何<rt>なに</rt></ruby>かあったら、<ruby>気軽<rt>きがる</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いてください。",
+      "If anything comes up, feel free to ask."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "その<ruby>映画<rt>えいが</rt></ruby>、どうだった？",
+      "ゆき",
+      "<ruby>最後<rt>さいご</rt></ruby>の<ruby>場面<rt>ばめん</rt></ruby>で、なかずにはいられなかったよ。"
+    ],
+    [
+      "かんじゃ",
+      "この<ruby>薬<rt>くすり</rt></ruby>、<ruby>副作用<rt>ふくさよう</rt></ruby>はありますか。",
+      "<ruby>医者<rt>いしゃ</rt></ruby>",
+      "<ruby>少<rt>すこ</rt></ruby>し<ruby>眠<rt>ねむ</rt></ruby>くなることがありますが、<ruby>効果<rt>こうか</rt></ruby>はすぐに<ruby>出<rt>で</rt></ruby>ますよ。"
+    ],
+    [
+      "マイ",
+      "となりのおばあさん、<ruby>一人<rt>ひとり</rt></ruby>で<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>すんだって。",
+      "リー",
+      "<ruby>気<rt>き</rt></ruby>の<ruby>毒<rt>どく</rt></ruby>だね。<ruby>手伝<rt>てつだ</rt></ruby>わずにはいられないよ。"
+    ],
+    [
+      "アナ",
+      "ふかく<ruby>息<rt>いき</rt></ruby>を<ruby>吸<rt>す</rt></ruby>って、ゆっくりはいてください。",
+      "たなか",
+      "はい。…<ruby>呼吸<rt>こきゅう</rt></ruby>が<ruby>楽<rt>らく</rt></ruby>になりました。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "吸",
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "す.う"
+      ],
+      "meaning_en": "inhale",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "吸う",
+          "reading": "すう",
+          "en": "to breathe in"
+        },
+        {
+          "word": "呼吸",
+          "reading": "こきゅう",
+          "en": "breathing"
+        }
+      ],
+      "mnemonic": "A mouth (口) reaching (及) for air."
+    },
+    {
+      "char": "吹",
+      "onyomi": [
+        "スイ"
+      ],
+      "kunyomi": [
+        "ふ.く"
+      ],
+      "meaning_en": "blow",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "吹く",
+          "reading": "ふく",
+          "en": "to blow"
+        },
+        {
+          "word": "吹雪",
+          "reading": "ふぶき",
+          "en": "snowstorm"
+        }
+      ],
+      "mnemonic": "A mouth (口) wide open (欠), blowing."
+    },
+    {
+      "char": "毒",
+      "onyomi": [
+        "ドク"
+      ],
+      "kunyomi": [],
+      "meaning_en": "poison",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "毒",
+          "reading": "どく",
+          "en": "poison"
+        },
+        {
+          "word": "気の毒",
+          "reading": "きのどく",
+          "en": "pitiful"
+        }
+      ],
+      "mnemonic": "A plant that grows too thick (母-like): poisonous."
+    },
+    {
+      "char": "効",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "き.く",
+        "ききめ",
+        "なら.う"
+      ],
+      "meaning_en": "effect",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "効果",
+          "reading": "こうか",
+          "en": "effect"
+        },
+        {
+          "word": "効く",
+          "reading": "きく",
+          "en": "to work"
+        }
+      ],
+      "mnemonic": "Strength (力) that crosses (交) over: it takes effect."
+    },
+    {
+      "char": "軽",
+      "onyomi": [
+        "ケイ",
+        "キョウ",
+        "キン"
+      ],
+      "kunyomi": [
+        "かる.い",
+        "かろ.やか",
+        "かろ.んじる"
+      ],
+      "meaning_en": "light",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "軽い",
+          "reading": "かるい",
+          "en": "light"
+        },
+        {
+          "word": "気軽",
+          "reading": "きがる",
+          "en": "casual"
+        }
+      ],
+      "mnemonic": "A cart (車) that runs easily: light."
+    },
+    {
+      "char": "副",
+      "onyomi": [
+        "フク"
+      ],
+      "kunyomi": [],
+      "meaning_en": "secondary",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "副作用",
+          "reading": "ふくさよう",
+          "en": "side effect"
+        },
+        {
+          "word": "副社長",
+          "reading": "ふくしゃちょう",
+          "en": "vice president"
+        }
+      ],
+      "mnemonic": "Something cut (刂) off to one side: secondary."
+    }
+  ],
+  "reading": {
+    "genre": "Blog post",
+    "text_jp": "<ruby>私<rt>わたし</rt></ruby>は<ruby>二十年間<rt>にじゅうねんかん</rt></ruby>、<ruby>毎日<rt>まいにち</rt></ruby>たばこを<ruby>吸<rt>す</rt></ruby>っていました。<ruby>体<rt>からだ</rt></ruby>に<ruby>毒<rt>どく</rt></ruby>だと<ruby>分<rt>わ</rt></ruby>かっていても、<ruby>食後<rt>しょくご</rt></ruby>はどうしても<ruby>吸<rt>す</rt></ruby>わずにはいられませんでした。\n<ruby>去年<rt>きょねん</rt></ruby>、<ruby>娘<rt>むすめ</rt></ruby>に「お<ruby>父<rt>とう</rt></ruby>さんの<ruby>服<rt>ふく</rt></ruby>、たばこのにおいがする」と<ruby>言<rt>い</rt></ruby>われました。<ruby>娘<rt>むすめ</rt></ruby>の<ruby>悲<rt>かな</rt></ruby>しそうな<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、やめようと<ruby>決<rt>き</rt></ruby>めました。\n<ruby>病院<rt>びょういん</rt></ruby>でもらった<ruby>薬<rt>くすり</rt></ruby>はよく<ruby>効<rt>き</rt></ruby>きましたが、<ruby>副作用<rt>ふくさよう</rt></ruby>で<ruby>少<rt>すこ</rt></ruby>し<ruby>気分<rt>きぶん</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなることもありました。それでも、<ruby>今<rt>いま</rt></ruby>は<ruby>一本<rt>いっぽん</rt></ruby>も<ruby>吸<rt>す</rt></ruby>っていません。かいだんを<ruby>上<rt>のぼ</rt></ruby>っても<ruby>息<rt>いき</rt></ruby>が<ruby>苦<rt>くる</rt></ruby>しくならないし、<ruby>体<rt>からだ</rt></ruby>が<ruby>軽<rt>かる</rt></ruby>くなったように<ruby>感<rt>かん</rt></ruby>じます。",
+    "en_translation": "I smoked every day for twenty years. Even though I knew it was poison for my body, after meals I simply couldn't stop myself from smoking.\nLast year my daughter told me, \"Dad, your clothes smell of cigarettes.\" When I saw her sad face, I decided to quit.\nThe medicine I got at the hospital worked well, though its side effects sometimes made me feel a little sick. Even so, I don't smoke a single cigarette now. I don't get out of breath climbing stairs, and my body feels lighter.",
+    "questions": [
+      {
+        "prompt": "Why did the writer decide to quit?",
+        "options": [
+          "His doctor ordered him to.",
+          "His daughter mentioned the smell and looked sad.",
+          "Cigarettes became too expensive.",
+          "He got ill."
+        ],
+        "correct": "His daughter mentioned the smell and looked sad.",
+        "explanation": "<ruby>娘<rt>むすめ</rt></ruby>の<ruby>悲<rt>かな</rt></ruby>しそうな<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、やめようと<ruby>決<rt>き</rt></ruby>めました。"
+      },
+      {
+        "prompt": "What problem did the medicine cause?",
+        "options": [
+          "It didn't work at all.",
+          "It made him smoke more.",
+          "It sometimes made him feel a little sick.",
+          "It made him sleepy all day."
+        ],
+        "correct": "It sometimes made him feel a little sick.",
+        "explanation": "<ruby>副作用<rt>ふくさよう</rt></ruby>で<ruby>少<rt>すこ</rt></ruby>し<ruby>気分<rt>きぶん</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなることもありました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer still smokes a little after meals.",
+        "answer": "false",
+        "explanation": "<ruby>今<rt>いま</rt></ruby>は<ruby>一本<rt>いっぽん</rt></ruby>も<ruby>吸<rt>す</rt></ruby>っていません。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>食後<rt>しょくご</rt></ruby>はどうしても<ruby>吸<rt>す</rt></ruby>わずには___。",
+        "answers": [
+          "いられませんでした"
+        ],
+        "explanation": "ずにはいられない: couldn't help it."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence shows his health has improved?",
+        "explanation": "かいだんを<ruby>上<rt>のぼ</rt></ruby>っても<ruby>息<rt>いき</rt></ruby>が<ruby>苦<rt>くる</rt></ruby>しくならないし、<ruby>体<rt>からだ</rt></ruby>が<ruby>軽<rt>かる</rt></ruby>くなったように<ruby>感<rt>かん</rt></ruby>じます。",
+        "paragraph": 3,
+        "sentence": 3
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: その<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>笑<rt>わら</rt></ruby>＿＿いられなかった。",
+      "options": [
+        "ないには",
+        "わずには",
+        "ずで",
+        "なくて"
+      ],
+      "correct": "わずには",
+      "explanation": "Can't help: V-ない stem + ずにはいられない."
+    },
+    {
+      "prompt": "What is the ずには form of <ruby>感動<rt>かんどう</rt></ruby>する?",
+      "options": [
+        "<ruby>感動<rt>かんどう</rt></ruby>しずには",
+        "<ruby>感動<rt>かんどう</rt></ruby>さずには",
+        "<ruby>感動<rt>かんどう</rt></ruby>せずには",
+        "<ruby>感動<rt>かんどう</rt></ruby>すずには"
+      ],
+      "correct": "<ruby>感動<rt>かんどう</rt></ruby>せずには",
+      "explanation": "する → せずには."
+    },
+    {
+      "prompt": "Complete: <ruby>心配<rt>しんぱい</rt></ruby>で、<ruby>電話<rt>でんわ</rt></ruby>しない＿＿いられなかった。",
+      "options": [
+        "ずに",
+        "ても",
+        "と",
+        "では"
+      ],
+      "correct": "では",
+      "explanation": "Softer form: ないではいられない."
+    },
+    {
+      "prompt": "Which word means \"side effect\"?",
+      "options": [
+        "<ruby>副作用<rt>ふくさよう</rt></ruby>",
+        "<ruby>効果<rt>こうか</rt></ruby>",
+        "<ruby>呼吸<rt>こきゅう</rt></ruby>",
+        "<ruby>気<rt>き</rt></ruby>の<ruby>毒<rt>どく</rt></ruby>"
+      ],
+      "correct": "<ruby>副作用<rt>ふくさよう</rt></ruby>",
+      "explanation": "<ruby>副作用<rt>ふくさよう</rt></ruby>: side effect."
+    },
+    {
+      "prompt": "How is 効果⁠ read?",
+      "options": [
+        "きか",
+        "こうか",
+        "こうが",
+        "ききか"
+      ],
+      "correct": "こうか",
+      "explanation": "効果⁠ is read こうか."
+    },
+    {
+      "prompt": "Review (lesson 4): complete きんちょうの＿＿、<ruby>声<rt>こえ</rt></ruby>が<ruby>出<rt>で</rt></ruby>なかった。",
+      "options": [
+        "ずには",
+        "だけに",
+        "あまり",
+        "<ruby>以上<rt>いじょう</rt></ruby>"
+      ],
+      "correct": "あまり",
+      "explanation": "Out of too much: あまり."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>困<rt>こま</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、<ruby>助<rt>たす</rt></ruby>けずにはいられない。",
+      "options": [
+        "I don't help people in trouble.",
+        "People in trouble help me.",
+        "I can't help because I'm busy.",
+        "I can't stop myself helping people in trouble."
+      ],
+      "correct": "I can't stop myself helping people in trouble.",
+      "explanation": "ずにはいられない: can't help."
+    },
+    {
+      "prompt": "Which word means \"pitiful, a shame for someone\"?",
+      "options": [
+        "<ruby>気<rt>き</rt></ruby>の<ruby>毒<rt>どく</rt></ruby>",
+        "<ruby>気軽<rt>きがる</rt></ruby>",
+        "<ruby>毒<rt>どく</rt></ruby>",
+        "<ruby>副作用<rt>ふくさよう</rt></ruby>"
+      ],
+      "correct": "<ruby>気<rt>き</rt></ruby>の<ruby>毒<rt>どく</rt></ruby>",
+      "explanation": "<ruby>気<rt>き</rt></ruby>の<ruby>毒<rt>どく</rt></ruby>: a shame for them."
+    },
+    {
+      "prompt": "Read: この<ruby>薬<rt>くすり</rt></ruby>は<ruby>頭痛<rt>ずつう</rt></ruby>によく<ruby>効<rt>き</rt></ruby>く。",
+      "options": [
+        "This medicine causes headaches.",
+        "This medicine works well for headaches.",
+        "This medicine is for listening.",
+        "This medicine doesn't work."
+      ],
+      "correct": "This medicine works well for headaches.",
+      "explanation": "<ruby>効<rt>き</rt></ruby>く: to work, be effective."
+    },
+    {
+      "prompt": "Read: <ruby>何<rt>なに</rt></ruby>かあったら、<ruby>気軽<rt>きがる</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いてください。",
+      "options": [
+        "Please don't ask questions.",
+        "Ask quietly if you must.",
+        "Feel free to ask if anything comes up.",
+        "Ask only serious questions."
+      ],
+      "correct": "Feel free to ask if anything comes up.",
+      "explanation": "<ruby>気軽<rt>きがる</rt></ruby>に: casually."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-3-too-much"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

@@ -1,0 +1,515 @@
+{
+  "id": "japanese-n2-unit-6-no-choice",
+  "slug": "n2-unit-6-no-choice",
+  "unit": "Japanese N2 Unit 6",
+  "unit_number": 6,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "We Had No Choice",
+  "title_jp": "〜ざるを えない",
+  "objectives": [
+    "I can say I have no choice but to do something.",
+    "Say \"have no choice but to\" with 〜ざるを<ruby>得<rt>え</rt></ruby>ない",
+    "Use V-る ほか(は)ない / よりほかない",
+    "Talk about the army, soldiers, war, breaking and falling"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>軍人<rt>ぐんじん</rt></ruby>",
+      "",
+      "soldier, military person"
+    ],
+    [
+      "<ruby>空軍<rt>くうぐん</rt></ruby>",
+      "",
+      "air force"
+    ],
+    [
+      "へいし",
+      "",
+      "soldier"
+    ],
+    [
+      "<ruby>戦争<rt>せんそう</rt></ruby>",
+      "",
+      "war"
+    ],
+    [
+      "<ruby>競争<rt>きょうそう</rt></ruby>",
+      "",
+      "competition (+ する: to compete)"
+    ],
+    [
+      "<ruby>破<rt>やぶ</rt></ruby>る",
+      "",
+      "to tear; to break (a promise)"
+    ],
+    [
+      "<ruby>破<rt>やぶ</rt></ruby>れる",
+      "",
+      "to be torn"
+    ],
+    [
+      "<ruby>倒<rt>たお</rt></ruby>れる",
+      "",
+      "to fall over, collapse"
+    ],
+    [
+      "<ruby>面倒<rt>めんどう</rt></ruby>",
+      "",
+      "trouble, bother; troublesome"
+    ],
+    [
+      "<ruby>殺<rt>ころ</rt></ruby>す",
+      "",
+      "to kill"
+    ],
+    [
+      "〜ざるを<ruby>得<rt>え</rt></ruby>ない",
+      "",
+      "have no choice but to"
+    ],
+    [
+      "〜ほかない",
+      "",
+      "can only, have to"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "軍人",
+      "word_reading": "ぐんじん"
+    },
+    {
+      "word_japanese": "空軍",
+      "word_reading": "くうぐん"
+    },
+    {
+      "word_japanese": "兵士",
+      "word_reading": "へいし"
+    },
+    {
+      "word_japanese": "戦争",
+      "word_reading": "せんそう"
+    },
+    {
+      "word_japanese": "競争",
+      "word_reading": "きょうそう"
+    },
+    {
+      "word_japanese": "破る",
+      "word_reading": "やぶる"
+    },
+    {
+      "word_japanese": "破れる",
+      "word_reading": "やぶれる"
+    },
+    {
+      "word_japanese": "倒れる",
+      "word_reading": "たおれる"
+    },
+    {
+      "word_japanese": "面倒",
+      "word_reading": "めんどう"
+    },
+    {
+      "word_japanese": "殺す",
+      "word_reading": "ころす"
+    }
+  ],
+  "concept": {
+    "title": "No other way",
+    "text": "V-ない stem + ざるを<ruby>得<rt>え</rt></ruby>ない says the situation forces you to do something you'd rather not:\n<ruby>雨<rt>あめ</rt></ruby>がひどいので、<ruby>中止<rt>ちゅうし</rt></ruby>せざるを<ruby>得<rt>え</rt></ruby>ない。 The rain is so bad we have to cancel.\nする becomes せざるを<ruby>得<rt>え</rt></ruby>ない; <ruby>来<rt>く</rt></ruby>る becomes <ruby>来<rt>こ</rt></ruby>ざるを<ruby>得<rt>え</rt></ruby>ない.\n\nV-る + ほか(は)ない / よりほかない is a little softer: \"all you can do is\".\n<ruby>電車<rt>でんしゃ</rt></ruby>がないから、<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>るほかない。",
+    "examples": [
+      "じょうしの<ruby>命令<rt>めいれい</rt></ruby>だから、<ruby>行<rt>い</rt></ruby>かざるを<ruby>得<rt>え</rt></ruby>ない。",
+      "こうなったら、あやまるよりほかない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "No choice but to: 〜ざるを<ruby>得<rt>え</rt></ruby>ない",
+      "pattern": "V-ない stem + ざるを<ruby>得<rt>え</rt></ruby>ない (する → せざるを<ruby>得<rt>え</rt></ruby>ない)",
+      "explanation": "Forced by circumstances, against your wishes.",
+      "examples": [
+        {
+          "japanese": "<ruby>雨<rt>あめ</rt></ruby>がひどいので、<ruby>試合<rt>しあい</rt></ruby>を<ruby>中止<rt>ちゅうし</rt></ruby>せざるを<ruby>得<rt>え</rt></ruby>ない。",
+          "romaji": "",
+          "meaning": "The rain is so bad we have no choice but to cancel the match."
+        },
+        {
+          "japanese": "じょうしの<ruby>命令<rt>めいれい</rt></ruby>だから、<ruby>行<rt>い</rt></ruby>かざるを<ruby>得<rt>え</rt></ruby>ない。",
+          "romaji": "",
+          "meaning": "It's my boss's order, so I have to go."
+        },
+        {
+          "japanese": "しょうこがあるなら、<ruby>認<rt>みと</rt></ruby>めざるを<ruby>得<rt>え</rt></ruby>ない。",
+          "romaji": "",
+          "meaning": "If there's proof, I have to admit it."
+        },
+        {
+          "japanese": "<ruby>約束<rt>やくそく</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>った<ruby>彼<rt>かれ</rt></ruby>を、<ruby>許<rt>ゆる</rt></ruby>さざるを<ruby>得<rt>え</rt></ruby>なかった。",
+          "romaji": "",
+          "meaning": "I had no choice but to forgive him for breaking his promise."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Can only: 〜ほか(は)ない / 〜よりほかない",
+      "pattern": "V-る + ほか(は)ない / よりほかない",
+      "explanation": "There's nothing else to do.",
+      "examples": [
+        {
+          "japanese": "<ruby>電車<rt>でんしゃ</rt></ruby>がないから、<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>るほかない。",
+          "romaji": "",
+          "meaning": "There are no trains, so all I can do is walk home."
+        },
+        {
+          "japanese": "こうなったら、あやまるよりほかない。",
+          "romaji": "",
+          "meaning": "Now it's come to this, all we can do is apologise."
+        },
+        {
+          "japanese": "<ruby>競争<rt>きょうそう</rt></ruby>に<ruby>勝<rt>か</rt></ruby>つには、<ruby>練習<rt>れんしゅう</rt></ruby>するほかはない。",
+          "romaji": "",
+          "meaning": "To win the competition, there's nothing for it but practice."
+        },
+        {
+          "japanese": "<ruby>面倒<rt>めんどう</rt></ruby>だが、もう<ruby>一度<rt>いちど</rt></ruby><ruby>書<rt>か</rt></ruby>くほかない。",
+          "romaji": "",
+          "meaning": "It's a bother, but I'll have to write it again."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>若<rt>わか</rt></ruby>いころ、<ruby>空軍<rt>くうぐん</rt></ruby>の<ruby>軍人<rt>ぐんじん</rt></ruby>だった。",
+      "When he was young, my grandfather was in the air force."
+    ],
+    [
+      "<ruby>戦争<rt>せんそう</rt></ruby>で<ruby>多<rt>おお</rt></ruby>くのへいしがなくなった。",
+      "Many soldiers died in the war."
+    ],
+    [
+      "<ruby>風<rt>かぜ</rt></ruby>で<ruby>木<rt>き</rt></ruby>が<ruby>倒<rt>たお</rt></ruby>れた。",
+      "A tree fell over in the wind."
+    ],
+    [
+      "<ruby>子<rt>こ</rt></ruby>どもがむしを<ruby>殺<rt>ころ</rt></ruby>さないで、<ruby>外<rt>そと</rt></ruby>に<ruby>逃<rt>に</rt></ruby>がした。",
+      "The child let the insect go outside instead of killing it."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>明日<rt>あした</rt></ruby>の<ruby>旅行<rt>りょこう</rt></ruby>、どうする？",
+      "ゆき",
+      "<ruby>台風<rt>たいふう</rt></ruby>が<ruby>来<rt>く</rt></ruby>るなら、<ruby>中止<rt>ちゅうし</rt></ruby>せざるを<ruby>得<rt>え</rt></ruby>ないね。"
+    ],
+    [
+      "アナ",
+      "<ruby>終電<rt>しゅうでん</rt></ruby>、<ruby>行<rt>い</rt></ruby>っちゃいましたね。",
+      "たなか",
+      "タクシーもないし、<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>るほかないですね。"
+    ],
+    [
+      "マイ",
+      "このかばん、もう<ruby>破<rt>やぶ</rt></ruby>れてる。",
+      "リー",
+      "<ruby>面倒<rt>めんどう</rt></ruby>だけど、<ruby>新<rt>あたら</rt></ruby>しいのを<ruby>買<rt>か</rt></ruby>わざるを<ruby>得<rt>え</rt></ruby>ないね。"
+    ],
+    [
+      "<ruby>記者<rt>きしゃ</rt></ruby>",
+      "なぜ<ruby>戦争<rt>せんそう</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ったのですか。",
+      "かんとく",
+      "<ruby>祖父<rt>そふ</rt></ruby>がへいしだったので、<ruby>作<rt>つく</rt></ruby>らざるを<ruby>得<rt>え</rt></ruby>ないと<ruby>感<rt>かん</rt></ruby>じたんです。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "軍",
+      "onyomi": [
+        "グン"
+      ],
+      "kunyomi": [
+        "いくさ"
+      ],
+      "meaning_en": "army",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "軍人",
+          "reading": "ぐんじん",
+          "en": "soldier"
+        },
+        {
+          "word": "空軍",
+          "reading": "くうぐん",
+          "en": "air force"
+        }
+      ],
+      "mnemonic": "Chariots (車) under a cover (冖): an army on the move."
+    },
+    {
+      "char": "兵",
+      "onyomi": [
+        "ヘイ",
+        "ヒョウ"
+      ],
+      "kunyomi": [
+        "つわもの"
+      ],
+      "meaning_en": "soldier",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "兵士",
+          "reading": "へいし",
+          "en": "soldier"
+        },
+        {
+          "word": "兵器",
+          "reading": "へいき",
+          "en": "weapon"
+        }
+      ],
+      "mnemonic": "Two hands lifting an axe (斤)."
+    },
+    {
+      "char": "争",
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "あらそ.う",
+        "いか.でか"
+      ],
+      "meaning_en": "conflict",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "戦争",
+          "reading": "せんそう",
+          "en": "war"
+        },
+        {
+          "word": "競争",
+          "reading": "きょうそう",
+          "en": "competition"
+        }
+      ],
+      "mnemonic": "Two hands pulling at one stick."
+    },
+    {
+      "char": "破",
+      "onyomi": [
+        "ハ"
+      ],
+      "kunyomi": [
+        "やぶ.る",
+        "やぶ.れる",
+        "わ.れる"
+      ],
+      "meaning_en": "tear, break",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "破る",
+          "reading": "やぶる",
+          "en": "to tear"
+        },
+        {
+          "word": "破れる",
+          "reading": "やぶれる",
+          "en": "to be torn"
+        }
+      ],
+      "mnemonic": "Stone (石) splitting skin (皮)."
+    },
+    {
+      "char": "倒",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "たお.れる",
+        "-だお.れ",
+        "たお.す",
+        "さかさま",
+        "さかさ",
+        "さかしま"
+      ],
+      "meaning_en": "fall over",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "倒れる",
+          "reading": "たおれる",
+          "en": "to fall over"
+        },
+        {
+          "word": "面倒",
+          "reading": "めんどう",
+          "en": "bother"
+        }
+      ],
+      "mnemonic": "A person (亻) who arrives (到) and drops."
+    },
+    {
+      "char": "殺",
+      "onyomi": [
+        "サツ",
+        "サイ",
+        "セツ"
+      ],
+      "kunyomi": [
+        "ころ.す",
+        "-ごろ.し",
+        "そ.ぐ",
+        "あや.める"
+      ],
+      "meaning_en": "kill",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "殺す",
+          "reading": "ころす",
+          "en": "to kill"
+        },
+        {
+          "word": "殺人",
+          "reading": "さつじん",
+          "en": "murder"
+        }
+      ],
+      "mnemonic": "A weapon (殳) striking down."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>雨<rt>あめ</rt></ruby>がひどいので、<ruby>中止<rt>ちゅうし</rt></ruby>せ＿＿。",
+      "options": [
+        "ざるを<ruby>得<rt>え</rt></ruby>ない",
+        "かねない",
+        "ようがない",
+        "がちだ"
+      ],
+      "correct": "ざるを<ruby>得<rt>え</rt></ruby>ない",
+      "explanation": "No choice but to: せざるを<ruby>得<rt>え</rt></ruby>ない."
+    },
+    {
+      "prompt": "What is the ざるを<ruby>得<rt>え</rt></ruby>ない form of する?",
+      "options": [
+        "しざるを<ruby>得<rt>え</rt></ruby>ない",
+        "せざるを<ruby>得<rt>え</rt></ruby>ない",
+        "さざるを<ruby>得<rt>え</rt></ruby>ない",
+        "するざるを<ruby>得<rt>え</rt></ruby>ない"
+      ],
+      "correct": "せざるを<ruby>得<rt>え</rt></ruby>ない",
+      "explanation": "する → せざるを<ruby>得<rt>え</rt></ruby>ない."
+    },
+    {
+      "prompt": "Complete: <ruby>電車<rt>でんしゃ</rt></ruby>がないから、<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>る＿＿。",
+      "options": [
+        "かねる",
+        "おそれがある",
+        "ほかない",
+        "がちだ"
+      ],
+      "correct": "ほかない",
+      "explanation": "All I can do: V-る ほかない."
+    },
+    {
+      "prompt": "Which word means \"competition\"?",
+      "options": [
+        "<ruby>戦争<rt>せんそう</rt></ruby>",
+        "へいし",
+        "<ruby>面倒<rt>めんどう</rt></ruby>",
+        "<ruby>競争<rt>きょうそう</rt></ruby>"
+      ],
+      "correct": "<ruby>競争<rt>きょうそう</rt></ruby>",
+      "explanation": "<ruby>競争<rt>きょうそう</rt></ruby>: competition."
+    },
+    {
+      "prompt": "How is 面倒⁠ read?",
+      "options": [
+        "めんどう",
+        "めんとう",
+        "おもてどう",
+        "めどう"
+      ],
+      "correct": "めんどう",
+      "explanation": "面倒⁠ is read めんどう."
+    },
+    {
+      "prompt": "Review (lesson 3): complete その<ruby>質問<rt>しつもん</rt></ruby>にはお<ruby>答<rt>こた</rt></ruby>えし＿＿。",
+      "options": [
+        "ざるを<ruby>得<rt>え</rt></ruby>ません",
+        "かねます",
+        "ほかありません",
+        "がちです"
+      ],
+      "correct": "かねます",
+      "explanation": "Polite cannot: かねます."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: じょうしの<ruby>命令<rt>めいれい</rt></ruby>だから、<ruby>行<rt>い</rt></ruby>かざるを<ruby>得<rt>え</rt></ruby>ない。",
+      "options": [
+        "I don't want my boss to go.",
+        "I refuse the order.",
+        "It's an order, so I have to go.",
+        "My boss can't go."
+      ],
+      "correct": "It's an order, so I have to go.",
+      "explanation": "ざるを<ruby>得<rt>え</rt></ruby>ない: no choice but to."
+    },
+    {
+      "prompt": "Which word means \"to fall over\"?",
+      "options": [
+        "<ruby>破<rt>やぶ</rt></ruby>れる",
+        "<ruby>殺<rt>ころ</rt></ruby>す",
+        "<ruby>破<rt>やぶ</rt></ruby>る",
+        "<ruby>倒<rt>たお</rt></ruby>れる"
+      ],
+      "correct": "<ruby>倒<rt>たお</rt></ruby>れる",
+      "explanation": "<ruby>倒<rt>たお</rt></ruby>れる: to fall over."
+    },
+    {
+      "prompt": "Read: こうなったら、あやまるよりほかない。",
+      "options": [
+        "Now all we can do is apologise.",
+        "We will never apologise.",
+        "Someone else must apologise.",
+        "There are many options besides apologising."
+      ],
+      "correct": "Now all we can do is apologise.",
+      "explanation": "よりほかない: nothing else to do."
+    },
+    {
+      "prompt": "Read: <ruby>約束<rt>やくそく</rt></ruby>を<ruby>破<rt>やぶ</rt></ruby>るのはよくない。",
+      "options": [
+        "Promises tear easily.",
+        "It's wrong to break a promise.",
+        "It's good to make promises.",
+        "Paper promises are best."
+      ],
+      "correct": "It's wrong to break a promise.",
+      "explanation": "<ruby>破<rt>やぶ</rt></ruby>る: to break (a promise)."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-6-unable-to"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

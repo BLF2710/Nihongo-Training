@@ -1,0 +1,506 @@
+{
+  "id": "japanese-n2-unit-7-not-to-mention",
+  "slug": "n2-unit-7-not-to-mention",
+  "unit": "Japanese N2 Unit 7",
+  "unit_number": 7,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Not to Mention",
+  "title_jp": "〜は もとより",
+  "objectives": [
+    "I can say something is true, not to mention something else.",
+    "Say \"of course\" with N はもちろん",
+    "Say \"not to mention\" formally with N はもとより",
+    "Talk about bamboo, thread, stones, coins, shells and boards"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>竹<rt>たけ</rt></ruby>",
+      "",
+      "bamboo"
+    ],
+    [
+      "<ruby>糸<rt>いと</rt></ruby>",
+      "",
+      "thread"
+    ],
+    [
+      "<ruby>毛糸<rt>けいと</rt></ruby>",
+      "",
+      "wool, yarn"
+    ],
+    [
+      "<ruby>石<rt>いし</rt></ruby>",
+      "",
+      "stone"
+    ],
+    [
+      "<ruby>石油<rt>せきゆ</rt></ruby>",
+      "",
+      "oil, petroleum"
+    ],
+    [
+      "<ruby>玉<rt>たま</rt></ruby>",
+      "",
+      "ball, bead"
+    ],
+    [
+      "<ruby>十円玉<rt>じゅうえんだま</rt></ruby>",
+      "",
+      "ten-yen coin"
+    ],
+    [
+      "<ruby>貝<rt>かい</rt></ruby>",
+      "",
+      "shellfish, shell"
+    ],
+    [
+      "<ruby>板<rt>いた</rt></ruby>",
+      "",
+      "board, plank"
+    ],
+    [
+      "<ruby>黒板<rt>こくばん</rt></ruby>",
+      "",
+      "blackboard"
+    ],
+    [
+      "〜はもちろん",
+      "",
+      "not only … (of course)"
+    ],
+    [
+      "〜はもとより",
+      "",
+      "not to mention (formal)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "竹",
+      "word_reading": "たけ"
+    },
+    {
+      "word_japanese": "糸",
+      "word_reading": "いと"
+    },
+    {
+      "word_japanese": "毛糸",
+      "word_reading": "けいと"
+    },
+    {
+      "word_japanese": "石",
+      "word_reading": "いし"
+    },
+    {
+      "word_japanese": "石油",
+      "word_reading": "せきゆ"
+    },
+    {
+      "word_japanese": "玉",
+      "word_reading": "たま"
+    },
+    {
+      "word_japanese": "十円玉",
+      "word_reading": "じゅうえんだま"
+    },
+    {
+      "word_japanese": "貝",
+      "word_reading": "かい"
+    },
+    {
+      "word_japanese": "板",
+      "word_reading": "いた"
+    },
+    {
+      "word_japanese": "黒板",
+      "word_reading": "こくばん"
+    }
+  ],
+  "concept": {
+    "title": "Of course, and also",
+    "text": "N はもちろん says N goes without saying, and the next thing is also true:\nこの<ruby>店<rt>みせ</rt></ruby>は<ruby>味<rt>あじ</rt></ruby>はもちろん、<ruby>値段<rt>ねだん</rt></ruby>も<ruby>安<rt>やす</rt></ruby>い。 The food here is good, of course, and it's cheap too.\n\nN はもとより means the same in a formal or written style:\n<ruby>日本<rt>にほん</rt></ruby>はもとより、<ruby>海外<rt>かいがい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>がある。 It's popular abroad, not to mention in Japan.\nThe second part often has も or まで.",
+    "examples": [
+      "<ruby>子<rt>こ</rt></ruby>どもはもちろん、<ruby>大人<rt>おとな</rt></ruby>も<ruby>楽<rt>たの</rt></ruby>しめる。",
+      "<ruby>国内<rt>こくない</rt></ruby>はもとより、<ruby>世界中<rt>せかいじゅう</rt></ruby>から<ruby>客<rt>きゃく</rt></ruby>が<ruby>来<rt>く</rt></ruby>る。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Of course: 〜はもちろん",
+      "pattern": "N + はもちろん、〜も",
+      "explanation": "Conversational. N is obvious; the second part adds more.",
+      "examples": [
+        {
+          "japanese": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>味<rt>あじ</rt></ruby>はもちろん、<ruby>値段<rt>ねだん</rt></ruby>も<ruby>安<rt>やす</rt></ruby>い。",
+          "romaji": "",
+          "meaning": "This place has good food, of course, and it's cheap too."
+        },
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもはもちろん、<ruby>大人<rt>おとな</rt></ruby>も<ruby>楽<rt>たの</rt></ruby>しめる。",
+          "romaji": "",
+          "meaning": "Children, of course, but adults can enjoy it too."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>英語<rt>えいご</rt></ruby>はもちろん、<ruby>中国語<rt>ちゅうごくご</rt></ruby>も<ruby>話<rt>はな</rt></ruby>せる。",
+          "romaji": "",
+          "meaning": "He speaks English, naturally, and Chinese too."
+        },
+        {
+          "japanese": "<ruby>週末<rt>しゅうまつ</rt></ruby>はもちろん、<ruby>平日<rt>へいじつ</rt></ruby>もこんでいる。",
+          "romaji": "",
+          "meaning": "It's crowded on weekdays, let alone weekends."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Not to mention: 〜はもとより",
+      "pattern": "N + はもとより、〜も",
+      "explanation": "Formal and written: notices, speeches, articles.",
+      "examples": [
+        {
+          "japanese": "<ruby>日本<rt>にほん</rt></ruby>はもとより、<ruby>海外<rt>かいがい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>がある。",
+          "romaji": "",
+          "meaning": "It's popular abroad, not to mention in Japan."
+        },
+        {
+          "japanese": "<ruby>国内<rt>こくない</rt></ruby>はもとより、<ruby>世界中<rt>せかいじゅう</rt></ruby>から<ruby>客<rt>きゃく</rt></ruby>が<ruby>来<rt>く</rt></ruby>る。",
+          "romaji": "",
+          "meaning": "Visitors come from all over the world, not just within the country."
+        },
+        {
+          "japanese": "この<ruby>村<rt>むら</rt></ruby>は<ruby>竹<rt>たけ</rt></ruby>のせいひんはもとより、<ruby>貝<rt>かい</rt></ruby>の<ruby>細工<rt>さいく</rt></ruby>でも<ruby>有名<rt>ゆうめい</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "This village is famous for shell crafts, not to mention bamboo goods."
+        },
+        {
+          "japanese": "<ruby>石油<rt>せきゆ</rt></ruby>はもとより、<ruby>水<rt>みず</rt></ruby>まで<ruby>足<rt>た</rt></ruby>りなくなった。",
+          "romaji": "",
+          "meaning": "We ran short of water, let alone oil."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>竹<rt>たけ</rt></ruby>で<ruby>小<rt>ちい</rt></ruby>さなはこを<ruby>作<rt>つく</rt></ruby>った。",
+      "I made a little box out of bamboo."
+    ],
+    [
+      "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>毛糸<rt>けいと</rt></ruby>でぼうしをあんでくれた。",
+      "My grandmother knitted me a hat from wool."
+    ],
+    [
+      "じどうはんばいきに<ruby>十円玉<rt>じゅうえんだま</rt></ruby>を<ruby>入<rt>い</rt></ruby>れた。",
+      "I put a ten-yen coin into the vending machine."
+    ],
+    [
+      "<ruby>先生<rt>せんせい</rt></ruby>が<ruby>黒板<rt>こくばん</rt></ruby>に<ruby>漢字<rt>かんじ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いた。",
+      "The teacher wrote kanji on the blackboard."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "このお<ruby>祭<rt>まつ</rt></ruby>り、<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いね。",
+      "ゆき",
+      "<ruby>地元<rt>じもと</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>はもちろん、<ruby>外国<rt>がいこく</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>も<ruby>来<rt>く</rt></ruby>るからね。"
+    ],
+    [
+      "アナ",
+      "この<ruby>村<rt>むら</rt></ruby>は<ruby>何<rt>なに</rt></ruby>で<ruby>有名<rt>ゆうめい</rt></ruby>ですか。",
+      "たなか",
+      "<ruby>竹<rt>たけ</rt></ruby>のせいひんはもとより、きれいな<ruby>貝<rt>かい</rt></ruby>の<ruby>細工<rt>さいく</rt></ruby>でも<ruby>知<rt>し</rt></ruby>られています。"
+    ],
+    [
+      "マイ",
+      "<ruby>海<rt>うみ</rt></ruby>で<ruby>何<rt>なに</rt></ruby>を<ruby>拾<rt>ひろ</rt></ruby>ったの？",
+      "リー",
+      "<ruby>貝<rt>かい</rt></ruby>はもちろん、まるい<ruby>石<rt>いし</rt></ruby>もたくさん<ruby>拾<rt>ひろ</rt></ruby>ったよ。"
+    ],
+    [
+      "けん",
+      "<ruby>糸<rt>いと</rt></ruby>とはり、ある？",
+      "ゆき",
+      "あるよ。ボタンが<ruby>取<rt>と</rt></ruby>れたの？"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "竹",
+      "onyomi": [
+        "チク"
+      ],
+      "kunyomi": [
+        "たけ"
+      ],
+      "meaning_en": "bamboo",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "竹",
+          "reading": "たけ",
+          "en": "bamboo"
+        },
+        {
+          "word": "竹の子",
+          "reading": "たけのこ",
+          "en": "bamboo shoot"
+        }
+      ],
+      "mnemonic": "Two bamboo stalks with leaves."
+    },
+    {
+      "char": "糸",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "いと"
+      ],
+      "meaning_en": "thread",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "糸",
+          "reading": "いと",
+          "en": "thread"
+        },
+        {
+          "word": "毛糸",
+          "reading": "けいと",
+          "en": "wool"
+        }
+      ],
+      "mnemonic": "Twisted silk hanging down."
+    },
+    {
+      "char": "石",
+      "onyomi": [
+        "セキ",
+        "シャク",
+        "コク"
+      ],
+      "kunyomi": [
+        "いし"
+      ],
+      "meaning_en": "stone",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "石",
+          "reading": "いし",
+          "en": "stone"
+        },
+        {
+          "word": "石油",
+          "reading": "せきゆ",
+          "en": "oil"
+        }
+      ],
+      "mnemonic": "A rock (口) under a cliff (厂)."
+    },
+    {
+      "char": "玉",
+      "onyomi": [
+        "ギョク"
+      ],
+      "kunyomi": [
+        "たま",
+        "たま-",
+        "-だま"
+      ],
+      "meaning_en": "ball, jewel",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "玉",
+          "reading": "たま",
+          "en": "ball"
+        },
+        {
+          "word": "十円玉",
+          "reading": "じゅうえんだま",
+          "en": "ten-yen coin"
+        }
+      ],
+      "mnemonic": "A king (王) with a jewel by his side."
+    },
+    {
+      "char": "貝",
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "かい"
+      ],
+      "meaning_en": "shell",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "貝",
+          "reading": "かい",
+          "en": "shell"
+        },
+        {
+          "word": "貝がら",
+          "reading": "かいがら",
+          "en": "seashell"
+        }
+      ],
+      "mnemonic": "An open shell, once used as money."
+    },
+    {
+      "char": "板",
+      "onyomi": [
+        "ハン",
+        "バン"
+      ],
+      "kunyomi": [
+        "いた"
+      ],
+      "meaning_en": "board",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "板",
+          "reading": "いた",
+          "en": "board"
+        },
+        {
+          "word": "黒板",
+          "reading": "こくばん",
+          "en": "blackboard"
+        }
+      ],
+      "mnemonic": "Wood (木) bent back (反) into flat planks."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: この<ruby>店<rt>みせ</rt></ruby>は<ruby>味<rt>あじ</rt></ruby>は＿＿、<ruby>値段<rt>ねだん</rt></ruby>も<ruby>安<rt>やす</rt></ruby>い。",
+      "options": [
+        "もちろん",
+        "<ruby>反面<rt>はんめん</rt></ruby>",
+        "くせに",
+        "ものの"
+      ],
+      "correct": "もちろん",
+      "explanation": "Of course: はもちろん."
+    },
+    {
+      "prompt": "Complete: <ruby>日本<rt>にほん</rt></ruby>は＿＿、<ruby>海外<rt>かいがい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>がある。",
+      "options": [
+        "<ruby>反<rt>はん</rt></ruby>して",
+        "もとより",
+        "しても",
+        "くせに"
+      ],
+      "correct": "もとより",
+      "explanation": "Not to mention (formal): はもとより."
+    },
+    {
+      "prompt": "Which particle usually follows the second part?",
+      "options": [
+        "を",
+        "で",
+        "も",
+        "が"
+      ],
+      "correct": "も",
+      "explanation": "はもちろん / はもとより、〜も."
+    },
+    {
+      "prompt": "Which word means \"blackboard\"?",
+      "options": [
+        "<ruby>板<rt>いた</rt></ruby>",
+        "<ruby>石油<rt>せきゆ</rt></ruby>",
+        "<ruby>毛糸<rt>けいと</rt></ruby>",
+        "<ruby>黒板<rt>こくばん</rt></ruby>"
+      ],
+      "correct": "<ruby>黒板<rt>こくばん</rt></ruby>",
+      "explanation": "<ruby>黒板<rt>こくばん</rt></ruby>: blackboard."
+    },
+    {
+      "prompt": "How is 十円玉⁠ read?",
+      "options": [
+        "じゅうえんだま",
+        "じゅうえんたま",
+        "とえんだま",
+        "じゅうえんぎょく"
+      ],
+      "correct": "じゅうえんだま",
+      "explanation": "十円玉⁠ is read じゅうえんだま."
+    },
+    {
+      "prompt": "Review (lesson 3): complete <ruby>予想<rt>よそう</rt></ruby>に＿＿、<ruby>試合<rt>しあい</rt></ruby>に<ruby>負<rt>ま</rt></ruby>けた。",
+      "options": [
+        "もちろん",
+        "<ruby>反<rt>はん</rt></ruby>して",
+        "もとより",
+        "しても"
+      ],
+      "correct": "<ruby>反<rt>はん</rt></ruby>して",
+      "explanation": "Contrary to: に<ruby>反<rt>はん</rt></ruby>して."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>は<ruby>英語<rt>えいご</rt></ruby>はもちろん、<ruby>中国語<rt>ちゅうごくご</rt></ruby>も<ruby>話<rt>はな</rt></ruby>せる。",
+      "options": [
+        "He only speaks Chinese.",
+        "He can't speak English.",
+        "He speaks English, of course, and Chinese too.",
+        "He is learning English from Chinese."
+      ],
+      "correct": "He speaks English, of course, and Chinese too.",
+      "explanation": "はもちろん: of course, and also."
+    },
+    {
+      "prompt": "Which word means \"oil, petroleum\"?",
+      "options": [
+        "<ruby>石<rt>いし</rt></ruby>",
+        "<ruby>貝<rt>かい</rt></ruby>",
+        "<ruby>竹<rt>たけ</rt></ruby>",
+        "<ruby>石油<rt>せきゆ</rt></ruby>"
+      ],
+      "correct": "<ruby>石油<rt>せきゆ</rt></ruby>",
+      "explanation": "<ruby>石油<rt>せきゆ</rt></ruby>: oil."
+    },
+    {
+      "prompt": "Read: <ruby>国内<rt>こくない</rt></ruby>はもとより、<ruby>世界中<rt>せかいじゅう</rt></ruby>から<ruby>客<rt>きゃく</rt></ruby>が<ruby>来<rt>く</rt></ruby>る。",
+      "options": [
+        "Visitors come from all over the world, not just at home.",
+        "Only local visitors come.",
+        "Nobody comes from abroad.",
+        "The world has no visitors."
+      ],
+      "correct": "Visitors come from all over the world, not just at home.",
+      "explanation": "はもとより: not to mention."
+    },
+    {
+      "prompt": "Read: <ruby>祖母<rt>そぼ</rt></ruby>は<ruby>毛糸<rt>けいと</rt></ruby>でぼうしをあんでくれた。",
+      "options": [
+        "Grandmother bought me a hat.",
+        "Grandmother knitted me a wool hat.",
+        "Grandmother lost her hat.",
+        "Grandmother made a bamboo hat."
+      ],
+      "correct": "Grandmother knitted me a wool hat.",
+      "explanation": "<ruby>毛糸<rt>けいと</rt></ruby>: wool."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-7-other-side"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

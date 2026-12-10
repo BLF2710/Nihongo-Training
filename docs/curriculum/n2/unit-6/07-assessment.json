@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n2-unit-6-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "gachi",
+      "prompt": "Complete: <ruby>人<rt>ひと</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は<ruby>忘<rt>わす</rt></ruby>れ＿＿だ。",
+      "options": [
+        "ほど",
+        "がち",
+        "わり",
+        "ぎみ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tend to: V-stem + がちだ."
+    },
+    {
+      "id": "keikou",
+      "prompt": "Read: <ruby>若者<rt>わかもの</rt></ruby>は<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>まないけいこうがある。",
+      "options": [
+        "Young people read newspapers a lot.",
+        "Newspapers are written for young people.",
+        "Young people never see newspapers.",
+        "Young people tend not to read newspapers."
+      ],
+      "correctIndex": 3,
+      "explanation": "けいこうがある: there is a tendency."
+    },
+    {
+      "id": "osore",
+      "prompt": "Complete: <ruby>台風<rt>たいふう</rt></ruby>が<ruby>上陸<rt>じょうりく</rt></ruby>する＿＿がある。",
+      "options": [
+        "おそれ",
+        "がち",
+        "けいこう",
+        "かねない"
+      ],
+      "correctIndex": 0,
+      "explanation": "Formal risk: おそれがある."
+    },
+    {
+      "id": "kanenai",
+      "prompt": "What does <ruby>忘<rt>わす</rt></ruby>れかねない mean?",
+      "options": [
+        "will never forget",
+        "can't forget",
+        "might well forget",
+        "tends to remember"
+      ],
+      "correctIndex": 2,
+      "explanation": "かねない looks negative but means \"might\"."
+    },
+    {
+      "id": "kaneru",
+      "prompt": "Complete: その<ruby>質問<rt>しつもん</rt></ruby>にはお<ruby>答<rt>こた</rt></ruby>えし＿＿。",
+      "options": [
+        "かねません",
+        "がちです",
+        "おそれです",
+        "かねます"
+      ],
+      "correctIndex": 3,
+      "explanation": "Polite refusal: V-stem + かねます."
+    },
+    {
+      "id": "kaneru-vs-kanenai",
+      "prompt": "Which means \"we cannot\" (polite)?",
+      "options": [
+        "お<ruby>受<rt>う</rt></ruby>けしかねません",
+        "お<ruby>受<rt>う</rt></ruby>けしかねます",
+        "お<ruby>受<rt>う</rt></ruby>けしがちです",
+        "お<ruby>受<rt>う</rt></ruby>けするおそれがあります"
+      ],
+      "correctIndex": 1,
+      "explanation": "かねる = cannot; かねない = might."
+    },
+    {
+      "id": "you-ga-nai",
+      "prompt": "Complete: れんらくさきが<ruby>分<rt>わ</rt></ruby>からないので、れんらくのし＿＿。",
+      "options": [
+        "ようがない",
+        "かねない",
+        "がちだ",
+        "おそれがある"
+      ],
+      "correctIndex": 0,
+      "explanation": "No way to: しようがない."
+    },
+    {
+      "id": "zaru-wo-enai",
+      "prompt": "Complete: <ruby>雨<rt>あめ</rt></ruby>がひどいので、<ruby>中止<rt>ちゅうし</rt></ruby>せ＿＿。",
+      "options": [
+        "かねない",
+        "ようがない",
+        "ざるを<ruby>得<rt>え</rt></ruby>ない",
+        "がちだ"
+      ],
+      "correctIndex": 2,
+      "explanation": "No choice but to: せざるを<ruby>得<rt>え</rt></ruby>ない."
+    },
+    {
+      "id": "zaru-form",
+      "prompt": "What is the ざるを<ruby>得<rt>え</rt></ruby>ない form of する?",
+      "options": [
+        "しざるを<ruby>得<rt>え</rt></ruby>ない",
+        "せざるを<ruby>得<rt>え</rt></ruby>ない",
+        "さざるを<ruby>得<rt>え</rt></ruby>ない",
+        "するざるを<ruby>得<rt>え</rt></ruby>ない"
+      ],
+      "correctIndex": 1,
+      "explanation": "する → せざるを<ruby>得<rt>え</rt></ruby>ない."
+    },
+    {
+      "id": "hoka-nai",
+      "prompt": "Complete: <ruby>電車<rt>でんしゃ</rt></ruby>がないから、<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>る＿＿。",
+      "options": [
+        "かねる",
+        "おそれがある",
+        "がちだ",
+        "ほかない"
+      ],
+      "correctIndex": 3,
+      "explanation": "All I can do: V-る ほかない."
+    },
+    {
+      "id": "n-bakari",
+      "prompt": "Complete: <ruby>彼女<rt>かのじょ</rt></ruby>はなき<ruby>出<rt>だ</rt></ruby>さん＿＿の<ruby>顔<rt>かお</rt></ruby>をしていた。",
+      "options": [
+        "ほか",
+        "がち",
+        "ばかり",
+        "おそれ"
+      ],
+      "correctIndex": 2,
+      "explanation": "As if about to: んばかりの."
+    },
+    {
+      "id": "n-bakari-form",
+      "prompt": "What is the んばかり form of <ruby>言<rt>い</rt></ruby>う?",
+      "options": [
+        "<ruby>言<rt>い</rt></ruby>わんばかり",
+        "<ruby>言<rt>い</rt></ruby>いんばかり",
+        "<ruby>言<rt>い</rt></ruby>うんばかり",
+        "<ruby>言<rt>い</rt></ruby>えんばかり"
+      ],
+      "correctIndex": 0,
+      "explanation": "V-ない stem + んばかり."
+    },
+    {
+      "id": "ka-no-you",
+      "prompt": "Read: まるで<ruby>夏<rt>なつ</rt></ruby>が<ruby>来<rt>き</rt></ruby>たかのような<ruby>暑<rt>あつ</rt></ruby>さだ。",
+      "options": [
+        "Summer has come early.",
+        "Summer isn't hot this year.",
+        "It's cold for summer.",
+        "It's as hot as if summer had come."
+      ],
+      "correctIndex": 3,
+      "explanation": "かのような: as if."
+    },
+    {
+      "id": "vocab-yudan",
+      "prompt": "Which word means \"carelessness\"?",
+      "options": [
+        "<ruby>灯油<rt>とうゆ</rt></ruby>",
+        "<ruby>油断<rt>ゆだん</rt></ruby>",
+        "<ruby>照明<rt>しょうめい</rt></ruby>",
+        "<ruby>木炭<rt>もくたん</rt></ruby>"
+      ],
+      "correctIndex": 1,
+      "explanation": "<ruby>油断<rt>ゆだん</rt></ruby>: letting your guard down."
+    },
+    {
+      "id": "kanji-nyuuyoku",
+      "prompt": "How is 入浴⁠ read?",
+      "options": [
+        "いりよく",
+        "にゅうよう",
+        "にゅうよく",
+        "はいよく"
+      ],
+      "correctIndex": 2,
+      "explanation": "入浴⁠ is read にゅうよく."
+    }
+  ]
+}

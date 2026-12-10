@@ -1,0 +1,552 @@
+{
+  "id": "japanese-n1-unit-2-unbearable",
+  "slug": "n1-unit-2-unbearable",
+  "unit": "Japanese N1 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "Too Painful to Watch",
+  "title_jp": "〜に たえない",
+  "objectives": [
+    "I can say something is too painful to watch or hear.",
+    "Say \"too … to bear\" with V-る + にたえない",
+    "Express deep feeling with N にたえない, and \"worth\" with にたえる",
+    "Talk about love, hatred, worry, tears, cries, comfort and patients"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>恋人<rt>こいびと</rt></ruby>",
+      "",
+      "boyfriend, girlfriend"
+    ],
+    [
+      "<ruby>恋愛<rt>れんあい</rt></ruby>",
+      "",
+      "romance, love"
+    ],
+    [
+      "<ruby>憎<rt>にく</rt></ruby>む",
+      "",
+      "to hate"
+    ],
+    [
+      "<ruby>悩<rt>なや</rt></ruby>む",
+      "",
+      "to worry, be troubled"
+    ],
+    [
+      "<ruby>悩<rt>なや</rt></ruby>み",
+      "",
+      "worry, trouble"
+    ],
+    [
+      "<ruby>涙<rt>なみだ</rt></ruby>",
+      "",
+      "tears"
+    ],
+    [
+      "<ruby>泣<rt>な</rt></ruby>き<ruby>声<rt>ごえ</rt></ruby>",
+      "",
+      "crying voice"
+    ],
+    [
+      "<ruby>叫<rt>さけ</rt></ruby>ぶ",
+      "",
+      "to shout"
+    ],
+    [
+      "<ruby>快適<rt>かいてき</rt></ruby>",
+      "",
+      "comfortable"
+    ],
+    [
+      "<ruby>患者<rt>かんじゃ</rt></ruby>",
+      "",
+      "patient"
+    ],
+    [
+      "〜にたえない",
+      "",
+      "too … to bear; deeply (felt)"
+    ],
+    [
+      "〜にたえる",
+      "",
+      "worth, able to bear"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "恋人",
+      "word_reading": "こいびと"
+    },
+    {
+      "word_japanese": "恋愛",
+      "word_reading": "れんあい"
+    },
+    {
+      "word_japanese": "憎む",
+      "word_reading": "にくむ"
+    },
+    {
+      "word_japanese": "悩む",
+      "word_reading": "なやむ"
+    },
+    {
+      "word_japanese": "悩み",
+      "word_reading": "なやみ"
+    },
+    {
+      "word_japanese": "涙",
+      "word_reading": "なみだ"
+    },
+    {
+      "word_japanese": "泣き声",
+      "word_reading": "なきごえ"
+    },
+    {
+      "word_japanese": "叫ぶ",
+      "word_reading": "さけぶ"
+    },
+    {
+      "word_japanese": "快適",
+      "word_reading": "かいてき"
+    },
+    {
+      "word_japanese": "患者",
+      "word_reading": "かんじゃ"
+    }
+  ],
+  "concept": {
+    "title": "Too painful to bear",
+    "text": "V-る (<ruby>見<rt>み</rt></ruby>る, <ruby>聞<rt>き</rt></ruby>く, <ruby>読<rt>よ</rt></ruby>む) + にたえない says something is so bad you can't bear to watch, hear or read it:\nその<ruby>事故<rt>じこ</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>は<ruby>見<rt>み</rt></ruby>るにたえない。\n\nN (<ruby>感謝<rt>かんしゃ</rt></ruby>, <ruby>喜<rt>よろこ</rt></ruby>び, <ruby>悲<rt>かな</rt></ruby>しみ) + にたえない is formal for a feeling too deep to hold in:\n<ruby>皆様<rt>みなさま</rt></ruby>のご<ruby>協力<rt>きょうりょく</rt></ruby>に、<ruby>感謝<rt>かんしゃ</rt></ruby>にたえません。\n\nV-る + にたえる means the opposite: worth doing: <ruby>大人<rt>おとな</rt></ruby>のかんしょうにたえる<ruby>作品<rt>さくひん</rt></ruby>.",
+    "examples": [
+      "<ruby>彼<rt>かれ</rt></ruby>の<ruby>悪口<rt>わるぐち</rt></ruby>は<ruby>聞<rt>き</rt></ruby>くにたえない。",
+      "この<ruby>本<rt>ほん</rt></ruby>は<ruby>大人<rt>おとな</rt></ruby>が<ruby>読<rt>よ</rt></ruby>むにたえる<ruby>内容<rt>ないよう</rt></ruby>だ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Too … to bear: 〜にたえない",
+      "pattern": "V-る (<ruby>見<rt>み</rt></ruby>る / <ruby>聞<rt>き</rt></ruby>く / <ruby>読<rt>よ</rt></ruby>む) + にたえない; N + にたえない",
+      "explanation": "With verbs: unbearable. With feeling nouns: deeply felt (formal).",
+      "examples": [
+        {
+          "japanese": "その<ruby>事故<rt>じこ</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>は<ruby>見<rt>み</rt></ruby>るにたえない。",
+          "romaji": "",
+          "meaning": "The photos of that accident are too painful to look at."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>悪口<rt>わるぐち</rt></ruby>は<ruby>聞<rt>き</rt></ruby>くにたえない。",
+          "romaji": "",
+          "meaning": "His insults are unbearable to listen to."
+        },
+        {
+          "japanese": "<ruby>皆様<rt>みなさま</rt></ruby>のご<ruby>協力<rt>きょうりょく</rt></ruby>に、<ruby>感謝<rt>かんしゃ</rt></ruby>にたえません。",
+          "romaji": "",
+          "meaning": "I am deeply grateful for your cooperation."
+        },
+        {
+          "japanese": "<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>苦<rt>くる</rt></ruby>しむすがたは、<ruby>見<rt>み</rt></ruby>るにたえなかった。",
+          "romaji": "",
+          "meaning": "I couldn't bear to see the patient suffering."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Worth, able to bear: 〜にたえる",
+      "pattern": "V-る / N + にたえる",
+      "explanation": "Good enough to stand up to something.",
+      "examples": [
+        {
+          "japanese": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>大人<rt>おとな</rt></ruby>が<ruby>読<rt>よ</rt></ruby>むにたえる<ruby>内容<rt>ないよう</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "This book is worth reading even for adults."
+        },
+        {
+          "japanese": "この<ruby>橋<rt>はし</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きなじしんにたえるように<ruby>作<rt>つく</rt></ruby>られている。",
+          "romaji": "",
+          "meaning": "This bridge is built to withstand a big earthquake."
+        },
+        {
+          "japanese": "プロのひひょうにたえる<ruby>作品<rt>さくひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りたい。",
+          "romaji": "",
+          "meaning": "I want to make work that can stand up to professional criticism."
+        },
+        {
+          "japanese": "<ruby>長<rt>なが</rt></ruby>い<ruby>旅<rt>たび</rt></ruby>にたえるじょうぶなかばんだ。",
+          "romaji": "",
+          "meaning": "It's a sturdy bag that can stand a long journey."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>恋人<rt>こいびと</rt></ruby>と<ruby>別<rt>わか</rt></ruby>れて、<ruby>一晩<rt>ひとばん</rt></ruby><ruby>中<rt>じゅう</rt></ruby><ruby>涙<rt>なみだ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まらなかった。",
+      "After breaking up with my partner, my tears wouldn't stop all night."
+    ],
+    [
+      "<ruby>仕事<rt>しごと</rt></ruby>のことで<ruby>悩<rt>なや</rt></ruby>んでいる。",
+      "I'm troubled about work."
+    ],
+    [
+      "<ruby>夜中<rt>よなか</rt></ruby>に<ruby>赤<rt>あか</rt></ruby>ちゃんの<ruby>泣<rt>な</rt></ruby>き<ruby>声<rt>ごえ</rt></ruby>が<ruby>聞<rt>き</rt></ruby>こえた。",
+      "I heard a baby crying in the night."
+    ],
+    [
+      "この<ruby>病院<rt>びょういん</rt></ruby>は<ruby>患者<rt>かんじゃ</rt></ruby>にとって<ruby>快適<rt>かいてき</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>だ。",
+      "This hospital is a comfortable place for patients."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>昨日<rt>きのう</rt></ruby>のドラマ、<ruby>見<rt>み</rt></ruby>た？",
+      "ゆき",
+      "<ruby>最後<rt>さいご</rt></ruby>の<ruby>場面<rt>ばめん</rt></ruby>がつらすぎて、<ruby>見<rt>み</rt></ruby>るにたえなかったよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>何<rt>なに</rt></ruby>か<ruby>悩<rt>なや</rt></ruby>みがあるんですか。",
+      "マイ",
+      "<ruby>実<rt>じつ</rt></ruby>は、<ruby>恋愛<rt>れんあい</rt></ruby>のことでちょっと…。"
+    ],
+    [
+      "<ruby>受賞者<rt>じゅしょうしゃ</rt></ruby>",
+      "<ruby>皆様<rt>みなさま</rt></ruby>のおうえんに、<ruby>感謝<rt>かんしゃ</rt></ruby>にたえません。",
+      "しかい",
+      "おめでとうございます。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "恋",
+      "onyomi": [
+        "レン"
+      ],
+      "kunyomi": [
+        "こ.う",
+        "こい",
+        "こい.しい"
+      ],
+      "meaning_en": "love, romance",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "恋人",
+          "reading": "こいびと",
+          "en": "partner"
+        },
+        {
+          "word": "恋愛",
+          "reading": "れんあい",
+          "en": "romance"
+        }
+      ],
+      "mnemonic": "A heart (心) that changes (亦) when in love."
+    },
+    {
+      "char": "憎",
+      "onyomi": [
+        "ゾウ"
+      ],
+      "kunyomi": [
+        "にく.む",
+        "にく.い",
+        "にく.らしい",
+        "にく.しみ"
+      ],
+      "meaning_en": "hate",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "憎む",
+          "reading": "にくむ",
+          "en": "to hate"
+        },
+        {
+          "word": "憎い",
+          "reading": "にくい",
+          "en": "hateful"
+        }
+      ],
+      "mnemonic": "A heart (忄) that piles up (曽) grudges."
+    },
+    {
+      "char": "悩",
+      "onyomi": [
+        "ノウ"
+      ],
+      "kunyomi": [
+        "なや.む",
+        "なや.ます",
+        "なや.ましい",
+        "なやみ"
+      ],
+      "meaning_en": "worry",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "悩む",
+          "reading": "なやむ",
+          "en": "to worry"
+        },
+        {
+          "word": "悩み",
+          "reading": "なやみ",
+          "en": "worry"
+        }
+      ],
+      "mnemonic": "A heart (忄) troubled in the head (脳 without flesh)."
+    },
+    {
+      "char": "涙",
+      "onyomi": [
+        "ルイ",
+        "レイ"
+      ],
+      "kunyomi": [
+        "なみだ"
+      ],
+      "meaning_en": "tears",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "涙",
+          "reading": "なみだ",
+          "en": "tears"
+        },
+        {
+          "word": "感涙",
+          "reading": "かんるい",
+          "en": "tears of emotion"
+        }
+      ],
+      "mnemonic": "Water (氵) from behind the door (戸) of the eyes."
+    },
+    {
+      "char": "泣",
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "な.く"
+      ],
+      "meaning_en": "cry",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "泣く",
+          "reading": "なく",
+          "en": "to cry"
+        },
+        {
+          "word": "泣き声",
+          "reading": "なきごえ",
+          "en": "crying voice"
+        }
+      ],
+      "mnemonic": "Water (氵) falling from someone standing (立)."
+    },
+    {
+      "char": "叫",
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "さけ.ぶ"
+      ],
+      "meaning_en": "shout",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "叫ぶ",
+          "reading": "さけぶ",
+          "en": "to shout"
+        },
+        {
+          "word": "叫び声",
+          "reading": "さけびごえ",
+          "en": "scream"
+        }
+      ],
+      "mnemonic": "A mouth (口) twisted in a cry."
+    },
+    {
+      "char": "快",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "こころよ.い"
+      ],
+      "meaning_en": "pleasant",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "快適",
+          "reading": "かいてき",
+          "en": "comfortable"
+        },
+        {
+          "word": "快晴",
+          "reading": "かいせい",
+          "en": "clear weather"
+        }
+      ],
+      "mnemonic": "A heart (忄) set free (夬)."
+    },
+    {
+      "char": "患",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "わずら.う"
+      ],
+      "meaning_en": "suffer, illness",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "患者",
+          "reading": "かんじゃ",
+          "en": "patient"
+        },
+        {
+          "word": "急患",
+          "reading": "きゅうかん",
+          "en": "emergency patient"
+        }
+      ],
+      "mnemonic": "A heart (心) pierced by worry (串)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: その<ruby>事故<rt>じこ</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>は<ruby>見<rt>み</rt></ruby>るに＿＿。",
+      "options": [
+        "<ruby>極<rt>きわ</rt></ruby>まりない",
+        "いたる",
+        "<ruby>限<rt>かぎ</rt></ruby>る",
+        "たえない"
+      ],
+      "correct": "たえない",
+      "explanation": "Unbearable to see: <ruby>見<rt>み</rt></ruby>るにたえない."
+    },
+    {
+      "prompt": "Complete: <ruby>皆様<rt>みなさま</rt></ruby>のご<ruby>協力<rt>きょうりょく</rt></ruby>に、<ruby>感謝<rt>かんしゃ</rt></ruby>に＿＿。",
+      "options": [
+        "たえません",
+        "いたりません",
+        "<ruby>極<rt>きわ</rt></ruby>まりません",
+        "<ruby>限<rt>かぎ</rt></ruby>りません"
+      ],
+      "correct": "たえません",
+      "explanation": "Deeply grateful: <ruby>感謝<rt>かんしゃ</rt></ruby>にたえない."
+    },
+    {
+      "prompt": "What does <ruby>読<rt>よ</rt></ruby>むにたえる mean?",
+      "options": [
+        "too painful to read",
+        "worth reading",
+        "impossible to read",
+        "already read"
+      ],
+      "correct": "worth reading",
+      "explanation": "にたえる: worth."
+    },
+    {
+      "prompt": "Which word means \"patient\"?",
+      "options": [
+        "<ruby>恋人<rt>こいびと</rt></ruby>",
+        "<ruby>恩人<rt>おんじん</rt></ruby>",
+        "<ruby>患者<rt>かんじゃ</rt></ruby>",
+        "<ruby>快適<rt>かいてき</rt></ruby>"
+      ],
+      "correct": "<ruby>患者<rt>かんじゃ</rt></ruby>",
+      "explanation": "<ruby>患者<rt>かんじゃ</rt></ruby>: patient."
+    },
+    {
+      "prompt": "How is 恋愛⁠ read?",
+      "options": [
+        "こいあい",
+        "れんかい",
+        "こいびと",
+        "れんあい"
+      ],
+      "correct": "れんあい",
+      "explanation": "恋愛⁠ is read れんあい."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>光栄<rt>こうえい</rt></ruby>の＿＿です。",
+      "options": [
+        "いたり",
+        "たえ",
+        "<ruby>極<rt>きわ</rt></ruby>まり",
+        "<ruby>限<rt>かぎ</rt></ruby>り"
+      ],
+      "correct": "いたり",
+      "explanation": "The height of: のいたり."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>の<ruby>悪口<rt>わるぐち</rt></ruby>は<ruby>聞<rt>き</rt></ruby>くにたえない。",
+      "options": [
+        "His jokes are worth hearing.",
+        "His insults are unbearable to hear.",
+        "I can't hear him well.",
+        "He never says anything bad."
+      ],
+      "correct": "His insults are unbearable to hear.",
+      "explanation": "<ruby>聞<rt>き</rt></ruby>くにたえない: unbearable to hear."
+    },
+    {
+      "prompt": "Which word means \"to shout\"?",
+      "options": [
+        "<ruby>悩<rt>なや</rt></ruby>む",
+        "<ruby>憎<rt>にく</rt></ruby>む",
+        "<ruby>叫<rt>さけ</rt></ruby>ぶ",
+        "<ruby>泣<rt>な</rt></ruby>く"
+      ],
+      "correct": "<ruby>叫<rt>さけ</rt></ruby>ぶ",
+      "explanation": "<ruby>叫<rt>さけ</rt></ruby>ぶ: to shout."
+    },
+    {
+      "prompt": "Read: この<ruby>橋<rt>はし</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きなじしんにたえるように<ruby>作<rt>つく</rt></ruby>られている。",
+      "options": [
+        "The bridge fell in an earthquake.",
+        "The bridge is too weak for earthquakes.",
+        "The bridge was built after an earthquake.",
+        "The bridge is built to withstand a big earthquake."
+      ],
+      "correct": "The bridge is built to withstand a big earthquake.",
+      "explanation": "にたえる: able to bear."
+    },
+    {
+      "prompt": "Read: <ruby>仕事<rt>しごと</rt></ruby>のことで<ruby>悩<rt>なや</rt></ruby>んでいる。",
+      "options": [
+        "I'm troubled about work.",
+        "I'm happy at work.",
+        "I quit my job.",
+        "Work is going smoothly."
+      ],
+      "correct": "I'm troubled about work.",
+      "explanation": "<ruby>悩<rt>なや</rt></ruby>む: to worry."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-2-height-of"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

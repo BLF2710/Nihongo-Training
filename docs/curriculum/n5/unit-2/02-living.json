@@ -1,0 +1,370 @@
+{
+  "id": "japanese-n5-unit-2-living",
+  "slug": "n5-unit-2-living",
+  "unit": "Japanese N5 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Where I Live",
+  "title_jp": "どこに すんでいますか",
+  "objectives": [
+    "I can say where I live and ask where someone lives.",
+    "Say where you live with に すんでいます",
+    "Connect places with の"
+  ],
+  "vocabulary": [
+    [
+      "すんでいます",
+      "sunde imasu",
+      "live / be living"
+    ],
+    [
+      "いえ",
+      "ie",
+      "house / home"
+    ],
+    [
+      "まち",
+      "machi",
+      "town"
+    ],
+    [
+      "とうきょう",
+      "Toukyou",
+      "Tokyo"
+    ],
+    [
+      "おおさか",
+      "Oosaka",
+      "Osaka"
+    ],
+    [
+      "にほん",
+      "Nihon",
+      "Japan"
+    ],
+    [
+      "ベトナム",
+      "Betonamu",
+      "Vietnam"
+    ],
+    [
+      "アパート",
+      "apaato",
+      "apartment / flat"
+    ],
+    [
+      "きょうと",
+      "Kyouto",
+      "Kyoto"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "日本",
+      "word_reading": "にほん"
+    }
+  ],
+  "concept": {
+    "title": "Where you live now",
+    "text": "Put に after the place where you live, then すんでいます. Learn すんでいます as one expression for now.\n\nThis is different from から きました, which says where you came from. の links two nouns: にほんの まち is a town in Japan.",
+    "examples": [
+      "とうきょうに すんでいます。— I live in Tokyo.",
+      "どこに すんでいますか。— Where do you live?",
+      "にほんの まち — a town in Japan"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Say where you live",
+      "pattern": "Place に すんでいます。",
+      "explanation": "Put に after the place where you live. This says where you live now, not where you came from. Ask with どこに すんでいますか.",
+      "examples": [
+        {
+          "japanese": "わたしは おおさかに すんでいます。",
+          "romaji": "Watashi wa Oosaka ni sunde imasu.",
+          "meaning": "I live in Osaka."
+        },
+        {
+          "japanese": "どこに すんでいますか。",
+          "romaji": "Doko ni sunde imasu ka.",
+          "meaning": "Where do you live?"
+        },
+        {
+          "japanese": "かぞくは ベトナムに すんでいます。",
+          "romaji": "Kazoku wa Betonamu ni sunde imasu.",
+          "meaning": "My family lives in Vietnam."
+        },
+        {
+          "japanese": "アパートに すんでいます。",
+          "romaji": "Apaato ni sunde imasu.",
+          "meaning": "I live in an apartment."
+        }
+      ],
+      "notes": [
+        "すんでいます comes from すむ (to live); you will learn how it is built later."
+      ]
+    },
+    {
+      "title": "Connect places with の",
+      "pattern": "N1 の N2",
+      "explanation": "の links two nouns. The second noun is the main thing: にほんの まち means a town in Japan. You will use the same の for belongings next.",
+      "examples": [
+        {
+          "japanese": "おおさかは にほんの まちです。",
+          "romaji": "Oosaka wa Nihon no machi desu.",
+          "meaning": "Osaka is a city in Japan."
+        },
+        {
+          "japanese": "きょうとの いえです。",
+          "romaji": "Kyouto no ie desu.",
+          "meaning": "It is a house in Kyoto."
+        },
+        {
+          "japanese": "とうきょうの アパートに すんでいます。",
+          "romaji": "Toukyou no apaato ni sunde imasu.",
+          "meaning": "I live in an apartment in Tokyo."
+        },
+        {
+          "japanese": "ベトナムの まちです。",
+          "romaji": "Betonamu no machi desu.",
+          "meaning": "It is a town in Vietnam."
+        }
+      ],
+      "notes": [
+        "The order matters: まちの にほん would mean the town's Japan."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "わたしは とうきょうに すんでいます。",
+      "I live in Tokyo."
+    ],
+    [
+      "ははは きょうとに すんでいます。",
+      "My mother lives in Kyoto."
+    ],
+    [
+      "わたしの いえは アパートです。",
+      "My home is an apartment."
+    ],
+    [
+      "きょうとは にほんの まちです。",
+      "Kyoto is a city in Japan."
+    ]
+  ],
+  "dialogue": [
+    [
+      "たなか",
+      "どこに すんでいますか。",
+      "アン",
+      "とうきょうに すんでいます。"
+    ],
+    [
+      "たなか",
+      "かぞくは？",
+      "アン",
+      "ベトナムに すんでいます。"
+    ],
+    [
+      "アン",
+      "たなかさんは？",
+      "たなか",
+      "おおさかの アパートに すんでいます。"
+    ],
+    [
+      "マリア",
+      "きょうとは どこですか。",
+      "けん",
+      "にほんの まちです。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "日",
+      "onyomi": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunyomi": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "meaning_en": "day, sun",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "日本",
+          "reading": "にほん",
+          "en": "Japan"
+        },
+        {
+          "word": "毎日",
+          "reading": "まいにち",
+          "en": "every day"
+        }
+      ],
+      "mnemonic": "A window with the sun shining in: a day."
+    },
+    {
+      "char": "本",
+      "onyomi": [
+        "ホン"
+      ],
+      "kunyomi": [
+        "もと"
+      ],
+      "meaning_en": "book; origin",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "本",
+          "reading": "ほん",
+          "en": "book"
+        },
+        {
+          "word": "日本",
+          "reading": "にほん",
+          "en": "Japan"
+        }
+      ],
+      "mnemonic": "A tree (木) with a mark at its root: the origin, and later a book."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Which means town?",
+      "options": [
+        "かぞく",
+        "なまえ",
+        "まち",
+        "はは"
+      ],
+      "correct": "まち",
+      "explanation": "まち means town or city."
+    },
+    {
+      "prompt": "Complete: おおさか ___ すんでいます。",
+      "options": [
+        "を",
+        "か",
+        "と",
+        "に"
+      ],
+      "correct": "に",
+      "explanation": "に marks the place where someone lives."
+    },
+    {
+      "prompt": "Translate: かぞくは ベトナムに すんでいます。",
+      "options": [
+        "My family lives in Vietnam.",
+        "My family came from Vietnam.",
+        "My friend lives in Japan.",
+        "My family is Vietnamese."
+      ],
+      "correct": "My family lives in Vietnam.",
+      "explanation": "すんでいます is where someone lives now."
+    },
+    {
+      "prompt": "Choose: a town in Japan.",
+      "options": [
+        "にほんと まち",
+        "にほんの まち",
+        "にほんか まち",
+        "まちの にほん"
+      ],
+      "correct": "にほんの まち",
+      "explanation": "の links Japan to the main noun まち."
+    },
+    {
+      "prompt": "Ask where someone lives.",
+      "options": [
+        "だれですか。",
+        "なんさいですか。",
+        "どこに すんでいますか。",
+        "なまえは なんですか。"
+      ],
+      "correct": "どこに すんでいますか。",
+      "explanation": "どこに asks in what place."
+    },
+    {
+      "prompt": "What does アパート mean?",
+      "options": [
+        "town",
+        "house in the country",
+        "station",
+        "apartment"
+      ],
+      "correct": "apartment",
+      "explanation": "アパート is an apartment or flat."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which is Tokyo?",
+      "options": [
+        "とうきょう",
+        "おおさか",
+        "ベトナム",
+        "いえ"
+      ],
+      "correct": "とうきょう",
+      "explanation": "とうきょう is Tokyo."
+    },
+    {
+      "prompt": "Read: おおさかに すんでいます。 Where does the speaker live?",
+      "options": [
+        "Tokyo",
+        "Osaka",
+        "Vietnam",
+        "Kyoto"
+      ],
+      "correct": "Osaka",
+      "explanation": "に すんでいます names where someone lives."
+    },
+    {
+      "prompt": "Complete: にほん ___ まちです。 (a town in Japan)",
+      "options": [
+        "か",
+        "を",
+        "の",
+        "です"
+      ],
+      "correct": "の",
+      "explanation": "の connects the place to まち."
+    },
+    {
+      "prompt": "Choose: I live in Vietnam.",
+      "options": [
+        "わたしは ベトナムから きました。",
+        "わたしは ベトナムじんです。",
+        "わたしは ベトナムですか。",
+        "わたしは ベトナムに すんでいます。"
+      ],
+      "correct": "わたしは ベトナムに すんでいます。",
+      "explanation": "Use に すんでいます for where you live."
+    },
+    {
+      "prompt": "Read: わたしは とうきょうに すんでいます。かぞくは ベトナムに すんでいます。 Where does the speaker live?",
+      "options": [
+        "Tokyo",
+        "Vietnam",
+        "Osaka",
+        "The text does not say"
+      ],
+      "correct": "Tokyo",
+      "explanation": "The first sentence is about わたし; the second is about かぞく."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

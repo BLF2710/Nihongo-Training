@@ -1,0 +1,581 @@
+{
+  "id": "japanese-n1-unit-4-as-an-excuse",
+  "slug": "n1-unit-4-as-an-excuse",
+  "unit": "Japanese N1 Unit 4",
+  "unit_number": 4,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "Using It as an Excuse",
+  "title_jp": "〜に かこつけて",
+  "objectives": [
+    "I can say someone used a situation as an excuse.",
+    "Say \"using as an excuse\" with N にかこつけて",
+    "Say \"taking advantage of\" with N をいいことに",
+    "Talk about tax, amounts, money, shares, prices, losses, sales and gifts"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>税金<rt>ぜいきん</rt></ruby>",
+      "",
+      "tax"
+    ],
+    [
+      "<ruby>消費税<rt>しょうひぜい</rt></ruby>",
+      "",
+      "consumption tax"
+    ],
+    [
+      "<ruby>金額<rt>きんがく</rt></ruby>",
+      "",
+      "amount of money"
+    ],
+    [
+      "<ruby>小銭<rt>こぜに</rt></ruby>",
+      "",
+      "small change"
+    ],
+    [
+      "<ruby>株<rt>かぶ</rt></ruby>",
+      "",
+      "shares, stock"
+    ],
+    [
+      "<ruby>価格<rt>かかく</rt></ruby>",
+      "",
+      "price"
+    ],
+    [
+      "<ruby>損<rt>そん</rt></ruby>",
+      "",
+      "loss (+ する)"
+    ],
+    [
+      "<ruby>販売<rt>はんばい</rt></ruby>",
+      "",
+      "sales (+ する)"
+    ],
+    [
+      "<ruby>贈<rt>おく</rt></ruby>る",
+      "",
+      "to give (a gift)"
+    ],
+    [
+      "〜にかこつけて",
+      "",
+      "using as an excuse"
+    ],
+    [
+      "〜をいいことに",
+      "",
+      "taking advantage of"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "税金",
+      "word_reading": "ぜいきん"
+    },
+    {
+      "word_japanese": "消費税",
+      "word_reading": "しょうひぜい"
+    },
+    {
+      "word_japanese": "金額",
+      "word_reading": "きんがく"
+    },
+    {
+      "word_japanese": "小銭",
+      "word_reading": "こぜに"
+    },
+    {
+      "word_japanese": "株",
+      "word_reading": "かぶ"
+    },
+    {
+      "word_japanese": "価格",
+      "word_reading": "かかく"
+    },
+    {
+      "word_japanese": "損",
+      "word_reading": "そん"
+    },
+    {
+      "word_japanese": "販売",
+      "word_reading": "はんばい"
+    },
+    {
+      "word_japanese": "贈る",
+      "word_reading": "おくる"
+    }
+  ],
+  "concept": {
+    "title": "Excuses and advantages",
+    "text": "N にかこつけて says someone used N as an excuse to do what they wanted anyway:\n<ruby>出張<rt>しゅっちょう</rt></ruby>にかこつけて、<ruby>京都<rt>きょうと</rt></ruby>を<ruby>観光<rt>かんこう</rt></ruby>した。 He used the business trip as an excuse to go sightseeing in Kyoto.\n\nN をいいことに says someone took advantage of a situation, usually to do something bad:\n<ruby>先生<rt>せんせい</rt></ruby>がいないのをいいことに、<ruby>生徒<rt>せいと</rt></ruby>たちはさわいだ。 With the teacher away, the students made a racket.\nBoth carry criticism.",
+    "examples": [
+      "<ruby>仕事<rt>しごと</rt></ruby>にかこつけて、<ruby>飲<rt>の</rt></ruby>み<ruby>会<rt>かい</rt></ruby>に<ruby>行<rt>い</rt></ruby>かない。",
+      "<ruby>親<rt>おや</rt></ruby>が<ruby>留守<rt>るす</rt></ruby>なのをいいことに、ゲームばかりしている。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Using as an excuse: 〜にかこつけて",
+      "pattern": "N + にかこつけて",
+      "explanation": "An excuse for doing what one wanted.",
+      "examples": [
+        {
+          "japanese": "<ruby>出張<rt>しゅっちょう</rt></ruby>にかこつけて、<ruby>京都<rt>きょうと</rt></ruby>を<ruby>観光<rt>かんこう</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "He used the business trip as an excuse to sightsee in Kyoto."
+        },
+        {
+          "japanese": "<ruby>仕事<rt>しごと</rt></ruby>にかこつけて、<ruby>飲<rt>の</rt></ruby>み<ruby>会<rt>かい</rt></ruby>に<ruby>行<rt>い</rt></ruby>かない。",
+          "romaji": "",
+          "meaning": "He uses work as an excuse not to go to drinking parties."
+        },
+        {
+          "japanese": "<ruby>雨<rt>あめ</rt></ruby>にかこつけて、<ruby>練習<rt>れんしゅう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んだ。",
+          "romaji": "",
+          "meaning": "She used the rain as an excuse to skip practice."
+        },
+        {
+          "japanese": "<ruby>物価<rt>ぶっか</rt></ruby>のじょうしょうにかこつけて、<ruby>価格<rt>かかく</rt></ruby>を<ruby>大<rt>おお</rt></ruby>きく<ruby>上<rt>あ</rt></ruby>げた<ruby>店<rt>みせ</rt></ruby>もある。",
+          "romaji": "",
+          "meaning": "Some shops used rising prices as an excuse to raise their own prices sharply."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Taking advantage of: 〜をいいことに",
+      "pattern": "N / plain form + の + をいいことに",
+      "explanation": "Exploiting a situation, usually selfishly.",
+      "examples": [
+        {
+          "japanese": "<ruby>先生<rt>せんせい</rt></ruby>がいないのをいいことに、<ruby>生徒<rt>せいと</rt></ruby>たちはさわいだ。",
+          "romaji": "",
+          "meaning": "With the teacher away, the students made a racket."
+        },
+        {
+          "japanese": "<ruby>親<rt>おや</rt></ruby>が<ruby>留守<rt>るす</rt></ruby>なのをいいことに、ゲームばかりしている。",
+          "romaji": "",
+          "meaning": "Taking advantage of his parents being out, he does nothing but play games."
+        },
+        {
+          "japanese": "だれも<ruby>見<rt>み</rt></ruby>ていないのをいいことに、ごみを<ruby>捨<rt>す</rt></ruby>てる<ruby>人<rt>ひと</rt></ruby>がいる。",
+          "romaji": "",
+          "meaning": "Some people dump rubbish because nobody is watching."
+        },
+        {
+          "japanese": "<ruby>上司<rt>じょうし</rt></ruby>が<ruby>優<rt>やさ</rt></ruby>しいのをいいことに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>遅刻<rt>ちこく</rt></ruby>ばかりしている。",
+          "romaji": "",
+          "meaning": "Taking advantage of his kind boss, he is always late."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>税金<rt>ぜいきん</rt></ruby>は<ruby>国民<rt>こくみん</rt></ruby>の<ruby>義務<rt>ぎむ</rt></ruby>だ。",
+      "Paying tax is a citizen's duty."
+    ],
+    [
+      "<ruby>小銭<rt>こぜに</rt></ruby>がないので、お<ruby>札<rt>さつ</rt></ruby>で<ruby>払<rt>はら</rt></ruby>った。",
+      "I had no small change, so I paid with a note."
+    ],
+    [
+      "<ruby>株<rt>かぶ</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きく<ruby>損<rt>そん</rt></ruby>をした。",
+      "I lost a lot on the stock market."
+    ],
+    [
+      "<ruby>母<rt>はは</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に<ruby>花<rt>はな</rt></ruby>を<ruby>贈<rt>おく</rt></ruby>った。",
+      "I gave my mother flowers on Mother's Day."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>部長<rt>ぶちょう</rt></ruby>、また<ruby>北海道<rt>ほっかいどう</rt></ruby>に<ruby>出張<rt>しゅっちょう</rt></ruby>だって。",
+      "ゆき",
+      "<ruby>出張<rt>しゅっちょう</rt></ruby>にかこつけて、スキーをしてるんじゃない？"
+    ],
+    [
+      "アナ",
+      "この<ruby>商品<rt>しょうひん</rt></ruby>の<ruby>価格<rt>かかく</rt></ruby>には、<ruby>消費税<rt>しょうひぜい</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っていますか。",
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "はい、<ruby>税込<rt>ぜいこ</rt></ruby>みの<ruby>金額<rt>きんがく</rt></ruby>です。"
+    ],
+    [
+      "マイ",
+      "<ruby>弟<rt>おとうと</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>が<ruby>優<rt>やさ</rt></ruby>しいのをいいことに、いつもお<ruby>金<rt>かね</rt></ruby>を<ruby>借<rt>か</rt></ruby>りに<ruby>来<rt>く</rt></ruby>るの。",
+      "リー",
+      "たまには<ruby>断<rt>ことわ</rt></ruby>ったほうがいいよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "税",
+      "onyomi": [
+        "ゼイ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "tax",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "税金",
+          "reading": "ぜいきん",
+          "en": "tax"
+        },
+        {
+          "word": "消費税",
+          "reading": "しょうひぜい",
+          "en": "consumption tax"
+        }
+      ],
+      "mnemonic": "Grain (禾) taken away (兑) by the state."
+    },
+    {
+      "char": "額",
+      "onyomi": [
+        "ガク"
+      ],
+      "kunyomi": [
+        "ひたい"
+      ],
+      "meaning_en": "amount; forehead; frame",
+      "stroke_count": 18,
+      "example_words": [
+        {
+          "word": "金額",
+          "reading": "きんがく",
+          "en": "amount of money"
+        },
+        {
+          "word": "額",
+          "reading": "がく",
+          "en": "frame"
+        }
+      ],
+      "mnemonic": "A guest's (客) head (頁): the forehead."
+    },
+    {
+      "char": "銭",
+      "onyomi": [
+        "セン",
+        "ゼン"
+      ],
+      "kunyomi": [
+        "ぜに",
+        "すき"
+      ],
+      "meaning_en": "coin",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "小銭",
+          "reading": "こぜに",
+          "en": "small change"
+        },
+        {
+          "word": "金銭",
+          "reading": "きんせん",
+          "en": "money"
+        }
+      ],
+      "mnemonic": "Metal (金) cut into small pieces (戋)."
+    },
+    {
+      "char": "株",
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "かぶ"
+      ],
+      "meaning_en": "stock; stump",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "株",
+          "reading": "かぶ",
+          "en": "shares"
+        },
+        {
+          "word": "株式",
+          "reading": "かぶしき",
+          "en": "stock"
+        }
+      ],
+      "mnemonic": "The red (朱) heart of a tree (木)."
+    },
+    {
+      "char": "価",
+      "onyomi": [
+        "カ",
+        "ケ"
+      ],
+      "kunyomi": [
+        "あたい"
+      ],
+      "meaning_en": "price, value",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "価格",
+          "reading": "かかく",
+          "en": "price"
+        },
+        {
+          "word": "物価",
+          "reading": "ぶっか",
+          "en": "prices"
+        }
+      ],
+      "mnemonic": "A person (亻) setting a price on a western (西) good."
+    },
+    {
+      "char": "損",
+      "onyomi": [
+        "ソン"
+      ],
+      "kunyomi": [
+        "そこ.なう",
+        "そこな.う",
+        "-そこ.なう",
+        "そこ.ねる",
+        "-そこ.ねる"
+      ],
+      "meaning_en": "loss",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "損",
+          "reading": "そん",
+          "en": "loss"
+        },
+        {
+          "word": "損害",
+          "reading": "そんがい",
+          "en": "damage"
+        }
+      ],
+      "mnemonic": "A hand (扌) dropping a coin (員)."
+    },
+    {
+      "char": "販",
+      "onyomi": [
+        "ハン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "sell",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "販売",
+          "reading": "はんばい",
+          "en": "sales"
+        },
+        {
+          "word": "自販機",
+          "reading": "じはんき",
+          "en": "vending machine"
+        }
+      ],
+      "mnemonic": "Money (貝) going back (反) and forth."
+    },
+    {
+      "char": "贈",
+      "onyomi": [
+        "ゾウ",
+        "ソウ"
+      ],
+      "kunyomi": [
+        "おく.る"
+      ],
+      "meaning_en": "give a gift",
+      "stroke_count": 18,
+      "example_words": [
+        {
+          "word": "贈る",
+          "reading": "おくる",
+          "en": "to give"
+        },
+        {
+          "word": "贈り物",
+          "reading": "おくりもの",
+          "en": "gift"
+        }
+      ],
+      "mnemonic": "Money (貝) added again and again (曽)."
+    }
+  ],
+  "reading": {
+    "genre": "Advice column",
+    "text_jp": "【<ruby>相談<rt>そうだん</rt></ruby>】\n<ruby>夫<rt>おっと</rt></ruby>は「<ruby>仕事<rt>しごと</rt></ruby>が<ruby>忙<rt>いそが</rt></ruby>しい」と<ruby>言<rt>い</rt></ruby>って、<ruby>家事<rt>かじ</rt></ruby>を<ruby>何<rt>なに</rt></ruby>もしません。でも<ruby>先日<rt>せんじつ</rt></ruby>、<ruby>出張<rt>しゅっちょう</rt></ruby>にかこつけて、<ruby>友人<rt>ゆうじん</rt></ruby>とゴルフをしていたことが<ruby>分<rt>わ</rt></ruby>かりました。<ruby>私<rt>わたし</rt></ruby>が<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わないのをいいことに、<ruby>好<rt>す</rt></ruby>きなことばかりしているのです。（<ruby>会社員<rt>かいしゃいん</rt></ruby>・<ruby>四十代<rt>よんじゅうだい</rt></ruby>）\n\n【<ruby>回答<rt>かいとう</rt></ruby>】\n<ruby>怒<rt>おこ</rt></ruby>る<ruby>気持<rt>きも</rt></ruby>ちはよく<ruby>分<rt>わ</rt></ruby>かります。しかし、だまっていたのでは、<ruby>夫<rt>おっと</rt></ruby>は<ruby>変<rt>か</rt></ruby>わりません。<ruby>家族<rt>かぞく</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>思<rt>おも</rt></ruby>えばこそ、はっきり<ruby>伝<rt>つた</rt></ruby>えるべきです。また、あなたが<ruby>会社員<rt>かいしゃいん</rt></ruby>として<ruby>働<rt>はたら</rt></ruby>いている<ruby>手前<rt>てまえ</rt></ruby>、<ruby>家事<rt>かじ</rt></ruby>を<ruby>一人<rt>ひとり</rt></ruby>でするのは<ruby>無理<rt>むり</rt></ruby>があるでしょう。<ruby>二人<rt>ふたり</rt></ruby>で<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>い、それぞれの<ruby>担当<rt>たんとう</rt></ruby>を<ruby>決<rt>き</rt></ruby>めてはいかがでしょうか。",
+    "en_translation": "[Question]\nMy husband says \"I'm busy with work\" and does no housework at all. But the other day I found out he had used a business trip as an excuse to play golf with friends. He takes advantage of the fact that I say nothing and does only what he likes. (Office worker, 40s)\n\n[Answer]\nI understand your anger. But if you stay silent, your husband won't change. Precisely because you value your family, you should tell him clearly. Also, since you work as an office worker yourself, doing all the housework alone is unreasonable. Why not talk it over and decide who is in charge of what?",
+    "questions": [
+      {
+        "prompt": "What did the husband do on his business trip?",
+        "options": [
+          "He worked late every night.",
+          "He played golf with friends.",
+          "He did the housework.",
+          "He visited his parents."
+        ],
+        "correct": "He played golf with friends.",
+        "explanation": "<ruby>出張<rt>しゅっちょう</rt></ruby>にかこつけて、<ruby>友人<rt>ゆうじん</rt></ruby>とゴルフをしていた。"
+      },
+      {
+        "prompt": "What does the adviser suggest?",
+        "options": [
+          "Say nothing",
+          "Quit her job",
+          "Talk together and divide the chores",
+          "Do all the housework herself"
+        ],
+        "correct": "Talk together and divide the chores",
+        "explanation": "<ruby>二人<rt>ふたり</rt></ruby>で<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>い、それぞれの<ruby>担当<rt>たんとう</rt></ruby>を<ruby>決<rt>き</rt></ruby>めて。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer is a full-time homemaker.",
+        "answer": "false",
+        "explanation": "（<ruby>会社員<rt>かいしゃいん</rt></ruby>・<ruby>四十代<rt>よんじゅうだい</rt></ruby>）"
+      },
+      {
+        "type": "true-false",
+        "statement": "The adviser thinks staying silent will not change the husband.",
+        "answer": "true",
+        "explanation": "だまっていたのでは、<ruby>夫<rt>おっと</rt></ruby>は<ruby>変<rt>か</rt></ruby>わりません。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>私<rt>わたし</rt></ruby>が<ruby>何<rt>なに</rt></ruby>も<ruby>言<rt>い</rt></ruby>わないのを___、<ruby>好<rt>す</rt></ruby>きなことばかりしているのです。",
+        "answers": [
+          "いいことに"
+        ],
+        "explanation": "をいいことに: taking advantage of."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>出張<rt>しゅっちょう</rt></ruby>に＿＿、<ruby>京都<rt>きょうと</rt></ruby>を<ruby>観光<rt>かんこう</rt></ruby>した。",
+      "options": [
+        "いいことに",
+        "かこつけて",
+        "ゆえに",
+        "てまえ"
+      ],
+      "correct": "かこつけて",
+      "explanation": "Using as an excuse: にかこつけて."
+    },
+    {
+      "prompt": "Complete: <ruby>先生<rt>せんせい</rt></ruby>がいないのを＿＿、<ruby>生徒<rt>せいと</rt></ruby>たちはさわいだ。",
+      "options": [
+        "かこつけて",
+        "ばこそ",
+        "いいことに",
+        "とあって"
+      ],
+      "correct": "いいことに",
+      "explanation": "Taking advantage of: をいいことに."
+    },
+    {
+      "prompt": "What tone do にかこつけて and をいいことに usually carry?",
+      "options": [
+        "Praise",
+        "Thanks",
+        "Apology",
+        "Criticism"
+      ],
+      "correct": "Criticism",
+      "explanation": "Both criticise the person's behaviour."
+    },
+    {
+      "prompt": "Which word means \"price\"?",
+      "options": [
+        "<ruby>価格<rt>かかく</rt></ruby>",
+        "<ruby>金額<rt>きんがく</rt></ruby>",
+        "<ruby>税金<rt>ぜいきん</rt></ruby>",
+        "<ruby>販売<rt>はんばい</rt></ruby>"
+      ],
+      "correct": "<ruby>価格<rt>かかく</rt></ruby>",
+      "explanation": "<ruby>価格<rt>かかく</rt></ruby>: price."
+    },
+    {
+      "prompt": "How is 小銭⁠ read?",
+      "options": [
+        "しょうせん",
+        "こぜに",
+        "こせん",
+        "こぜん"
+      ],
+      "correct": "こぜに",
+      "explanation": "小銭⁠ is read こぜに."
+    },
+    {
+      "prompt": "Review (lesson 4): complete やると<ruby>言<rt>い</rt></ruby>った＿＿、やめるわけにはいかない。",
+      "options": [
+        "かこつけて",
+        "ゆえ",
+        "てまえ",
+        "あって"
+      ],
+      "correct": "てまえ",
+      "explanation": "Since I said: <ruby>手前<rt>てまえ</rt></ruby>."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>雨<rt>あめ</rt></ruby>にかこつけて、<ruby>練習<rt>れんしゅう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んだ。",
+      "options": [
+        "Practice was cancelled because of rain.",
+        "She practised in the rain.",
+        "It didn't rain.",
+        "She used the rain as an excuse to skip practice."
+      ],
+      "correct": "She used the rain as an excuse to skip practice.",
+      "explanation": "にかこつけて: as an excuse."
+    },
+    {
+      "prompt": "Which word means \"to give (a gift)\"?",
+      "options": [
+        "<ruby>贈<rt>おく</rt></ruby>る",
+        "<ruby>損<rt>そん</rt></ruby>する",
+        "<ruby>販売<rt>はんばい</rt></ruby>する",
+        "<ruby>雇<rt>やと</rt></ruby>う"
+      ],
+      "correct": "<ruby>贈<rt>おく</rt></ruby>る",
+      "explanation": "<ruby>贈<rt>おく</rt></ruby>る: to give."
+    },
+    {
+      "prompt": "Read: <ruby>上司<rt>じょうし</rt></ruby>が<ruby>優<rt>やさ</rt></ruby>しいのをいいことに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>遅刻<rt>ちこく</rt></ruby>ばかりしている。",
+      "options": [
+        "His boss is always late.",
+        "He's always late because his boss is kind.",
+        "He is never late.",
+        "His boss is strict."
+      ],
+      "correct": "He's always late because his boss is kind.",
+      "explanation": "をいいことに: taking advantage of."
+    },
+    {
+      "prompt": "Read: <ruby>株<rt>かぶ</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きく<ruby>損<rt>そん</rt></ruby>をした。",
+      "options": [
+        "I made a lot from stocks.",
+        "I bought a lot of stock.",
+        "I lost a lot on stocks.",
+        "I don't own any stock."
+      ],
+      "correct": "I lost a lot on stocks.",
+      "explanation": "<ruby>損<rt>そん</rt></ruby>: loss."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-4-since-i-said"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

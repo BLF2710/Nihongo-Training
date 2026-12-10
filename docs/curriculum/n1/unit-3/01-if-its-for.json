@@ -1,0 +1,558 @@
+{
+  "id": "japanese-n1-unit-3-if-its-for",
+  "slug": "n1-unit-3-if-its-for",
+  "unit": "Japanese N1 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "If It's for My Family",
+  "title_jp": "〜と あれば",
+  "objectives": [
+    "I can say I would do anything if it were for someone.",
+    "Say \"if it's for\" with N / plain form + とあれば",
+    "Say \"if it comes to that\" with 〜とあっては",
+    "Talk about names, age, the young, requests, twins and the self"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>姓<rt>せい</rt></ruby>",
+      "",
+      "family name"
+    ],
+    [
+      "<ruby>氏名<rt>しめい</rt></ruby>",
+      "",
+      "full name"
+    ],
+    [
+      "<ruby>幼<rt>おさな</rt></ruby>い",
+      "",
+      "very young"
+    ],
+    [
+      "<ruby>幼児<rt>ようじ</rt></ruby>",
+      "",
+      "infant, toddler"
+    ],
+    [
+      "<ruby>年齢<rt>ねんれい</rt></ruby>",
+      "",
+      "age"
+    ],
+    [
+      "<ruby>高齢<rt>こうれい</rt></ruby>",
+      "",
+      "old age"
+    ],
+    [
+      "<ruby>仲介<rt>ちゅうかい</rt></ruby>",
+      "",
+      "mediation (+ する)"
+    ],
+    [
+      "<ruby>依頼<rt>いらい</rt></ruby>",
+      "",
+      "request (+ する)"
+    ],
+    [
+      "<ruby>双子<rt>ふたご</rt></ruby>",
+      "",
+      "twins"
+    ],
+    [
+      "<ruby>双方<rt>そうほう</rt></ruby>",
+      "",
+      "both sides"
+    ],
+    [
+      "<ruby>自己<rt>じこ</rt></ruby>",
+      "",
+      "self"
+    ],
+    [
+      "〜とあれば",
+      "",
+      "if it's for, if it's a case of"
+    ],
+    [
+      "〜とあっては",
+      "",
+      "if it comes to that"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "姓",
+      "word_reading": "せい"
+    },
+    {
+      "word_japanese": "氏名",
+      "word_reading": "しめい"
+    },
+    {
+      "word_japanese": "幼い",
+      "word_reading": "おさない"
+    },
+    {
+      "word_japanese": "幼児",
+      "word_reading": "ようじ"
+    },
+    {
+      "word_japanese": "年齢",
+      "word_reading": "ねんれい"
+    },
+    {
+      "word_japanese": "高齢",
+      "word_reading": "こうれい"
+    },
+    {
+      "word_japanese": "仲介",
+      "word_reading": "ちゅうかい"
+    },
+    {
+      "word_japanese": "依頼",
+      "word_reading": "いらい"
+    },
+    {
+      "word_japanese": "双子",
+      "word_reading": "ふたご"
+    },
+    {
+      "word_japanese": "双方",
+      "word_reading": "そうほう"
+    },
+    {
+      "word_japanese": "自己",
+      "word_reading": "じこ"
+    }
+  ],
+  "concept": {
+    "title": "If it's for",
+    "text": "N / plain form + とあれば says \"if it's for that (important) reason, I'll do it\":\n<ruby>子<rt>こ</rt></ruby>どものためとあれば、どんな<ruby>苦労<rt>くろう</rt></ruby>もいとわない。 If it's for my children, no hardship is too much.\nThe second part shows willingness or what one must do.\n\n〜とあっては says \"if it has come to that\", followed by a natural consequence, often a negative one:\n<ruby>先生<rt>せんせい</rt></ruby>に<ruby>頼<rt>たの</rt></ruby>まれたとあっては、<ruby>断<rt>ことわ</rt></ruby>れない。 When the teacher asks, I can't say no.",
+    "examples": [
+      "<ruby>必要<rt>ひつよう</rt></ruby>とあれば、いつでも<ruby>伺<rt>うかが</rt></ruby>います。",
+      "<ruby>高齢<rt>こうれい</rt></ruby>の<ruby>母<rt>はは</rt></ruby>が<ruby>一人<rt>ひとり</rt></ruby>とあっては、<ruby>心配<rt>しんぱい</rt></ruby>だ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "If it's for: 〜とあれば",
+      "pattern": "N / plain form + とあれば",
+      "explanation": "A special reason makes you willing to do something.",
+      "examples": [
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どものためとあれば、どんな<ruby>苦労<rt>くろう</rt></ruby>もいとわない。",
+          "romaji": "",
+          "meaning": "If it's for my children, no hardship is too much."
+        },
+        {
+          "japanese": "<ruby>必要<rt>ひつよう</rt></ruby>とあれば、いつでも<ruby>伺<rt>うかが</rt></ruby>います。",
+          "romaji": "",
+          "meaning": "If it is necessary, I will come at any time."
+        },
+        {
+          "japanese": "<ruby>社長<rt>しゃちょう</rt></ruby>の<ruby>依頼<rt>いらい</rt></ruby>とあれば、<ruby>断<rt>ことわ</rt></ruby>るわけにはいかない。",
+          "romaji": "",
+          "meaning": "If it's a request from the president, I can't turn it down."
+        },
+        {
+          "japanese": "<ruby>家族<rt>かぞく</rt></ruby>が<ruby>喜<rt>よろこ</rt></ruby>ぶとあれば、<ruby>少<rt>すこ</rt></ruby>し<ruby>高<rt>たか</rt></ruby>くても<ruby>買<rt>か</rt></ruby>おう。",
+          "romaji": "",
+          "meaning": "If it makes my family happy, I'll buy it even if it's a bit expensive."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "If it comes to that: 〜とあっては",
+      "pattern": "N / plain form + とあっては",
+      "explanation": "Given that situation, the result follows naturally.",
+      "examples": [
+        {
+          "japanese": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>頼<rt>たの</rt></ruby>まれたとあっては、<ruby>断<rt>ことわ</rt></ruby>れない。",
+          "romaji": "",
+          "meaning": "When it's the teacher asking, I can't say no."
+        },
+        {
+          "japanese": "<ruby>高齢<rt>こうれい</rt></ruby>の<ruby>母<rt>はは</rt></ruby>が<ruby>一人<rt>ひとり</rt></ruby>とあっては、<ruby>心配<rt>しんぱい</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "With my elderly mother living alone, I worry."
+        },
+        {
+          "japanese": "<ruby>幼<rt>おさな</rt></ruby>い<ruby>子<rt>こ</rt></ruby>どもが<ruby>待<rt>ま</rt></ruby>っているとあっては、<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>らざるを<ruby>得<rt>え</rt></ruby>ない。",
+          "romaji": "",
+          "meaning": "With a little child waiting, I have to go home early."
+        },
+        {
+          "japanese": "<ruby>双方<rt>そうほう</rt></ruby>が<ruby>反対<rt>はんたい</rt></ruby>しているとあっては、<ruby>計画<rt>けいかく</rt></ruby>は<ruby>進<rt>すす</rt></ruby>められない。",
+          "romaji": "",
+          "meaning": "With both sides opposed, the plan can't go ahead."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "ここに<ruby>氏名<rt>しめい</rt></ruby>と<ruby>年齢<rt>ねんれい</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてください。",
+      "Please write your full name and age here."
+    ],
+    [
+      "<ruby>結婚<rt>けっこん</rt></ruby>して<ruby>姓<rt>せい</rt></ruby>が<ruby>変<rt>か</rt></ruby>わった。",
+      "My family name changed when I got married."
+    ],
+    [
+      "あの<ruby>双子<rt>ふたご</rt></ruby>は<ruby>顔<rt>かお</rt></ruby>がそっくりだ。",
+      "Those twins look exactly alike."
+    ],
+    [
+      "めんせつでは、まず<ruby>自己<rt>じこ</rt></ruby>しょうかいをした。",
+      "At the interview I first introduced myself."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>週末<rt>しゅうまつ</rt></ruby>も<ruby>働<rt>はたら</rt></ruby>くの？",
+      "ゆき",
+      "うん。<ruby>娘<rt>むすめ</rt></ruby>の<ruby>留学<rt>りゅうがく</rt></ruby>のためとあれば、がんばれるよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>部長<rt>ぶちょう</rt></ruby>から<ruby>急<rt>きゅう</rt></ruby>な<ruby>依頼<rt>いらい</rt></ruby>が<ruby>来<rt>き</rt></ruby>ました。",
+      "たなか",
+      "<ruby>部長<rt>ぶちょう</rt></ruby>の<ruby>頼<rt>たの</rt></ruby>みとあっては、<ruby>断<rt>ことわ</rt></ruby>れませんね。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>家<rt>いえ</rt></ruby>を<ruby>売<rt>う</rt></ruby>るのは、だれが<ruby>仲介<rt>ちゅうかい</rt></ruby>してるの？",
+      "リー",
+      "<ruby>駅前<rt>えきまえ</rt></ruby>の<ruby>不動産屋<rt>ふどうさんや</rt></ruby>だって。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "姓",
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "family name",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "姓",
+          "reading": "せい",
+          "en": "family name"
+        },
+        {
+          "word": "同姓",
+          "reading": "どうせい",
+          "en": "same surname"
+        }
+      ],
+      "mnemonic": "The woman (女) one is born (生) from: lineage."
+    },
+    {
+      "char": "氏",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "うじ",
+        "-うじ"
+      ],
+      "meaning_en": "clan; Mr",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "氏名",
+          "reading": "しめい",
+          "en": "full name"
+        },
+        {
+          "word": "氏",
+          "reading": "し",
+          "en": "Mr (formal)"
+        }
+      ],
+      "mnemonic": "A spoon or root: where a family comes from."
+    },
+    {
+      "char": "幼",
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "おさな.い"
+      ],
+      "meaning_en": "infancy",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "幼い",
+          "reading": "おさない",
+          "en": "very young"
+        },
+        {
+          "word": "幼児",
+          "reading": "ようじ",
+          "en": "infant"
+        }
+      ],
+      "mnemonic": "Little (幺) strength (力)."
+    },
+    {
+      "char": "齢",
+      "onyomi": [
+        "レイ"
+      ],
+      "kunyomi": [
+        "よわい",
+        "とし"
+      ],
+      "meaning_en": "age",
+      "stroke_count": 17,
+      "example_words": [
+        {
+          "word": "年齢",
+          "reading": "ねんれい",
+          "en": "age"
+        },
+        {
+          "word": "高齢",
+          "reading": "こうれい",
+          "en": "old age"
+        }
+      ],
+      "mnemonic": "Teeth (歯) counted by order (令)."
+    },
+    {
+      "char": "介",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "between, mediate",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "仲介",
+          "reading": "ちゅうかい",
+          "en": "mediation"
+        },
+        {
+          "word": "魚介",
+          "reading": "ぎょかい",
+          "en": "seafood"
+        }
+      ],
+      "mnemonic": "A person (人) standing between two."
+    },
+    {
+      "char": "依",
+      "onyomi": [
+        "イ",
+        "エ"
+      ],
+      "kunyomi": [
+        "よ.る"
+      ],
+      "meaning_en": "rely",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "依頼",
+          "reading": "いらい",
+          "en": "request"
+        },
+        {
+          "word": "依然",
+          "reading": "いぜん",
+          "en": "still, as before"
+        }
+      ],
+      "mnemonic": "A person (亻) leaning on clothes (衣)."
+    },
+    {
+      "char": "双",
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "ふた",
+        "たぐい",
+        "ならぶ",
+        "ふたつ"
+      ],
+      "meaning_en": "pair",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "双子",
+          "reading": "ふたご",
+          "en": "twins"
+        },
+        {
+          "word": "双方",
+          "reading": "そうほう",
+          "en": "both sides"
+        }
+      ],
+      "mnemonic": "Two hands (又又) side by side."
+    },
+    {
+      "char": "己",
+      "onyomi": [
+        "コ",
+        "キ"
+      ],
+      "kunyomi": [
+        "おのれ",
+        "つちのと",
+        "な"
+      ],
+      "meaning_en": "self",
+      "stroke_count": 3,
+      "example_words": [
+        {
+          "word": "自己",
+          "reading": "じこ",
+          "en": "self"
+        },
+        {
+          "word": "利己的",
+          "reading": "りこてき",
+          "en": "selfish"
+        }
+      ],
+      "mnemonic": "A thread wound on itself."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どものためと＿＿、どんな<ruby>苦労<rt>くろう</rt></ruby>もいとわない。",
+      "options": [
+        "あっては",
+        "あれば",
+        "いったら",
+        "とどまらず"
+      ],
+      "correct": "あれば",
+      "explanation": "If it's for: とあれば."
+    },
+    {
+      "prompt": "Complete: <ruby>先生<rt>せんせい</rt></ruby>に<ruby>頼<rt>たの</rt></ruby>まれたと＿＿、<ruby>断<rt>ことわ</rt></ruby>れない。",
+      "options": [
+        "あれば",
+        "なれば",
+        "あっては",
+        "すれば"
+      ],
+      "correct": "あっては",
+      "explanation": "If it comes to that: とあっては."
+    },
+    {
+      "prompt": "What does <ruby>必要<rt>ひつよう</rt></ruby>とあれば、いつでも<ruby>伺<rt>うかが</rt></ruby>います mean?",
+      "options": [
+        "I never visit.",
+        "It's not necessary to come.",
+        "Please come any time you like.",
+        "I'll come any time if needed."
+      ],
+      "correct": "I'll come any time if needed.",
+      "explanation": "とあれば: if it's needed."
+    },
+    {
+      "prompt": "Which word means \"twins\"?",
+      "options": [
+        "<ruby>双子<rt>ふたご</rt></ruby>",
+        "<ruby>双方<rt>そうほう</rt></ruby>",
+        "<ruby>幼児<rt>ようじ</rt></ruby>",
+        "<ruby>自己<rt>じこ</rt></ruby>"
+      ],
+      "correct": "<ruby>双子<rt>ふたご</rt></ruby>",
+      "explanation": "<ruby>双子<rt>ふたご</rt></ruby>: twins."
+    },
+    {
+      "prompt": "How is 年齢⁠ read?",
+      "options": [
+        "としれい",
+        "ねんれい",
+        "ねんりょう",
+        "ねんれき"
+      ],
+      "correct": "ねんれい",
+      "explanation": "年齢⁠ is read ねんれい."
+    },
+    {
+      "prompt": "Review (Unit 2): complete <ruby>国内<rt>こくない</rt></ruby>に＿＿、<ruby>海外<rt>かいがい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>だ。",
+      "options": [
+        "あれば",
+        "あっては",
+        "とどまらず",
+        "いったら"
+      ],
+      "correct": "とどまらず",
+      "explanation": "Not limited to: にとどまらず."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>社長<rt>しゃちょう</rt></ruby>の<ruby>依頼<rt>いらい</rt></ruby>とあれば、<ruby>断<rt>ことわ</rt></ruby>るわけにはいかない。",
+      "options": [
+        "The president refused my request.",
+        "I asked the president for something.",
+        "I can refuse anyone, even the president.",
+        "If the president asks, I can't refuse."
+      ],
+      "correct": "If the president asks, I can't refuse.",
+      "explanation": "とあれば: if it's for."
+    },
+    {
+      "prompt": "Which word means \"full name\"?",
+      "options": [
+        "<ruby>氏名<rt>しめい</rt></ruby>",
+        "<ruby>姓<rt>せい</rt></ruby>",
+        "<ruby>年齢<rt>ねんれい</rt></ruby>",
+        "<ruby>自己<rt>じこ</rt></ruby>"
+      ],
+      "correct": "<ruby>氏名<rt>しめい</rt></ruby>",
+      "explanation": "<ruby>氏名<rt>しめい</rt></ruby>: full name."
+    },
+    {
+      "prompt": "Read: <ruby>双方<rt>そうほう</rt></ruby>が<ruby>反対<rt>はんたい</rt></ruby>しているとあっては、<ruby>計画<rt>けいかく</rt></ruby>は<ruby>進<rt>すす</rt></ruby>められない。",
+      "options": [
+        "Both sides support the plan.",
+        "With both sides against it, the plan can't go ahead.",
+        "The plan went ahead anyway.",
+        "Only one side was against it."
+      ],
+      "correct": "With both sides against it, the plan can't go ahead.",
+      "explanation": "とあっては: given that."
+    },
+    {
+      "prompt": "Read: <ruby>結婚<rt>けっこん</rt></ruby>して<ruby>姓<rt>せい</rt></ruby>が<ruby>変<rt>か</rt></ruby>わった。",
+      "options": [
+        "I changed my first name.",
+        "I didn't get married.",
+        "My family name changed when I married.",
+        "My age changed."
+      ],
+      "correct": "My family name changed when I married.",
+      "explanation": "<ruby>姓<rt>せい</rt></ruby>: family name."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-2-not-just"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

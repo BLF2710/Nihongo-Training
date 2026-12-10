@@ -1,0 +1,493 @@
+{
+  "id": "japanese-n2-unit-9-i-heard",
+  "slug": "n2-unit-9-i-heard",
+  "unit": "Japanese N2 Unit 9",
+  "unit_number": 9,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "I Heard the Lake Froze",
+  "title_jp": "〜とか・〜との ことだ",
+  "objectives": [
+    "I can pass on what I heard or was told.",
+    "Pass on a vague rumour with plain form + とか",
+    "Pass on a message with 〜とのことだ / ということだ",
+    "Talk about ponds, lakes, shores, rocks, valleys and slopes"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>池<rt>いけ</rt></ruby>",
+      "",
+      "pond"
+    ],
+    [
+      "<ruby>電池<rt>でんち</rt></ruby>",
+      "",
+      "battery"
+    ],
+    [
+      "<ruby>湖<rt>みずうみ</rt></ruby>",
+      "",
+      "lake"
+    ],
+    [
+      "<ruby>岸<rt>きし</rt></ruby>",
+      "",
+      "bank, shore"
+    ],
+    [
+      "<ruby>海岸<rt>かいがん</rt></ruby>",
+      "",
+      "coast, seashore"
+    ],
+    [
+      "<ruby>岩<rt>いわ</rt></ruby>",
+      "",
+      "rock"
+    ],
+    [
+      "<ruby>谷<rt>たに</rt></ruby>",
+      "",
+      "valley"
+    ],
+    [
+      "<ruby>坂<rt>さか</rt></ruby>",
+      "",
+      "slope"
+    ],
+    [
+      "<ruby>坂道<rt>さかみち</rt></ruby>",
+      "",
+      "sloping road, hill"
+    ],
+    [
+      "〜とか",
+      "",
+      "I heard that (vague)"
+    ],
+    [
+      "〜とのことだ",
+      "",
+      "I was told that"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "池",
+      "word_reading": "いけ"
+    },
+    {
+      "word_japanese": "電池",
+      "word_reading": "でんち"
+    },
+    {
+      "word_japanese": "湖",
+      "word_reading": "みずうみ"
+    },
+    {
+      "word_japanese": "岸",
+      "word_reading": "きし"
+    },
+    {
+      "word_japanese": "海岸",
+      "word_reading": "かいがん"
+    },
+    {
+      "word_japanese": "岩",
+      "word_reading": "いわ"
+    },
+    {
+      "word_japanese": "谷",
+      "word_reading": "たに"
+    },
+    {
+      "word_japanese": "坂",
+      "word_reading": "さか"
+    },
+    {
+      "word_japanese": "坂道",
+      "word_reading": "さかみち"
+    }
+  ],
+  "concept": {
+    "title": "Passing it on",
+    "text": "Plain form + とか passes on something you heard, without being sure. It's casual:\n<ruby>山田<rt>やまだ</rt></ruby>さん、<ruby>来月<rt>らいげつ</rt></ruby><ruby>結婚<rt>けっこん</rt></ruby>するとか。 I heard Yamada's getting married next month.\n\nPlain form + とのことだ / ということだ passes on a message or report more exactly and politely:\n<ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おく</rt></ruby>れるとのことです。 The manager says he'll be a little late.\nとのこと is common in emails and on the phone.",
+    "examples": [
+      "<ruby>今年<rt>ことし</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>は、あの<ruby>湖<rt>みずうみ</rt></ruby>がこおったとか。",
+      "<ruby>先生<rt>せんせい</rt></ruby>から、<ruby>明日<rt>あした</rt></ruby>はきゅうこうだとのことです。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "I heard (vague): 〜とか",
+      "pattern": "plain form + とか",
+      "explanation": "Conversational. You're not sure of the details.",
+      "examples": [
+        {
+          "japanese": "<ruby>山田<rt>やまだ</rt></ruby>さん、<ruby>来月<rt>らいげつ</rt></ruby><ruby>結婚<rt>けっこん</rt></ruby>するとか。",
+          "romaji": "",
+          "meaning": "I heard Yamada's getting married next month."
+        },
+        {
+          "japanese": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>は、あの<ruby>湖<rt>みずうみ</rt></ruby>がこおったとか。",
+          "romaji": "",
+          "meaning": "Apparently the lake froze this winter."
+        },
+        {
+          "japanese": "<ruby>駅前<rt>えきまえ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>店<rt>みせ</rt></ruby>ができたとか。",
+          "romaji": "",
+          "meaning": "Someone said a new shop opened by the station."
+        },
+        {
+          "japanese": "<ruby>明日<rt>あした</rt></ruby>は<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るとか<ruby>言<rt>い</rt></ruby>っていたよ。",
+          "romaji": "",
+          "meaning": "They were saying something about snow tomorrow."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "I was told: 〜とのことだ / 〜ということだ",
+      "pattern": "plain form + とのことだ / ということだ",
+      "explanation": "Passing on what someone said, clearly and politely.",
+      "examples": [
+        {
+          "japanese": "<ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おく</rt></ruby>れるとのことです。",
+          "romaji": "",
+          "meaning": "The manager says he'll be a little late."
+        },
+        {
+          "japanese": "<ruby>先生<rt>せんせい</rt></ruby>から、<ruby>明日<rt>あした</rt></ruby>はきゅうこうだとのことです。",
+          "romaji": "",
+          "meaning": "The teacher says there's no class tomorrow."
+        },
+        {
+          "japanese": "<ruby>天気予報<rt>てんきよほう</rt></ruby>によると、<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>晴<rt>は</rt></ruby>れるということだ。",
+          "romaji": "",
+          "meaning": "According to the forecast, it'll be sunny at the weekend."
+        },
+        {
+          "japanese": "<ruby>田中<rt>たなか</rt></ruby>さんから<ruby>電話<rt>でんわ</rt></ruby>があって、<ruby>後<rt>あと</rt></ruby>でかけ<ruby>直<rt>なお</rt></ruby>すとのことでした。",
+          "romaji": "",
+          "meaning": "Tanaka called and said she'd call back later."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>公園<rt>こうえん</rt></ruby>の<ruby>池<rt>いけ</rt></ruby>に<ruby>魚<rt>さかな</rt></ruby>がたくさんいる。",
+      "There are lots of fish in the park pond."
+    ],
+    [
+      "<ruby>時計<rt>とけい</rt></ruby>の<ruby>電池<rt>でんち</rt></ruby>が<ruby>切<rt>き</rt></ruby>れた。",
+      "The battery in my watch has died."
+    ],
+    [
+      "<ruby>海岸<rt>かいがん</rt></ruby>の<ruby>岩<rt>いわ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>で、<ruby>写真<rt>しゃしん</rt></ruby>をとった。",
+      "I took a photo on the rocks by the shore."
+    ],
+    [
+      "<ruby>学校<rt>がっこう</rt></ruby>までは<ruby>長<rt>なが</rt></ruby>い<ruby>坂道<rt>さかみち</rt></ruby>を<ruby>上<rt>のぼ</rt></ruby>らなければならない。",
+      "I have to climb a long hill to get to school."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "ねえ、<ruby>聞<rt>き</rt></ruby>いた？あの<ruby>湖<rt>みずうみ</rt></ruby>、こおったとか。",
+      "ゆき",
+      "<ruby>本当<rt>ほんとう</rt></ruby>？<ruby>今年<rt>ことし</rt></ruby>は<ruby>寒<rt>さむ</rt></ruby>いからね。"
+    ],
+    [
+      "アナ",
+      "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>今日<rt>きょう</rt></ruby><ruby>来<rt>き</rt></ruby>ますか。",
+      "<ruby>受付<rt>うけつけ</rt></ruby>",
+      "<ruby>先<rt>さき</rt></ruby>ほど<ruby>電話<rt>でんわ</rt></ruby>があって、<ruby>三十分<rt>さんじゅっぷん</rt></ruby>ほど<ruby>遅<rt>おく</rt></ruby>れるとのことです。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>谷<rt>たに</rt></ruby>、きれいだね。",
+      "リー",
+      "<ruby>秋<rt>あき</rt></ruby>はこうようが<ruby>有名<rt>ゆうめい</rt></ruby>だとか。"
+    ],
+    [
+      "けん",
+      "この<ruby>坂<rt>さか</rt></ruby>、きついね。",
+      "ゆき",
+      "<ruby>上<rt>うえ</rt></ruby>の<ruby>岸<rt>きし</rt></ruby>から<ruby>見<rt>み</rt></ruby>る<ruby>海<rt>うみ</rt></ruby>がきれいだということだから、がんばろう。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "池",
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "いけ"
+      ],
+      "meaning_en": "pond",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "池",
+          "reading": "いけ",
+          "en": "pond"
+        },
+        {
+          "word": "電池",
+          "reading": "でんち",
+          "en": "battery"
+        }
+      ],
+      "mnemonic": "Water (氵) gathered in one place (也)."
+    },
+    {
+      "char": "湖",
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "みずうみ"
+      ],
+      "meaning_en": "lake",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "湖",
+          "reading": "みずうみ",
+          "en": "lake"
+        },
+        {
+          "word": "湖水",
+          "reading": "こすい",
+          "en": "lake water"
+        }
+      ],
+      "mnemonic": "Water (氵) as old (古) as the moon (月)."
+    },
+    {
+      "char": "岸",
+      "onyomi": [
+        "ガン"
+      ],
+      "kunyomi": [
+        "きし"
+      ],
+      "meaning_en": "shore",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "岸",
+          "reading": "きし",
+          "en": "shore"
+        },
+        {
+          "word": "海岸",
+          "reading": "かいがん",
+          "en": "coast"
+        }
+      ],
+      "mnemonic": "A mountain (山) cliff (厂) over the water."
+    },
+    {
+      "char": "岩",
+      "onyomi": [
+        "ガン"
+      ],
+      "kunyomi": [
+        "いわ"
+      ],
+      "meaning_en": "rock",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "岩",
+          "reading": "いわ",
+          "en": "rock"
+        },
+        {
+          "word": "岩石",
+          "reading": "がんせき",
+          "en": "rock"
+        }
+      ],
+      "mnemonic": "Mountain (山) stone (石)."
+    },
+    {
+      "char": "谷",
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [
+        "たに",
+        "きわ.まる"
+      ],
+      "meaning_en": "valley",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "谷",
+          "reading": "たに",
+          "en": "valley"
+        },
+        {
+          "word": "谷間",
+          "reading": "たにま",
+          "en": "ravine"
+        }
+      ],
+      "mnemonic": "Water parting at the mouth (口) of a valley."
+    },
+    {
+      "char": "坂",
+      "onyomi": [
+        "ハン"
+      ],
+      "kunyomi": [
+        "さか"
+      ],
+      "meaning_en": "slope",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "坂",
+          "reading": "さか",
+          "en": "slope"
+        },
+        {
+          "word": "坂道",
+          "reading": "さかみち",
+          "en": "hill road"
+        }
+      ],
+      "mnemonic": "Earth (土) turned back (反) on itself: a slope."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>山田<rt>やまだ</rt></ruby>さん、<ruby>来月<rt>らいげつ</rt></ruby><ruby>結婚<rt>けっこん</rt></ruby>する＿＿。",
+      "options": [
+        "ものだ",
+        "ことだ",
+        "とか",
+        "ものなら"
+      ],
+      "correct": "とか",
+      "explanation": "I heard (vague): とか."
+    },
+    {
+      "prompt": "Complete: <ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おく</rt></ruby>れる＿＿です。",
+      "options": [
+        "ものの",
+        "とか",
+        "こと",
+        "とのこと"
+      ],
+      "correct": "とのこと",
+      "explanation": "I was told: とのことです."
+    },
+    {
+      "prompt": "Which is the most polite way to pass on a message?",
+      "options": [
+        "<ruby>遅<rt>おく</rt></ruby>れるとのことです。",
+        "<ruby>遅<rt>おく</rt></ruby>れるとか。",
+        "<ruby>遅<rt>おく</rt></ruby>れるって。",
+        "<ruby>遅<rt>おく</rt></ruby>れるものだ。"
+      ],
+      "correct": "<ruby>遅<rt>おく</rt></ruby>れるとのことです。",
+      "explanation": "とのことです: polite message."
+    },
+    {
+      "prompt": "Which word means \"coast\"?",
+      "options": [
+        "<ruby>池<rt>いけ</rt></ruby>",
+        "<ruby>海岸<rt>かいがん</rt></ruby>",
+        "<ruby>谷<rt>たに</rt></ruby>",
+        "<ruby>坂道<rt>さかみち</rt></ruby>"
+      ],
+      "correct": "<ruby>海岸<rt>かいがん</rt></ruby>",
+      "explanation": "<ruby>海岸<rt>かいがん</rt></ruby>: coast."
+    },
+    {
+      "prompt": "How is 電池⁠ read?",
+      "options": [
+        "でんいけ",
+        "てんち",
+        "でんち",
+        "でんし"
+      ],
+      "correct": "でんち",
+      "explanation": "電池⁠ is read でんち."
+    },
+    {
+      "prompt": "Review (lesson 1): complete <ruby>子<rt>こ</rt></ruby>どものころ、よく<ruby>遊<rt>あそ</rt></ruby>んだ＿＿。",
+      "options": [
+        "とか",
+        "とのことだ",
+        "ことだ",
+        "ものだ"
+      ],
+      "correct": "ものだ",
+      "explanation": "Used to: V-たものだ."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>天気予報<rt>てんきよほう</rt></ruby>によると、<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>晴<rt>は</rt></ruby>れるということだ。",
+      "options": [
+        "The forecast says it will be sunny at the weekend.",
+        "The forecast was wrong last weekend.",
+        "It rained at the weekend.",
+        "There's no forecast."
+      ],
+      "correct": "The forecast says it will be sunny at the weekend.",
+      "explanation": "ということだ: I was told."
+    },
+    {
+      "prompt": "Which word means \"valley\"?",
+      "options": [
+        "<ruby>岩<rt>いわ</rt></ruby>",
+        "<ruby>谷<rt>たに</rt></ruby>",
+        "<ruby>岸<rt>きし</rt></ruby>",
+        "<ruby>坂<rt>さか</rt></ruby>"
+      ],
+      "correct": "<ruby>谷<rt>たに</rt></ruby>",
+      "explanation": "<ruby>谷<rt>たに</rt></ruby>: valley."
+    },
+    {
+      "prompt": "Read: <ruby>田中<rt>たなか</rt></ruby>さんから<ruby>電話<rt>でんわ</rt></ruby>があって、<ruby>後<rt>あと</rt></ruby>でかけ<ruby>直<rt>なお</rt></ruby>すとのことでした。",
+      "options": [
+        "Tanaka asked me to call back.",
+        "Tanaka never called.",
+        "Tanaka called and said she'd call back.",
+        "I called Tanaka twice."
+      ],
+      "correct": "Tanaka called and said she'd call back.",
+      "explanation": "とのこと: she said."
+    },
+    {
+      "prompt": "Read: <ruby>公園<rt>こうえん</rt></ruby>の<ruby>池<rt>いけ</rt></ruby>に<ruby>魚<rt>さかな</rt></ruby>がたくさんいる。",
+      "options": [
+        "There are no fish in the pond.",
+        "The park has a big lake.",
+        "The fish left the pond.",
+        "There are lots of fish in the park pond."
+      ],
+      "correct": "There are lots of fish in the park pond.",
+      "explanation": "<ruby>池<rt>いけ</rt></ruby>: pond."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-9-used-to"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

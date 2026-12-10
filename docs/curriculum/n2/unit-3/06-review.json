@@ -1,0 +1,294 @@
+{
+  "id": "japanese-n2-unit-3-review",
+  "slug": "n2-unit-3-review",
+  "unit": "Japanese N2 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 3 Review",
+  "title_jp": "ユニット3の ふくしゅう",
+  "objectives": [
+    "I can explain reasons and strong feelings.",
+    "Choose between <ruby>以上<rt>いじょう</rt></ruby>, ばかりに, だけあって, あまり and ずにはいられない",
+    "Read a letter of thanks"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>通勤<rt>つうきん</rt></ruby>",
+      "",
+      "commuting (+ する: to commute)"
+    ],
+    [
+      "<ruby>課長<rt>かちょう</rt></ruby>",
+      "",
+      "section chief"
+    ],
+    [
+      "<ruby>管理<rt>かんり</rt></ruby>",
+      "",
+      "management (+ する: to manage)"
+    ],
+    [
+      "<ruby>喜<rt>よろこ</rt></ruby>ぶ",
+      "",
+      "to be glad"
+    ],
+    [
+      "<ruby>困<rt>こま</rt></ruby>る",
+      "",
+      "to be in trouble, be at a loss"
+    ],
+    [
+      "<ruby>恥<rt>は</rt></ruby>ずかしい",
+      "",
+      "embarrassed, ashamed"
+    ],
+    [
+      "<ruby>勇気<rt>ゆうき</rt></ruby>",
+      "",
+      "courage"
+    ],
+    [
+      "<ruby>賛成<rt>さんせい</rt></ruby>",
+      "",
+      "agreement (+ する: to agree)"
+    ],
+    [
+      "<ruby>背中<rt>せなか</rt></ruby>",
+      "",
+      "back (of the body)"
+    ],
+    [
+      "<ruby>効果<rt>こうか</rt></ruby>",
+      "",
+      "effect"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 3 together",
+    "text": "Reasons with feeling:\n・<ruby>以上<rt>いじょう</rt></ruby> / からには: now that (so I must)\n・ばかりに: just because (sadly)\n・だけに: all the more because; だけあって: as you'd expect\n・あまり: out of too much\n・ずにはいられない: can't help doing",
+    "examples": [
+      "<ruby>約束<rt>やくそく</rt></ruby>した<ruby>以上<rt>いじょう</rt></ruby>、<ruby>行<rt>い</rt></ruby>きます。",
+      "<ruby>心配<rt>しんぱい</rt></ruby>のあまり、<ruby>電話<rt>でんわ</rt></ruby>せずにはいられなかった。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>課長<rt>かちょう</rt></ruby>に<ruby>任<rt>まか</rt></ruby>された<ruby>以上<rt>いじょう</rt></ruby>、しっかり<ruby>管理<rt>かんり</rt></ruby>します。",
+      "Now that the section chief has left it to me, I'll manage it properly."
+    ],
+    [
+      "<ruby>勇気<rt>ゆうき</rt></ruby>を<ruby>出<rt>だ</rt></ruby>して<ruby>話<rt>はな</rt></ruby>したが、<ruby>恥<rt>は</rt></ruby>ずかしかった。",
+      "I plucked up the courage to speak, but it was embarrassing."
+    ],
+    [
+      "<ruby>薬<rt>くすり</rt></ruby>の<ruby>効果<rt>こうか</rt></ruby>で、<ruby>背中<rt>せなか</rt></ruby>の<ruby>痛<rt>いた</rt></ruby>みが<ruby>軽<rt>かる</rt></ruby>くなった。",
+      "Thanks to the medicine, the pain in my back eased."
+    ],
+    [
+      "みんなが<ruby>賛成<rt>さんせい</rt></ruby>してくれて、<ruby>喜<rt>よろこ</rt></ruby>んだ。",
+      "I was glad everyone agreed."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "どうしてそんなに<ruby>困<rt>こま</rt></ruby>った<ruby>顔<rt>かお</rt></ruby>してるの？",
+      "ゆき",
+      "パスワードを<ruby>忘<rt>わす</rt></ruby>れたばかりに、<ruby>仕事<rt>しごと</rt></ruby>ができないんだ。"
+    ],
+    [
+      "アナ",
+      "このケーキ、すごくおいしい。",
+      "たなか",
+      "<ruby>人気<rt>にんき</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>だけあって、<ruby>毎日<rt>まいにち</rt></ruby><ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れるそうですよ。"
+    ],
+    [
+      "マイ",
+      "<ruby>通勤<rt>つうきん</rt></ruby><ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>何<rt>なに</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでるの？",
+      "リー",
+      "まんが。<ruby>面白<rt>おもしろ</rt></ruby>くて、<ruby>笑<rt>わら</rt></ruby>わずにはいられないんだ。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Letter of thanks",
+    "text_jp": "たなか<ruby>課長<rt>かちょう</rt></ruby>へ\n<ruby>先日<rt>せんじつ</rt></ruby>は<ruby>大変<rt>たいへん</rt></ruby>お<ruby>世話<rt>せわ</rt></ruby>になりました。<ruby>私<rt>わたし</rt></ruby>が<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えたばかりに、お<ruby>客様<rt>きゃくさま</rt></ruby>をお<ruby>待<rt>ま</rt></ruby>たせしてしまい、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>恥<rt>は</rt></ruby>ずかしく<ruby>思<rt>おも</rt></ruby>っています。\nそれなのに<ruby>課長<rt>かちょう</rt></ruby>は、すぐにお<ruby>客様<rt>きゃくさま</rt></ruby>に<ruby>説明<rt>せつめい</rt></ruby>してくださいました。さすが<ruby>経験<rt>けいけん</rt></ruby>が<ruby>長<rt>なが</rt></ruby>いだけあって、お<ruby>客様<rt>きゃくさま</rt></ruby>もすぐに<ruby>笑顔<rt>えがお</rt></ruby>になりました。<ruby>私<rt>わたし</rt></ruby>は<ruby>感動<rt>かんどう</rt></ruby>せずにはいられませんでした。\nこの<ruby>仕事<rt>しごと</rt></ruby>を<ruby>任<rt>まか</rt></ruby>された<ruby>以上<rt>いじょう</rt></ruby>、<ruby>二度<rt>にど</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じ<ruby>失敗<rt>しっぱい</rt></ruby>はしません。これからもよろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。\nアナ",
+    "en_translation": "To Section Chief Tanaka\nThank you so much for your help the other day. Just because I got the meeting time wrong, I kept the client waiting, and I feel truly ashamed.\nEven so, you explained the situation to the client at once. As you'd expect from someone with such long experience, the client was soon smiling again. I couldn't help being moved.\nNow that I have been given this job, I will never make the same mistake again. I look forward to continuing to work with you.\nAna",
+    "questions": [
+      {
+        "prompt": "What mistake did Ana make?",
+        "options": [
+          "She forgot the client's name.",
+          "She got the meeting time wrong.",
+          "She lost the documents.",
+          "She went to the wrong office."
+        ],
+        "correct": "She got the meeting time wrong.",
+        "explanation": "<ruby>私<rt>わたし</rt></ruby>が<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えたばかりに。"
+      },
+      {
+        "prompt": "What did the section chief do?",
+        "options": [
+          "Scolded Ana in front of the client",
+          "Cancelled the meeting",
+          "Explained the situation to the client at once",
+          "Asked Ana to apologise"
+        ],
+        "correct": "Explained the situation to the client at once",
+        "explanation": "<ruby>課長<rt>かちょう</rt></ruby>は、すぐにお<ruby>客様<rt>きゃくさま</rt></ruby>に<ruby>説明<rt>せつめい</rt></ruby>してくださいました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The client stayed angry.",
+        "answer": "false",
+        "explanation": "お<ruby>客様<rt>きゃくさま</rt></ruby>もすぐに<ruby>笑顔<rt>えがお</rt></ruby>になりました。"
+      },
+      {
+        "type": "gap",
+        "sentence": "この<ruby>仕事<rt>しごと</rt></ruby>を<ruby>任<rt>まか</rt></ruby>された___、<ruby>二度<rt>にど</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じ<ruby>失敗<rt>しっぱい</rt></ruby>はしません。",
+        "answers": [
+          "以上⁠",
+          "いじょう"
+        ],
+        "explanation": "<ruby>以上<rt>いじょう</rt></ruby>: now that."
+      },
+      {
+        "type": "order",
+        "prompt": "Put the events in order.",
+        "steps": [
+          "Ana got the meeting time wrong",
+          "The client was kept waiting",
+          "The section chief explained to the client",
+          "Ana wrote a letter of thanks"
+        ],
+        "explanation": "<ruby>間違<rt>まちが</rt></ruby>えた → お<ruby>待<rt>ま</rt></ruby>たせ → <ruby>説明<rt>せつめい</rt></ruby> → <ruby>手紙<rt>てがみ</rt></ruby>."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>約束<rt>やくそく</rt></ruby>した＿＿、<ruby>守<rt>まも</rt></ruby>ります。",
+      "options": [
+        "ばかりに",
+        "あまり",
+        "<ruby>以上<rt>いじょう</rt></ruby>",
+        "だけあって"
+      ],
+      "correct": "<ruby>以上<rt>いじょう</rt></ruby>",
+      "explanation": "Now that: <ruby>以上<rt>いじょう</rt></ruby>."
+    },
+    {
+      "prompt": "Complete: <ruby>一言<rt>ひとこと</rt></ruby><ruby>言<rt>い</rt></ruby>った＿＿、<ruby>怒<rt>おこ</rt></ruby>らせてしまった。",
+      "options": [
+        "<ruby>以上<rt>いじょう</rt></ruby>",
+        "だけあって",
+        "からには",
+        "ばかりに"
+      ],
+      "correct": "ばかりに",
+      "explanation": "Just because (regret): ばかりに."
+    },
+    {
+      "prompt": "Complete: さすがプロ＿＿、<ruby>上手<rt>じょうず</rt></ruby>だ。",
+      "options": [
+        "だけあって",
+        "ばかりに",
+        "あまり",
+        "<ruby>以上<rt>いじょう</rt></ruby>"
+      ],
+      "correct": "だけあって",
+      "explanation": "As expected: だけあって."
+    },
+    {
+      "prompt": "Complete: うれしさの＿＿、ないてしまった。",
+      "options": [
+        "だけ",
+        "あまり",
+        "ばかり",
+        "<ruby>以上<rt>いじょう</rt></ruby>"
+      ],
+      "correct": "あまり",
+      "explanation": "Out of too much: あまり."
+    },
+    {
+      "prompt": "Complete: おかしくて、<ruby>笑<rt>わら</rt></ruby>わ＿＿いられなかった。",
+      "options": [
+        "ないで",
+        "ずに",
+        "ずには",
+        "なくて"
+      ],
+      "correct": "ずには",
+      "explanation": "Can't help: ずにはいられない."
+    },
+    {
+      "prompt": "Which word means \"effect\"?",
+      "options": [
+        "<ruby>管理<rt>かんり</rt></ruby>",
+        "<ruby>勇気<rt>ゆうき</rt></ruby>",
+        "<ruby>賛成<rt>さんせい</rt></ruby>",
+        "<ruby>効果<rt>こうか</rt></ruby>"
+      ],
+      "correct": "<ruby>効果<rt>こうか</rt></ruby>",
+      "explanation": "<ruby>効果<rt>こうか</rt></ruby>: effect."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which sentence is wrong?",
+      "options": [
+        "<ruby>練習<rt>れんしゅう</rt></ruby>したばかりに、<ruby>勝<rt>か</rt></ruby>てた。",
+        "ねぼうしたばかりに、<ruby>遅<rt>おく</rt></ruby>れた。",
+        "<ruby>練習<rt>れんしゅう</rt></ruby>しただけあって、<ruby>勝<rt>か</rt></ruby>てた。",
+        "<ruby>練習<rt>れんしゅう</rt></ruby>した<ruby>以上<rt>いじょう</rt></ruby>、<ruby>勝<rt>か</rt></ruby>ちたい。"
+      ],
+      "correct": "<ruby>練習<rt>れんしゅう</rt></ruby>したばかりに、<ruby>勝<rt>か</rt></ruby>てた。",
+      "explanation": "ばかりに is only for bad results."
+    },
+    {
+      "prompt": "Read: <ruby>期待<rt>きたい</rt></ruby>していただけに、<ruby>負<rt>ま</rt></ruby>けて<ruby>悲<rt>かな</rt></ruby>しい。",
+      "options": [
+        "I didn't expect to win, so I'm fine.",
+        "Because I'd had high hopes, losing is all the sadder.",
+        "I won as I expected.",
+        "I'm sad because I didn't try."
+      ],
+      "correct": "Because I'd had high hopes, losing is all the sadder.",
+      "explanation": "だけに: all the more because."
+    },
+    {
+      "prompt": "Which word means \"commuting\"?",
+      "options": [
+        "<ruby>管理<rt>かんり</rt></ruby>",
+        "<ruby>課長<rt>かちょう</rt></ruby>",
+        "<ruby>通勤<rt>つうきん</rt></ruby>",
+        "<ruby>困<rt>こま</rt></ruby>る"
+      ],
+      "correct": "<ruby>通勤<rt>つうきん</rt></ruby>",
+      "explanation": "<ruby>通勤<rt>つうきん</rt></ruby>: commuting."
+    },
+    {
+      "prompt": "Read: <ruby>心配<rt>しんぱい</rt></ruby>のあまり、<ruby>電話<rt>でんわ</rt></ruby>せずにはいられなかった。",
+      "options": [
+        "I didn't phone because I wasn't worried.",
+        "I phoned, so I stopped worrying.",
+        "I couldn't phone because I was busy.",
+        "I was so worried I had to phone."
+      ],
+      "correct": "I was so worried I had to phone.",
+      "explanation": "あまり + ずにはいられない."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-3-now-that",
+    "japanese-n2-unit-3-just-because",
+    "japanese-n2-unit-3-as-expected",
+    "japanese-n2-unit-3-too-much",
+    "japanese-n2-unit-3-cant-help"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

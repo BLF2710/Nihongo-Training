@@ -1,0 +1,547 @@
+{
+  "id": "japanese-n1-unit-7-let-alone",
+  "slug": "n1-unit-7-let-alone",
+  "unit": "Japanese N1 Unit 7",
+  "unit_number": 7,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Let Alone Swimming",
+  "title_jp": "〜は おろか",
+  "objectives": [
+    "I can say something is impossible, let alone something harder.",
+    "Say \"let alone\" with N はおろか",
+    "Say \"not only, but also\" with N もさることながら",
+    "Talk about springs, rivers, bays, tides, sinking, drops, dissolving and liquids"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>温泉<rt>おんせん</rt></ruby>",
+      "",
+      "hot spring"
+    ],
+    [
+      "<ruby>運河<rt>うんが</rt></ruby>",
+      "",
+      "canal"
+    ],
+    [
+      "<ruby>湾<rt>わん</rt></ruby>",
+      "",
+      "bay"
+    ],
+    [
+      "<ruby>潮<rt>しお</rt></ruby>",
+      "",
+      "tide"
+    ],
+    [
+      "<ruby>満潮<rt>まんちょう</rt></ruby>",
+      "",
+      "high tide"
+    ],
+    [
+      "<ruby>沈<rt>しず</rt></ruby>む",
+      "",
+      "to sink, set"
+    ],
+    [
+      "<ruby>一滴<rt>いってき</rt></ruby>",
+      "",
+      "one drop"
+    ],
+    [
+      "<ruby>溶<rt>と</rt></ruby>ける",
+      "",
+      "to melt, dissolve"
+    ],
+    [
+      "<ruby>液体<rt>えきたい</rt></ruby>",
+      "",
+      "liquid"
+    ],
+    [
+      "<ruby>血液<rt>けつえき</rt></ruby>",
+      "",
+      "blood"
+    ],
+    [
+      "〜はおろか",
+      "",
+      "let alone"
+    ],
+    [
+      "〜もさることながら",
+      "",
+      "not only, but also"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "温泉",
+      "word_reading": "おんせん"
+    },
+    {
+      "word_japanese": "運河",
+      "word_reading": "うんが"
+    },
+    {
+      "word_japanese": "湾",
+      "word_reading": "わん"
+    },
+    {
+      "word_japanese": "潮",
+      "word_reading": "しお"
+    },
+    {
+      "word_japanese": "満潮",
+      "word_reading": "まんちょう"
+    },
+    {
+      "word_japanese": "沈む",
+      "word_reading": "しずむ"
+    },
+    {
+      "word_japanese": "一滴",
+      "word_reading": "いってき"
+    },
+    {
+      "word_japanese": "溶ける",
+      "word_reading": "とける"
+    },
+    {
+      "word_japanese": "液体",
+      "word_reading": "えきたい"
+    },
+    {
+      "word_japanese": "血液",
+      "word_reading": "けつえき"
+    }
+  ],
+  "concept": {
+    "title": "Let alone",
+    "text": "N はおろか says not even the easier thing is possible, so the harder one is out of the question; the second part has も or さえ:\n<ruby>私<rt>わたし</rt></ruby>は<ruby>泳<rt>およ</rt></ruby>ぐことはおろか、<ruby>水<rt>みず</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ることもできない。 I can't even go in the water, let alone swim.\nIt often expresses surprise or complaint.\n\nN もさることながら says N is good, but something else is even more notable:\nこの<ruby>店<rt>みせ</rt></ruby>は<ruby>味<rt>あじ</rt></ruby>もさることながら、<ruby>景色<rt>けしき</rt></ruby>がすばらしい。 This restaurant's food is good, but the view is even better.",
+    "examples": [
+      "<ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>旅行<rt>りょこう</rt></ruby>はおろか、<ruby>休日<rt>きゅうじつ</rt></ruby>さえない。",
+      "この<ruby>温泉<rt>おんせん</rt></ruby>は、お<ruby>湯<rt>ゆ</rt></ruby>もさることながら、<ruby>料理<rt>りょうり</rt></ruby>が<ruby>有名<rt>ゆうめい</rt></ruby>だ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Let alone: 〜はおろか",
+      "pattern": "N はおろか + N も / さえ",
+      "explanation": "Not even the easier thing happens.",
+      "examples": [
+        {
+          "japanese": "<ruby>私<rt>わたし</rt></ruby>は<ruby>泳<rt>およ</rt></ruby>ぐことはおろか、<ruby>水<rt>みず</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ることもできない。",
+          "romaji": "",
+          "meaning": "I can't even go in the water, let alone swim."
+        },
+        {
+          "japanese": "<ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>旅行<rt>りょこう</rt></ruby>はおろか、<ruby>休日<rt>きゅうじつ</rt></ruby>さえない。",
+          "romaji": "",
+          "meaning": "I'm so busy I don't even get days off, let alone holidays."
+        },
+        {
+          "japanese": "さばくでは、<ruby>川<rt>かわ</rt></ruby>はおろか、<ruby>水<rt>みず</rt></ruby><ruby>一滴<rt>いってき</rt></ruby>も<ruby>見<rt>み</rt></ruby>つからなかった。",
+          "romaji": "",
+          "meaning": "In the desert we couldn't find a drop of water, let alone a river."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>漢字<rt>かんじ</rt></ruby>はおろか、ひらがなも<ruby>書<rt>か</rt></ruby>けない。",
+          "romaji": "",
+          "meaning": "He can't even write hiragana, let alone kanji."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Not only, but also: 〜もさることながら",
+      "pattern": "N もさることながら + N も / が",
+      "explanation": "N is fine, but the next thing stands out even more.",
+      "examples": [
+        {
+          "japanese": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>味<rt>あじ</rt></ruby>もさることながら、<ruby>景色<rt>けしき</rt></ruby>がすばらしい。",
+          "romaji": "",
+          "meaning": "This restaurant's food is good, but the view is even better."
+        },
+        {
+          "japanese": "この<ruby>温泉<rt>おんせん</rt></ruby>は、お<ruby>湯<rt>ゆ</rt></ruby>もさることながら、<ruby>料理<rt>りょうり</rt></ruby>が<ruby>有名<rt>ゆうめい</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "This hot spring is known for its food even more than its water."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>作品<rt>さくひん</rt></ruby>は、<ruby>内容<rt>ないよう</rt></ruby>もさることながら、<ruby>文章<rt>ぶんしょう</rt></ruby>の<ruby>美<rt>うつく</rt></ruby>しさがみりょくだ。",
+          "romaji": "",
+          "meaning": "His work's content is good, but the beauty of his writing is its real charm."
+        },
+        {
+          "japanese": "<ruby>湾<rt>わん</rt></ruby>に<ruby>沈<rt>しず</rt></ruby>む<ruby>夕日<rt>ゆうひ</rt></ruby>もさることながら、<ruby>夜景<rt>やけい</rt></ruby>も<ruby>見事<rt>みごと</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "The sunset over the bay is lovely, and the night view is splendid too."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "この<ruby>町<rt>まち</rt></ruby>には<ruby>昔<rt>むかし</rt></ruby>の<ruby>運河<rt>うんが</rt></ruby>が<ruby>残<rt>のこ</rt></ruby>っている。",
+      "Old canals remain in this town."
+    ],
+    [
+      "<ruby>満潮<rt>まんちょう</rt></ruby>になると、この<ruby>道<rt>みち</rt></ruby>は<ruby>海<rt>うみ</rt></ruby>に<ruby>沈<rt>しず</rt></ruby>む。",
+      "This road goes under the sea at high tide."
+    ],
+    [
+      "<ruby>暑<rt>あつ</rt></ruby>さでアイスが<ruby>溶<rt>と</rt></ruby>けてしまった。",
+      "The ice cream melted in the heat."
+    ],
+    [
+      "けんけつで<ruby>血液<rt>けつえき</rt></ruby>を<ruby>寄付<rt>きふ</rt></ruby>した。",
+      "I donated blood."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "スキー、<ruby>上手<rt>じょうず</rt></ruby>なの？",
+      "ゆき",
+      "まさか。すべることはおろか、<ruby>立<rt>た</rt></ruby>つこともできないよ。"
+    ],
+    [
+      "アナ",
+      "この<ruby>旅館<rt>りょかん</rt></ruby>、<ruby>人気<rt>にんき</rt></ruby>ですね。",
+      "たなか",
+      "<ruby>温泉<rt>おんせん</rt></ruby>もさることながら、<ruby>湾<rt>わん</rt></ruby>が<ruby>見<rt>み</rt></ruby>える<ruby>部屋<rt>へや</rt></ruby>が<ruby>人気<rt>にんき</rt></ruby>なんです。"
+    ],
+    [
+      "マイ",
+      "<ruby>飛行機<rt>ひこうき</rt></ruby>に<ruby>液体<rt>えきたい</rt></ruby>は<ruby>持<rt>も</rt></ruby>って<ruby>入<rt>はい</rt></ruby>れる？",
+      "リー",
+      "<ruby>百<rt>ひゃく</rt></ruby>ミリリットル<ruby>以下<rt>いか</rt></ruby>ならだいじょうぶだよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "泉",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "いずみ"
+      ],
+      "meaning_en": "spring",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "泉",
+          "reading": "いずみ",
+          "en": "spring"
+        },
+        {
+          "word": "温泉",
+          "reading": "おんせん",
+          "en": "hot spring"
+        }
+      ],
+      "mnemonic": "White (白) water (水) coming up."
+    },
+    {
+      "char": "河",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "かわ"
+      ],
+      "meaning_en": "river",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "河川",
+          "reading": "かせん",
+          "en": "rivers"
+        },
+        {
+          "word": "運河",
+          "reading": "うんが",
+          "en": "canal"
+        }
+      ],
+      "mnemonic": "Water (氵) that can (可) carry boats."
+    },
+    {
+      "char": "湾",
+      "onyomi": [
+        "ワン"
+      ],
+      "kunyomi": [
+        "いりえ"
+      ],
+      "meaning_en": "bay",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "湾",
+          "reading": "わん",
+          "en": "bay"
+        },
+        {
+          "word": "東京湾",
+          "reading": "とうきょうわん",
+          "en": "Tokyo Bay"
+        }
+      ],
+      "mnemonic": "Water (氵) curving like a bow (弯)."
+    },
+    {
+      "char": "潮",
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "しお",
+        "うしお"
+      ],
+      "meaning_en": "tide",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "潮",
+          "reading": "しお",
+          "en": "tide"
+        },
+        {
+          "word": "満潮",
+          "reading": "まんちょう",
+          "en": "high tide"
+        }
+      ],
+      "mnemonic": "Water (氵) that comes with the morning (朝)."
+    },
+    {
+      "char": "沈",
+      "onyomi": [
+        "チン",
+        "ジン"
+      ],
+      "kunyomi": [
+        "しず.む",
+        "しず.める"
+      ],
+      "meaning_en": "sink",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "沈む",
+          "reading": "しずむ",
+          "en": "to sink"
+        },
+        {
+          "word": "沈下",
+          "reading": "ちんか",
+          "en": "sinking"
+        }
+      ],
+      "mnemonic": "Water (氵) closing over a person."
+    },
+    {
+      "char": "滴",
+      "onyomi": [
+        "テキ"
+      ],
+      "kunyomi": [
+        "しずく",
+        "したた.る"
+      ],
+      "meaning_en": "drop",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "一滴",
+          "reading": "いってき",
+          "en": "one drop"
+        },
+        {
+          "word": "水滴",
+          "reading": "すいてき",
+          "en": "water drop"
+        }
+      ],
+      "mnemonic": "Water (氵) falling one drop at a time."
+    },
+    {
+      "char": "溶",
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "と.ける",
+        "と.かす",
+        "と.く"
+      ],
+      "meaning_en": "dissolve",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "溶ける",
+          "reading": "とける",
+          "en": "to melt"
+        },
+        {
+          "word": "溶岩",
+          "reading": "ようがん",
+          "en": "lava"
+        }
+      ],
+      "mnemonic": "Water (氵) that holds (容) everything."
+    },
+    {
+      "char": "液",
+      "onyomi": [
+        "エキ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "liquid",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "液体",
+          "reading": "えきたい",
+          "en": "liquid"
+        },
+        {
+          "word": "血液",
+          "reading": "けつえき",
+          "en": "blood"
+        }
+      ],
+      "mnemonic": "Water (氵) at night (夜): dew."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>泳<rt>およ</rt></ruby>ぐことは＿＿、<ruby>水<rt>みず</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ることもできない。",
+      "options": [
+        "おろか",
+        "さることながら",
+        "たりとも",
+        "ならでは"
+      ],
+      "correct": "おろか",
+      "explanation": "Let alone: はおろか."
+    },
+    {
+      "prompt": "Complete: この<ruby>店<rt>みせ</rt></ruby>は<ruby>味<rt>あじ</rt></ruby>も＿＿、<ruby>景色<rt>けしき</rt></ruby>がすばらしい。",
+      "options": [
+        "おろか",
+        "さることながら",
+        "たりとも",
+        "ほかならない"
+      ],
+      "correct": "さることながら",
+      "explanation": "Not only, but also: もさることながら."
+    },
+    {
+      "prompt": "What usually appears in the second part of はおろか?",
+      "options": [
+        "から",
+        "ので",
+        "も or さえ",
+        "ば"
+      ],
+      "correct": "も or さえ",
+      "explanation": "はおろか … も / さえ."
+    },
+    {
+      "prompt": "Which word means \"high tide\"?",
+      "options": [
+        "<ruby>温泉<rt>おんせん</rt></ruby>",
+        "<ruby>運河<rt>うんが</rt></ruby>",
+        "<ruby>血液<rt>けつえき</rt></ruby>",
+        "<ruby>満潮<rt>まんちょう</rt></ruby>"
+      ],
+      "correct": "<ruby>満潮<rt>まんちょう</rt></ruby>",
+      "explanation": "<ruby>満潮<rt>まんちょう</rt></ruby>: high tide."
+    },
+    {
+      "prompt": "How is 液体⁠ read?",
+      "options": [
+        "えきたい",
+        "えきてい",
+        "やきたい",
+        "えたい"
+      ],
+      "correct": "えきたい",
+      "explanation": "液体⁠ is read えきたい."
+    },
+    {
+      "prompt": "Review (lesson 3): complete <ruby>一日<rt>いちにち</rt></ruby>＿＿<ruby>休<rt>やす</rt></ruby>んだことはない。",
+      "options": [
+        "おろか",
+        "たりとも",
+        "ならでは",
+        "さることながら"
+      ],
+      "correct": "たりとも",
+      "explanation": "Not even one: たりとも."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>旅行<rt>りょこう</rt></ruby>はおろか、<ruby>休日<rt>きゅうじつ</rt></ruby>さえない。",
+      "options": [
+        "I travel a lot.",
+        "I have many days off.",
+        "No days off, let alone holidays.",
+        "I'm going on holiday soon."
+      ],
+      "correct": "No days off, let alone holidays.",
+      "explanation": "はおろか: let alone."
+    },
+    {
+      "prompt": "Which word means \"to sink\"?",
+      "options": [
+        "<ruby>溶<rt>と</rt></ruby>ける",
+        "<ruby>流<rt>なが</rt></ruby>れる",
+        "<ruby>浮<rt>う</rt></ruby>く",
+        "<ruby>沈<rt>しず</rt></ruby>む"
+      ],
+      "correct": "<ruby>沈<rt>しず</rt></ruby>む",
+      "explanation": "<ruby>沈<rt>しず</rt></ruby>む: to sink."
+    },
+    {
+      "prompt": "Read: この<ruby>温泉<rt>おんせん</rt></ruby>は、お<ruby>湯<rt>ゆ</rt></ruby>もさることながら、<ruby>料理<rt>りょうり</rt></ruby>が<ruby>有名<rt>ゆうめい</rt></ruby>だ。",
+      "options": [
+        "The hot spring is famous for its food as well as its water.",
+        "The water is bad.",
+        "The food is terrible.",
+        "The hot spring has no food."
+      ],
+      "correct": "The hot spring is famous for its food as well as its water.",
+      "explanation": "もさることながら: not only, but also."
+    },
+    {
+      "prompt": "Read: <ruby>暑<rt>あつ</rt></ruby>さでアイスが<ruby>溶<rt>と</rt></ruby>けてしまった。",
+      "options": [
+        "The ice cream froze.",
+        "The ice cream melted in the heat.",
+        "I ate the ice cream quickly.",
+        "It was too cold for ice cream."
+      ],
+      "correct": "The ice cream melted in the heat.",
+      "explanation": "<ruby>溶<rt>と</rt></ruby>ける: to melt."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-7-not-a-single"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

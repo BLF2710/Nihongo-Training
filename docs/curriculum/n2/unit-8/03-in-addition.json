@@ -1,0 +1,502 @@
+{
+  "id": "japanese-n2-unit-8-in-addition",
+  "slug": "n2-unit-8-in-addition",
+  "unit": "Japanese N2 Unit 8",
+  "unit_number": 8,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "In Addition to That",
+  "title_jp": "〜に くわえて・〜うえに",
+  "objectives": [
+    "I can add one point to another formally.",
+    "Add a point with N に<ruby>加<rt>くわ</rt></ruby>えて",
+    "Say \"on top of\" with 〜うえ(に)",
+    "Talk about ships, voyages, roads, the way and bridges"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>船<rt>ふね</rt></ruby>",
+      "",
+      "ship, boat"
+    ],
+    [
+      "<ruby>船便<rt>ふなびん</rt></ruby>",
+      "",
+      "sea mail"
+    ],
+    [
+      "<ruby>航空<rt>こうくう</rt></ruby>",
+      "",
+      "aviation, air"
+    ],
+    [
+      "<ruby>航海<rt>こうかい</rt></ruby>",
+      "",
+      "voyage (+ する)"
+    ],
+    [
+      "<ruby>道路<rt>どうろ</rt></ruby>",
+      "",
+      "road"
+    ],
+    [
+      "<ruby>線路<rt>せんろ</rt></ruby>",
+      "",
+      "railway track"
+    ],
+    [
+      "<ruby>途中<rt>とちゅう</rt></ruby>",
+      "",
+      "on the way, midway"
+    ],
+    [
+      "<ruby>橋<rt>はし</rt></ruby>",
+      "",
+      "bridge"
+    ],
+    [
+      "<ruby>指輪<rt>ゆびわ</rt></ruby>",
+      "",
+      "ring"
+    ],
+    [
+      "<ruby>車輪<rt>しゃりん</rt></ruby>",
+      "",
+      "wheel"
+    ],
+    [
+      "〜に<ruby>加<rt>くわ</rt></ruby>えて",
+      "",
+      "in addition to"
+    ],
+    [
+      "〜うえ(に)",
+      "",
+      "on top of, besides"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "船",
+      "word_reading": "ふね"
+    },
+    {
+      "word_japanese": "船便",
+      "word_reading": "ふなびん"
+    },
+    {
+      "word_japanese": "航空",
+      "word_reading": "こうくう"
+    },
+    {
+      "word_japanese": "航海",
+      "word_reading": "こうかい"
+    },
+    {
+      "word_japanese": "道路",
+      "word_reading": "どうろ"
+    },
+    {
+      "word_japanese": "線路",
+      "word_reading": "せんろ"
+    },
+    {
+      "word_japanese": "途中",
+      "word_reading": "とちゅう"
+    },
+    {
+      "word_japanese": "橋",
+      "word_reading": "はし"
+    },
+    {
+      "word_japanese": "指輪",
+      "word_reading": "ゆびわ"
+    },
+    {
+      "word_japanese": "車輪",
+      "word_reading": "しゃりん"
+    }
+  ],
+  "concept": {
+    "title": "And on top of that",
+    "text": "N に<ruby>加<rt>くわ</rt></ruby>えて adds one thing to another, formally:\n<ruby>雨<rt>あめ</rt></ruby>に<ruby>加<rt>くわ</rt></ruby>えて、<ruby>風<rt>かぜ</rt></ruby>も<ruby>強<rt>つよ</rt></ruby>くなった。 On top of the rain, the wind got stronger.\n\nN の / plain form (な-adj な) + うえ(に) piles up two points in the same direction, both good or both bad:\nこの<ruby>店<rt>みせ</rt></ruby>は<ruby>安<rt>やす</rt></ruby>いうえに、おいしい。 This place is cheap, and tasty too.\nDon't mix a good and a bad point with うえに.",
+    "examples": [
+      "<ruby>交通費<rt>こうつうひ</rt></ruby>に<ruby>加<rt>くわ</rt></ruby>えて、<ruby>食事代<rt>しょくじだい</rt></ruby>も<ruby>出<rt>で</rt></ruby>る。",
+      "<ruby>道<rt>みち</rt></ruby>に<ruby>迷<rt>まよ</rt></ruby>ったうえに、<ruby>雨<rt>あめ</rt></ruby>まで<ruby>降<rt>ふ</rt></ruby>ってきた。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "In addition to: 〜に<ruby>加<rt>くわ</rt></ruby>えて",
+      "pattern": "N + に<ruby>加<rt>くわ</rt></ruby>えて / に<ruby>加<rt>くわ</rt></ruby>え",
+      "explanation": "Formal. Common in notices and the news.",
+      "examples": [
+        {
+          "japanese": "<ruby>雨<rt>あめ</rt></ruby>に<ruby>加<rt>くわ</rt></ruby>えて、<ruby>風<rt>かぜ</rt></ruby>も<ruby>強<rt>つよ</rt></ruby>くなった。",
+          "romaji": "",
+          "meaning": "On top of the rain, the wind got stronger."
+        },
+        {
+          "japanese": "<ruby>交通費<rt>こうつうひ</rt></ruby>に<ruby>加<rt>くわ</rt></ruby>えて、<ruby>食事代<rt>しょくじだい</rt></ruby>も<ruby>出<rt>で</rt></ruby>る。",
+          "romaji": "",
+          "meaning": "Meals are paid for in addition to travel."
+        },
+        {
+          "japanese": "<ruby>道路<rt>どうろ</rt></ruby>の<ruby>工事<rt>こうじ</rt></ruby>に<ruby>加<rt>くわ</rt></ruby>え、<ruby>橋<rt>はし</rt></ruby>のしゅうりも<ruby>始<rt>はじ</rt></ruby>まった。",
+          "romaji": "",
+          "meaning": "Besides the roadworks, repairs on the bridge have started too."
+        },
+        {
+          "japanese": "<ruby>英語<rt>えいご</rt></ruby>に<ruby>加<rt>くわ</rt></ruby>えて、<ruby>中国語<rt>ちゅうごくご</rt></ruby>も<ruby>勉強<rt>べんきょう</rt></ruby>している。",
+          "romaji": "",
+          "meaning": "I'm studying Chinese as well as English."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "On top of: 〜うえ(に)",
+      "pattern": "N の / plain form (な-adj な) + うえ(に)",
+      "explanation": "Both points go the same way: good + good, or bad + bad.",
+      "examples": [
+        {
+          "japanese": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>安<rt>やす</rt></ruby>いうえに、おいしい。",
+          "romaji": "",
+          "meaning": "This place is cheap, and tasty too."
+        },
+        {
+          "japanese": "<ruby>道<rt>みち</rt></ruby>に<ruby>迷<rt>まよ</rt></ruby>ったうえに、<ruby>雨<rt>あめ</rt></ruby>まで<ruby>降<rt>ふ</rt></ruby>ってきた。",
+          "romaji": "",
+          "meaning": "I got lost, and then it started to rain as well."
+        },
+        {
+          "japanese": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>なうえに、<ruby>仕事<rt>しごと</rt></ruby>もできる。",
+          "romaji": "",
+          "meaning": "She's kind, and good at her job too."
+        },
+        {
+          "japanese": "<ruby>今日<rt>きょう</rt></ruby>はねぼうしたうえ、<ruby>途中<rt>とちゅう</rt></ruby>で<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まった。",
+          "romaji": "",
+          "meaning": "I overslept today, and on top of that the train stopped on the way."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>船便<rt>ふなびん</rt></ruby>で<ruby>送<rt>おく</rt></ruby>ると、<ruby>安<rt>やす</rt></ruby>いが<ruby>時間<rt>じかん</rt></ruby>がかかる。",
+      "Sending luggage by sea mail is cheap but slow."
+    ],
+    [
+      "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>若<rt>わか</rt></ruby>いころ、<ruby>長<rt>なが</rt></ruby>い<ruby>航海<rt>こうかい</rt></ruby>に<ruby>出<rt>で</rt></ruby>たそうだ。",
+      "They say my grandfather went on a long voyage when he was young."
+    ],
+    [
+      "<ruby>線路<rt>せんろ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってはいけません。",
+      "Do not go onto the railway tracks."
+    ],
+    [
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>彼女<rt>かのじょ</rt></ruby>に<ruby>指輪<rt>ゆびわ</rt></ruby>をプレゼントした。",
+      "He gave her a ring."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>今日<rt>きょう</rt></ruby>、ついてないんだ。",
+      "ゆき",
+      "どうしたの？"
+    ],
+    [
+      "けん",
+      "ねぼうしたうえに、<ruby>途中<rt>とちゅう</rt></ruby>でかさをなくしたんだ。",
+      "ゆき",
+      "それは<ruby>大変<rt>たいへん</rt></ruby>だったね。"
+    ],
+    [
+      "アナ",
+      "この<ruby>荷物<rt>にもつ</rt></ruby>、<ruby>航空便<rt>こうくうびん</rt></ruby>と<ruby>船便<rt>ふなびん</rt></ruby>、どちらがいいですか。",
+      "<ruby>局員<rt>きょくいん</rt></ruby>",
+      "<ruby>早<rt>はや</rt></ruby>さに<ruby>加<rt>くわ</rt></ruby>えて、<ruby>安全<rt>あんぜん</rt></ruby>さを<ruby>考<rt>かんが</rt></ruby>えると、<ruby>航空便<rt>こうくうびん</rt></ruby>ですね。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>新<rt>あたら</rt></ruby>しい<ruby>橋<rt>はし</rt></ruby>、もうわたった？",
+      "リー",
+      "うん。<ruby>景色<rt>けしき</rt></ruby>がきれいなうえに、<ruby>道路<rt>どうろ</rt></ruby>も<ruby>広<rt>ひろ</rt></ruby>くて<ruby>走<rt>はし</rt></ruby>りやすいよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "船",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "ふね",
+        "ふな-"
+      ],
+      "meaning_en": "ship",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "船",
+          "reading": "ふね",
+          "en": "ship"
+        },
+        {
+          "word": "船便",
+          "reading": "ふなびん",
+          "en": "sea mail"
+        }
+      ],
+      "mnemonic": "A boat (舟) carrying people along a channel."
+    },
+    {
+      "char": "航",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "voyage",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "航空",
+          "reading": "こうくう",
+          "en": "aviation"
+        },
+        {
+          "word": "航海",
+          "reading": "こうかい",
+          "en": "voyage"
+        }
+      ],
+      "mnemonic": "A boat (舟) crossing high waves."
+    },
+    {
+      "char": "路",
+      "onyomi": [
+        "ロ",
+        "ル"
+      ],
+      "kunyomi": [
+        "-じ",
+        "みち"
+      ],
+      "meaning_en": "road, path",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "道路",
+          "reading": "どうろ",
+          "en": "road"
+        },
+        {
+          "word": "線路",
+          "reading": "せんろ",
+          "en": "railway track"
+        }
+      ],
+      "mnemonic": "Feet (足) going each (各) their own way."
+    },
+    {
+      "char": "途",
+      "onyomi": [
+        "ト"
+      ],
+      "kunyomi": [
+        "みち"
+      ],
+      "meaning_en": "route, way",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "途中",
+          "reading": "とちゅう",
+          "en": "on the way"
+        },
+        {
+          "word": "前途",
+          "reading": "ぜんと",
+          "en": "the road ahead"
+        }
+      ],
+      "mnemonic": "Moving (辶) along the remaining (余) way."
+    },
+    {
+      "char": "橋",
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "はし"
+      ],
+      "meaning_en": "bridge",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "橋",
+          "reading": "はし",
+          "en": "bridge"
+        },
+        {
+          "word": "歩道橋",
+          "reading": "ほどうきょう",
+          "en": "footbridge"
+        }
+      ],
+      "mnemonic": "A tall (喬) wooden (木) bridge."
+    },
+    {
+      "char": "輪",
+      "onyomi": [
+        "リン"
+      ],
+      "kunyomi": [
+        "わ"
+      ],
+      "meaning_en": "ring, wheel",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "指輪",
+          "reading": "ゆびわ",
+          "en": "ring"
+        },
+        {
+          "word": "車輪",
+          "reading": "しゃりん",
+          "en": "wheel"
+        }
+      ],
+      "mnemonic": "A cart (車) with ordered spokes."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>雨<rt>あめ</rt></ruby>に＿＿、<ruby>風<rt>かぜ</rt></ruby>も<ruby>強<rt>つよ</rt></ruby>くなった。",
+      "options": [
+        "わたって",
+        "めぐって",
+        "かけては",
+        "<ruby>加<rt>くわ</rt></ruby>えて"
+      ],
+      "correct": "<ruby>加<rt>くわ</rt></ruby>えて",
+      "explanation": "In addition to: に<ruby>加<rt>くわ</rt></ruby>えて."
+    },
+    {
+      "prompt": "Complete: この<ruby>店<rt>みせ</rt></ruby>は<ruby>安<rt>やす</rt></ruby>い＿＿、おいしい。",
+      "options": [
+        "うえに",
+        "<ruby>反面<rt>はんめん</rt></ruby>",
+        "ものの",
+        "くせに"
+      ],
+      "correct": "うえに",
+      "explanation": "On top of: うえに."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>なうえに、<ruby>仕事<rt>しごと</rt></ruby>ができない。",
+        "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>なうえに、<ruby>仕事<rt>しごと</rt></ruby>もできる。",
+        "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>のうえに、<ruby>仕事<rt>しごと</rt></ruby>もできる。",
+        "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>うえに、<ruby>仕事<rt>しごと</rt></ruby>もできる。"
+      ],
+      "correct": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>なうえに、<ruby>仕事<rt>しごと</rt></ruby>もできる。",
+      "explanation": "うえに: both points the same way; な-adj な."
+    },
+    {
+      "prompt": "Which word means \"on the way\"?",
+      "options": [
+        "<ruby>道路<rt>どうろ</rt></ruby>",
+        "<ruby>線路<rt>せんろ</rt></ruby>",
+        "<ruby>途中<rt>とちゅう</rt></ruby>",
+        "<ruby>航海<rt>こうかい</rt></ruby>"
+      ],
+      "correct": "<ruby>途中<rt>とちゅう</rt></ruby>",
+      "explanation": "<ruby>途中<rt>とちゅう</rt></ruby>: on the way."
+    },
+    {
+      "prompt": "How is 指輪⁠ read?",
+      "options": [
+        "しりん",
+        "ゆびりん",
+        "さしわ",
+        "ゆびわ"
+      ],
+      "correct": "ゆびわ",
+      "explanation": "指輪⁠ is read ゆびわ."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>三日間<rt>みっかかん</rt></ruby>に＿＿、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われた。",
+      "options": [
+        "わたって",
+        "<ruby>加<rt>くわ</rt></ruby>えて",
+        "うえに",
+        "めぐって"
+      ],
+      "correct": "わたって",
+      "explanation": "Over a period: にわたって."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>交通費<rt>こうつうひ</rt></ruby>に<ruby>加<rt>くわ</rt></ruby>えて、<ruby>食事代<rt>しょくじだい</rt></ruby>も<ruby>出<rt>で</rt></ruby>る。",
+      "options": [
+        "Only travel is paid for.",
+        "Meals are paid for as well as travel.",
+        "Meals are paid instead of travel.",
+        "Nothing is paid for."
+      ],
+      "correct": "Meals are paid for as well as travel.",
+      "explanation": "に<ruby>加<rt>くわ</rt></ruby>えて: in addition to."
+    },
+    {
+      "prompt": "Which word means \"railway track\"?",
+      "options": [
+        "<ruby>道路<rt>どうろ</rt></ruby>",
+        "<ruby>車輪<rt>しゃりん</rt></ruby>",
+        "<ruby>線路<rt>せんろ</rt></ruby>",
+        "<ruby>橋<rt>はし</rt></ruby>"
+      ],
+      "correct": "<ruby>線路<rt>せんろ</rt></ruby>",
+      "explanation": "<ruby>線路<rt>せんろ</rt></ruby>: railway track."
+    },
+    {
+      "prompt": "Read: <ruby>道<rt>みち</rt></ruby>に<ruby>迷<rt>まよ</rt></ruby>ったうえに、<ruby>雨<rt>あめ</rt></ruby>まで<ruby>降<rt>ふ</rt></ruby>ってきた。",
+      "options": [
+        "I got lost because of the rain.",
+        "It rained, but I found my way.",
+        "I didn't get lost in the rain.",
+        "I got lost, and it started raining too."
+      ],
+      "correct": "I got lost, and it started raining too.",
+      "explanation": "うえに: on top of."
+    },
+    {
+      "prompt": "Read: <ruby>荷物<rt>にもつ</rt></ruby>を<ruby>船便<rt>ふなびん</rt></ruby>で<ruby>送<rt>おく</rt></ruby>ると、<ruby>安<rt>やす</rt></ruby>いが<ruby>時間<rt>じかん</rt></ruby>がかかる。",
+      "options": [
+        "Sea mail is cheap but slow.",
+        "Sea mail is fast and expensive.",
+        "Sea mail is free.",
+        "Luggage can't go by sea."
+      ],
+      "correct": "Sea mail is cheap but slow.",
+      "explanation": "<ruby>船便<rt>ふなびん</rt></ruby>: sea mail."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-8-throughout"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

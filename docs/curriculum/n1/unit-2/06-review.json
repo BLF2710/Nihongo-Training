@@ -1,0 +1,289 @@
+{
+  "id": "japanese-n1-unit-2-review",
+  "slug": "n1-unit-2-review",
+  "unit": "Japanese N1 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 2 Review",
+  "title_jp": "ユニット2の ふくしゅう",
+  "objectives": [
+    "I can describe things at their extremes.",
+    "Choose between <ruby>極<rt>きわ</rt></ruby>まりない, のいたり, にたえない, といったらない and にとどまらず",
+    "Read a letter of thanks"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>敬語<rt>けいご</rt></ruby>",
+      "",
+      "honorific language"
+    ],
+    [
+      "<ruby>感謝<rt>かんしゃ</rt></ruby>",
+      "",
+      "gratitude (+ する)"
+    ],
+    [
+      "<ruby>成功<rt>せいこう</rt></ruby>",
+      "",
+      "success (+ する)"
+    ],
+    [
+      "<ruby>博物館<rt>はくぶつかん</rt></ruby>",
+      "",
+      "museum"
+    ],
+    [
+      "<ruby>悩<rt>なや</rt></ruby>み",
+      "",
+      "worry, trouble"
+    ],
+    [
+      "<ruby>患者<rt>かんじゃ</rt></ruby>",
+      "",
+      "patient"
+    ],
+    [
+      "<ruby>地震<rt>じしん</rt></ruby>",
+      "",
+      "earthquake"
+    ],
+    [
+      "<ruby>乾燥<rt>かんそう</rt></ruby>",
+      "",
+      "dryness (+ する)"
+    ],
+    [
+      "<ruby>地域<rt>ちいき</rt></ruby>",
+      "",
+      "region, area"
+    ],
+    [
+      "<ruby>輸出<rt>ゆしゅつ</rt></ruby>",
+      "",
+      "export (+ する)"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 2 together",
+    "text": "Limits and extremes:\n・<ruby>極<rt>きわ</rt></ruby>まりない / <ruby>極<rt>きわ</rt></ruby>まる: utterly (critical)\n・のいたり: the height of (formal); の<ruby>極<rt>きわ</rt></ruby>み: the utmost\n・にたえない: too … to bear, deeply felt; にたえる: worth\n・といったらない / ありはしない: indescribably\n・にとどまらず / のみならず: not limited to, not only",
+    "examples": [
+      "<ruby>光栄<rt>こうえい</rt></ruby>のいたりです。",
+      "<ruby>国内<rt>こくない</rt></ruby>にとどまらず、<ruby>海外<rt>かいがい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>だ。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>地震<rt>じしん</rt></ruby>の<ruby>後<rt>あと</rt></ruby>、<ruby>病院<rt>びょういん</rt></ruby>は<ruby>患者<rt>かんじゃ</rt></ruby>でいっぱいだった。",
+      "After the earthquake, the hospital was full of patients."
+    ],
+    [
+      "<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>乾燥<rt>かんそう</rt></ruby>は、この<ruby>地域<rt>ちいき</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>悩<rt>なや</rt></ruby>みだ。",
+      "Winter dryness is a big problem in this region."
+    ],
+    [
+      "<ruby>博物館<rt>はくぶつかん</rt></ruby>の<ruby>展示<rt>てんじ</rt></ruby>は<ruby>成功<rt>せいこう</rt></ruby>し、<ruby>海外<rt>かいがい</rt></ruby>にも<ruby>輸出<rt>ゆしゅつ</rt></ruby>された。",
+      "The museum's exhibition was a success and even went abroad."
+    ],
+    [
+      "<ruby>敬語<rt>けいご</rt></ruby>で<ruby>感謝<rt>かんしゃ</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちを<ruby>伝<rt>つた</rt></ruby>えた。",
+      "I expressed my thanks in polite language."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>店員<rt>てんいん</rt></ruby>、<ruby>客<rt>きゃく</rt></ruby>に<ruby>怒鳴<rt>どな</rt></ruby>ってたよ。",
+      "ゆき",
+      "<ruby>失礼<rt>しつれい</rt></ruby><ruby>極<rt>きわ</rt></ruby>まりないね。<ruby>見<rt>み</rt></ruby>るにたえないよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>受賞<rt>じゅしょう</rt></ruby>、おめでとうございます。",
+      "たなか",
+      "ありがとうございます。<ruby>感激<rt>かんげき</rt></ruby>のいたりです。"
+    ],
+    [
+      "マイ",
+      "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>地震<rt>じしん</rt></ruby>、<ruby>怖<rt>こわ</rt></ruby>かったね。",
+      "リー",
+      "<ruby>怖<rt>こわ</rt></ruby>いといったらなかったよ。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Letter of thanks",
+    "text_jp": "ひかり<ruby>病院<rt>びょういん</rt></ruby>の<ruby>皆様<rt>みなさま</rt></ruby>へ\n<ruby>先月<rt>せんげつ</rt></ruby>の<ruby>地震<rt>じしん</rt></ruby>の<ruby>後<rt>あと</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は<ruby>大<rt>おお</rt></ruby>けがをして、こちらに<ruby>運<rt>はこ</rt></ruby>ばれました。<ruby>痛<rt>いた</rt></ruby>さといったらなく、<ruby>不安<rt>ふあん</rt></ruby>で<ruby>夜<rt>よる</rt></ruby>も<ruby>眠<rt>ねむ</rt></ruby>れませんでした。\nそんな<ruby>中<rt>なか</rt></ruby>、<ruby>先生<rt>せんせい</rt></ruby><ruby>方<rt>がた</rt></ruby>やかんごのかたがたは、<ruby>私<rt>わたし</rt></ruby>のみならず、すべての<ruby>患者<rt>かんじゃ</rt></ruby>に<ruby>優<rt>やさ</rt></ruby>しく<ruby>声<rt>こえ</rt></ruby>をかけてくださいました。<ruby>皆様<rt>みなさま</rt></ruby>もひがいを<ruby>受<rt>う</rt></ruby>けていたのに、と<ruby>思<rt>おも</rt></ruby>うと、<ruby>感謝<rt>かんしゃ</rt></ruby>にたえません。\nおかげさまで、<ruby>今<rt>いま</rt></ruby>は<ruby>元気<rt>げんき</rt></ruby>に<ruby>歩<rt>ある</rt></ruby>けるようになりました。<ruby>皆様<rt>みなさま</rt></ruby>の<ruby>温<rt>あたた</rt></ruby>かいお<ruby>心<rt>こころ</rt></ruby>は<ruby>一生<rt>いっしょう</rt></ruby><ruby>忘<rt>わす</rt></ruby>れません。<ruby>本当<rt>ほんとう</rt></ruby>にありがとうございました。\n<ruby>田中<rt>たなか</rt></ruby><ruby>花子<rt>はなこ</rt></ruby>",
+    "en_translation": "To everyone at Hikari Hospital,\nAfter last month's earthquake, I was badly injured and brought here. The pain was indescribable, and I was so anxious I couldn't sleep at night.\nEven so, the doctors and nurses spoke kindly not only to me but to every patient. When I think that you had also suffered damage yourselves, I cannot thank you enough.\nThanks to you, I can now walk again. I will never forget your warmth. Thank you so much.\nHanako Tanaka",
+    "questions": [
+      {
+        "prompt": "Why was Ms Tanaka in hospital?",
+        "options": [
+          "She had a cold.",
+          "She was injured in an earthquake.",
+          "She was visiting a friend.",
+          "She works there."
+        ],
+        "correct": "She was injured in an earthquake.",
+        "explanation": "<ruby>地震<rt>じしん</rt></ruby>の<ruby>後<rt>あと</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は<ruby>大<rt>おお</rt></ruby>けがをして。"
+      },
+      {
+        "prompt": "Who did the staff speak kindly to?",
+        "options": [
+          "Only Ms Tanaka",
+          "Only the children",
+          "All the patients, not just her",
+          "Nobody"
+        ],
+        "correct": "All the patients, not just her",
+        "explanation": "<ruby>私<rt>わたし</rt></ruby>のみならず、すべての<ruby>患者<rt>かんじゃ</rt></ruby>に。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Ms Tanaka still cannot walk.",
+        "answer": "false",
+        "explanation": "<ruby>今<rt>いま</rt></ruby>は<ruby>元気<rt>げんき</rt></ruby>に<ruby>歩<rt>ある</rt></ruby>けるようになりました。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>皆様<rt>みなさま</rt></ruby>もひがいを<ruby>受<rt>う</rt></ruby>けていたのに、と<ruby>思<rt>おも</rt></ruby>うと、<ruby>感謝<rt>かんしゃ</rt></ruby>に___。",
+        "answers": [
+          "たえません"
+        ],
+        "explanation": "<ruby>感謝<rt>かんしゃ</rt></ruby>にたえない: deeply grateful."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence describes the pain?",
+        "explanation": "<ruby>痛<rt>いた</rt></ruby>さといったらなく、<ruby>不安<rt>ふあん</rt></ruby>で<ruby>夜<rt>よる</rt></ruby>も<ruby>眠<rt>ねむ</rt></ruby>れませんでした。",
+        "paragraph": 2,
+        "sentence": 2
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>失礼<rt>しつれい</rt></ruby>＿＿<ruby>態度<rt>たいど</rt></ruby>だ。",
+      "options": [
+        "のいたり",
+        "にたえない",
+        "<ruby>極<rt>きわ</rt></ruby>まりない",
+        "にとどまらず"
+      ],
+      "correct": "<ruby>極<rt>きわ</rt></ruby>まりない",
+      "explanation": "Utterly: <ruby>極<rt>きわ</rt></ruby>まりない."
+    },
+    {
+      "prompt": "Complete: <ruby>光栄<rt>こうえい</rt></ruby>の＿＿です。",
+      "options": [
+        "<ruby>極<rt>きわ</rt></ruby>まり",
+        "たえ",
+        "とどまり",
+        "いたり"
+      ],
+      "correct": "いたり",
+      "explanation": "The height of: のいたり."
+    },
+    {
+      "prompt": "Complete: その<ruby>写真<rt>しゃしん</rt></ruby>は<ruby>見<rt>み</rt></ruby>るに＿＿。",
+      "options": [
+        "たえない",
+        "いたらない",
+        "いったらない",
+        "とどまらない"
+      ],
+      "correct": "たえない",
+      "explanation": "Unbearable: にたえない."
+    },
+    {
+      "prompt": "Complete: <ruby>寒<rt>さむ</rt></ruby>さと＿＿。",
+      "options": [
+        "たえない",
+        "いったらない",
+        "<ruby>極<rt>きわ</rt></ruby>まらない",
+        "とどまらない"
+      ],
+      "correct": "いったらない",
+      "explanation": "Indescribably: といったらない."
+    },
+    {
+      "prompt": "Complete: <ruby>国内<rt>こくない</rt></ruby>に＿＿、<ruby>海外<rt>かいがい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>だ。",
+      "options": [
+        "たえず",
+        "<ruby>極<rt>きわ</rt></ruby>まらず",
+        "とどまらず",
+        "いたらず"
+      ],
+      "correct": "とどまらず",
+      "explanation": "Not limited to: にとどまらず."
+    },
+    {
+      "prompt": "Which word means \"patient\"?",
+      "options": [
+        "<ruby>地域<rt>ちいき</rt></ruby>",
+        "<ruby>敬語<rt>けいご</rt></ruby>",
+        "<ruby>成功<rt>せいこう</rt></ruby>",
+        "<ruby>患者<rt>かんじゃ</rt></ruby>"
+      ],
+      "correct": "<ruby>患者<rt>かんじゃ</rt></ruby>",
+      "explanation": "<ruby>患者<rt>かんじゃ</rt></ruby>: patient."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>皆様<rt>みなさま</rt></ruby>のご<ruby>協力<rt>きょうりょく</rt></ruby>に、<ruby>感謝<rt>かんしゃ</rt></ruby>にたえません。",
+      "options": [
+        "I'm deeply grateful for your help.",
+        "I can't accept your help.",
+        "Your help was unbearable.",
+        "I don't need your help."
+      ],
+      "correct": "I'm deeply grateful for your help.",
+      "explanation": "<ruby>感謝<rt>かんしゃ</rt></ruby>にたえない: deeply grateful."
+    },
+    {
+      "prompt": "Read: このサービスは<ruby>若者<rt>わかもの</rt></ruby>のみならず、こうれいしゃにも<ruby>利用<rt>りよう</rt></ruby>されている。",
+      "options": [
+        "Only young people use it.",
+        "Both young and old people use the service.",
+        "Only old people use it.",
+        "Nobody uses it."
+      ],
+      "correct": "Both young and old people use the service.",
+      "explanation": "のみならず: not only."
+    },
+    {
+      "prompt": "Which word means \"region\"?",
+      "options": [
+        "<ruby>輸出<rt>ゆしゅつ</rt></ruby>",
+        "<ruby>乾燥<rt>かんそう</rt></ruby>",
+        "<ruby>地域<rt>ちいき</rt></ruby>",
+        "<ruby>悩<rt>なや</rt></ruby>み"
+      ],
+      "correct": "<ruby>地域<rt>ちいき</rt></ruby>",
+      "explanation": "<ruby>地域<rt>ちいき</rt></ruby>: region."
+    },
+    {
+      "prompt": "Read: <ruby>高級<rt>こうきゅう</rt></ruby>ホテルで<ruby>休日<rt>きゅうじつ</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごすのは、ぜいたくの<ruby>極<rt>きわ</rt></ruby>みだ。",
+      "options": [
+        "Luxury hotels are boring.",
+        "I can't afford a hotel.",
+        "Holidays are too short.",
+        "A holiday in a luxury hotel is the height of luxury."
+      ],
+      "correct": "A holiday in a luxury hotel is the height of luxury.",
+      "explanation": "の<ruby>極<rt>きわ</rt></ruby>み: the utmost."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-2-utterly",
+    "japanese-n1-unit-2-height-of",
+    "japanese-n1-unit-2-unbearable",
+    "japanese-n1-unit-2-indescribably",
+    "japanese-n1-unit-2-not-just"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

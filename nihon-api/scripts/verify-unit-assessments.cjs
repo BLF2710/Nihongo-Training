@@ -52,9 +52,9 @@ async function main() {
     await client.query('CREATE TEMP TABLE mistakes (LIKE public.mistakes INCLUDING ALL)');
     const migration = fs.readFileSync(path.resolve(__dirname, '../migrations/003_unit_assessments.sql'), 'utf8');
     await client.query(migration.replace('CREATE TABLE IF NOT EXISTS', 'CREATE TEMP TABLE'));
-    // This script covers the three built-in units; units added by scripts/import-course.mjs are validated by the importer.
+    // This script covers the access and grading flow with N5 Units 1–3; their content is validated by scripts/import-course.mjs.
     const UNITS = src('data/units.ts').UNITS.slice(0, 3);
-    const UNIT_ASSESSMENTS = src('data/unit-assessments.ts').UNIT_ASSESSMENTS.slice(0, 3);
+    const UNIT_ASSESSMENTS = UNITS.map(unit => src('data/unit-assessments.ts').UNIT_ASSESSMENTS.find(item => item.id === unit.assessmentId));
     const { getUnitAccess, getUnitProgress } = src('services/unit.service.ts');
     const { canUserAccessLesson, LESSONS } = src('services/lesson.service.ts');
     assert.equal(UNITS.length, 3);

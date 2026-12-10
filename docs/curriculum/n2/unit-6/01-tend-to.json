@@ -1,0 +1,503 @@
+{
+  "id": "japanese-n2-unit-6-tend-to",
+  "slug": "n2-unit-6-tend-to",
+  "unit": "Japanese N2 Unit 6",
+  "unit_number": 6,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "We Tend to Forget",
+  "title_jp": "〜がちだ",
+  "objectives": [
+    "I can say something tends to happen.",
+    "Say \"tend to\" with N / V-stem + がちだ",
+    "Talk about tendencies with 〜けいこうがある",
+    "Talk about ice, hot water, bathing, clean and deep water"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>氷<rt>こおり</rt></ruby>",
+      "",
+      "ice"
+    ],
+    [
+      "お<ruby>湯<rt>ゆ</rt></ruby>",
+      "",
+      "hot water"
+    ],
+    [
+      "<ruby>湯気<rt>ゆげ</rt></ruby>",
+      "",
+      "steam"
+    ],
+    [
+      "<ruby>浴<rt>あ</rt></ruby>びる",
+      "",
+      "to take (a shower); to bathe in"
+    ],
+    [
+      "<ruby>入浴<rt>にゅうよく</rt></ruby>",
+      "",
+      "bathing, taking a bath (+ する)"
+    ],
+    [
+      "<ruby>清<rt>きよ</rt></ruby>い",
+      "",
+      "pure, clear"
+    ],
+    [
+      "<ruby>浅<rt>あさ</rt></ruby>い",
+      "",
+      "shallow"
+    ],
+    [
+      "<ruby>深<rt>ふか</rt></ruby>い",
+      "",
+      "deep"
+    ],
+    [
+      "<ruby>深夜<rt>しんや</rt></ruby>",
+      "",
+      "late at night"
+    ],
+    [
+      "〜がちだ",
+      "",
+      "tend to, be apt to"
+    ],
+    [
+      "けいこう",
+      "",
+      "tendency, trend"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "氷",
+      "word_reading": "こおり"
+    },
+    {
+      "word_japanese": "お湯",
+      "word_reading": "おゆ"
+    },
+    {
+      "word_japanese": "湯気",
+      "word_reading": "ゆげ"
+    },
+    {
+      "word_japanese": "浴びる",
+      "word_reading": "あびる"
+    },
+    {
+      "word_japanese": "入浴",
+      "word_reading": "にゅうよく"
+    },
+    {
+      "word_japanese": "清い",
+      "word_reading": "きよい"
+    },
+    {
+      "word_japanese": "浅い",
+      "word_reading": "あさい"
+    },
+    {
+      "word_japanese": "深い",
+      "word_reading": "ふかい"
+    },
+    {
+      "word_japanese": "深夜",
+      "word_reading": "しんや"
+    }
+  ],
+  "concept": {
+    "title": "Tending to",
+    "text": "N / V-stem + がちだ says something tends to happen, usually something you'd rather not:\n<ruby>忙<rt>いそが</rt></ruby>しいと、<ruby>食事<rt>しょくじ</rt></ruby>をぬきがちだ。 When I'm busy, I tend to skip meals.\nIt often follows <ruby>忘<rt>わす</rt></ruby>れ, <ruby>遅<rt>おく</rt></ruby>れ, <ruby>病気<rt>びょうき</rt></ruby>, <ruby>留守<rt>るす</rt></ruby>.\nBefore a noun: がちな N; as an adverb: がちに.\n\n〜けいこうがある is the neutral, report-style version: <ruby>若者<rt>わかもの</rt></ruby>は<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>まないけいこうがある。",
+    "examples": [
+      "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>にこもりがちだ。",
+      "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>子<rt>こ</rt></ruby>どもの<ruby>数<rt>かず</rt></ruby>が<ruby>減<rt>へ</rt></ruby>るけいこうがある。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Tend to: 〜がちだ",
+      "pattern": "N / V-stem + がちだ / がちな N",
+      "explanation": "Usually for unwanted tendencies. Not for one-off events.",
+      "examples": [
+        {
+          "japanese": "<ruby>人<rt>ひと</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は<ruby>忘<rt>わす</rt></ruby>れがちだ。",
+          "romaji": "",
+          "meaning": "People's names are easy to forget."
+        },
+        {
+          "japanese": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>にこもりがちだ。",
+          "romaji": "",
+          "meaning": "In winter I tend to stay indoors."
+        },
+        {
+          "japanese": "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>最近<rt>さいきん</rt></ruby>、<ruby>病気<rt>びょうき</rt></ruby>がちだ。",
+          "romaji": "",
+          "meaning": "My grandmother has been rather sickly lately."
+        },
+        {
+          "japanese": "このバスは<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は<ruby>遅<rt>おく</rt></ruby>れがちです。",
+          "romaji": "",
+          "meaning": "This bus tends to run late on rainy days."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "There is a tendency: 〜けいこうがある",
+      "pattern": "N の / V-る V-ない + けいこうがある",
+      "explanation": "Neutral and formal, common in reports and the news.",
+      "examples": [
+        {
+          "japanese": "<ruby>若者<rt>わかもの</rt></ruby>は<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>まないけいこうがある。",
+          "romaji": "",
+          "meaning": "Young people tend not to read newspapers."
+        },
+        {
+          "japanese": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>子<rt>こ</rt></ruby>どもの<ruby>数<rt>かず</rt></ruby>が<ruby>減<rt>へ</rt></ruby>るけいこうがある。",
+          "romaji": "",
+          "meaning": "Recently the number of children has been falling."
+        },
+        {
+          "japanese": "<ruby>夏<rt>なつ</rt></ruby>は<ruby>深夜<rt>しんや</rt></ruby>まで<ruby>起<rt>お</rt></ruby>きているけいこうがある。",
+          "romaji": "",
+          "meaning": "In summer people tend to stay up late."
+        },
+        {
+          "japanese": "<ruby>忙<rt>いそが</rt></ruby>しい<ruby>人<rt>ひと</rt></ruby>ほど、<ruby>入浴<rt>にゅうよく</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>がみじかいけいこうがある。",
+          "romaji": "",
+          "meaning": "The busier people are, the shorter their baths tend to be."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>冷<rt>つめ</rt></ruby>たい<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>に<ruby>氷<rt>こおり</rt></ruby>を<ruby>入<rt>い</rt></ruby>れる。",
+      "I put ice in cold drinks."
+    ],
+    [
+      "お<ruby>湯<rt>ゆ</rt></ruby>をわかして、お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>入<rt>い</rt></ruby>れた。",
+      "I boiled water and made tea."
+    ],
+    [
+      "<ruby>朝<rt>あさ</rt></ruby>、シャワーを<ruby>浴<rt>あ</rt></ruby>びてから<ruby>出<rt>で</rt></ruby>かける。",
+      "In the morning I take a shower before going out."
+    ],
+    [
+      "この<ruby>川<rt>かわ</rt></ruby>は<ruby>浅<rt>あさ</rt></ruby>いが、<ruby>向<rt>む</rt></ruby>こうは<ruby>深<rt>ふか</rt></ruby>い。",
+      "The river is shallow here, but deep on the other side."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "またかぎ、<ruby>忘<rt>わす</rt></ruby>れたの？",
+      "ゆき",
+      "うん、<ruby>急<rt>いそ</rt></ruby>いでいると、<ruby>忘<rt>わす</rt></ruby>れがちなんだ。"
+    ],
+    [
+      "アナ",
+      "おふろから<ruby>湯気<rt>ゆげ</rt></ruby>がすごいですね。",
+      "たなか",
+      "ええ、<ruby>冬<rt>ふゆ</rt></ruby>はお<ruby>湯<rt>ゆ</rt></ruby>を<ruby>熱<rt>あつ</rt></ruby>くしがちですから。"
+    ],
+    [
+      "マイ",
+      "このみずうみ、<ruby>水<rt>みず</rt></ruby>がきれいだね。",
+      "リー",
+      "<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>清<rt>きよ</rt></ruby>い<ruby>水<rt>みず</rt></ruby>だ。でも、<ruby>真<rt>ま</rt></ruby>ん<ruby>中<rt>なか</rt></ruby>は<ruby>深<rt>ふか</rt></ruby>いから<ruby>気<rt>き</rt></ruby>をつけて。"
+    ],
+    [
+      "<ruby>記者<rt>きしゃ</rt></ruby>",
+      "<ruby>最近<rt>さいきん</rt></ruby>の<ruby>若者<rt>わかもの</rt></ruby>について、どう<ruby>思<rt>おも</rt></ruby>いますか。",
+      "<ruby>教授<rt>きょうじゅ</rt></ruby>",
+      "<ruby>深夜<rt>しんや</rt></ruby>まで<ruby>起<rt>お</rt></ruby>きているけいこうがありますね。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "氷",
+      "onyomi": [
+        "ヒョウ"
+      ],
+      "kunyomi": [
+        "こおり",
+        "ひ",
+        "こお.る"
+      ],
+      "meaning_en": "ice",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "氷",
+          "reading": "こおり",
+          "en": "ice"
+        },
+        {
+          "word": "氷山",
+          "reading": "ひょうざん",
+          "en": "iceberg"
+        }
+      ],
+      "mnemonic": "Water (水) with one extra drop frozen solid."
+    },
+    {
+      "char": "湯",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "ゆ"
+      ],
+      "meaning_en": "hot water",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "お湯",
+          "reading": "おゆ",
+          "en": "hot water"
+        },
+        {
+          "word": "湯気",
+          "reading": "ゆげ",
+          "en": "steam"
+        }
+      ],
+      "mnemonic": "Water (氵) warmed under the sun (昜)."
+    },
+    {
+      "char": "浴",
+      "onyomi": [
+        "ヨク"
+      ],
+      "kunyomi": [
+        "あ.びる",
+        "あ.びせる"
+      ],
+      "meaning_en": "bathe",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "浴びる",
+          "reading": "あびる",
+          "en": "to bathe in"
+        },
+        {
+          "word": "入浴",
+          "reading": "にゅうよく",
+          "en": "bathing"
+        }
+      ],
+      "mnemonic": "Water (氵) poured down into a valley (谷)."
+    },
+    {
+      "char": "清",
+      "onyomi": [
+        "セイ",
+        "ショウ",
+        "シン"
+      ],
+      "kunyomi": [
+        "きよ.い",
+        "きよ.まる",
+        "きよ.める"
+      ],
+      "meaning_en": "pure, clean",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "清い",
+          "reading": "きよい",
+          "en": "pure"
+        },
+        {
+          "word": "清書",
+          "reading": "せいしょ",
+          "en": "clean copy"
+        }
+      ],
+      "mnemonic": "Water (氵) as clear and fresh as green (青)."
+    },
+    {
+      "char": "浅",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "あさ.い"
+      ],
+      "meaning_en": "shallow",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "浅い",
+          "reading": "あさい",
+          "en": "shallow"
+        },
+        {
+          "word": "浅黒い",
+          "reading": "あさぐろい",
+          "en": "darkish (skin)"
+        }
+      ],
+      "mnemonic": "Water (氵) cut thin by blades (戋)."
+    },
+    {
+      "char": "深",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "ふか.い",
+        "-ぶか.い",
+        "ふか.まる",
+        "ふか.める",
+        "み-"
+      ],
+      "meaning_en": "deep",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "深い",
+          "reading": "ふかい",
+          "en": "deep"
+        },
+        {
+          "word": "深夜",
+          "reading": "しんや",
+          "en": "late night"
+        }
+      ],
+      "mnemonic": "Water (氵) reaching far down a hole."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>人<rt>ひと</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は<ruby>忘<rt>わす</rt></ruby>れ＿＿だ。",
+      "options": [
+        "ほど",
+        "がち",
+        "わり",
+        "ぎみ"
+      ],
+      "correct": "がち",
+      "explanation": "Tend to: V-stem + がちだ."
+    },
+    {
+      "prompt": "Complete: <ruby>若者<rt>わかもの</rt></ruby>は<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>まない＿＿がある。",
+      "options": [
+        "がち",
+        "ほか",
+        "けいこう",
+        "おそれ"
+      ],
+      "correct": "けいこう",
+      "explanation": "There is a tendency: けいこうがある."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>昨日<rt>きのう</rt></ruby><ruby>一回<rt>いっかい</rt></ruby>、<ruby>病気<rt>びょうき</rt></ruby>がちだった。",
+        "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>元気<rt>げんき</rt></ruby>がちだ。",
+        "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>病気<rt>びょうき</rt></ruby>のがちだ。",
+        "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>最近<rt>さいきん</rt></ruby>、<ruby>病気<rt>びょうき</rt></ruby>がちだ。"
+      ],
+      "correct": "<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>最近<rt>さいきん</rt></ruby>、<ruby>病気<rt>びょうき</rt></ruby>がちだ。",
+      "explanation": "がち is for a repeated, unwanted tendency."
+    },
+    {
+      "prompt": "Which word means \"shallow\"?",
+      "options": [
+        "<ruby>浅<rt>あさ</rt></ruby>い",
+        "<ruby>深<rt>ふか</rt></ruby>い",
+        "<ruby>清<rt>きよ</rt></ruby>い",
+        "<ruby>浴<rt>あ</rt></ruby>びる"
+      ],
+      "correct": "<ruby>浅<rt>あさ</rt></ruby>い",
+      "explanation": "<ruby>浅<rt>あさ</rt></ruby>い: shallow."
+    },
+    {
+      "prompt": "How is 入浴⁠ read?",
+      "options": [
+        "いりよく",
+        "にゅうよく",
+        "にゅうよう",
+        "はいよく"
+      ],
+      "correct": "にゅうよく",
+      "explanation": "入浴⁠ is read にゅうよく."
+    },
+    {
+      "prompt": "Review (Unit 5): complete レベルに＿＿、クラスを<ruby>選<rt>えら</rt></ruby>んでください。",
+      "options": [
+        "がちで",
+        "<ruby>問<rt>と</rt></ruby>わず",
+        "おうじて",
+        "しては"
+      ],
+      "correct": "おうじて",
+      "explanation": "To suit: におうじて."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: このバスは<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は<ruby>遅<rt>おく</rt></ruby>れがちです。",
+      "options": [
+        "This bus never runs on rainy days.",
+        "This bus is faster in the rain.",
+        "This bus was late once in the rain.",
+        "This bus is often late on rainy days."
+      ],
+      "correct": "This bus is often late on rainy days.",
+      "explanation": "がち: tends to."
+    },
+    {
+      "prompt": "Which word means \"steam\"?",
+      "options": [
+        "<ruby>湯気<rt>ゆげ</rt></ruby>",
+        "お<ruby>湯<rt>ゆ</rt></ruby>",
+        "<ruby>氷<rt>こおり</rt></ruby>",
+        "<ruby>深夜<rt>しんや</rt></ruby>"
+      ],
+      "correct": "<ruby>湯気<rt>ゆげ</rt></ruby>",
+      "explanation": "<ruby>湯気<rt>ゆげ</rt></ruby>: steam."
+    },
+    {
+      "prompt": "Read: <ruby>最近<rt>さいきん</rt></ruby>、<ruby>子<rt>こ</rt></ruby>どもの<ruby>数<rt>かず</rt></ruby>が<ruby>減<rt>へ</rt></ruby>るけいこうがある。",
+      "options": [
+        "The number of children has risen.",
+        "The number of children has tended to fall recently.",
+        "Children like to count recently.",
+        "Children have tended to grow taller."
+      ],
+      "correct": "The number of children has tended to fall recently.",
+      "explanation": "けいこうがある: there is a tendency."
+    },
+    {
+      "prompt": "Read: <ruby>朝<rt>あさ</rt></ruby>、シャワーを<ruby>浴<rt>あ</rt></ruby>びてから<ruby>出<rt>で</rt></ruby>かける。",
+      "options": [
+        "I go out to buy a shower.",
+        "I never shower in the morning.",
+        "I shower in the morning before going out.",
+        "I shower after coming home."
+      ],
+      "correct": "I shower in the morning before going out.",
+      "explanation": "<ruby>浴<rt>あ</rt></ruby>びる: to take (a shower)."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-5-in-response"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

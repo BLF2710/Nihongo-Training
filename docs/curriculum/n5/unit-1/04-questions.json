@@ -1,0 +1,320 @@
+{
+  "id": "japanese-n5-unit-1-questions",
+  "slug": "n5-unit-1-questions",
+  "unit": "Japanese N5 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Basic Questions",
+  "title_jp": "しつもん",
+  "objectives": [
+    "I can ask and answer simple yes-or-no questions.",
+    "Make a polite question with か",
+    "Answer はい / いいえ, そうです / ちがいます",
+    "Ask what and who"
+  ],
+  "vocabulary": [
+    [
+      "はい",
+      "hai",
+      "yes"
+    ],
+    [
+      "いいえ",
+      "iie",
+      "no"
+    ],
+    [
+      "なん",
+      "nan",
+      "what"
+    ],
+    [
+      "だれ",
+      "dare",
+      "who"
+    ],
+    [
+      "これ",
+      "kore",
+      "this"
+    ],
+    [
+      "それ",
+      "sore",
+      "that"
+    ],
+    [
+      "ほん",
+      "hon",
+      "book"
+    ],
+    [
+      "そうです",
+      "sou desu",
+      "that's right"
+    ],
+    [
+      "ちがいます",
+      "chigaimasu",
+      "that's wrong / no, it isn't"
+    ],
+    [
+      "ノート",
+      "nooto",
+      "notebook"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Making a polite question",
+    "text": "Adding か after です turns a polite statement into a question. Listen for the rising tone too.\n\nTo answer, はい means yes and いいえ means no. そうです (that's right) and ちがいます (that's not right) are common short answers.",
+    "examples": [
+      "これは ほんです。— This is a book.",
+      "これは ほんですか。— Is this a book?",
+      "はい、そうです。/ いいえ、ちがいます。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Turn a statement into a polite question",
+      "pattern": "A は B ですか。",
+      "explanation": "Add か after です to ask a polite question. Answer with はい or いいえ, often followed by そうです or ちがいます.",
+      "examples": [
+        {
+          "japanese": "これは ほんですか。",
+          "romaji": "Kore wa hon desu ka.",
+          "meaning": "Is this a book?"
+        },
+        {
+          "japanese": "はい、ほんです。",
+          "romaji": "Hai, hon desu.",
+          "meaning": "Yes, it is a book."
+        },
+        {
+          "japanese": "はい、そうです。",
+          "romaji": "Hai, sou desu.",
+          "meaning": "Yes, that's right."
+        },
+        {
+          "japanese": "いいえ、ちがいます。ノートです。",
+          "romaji": "Iie, chigaimasu. Nooto desu.",
+          "meaning": "No, it isn't. It's a notebook."
+        }
+      ],
+      "notes": [
+        "Japanese questions do not change word order: just add か.",
+        "A question mark is not needed after か."
+      ]
+    },
+    {
+      "title": "Ask what or who",
+      "pattern": "これは なんですか。 / だれですか。",
+      "explanation": "Use なん to ask what something is and だれ to ask who someone is. これ means this, near you; それ means that, near the listener.",
+      "examples": [
+        {
+          "japanese": "これは なんですか。",
+          "romaji": "Kore wa nan desu ka.",
+          "meaning": "What is this?"
+        },
+        {
+          "japanese": "それは ノートです。",
+          "romaji": "Sore wa nooto desu.",
+          "meaning": "That is a notebook."
+        },
+        {
+          "japanese": "それは だれですか。",
+          "romaji": "Sore wa dare desu ka.",
+          "meaning": "Who is that?"
+        },
+        {
+          "japanese": "けんさんです。",
+          "romaji": "Ken-san desu.",
+          "meaning": "It's Ken."
+        }
+      ],
+      "notes": [
+        "You already met どこ (where) in Lesson 3."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "これは なんですか。",
+      "What is this?"
+    ],
+    [
+      "それは ほんです。",
+      "That is a book."
+    ],
+    [
+      "マリアさんですか。— はい、そうです。",
+      "Are you Maria? — Yes, that's right."
+    ],
+    [
+      "これは ノートですか。— いいえ、ちがいます。",
+      "Is this a notebook? — No, it isn't."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "これは ほんですか。",
+      "さくら",
+      "はい、ほんです。"
+    ],
+    [
+      "さくら",
+      "それは なんですか。",
+      "けん",
+      "ノートです。"
+    ],
+    [
+      "マリア",
+      "たなかさんですか。",
+      "アン",
+      "いいえ、ちがいます。アンです。"
+    ],
+    [
+      "アン",
+      "あの、だれですか。",
+      "マリア",
+      "けんさんです。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "What does はい mean?",
+      "options": [
+        "yes",
+        "no",
+        "where",
+        "book"
+      ],
+      "correct": "yes",
+      "explanation": "はい is yes."
+    },
+    {
+      "prompt": "Which makes a polite question?",
+      "options": [
+        "これは ほんです。",
+        "これは ほんですか。",
+        "これは ほんから。",
+        "これは ほんは。"
+      ],
+      "correct": "これは ほんですか。",
+      "explanation": "Add か after です."
+    },
+    {
+      "prompt": "Translate: What is this?",
+      "options": [
+        "これは ほんですか。",
+        "それは なんです。",
+        "これは なんですか。",
+        "だれは これですか。"
+      ],
+      "correct": "これは なんですか。",
+      "explanation": "これ is this; なん is what."
+    },
+    {
+      "prompt": "You are asked if this is a book, and it is not. Reply:",
+      "options": [
+        "はい、そうです。",
+        "どこですか。",
+        "だれですか。",
+        "いいえ、ちがいます。"
+      ],
+      "correct": "いいえ、ちがいます。",
+      "explanation": "ちがいます means that's not right."
+    },
+    {
+      "prompt": "What does だれ ask about?",
+      "options": [
+        "who",
+        "where",
+        "what",
+        "age"
+      ],
+      "correct": "who",
+      "explanation": "だれ means who."
+    },
+    {
+      "prompt": "What does そうです mean?",
+      "options": [
+        "That's wrong.",
+        "That's right.",
+        "Who is it?",
+        "Thank you."
+      ],
+      "correct": "That's right.",
+      "explanation": "そうです agrees with what was said."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "What does それ mean?",
+      "options": [
+        "this",
+        "where",
+        "that (near the listener)",
+        "country"
+      ],
+      "correct": "that (near the listener)",
+      "explanation": "それ is that, usually near the listener."
+    },
+    {
+      "prompt": "Complete: これは なん ___。",
+      "options": [
+        "です",
+        "から",
+        "じん",
+        "ですか"
+      ],
+      "correct": "ですか",
+      "explanation": "Use ですか for a polite question."
+    },
+    {
+      "prompt": "Translate: That is a notebook.",
+      "options": [
+        "それは ノートです。",
+        "それは ノートですか。",
+        "これは ほんです。",
+        "ノートは それですか。"
+      ],
+      "correct": "それは ノートです。",
+      "explanation": "それ is that and です makes a statement."
+    },
+    {
+      "prompt": "A teacher asks これは ほんですか。 It is a book. Reply:",
+      "options": [
+        "いいえ、ちがいます。",
+        "はい、そうです。",
+        "どこから きました。",
+        "なまえは なん。"
+      ],
+      "correct": "はい、そうです。",
+      "explanation": "はい confirms the question."
+    },
+    {
+      "prompt": "Which asks: Who is that?",
+      "options": [
+        "それは なんですか。",
+        "これは ほんです。",
+        "それは だれですか。",
+        "どこから きましたか。"
+      ],
+      "correct": "それは だれですか。",
+      "explanation": "だれ asks who."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

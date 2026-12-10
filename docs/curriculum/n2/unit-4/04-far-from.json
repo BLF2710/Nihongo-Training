@@ -1,0 +1,500 @@
+{
+  "id": "japanese-n2-unit-4-far-from",
+  "slug": "n2-unit-4-far-from",
+  "unit": "Japanese N2 Unit 4",
+  "unit_number": 4,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Far From Relaxing",
+  "title_jp": "〜どころか",
+  "objectives": [
+    "I can say something is far from the case.",
+    "Say \"far from, let alone\" with 〜どころか",
+    "Say \"in no state to\" with 〜どころではない",
+    "Talk about money, savings, currency and prosperity"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>資料<rt>しりょう</rt></ruby>",
+      "",
+      "materials, documents"
+    ],
+    [
+      "<ruby>投資<rt>とうし</rt></ruby>",
+      "",
+      "investment (+ する: to invest)"
+    ],
+    [
+      "<ruby>文化財<rt>ぶんかざい</rt></ruby>",
+      "",
+      "cultural asset"
+    ],
+    [
+      "<ruby>貨物<rt>かもつ</rt></ruby>",
+      "",
+      "freight, cargo"
+    ],
+    [
+      "<ruby>通貨<rt>つうか</rt></ruby>",
+      "",
+      "currency"
+    ],
+    [
+      "<ruby>貯金<rt>ちょきん</rt></ruby>",
+      "",
+      "savings (+ する: to save money)"
+    ],
+    [
+      "<ruby>貯<rt>た</rt></ruby>める",
+      "",
+      "to save up"
+    ],
+    [
+      "<ruby>栄<rt>さか</rt></ruby>える",
+      "",
+      "to prosper, flourish"
+    ],
+    [
+      "<ruby>富<rt>と</rt></ruby>む",
+      "",
+      "to be rich (in)"
+    ],
+    [
+      "〜どころか",
+      "",
+      "far from, let alone"
+    ],
+    [
+      "〜どころではない",
+      "",
+      "in no state to, out of the question"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "資料",
+      "word_reading": "しりょう"
+    },
+    {
+      "word_japanese": "投資",
+      "word_reading": "とうし"
+    },
+    {
+      "word_japanese": "文化財",
+      "word_reading": "ぶんかざい"
+    },
+    {
+      "word_japanese": "貨物",
+      "word_reading": "かもつ"
+    },
+    {
+      "word_japanese": "通貨",
+      "word_reading": "つうか"
+    },
+    {
+      "word_japanese": "貯金",
+      "word_reading": "ちょきん"
+    },
+    {
+      "word_japanese": "貯める",
+      "word_reading": "ためる"
+    },
+    {
+      "word_japanese": "栄える",
+      "word_reading": "さかえる"
+    },
+    {
+      "word_japanese": "富む",
+      "word_reading": "とむ"
+    }
+  ],
+  "concept": {
+    "title": "Far from it",
+    "text": "N / plain form + どころか says the truth is the opposite, or much more extreme:\n<ruby>貯金<rt>ちょきん</rt></ruby>どころか、<ruby>借金<rt>しゃっきん</rt></ruby>がある。 Far from having savings, I'm in debt.\n<ruby>雨<rt>あめ</rt></ruby>はやむどころか、<ruby>強<rt>つよ</rt></ruby>くなった。 Far from stopping, the rain got heavier.\n\nN / V-る + どころではない says the situation makes something impossible:\n<ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>旅行<rt>りょこう</rt></ruby>どころではない。 I'm too busy even to think of a trip.",
+    "examples": [
+      "<ruby>彼<rt>かれ</rt></ruby>はあやまるどころか、<ruby>怒<rt>おこ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+      "<ruby>熱<rt>ねつ</rt></ruby>があって、パーティーどころではなかった。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Far from: 〜どころか",
+      "pattern": "N / plain form (な-adj な) + どころか、〜",
+      "explanation": "The expectation is turned upside down, or the reality is far more extreme.",
+      "examples": [
+        {
+          "japanese": "<ruby>貯金<rt>ちょきん</rt></ruby>どころか、<ruby>借金<rt>しゃっきん</rt></ruby>がある。",
+          "romaji": "",
+          "meaning": "Far from having savings, I have debts."
+        },
+        {
+          "japanese": "<ruby>雨<rt>あめ</rt></ruby>はやむどころか、ますます<ruby>強<rt>つよ</rt></ruby>くなった。",
+          "romaji": "",
+          "meaning": "Far from stopping, the rain got heavier and heavier."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>はあやまるどころか、<ruby>怒<rt>おこ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "Far from apologising, he got angry."
+        },
+        {
+          "japanese": "<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>も、<ruby>休<rt>やす</rt></ruby>むどころか<ruby>仕事<rt>しごと</rt></ruby>ばかりしている。",
+          "romaji": "",
+          "meaning": "Even on days off, far from resting, he does nothing but work."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "In no state to: 〜どころではない",
+      "pattern": "N / V-る + どころではない",
+      "explanation": "Something else is so pressing that this is out of the question.",
+      "examples": [
+        {
+          "japanese": "<ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>旅行<rt>りょこう</rt></ruby>どころではない。",
+          "romaji": "",
+          "meaning": "I'm too busy to even think about a trip."
+        },
+        {
+          "japanese": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>で、<ruby>遊<rt>あそ</rt></ruby>ぶどころではない。",
+          "romaji": "",
+          "meaning": "With the exam coming, playing is out of the question."
+        },
+        {
+          "japanese": "<ruby>熱<rt>ねつ</rt></ruby>があって、パーティーどころではなかった。",
+          "romaji": "",
+          "meaning": "I had a fever, so a party was the last thing on my mind."
+        },
+        {
+          "japanese": "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しのじゅんびで、<ruby>正月<rt>しょうがつ</rt></ruby>どころではない。",
+          "romaji": "",
+          "meaning": "With the move to prepare for, I have no time for New Year."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>資料<rt>しりょう</rt></ruby>をコピーしておいてください。",
+      "Please copy the materials for the meeting."
+    ],
+    [
+      "<ruby>毎月<rt>まいつき</rt></ruby><ruby>三万円<rt>さんまんえん</rt></ruby>ずつ<ruby>貯金<rt>ちょきん</rt></ruby>している。",
+      "I save thirty thousand yen a month."
+    ],
+    [
+      "この<ruby>寺<rt>てら</rt></ruby>は<ruby>国<rt>くに</rt></ruby>の<ruby>文化財<rt>ぶんかざい</rt></ruby>だ。",
+      "This temple is a national cultural asset."
+    ],
+    [
+      "この<ruby>町<rt>まち</rt></ruby>はむかし、<ruby>港町<rt>みなとまち</rt></ruby>として<ruby>栄<rt>さか</rt></ruby>えた。",
+      "This town once flourished as a port."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "ボーナスで<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>く？",
+      "ゆき",
+      "<ruby>旅行<rt>りょこう</rt></ruby>どころか、<ruby>貯金<rt>ちょきん</rt></ruby>もできないよ。"
+    ],
+    [
+      "アナ",
+      "しゅうまつはゆっくりできましたか。",
+      "たなか",
+      "ゆっくりするどころか、ずっと<ruby>資料<rt>しりょう</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っていました。"
+    ],
+    [
+      "マイ",
+      "<ruby>明日<rt>あした</rt></ruby>の<ruby>花見<rt>はなみ</rt></ruby>、<ruby>来<rt>く</rt></ruby>る？",
+      "リー",
+      "ごめん、レポートのしめ<ruby>切<rt>き</rt></ruby>りで、<ruby>花見<rt>はなみ</rt></ruby>どころじゃないんだ。"
+    ],
+    [
+      "<ruby>記者<rt>きしゃ</rt></ruby>",
+      "この<ruby>港<rt>みなと</rt></ruby>はどんな<ruby>港<rt>みなと</rt></ruby>ですか。",
+      "<ruby>市長<rt>しちょう</rt></ruby>",
+      "<ruby>貨物<rt>かもつ</rt></ruby>のふねが<ruby>多<rt>おお</rt></ruby>く、<ruby>町<rt>まち</rt></ruby>の<ruby>経済<rt>けいざい</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>えています。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "資",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "resources, capital",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "資料",
+          "reading": "しりょう",
+          "en": "materials"
+        },
+        {
+          "word": "投資",
+          "reading": "とうし",
+          "en": "investment"
+        }
+      ],
+      "mnemonic": "Money (貝) set aside for the next step (次)."
+    },
+    {
+      "char": "財",
+      "onyomi": [
+        "ザイ",
+        "サイ",
+        "ゾク"
+      ],
+      "kunyomi": [
+        "たから"
+      ],
+      "meaning_en": "wealth",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "文化財",
+          "reading": "ぶんかざい",
+          "en": "cultural asset"
+        },
+        {
+          "word": "財布",
+          "reading": "さいふ",
+          "en": "wallet"
+        }
+      ],
+      "mnemonic": "Money (貝) that has real ability (才)."
+    },
+    {
+      "char": "貨",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "たから"
+      ],
+      "meaning_en": "goods; coin",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "貨物",
+          "reading": "かもつ",
+          "en": "freight"
+        },
+        {
+          "word": "通貨",
+          "reading": "つうか",
+          "en": "currency"
+        }
+      ],
+      "mnemonic": "Money (貝) that changes (化) hands."
+    },
+    {
+      "char": "貯",
+      "onyomi": [
+        "チョ"
+      ],
+      "kunyomi": [
+        "た.める",
+        "たくわ.える"
+      ],
+      "meaning_en": "store up",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "貯金",
+          "reading": "ちょきん",
+          "en": "savings"
+        },
+        {
+          "word": "貯める",
+          "reading": "ためる",
+          "en": "to save"
+        }
+      ],
+      "mnemonic": "Money (貝) kept safe under a roof."
+    },
+    {
+      "char": "栄",
+      "onyomi": [
+        "エイ",
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "さか.える",
+        "は.え",
+        "-ば.え",
+        "は.える",
+        "え"
+      ],
+      "meaning_en": "prosper",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "栄える",
+          "reading": "さかえる",
+          "en": "to prosper"
+        },
+        {
+          "word": "栄養",
+          "reading": "えいよう",
+          "en": "nutrition"
+        }
+      ],
+      "mnemonic": "A tree (木) crowned with bright blossom."
+    },
+    {
+      "char": "富",
+      "onyomi": [
+        "フ",
+        "フウ"
+      ],
+      "kunyomi": [
+        "と.む",
+        "とみ"
+      ],
+      "meaning_en": "wealth",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "富む",
+          "reading": "とむ",
+          "en": "to be rich"
+        },
+        {
+          "word": "富士山",
+          "reading": "ふじさん",
+          "en": "Mt Fuji"
+        }
+      ],
+      "mnemonic": "A house (宀) full of stores: wealth."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>貯金<rt>ちょきん</rt></ruby>＿＿、<ruby>借金<rt>しゃっきん</rt></ruby>がある。",
+      "options": [
+        "どころか",
+        "ばかりか",
+        "のみならず",
+        "にすぎず"
+      ],
+      "correct": "どころか",
+      "explanation": "Far from: どころか."
+    },
+    {
+      "prompt": "Complete: <ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>旅行<rt>りょこう</rt></ruby>＿＿ではない。",
+      "options": [
+        "ばかり",
+        "どころ",
+        "だけ",
+        "ほど"
+      ],
+      "correct": "どころ",
+      "explanation": "In no state to: どころではない."
+    },
+    {
+      "prompt": "What does <ruby>彼<rt>かれ</rt></ruby>はあやまるどころか、<ruby>怒<rt>おこ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した mean?",
+      "options": [
+        "He apologised and then got angry.",
+        "He neither apologised nor got angry.",
+        "Far from apologising, he got angry.",
+        "He got angry, so he apologised."
+      ],
+      "correct": "Far from apologising, he got angry.",
+      "explanation": "どころか: the opposite happened."
+    },
+    {
+      "prompt": "Which word means \"savings\"?",
+      "options": [
+        "<ruby>投資<rt>とうし</rt></ruby>",
+        "<ruby>資料<rt>しりょう</rt></ruby>",
+        "<ruby>通貨<rt>つうか</rt></ruby>",
+        "<ruby>貯金<rt>ちょきん</rt></ruby>"
+      ],
+      "correct": "<ruby>貯金<rt>ちょきん</rt></ruby>",
+      "explanation": "<ruby>貯金<rt>ちょきん</rt></ruby>: savings."
+    },
+    {
+      "prompt": "How is 貨物⁠ read?",
+      "options": [
+        "かもつ",
+        "かぶつ",
+        "かもの",
+        "けもつ"
+      ],
+      "correct": "かもつ",
+      "explanation": "貨物⁠ is read かもつ."
+    },
+    {
+      "prompt": "Review (lesson 3): complete <ruby>安<rt>やす</rt></ruby>い＿＿、<ruby>味<rt>あじ</rt></ruby>もいい。",
+      "options": [
+        "どころか",
+        "ばかりか",
+        "どころではない",
+        "にすぎない"
+      ],
+      "correct": "ばかりか",
+      "explanation": "Not only: ばかりか."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>雨<rt>あめ</rt></ruby>はやむどころか、ますます<ruby>強<rt>つよ</rt></ruby>くなった。",
+      "options": [
+        "The rain stopped quickly.",
+        "It wasn't raining.",
+        "The rain got heavier instead of stopping.",
+        "The rain stopped and started again."
+      ],
+      "correct": "The rain got heavier instead of stopping.",
+      "explanation": "どころか: far from it."
+    },
+    {
+      "prompt": "Which word means \"cultural asset\"?",
+      "options": [
+        "ざいさん",
+        "<ruby>文化祭<rt>ぶんかさい</rt></ruby>",
+        "<ruby>資料<rt>しりょう</rt></ruby>",
+        "<ruby>文化財<rt>ぶんかざい</rt></ruby>"
+      ],
+      "correct": "<ruby>文化財<rt>ぶんかざい</rt></ruby>",
+      "explanation": "<ruby>文化財<rt>ぶんかざい</rt></ruby>: cultural asset."
+    },
+    {
+      "prompt": "Read: <ruby>試験<rt>しけん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>で、<ruby>遊<rt>あそ</rt></ruby>ぶどころではない。",
+      "options": [
+        "With the exam coming, playing is out of the question.",
+        "I'm playing before the exam.",
+        "The exam was easy, so I played.",
+        "I don't know where to play."
+      ],
+      "correct": "With the exam coming, playing is out of the question.",
+      "explanation": "どころではない: no time or state for it."
+    },
+    {
+      "prompt": "Read: この<ruby>町<rt>まち</rt></ruby>はむかし、<ruby>港町<rt>みなとまち</rt></ruby>として<ruby>栄<rt>さか</rt></ruby>えた。",
+      "options": [
+        "This town has never had a port.",
+        "This town once flourished as a port.",
+        "This town is now a busy port.",
+        "This town lost its port long ago."
+      ],
+      "correct": "This town once flourished as a port.",
+      "explanation": "<ruby>栄<rt>さか</rt></ruby>える: to flourish."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-4-not-only"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

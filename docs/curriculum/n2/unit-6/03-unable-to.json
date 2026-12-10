@@ -1,0 +1,507 @@
+{
+  "id": "japanese-n2-unit-6-unable-to",
+  "slug": "n2-unit-6-unable-to",
+  "unit": "Japanese N2 Unit 6",
+  "unit_number": 6,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "I'm Afraid We Can't",
+  "title_jp": "〜かねる・〜ようが ない",
+  "objectives": [
+    "I can say politely that I cannot do something.",
+    "Decline politely with V-stem + かねる",
+    "Say there is no way to with V-stem + ようがない",
+    "Talk about luggage, storage, materials, wrapping and clothing"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>荷物<rt>にもつ</rt></ruby>",
+      "",
+      "luggage, baggage"
+    ],
+    [
+      "<ruby>車庫<rt>しゃこ</rt></ruby>",
+      "",
+      "garage"
+    ],
+    [
+      "<ruby>金庫<rt>きんこ</rt></ruby>",
+      "",
+      "safe (for valuables)"
+    ],
+    [
+      "<ruby>材料<rt>ざいりょう</rt></ruby>",
+      "",
+      "ingredients, materials"
+    ],
+    [
+      "<ruby>木材<rt>もくざい</rt></ruby>",
+      "",
+      "timber, wood"
+    ],
+    [
+      "<ruby>包<rt>つつ</rt></ruby>む",
+      "",
+      "to wrap"
+    ],
+    [
+      "<ruby>小包<rt>こづつみ</rt></ruby>",
+      "",
+      "parcel"
+    ],
+    [
+      "<ruby>帯<rt>おび</rt></ruby>",
+      "",
+      "obi, kimono sash"
+    ],
+    [
+      "<ruby>時間帯<rt>じかんたい</rt></ruby>",
+      "",
+      "time slot, time of day"
+    ],
+    [
+      "<ruby>衣服<rt>いふく</rt></ruby>",
+      "",
+      "clothing"
+    ],
+    [
+      "〜かねる",
+      "",
+      "cannot (polite)"
+    ],
+    [
+      "〜ようがない",
+      "",
+      "there is no way to"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "荷物",
+      "word_reading": "にもつ"
+    },
+    {
+      "word_japanese": "車庫",
+      "word_reading": "しゃこ"
+    },
+    {
+      "word_japanese": "金庫",
+      "word_reading": "きんこ"
+    },
+    {
+      "word_japanese": "材料",
+      "word_reading": "ざいりょう"
+    },
+    {
+      "word_japanese": "木材",
+      "word_reading": "もくざい"
+    },
+    {
+      "word_japanese": "包む",
+      "word_reading": "つつむ"
+    },
+    {
+      "word_japanese": "小包",
+      "word_reading": "こづつみ"
+    },
+    {
+      "word_japanese": "帯",
+      "word_reading": "おび"
+    },
+    {
+      "word_japanese": "時間帯",
+      "word_reading": "じかんたい"
+    },
+    {
+      "word_japanese": "衣服",
+      "word_reading": "いふく"
+    }
+  ],
+  "concept": {
+    "title": "Can't, politely",
+    "text": "V-stem + かねる means \"cannot\", in polite service language. The speaker could in principle, but won't or mustn't:\nその<ruby>質問<rt>しつもん</rt></ruby>にはお<ruby>答<rt>こた</rt></ruby>えしかねます。 I'm afraid I can't answer that question.\nCompare かねない (lesson 2), which means \"might well\".\n\nV-stem + ようがない says there is simply no way to do it:\nれんらくさきが<ruby>分<rt>わ</rt></ruby>からないので、れんらくのしようがない。\nWith する nouns: N のしようがない.",
+    "examples": [
+      "こじんの<ruby>情報<rt>じょうほう</rt></ruby>はお<ruby>教<rt>おし</rt></ruby>えしかねます。",
+      "こんなにこわれていては、<ruby>直<rt>なお</rt></ruby>しようがない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Cannot (polite): 〜かねる",
+      "pattern": "V-stem + かねる / かねます",
+      "explanation": "Shops, offices and hotels use it to refuse softly.",
+      "examples": [
+        {
+          "japanese": "その<ruby>質問<rt>しつもん</rt></ruby>にはお<ruby>答<rt>こた</rt></ruby>えしかねます。",
+          "romaji": "",
+          "meaning": "I'm afraid I can't answer that question."
+        },
+        {
+          "japanese": "こじんの<ruby>情報<rt>じょうほう</rt></ruby>はお<ruby>教<rt>おし</rt></ruby>えしかねます。",
+          "romaji": "",
+          "meaning": "We are unable to give out personal information."
+        },
+        {
+          "japanese": "<ruby>申<rt>もう</rt></ruby>しわけございませんが、お<ruby>荷物<rt>にもつ</rt></ruby>はおあずかりしかねます。",
+          "romaji": "",
+          "meaning": "I'm sorry, we can't keep your luggage."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>には<ruby>賛成<rt>さんせい</rt></ruby>しかねる。",
+          "romaji": "",
+          "meaning": "I can't bring myself to agree with his opinion."
+        }
+      ],
+      "notes": [
+        "Don't confuse with かねない (might well)."
+      ]
+    },
+    {
+      "title": "No way to: 〜ようがない",
+      "pattern": "V-stem + ようがない / N のしようがない",
+      "explanation": "There is no method or means left.",
+      "examples": [
+        {
+          "japanese": "れんらくさきが<ruby>分<rt>わ</rt></ruby>からないので、れんらくのしようがない。",
+          "romaji": "",
+          "meaning": "I don't have their details, so there's no way to contact them."
+        },
+        {
+          "japanese": "こんなにこわれていては、<ruby>直<rt>なお</rt></ruby>しようがない。",
+          "romaji": "",
+          "meaning": "It's so badly broken there's no way to fix it."
+        },
+        {
+          "japanese": "<ruby>材料<rt>ざいりょう</rt></ruby>がないから、<ruby>作<rt>つく</rt></ruby>りようがない。",
+          "romaji": "",
+          "meaning": "There are no ingredients, so there's no way to make it."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちは、<ruby>言<rt>い</rt></ruby>いようがないほどふくざつだった。",
+          "romaji": "",
+          "meaning": "His feelings were complicated beyond words."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>重<rt>おも</rt></ruby>い<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>持<rt>も</rt></ruby>ちましょうか。",
+      "Shall I carry your heavy luggage?"
+    ],
+    [
+      "プレゼントをきれいな<ruby>紙<rt>かみ</rt></ruby>で<ruby>包<rt>つつ</rt></ruby>んだ。",
+      "I wrapped the present in pretty paper."
+    ],
+    [
+      "ゆうびんきょくで<ruby>小包<rt>こづつみ</rt></ruby>を<ruby>送<rt>おく</rt></ruby>った。",
+      "I sent a parcel at the post office."
+    ],
+    [
+      "<ruby>夜<rt>よる</rt></ruby>の<ruby>時間帯<rt>じかんたい</rt></ruby>は<ruby>道<rt>みち</rt></ruby>がこむ。",
+      "The roads are busy in the evening."
+    ]
+  ],
+  "dialogue": [
+    [
+      "<ruby>客<rt>きゃく</rt></ruby>",
+      "この<ruby>荷物<rt>にもつ</rt></ruby>、<ruby>夜<rt>よる</rt></ruby>まであずかってもらえますか。",
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "<ruby>申<rt>もう</rt></ruby>しわけございません。<ruby>夜<rt>よる</rt></ruby>の<ruby>時間帯<rt>じかんたい</rt></ruby>はおあずかりしかねます。"
+    ],
+    [
+      "アナ",
+      "このカレー、<ruby>材料<rt>ざいりょう</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか。",
+      "たなか",
+      "それが、<ruby>母<rt>はは</rt></ruby>のひみつで、<ruby>教<rt>おし</rt></ruby>えようがないんです。"
+    ],
+    [
+      "マイ",
+      "<ruby>車<rt>くるま</rt></ruby>のかぎ、<ruby>車庫<rt>しゃこ</rt></ruby>にもなかった。",
+      "リー",
+      "どこにもないなら、<ruby>探<rt>さが</rt></ruby>しようがないね。"
+    ],
+    [
+      "けん",
+      "<ruby>着物<rt>きもの</rt></ruby>の<ruby>帯<rt>おび</rt></ruby>って、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>結<rt>むす</rt></ruby>べる？",
+      "ゆき",
+      "ううん、<ruby>難<rt>むずか</rt></ruby>しすぎて、<ruby>結<rt>むす</rt></ruby>びようがないよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "荷",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "に"
+      ],
+      "meaning_en": "load, luggage",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "荷物",
+          "reading": "にもつ",
+          "en": "luggage"
+        },
+        {
+          "word": "出荷",
+          "reading": "しゅっか",
+          "en": "shipment"
+        }
+      ],
+      "mnemonic": "Grass (艹) bundles that someone (何) carries."
+    },
+    {
+      "char": "庫",
+      "onyomi": [
+        "コ",
+        "ク"
+      ],
+      "kunyomi": [
+        "くら"
+      ],
+      "meaning_en": "storehouse",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "車庫",
+          "reading": "しゃこ",
+          "en": "garage"
+        },
+        {
+          "word": "金庫",
+          "reading": "きんこ",
+          "en": "safe"
+        }
+      ],
+      "mnemonic": "A car (車) under a roof (广)."
+    },
+    {
+      "char": "材",
+      "onyomi": [
+        "ザイ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "material, timber",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "材料",
+          "reading": "ざいりょう",
+          "en": "materials"
+        },
+        {
+          "word": "木材",
+          "reading": "もくざい",
+          "en": "timber"
+        }
+      ],
+      "mnemonic": "Wood (木) with talent (才) in it: good material."
+    },
+    {
+      "char": "包",
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [
+        "つつ.む",
+        "くる.む"
+      ],
+      "meaning_en": "wrap",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "包む",
+          "reading": "つつむ",
+          "en": "to wrap"
+        },
+        {
+          "word": "小包",
+          "reading": "こづつみ",
+          "en": "parcel"
+        }
+      ],
+      "mnemonic": "A body curled up inside a wrapping (勹)."
+    },
+    {
+      "char": "帯",
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "お.びる",
+        "おび"
+      ],
+      "meaning_en": "belt, sash; zone",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "帯",
+          "reading": "おび",
+          "en": "sash"
+        },
+        {
+          "word": "時間帯",
+          "reading": "じかんたい",
+          "en": "time slot"
+        }
+      ],
+      "mnemonic": "A belt with things hanging from it over cloth (巾)."
+    },
+    {
+      "char": "衣",
+      "onyomi": [
+        "イ",
+        "エ"
+      ],
+      "kunyomi": [
+        "ころも",
+        "きぬ",
+        "-ぎ"
+      ],
+      "meaning_en": "clothing",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "衣服",
+          "reading": "いふく",
+          "en": "clothing"
+        },
+        {
+          "word": "衣料",
+          "reading": "いりょう",
+          "en": "clothing"
+        }
+      ],
+      "mnemonic": "A collar and sleeves: a robe."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: その<ruby>質問<rt>しつもん</rt></ruby>にはお<ruby>答<rt>こた</rt></ruby>えし＿＿。",
+      "options": [
+        "かねません",
+        "がちです",
+        "おそれです",
+        "かねます"
+      ],
+      "correct": "かねます",
+      "explanation": "Polite refusal: V-stem + かねます."
+    },
+    {
+      "prompt": "Complete: れんらくさきが<ruby>分<rt>わ</rt></ruby>からないので、れんらくのし＿＿。",
+      "options": [
+        "ようがない",
+        "かねない",
+        "がちだ",
+        "おそれがある"
+      ],
+      "correct": "ようがない",
+      "explanation": "No way to: しようがない."
+    },
+    {
+      "prompt": "Which means \"we cannot\" (polite)?",
+      "options": [
+        "お<ruby>受<rt>う</rt></ruby>けしかねません",
+        "お<ruby>受<rt>う</rt></ruby>けしかねます",
+        "お<ruby>受<rt>う</rt></ruby>けしがちです",
+        "お<ruby>受<rt>う</rt></ruby>けするおそれがあります"
+      ],
+      "correct": "お<ruby>受<rt>う</rt></ruby>けしかねます",
+      "explanation": "かねる = cannot; かねない = might."
+    },
+    {
+      "prompt": "Which word means \"garage\"?",
+      "options": [
+        "<ruby>金庫<rt>きんこ</rt></ruby>",
+        "<ruby>荷物<rt>にもつ</rt></ruby>",
+        "<ruby>車庫<rt>しゃこ</rt></ruby>",
+        "<ruby>木材<rt>もくざい</rt></ruby>"
+      ],
+      "correct": "<ruby>車庫<rt>しゃこ</rt></ruby>",
+      "explanation": "<ruby>車庫<rt>しゃこ</rt></ruby>: garage."
+    },
+    {
+      "prompt": "How is 小包⁠ read?",
+      "options": [
+        "しょうほう",
+        "こつつみ",
+        "しょうづつみ",
+        "こづつみ"
+      ],
+      "correct": "こづつみ",
+      "explanation": "小包⁠ is read こづつみ."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>油断<rt>ゆだん</rt></ruby>すると、けがをし＿＿。",
+      "options": [
+        "かねない",
+        "かねる",
+        "ようがない",
+        "がちだ"
+      ],
+      "correct": "かねない",
+      "explanation": "Could well: かねない."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: こじんの<ruby>情報<rt>じょうほう</rt></ruby>はお<ruby>教<rt>おし</rt></ruby>えしかねます。",
+      "options": [
+        "We will tell you all personal information.",
+        "We are unable to give out personal information.",
+        "Personal information may be shared.",
+        "Please teach us your information."
+      ],
+      "correct": "We are unable to give out personal information.",
+      "explanation": "かねます: polite cannot."
+    },
+    {
+      "prompt": "Which word means \"ingredients, materials\"?",
+      "options": [
+        "<ruby>衣服<rt>いふく</rt></ruby>",
+        "<ruby>時間帯<rt>じかんたい</rt></ruby>",
+        "<ruby>材料<rt>ざいりょう</rt></ruby>",
+        "<ruby>金庫<rt>きんこ</rt></ruby>"
+      ],
+      "correct": "<ruby>材料<rt>ざいりょう</rt></ruby>",
+      "explanation": "<ruby>材料<rt>ざいりょう</rt></ruby>: materials."
+    },
+    {
+      "prompt": "Read: こんなにこわれていては、<ruby>直<rt>なお</rt></ruby>しようがない。",
+      "options": [
+        "It's easy to fix.",
+        "It was fixed yesterday.",
+        "It isn't broken at all.",
+        "It's too broken to fix."
+      ],
+      "correct": "It's too broken to fix.",
+      "explanation": "ようがない: no way to."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "お<ruby>荷物<rt>にもつ</rt></ruby>はおあずかりしかねます。",
+        "お<ruby>荷物<rt>にもつ</rt></ruby>はおあずかりしかねないです。",
+        "お<ruby>荷物<rt>にもつ</rt></ruby>はおあずかりのしかねます。",
+        "お<ruby>荷物<rt>にもつ</rt></ruby>はおあずかりしようがあります。"
+      ],
+      "correct": "お<ruby>荷物<rt>にもつ</rt></ruby>はおあずかりしかねます。",
+      "explanation": "Polite refusal: V-stem + かねます."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-6-risk-of"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

@@ -1,0 +1,549 @@
+{
+  "id": "japanese-n2-unit-1-along-with",
+  "slug": "n2-unit-1-along-with",
+  "unit": "Japanese N2 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "Along With the Years",
+  "title_jp": "〜に つれて・〜と ともに",
+  "objectives": [
+    "I can say something changes along with something else.",
+    "Say one change follows another with 〜につれて / 〜にしたがって",
+    "Say \"along with, at the same time as\" with 〜とともに and 〜にともなって",
+    "Talk about friends, trust and getting along"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>仲<rt>なか</rt></ruby>",
+      "",
+      "relationship, terms (<ruby>仲<rt>なか</rt></ruby>がいい: get on well)"
+    ],
+    [
+      "<ruby>仲間<rt>なかま</rt></ruby>",
+      "",
+      "friend, companion, teammate"
+    ],
+    [
+      "<ruby>互<rt>たが</rt></ruby>い",
+      "",
+      "each other (お<ruby>互<rt>たが</rt></ruby>いに: mutually)"
+    ],
+    [
+      "<ruby>信<rt>しん</rt></ruby>じる",
+      "",
+      "to believe, trust"
+    ],
+    [
+      "<ruby>自信<rt>じしん</rt></ruby>",
+      "",
+      "confidence"
+    ],
+    [
+      "<ruby>合<rt>あ</rt></ruby>う",
+      "",
+      "to fit, suit; to agree"
+    ],
+    [
+      "<ruby>試合<rt>しあい</rt></ruby>",
+      "",
+      "match, game"
+    ],
+    [
+      "<ruby>平和<rt>へいわ</rt></ruby>",
+      "",
+      "peace"
+    ],
+    [
+      "<ruby>和室<rt>わしつ</rt></ruby>",
+      "",
+      "Japanese-style room"
+    ],
+    [
+      "<ruby>好<rt>この</rt></ruby>み",
+      "",
+      "taste, preference"
+    ],
+    [
+      "〜につれて",
+      "",
+      "as (one thing changes, so does another)"
+    ],
+    [
+      "〜とともに",
+      "",
+      "along with; at the same time as"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "仲",
+      "word_reading": "なか"
+    },
+    {
+      "word_japanese": "仲間",
+      "word_reading": "なかま"
+    },
+    {
+      "word_japanese": "互い",
+      "word_reading": "たがい"
+    },
+    {
+      "word_japanese": "信じる",
+      "word_reading": "しんじる"
+    },
+    {
+      "word_japanese": "自信",
+      "word_reading": "じしん"
+    },
+    {
+      "word_japanese": "合う",
+      "word_reading": "あう"
+    },
+    {
+      "word_japanese": "試合",
+      "word_reading": "しあい"
+    },
+    {
+      "word_japanese": "平和",
+      "word_reading": "へいわ"
+    },
+    {
+      "word_japanese": "和室",
+      "word_reading": "わしつ"
+    },
+    {
+      "word_japanese": "好み",
+      "word_reading": "このみ"
+    }
+  ],
+  "concept": {
+    "title": "Changing together",
+    "text": "につれて (or にしたがって) links two gradual changes: as one goes on, so does the other.\n<ruby>年<rt>とし</rt></ruby>をとるにつれて、<ruby>好<rt>この</rt></ruby>みも<ruby>変<rt>か</rt></ruby>わる。 As you get older, your tastes change too.\n\nとともに is broader: \"together with\" a person, or \"at the same time as\" a change.\n<ruby>仲間<rt>なかま</rt></ruby>とともに<ruby>戦<rt>たたか</rt></ruby>う。 Fight alongside your friends.\n\nにともなって is the formal, written version, common in the news.",
+    "examples": [
+      "<ruby>練習<rt>れんしゅう</rt></ruby>するにつれて、<ruby>自信<rt>じしん</rt></ruby>がついてきた。",
+      "<ruby>人口<rt>じんこう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるにともなって、<ruby>家<rt>いえ</rt></ruby>が<ruby>足<rt>た</rt></ruby>りなくなった。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "As one thing changes: 〜につれて / 〜にしたがって",
+      "pattern": "V-る / N + につれて / にしたがって",
+      "explanation": "Both halves describe gradual change. Not for one-off events.",
+      "examples": [
+        {
+          "japanese": "<ruby>時間<rt>じかん</rt></ruby>がたつにつれて、<ruby>二人<rt>ふたり</rt></ruby>の<ruby>仲<rt>なか</rt></ruby>はよくなった。",
+          "romaji": "",
+          "meaning": "As time went by, the two of them got on better."
+        },
+        {
+          "japanese": "<ruby>年<rt>とし</rt></ruby>をとるにつれて、<ruby>好<rt>この</rt></ruby>みも<ruby>変<rt>か</rt></ruby>わってくる。",
+          "romaji": "",
+          "meaning": "Your tastes change as you get older."
+        },
+        {
+          "japanese": "<ruby>練習<rt>れんしゅう</rt></ruby>するにしたがって、<ruby>自信<rt>じしん</rt></ruby>がついてきた。",
+          "romaji": "",
+          "meaning": "I gained confidence as I practised."
+        },
+        {
+          "japanese": "<ruby>町<rt>まち</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きくなるにつれて、みどりが<ruby>少<rt>すく</rt></ruby>なくなった。",
+          "romaji": "",
+          "meaning": "As the town grew, there was less greenery."
+        }
+      ],
+      "notes": [
+        "にしたがって can also mean \"following (instructions)\": <ruby>指示<rt>しじ</rt></ruby>にしたがって."
+      ]
+    },
+    {
+      "title": "Along with: 〜とともに",
+      "pattern": "N / V-る + とともに",
+      "explanation": "With a person: together with. With a change or event: at the same time as, or as.",
+      "examples": [
+        {
+          "japanese": "<ruby>仲間<rt>なかま</rt></ruby>とともに、<ruby>山<rt>やま</rt></ruby>にのぼった。",
+          "romaji": "",
+          "meaning": "I climbed the mountain with my friends."
+        },
+        {
+          "japanese": "<ruby>年<rt>とし</rt></ruby>をとるとともに、<ruby>体力<rt>たいりょく</rt></ruby>が<ruby>落<rt>お</rt></ruby>ちてきた。",
+          "romaji": "",
+          "meaning": "My stamina has fallen as I have got older."
+        },
+        {
+          "japanese": "<ruby>春<rt>はる</rt></ruby>が<ruby>来<rt>く</rt></ruby>るとともに、<ruby>花<rt>はな</rt></ruby>がさき<ruby>始<rt>はじ</rt></ruby>めた。",
+          "romaji": "",
+          "meaning": "Flowers began to bloom as spring arrived."
+        },
+        {
+          "japanese": "<ruby>平和<rt>へいわ</rt></ruby>を<ruby>願<rt>ねが</rt></ruby>うとともに、せんそうの<ruby>歴史<rt>れきし</rt></ruby>を<ruby>学<rt>まな</rt></ruby>ぶ。",
+          "romaji": "",
+          "meaning": "We learn the history of war while praying for peace."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Formal: 〜にともなって",
+      "pattern": "N / V-る + にともなって / にともない",
+      "explanation": "One change brings another with it. Typical of announcements and news.",
+      "examples": [
+        {
+          "japanese": "<ruby>人口<rt>じんこう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるにともなって、<ruby>家<rt>いえ</rt></ruby>が<ruby>足<rt>た</rt></ruby>りなくなった。",
+          "romaji": "",
+          "meaning": "As the population grew, there were not enough houses."
+        },
+        {
+          "japanese": "<ruby>工事<rt>こうじ</rt></ruby>にともない、この<ruby>道<rt>みち</rt></ruby>は<ruby>通<rt>とお</rt></ruby>れません。",
+          "romaji": "",
+          "meaning": "This road is closed because of the works."
+        },
+        {
+          "japanese": "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しにともなって、じゅうしょが<ruby>変<rt>か</rt></ruby>わりました。",
+          "romaji": "",
+          "meaning": "My address changed with the move."
+        },
+        {
+          "japanese": "<ruby>台風<rt>たいふう</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づくにともなって、<ruby>雨<rt>あめ</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>くなってきた。",
+          "romaji": "",
+          "meaning": "The rain grew heavier as the typhoon approached."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>私<rt>わたし</rt></ruby>たちはお<ruby>互<rt>たが</rt></ruby>いに<ruby>助<rt>たす</rt></ruby>け<ruby>合<rt>あ</rt></ruby>っています。",
+      "We help each other."
+    ],
+    [
+      "このくつは<ruby>私<rt>わたし</rt></ruby>の<ruby>足<rt>あし</rt></ruby>にぴったり<ruby>合<rt>あ</rt></ruby>う。",
+      "These shoes fit my feet perfectly."
+    ],
+    [
+      "<ruby>明日<rt>あした</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>、きっと<ruby>勝<rt>か</rt></ruby>てると<ruby>信<rt>しん</rt></ruby>じています。",
+      "I believe we can win tomorrow's match."
+    ],
+    [
+      "<ruby>旅館<rt>りょかん</rt></ruby>の<ruby>和室<rt>わしつ</rt></ruby>にとまった。",
+      "We stayed in a Japanese-style room at an inn."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "リーさんとけんかしたの？",
+      "ゆき",
+      "うん。でも<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>って、<ruby>仲直<rt>なかなお</rt></ruby>りしたよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>日本語<rt>にほんご</rt></ruby>、<ruby>上手<rt>じょうず</rt></ruby>になりましたね。",
+      "たなか",
+      "ありがとうございます。<ruby>勉強<rt>べんきょう</rt></ruby>するにつれて、<ruby>自信<rt>じしん</rt></ruby>がついてきました。"
+    ],
+    [
+      "マイ",
+      "この<ruby>町<rt>まち</rt></ruby>、<ruby>変<rt>か</rt></ruby>わったね。",
+      "リー",
+      "うん。<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるにともなって、<ruby>店<rt>みせ</rt></ruby>も<ruby>増<rt>ふ</rt></ruby>えたね。"
+    ],
+    [
+      "コーチ",
+      "<ruby>明日<rt>あした</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>、だいじょうぶ？",
+      "けん",
+      "<ruby>仲間<rt>なかま</rt></ruby>とともに、<ruby>全力<rt>ぜんりょく</rt></ruby>でがんばります。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "仲",
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "なか"
+      ],
+      "meaning_en": "relationship",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "仲間",
+          "reading": "なかま",
+          "en": "companion"
+        },
+        {
+          "word": "仲",
+          "reading": "なか",
+          "en": "relationship"
+        }
+      ],
+      "mnemonic": "A person (亻) in the middle (中) of friends."
+    },
+    {
+      "char": "互",
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [
+        "たが.い",
+        "かたみ.に"
+      ],
+      "meaning_en": "mutual",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "互い",
+          "reading": "たがい",
+          "en": "each other"
+        },
+        {
+          "word": "相互",
+          "reading": "そうご",
+          "en": "mutual"
+        }
+      ],
+      "mnemonic": "Two pieces that hook into each other."
+    },
+    {
+      "char": "信",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "believe, trust",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "信じる",
+          "reading": "しんじる",
+          "en": "to believe"
+        },
+        {
+          "word": "自信",
+          "reading": "じしん",
+          "en": "confidence"
+        }
+      ],
+      "mnemonic": "A person (亻) whose word (言) you trust."
+    },
+    {
+      "char": "合",
+      "onyomi": [
+        "ゴウ",
+        "ガッ",
+        "カッ"
+      ],
+      "kunyomi": [
+        "あ.う",
+        "-あ.う",
+        "あ.い",
+        "あい-",
+        "-あ.い",
+        "-あい",
+        "あ.わす",
+        "あ.わせる",
+        "-あ.わせる"
+      ],
+      "meaning_en": "fit, join",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "合う",
+          "reading": "あう",
+          "en": "to fit"
+        },
+        {
+          "word": "試合",
+          "reading": "しあい",
+          "en": "match"
+        }
+      ],
+      "mnemonic": "A lid that fits on a box's mouth (口)."
+    },
+    {
+      "char": "和",
+      "onyomi": [
+        "ワ",
+        "オ",
+        "カ"
+      ],
+      "kunyomi": [
+        "やわ.らぐ",
+        "やわ.らげる",
+        "なご.む",
+        "なご.やか",
+        "あ.える"
+      ],
+      "meaning_en": "peace; Japanese",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "平和",
+          "reading": "へいわ",
+          "en": "peace"
+        },
+        {
+          "word": "和室",
+          "reading": "わしつ",
+          "en": "Japanese-style room"
+        }
+      ],
+      "mnemonic": "Rice (禾) for every mouth (口): peace."
+    },
+    {
+      "char": "好",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "この.む",
+        "す.く",
+        "よ.い",
+        "い.い"
+      ],
+      "meaning_en": "like",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "好み",
+          "reading": "このみ",
+          "en": "taste"
+        },
+        {
+          "word": "好物",
+          "reading": "こうぶつ",
+          "en": "favourite food"
+        }
+      ],
+      "mnemonic": "A woman (女) holding her child (子): what she loves."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>年<rt>とし</rt></ruby>をとる＿＿、<ruby>好<rt>この</rt></ruby>みも<ruby>変<rt>か</rt></ruby>わってくる。",
+      "options": [
+        "しだい",
+        "かと<ruby>思<rt>おも</rt></ruby>うと",
+        "が<ruby>早<rt>はや</rt></ruby>いか",
+        "につれて"
+      ],
+      "correct": "につれて",
+      "explanation": "A gradual change: につれて."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>練習<rt>れんしゅう</rt></ruby>するにしたがって、<ruby>上手<rt>じょうず</rt></ruby>になった。",
+        "<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>るにつれて、<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いた。",
+        "ドアを<ruby>開<rt>あ</rt></ruby>けるにつれて、<ruby>外<rt>そと</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。",
+        "<ruby>一度<rt>いちど</rt></ruby><ruby>会<rt>あ</rt></ruby>うにつれて、<ruby>名前<rt>なまえ</rt></ruby>をおぼえた。"
+      ],
+      "correct": "<ruby>練習<rt>れんしゅう</rt></ruby>するにしたがって、<ruby>上手<rt>じょうず</rt></ruby>になった。",
+      "explanation": "につれて / にしたがって link two gradual changes."
+    },
+    {
+      "prompt": "What does <ruby>仲間<rt>なかま</rt></ruby>とともに mean?",
+      "options": [
+        "instead of my friends",
+        "together with my friends",
+        "against my friends",
+        "as soon as my friends come"
+      ],
+      "correct": "together with my friends",
+      "explanation": "とともに with a person: together with."
+    },
+    {
+      "prompt": "Which word means \"confidence\"?",
+      "options": [
+        "<ruby>自然<rt>しぜん</rt></ruby>",
+        "<ruby>自由<rt>じゆう</rt></ruby>",
+        "<ruby>自信<rt>じしん</rt></ruby>",
+        "<ruby>自分<rt>じぶん</rt></ruby>"
+      ],
+      "correct": "<ruby>自信<rt>じしん</rt></ruby>",
+      "explanation": "<ruby>自信<rt>じしん</rt></ruby>: confidence."
+    },
+    {
+      "prompt": "How is 試合⁠ read?",
+      "options": [
+        "しごう",
+        "しがっ",
+        "しかい",
+        "しあい"
+      ],
+      "correct": "しあい",
+      "explanation": "試合⁠ is read しあい."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>雨<rt>あめ</rt></ruby>がやんだ＿＿、また<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+      "options": [
+        "かと<ruby>思<rt>おも</rt></ruby>うと",
+        "しだい",
+        "につれて",
+        "とともに"
+      ],
+      "correct": "かと<ruby>思<rt>おも</rt></ruby>うと",
+      "explanation": "No sooner than: かと<ruby>思<rt>おも</rt></ruby>うと."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>工事<rt>こうじ</rt></ruby>にともない、この<ruby>道<rt>みち</rt></ruby>は<ruby>通<rt>とお</rt></ruby>れません。 What does the notice say?",
+      "options": [
+        "The works are finished.",
+        "The road is closed because of the works.",
+        "The road is open during the works.",
+        "Walk along the road to the works."
+      ],
+      "correct": "The road is closed because of the works.",
+      "explanation": "にともない: with, because of."
+    },
+    {
+      "prompt": "Which word means \"Japanese-style room\"?",
+      "options": [
+        "<ruby>平和<rt>へいわ</rt></ruby>",
+        "<ruby>教室<rt>きょうしつ</rt></ruby>",
+        "<ruby>和室<rt>わしつ</rt></ruby>",
+        "<ruby>会議室<rt>かいぎしつ</rt></ruby>"
+      ],
+      "correct": "<ruby>和室<rt>わしつ</rt></ruby>",
+      "explanation": "<ruby>和室<rt>わしつ</rt></ruby>: a room with tatami."
+    },
+    {
+      "prompt": "Read: <ruby>時間<rt>じかん</rt></ruby>がたつにつれて、<ruby>二人<rt>ふたり</rt></ruby>の<ruby>仲<rt>なか</rt></ruby>はよくなった。",
+      "options": [
+        "The two of them fell out over time.",
+        "They met at a set time.",
+        "They were late for each other.",
+        "As time passed, the two of them got on better."
+      ],
+      "correct": "As time passed, the two of them got on better.",
+      "explanation": "<ruby>仲<rt>なか</rt></ruby>がいい: get on well."
+    },
+    {
+      "prompt": "Which is the most formal way to say \"as the population grew\"?",
+      "options": [
+        "<ruby>人口<rt>じんこう</rt></ruby>の<ruby>増加<rt>ぞうか</rt></ruby>にともない",
+        "<ruby>人口<rt>じんこう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたら",
+        "<ruby>人口<rt>じんこう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたかと<ruby>思<rt>おも</rt></ruby>うと",
+        "<ruby>人口<rt>じんこう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えしだい"
+      ],
+      "correct": "<ruby>人口<rt>じんこう</rt></ruby>の<ruby>増加<rt>ぞうか</rt></ruby>にともない",
+      "explanation": "にともない is formal written style."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-1-no-sooner"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

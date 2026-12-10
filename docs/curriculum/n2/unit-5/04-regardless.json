@@ -1,0 +1,500 @@
+{
+  "id": "japanese-n2-unit-5-regardless",
+  "slug": "n2-unit-5-regardless",
+  "unit": "Japanese N2 Unit 5",
+  "unit_number": 5,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Regardless of Age",
+  "title_jp": "〜を とわず",
+  "objectives": [
+    "I can say something holds regardless of differences.",
+    "Say \"regardless of\" with 〜を<ruby>問<rt>と</rt></ruby>わず",
+    "Use 〜にかかわらず and 〜もかまわず",
+    "Talk about competitions, athletics, crowds, order and tickets"
+  ],
+  "vocabulary": [
+    [
+      "きょうぎ",
+      "",
+      "sporting event, competition"
+    ],
+    [
+      "<ruby>陸上<rt>りくじょう</rt></ruby>",
+      "",
+      "track and field; on land"
+    ],
+    [
+      "<ruby>大陸<rt>たいりく</rt></ruby>",
+      "",
+      "continent"
+    ],
+    [
+      "<ruby>大勢<rt>おおぜい</rt></ruby>",
+      "",
+      "a large number of people"
+    ],
+    [
+      "<ruby>順番<rt>じゅんばん</rt></ruby>",
+      "",
+      "order, turn"
+    ],
+    [
+      "<ruby>順調<rt>じゅんちょう</rt></ruby>",
+      "",
+      "going well, smoothly"
+    ],
+    [
+      "<ruby>券<rt>けん</rt></ruby>",
+      "",
+      "ticket, coupon"
+    ],
+    [
+      "<ruby>乗車券<rt>じょうしゃけん</rt></ruby>",
+      "",
+      "train ticket"
+    ],
+    [
+      "<ruby>改<rt>あらた</rt></ruby>める",
+      "",
+      "to change, revise"
+    ],
+    [
+      "〜を<ruby>問<rt>と</rt></ruby>わず",
+      "",
+      "regardless of"
+    ],
+    [
+      "〜にかかわらず",
+      "",
+      "regardless of, whether or not"
+    ],
+    [
+      "〜もかまわず",
+      "",
+      "without caring about"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "競技",
+      "word_reading": "きょうぎ"
+    },
+    {
+      "word_japanese": "陸上",
+      "word_reading": "りくじょう"
+    },
+    {
+      "word_japanese": "大陸",
+      "word_reading": "たいりく"
+    },
+    {
+      "word_japanese": "大勢",
+      "word_reading": "おおぜい"
+    },
+    {
+      "word_japanese": "順番",
+      "word_reading": "じゅんばん"
+    },
+    {
+      "word_japanese": "順調",
+      "word_reading": "じゅんちょう"
+    },
+    {
+      "word_japanese": "券",
+      "word_reading": "けん"
+    },
+    {
+      "word_japanese": "乗車券",
+      "word_reading": "じょうしゃけん"
+    },
+    {
+      "word_japanese": "改める",
+      "word_reading": "あらためる"
+    }
+  ],
+  "concept": {
+    "title": "Whatever the difference",
+    "text": "N を<ruby>問<rt>と</rt></ruby>わず says differences in N don't matter. N is often a pair or range: ねんれい, <ruby>男女<rt>だんじょ</rt></ruby>, <ruby>経験<rt>けいけん</rt></ruby>, <ruby>昼夜<rt>ちゅうや</rt></ruby>.\nこのイベントはねんれいを<ruby>問<rt>と</rt></ruby>わず、だれでも<ruby>参加<rt>さんか</rt></ruby>できる。\n\nN / V-る V-ない + にかかわらず works the same way: <ruby>天気<rt>てんき</rt></ruby>にかかわらず (whatever the weather).\n\nN も かまわず says someone acts without caring about something they should care about:\n<ruby>人目<rt>ひとめ</rt></ruby>もかまわずないた。 She cried without caring who saw.",
+    "examples": [
+      "<ruby>経験<rt>けいけん</rt></ruby>を<ruby>問<rt>と</rt></ruby>わず、スタッフをぼしゅうしています。",
+      "<ruby>参加<rt>さんか</rt></ruby>するしないにかかわらず、れんらくしてください。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Regardless of: 〜を<ruby>問<rt>と</rt></ruby>わず",
+      "pattern": "N (ねんれい, <ruby>男女<rt>だんじょ</rt></ruby>, <ruby>経験<rt>けいけん</rt></ruby>…) + を<ruby>問<rt>と</rt></ruby>わず",
+      "explanation": "Common in job adverts and notices.",
+      "examples": [
+        {
+          "japanese": "このイベントはねんれいを<ruby>問<rt>と</rt></ruby>わず、だれでも<ruby>参加<rt>さんか</rt></ruby>できる。",
+          "romaji": "",
+          "meaning": "Anyone can take part in this event, whatever their age."
+        },
+        {
+          "japanese": "<ruby>経験<rt>けいけん</rt></ruby>を<ruby>問<rt>と</rt></ruby>わず、スタッフをぼしゅうしています。",
+          "romaji": "",
+          "meaning": "We are hiring staff, no experience necessary."
+        },
+        {
+          "japanese": "このきょうぎは<ruby>男女<rt>だんじょ</rt></ruby>を<ruby>問<rt>と</rt></ruby>わず<ruby>人気<rt>にんき</rt></ruby>がある。",
+          "romaji": "",
+          "meaning": "This sport is popular with men and women alike."
+        },
+        {
+          "japanese": "<ruby>昼夜<rt>ちゅうや</rt></ruby>を<ruby>問<rt>と</rt></ruby>わず、<ruby>工事<rt>こうじ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いている。",
+          "romaji": "",
+          "meaning": "The building work goes on day and night."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Regardless / without caring: 〜にかかわらず / 〜もかまわず",
+      "pattern": "N / V-る V-ない + にかかわらず; N も かまわず",
+      "explanation": "にかかわらず: the result is the same either way. もかまわず: someone ignores what others would worry about.",
+      "examples": [
+        {
+          "japanese": "<ruby>天気<rt>てんき</rt></ruby>にかかわらず、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>われる。",
+          "romaji": "",
+          "meaning": "The match will be held whatever the weather."
+        },
+        {
+          "japanese": "<ruby>参加<rt>さんか</rt></ruby>するしないにかかわらず、れんらくしてください。",
+          "romaji": "",
+          "meaning": "Please let us know whether or not you will attend."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>人目<rt>ひとめ</rt></ruby>もかまわず、<ruby>大声<rt>おおごえ</rt></ruby>でないた。",
+          "romaji": "",
+          "meaning": "He cried out loud, not caring who saw."
+        },
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもは<ruby>服<rt>ふく</rt></ruby>がよごれるのもかまわず、<ruby>遊<rt>あそ</rt></ruby>んでいる。",
+          "romaji": "",
+          "meaning": "The children are playing without caring that their clothes are getting dirty."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>高校<rt>こうこう</rt></ruby>では<ruby>陸上<rt>りくじょう</rt></ruby><ruby>部<rt>ぶ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っていた。",
+      "I was in the athletics club in high school."
+    ],
+    [
+      "<ruby>駅前<rt>えきまえ</rt></ruby>に<ruby>大勢<rt>おおぜい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっている。",
+      "A large crowd has gathered in front of the station."
+    ],
+    [
+      "<ruby>順番<rt>じゅんばん</rt></ruby>にならんでお<ruby>待<rt>ま</rt></ruby>ちください。",
+      "Please wait in line for your turn."
+    ],
+    [
+      "<ruby>仕事<rt>しごと</rt></ruby>は<ruby>順調<rt>じゅんちょう</rt></ruby>にすすんでいます。",
+      "The work is going smoothly."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "このマラソン、だれでも<ruby>出<rt>で</rt></ruby>られるの？",
+      "ゆき",
+      "うん、ねんれいを<ruby>問<rt>と</rt></ruby>わず<ruby>参加<rt>さんか</rt></ruby>できるって。"
+    ],
+    [
+      "<ruby>駅員<rt>えきいん</rt></ruby>",
+      "<ruby>乗車券<rt>じょうしゃけん</rt></ruby>をお<ruby>見<rt>み</rt></ruby>せください。",
+      "アナ",
+      "はい、どうぞ。"
+    ],
+    [
+      "マイ",
+      "<ruby>雨<rt>あめ</rt></ruby>でも<ruby>試合<rt>しあい</rt></ruby>あるの？",
+      "リー",
+      "うん、<ruby>天気<rt>てんき</rt></ruby>にかかわらず<ruby>行<rt>おこな</rt></ruby>われるよ。"
+    ],
+    [
+      "たなか",
+      "プロジェクトは<ruby>順調<rt>じゅんちょう</rt></ruby>ですか。",
+      "けん",
+      "はい。ただ、<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>を<ruby>少<rt>すこ</rt></ruby>し<ruby>改<rt>あらた</rt></ruby>めたいと<ruby>思<rt>おも</rt></ruby>います。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "競",
+      "onyomi": [
+        "キョウ",
+        "ケイ"
+      ],
+      "kunyomi": [
+        "きそ.う",
+        "せ.る",
+        "くら.べる"
+      ],
+      "meaning_en": "compete",
+      "stroke_count": 20,
+      "example_words": [
+        {
+          "word": "競技",
+          "reading": "きょうぎ",
+          "en": "sporting event"
+        },
+        {
+          "word": "競争",
+          "reading": "きょうそう",
+          "en": "competition"
+        }
+      ],
+      "mnemonic": "Two people standing (立) side by side, racing."
+    },
+    {
+      "char": "陸",
+      "onyomi": [
+        "リク",
+        "ロク"
+      ],
+      "kunyomi": [
+        "おか"
+      ],
+      "meaning_en": "land",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "陸上",
+          "reading": "りくじょう",
+          "en": "athletics; on land"
+        },
+        {
+          "word": "大陸",
+          "reading": "たいりく",
+          "en": "continent"
+        }
+      ],
+      "mnemonic": "A hill (阝) of piled-up earth: land."
+    },
+    {
+      "char": "勢",
+      "onyomi": [
+        "セイ",
+        "ゼイ"
+      ],
+      "kunyomi": [
+        "いきお.い",
+        "はずみ"
+      ],
+      "meaning_en": "force; many",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "大勢",
+          "reading": "おおぜい",
+          "en": "many people"
+        },
+        {
+          "word": "姿勢",
+          "reading": "しせい",
+          "en": "posture"
+        }
+      ],
+      "mnemonic": "Strength (力) of a growing force."
+    },
+    {
+      "char": "順",
+      "onyomi": [
+        "ジュン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "order",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "順番",
+          "reading": "じゅんばん",
+          "en": "order, turn"
+        },
+        {
+          "word": "順調",
+          "reading": "じゅんちょう",
+          "en": "going well"
+        }
+      ],
+      "mnemonic": "Heads (頁) following a river (川): in order."
+    },
+    {
+      "char": "券",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "ticket",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "券",
+          "reading": "けん",
+          "en": "ticket"
+        },
+        {
+          "word": "乗車券",
+          "reading": "じょうしゃけん",
+          "en": "train ticket"
+        }
+      ],
+      "mnemonic": "A tally cut with a knife (刀): a ticket."
+    },
+    {
+      "char": "改",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "あらた.める",
+        "あらた.まる"
+      ],
+      "meaning_en": "reform",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "改める",
+          "reading": "あらためる",
+          "en": "to revise"
+        },
+        {
+          "word": "改札",
+          "reading": "かいさつ",
+          "en": "ticket gate"
+        }
+      ],
+      "mnemonic": "Striking (攵) yourself (己) into a new shape."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: ねんれいを＿＿、だれでも<ruby>参加<rt>さんか</rt></ruby>できる。",
+      "options": [
+        "<ruby>問<rt>と</rt></ruby>わず",
+        "もとづいて",
+        "そって",
+        "<ruby>限<rt>かぎ</rt></ruby>って"
+      ],
+      "correct": "<ruby>問<rt>と</rt></ruby>わず",
+      "explanation": "Regardless of: を<ruby>問<rt>と</rt></ruby>わず."
+    },
+    {
+      "prompt": "Complete: <ruby>天気<rt>てんき</rt></ruby>に＿＿、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>われる。",
+      "options": [
+        "しては",
+        "かかわらず",
+        "<ruby>限<rt>かぎ</rt></ruby>って",
+        "もとづいて"
+      ],
+      "correct": "かかわらず",
+      "explanation": "Whatever the weather: にかかわらず."
+    },
+    {
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>人目<rt>ひとめ</rt></ruby>も＿＿、<ruby>大声<rt>おおごえ</rt></ruby>でないた。",
+      "options": [
+        "<ruby>問<rt>と</rt></ruby>わず",
+        "かかわらず",
+        "かまわず",
+        "<ruby>限<rt>かぎ</rt></ruby>らず"
+      ],
+      "correct": "かまわず",
+      "explanation": "Without caring: もかまわず."
+    },
+    {
+      "prompt": "Which word means \"continent\"?",
+      "options": [
+        "<ruby>陸上<rt>りくじょう</rt></ruby>",
+        "<ruby>大勢<rt>おおぜい</rt></ruby>",
+        "きょうぎ",
+        "<ruby>大陸<rt>たいりく</rt></ruby>"
+      ],
+      "correct": "<ruby>大陸<rt>たいりく</rt></ruby>",
+      "explanation": "<ruby>大陸<rt>たいりく</rt></ruby>: continent."
+    },
+    {
+      "prompt": "How is 大勢⁠ read?",
+      "options": [
+        "おおぜい",
+        "たいせい",
+        "おおせい",
+        "だいぜい"
+      ],
+      "correct": "おおぜい",
+      "explanation": "大勢⁠ is read おおぜい."
+    },
+    {
+      "prompt": "Review (lesson 3): complete データに＿＿、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てる。",
+      "options": [
+        "<ruby>問<rt>と</rt></ruby>わず",
+        "もとづいて",
+        "かかわらず",
+        "かまわず"
+      ],
+      "correct": "もとづいて",
+      "explanation": "Based on: にもとづいて."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>経験<rt>けいけん</rt></ruby>を<ruby>問<rt>と</rt></ruby>わず、スタッフをぼしゅうしています。",
+      "options": [
+        "Only experienced staff are wanted.",
+        "Staff are not being hired.",
+        "Staff are wanted, experienced or not.",
+        "Staff must explain their experience."
+      ],
+      "correct": "Staff are wanted, experienced or not.",
+      "explanation": "を<ruby>問<rt>と</rt></ruby>わず: regardless of."
+    },
+    {
+      "prompt": "Which word means \"going smoothly\"?",
+      "options": [
+        "<ruby>順番<rt>じゅんばん</rt></ruby>",
+        "<ruby>大勢<rt>おおぜい</rt></ruby>",
+        "きょうぎ",
+        "<ruby>順調<rt>じゅんちょう</rt></ruby>"
+      ],
+      "correct": "<ruby>順調<rt>じゅんちょう</rt></ruby>",
+      "explanation": "<ruby>順調<rt>じゅんちょう</rt></ruby>: going well."
+    },
+    {
+      "prompt": "Read: <ruby>参加<rt>さんか</rt></ruby>するしないにかかわらず、れんらくしてください。",
+      "options": [
+        "Please reply whether or not you'll come.",
+        "Only reply if you're coming.",
+        "Don't reply.",
+        "Come without replying."
+      ],
+      "correct": "Please reply whether or not you'll come.",
+      "explanation": "にかかわらず: either way."
+    },
+    {
+      "prompt": "Read: <ruby>順番<rt>じゅんばん</rt></ruby>にならんでお<ruby>待<rt>ま</rt></ruby>ちください。",
+      "options": [
+        "Please come in any order.",
+        "Please wait in line for your turn.",
+        "Please don't queue.",
+        "Please leave the line."
+      ],
+      "correct": "Please wait in line for your turn.",
+      "explanation": "<ruby>順番<rt>じゅんばん</rt></ruby>: order, turn."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-5-based-on"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

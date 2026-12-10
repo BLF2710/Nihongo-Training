@@ -1,0 +1,501 @@
+{
+  "id": "japanese-n2-unit-1-as-soon-as",
+  "slug": "n2-unit-1-as-soon-as",
+  "unit": "Japanese N2 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "As Soon As It's Ready",
+  "title_jp": "〜しだい",
+  "objectives": [
+    "I can say I will do something as soon as something else happens.",
+    "Say \"as soon as\" politely with V-stem + しだい",
+    "Say \"the instant\" with V-る か V-ない かのうちに",
+    "Talk about grandparents, children and family"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>私<rt>わたし</rt></ruby>",
+      "",
+      "I (polite, written)"
+    ],
+    [
+      "<ruby>娘<rt>むすめ</rt></ruby>",
+      "",
+      "daughter; young woman"
+    ],
+    [
+      "<ruby>孫<rt>まご</rt></ruby>",
+      "",
+      "grandchild"
+    ],
+    [
+      "<ruby>祖父<rt>そふ</rt></ruby>",
+      "",
+      "(my) grandfather"
+    ],
+    [
+      "<ruby>祖母<rt>そぼ</rt></ruby>",
+      "",
+      "(my) grandmother"
+    ],
+    [
+      "<ruby>祖先<rt>そせん</rt></ruby>",
+      "",
+      "ancestor"
+    ],
+    [
+      "<ruby>児童<rt>じどう</rt></ruby>",
+      "",
+      "child, schoolchild"
+    ],
+    [
+      "<ruby>童話<rt>どうわ</rt></ruby>",
+      "",
+      "fairy tale, children's story"
+    ],
+    [
+      "<ruby>私立<rt>しりつ</rt></ruby>",
+      "",
+      "private (school, university)"
+    ],
+    [
+      "〜しだい",
+      "",
+      "as soon as"
+    ],
+    [
+      "〜か〜ないかのうちに",
+      "",
+      "the instant, no sooner than"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "私",
+      "word_reading": "わたし"
+    },
+    {
+      "word_japanese": "娘",
+      "word_reading": "むすめ"
+    },
+    {
+      "word_japanese": "孫",
+      "word_reading": "まご"
+    },
+    {
+      "word_japanese": "祖父",
+      "word_reading": "そふ"
+    },
+    {
+      "word_japanese": "祖母",
+      "word_reading": "そぼ"
+    },
+    {
+      "word_japanese": "祖先",
+      "word_reading": "そせん"
+    },
+    {
+      "word_japanese": "児童",
+      "word_reading": "じどう"
+    },
+    {
+      "word_japanese": "童話",
+      "word_reading": "どうわ"
+    },
+    {
+      "word_japanese": "私立",
+      "word_reading": "しりつ"
+    }
+  ],
+  "concept": {
+    "title": "As soon as",
+    "text": "しだい after a verb stem means \"as soon as\". It is used for what you will do or ask someone to do, and sounds polite, so it is common at work:\n<ruby>結果<rt>けっか</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かりしだい、ごれんらくします。 I'll contact you as soon as I know the result.\n\nIt is not used for past events: for those, use たとたん (N3).\n\nV-る か V-ない かのうちに says two things happened at almost the same instant:\nベルがなるかならないかのうちに、<ruby>子<rt>こ</rt></ruby>どもたちは<ruby>走<rt>はし</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。 The children ran off the instant the bell rang.",
+    "examples": [
+      "じゅんびができしだい、<ruby>始<rt>はじ</rt></ruby>めます。",
+      "<ruby>娘<rt>むすめ</rt></ruby>はよこになるかならないかのうちに<ruby>眠<rt>ねむ</rt></ruby>った。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "As soon as: V-stem + しだい",
+      "pattern": "V-stem + しだい、〜 (a plan or request)",
+      "explanation": "The second half is something you will do, or ask someone to do. It is not used for past events or for things that just happen.",
+      "examples": [
+        {
+          "japanese": "<ruby>結果<rt>けっか</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かりしだい、ごれんらくします。",
+          "romaji": "",
+          "meaning": "I'll let you know as soon as I have the results."
+        },
+        {
+          "japanese": "<ruby>娘<rt>むすめ</rt></ruby>が<ruby>帰<rt>かえ</rt></ruby>りしだい、<ruby>出<rt>で</rt></ruby>かけます。",
+          "romaji": "",
+          "meaning": "We'll go out as soon as my daughter gets home."
+        },
+        {
+          "japanese": "じゅんびができしだい、<ruby>始<rt>はじ</rt></ruby>めましょう。",
+          "romaji": "",
+          "meaning": "Let's start as soon as everything is ready."
+        },
+        {
+          "japanese": "<ruby>雨<rt>あめ</rt></ruby>がやみしだい、<ruby>出発<rt>しゅっぱつ</rt></ruby>してください。",
+          "romaji": "",
+          "meaning": "Please set off as soon as the rain stops."
+        }
+      ],
+      "notes": [
+        "Not for the past: ✗ <ruby>家<rt>いえ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きしだい、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った。",
+        "する-nouns can take it directly: <ruby>到着<rt>とうちゃく</rt></ruby>しだい (as soon as it arrives)."
+      ]
+    },
+    {
+      "title": "The instant: V-る か V-ない かのうちに",
+      "pattern": "V-る か V-ない かのうちに、〜",
+      "explanation": "The same verb in the dictionary and ない forms: the second thing started before the first had quite finished. It describes what happened, often with surprise.",
+      "examples": [
+        {
+          "japanese": "<ruby>孫<rt>まご</rt></ruby>は「いただきます」と<ruby>言<rt>い</rt></ruby>うか<ruby>言<rt>い</rt></ruby>わないかのうちに、<ruby>食<rt>た</rt></ruby>べ<ruby>始<rt>はじ</rt></ruby>めた。",
+          "romaji": "",
+          "meaning": "My grandson started eating the instant he said \"itadakimasu\"."
+        },
+        {
+          "japanese": "ベルがなるかならないかのうちに、<ruby>児童<rt>じどう</rt></ruby>たちは<ruby>教室<rt>きょうしつ</rt></ruby>を<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "The pupils rushed out of the classroom the moment the bell rang."
+        },
+        {
+          "japanese": "よこになるかならないかのうちに、<ruby>眠<rt>ねむ</rt></ruby>ってしまった。",
+          "romaji": "",
+          "meaning": "I fell asleep the instant I lay down."
+        },
+        {
+          "japanese": "ドアが<ruby>開<rt>あ</rt></ruby>くか<ruby>開<rt>あ</rt></ruby>かないかのうちに、<ruby>人<rt>ひと</rt></ruby>が<ruby>乗<rt>の</rt></ruby>りこんできた。",
+          "romaji": "",
+          "meaning": "People pushed on the moment the doors began to open."
+        }
+      ],
+      "notes": [
+        "Both halves use the same verb: <ruby>言<rt>い</rt></ruby>うか<ruby>言<rt>い</rt></ruby>わないか."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>私<rt>わたし</rt></ruby>の<ruby>祖父<rt>そふ</rt></ruby>は<ruby>今年<rt>ことし</rt></ruby><ruby>九十歳<rt>きゅうじゅっさい</rt></ruby>になります。",
+      "My grandfather turns ninety this year."
+    ],
+    [
+      "<ruby>娘<rt>むすめ</rt></ruby>は<ruby>来年<rt>らいねん</rt></ruby>、<ruby>私立<rt>しりつ</rt></ruby>の<ruby>小学校<rt>しょうがっこう</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ります。",
+      "My daughter starts at a private primary school next year."
+    ],
+    [
+      "<ruby>孫<rt>まご</rt></ruby>に<ruby>童話<rt>どうわ</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んであげるのが、<ruby>祖母<rt>そぼ</rt></ruby>の<ruby>楽<rt>たの</rt></ruby>しみです。",
+      "Reading fairy tales to her grandchildren is my grandmother's joy."
+    ],
+    [
+      "この<ruby>町<rt>まち</rt></ruby>の<ruby>児童<rt>じどう</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は、ねんねん<ruby>減<rt>へ</rt></ruby>っています。",
+      "The number of children in this town is falling year by year."
+    ]
+  ],
+  "dialogue": [
+    [
+      "<ruby>客<rt>きゃく</rt></ruby>",
+      "この<ruby>本<rt>ほん</rt></ruby>は、いつ<ruby>届<rt>とど</rt></ruby>きますか。",
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "にゅうかししだい、お<ruby>送<rt>おく</rt></ruby>りします。"
+    ],
+    [
+      "けん",
+      "<ruby>娘<rt>むすめ</rt></ruby>さん、もう<ruby>寝<rt>ね</rt></ruby>た？",
+      "ゆき",
+      "うん、よこになるかならないかのうちに<ruby>寝<rt>ね</rt></ruby>ちゃった。"
+    ],
+    [
+      "<ruby>部長<rt>ぶちょう</rt></ruby>",
+      "<ruby>会議<rt>かいぎ</rt></ruby>のばしょが<ruby>決<rt>き</rt></ruby>まりしだい、<ruby>知<rt>し</rt></ruby>らせてください。",
+      "たなか",
+      "はい、<ruby>決<rt>き</rt></ruby>まりしだい、メールします。"
+    ],
+    [
+      "マイ",
+      "おじいさん、おげんき？",
+      "リー",
+      "うん。<ruby>祖父<rt>そふ</rt></ruby>は<ruby>孫<rt>まご</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>るのが<ruby>一番<rt>いちばん</rt></ruby>の<ruby>楽<rt>たの</rt></ruby>しみなんだ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "私",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "わたくし",
+        "わたし"
+      ],
+      "meaning_en": "I; private",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "私",
+          "reading": "わたし",
+          "en": "I"
+        },
+        {
+          "word": "私立",
+          "reading": "しりつ",
+          "en": "private"
+        }
+      ],
+      "mnemonic": "Grain (禾) kept to yourself: what is mine, private."
+    },
+    {
+      "char": "娘",
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "むすめ",
+        "こ"
+      ],
+      "meaning_en": "daughter, girl",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "娘",
+          "reading": "むすめ",
+          "en": "daughter"
+        },
+        {
+          "word": "娘さん",
+          "reading": "むすめさん",
+          "en": "(someone's) daughter"
+        }
+      ],
+      "mnemonic": "A woman (女) who is good (良): a daughter."
+    },
+    {
+      "char": "孫",
+      "onyomi": [
+        "ソン"
+      ],
+      "kunyomi": [
+        "まご"
+      ],
+      "meaning_en": "grandchild",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "孫",
+          "reading": "まご",
+          "en": "grandchild"
+        },
+        {
+          "word": "子孫",
+          "reading": "しそん",
+          "en": "descendants"
+        }
+      ],
+      "mnemonic": "A child (子) tied by a thread (系) to the family line."
+    },
+    {
+      "char": "児",
+      "onyomi": [
+        "ジ",
+        "ニ",
+        "ゲイ"
+      ],
+      "kunyomi": [
+        "こ",
+        "-こ",
+        "-っこ"
+      ],
+      "meaning_en": "child",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "児童",
+          "reading": "じどう",
+          "en": "schoolchild"
+        },
+        {
+          "word": "育児",
+          "reading": "いくじ",
+          "en": "childcare"
+        }
+      ],
+      "mnemonic": "A small head on two little legs: a child."
+    },
+    {
+      "char": "童",
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [
+        "わらべ"
+      ],
+      "meaning_en": "child",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "児童",
+          "reading": "じどう",
+          "en": "schoolchild"
+        },
+        {
+          "word": "童話",
+          "reading": "どうわ",
+          "en": "fairy tale"
+        }
+      ],
+      "mnemonic": "Standing (立) in the village (里): a village child."
+    },
+    {
+      "char": "祖",
+      "onyomi": [
+        "ソ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "ancestor",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "祖父",
+          "reading": "そふ",
+          "en": "grandfather"
+        },
+        {
+          "word": "祖母",
+          "reading": "そぼ",
+          "en": "grandmother"
+        }
+      ],
+      "mnemonic": "The altar (礻) for those who came before: ancestors."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>結果<rt>けっか</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かり＿＿、ごれんらくします。",
+      "options": [
+        "とたん",
+        "しだい",
+        "うちに",
+        "<ruby>以来<rt>いらい</rt></ruby>"
+      ],
+      "correct": "しだい",
+      "explanation": "As soon as: V-stem + しだい."
+    },
+    {
+      "prompt": "Which sentence uses しだい correctly?",
+      "options": [
+        "じゅんびができしだい、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った。",
+        "じゅんびができるしだい、<ruby>始<rt>はじ</rt></ruby>めます。",
+        "じゅんびができしだい、<ruby>始<rt>はじ</rt></ruby>めます。",
+        "じゅんびができてしだい、<ruby>始<rt>はじ</rt></ruby>めます。"
+      ],
+      "correct": "じゅんびができしだい、<ruby>始<rt>はじ</rt></ruby>めます。",
+      "explanation": "しだい follows the verb stem and leads to a plan."
+    },
+    {
+      "prompt": "What does <ruby>言<rt>い</rt></ruby>うか<ruby>言<rt>い</rt></ruby>わないかのうちに mean?",
+      "options": [
+        "whether or not (he) said it",
+        "long before (he) said it",
+        "instead of saying it",
+        "the instant (he) said it"
+      ],
+      "correct": "the instant (he) said it",
+      "explanation": "か〜ないかのうちに: at almost the same moment."
+    },
+    {
+      "prompt": "Which word means \"grandchild\"?",
+      "options": [
+        "<ruby>孫<rt>まご</rt></ruby>",
+        "<ruby>娘<rt>むすめ</rt></ruby>",
+        "<ruby>祖父<rt>そふ</rt></ruby>",
+        "<ruby>児童<rt>じどう</rt></ruby>"
+      ],
+      "correct": "<ruby>孫<rt>まご</rt></ruby>",
+      "explanation": "<ruby>孫<rt>まご</rt></ruby>: grandchild."
+    },
+    {
+      "prompt": "How is 祖母⁠ read?",
+      "options": [
+        "そうぼ",
+        "そぼ",
+        "そば",
+        "そはは"
+      ],
+      "correct": "そぼ",
+      "explanation": "祖母⁠ is read そぼ."
+    },
+    {
+      "prompt": "Review (N3 Unit 1): complete <ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>た＿＿、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+      "options": [
+        "しだい",
+        "うちに",
+        "とたん",
+        "あいだ"
+      ],
+      "correct": "とたん",
+      "explanation": "For something that happened: たとたん, not しだい."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Why is <ruby>家<rt>いえ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きしだい、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。 wrong?",
+      "options": [
+        "しだい needs the て form.",
+        "しだい cannot follow <ruby>着<rt>つ</rt></ruby>く.",
+        "It should be <ruby>着<rt>つ</rt></ruby>くしだい.",
+        "しだい leads to a plan or request, not to a past event."
+      ],
+      "correct": "しだい leads to a plan or request, not to a past event.",
+      "explanation": "Use たとたん for a past event."
+    },
+    {
+      "prompt": "Read: ベルがなるかならないかのうちに、<ruby>児童<rt>じどう</rt></ruby>たちは<ruby>教室<rt>きょうしつ</rt></ruby>を<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>した。 What happened?",
+      "options": [
+        "The pupils rushed out the instant the bell rang.",
+        "The pupils waited for the bell.",
+        "The bell didn't ring.",
+        "The teacher left before the bell."
+      ],
+      "correct": "The pupils rushed out the instant the bell rang.",
+      "explanation": "か〜ないかのうちに: the same moment."
+    },
+    {
+      "prompt": "Which word means \"fairy tale\"?",
+      "options": [
+        "<ruby>児童<rt>じどう</rt></ruby>",
+        "<ruby>童話<rt>どうわ</rt></ruby>",
+        "<ruby>祖先<rt>そせん</rt></ruby>",
+        "<ruby>私立<rt>しりつ</rt></ruby>"
+      ],
+      "correct": "<ruby>童話<rt>どうわ</rt></ruby>",
+      "explanation": "<ruby>童話<rt>どうわ</rt></ruby>: fairy tale."
+    },
+    {
+      "prompt": "Read: にゅうかししだい、お<ruby>送<rt>おく</rt></ruby>りします。 When will the book be sent?",
+      "options": [
+        "Today",
+        "It has already been sent",
+        "As soon as it comes into stock",
+        "Next month at the earliest"
+      ],
+      "correct": "As soon as it comes into stock",
+      "explanation": "しだい: as soon as."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n3-unit-1-the-moment"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n5-unit-3-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "menu",
+      "prompt": "You need to see the restaurant's menu. What should you say?",
+      "options": [
+        "メニューを たべます。",
+        "メニューを ください。",
+        "メニューに すんでいます。",
+        "メニューは いません。"
+      ],
+      "correctIndex": 1,
+      "explanation": "ください asks for a thing."
+    },
+    {
+      "id": "quantity",
+      "prompt": "What is requested by うどん、ふたつ おねがいします。?",
+      "options": [
+        "One portion of udon",
+        "Two cups of tea",
+        "Four portions of udon",
+        "Two portions of udon"
+      ],
+      "correctIndex": 3,
+      "explanation": "ふたつ is two."
+    },
+    {
+      "id": "choice",
+      "prompt": "Choose: I will have coffee.",
+      "options": [
+        "コーヒーに します。",
+        "コーヒーは ありますか。",
+        "コーヒーが すきです。",
+        "コーヒーを のみません。"
+      ],
+      "correctIndex": 0,
+      "explanation": "にします makes a choice."
+    },
+    {
+      "id": "availability",
+      "prompt": "How do you ask whether the restaurant has juice?",
+      "options": [
+        "ジュースは いますか。",
+        "ジュースは だれですか。",
+        "ジュースは ありますか。",
+        "ジュースに すんでいますか。"
+      ],
+      "correctIndex": 2,
+      "explanation": "Things take ありますか."
+    },
+    {
+      "id": "negative-availability",
+      "prompt": "Read: カレーは ありますか。— いいえ、ありません。 What does this tell you?",
+      "options": [
+        "The speaker chooses curry.",
+        "Curry is available.",
+        "There are two curries.",
+        "Curry is not available."
+      ],
+      "correctIndex": 3,
+      "explanation": "ありません: there is none."
+    },
+    {
+      "id": "kitchen",
+      "prompt": "Which word names the kitchen?",
+      "options": [
+        "きょうしつ",
+        "だいどころ",
+        "トイレ",
+        "しょくどう"
+      ],
+      "correctIndex": 1,
+      "explanation": "だいどころ is a kitchen."
+    },
+    {
+      "id": "rooms",
+      "prompt": "Read: わたしの いえには へやが よっつ あります。 How many rooms are there?",
+      "options": [
+        "Four",
+        "Three",
+        "Two",
+        "One"
+      ],
+      "correctIndex": 0,
+      "explanation": "よっつ is four."
+    },
+    {
+      "id": "existence-particle",
+      "prompt": "Complete: へやに いす ___ あります。",
+      "options": [
+        "を",
+        "から",
+        "が",
+        "です"
+      ],
+      "correctIndex": 2,
+      "explanation": "が introduces the thing that is there."
+    },
+    {
+      "id": "distant-place",
+      "prompt": "A restroom is far from both speakers. Complete: トイレは ___ です。",
+      "options": [
+        "そこ",
+        "あそこ",
+        "ここ",
+        "これ"
+      ],
+      "correctIndex": 1,
+      "explanation": "あそこ is a place far from both."
+    },
+    {
+      "id": "position",
+      "prompt": "What does ベッドの うしろ mean?",
+      "options": [
+        "under the bed",
+        "on the bed",
+        "inside the bed",
+        "behind the bed"
+      ],
+      "correctIndex": 3,
+      "explanation": "うしろ is behind."
+    },
+    {
+      "id": "object-location",
+      "prompt": "Choose: The book is inside the bag.",
+      "options": [
+        "ほんは かばんの なかに います。",
+        "ほんは かばんの うえに あります。",
+        "ほんは かばんの なかに あります。",
+        "ほんは かばんを なかに あります。"
+      ],
+      "correctIndex": 2,
+      "explanation": "A thing takes あります; なかに is inside."
+    },
+    {
+      "id": "person-location",
+      "prompt": "Complete: がくせいは きょうしつに ___。",
+      "options": [
+        "います",
+        "あります",
+        "ください",
+        "のみます"
+      ],
+      "correctIndex": 0,
+      "explanation": "People take います."
+    },
+    {
+      "id": "absence",
+      "prompt": "Read: ともだちは かいしゃに いません。 Which is definitely true?",
+      "options": [
+        "The friend is at home.",
+        "The friend is in the cafeteria.",
+        "The friend is at the workplace.",
+        "The friend is not at the workplace."
+      ],
+      "correctIndex": 3,
+      "explanation": "It only says where the friend is not."
+    },
+    {
+      "id": "left",
+      "prompt": "Where is the restroom in トイレは しょくどうの ひだりです。?",
+      "options": [
+        "To the right of the cafeteria",
+        "To the left of the cafeteria",
+        "Inside the cafeteria",
+        "Behind the cafeteria"
+      ],
+      "correctIndex": 1,
+      "explanation": "ひだり is left."
+    },
+    {
+      "id": "integrated",
+      "prompt": "Read: たなかさんは しょくどうに います。おちゃに します。かばんは いすの したに あります。 Which summary matches?",
+      "options": [
+        "Tanaka is in the classroom and chooses coffee.",
+        "Tanaka is not in the cafeteria.",
+        "Tanaka is in the cafeteria, chooses tea, and the bag is under the chair.",
+        "The bag is on the chair and Tanaka chooses curry."
+      ],
+      "correctIndex": 2,
+      "explanation": "Put the three facts together."
+    }
+  ]
+}

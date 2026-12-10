@@ -1,0 +1,542 @@
+{
+  "id": "japanese-n1-unit-3-without",
+  "slug": "n1-unit-3-without",
+  "unit": "Japanese N1 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Not Without Your Help",
+  "title_jp": "〜なくしては",
+  "objectives": [
+    "I can say something is impossible without something else.",
+    "Say \"without\" with N なくしては / なしには",
+    "Say \"without doing\" with N なしに",
+    "Talk about protection, hygiene, rescue, prevention, insurance, nutrition and disasters"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>保護<rt>ほご</rt></ruby>",
+      "",
+      "protection (+ する)"
+    ],
+    [
+      "<ruby>介護<rt>かいご</rt></ruby>",
+      "",
+      "nursing care (+ する)"
+    ],
+    [
+      "<ruby>衛生<rt>えいせい</rt></ruby>",
+      "",
+      "hygiene"
+    ],
+    [
+      "<ruby>救<rt>すく</rt></ruby>う",
+      "",
+      "to save, rescue"
+    ],
+    [
+      "<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>",
+      "",
+      "ambulance"
+    ],
+    [
+      "<ruby>防<rt>ふせ</rt></ruby>ぐ",
+      "",
+      "to prevent"
+    ],
+    [
+      "<ruby>予防<rt>よぼう</rt></ruby>",
+      "",
+      "prevention (+ する)"
+    ],
+    [
+      "<ruby>保険<rt>ほけん</rt></ruby>",
+      "",
+      "insurance"
+    ],
+    [
+      "<ruby>栄養<rt>えいよう</rt></ruby>",
+      "",
+      "nutrition"
+    ],
+    [
+      "<ruby>災害<rt>さいがい</rt></ruby>",
+      "",
+      "disaster"
+    ],
+    [
+      "〜なくしては",
+      "",
+      "without (… impossible)"
+    ],
+    [
+      "〜なしに",
+      "",
+      "without (doing)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "保護",
+      "word_reading": "ほご"
+    },
+    {
+      "word_japanese": "介護",
+      "word_reading": "かいご"
+    },
+    {
+      "word_japanese": "衛生",
+      "word_reading": "えいせい"
+    },
+    {
+      "word_japanese": "救う",
+      "word_reading": "すくう"
+    },
+    {
+      "word_japanese": "救急車",
+      "word_reading": "きゅうきゅうしゃ"
+    },
+    {
+      "word_japanese": "防ぐ",
+      "word_reading": "ふせぐ"
+    },
+    {
+      "word_japanese": "予防",
+      "word_reading": "よぼう"
+    },
+    {
+      "word_japanese": "保険",
+      "word_reading": "ほけん"
+    },
+    {
+      "word_japanese": "栄養",
+      "word_reading": "えいよう"
+    },
+    {
+      "word_japanese": "災害",
+      "word_reading": "さいがい"
+    }
+  ],
+  "concept": {
+    "title": "Without",
+    "text": "N なくしては (or なしには) + negative says something is impossible without N:\n<ruby>皆<rt>みな</rt></ruby>さんの<ruby>協力<rt>きょうりょく</rt></ruby>なくしては、<ruby>成功<rt>せいこう</rt></ruby>できなかった。 Without your help, we could not have succeeded.\nN is something essential: help, effort, love.\n\nN なしに means \"without\" doing something normally expected, a bit like ずに:\n<ruby>断<rt>ことわ</rt></ruby>りなしに<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>らないでください。 Please don't come in without asking.",
+    "examples": [
+      "<ruby>努力<rt>どりょく</rt></ruby>なしには、<ruby>合格<rt>ごうかく</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しい。",
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みなしに<ruby>十時間<rt>じゅうじかん</rt></ruby><ruby>働<rt>はたら</rt></ruby>いた。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Without (… impossible): 〜なくしては / 〜なしには",
+      "pattern": "N + なくしては / なしには + negative",
+      "explanation": "N is essential to the result.",
+      "examples": [
+        {
+          "japanese": "<ruby>皆<rt>みな</rt></ruby>さんの<ruby>協力<rt>きょうりょく</rt></ruby>なくしては、<ruby>成功<rt>せいこう</rt></ruby>できなかった。",
+          "romaji": "",
+          "meaning": "Without your help, we could not have succeeded."
+        },
+        {
+          "japanese": "<ruby>努力<rt>どりょく</rt></ruby>なしには、<ruby>合格<rt>ごうかく</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しい。",
+          "romaji": "",
+          "meaning": "Without effort, passing is hard."
+        },
+        {
+          "japanese": "<ruby>家族<rt>かぞく</rt></ruby>の<ruby>介護<rt>かいご</rt></ruby>なくしては、<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>生活<rt>せいかつ</rt></ruby>できない。",
+          "romaji": "",
+          "meaning": "My grandmother can't live without her family's care."
+        },
+        {
+          "japanese": "<ruby>予防<rt>よぼう</rt></ruby>なくしては、<ruby>災害<rt>さいがい</rt></ruby>のひがいは<ruby>防<rt>ふせ</rt></ruby>げない。",
+          "romaji": "",
+          "meaning": "Disaster damage can't be prevented without preparation."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Without doing: 〜なしに",
+      "pattern": "N + なしに",
+      "explanation": "Something expected was skipped.",
+      "examples": [
+        {
+          "japanese": "<ruby>断<rt>ことわ</rt></ruby>りなしに<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>らないでください。",
+          "romaji": "",
+          "meaning": "Please don't come into the room without asking."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みなしに<ruby>十時間<rt>じゅうじかん</rt></ruby><ruby>働<rt>はたら</rt></ruby>いた。",
+          "romaji": "",
+          "meaning": "He worked ten hours without a break."
+        },
+        {
+          "japanese": "<ruby>予約<rt>よやく</rt></ruby>なしに<ruby>来<rt>き</rt></ruby>ても、<ruby>入<rt>はい</rt></ruby>れません。",
+          "romaji": "",
+          "meaning": "You can't get in if you come without a booking."
+        },
+        {
+          "japanese": "れんらくなしに<ruby>休<rt>やす</rt></ruby>むのはやめてください。",
+          "romaji": "",
+          "meaning": "Please don't take time off without letting us know."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "この<ruby>公園<rt>こうえん</rt></ruby>では、<ruby>野鳥<rt>やちょう</rt></ruby>が<ruby>保護<rt>ほご</rt></ruby>されている。",
+      "Wild birds are protected in this park."
+    ],
+    [
+      "けが<ruby>人<rt>にん</rt></ruby>を<ruby>救<rt>すく</rt></ruby>うために、<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>が<ruby>来<rt>き</rt></ruby>た。",
+      "An ambulance came to save the injured."
+    ],
+    [
+      "<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>うことは、<ruby>風邪<rt>かぜ</rt></ruby>の<ruby>予防<rt>よぼう</rt></ruby>になる。",
+      "Washing your hands helps prevent colds."
+    ],
+    [
+      "<ruby>栄養<rt>えいよう</rt></ruby>のある<ruby>食事<rt>しょくじ</rt></ruby>を<ruby>取<rt>と</rt></ruby>ることが<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+      "It's important to eat nutritious meals."
+    ]
+  ],
+  "dialogue": [
+    [
+      "<ruby>記者<rt>きしゃ</rt></ruby>",
+      "<ruby>優勝<rt>ゆうしょう</rt></ruby>の<ruby>理由<rt>りゆう</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか。",
+      "かんとく",
+      "ファンのおうえんなくしては、<ruby>優勝<rt>ゆうしょう</rt></ruby>できませんでした。"
+    ],
+    [
+      "けん",
+      "このお<ruby>店<rt>みせ</rt></ruby>、<ruby>入<rt>はい</rt></ruby>れる？",
+      "ゆき",
+      "ううん、<ruby>予約<rt>よやく</rt></ruby>なしには<ruby>入<rt>はい</rt></ruby>れないみたい。"
+    ],
+    [
+      "アナ",
+      "<ruby>災害<rt>さいがい</rt></ruby>の<ruby>時<rt>とき</rt></ruby>のために、<ruby>何<rt>なに</rt></ruby>かじゅんびしていますか。",
+      "たなか",
+      "ええ、<ruby>保険<rt>ほけん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>って、<ruby>水<rt>みず</rt></ruby>と<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>を<ruby>用意<rt>ようい</rt></ruby>しています。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "護",
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [
+        "まも.る"
+      ],
+      "meaning_en": "protect",
+      "stroke_count": 20,
+      "example_words": [
+        {
+          "word": "保護",
+          "reading": "ほご",
+          "en": "protection"
+        },
+        {
+          "word": "介護",
+          "reading": "かいご",
+          "en": "nursing care"
+        }
+      ],
+      "mnemonic": "Words (言) that guard like a hand over a bird."
+    },
+    {
+      "char": "衛",
+      "onyomi": [
+        "エイ",
+        "エ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "guard",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "衛生",
+          "reading": "えいせい",
+          "en": "hygiene"
+        },
+        {
+          "word": "自衛",
+          "reading": "じえい",
+          "en": "self-defence"
+        }
+      ],
+      "mnemonic": "Walking (行) around in a circle to guard."
+    },
+    {
+      "char": "救",
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "すく.う"
+      ],
+      "meaning_en": "rescue",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "救う",
+          "reading": "すくう",
+          "en": "to rescue"
+        },
+        {
+          "word": "救急車",
+          "reading": "きゅうきゅうしゃ",
+          "en": "ambulance"
+        }
+      ],
+      "mnemonic": "Striking (攵) to get what is sought (求)."
+    },
+    {
+      "char": "防",
+      "onyomi": [
+        "ボウ"
+      ],
+      "kunyomi": [
+        "ふせ.ぐ"
+      ],
+      "meaning_en": "prevent",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "防ぐ",
+          "reading": "ふせぐ",
+          "en": "to prevent"
+        },
+        {
+          "word": "予防",
+          "reading": "よぼう",
+          "en": "prevention"
+        }
+      ],
+      "mnemonic": "A wall on a hill (阝) facing all directions (方)."
+    },
+    {
+      "char": "保",
+      "onyomi": [
+        "ホ",
+        "ホウ"
+      ],
+      "kunyomi": [
+        "たも.つ"
+      ],
+      "meaning_en": "keep, protect",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "保険",
+          "reading": "ほけん",
+          "en": "insurance"
+        },
+        {
+          "word": "保存",
+          "reading": "ほぞん",
+          "en": "preservation"
+        }
+      ],
+      "mnemonic": "A person (亻) holding a child safe (呆)."
+    },
+    {
+      "char": "養",
+      "onyomi": [
+        "ヨウ",
+        "リョウ"
+      ],
+      "kunyomi": [
+        "やしな.う"
+      ],
+      "meaning_en": "nourish",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "栄養",
+          "reading": "えいよう",
+          "en": "nutrition"
+        },
+        {
+          "word": "休養",
+          "reading": "きゅうよう",
+          "en": "rest"
+        }
+      ],
+      "mnemonic": "Food (食) from a sheep (羊)."
+    },
+    {
+      "char": "災",
+      "onyomi": [
+        "サイ"
+      ],
+      "kunyomi": [
+        "わざわ.い"
+      ],
+      "meaning_en": "disaster",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "災害",
+          "reading": "さいがい",
+          "en": "disaster"
+        },
+        {
+          "word": "火災",
+          "reading": "かさい",
+          "en": "fire"
+        }
+      ],
+      "mnemonic": "Floods (巛) and fire (火)."
+    },
+    {
+      "char": "隊",
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "troop",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "自衛隊",
+          "reading": "じえいたい",
+          "en": "Self-Defence Forces"
+        },
+        {
+          "word": "隊長",
+          "reading": "たいちょう",
+          "en": "captain"
+        }
+      ],
+      "mnemonic": "A group on a hill (阝) moving together."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>皆<rt>みな</rt></ruby>さんの<ruby>協力<rt>きょうりょく</rt></ruby>＿＿、<ruby>成功<rt>せいこう</rt></ruby>できなかった。",
+      "options": [
+        "とあれば",
+        "とあっては",
+        "なくしては",
+        "にとどまらず"
+      ],
+      "correct": "なくしては",
+      "explanation": "Without … impossible: なくしては."
+    },
+    {
+      "prompt": "Complete: <ruby>断<rt>ことわ</rt></ruby>り＿＿<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>らないでください。",
+      "options": [
+        "とあれば",
+        "なくしては",
+        "<ruby>極<rt>きわ</rt></ruby>まりない",
+        "なしに"
+      ],
+      "correct": "なしに",
+      "explanation": "Without doing: なしに."
+    },
+    {
+      "prompt": "Which ending fits <ruby>努力<rt>どりょく</rt></ruby>なしには…?",
+      "options": [
+        "<ruby>合格<rt>ごうかく</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しい。",
+        "<ruby>合格<rt>ごうかく</rt></ruby>は<ruby>簡単<rt>かんたん</rt></ruby>だ。",
+        "<ruby>合格<rt>ごうかく</rt></ruby>した。",
+        "<ruby>合格<rt>ごうかく</rt></ruby>しよう。"
+      ],
+      "correct": "<ruby>合格<rt>ごうかく</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しい。",
+      "explanation": "なしには is followed by a negative or difficulty."
+    },
+    {
+      "prompt": "Which word means \"ambulance\"?",
+      "options": [
+        "<ruby>保険<rt>ほけん</rt></ruby>",
+        "<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>",
+        "<ruby>介護<rt>かいご</rt></ruby>",
+        "<ruby>衛生<rt>えいせい</rt></ruby>"
+      ],
+      "correct": "<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>",
+      "explanation": "<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>: ambulance."
+    },
+    {
+      "prompt": "How is 予防⁠ read?",
+      "options": [
+        "よほう",
+        "よぼ",
+        "よぼう",
+        "ようぼう"
+      ],
+      "correct": "よぼう",
+      "explanation": "予防⁠ is read よぼう."
+    },
+    {
+      "prompt": "Review (lesson 1): complete <ruby>子<rt>こ</rt></ruby>どものためと＿＿、<ruby>何<rt>なん</rt></ruby>でもする。",
+      "options": [
+        "なくしては",
+        "なしに",
+        "あっては",
+        "あれば"
+      ],
+      "correct": "あれば",
+      "explanation": "If it's for: とあれば."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>家族<rt>かぞく</rt></ruby>の<ruby>介護<rt>かいご</rt></ruby>なくしては、<ruby>祖母<rt>そぼ</rt></ruby>は<ruby>生活<rt>せいかつ</rt></ruby>できない。",
+      "options": [
+        "Grandmother can't live without her family's care.",
+        "Grandmother lives alone happily.",
+        "The family needs grandmother's care.",
+        "Grandmother cares for the family."
+      ],
+      "correct": "Grandmother can't live without her family's care.",
+      "explanation": "なくしては: without."
+    },
+    {
+      "prompt": "Which word means \"to prevent\"?",
+      "options": [
+        "<ruby>救<rt>すく</rt></ruby>う",
+        "<ruby>防<rt>ふせ</rt></ruby>ぐ",
+        "<ruby>保護<rt>ほご</rt></ruby>する",
+        "<ruby>介護<rt>かいご</rt></ruby>する"
+      ],
+      "correct": "<ruby>防<rt>ふせ</rt></ruby>ぐ",
+      "explanation": "<ruby>防<rt>ふせ</rt></ruby>ぐ: to prevent."
+    },
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みなしに<ruby>十時間<rt>じゅうじかん</rt></ruby><ruby>働<rt>はたら</rt></ruby>いた。",
+      "options": [
+        "He took ten breaks.",
+        "He rested for ten hours.",
+        "He worked ten hours without a break.",
+        "He didn't work at all."
+      ],
+      "correct": "He worked ten hours without a break.",
+      "explanation": "なしに: without."
+    },
+    {
+      "prompt": "Read: <ruby>栄養<rt>えいよう</rt></ruby>のある<ruby>食事<rt>しょくじ</rt></ruby>を<ruby>取<rt>と</rt></ruby>ることが<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+      "options": [
+        "Skipping meals is important.",
+        "Nutrition doesn't matter.",
+        "Eating out is important.",
+        "Eating nutritious meals is important."
+      ],
+      "correct": "Eating nutritious meals is important.",
+      "explanation": "<ruby>栄養<rt>えいよう</rt></ruby>: nutrition."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-3-if-its-for"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

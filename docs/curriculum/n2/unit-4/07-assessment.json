@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n2-unit-4-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "sugi-nai",
+      "prompt": "Complete: それはうわさに＿＿。",
+      "options": [
+        "ほかならない",
+        "すぎない",
+        "たまらない",
+        "<ruby>限<rt>かぎ</rt></ruby>らない"
+      ],
+      "correctIndex": 1,
+      "explanation": "Merely: にすぎない."
+    },
+    {
+      "id": "hoka-naranai",
+      "prompt": "Complete: せいこうしたのは、みんなの<ruby>努力<rt>どりょく</rt></ruby>に＿＿。",
+      "options": [
+        "すぎない",
+        "<ruby>限<rt>かぎ</rt></ruby>る",
+        "たまらない",
+        "ほかならない"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nothing other than: にほかならない."
+    },
+    {
+      "id": "tamaranai",
+      "prompt": "Complete: <ruby>今日<rt>きょう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>くて＿＿。",
+      "options": [
+        "たまらない",
+        "すぎない",
+        "ほかならない",
+        "<ruby>限<rt>かぎ</rt></ruby>らない"
+      ],
+      "correctIndex": 0,
+      "explanation": "Unbearably: てたまらない."
+    },
+    {
+      "id": "shouganai",
+      "prompt": "Which is the most casual?",
+      "options": [
+        "ひまでならない。",
+        "ひまでたまらない。",
+        "ひまでしょうがない。",
+        "ひまにほかならない。"
+      ],
+      "correctIndex": 2,
+      "explanation": "てしょうがない is casual."
+    },
+    {
+      "id": "naranai",
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>が<ruby>気<rt>き</rt></ruby>になってならない。",
+      "options": [
+        "His words don't matter.",
+        "I didn't hear him.",
+        "He worries about me.",
+        "I can't stop worrying about what he said."
+      ],
+      "correctIndex": 3,
+      "explanation": "てならない: can't help feeling."
+    },
+    {
+      "id": "bakari-ka",
+      "prompt": "Complete: この<ruby>店<rt>みせ</rt></ruby>は<ruby>安<rt>やす</rt></ruby>い＿＿、<ruby>味<rt>あじ</rt></ruby>もいい。",
+      "options": [
+        "どころか",
+        "ばかりか",
+        "にすぎず",
+        "ばかりに"
+      ],
+      "correctIndex": 1,
+      "explanation": "Not only: ばかりか."
+    },
+    {
+      "id": "nomi-narazu",
+      "prompt": "Complete: この<ruby>問題<rt>もんだい</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>＿＿、<ruby>世界<rt>せかい</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>だ。",
+      "options": [
+        "のみならず",
+        "にすぎず",
+        "どころか",
+        "に<ruby>限<rt>かぎ</rt></ruby>って"
+      ],
+      "correctIndex": 0,
+      "explanation": "Formal not only: のみならず."
+    },
+    {
+      "id": "dokoro-ka",
+      "prompt": "Read: <ruby>雨<rt>あめ</rt></ruby>はやむどころか、ますます<ruby>強<rt>つよ</rt></ruby>くなった。",
+      "options": [
+        "The rain stopped.",
+        "It wasn't raining.",
+        "The rain got heavier instead of stopping.",
+        "It stopped and started again."
+      ],
+      "correctIndex": 2,
+      "explanation": "どころか: far from it."
+    },
+    {
+      "id": "dokoro-dewa",
+      "prompt": "Complete: <ruby>忙<rt>いそが</rt></ruby>しくて、<ruby>旅行<rt>りょこう</rt></ruby>＿＿ではない。",
+      "options": [
+        "ばかり",
+        "どころ",
+        "だけ",
+        "ほど"
+      ],
+      "correctIndex": 1,
+      "explanation": "In no state to: どころではない."
+    },
+    {
+      "id": "ni-kagitte",
+      "prompt": "Complete: <ruby>急<rt>いそ</rt></ruby>いでいる<ruby>時<rt>とき</rt></ruby>に＿＿、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れる。",
+      "options": [
+        "<ruby>限<rt>かぎ</rt></ruby>らず",
+        "すぎず",
+        "ほかならず",
+        "<ruby>限<rt>かぎ</rt></ruby>って"
+      ],
+      "correctIndex": 3,
+      "explanation": "Just when: に<ruby>限<rt>かぎ</rt></ruby>って."
+    },
+    {
+      "id": "ni-kagirazu",
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どもに＿＿、<ruby>大人<rt>おとな</rt></ruby>にも<ruby>人気<rt>にんき</rt></ruby>がある。",
+      "options": [
+        "<ruby>限<rt>かぎ</rt></ruby>って",
+        "すぎず",
+        "<ruby>限<rt>かぎ</rt></ruby>らず",
+        "どころか"
+      ],
+      "correctIndex": 2,
+      "explanation": "Not only: に<ruby>限<rt>かぎ</rt></ruby>らず."
+    },
+    {
+      "id": "ni-kagiri",
+      "prompt": "What does <ruby>本日<rt>ほんじつ</rt></ruby>に<ruby>限<rt>かぎ</rt></ruby>り mean in a shop?",
+      "options": [
+        "today only",
+        "not today",
+        "from today",
+        "until today"
+      ],
+      "correctIndex": 0,
+      "explanation": "に<ruby>限<rt>かぎ</rt></ruby>り: only."
+    },
+    {
+      "id": "vocab-chikoku",
+      "prompt": "Which word means \"lateness\"?",
+      "options": [
+        "<ruby>時刻<rt>じこく</rt></ruby>",
+        "<ruby>週末<rt>しゅうまつ</rt></ruby>",
+        "<ruby>年末<rt>ねんまつ</rt></ruby>",
+        "<ruby>遅刻<rt>ちこく</rt></ruby>"
+      ],
+      "correctIndex": 3,
+      "explanation": "<ruby>遅刻<rt>ちこく</rt></ruby>: being late."
+    },
+    {
+      "id": "kanji-izakaya",
+      "prompt": "How is 居酒屋⁠ read?",
+      "options": [
+        "いさかや",
+        "いざかや",
+        "きょしゅや",
+        "いざけや"
+      ],
+      "correctIndex": 1,
+      "explanation": "居酒屋⁠ is read いざかや."
+    },
+    {
+      "id": "kanji-kamotsu",
+      "prompt": "How is 貨物⁠ read?",
+      "options": [
+        "かぶつ",
+        "かもの",
+        "かもつ",
+        "けもつ"
+      ],
+      "correctIndex": 2,
+      "explanation": "貨物⁠ is read かもつ."
+    }
+  ]
+}

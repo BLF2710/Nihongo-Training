@@ -1,0 +1,352 @@
+{
+  "id": "japanese-n5-unit-2-eat-drink",
+  "slug": "n5-unit-2-eat-drink",
+  "unit": "Japanese N5 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "What I Eat and Drink",
+  "title_jp": "あさごはん",
+  "objectives": [
+    "I can say what I usually eat and drink for breakfast.",
+    "Use を with たべます and のみます",
+    "Say how often with いつも, よく and あまり"
+  ],
+  "vocabulary": [
+    [
+      "あさごはん",
+      "asagohan",
+      "breakfast"
+    ],
+    [
+      "パン",
+      "pan",
+      "bread"
+    ],
+    [
+      "たまご",
+      "tamago",
+      "egg"
+    ],
+    [
+      "コーヒー",
+      "koohii",
+      "coffee"
+    ],
+    [
+      "たべます",
+      "tabemasu",
+      "eat"
+    ],
+    [
+      "のみます",
+      "nomimasu",
+      "drink"
+    ],
+    [
+      "いつも",
+      "itsumo",
+      "always / usually"
+    ],
+    [
+      "よく",
+      "yoku",
+      "often"
+    ],
+    [
+      "あまり",
+      "amari",
+      "not often / not much (with a negative)"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "What you eat and how often",
+    "text": "を (read o) marks what you eat or drink: パンを たべます. Change ます to ません for the negative: たべません.\n\nいつも (always) and よく (often) go before the action. あまり (not much) needs a negative verb: あまり のみません.",
+    "examples": [
+      "パンを たべます。— I eat bread.",
+      "コーヒーは のみません。— I don't drink coffee.",
+      "あまり たべません。— I don't eat it much."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Food and polite actions",
+      "pattern": "N を たべます / のみます。",
+      "explanation": "を is pronounced o and marks what you eat or drink. Learn たべます and のみます as polite action forms. Replace ます with ません to say do not.",
+      "examples": [
+        {
+          "japanese": "あさごはんは パンを たべます。",
+          "romaji": "Asagohan wa pan o tabemasu.",
+          "meaning": "For breakfast, I eat bread."
+        },
+        {
+          "japanese": "コーヒーは のみません。",
+          "romaji": "Koohii wa nomimasen.",
+          "meaning": "I do not drink coffee."
+        },
+        {
+          "japanese": "みずを のみます。",
+          "romaji": "Mizu o nomimasu.",
+          "meaning": "I drink water."
+        },
+        {
+          "japanese": "にくを たべません。",
+          "romaji": "Niku o tabemasen.",
+          "meaning": "I do not eat meat."
+        }
+      ],
+      "notes": [
+        "は can replace を when you contrast one food or drink with others."
+      ]
+    },
+    {
+      "title": "Say how often",
+      "pattern": "いつも / よく V-ます。 / あまり V-ません。",
+      "explanation": "いつも means always or usually; よく means often. Use あまり with a negative ending to say not often or not much.",
+      "examples": [
+        {
+          "japanese": "いつも おちゃを のみます。",
+          "romaji": "Itsumo ocha o nomimasu.",
+          "meaning": "I always drink tea."
+        },
+        {
+          "japanese": "よく たまごを たべます。",
+          "romaji": "Yoku tamago o tabemasu.",
+          "meaning": "I often eat eggs."
+        },
+        {
+          "japanese": "にくは あまり たべません。",
+          "romaji": "Niku wa amari tabemasen.",
+          "meaning": "I do not eat much meat."
+        },
+        {
+          "japanese": "コーヒーは あまり のみません。",
+          "romaji": "Koohii wa amari nomimasen.",
+          "meaning": "I do not drink coffee often."
+        }
+      ],
+      "notes": [
+        "あまり with a positive verb is wrong: あまり のみます ✗."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "あさごはんは なにを たべますか。",
+      "What do you eat for breakfast?"
+    ],
+    [
+      "パンと たまごを たべます。",
+      "I eat bread and eggs."
+    ],
+    [
+      "いつも コーヒーを のみます。",
+      "I always drink coffee."
+    ],
+    [
+      "さかなは あまり たべません。",
+      "I don't eat fish much."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あさごはんは なにを たべますか。",
+      "マリア",
+      "いつも パンを たべます。"
+    ],
+    [
+      "けん",
+      "コーヒーを のみますか。",
+      "マリア",
+      "いいえ、コーヒーは あまり のみません。おちゃを のみます。"
+    ],
+    [
+      "アン",
+      "たまごは？",
+      "さくら",
+      "よく たべます。"
+    ],
+    [
+      "さくら",
+      "アンさんは？",
+      "アン",
+      "わたしは ごはんと さかなを たべます。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Introduction",
+    "text_jp": "わたしは アンです。ベトナムから きました。いま、とうきょうに すんでいます。\nあさごはんは いつも パンを たべます。たまごも よく たべます。コーヒーは あまり のみません。おちゃを のみます。\nちちと ははは ベトナムに すんでいます。ははは さかなが すきです。ちちは にくが すきです。",
+    "en_translation": "I am Anh. I came from Vietnam. Now I live in Tokyo.\nFor breakfast I always eat bread. I often eat eggs too. I don't drink coffee much. I drink tea.\nMy father and mother live in Vietnam. My mother likes fish. My father likes meat.",
+    "questions": [
+      {
+        "prompt": "What does Anh always eat for breakfast?",
+        "options": [
+          "Rice",
+          "Bread",
+          "Fish",
+          "Meat"
+        ],
+        "correct": "Bread",
+        "explanation": "あさごはんは いつも パンを たべます。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Anh often drinks coffee.",
+        "answer": "false",
+        "explanation": "コーヒーは あまり のみません。"
+      },
+      {
+        "type": "gap",
+        "sentence": "ははは ___が すきです。",
+        "answers": [
+          "さかな"
+        ],
+        "explanation": "ははは さかなが すきです。"
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence tells you where Anh lives now?",
+        "explanation": "いま、とうきょうに すんでいます。",
+        "paragraph": 1,
+        "sentence": 3
+      },
+      {
+        "type": "true-false",
+        "statement": "Anh's parents live in Tokyo.",
+        "answer": "false",
+        "explanation": "ちちと ははは ベトナムに すんでいます。"
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Which word means breakfast?",
+      "options": [
+        "かぞく",
+        "あさごはん",
+        "のみもの",
+        "まち"
+      ],
+      "correct": "あさごはん",
+      "explanation": "あさごはん is breakfast."
+    },
+    {
+      "prompt": "Complete: みず ___ のみます。",
+      "options": [
+        "が",
+        "の",
+        "を",
+        "と"
+      ],
+      "correct": "を",
+      "explanation": "を marks the drink."
+    },
+    {
+      "prompt": "Choose the negative of たべます.",
+      "options": [
+        "たべです",
+        "たべか",
+        "たべすき",
+        "たべません"
+      ],
+      "correct": "たべません",
+      "explanation": "Replace ます with ません."
+    },
+    {
+      "prompt": "Translate: よく パンを たべます。",
+      "options": [
+        "I often eat bread.",
+        "I never eat bread.",
+        "I always drink tea.",
+        "I like bread."
+      ],
+      "correct": "I often eat bread.",
+      "explanation": "よく adds often."
+    },
+    {
+      "prompt": "Complete: コーヒーは あまり ___。",
+      "options": [
+        "のみます",
+        "のみません",
+        "すきです",
+        "です"
+      ],
+      "correct": "のみません",
+      "explanation": "あまり needs a negative verb."
+    },
+    {
+      "prompt": "What does いつも mean?",
+      "options": [
+        "often",
+        "not much",
+        "always",
+        "sometimes"
+      ],
+      "correct": "always",
+      "explanation": "いつも is always or usually."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which means drink (polite)?",
+      "options": [
+        "たべます",
+        "すんでいます",
+        "すき",
+        "のみます"
+      ],
+      "correct": "のみます",
+      "explanation": "のみます is the action of drinking."
+    },
+    {
+      "prompt": "Read: いつも たまごを たべます。",
+      "options": [
+        "I always eat eggs.",
+        "I sometimes drink tea.",
+        "I do not eat eggs.",
+        "I always eat fish."
+      ],
+      "correct": "I always eat eggs.",
+      "explanation": "いつも is a regular habit; たまご is egg."
+    },
+    {
+      "prompt": "Choose: I do not drink water.",
+      "options": [
+        "みずを のみます。",
+        "みずを のみません。",
+        "みずを たべます。",
+        "みずに すんでいます。"
+      ],
+      "correct": "みずを のみません。",
+      "explanation": "Use のみます with its negative ません."
+    },
+    {
+      "prompt": "A friend asks なにを たべますか。 Choose a direct answer.",
+      "options": [
+        "おちゃを のみます。",
+        "とうきょうに すんでいます。",
+        "パンと たまごを たべます。",
+        "パンは だれのですか。"
+      ],
+      "correct": "パンと たまごを たべます。",
+      "explanation": "なにを たべますか asks what you eat."
+    },
+    {
+      "prompt": "Read: あさごはんは よく パンを たべます。コーヒーは あまり のみません。 Which is true?",
+      "options": [
+        "The speaker never eats bread.",
+        "The speaker always drinks coffee.",
+        "The speaker lives in Tokyo.",
+        "The speaker often eats bread and does not drink coffee much."
+      ],
+      "correct": "The speaker often eats bread and does not drink coffee much.",
+      "explanation": "よく is often; あまり … ません is not much."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

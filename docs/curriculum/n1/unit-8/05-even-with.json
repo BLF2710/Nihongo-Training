@@ -1,0 +1,597 @@
+{
+  "id": "japanese-n1-unit-8-even-with",
+  "slug": "n1-unit-8-even-with",
+  "unit": "Japanese N1 Unit 8",
+  "unit_number": 8,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "Even With Modern Science",
+  "title_jp": "〜を もって しても",
+  "objectives": [
+    "I can say something is possible or impossible even with the best means.",
+    "Say \"with (such means)\" with N をもってすれば",
+    "Say \"even with\" with N をもってしても",
+    "Talk about building, structures, design, layers, width, diameter and measurement"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>建築<rt>けんちく</rt></ruby>",
+      "",
+      "architecture"
+    ],
+    [
+      "<ruby>築<rt>きず</rt></ruby>く",
+      "",
+      "to build"
+    ],
+    [
+      "<ruby>構造<rt>こうぞう</rt></ruby>",
+      "",
+      "structure"
+    ],
+    [
+      "<ruby>設計<rt>せっけい</rt></ruby>",
+      "",
+      "design (+ する)"
+    ],
+    [
+      "<ruby>建設<rt>けんせつ</rt></ruby>",
+      "",
+      "construction (+ する)"
+    ],
+    [
+      "<ruby>高層<rt>こうそう</rt></ruby>",
+      "",
+      "high-rise"
+    ],
+    [
+      "<ruby>幅<rt>はば</rt></ruby>",
+      "",
+      "width"
+    ],
+    [
+      "<ruby>大幅<rt>おおはば</rt></ruby>",
+      "",
+      "large, substantial"
+    ],
+    [
+      "<ruby>直径<rt>ちょっけい</rt></ruby>",
+      "",
+      "diameter"
+    ],
+    [
+      "<ruby>寸法<rt>すんぽう</rt></ruby>",
+      "",
+      "measurements"
+    ],
+    [
+      "<ruby>尺度<rt>しゃくど</rt></ruby>",
+      "",
+      "measure, yardstick"
+    ],
+    [
+      "〜をもってすれば",
+      "",
+      "with (such means)"
+    ],
+    [
+      "〜をもってしても",
+      "",
+      "even with"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "建築",
+      "word_reading": "けんちく"
+    },
+    {
+      "word_japanese": "築く",
+      "word_reading": "きずく"
+    },
+    {
+      "word_japanese": "構造",
+      "word_reading": "こうぞう"
+    },
+    {
+      "word_japanese": "設計",
+      "word_reading": "せっけい"
+    },
+    {
+      "word_japanese": "建設",
+      "word_reading": "けんせつ"
+    },
+    {
+      "word_japanese": "高層",
+      "word_reading": "こうそう"
+    },
+    {
+      "word_japanese": "幅",
+      "word_reading": "はば"
+    },
+    {
+      "word_japanese": "大幅",
+      "word_reading": "おおはば"
+    },
+    {
+      "word_japanese": "直径",
+      "word_reading": "ちょっけい"
+    },
+    {
+      "word_japanese": "寸法",
+      "word_reading": "すんぽう"
+    },
+    {
+      "word_japanese": "尺度",
+      "word_reading": "しゃくど"
+    }
+  ],
+  "concept": {
+    "title": "With the best means",
+    "text": "N をもって is a formal \"with, by means of\".\n\nN をもってすれば says that with such strong means, something should be possible:\n<ruby>彼<rt>かれ</rt></ruby>の<ruby>技術<rt>ぎじゅつ</rt></ruby>をもってすれば、この<ruby>建物<rt>たてもの</rt></ruby>も<ruby>直<rt>なお</rt></ruby>せるだろう。 With his skill, even this building can surely be repaired.\n\nN をもってしても says that even with such strong means, something is impossible:\n<ruby>最新<rt>さいしん</rt></ruby>の<ruby>科学<rt>かがく</rt></ruby>をもってしても、<ruby>地震<rt>じしん</rt></ruby>を<ruby>正確<rt>せいかく</rt></ruby>に<ruby>予測<rt>よそく</rt></ruby>することはできない。 Even with the latest science, earthquakes cannot be predicted exactly.",
+    "examples": [
+      "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>実力<rt>じつりょく</rt></ruby>をもってすれば、<ruby>合格<rt>ごうかく</rt></ruby>は<ruby>間違<rt>まちが</rt></ruby>いない。",
+      "<ruby>名医<rt>めいい</rt></ruby>の<ruby>腕<rt>うで</rt></ruby>をもってしても、<ruby>治<rt>なお</rt></ruby>せない<ruby>病気<rt>びょうき</rt></ruby>がある。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "With (such means): 〜をもってすれば",
+      "pattern": "N + をもってすれば",
+      "explanation": "Strong means make it possible.",
+      "examples": [
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>技術<rt>ぎじゅつ</rt></ruby>をもってすれば、この<ruby>建物<rt>たてもの</rt></ruby>も<ruby>直<rt>なお</rt></ruby>せるだろう。",
+          "romaji": "",
+          "meaning": "With his skill, even this building can surely be repaired."
+        },
+        {
+          "japanese": "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>実力<rt>じつりょく</rt></ruby>をもってすれば、<ruby>合格<rt>ごうかく</rt></ruby>は<ruby>間違<rt>まちが</rt></ruby>いない。",
+          "romaji": "",
+          "meaning": "With her ability, she is sure to pass."
+        },
+        {
+          "japanese": "<ruby>今<rt>いま</rt></ruby>の<ruby>建築<rt>けんちく</rt></ruby><ruby>技術<rt>ぎじゅつ</rt></ruby>をもってすれば、<ruby>千<rt>せん</rt></ruby>メートルの<ruby>塔<rt>とう</rt></ruby>も<ruby>夢<rt>ゆめ</rt></ruby>ではない。",
+          "romaji": "",
+          "meaning": "With today's construction technology, a thousand-metre tower is no dream."
+        },
+        {
+          "japanese": "チーム<ruby>全員<rt>ぜんいん</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>をもってすれば、きっと<ruby>勝<rt>か</rt></ruby>てる。",
+          "romaji": "",
+          "meaning": "With the whole team's strength, we can surely win."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Even with: 〜をもってしても",
+      "pattern": "N + をもってしても + negative",
+      "explanation": "Even the best means are not enough.",
+      "examples": [
+        {
+          "japanese": "<ruby>最新<rt>さいしん</rt></ruby>の<ruby>科学<rt>かがく</rt></ruby>をもってしても、<ruby>地震<rt>じしん</rt></ruby>を<ruby>正確<rt>せいかく</rt></ruby>に<ruby>予測<rt>よそく</rt></ruby>することはできない。",
+          "romaji": "",
+          "meaning": "Even with the latest science, earthquakes cannot be predicted exactly."
+        },
+        {
+          "japanese": "<ruby>名医<rt>めいい</rt></ruby>の<ruby>腕<rt>うで</rt></ruby>をもってしても、<ruby>治<rt>なお</rt></ruby>せない<ruby>病気<rt>びょうき</rt></ruby>がある。",
+          "romaji": "",
+          "meaning": "There are illnesses that even the best doctors cannot cure."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>をもってしても、<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>立<rt>た</rt></ruby>て<ruby>直<rt>なお</rt></ruby>すことはできなかった。",
+          "romaji": "",
+          "meaning": "Even he couldn't turn the company around."
+        },
+        {
+          "japanese": "どんな<ruby>言葉<rt>ことば</rt></ruby>をもってしても、この<ruby>感動<rt>かんどう</rt></ruby>は<ruby>表<rt>あらわ</rt></ruby>せない。",
+          "romaji": "",
+          "meaning": "No words can express how moved I am."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>駅前<rt>えきまえ</rt></ruby>に<ruby>高層<rt>こうそう</rt></ruby>ビルが<ruby>建設<rt>けんせつ</rt></ruby>されている。",
+      "A high-rise is being built in front of the station."
+    ],
+    [
+      "この<ruby>橋<rt>はし</rt></ruby>は<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>建築家<rt>けんちくか</rt></ruby>が<ruby>設計<rt>せっけい</rt></ruby>した。",
+      "A famous architect designed this bridge."
+    ],
+    [
+      "この<ruby>道<rt>みち</rt></ruby>は<ruby>幅<rt>はば</rt></ruby>がせまい。",
+      "This road is narrow."
+    ],
+    [
+      "<ruby>家具<rt>かぐ</rt></ruby>を<ruby>買<rt>か</rt></ruby>う<ruby>前<rt>まえ</rt></ruby>に、<ruby>部屋<rt>へや</rt></ruby>の<ruby>寸法<rt>すんぽう</rt></ruby>を<ruby>測<rt>はか</rt></ruby>った。",
+      "I measured the room before buying furniture."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あのチーム、<ruby>今年<rt>ことし</rt></ruby>は<ruby>優勝<rt>ゆうしょう</rt></ruby>できるかな。",
+      "ゆき",
+      "あのかんとくの<ruby>経験<rt>けいけん</rt></ruby>をもってすれば、できると<ruby>思<rt>おも</rt></ruby>うよ。"
+    ],
+    [
+      "アナ",
+      "この<ruby>古<rt>ふる</rt></ruby>い<ruby>城<rt>しろ</rt></ruby>は、どうやって<ruby>築<rt>きず</rt></ruby>かれたんでしょう。",
+      "たなか",
+      "<ruby>今<rt>いま</rt></ruby>の<ruby>技術<rt>ぎじゅつ</rt></ruby>をもってしても、まだ<ruby>分<rt>わ</rt></ruby>からないことが<ruby>多<rt>おお</rt></ruby>いそうです。"
+    ],
+    [
+      "マイ",
+      "このテーブル、<ruby>直径<rt>ちょっけい</rt></ruby>どれくらい？",
+      "リー",
+      "<ruby>一<rt>いち</rt></ruby>メートルぐらいかな。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "築",
+      "onyomi": [
+        "チク"
+      ],
+      "kunyomi": [
+        "きず.く"
+      ],
+      "meaning_en": "build",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "建築",
+          "reading": "けんちく",
+          "en": "architecture"
+        },
+        {
+          "word": "築く",
+          "reading": "きずく",
+          "en": "to build"
+        }
+      ],
+      "mnemonic": "Bamboo (竹) and wood (木) put together."
+    },
+    {
+      "char": "造",
+      "onyomi": [
+        "ゾウ"
+      ],
+      "kunyomi": [
+        "つく.る",
+        "つく.り",
+        "-づく.り"
+      ],
+      "meaning_en": "make",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "構造",
+          "reading": "こうぞう",
+          "en": "structure"
+        },
+        {
+          "word": "造る",
+          "reading": "つくる",
+          "en": "to make"
+        }
+      ],
+      "mnemonic": "Walking (辶) out to tell (告) the builders."
+    },
+    {
+      "char": "設",
+      "onyomi": [
+        "セツ"
+      ],
+      "kunyomi": [
+        "もう.ける"
+      ],
+      "meaning_en": "set up",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "設計",
+          "reading": "せっけい",
+          "en": "design"
+        },
+        {
+          "word": "建設",
+          "reading": "けんせつ",
+          "en": "construction"
+        }
+      ],
+      "mnemonic": "Words (言) and a tool (殳): setting things up."
+    },
+    {
+      "char": "層",
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "layer",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "層",
+          "reading": "そう",
+          "en": "layer"
+        },
+        {
+          "word": "高層",
+          "reading": "こうそう",
+          "en": "high-rise"
+        }
+      ],
+      "mnemonic": "A building (尸) with floors stacked up (曽)."
+    },
+    {
+      "char": "幅",
+      "onyomi": [
+        "フク"
+      ],
+      "kunyomi": [
+        "はば"
+      ],
+      "meaning_en": "width",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "幅",
+          "reading": "はば",
+          "en": "width"
+        },
+        {
+          "word": "大幅",
+          "reading": "おおはば",
+          "en": "large"
+        }
+      ],
+      "mnemonic": "Cloth (巾) as wide as a field (畐)."
+    },
+    {
+      "char": "径",
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [
+        "みち",
+        "こみち",
+        "さしわたし",
+        "ただちに"
+      ],
+      "meaning_en": "diameter; path",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "直径",
+          "reading": "ちょっけい",
+          "en": "diameter"
+        },
+        {
+          "word": "半径",
+          "reading": "はんけい",
+          "en": "radius"
+        }
+      ],
+      "mnemonic": "Walking (彳) straight across."
+    },
+    {
+      "char": "寸",
+      "onyomi": [
+        "スン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "measure, inch",
+      "stroke_count": 3,
+      "example_words": [
+        {
+          "word": "寸法",
+          "reading": "すんぽう",
+          "en": "measurements"
+        },
+        {
+          "word": "一寸",
+          "reading": "いっすん",
+          "en": "one sun (3 cm)"
+        }
+      ],
+      "mnemonic": "A hand with a finger on the pulse."
+    },
+    {
+      "char": "尺",
+      "onyomi": [
+        "シャク",
+        "セキ"
+      ],
+      "kunyomi": [
+        "さし"
+      ],
+      "meaning_en": "measure, foot",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "尺度",
+          "reading": "しゃくど",
+          "en": "yardstick"
+        },
+        {
+          "word": "尺八",
+          "reading": "しゃくはち",
+          "en": "bamboo flute"
+        }
+      ],
+      "mnemonic": "A hand spread out to measure."
+    }
+  ],
+  "reading": {
+    "genre": "Science article",
+    "text_jp": "【<ruby>五重塔<rt>ごじゅうのとう</rt></ruby>はなぜ<ruby>倒<rt>たお</rt></ruby>れないのか】\n<ruby>日本<rt>にほん</rt></ruby>は<ruby>地震<rt>じしん</rt></ruby>の<ruby>多<rt>おお</rt></ruby>い<ruby>国<rt>くに</rt></ruby>だが、<ruby>千年<rt>せんねん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>築<rt>きず</rt></ruby>かれた<ruby>五重塔<rt>ごじゅうのとう</rt></ruby>が、<ruby>大<rt>おお</rt></ruby>きな<ruby>地震<rt>じしん</rt></ruby>で<ruby>倒<rt>たお</rt></ruby>れた<ruby>記録<rt>きろく</rt></ruby>はほとんどない。\n<ruby>専門家<rt>せんもんか</rt></ruby>によると、その<ruby>秘密<rt>ひみつ</rt></ruby>は<ruby>塔<rt>とう</rt></ruby>の<ruby>構造<rt>こうぞう</rt></ruby>にある。<ruby>各層<rt>かくそう</rt></ruby>がしっかり<ruby>固定<rt>こてい</rt></ruby>されておらず、ゆれに<ruby>合<rt>あ</rt></ruby>わせて<ruby>柔軟<rt>じゅうなん</rt></ruby>に<ruby>動<rt>うご</rt></ruby>くため、<ruby>力<rt>ちから</rt></ruby>が<ruby>分散<rt>ぶんさん</rt></ruby>されるのだという。\nこの<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>をふまえて、<ruby>現代<rt>げんだい</rt></ruby>の<ruby>高層<rt>こうそう</rt></ruby>ビルの<ruby>設計<rt>せっけい</rt></ruby>も<ruby>行<rt>おこな</rt></ruby>われている。<ruby>今<rt>いま</rt></ruby>の<ruby>技術<rt>ぎじゅつ</rt></ruby>をもってすれば、さらに<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>建物<rt>たてもの</rt></ruby>が<ruby>造<rt>つく</rt></ruby>れるだろう。\nしかし、<ruby>最新<rt>さいしん</rt></ruby>の<ruby>科学<rt>かがく</rt></ruby>をもってしても、<ruby>昔<rt>むかし</rt></ruby>の<ruby>大工<rt>だいく</rt></ruby>がどのように<ruby>寸法<rt>すんぽう</rt></ruby>を<ruby>決<rt>き</rt></ruby>めたのか、<ruby>完全<rt>かんぜん</rt></ruby>には<ruby>分<rt>わ</rt></ruby>かっていない。",
+    "en_translation": "[Why don't five-storey pagodas fall?]\nJapan has many earthquakes, yet there are almost no records of five-storey pagodas built over a thousand years ago falling down in a big earthquake.\nAccording to experts, the secret lies in the pagoda's structure. Each layer is not rigidly fixed but moves flexibly with the shaking, so the force is spread out.\nThe design of modern high-rise buildings is carried out taking this idea into account. With today's technology, even safer buildings can probably be built.\nHowever, even with the latest science, it is not fully understood how carpenters long ago decided on the measurements.",
+    "questions": [
+      {
+        "prompt": "Why don't five-storey pagodas fall in earthquakes?",
+        "options": [
+          "They are made of stone.",
+          "Each layer moves flexibly and spreads the force.",
+          "They are very short.",
+          "They are fixed tightly to the ground."
+        ],
+        "correct": "Each layer moves flexibly and spreads the force.",
+        "explanation": "ゆれに<ruby>合<rt>あ</rt></ruby>わせて<ruby>柔軟<rt>じゅうなん</rt></ruby>に<ruby>動<rt>うご</rt></ruby>くため、<ruby>力<rt>ちから</rt></ruby>が<ruby>分散<rt>ぶんさん</rt></ruby>される。"
+      },
+      {
+        "prompt": "What is modern high-rise design based on?",
+        "options": [
+          "Western castles",
+          "Bridges",
+          "The pagodas' way of handling shaking",
+          "Old ships"
+        ],
+        "correct": "The pagodas' way of handling shaking",
+        "explanation": "この<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>をふまえて、<ruby>現代<rt>げんだい</rt></ruby>の<ruby>高層<rt>こうそう</rt></ruby>ビルの<ruby>設計<rt>せっけい</rt></ruby>も<ruby>行<rt>おこな</rt></ruby>われている。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Scientists now fully understand how old carpenters chose the measurements.",
+        "answer": "false",
+        "explanation": "<ruby>最新<rt>さいしん</rt></ruby>の<ruby>科学<rt>かがく</rt></ruby>をもってしても、<ruby>完全<rt>かんぜん</rt></ruby>には<ruby>分<rt>わ</rt></ruby>かっていない。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Many pagodas have fallen in big earthquakes.",
+        "answer": "false",
+        "explanation": "<ruby>倒<rt>たお</rt></ruby>れた<ruby>記録<rt>きろく</rt></ruby>はほとんどない。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>今<rt>いま</rt></ruby>の<ruby>技術<rt>ぎじゅつ</rt></ruby>をもって___、さらに<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>建物<rt>たてもの</rt></ruby>が<ruby>造<rt>つく</rt></ruby>れるだろう。",
+        "answers": [
+          "すれば"
+        ],
+        "explanation": "をもってすれば: with."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>の<ruby>技術<rt>ぎじゅつ</rt></ruby>をもって＿＿、この<ruby>建物<rt>たてもの</rt></ruby>も<ruby>直<rt>なお</rt></ruby>せるだろう。",
+      "options": [
+        "しても",
+        "すれば",
+        "よそに",
+        "ふまえて"
+      ],
+      "correct": "すれば",
+      "explanation": "With: をもってすれば."
+    },
+    {
+      "prompt": "Complete: <ruby>最新<rt>さいしん</rt></ruby>の<ruby>科学<rt>かがく</rt></ruby>をもって＿＿、<ruby>地震<rt>じしん</rt></ruby>は<ruby>予測<rt>よそく</rt></ruby>できない。",
+      "options": [
+        "すれば",
+        "いかんで",
+        "しても",
+        "そくして"
+      ],
+      "correct": "しても",
+      "explanation": "Even with: をもってしても."
+    },
+    {
+      "prompt": "Which ending fits をもってしても?",
+      "options": [
+        "きっとできる。",
+        "<ruby>簡単<rt>かんたん</rt></ruby>にできた。",
+        "やってみよう。",
+        "できなかった。"
+      ],
+      "correct": "できなかった。",
+      "explanation": "をもってしても + negative."
+    },
+    {
+      "prompt": "Which word means \"diameter\"?",
+      "options": [
+        "<ruby>直径<rt>ちょっけい</rt></ruby>",
+        "<ruby>寸法<rt>すんぽう</rt></ruby>",
+        "<ruby>尺度<rt>しゃくど</rt></ruby>",
+        "<ruby>高層<rt>こうそう</rt></ruby>"
+      ],
+      "correct": "<ruby>直径<rt>ちょっけい</rt></ruby>",
+      "explanation": "<ruby>直径<rt>ちょっけい</rt></ruby>: diameter."
+    },
+    {
+      "prompt": "How is 建築⁠ read?",
+      "options": [
+        "けんしく",
+        "けんちく",
+        "けんじく",
+        "けんちょく"
+      ],
+      "correct": "けんちく",
+      "explanation": "建築⁠ is read けんちく."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>大<rt>おお</rt></ruby>けがを＿＿、<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。",
+      "options": [
+        "もってしても",
+        "よそに",
+        "ものともせず",
+        "ふまえて"
+      ],
+      "correct": "ものともせず",
+      "explanation": "In spite of: をものともせず."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>名医<rt>めいい</rt></ruby>の<ruby>腕<rt>うで</rt></ruby>をもってしても、<ruby>治<rt>なお</rt></ruby>せない<ruby>病気<rt>びょうき</rt></ruby>がある。",
+      "options": [
+        "The best doctors cure everything.",
+        "There are no good doctors.",
+        "The illness was cured easily.",
+        "Some illnesses can't be cured even by the best doctors."
+      ],
+      "correct": "Some illnesses can't be cured even by the best doctors.",
+      "explanation": "をもってしても: even with."
+    },
+    {
+      "prompt": "Which word means \"design\"?",
+      "options": [
+        "<ruby>設計<rt>せっけい</rt></ruby>",
+        "<ruby>建設<rt>けんせつ</rt></ruby>",
+        "<ruby>構造<rt>こうぞう</rt></ruby>",
+        "<ruby>幅<rt>はば</rt></ruby>"
+      ],
+      "correct": "<ruby>設計<rt>せっけい</rt></ruby>",
+      "explanation": "<ruby>設計<rt>せっけい</rt></ruby>: design."
+    },
+    {
+      "prompt": "Read: <ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>実力<rt>じつりょく</rt></ruby>をもってすれば、<ruby>合格<rt>ごうかく</rt></ruby>は<ruby>間違<rt>まちが</rt></ruby>いない。",
+      "options": [
+        "She will probably fail.",
+        "With her ability, she will surely pass.",
+        "She has no ability.",
+        "She already failed."
+      ],
+      "correct": "With her ability, she will surely pass.",
+      "explanation": "をもってすれば: with."
+    },
+    {
+      "prompt": "Read: この<ruby>道<rt>みち</rt></ruby>は<ruby>幅<rt>はば</rt></ruby>がせまい。",
+      "options": [
+        "This road is wide.",
+        "This road is long.",
+        "This road is narrow.",
+        "This road is new."
+      ],
+      "correct": "This road is narrow.",
+      "explanation": "<ruby>幅<rt>はば</rt></ruby>: width."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-8-in-spite-of"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

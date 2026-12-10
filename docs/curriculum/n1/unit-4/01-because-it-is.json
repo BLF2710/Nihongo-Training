@@ -1,0 +1,514 @@
+{
+  "id": "japanese-n1-unit-4-because-it-is",
+  "slug": "n1-unit-4-because-it-is",
+  "unit": "Japanese N1 Unit 4",
+  "unit_number": 4,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "Because It's the Festival",
+  "title_jp": "〜と あって",
+  "objectives": [
+    "I can explain a situation caused by a special occasion.",
+    "Say \"because it is (a special occasion)\" with N / plain form + とあって",
+    "Talk about crowds, flags, prayer, religion, sacred places, towers, mirrors and rare things"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>群<rt>む</rt></ruby>れ",
+      "",
+      "flock, crowd"
+    ],
+    [
+      "<ruby>大群<rt>たいぐん</rt></ruby>",
+      "",
+      "large swarm"
+    ],
+    [
+      "<ruby>国旗<rt>こっき</rt></ruby>",
+      "",
+      "national flag"
+    ],
+    [
+      "<ruby>祈<rt>いの</rt></ruby>る",
+      "",
+      "to pray"
+    ],
+    [
+      "<ruby>宗教<rt>しゅうきょう</rt></ruby>",
+      "",
+      "religion"
+    ],
+    [
+      "<ruby>神聖<rt>しんせい</rt></ruby>",
+      "",
+      "sacred"
+    ],
+    [
+      "<ruby>聖地<rt>せいち</rt></ruby>",
+      "",
+      "holy place"
+    ],
+    [
+      "<ruby>五重塔<rt>ごじゅうのとう</rt></ruby>",
+      "",
+      "five-storey pagoda"
+    ],
+    [
+      "<ruby>鏡<rt>かがみ</rt></ruby>",
+      "",
+      "mirror"
+    ],
+    [
+      "<ruby>珍<rt>めずら</rt></ruby>しい",
+      "",
+      "rare, unusual"
+    ],
+    [
+      "〜とあって",
+      "",
+      "because it is, as expected of"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "群れ",
+      "word_reading": "むれ"
+    },
+    {
+      "word_japanese": "大群",
+      "word_reading": "たいぐん"
+    },
+    {
+      "word_japanese": "国旗",
+      "word_reading": "こっき"
+    },
+    {
+      "word_japanese": "祈る",
+      "word_reading": "いのる"
+    },
+    {
+      "word_japanese": "宗教",
+      "word_reading": "しゅうきょう"
+    },
+    {
+      "word_japanese": "神聖",
+      "word_reading": "しんせい"
+    },
+    {
+      "word_japanese": "聖地",
+      "word_reading": "せいち"
+    },
+    {
+      "word_japanese": "五重塔",
+      "word_reading": "ごじゅうのとう"
+    },
+    {
+      "word_japanese": "鏡",
+      "word_reading": "かがみ"
+    },
+    {
+      "word_japanese": "珍しい",
+      "word_reading": "めずらしい"
+    }
+  ],
+  "concept": {
+    "title": "Because it is a special occasion",
+    "text": "N / plain form + とあって explains a special situation and what naturally followed:\n<ruby>連休<rt>れんきゅう</rt></ruby>とあって、<ruby>駅<rt>えき</rt></ruby>は<ruby>人<rt>ひと</rt></ruby>で<ruby>混<rt>こ</rt></ruby>み<ruby>合<rt>あ</rt></ruby>っていた。 It being a long weekend, the station was packed.\nIt describes facts the speaker observed, so the second part is not a wish or an order.\nIt is common in news reports.",
+    "examples": [
+      "<ruby>祭<rt>まつ</rt></ruby>りとあって、<ruby>町<rt>まち</rt></ruby><ruby>中<rt>じゅう</rt></ruby>に<ruby>国旗<rt>こっき</rt></ruby>がかざられている。",
+      "<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>歌手<rt>かしゅ</rt></ruby>が<ruby>来<rt>く</rt></ruby>るとあって、<ruby>朝<rt>あさ</rt></ruby>から<ruby>長<rt>なが</rt></ruby>い<ruby>列<rt>れつ</rt></ruby>ができた。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Because it is: 〜とあって",
+      "pattern": "N / plain form + とあって",
+      "explanation": "A special situation and its natural result.",
+      "examples": [
+        {
+          "japanese": "<ruby>連休<rt>れんきゅう</rt></ruby>とあって、<ruby>駅<rt>えき</rt></ruby>は<ruby>人<rt>ひと</rt></ruby>で<ruby>混<rt>こ</rt></ruby>み<ruby>合<rt>あ</rt></ruby>っていた。",
+          "romaji": "",
+          "meaning": "It being a long weekend, the station was packed."
+        },
+        {
+          "japanese": "<ruby>祭<rt>まつ</rt></ruby>りとあって、<ruby>町<rt>まち</rt></ruby><ruby>中<rt>じゅう</rt></ruby>に<ruby>国旗<rt>こっき</rt></ruby>がかざられている。",
+          "romaji": "",
+          "meaning": "Because it's the festival, flags hang all over town."
+        },
+        {
+          "japanese": "<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>歌手<rt>かしゅ</rt></ruby>が<ruby>来<rt>く</rt></ruby>るとあって、<ruby>朝<rt>あさ</rt></ruby>から<ruby>長<rt>なが</rt></ruby>い<ruby>列<rt>れつ</rt></ruby>ができた。",
+          "romaji": "",
+          "meaning": "With a famous singer coming, a long queue formed from the morning."
+        },
+        {
+          "japanese": "<ruby>珍<rt>めずら</rt></ruby>しい<ruby>鳥<rt>とり</rt></ruby>が<ruby>見<rt>み</rt></ruby>られるとあって、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まった。",
+          "romaji": "",
+          "meaning": "Since a rare bird could be seen, many people gathered."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>空<rt>そら</rt></ruby>を<ruby>鳥<rt>とり</rt></ruby>の<ruby>群<rt>む</rt></ruby>れが<ruby>飛<rt>と</rt></ruby>んでいく。",
+      "A flock of birds is flying across the sky."
+    ],
+    [
+      "<ruby>家族<rt>かぞく</rt></ruby>の<ruby>健康<rt>けんこう</rt></ruby>を<ruby>祈<rt>いの</rt></ruby>った。",
+      "I prayed for my family's health."
+    ],
+    [
+      "この<ruby>山<rt>やま</rt></ruby>は、<ruby>昔<rt>むかし</rt></ruby>から<ruby>神聖<rt>しんせい</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>とされてきた。",
+      "This mountain has long been seen as a sacred place."
+    ],
+    [
+      "<ruby>出<rt>で</rt></ruby>かける<ruby>前<rt>まえ</rt></ruby>に、<ruby>鏡<rt>かがみ</rt></ruby>で<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>た。",
+      "I looked at my face in the mirror before going out."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>今日<rt>きょう</rt></ruby>の<ruby>神社<rt>じんじゃ</rt></ruby>、すごい<ruby>人<rt>ひと</rt></ruby>だね。",
+      "ゆき",
+      "お<ruby>正月<rt>しょうがつ</rt></ruby>とあって、みんなお<ruby>祈<rt>いの</rt></ruby>りに<ruby>来<rt>き</rt></ruby>てるんだよ。"
+    ],
+    [
+      "アナ",
+      "あの<ruby>五重塔<rt>ごじゅうのとう</rt></ruby>は、いつ<ruby>建<rt>た</rt></ruby>てられたんですか。",
+      "たなか",
+      "<ruby>七百年<rt>ななひゃくねん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>前<rt>まえ</rt></ruby>だそうです。"
+    ],
+    [
+      "マイ",
+      "このお<ruby>店<rt>みせ</rt></ruby>、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れたね。",
+      "リー",
+      "テレビでしょうかいされたとあって、<ruby>客<rt>きゃく</rt></ruby>が<ruby>多<rt>おお</rt></ruby>かったんだ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "群",
+      "onyomi": [
+        "グン"
+      ],
+      "kunyomi": [
+        "む.れる",
+        "む.れ",
+        "むら",
+        "むら.がる"
+      ],
+      "meaning_en": "group, flock",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "群れ",
+          "reading": "むれ",
+          "en": "flock"
+        },
+        {
+          "word": "大群",
+          "reading": "たいぐん",
+          "en": "large swarm"
+        }
+      ],
+      "mnemonic": "A ruler (君) with a flock of sheep (羊)."
+    },
+    {
+      "char": "旗",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "はた"
+      ],
+      "meaning_en": "flag",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "国旗",
+          "reading": "こっき",
+          "en": "national flag"
+        },
+        {
+          "word": "旗",
+          "reading": "はた",
+          "en": "flag"
+        }
+      ],
+      "mnemonic": "A banner (方) flying over a basket (其)."
+    },
+    {
+      "char": "祈",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "いの.る"
+      ],
+      "meaning_en": "pray",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "祈る",
+          "reading": "いのる",
+          "en": "to pray"
+        },
+        {
+          "word": "祈願",
+          "reading": "きがん",
+          "en": "prayer"
+        }
+      ],
+      "mnemonic": "At the altar (礻) with an axe (斤): asking the gods."
+    },
+    {
+      "char": "宗",
+      "onyomi": [
+        "シュウ",
+        "ソウ"
+      ],
+      "kunyomi": [
+        "むね"
+      ],
+      "meaning_en": "religion, sect",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "宗教",
+          "reading": "しゅうきょう",
+          "en": "religion"
+        },
+        {
+          "word": "改宗",
+          "reading": "かいしゅう",
+          "en": "conversion"
+        }
+      ],
+      "mnemonic": "An altar (示) under a roof (宀)."
+    },
+    {
+      "char": "聖",
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "ひじり"
+      ],
+      "meaning_en": "holy",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "神聖",
+          "reading": "しんせい",
+          "en": "sacred"
+        },
+        {
+          "word": "聖地",
+          "reading": "せいち",
+          "en": "holy place"
+        }
+      ],
+      "mnemonic": "An ear (耳) and mouth (口) of a king (王): one who hears the gods."
+    },
+    {
+      "char": "塔",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "tower, pagoda",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "五重塔",
+          "reading": "ごじゅうのとう",
+          "en": "five-storey pagoda"
+        },
+        {
+          "word": "塔",
+          "reading": "とう",
+          "en": "tower"
+        }
+      ],
+      "mnemonic": "Earth (土) piled up to meet the grass (艹) and sky."
+    },
+    {
+      "char": "鏡",
+      "onyomi": [
+        "キョウ",
+        "ケイ"
+      ],
+      "kunyomi": [
+        "かがみ"
+      ],
+      "meaning_en": "mirror",
+      "stroke_count": 19,
+      "example_words": [
+        {
+          "word": "鏡",
+          "reading": "かがみ",
+          "en": "mirror"
+        },
+        {
+          "word": "望遠鏡",
+          "reading": "ぼうえんきょう",
+          "en": "telescope"
+        }
+      ],
+      "mnemonic": "Metal (金) where you see your face (竟)."
+    },
+    {
+      "char": "珍",
+      "onyomi": [
+        "チン"
+      ],
+      "kunyomi": [
+        "めずら.しい",
+        "たから"
+      ],
+      "meaning_en": "rare",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "珍しい",
+          "reading": "めずらしい",
+          "en": "rare"
+        },
+        {
+          "word": "珍品",
+          "reading": "ちんぴん",
+          "en": "rare item"
+        }
+      ],
+      "mnemonic": "A jewel (王) with fine hair-like lines (㐱)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>連休<rt>れんきゅう</rt></ruby>と＿＿、<ruby>駅<rt>えき</rt></ruby>は<ruby>人<rt>ひと</rt></ruby>で<ruby>混<rt>こ</rt></ruby>み<ruby>合<rt>あ</rt></ruby>っていた。",
+      "options": [
+        "あれば",
+        "あって",
+        "あっては",
+        "いえば"
+      ],
+      "correct": "あって",
+      "explanation": "Because it is: とあって."
+    },
+    {
+      "prompt": "Which second part fits とあって?",
+      "options": [
+        "<ruby>列<rt>れつ</rt></ruby>にならんでください。",
+        "<ruby>列<rt>れつ</rt></ruby>にならびたい。",
+        "<ruby>長<rt>なが</rt></ruby>い<ruby>列<rt>れつ</rt></ruby>ができた。",
+        "<ruby>列<rt>れつ</rt></ruby>にならぼう。"
+      ],
+      "correct": "<ruby>長<rt>なが</rt></ruby>い<ruby>列<rt>れつ</rt></ruby>ができた。",
+      "explanation": "とあって is followed by an observed fact, not a request or wish."
+    },
+    {
+      "prompt": "Which word means \"rare\"?",
+      "options": [
+        "<ruby>神聖<rt>しんせい</rt></ruby>な",
+        "<ruby>大群<rt>たいぐん</rt></ruby>の",
+        "<ruby>宗教<rt>しゅうきょう</rt></ruby>の",
+        "<ruby>珍<rt>めずら</rt></ruby>しい"
+      ],
+      "correct": "<ruby>珍<rt>めずら</rt></ruby>しい",
+      "explanation": "<ruby>珍<rt>めずら</rt></ruby>しい: rare."
+    },
+    {
+      "prompt": "Which word means \"to pray\"?",
+      "options": [
+        "<ruby>祈<rt>いの</rt></ruby>る",
+        "かざる",
+        "<ruby>集<rt>あつ</rt></ruby>まる",
+        "<ruby>見<rt>み</rt></ruby>る"
+      ],
+      "correct": "<ruby>祈<rt>いの</rt></ruby>る",
+      "explanation": "<ruby>祈<rt>いの</rt></ruby>る: to pray."
+    },
+    {
+      "prompt": "How is 国旗⁠ read?",
+      "options": [
+        "こくき",
+        "こっき",
+        "くにはた",
+        "こっきょう"
+      ],
+      "correct": "こっき",
+      "explanation": "国旗⁠ is read こっき."
+    },
+    {
+      "prompt": "Review (Unit 3): complete <ruby>子<rt>こ</rt></ruby>どものためと＿＿、<ruby>何<rt>なん</rt></ruby>でもする。",
+      "options": [
+        "あって",
+        "あっては",
+        "あれば",
+        "なしに"
+      ],
+      "correct": "あれば",
+      "explanation": "If it's for: とあれば."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>歌手<rt>かしゅ</rt></ruby>が<ruby>来<rt>く</rt></ruby>るとあって、<ruby>朝<rt>あさ</rt></ruby>から<ruby>長<rt>なが</rt></ruby>い<ruby>列<rt>れつ</rt></ruby>ができた。",
+      "options": [
+        "The singer queued from the morning.",
+        "Nobody came to see the singer.",
+        "The singer arrived early in the morning.",
+        "A famous singer was coming, so a long queue formed early."
+      ],
+      "correct": "A famous singer was coming, so a long queue formed early.",
+      "explanation": "とあって: because it is."
+    },
+    {
+      "prompt": "Which word means \"religion\"?",
+      "options": [
+        "<ruby>宗教<rt>しゅうきょう</rt></ruby>",
+        "<ruby>聖地<rt>せいち</rt></ruby>",
+        "<ruby>国旗<rt>こっき</rt></ruby>",
+        "<ruby>群<rt>む</rt></ruby>れ"
+      ],
+      "correct": "<ruby>宗教<rt>しゅうきょう</rt></ruby>",
+      "explanation": "<ruby>宗教<rt>しゅうきょう</rt></ruby>: religion."
+    },
+    {
+      "prompt": "Read: この<ruby>山<rt>やま</rt></ruby>は、<ruby>昔<rt>むかし</rt></ruby>から<ruby>神聖<rt>しんせい</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>とされてきた。",
+      "options": [
+        "This mountain was recently discovered.",
+        "This mountain has long been a sacred place.",
+        "Nobody visits this mountain.",
+        "This mountain is dangerous."
+      ],
+      "correct": "This mountain has long been a sacred place.",
+      "explanation": "<ruby>神聖<rt>しんせい</rt></ruby>: sacred."
+    },
+    {
+      "prompt": "Read: <ruby>空<rt>そら</rt></ruby>を<ruby>鳥<rt>とり</rt></ruby>の<ruby>群<rt>む</rt></ruby>れが<ruby>飛<rt>と</rt></ruby>んでいく。",
+      "options": [
+        "One bird sits in a tree.",
+        "Birds are walking on the ground.",
+        "A flock of birds flies across the sky.",
+        "The sky is empty."
+      ],
+      "correct": "A flock of birds flies across the sky.",
+      "explanation": "<ruby>群<rt>む</rt></ruby>れ: flock."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-3-taken-as"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

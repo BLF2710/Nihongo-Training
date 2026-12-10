@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n2-unit-3-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "ijou",
+      "prompt": "Complete: <ruby>約束<rt>やくそく</rt></ruby>した＿＿、<ruby>守<rt>まも</rt></ruby>らなければならない。",
+      "options": [
+        "ばかりに",
+        "<ruby>以上<rt>いじょう</rt></ruby>",
+        "あまり",
+        "だけあって"
+      ],
+      "correctIndex": 1,
+      "explanation": "Now that: <ruby>以上<rt>いじょう</rt></ruby>."
+    },
+    {
+      "id": "dearu-ijou",
+      "prompt": "Complete: <ruby>学生<rt>がくせい</rt></ruby>＿＿<ruby>以上<rt>いじょう</rt></ruby>、<ruby>勉強<rt>べんきょう</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>だ。",
+      "options": [
+        "な",
+        "の",
+        "だった",
+        "である"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nouns take である."
+    },
+    {
+      "id": "kara-niwa",
+      "prompt": "Which ending fits <ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たからには、＿＿?",
+      "options": [
+        "<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>話<rt>はな</rt></ruby>せるようになりたい",
+        "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>った",
+        "<ruby>友達<rt>ともだち</rt></ruby>は<ruby>来<rt>こ</rt></ruby>なかった",
+        "<ruby>日本語<rt>にほんご</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しかった"
+      ],
+      "correctIndex": 0,
+      "explanation": "からには needs a resolve or wish."
+    },
+    {
+      "id": "bakari-ni",
+      "prompt": "Complete: ねぼうした＿＿、<ruby>試験<rt>しけん</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れた。",
+      "options": [
+        "からには",
+        "だけあって",
+        "ばかりに",
+        "<ruby>以上<rt>いじょう</rt></ruby>"
+      ],
+      "correctIndex": 2,
+      "explanation": "Just because (bad result): ばかりに."
+    },
+    {
+      "id": "bakari-ni-wrong",
+      "prompt": "Which sentence is wrong?",
+      "options": [
+        "お<ruby>金<rt>かね</rt></ruby>がないばかりに、<ruby>行<rt>い</rt></ruby>けなかった。",
+        "<ruby>道<rt>みち</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えたばかりに、<ruby>遅<rt>おく</rt></ruby>れた。",
+        "<ruby>一言<rt>ひとこと</rt></ruby><ruby>言<rt>い</rt></ruby>ったばかりに、<ruby>怒<rt>おこ</rt></ruby>らせた。",
+        "<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>したばかりに、<ruby>優勝<rt>ゆうしょう</rt></ruby>できた。"
+      ],
+      "correctIndex": 3,
+      "explanation": "ばかりに is for bad results."
+    },
+    {
+      "id": "dake-ni",
+      "prompt": "Complete: <ruby>期待<rt>きたい</rt></ruby>していた＿＿、<ruby>負<rt>ま</rt></ruby>けて<ruby>悲<rt>かな</rt></ruby>しい。",
+      "options": [
+        "ばかりに",
+        "だけに",
+        "からには",
+        "あまり"
+      ],
+      "correctIndex": 1,
+      "explanation": "All the more because: だけに."
+    },
+    {
+      "id": "dake-atte",
+      "prompt": "Complete: さすがプロ＿＿、<ruby>何<rt>なに</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ってもおいしい。",
+      "options": [
+        "だけあって",
+        "ばかりに",
+        "<ruby>以上<rt>いじょう</rt></ruby>は",
+        "あまり"
+      ],
+      "correctIndex": 0,
+      "explanation": "As expected: だけあって."
+    },
+    {
+      "id": "dake-no-koto",
+      "prompt": "Complete: このホテル、<ruby>高<rt>たか</rt></ruby>い＿＿ね。",
+      "options": [
+        "ばかりだ",
+        "<ruby>以上<rt>いじょう</rt></ruby>だ",
+        "だけのことはある",
+        "しだいだ"
+      ],
+      "correctIndex": 2,
+      "explanation": "Worth it: だけのことはある."
+    },
+    {
+      "id": "amari",
+      "prompt": "Complete: <ruby>心配<rt>しんぱい</rt></ruby>の＿＿、<ruby>夜<rt>よる</rt></ruby>も<ruby>眠<rt>ねむ</rt></ruby>れなかった。",
+      "options": [
+        "ばかり",
+        "あまり",
+        "だけ",
+        "<ruby>以上<rt>いじょう</rt></ruby>"
+      ],
+      "correctIndex": 1,
+      "explanation": "Out of too much: あまり."
+    },
+    {
+      "id": "amari-no",
+      "prompt": "Complete: ＿＿<ruby>寒<rt>さむ</rt></ruby>さに、<ruby>鼻<rt>はな</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>くなった。",
+      "options": [
+        "あまりに",
+        "あまり",
+        "あまりで",
+        "あまりの"
+      ],
+      "correctIndex": 3,
+      "explanation": "あまりの N に."
+    },
+    {
+      "id": "zu-niwa",
+      "prompt": "Complete: その<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>笑<rt>わら</rt></ruby>＿＿いられなかった。",
+      "options": [
+        "ないには",
+        "ずで",
+        "わずには",
+        "なくて"
+      ],
+      "correctIndex": 2,
+      "explanation": "Can't help: ずにはいられない."
+    },
+    {
+      "id": "sezu-niwa",
+      "prompt": "What is the ずには form of <ruby>感動<rt>かんどう</rt></ruby>する?",
+      "options": [
+        "<ruby>感動<rt>かんどう</rt></ruby>せずには",
+        "<ruby>感動<rt>かんどう</rt></ruby>しずには",
+        "<ruby>感動<rt>かんどう</rt></ruby>さずには",
+        "<ruby>感動<rt>かんどう</rt></ruby>すずには"
+      ],
+      "correctIndex": 0,
+      "explanation": "する → せずには."
+    },
+    {
+      "id": "vocab-nigate",
+      "prompt": "Which word means \"weak at, not fond of\"?",
+      "options": [
+        "<ruby>困難<rt>こんなん</rt></ruby>",
+        "<ruby>怖<rt>こわ</rt></ruby>い",
+        "<ruby>悲<rt>かな</rt></ruby>しい",
+        "<ruby>苦手<rt>にがて</rt></ruby>"
+      ],
+      "correctIndex": 3,
+      "explanation": "<ruby>苦手<rt>にがて</rt></ruby>: not good at."
+    },
+    {
+      "id": "kanji-tsuukin",
+      "prompt": "How is 通勤⁠ read?",
+      "options": [
+        "つうごん",
+        "つうきん",
+        "とおきん",
+        "つきん"
+      ],
+      "correctIndex": 1,
+      "explanation": "通勤⁠ is read つうきん."
+    },
+    {
+      "id": "kanji-fukusayou",
+      "prompt": "How is 副作用⁠ read?",
+      "options": [
+        "ふくさくよう",
+        "ふさよう",
+        "ふくさよう",
+        "ふくざよう"
+      ],
+      "correctIndex": 2,
+      "explanation": "副作用⁠ is read ふくさよう."
+    }
+  ]
+}

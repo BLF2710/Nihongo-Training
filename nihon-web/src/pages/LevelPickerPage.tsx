@@ -10,9 +10,8 @@ import { IslandBoard } from "../components/theme/IslandBoard";
 import { useTopicTracksAccess } from "./useTopicTracksAccess";
 import type { TopicTracksAccess } from "./useTopicTracksAccess";
 
-const BUILT_IN_N5_UNITS = 3;
 const liveUnits = [...importedUnits, ...englishUnits] as { level: string; published: boolean }[];
-const unitCount = (level: StudyLevel) => (level === "N5" ? BUILT_IN_N5_UNITS : 0) + liveUnits.filter(unit => unit.published && unit.level === level).length;
+const unitCount = (level: StudyLevel) => liveUnits.filter(unit => unit.published && unit.level === level).length;
 
 /** What each course's level scale is, and its kanji-or-not mark beside "Your path". */
 const SCALES: Record<CourseLanguage, { note: string; mark: string; markLang: string }> = {

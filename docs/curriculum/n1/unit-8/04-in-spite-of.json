@@ -1,0 +1,559 @@
+{
+  "id": "japanese-n1-unit-8-in-spite-of",
+  "slug": "n1-unit-8-in-spite-of",
+  "unit": "Japanese N1 Unit 8",
+  "unit_number": 8,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "In Spite of the Storm",
+  "title_jp": "〜を ものとも せず",
+  "objectives": [
+    "I can say someone acted in spite of difficulties.",
+    "Say \"in spite of, defying\" with N をものともせず",
+    "Say \"ignoring, unconcerned by\" with N をよそに",
+    "Talk about thick, hard, soft, flexible, dull, sharp and rough things, and exceeding"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>厚<rt>あつ</rt></ruby>い",
+      "",
+      "thick"
+    ],
+    [
+      "<ruby>硬<rt>かた</rt></ruby>い",
+      "",
+      "hard"
+    ],
+    [
+      "<ruby>硬貨<rt>こうか</rt></ruby>",
+      "",
+      "coin"
+    ],
+    [
+      "<ruby>柔<rt>やわ</rt></ruby>らかい",
+      "",
+      "soft"
+    ],
+    [
+      "<ruby>柔道<rt>じゅうどう</rt></ruby>",
+      "",
+      "judo"
+    ],
+    [
+      "<ruby>柔軟<rt>じゅうなん</rt></ruby>",
+      "",
+      "flexible"
+    ],
+    [
+      "<ruby>鈍<rt>にぶ</rt></ruby>い",
+      "",
+      "dull, slow"
+    ],
+    [
+      "<ruby>鋭<rt>するど</rt></ruby>い",
+      "",
+      "sharp"
+    ],
+    [
+      "<ruby>荒<rt>あ</rt></ruby>れる",
+      "",
+      "to be rough, stormy"
+    ],
+    [
+      "<ruby>超<rt>こ</rt></ruby>える",
+      "",
+      "to exceed"
+    ],
+    [
+      "〜をものともせず",
+      "",
+      "in spite of, defying"
+    ],
+    [
+      "〜をよそに",
+      "",
+      "ignoring, unconcerned by"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "厚い",
+      "word_reading": "あつい"
+    },
+    {
+      "word_japanese": "硬い",
+      "word_reading": "かたい"
+    },
+    {
+      "word_japanese": "硬貨",
+      "word_reading": "こうか"
+    },
+    {
+      "word_japanese": "柔らかい",
+      "word_reading": "やわらかい"
+    },
+    {
+      "word_japanese": "柔道",
+      "word_reading": "じゅうどう"
+    },
+    {
+      "word_japanese": "柔軟",
+      "word_reading": "じゅうなん"
+    },
+    {
+      "word_japanese": "鈍い",
+      "word_reading": "にぶい"
+    },
+    {
+      "word_japanese": "鋭い",
+      "word_reading": "するどい"
+    },
+    {
+      "word_japanese": "荒れる",
+      "word_reading": "あれる"
+    },
+    {
+      "word_japanese": "超える",
+      "word_reading": "こえる"
+    }
+  ],
+  "concept": {
+    "title": "In spite of",
+    "text": "N をものともせず praises someone who faced a difficulty without fear:\n<ruby>彼<rt>かれ</rt></ruby>は<ruby>大<rt>おお</rt></ruby>けがをものともせず、<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。 He played the match, undaunted by his serious injury.\nIt describes others, usually admiringly.\n\nN をよそに says someone ignored the feelings or situation around them, often with criticism:\n<ruby>親<rt>おや</rt></ruby>の<ruby>心配<rt>しんぱい</rt></ruby>をよそに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>旅<rt>たび</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。 Ignoring his parents' worries, he set off on a journey alone.",
+    "examples": [
+      "<ruby>荒<rt>あ</rt></ruby>れた<ruby>海<rt>うみ</rt></ruby>をものともせず、<ruby>漁師<rt>りょうし</rt></ruby>たちは<ruby>船<rt>ふね</rt></ruby>を<ruby>出<rt>だ</rt></ruby>した。",
+      "<ruby>周<rt>まわ</rt></ruby>りの<ruby>反対<rt>はんたい</rt></ruby>をよそに、<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>辞<rt>や</rt></ruby>めた。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "In spite of: 〜をものともせず",
+      "pattern": "N + をものともせず (に)",
+      "explanation": "Facing a difficulty bravely.",
+      "examples": [
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>大<rt>おお</rt></ruby>けがをものともせず、<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。",
+          "romaji": "",
+          "meaning": "He played the match, undaunted by his serious injury."
+        },
+        {
+          "japanese": "<ruby>荒<rt>あ</rt></ruby>れた<ruby>海<rt>うみ</rt></ruby>をものともせず、<ruby>漁師<rt>りょうし</rt></ruby>たちは<ruby>船<rt>ふね</rt></ruby>を<ruby>出<rt>だ</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "Defying the rough sea, the fishermen set out."
+        },
+        {
+          "japanese": "<ruby>四十度<rt>よんじゅうど</rt></ruby>を<ruby>超<rt>こ</rt></ruby>える<ruby>暑<rt>あつ</rt></ruby>さをものともせず、<ruby>選手<rt>せんしゅ</rt></ruby>たちは<ruby>走<rt>はし</rt></ruby>り<ruby>続<rt>つづ</rt></ruby>けた。",
+          "romaji": "",
+          "meaning": "The runners kept going despite heat of over forty degrees."
+        },
+        {
+          "japanese": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>年齢<rt>ねんれい</rt></ruby>をものともせず、<ruby>新<rt>あたら</rt></ruby>しいことにちょうせんしている。",
+          "romaji": "",
+          "meaning": "Undeterred by her age, she keeps trying new things."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Ignoring: 〜をよそに",
+      "pattern": "N + をよそに",
+      "explanation": "Paying no attention to others' feelings or the situation.",
+      "examples": [
+        {
+          "japanese": "<ruby>親<rt>おや</rt></ruby>の<ruby>心配<rt>しんぱい</rt></ruby>をよそに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>旅<rt>たび</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。",
+          "romaji": "",
+          "meaning": "Ignoring his parents' worries, he set off alone."
+        },
+        {
+          "japanese": "<ruby>周<rt>まわ</rt></ruby>りの<ruby>反対<rt>はんたい</rt></ruby>をよそに、<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>辞<rt>や</rt></ruby>めた。",
+          "romaji": "",
+          "meaning": "Paying no heed to the objections around her, she quit her job."
+        },
+        {
+          "japanese": "<ruby>不況<rt>ふきょう</rt></ruby>をよそに、その<ruby>店<rt>みせ</rt></ruby>はいつも<ruby>客<rt>きゃく</rt></ruby>でいっぱいだ。",
+          "romaji": "",
+          "meaning": "Untouched by the recession, that shop is always full."
+        },
+        {
+          "japanese": "<ruby>住民<rt>じゅうみん</rt></ruby>の<ruby>不安<rt>ふあん</rt></ruby>をよそに、<ruby>工事<rt>こうじ</rt></ruby>は<ruby>進<rt>すす</rt></ruby>められた。",
+          "romaji": "",
+          "meaning": "The construction went ahead regardless of residents' fears."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>厚<rt>あつ</rt></ruby>いコートが<ruby>必要<rt>ひつよう</rt></ruby>だ。",
+      "You need a thick coat in winter."
+    ],
+    [
+      "このパンは<ruby>柔<rt>やわ</rt></ruby>らかくておいしい。",
+      "This bread is soft and tasty."
+    ],
+    [
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>鋭<rt>するど</rt></ruby>い<ruby>質問<rt>しつもん</rt></ruby>をした。",
+      "He asked a sharp question."
+    ],
+    [
+      "<ruby>柔軟<rt>じゅうなん</rt></ruby>な<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>が<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+      "A flexible way of thinking is important."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>選手<rt>せんしゅ</rt></ruby>、<ruby>足<rt>あし</rt></ruby>をけがしてたのに<ruby>走<rt>はし</rt></ruby>ったね。",
+      "ゆき",
+      "<ruby>痛<rt>いた</rt></ruby>みをものともせず、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>ったんだ。すごいよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>息子<rt>むすこ</rt></ruby>さん、<ruby>留学<rt>りゅうがく</rt></ruby>するんですね。",
+      "たなか",
+      "ええ、<ruby>私<rt>わたし</rt></ruby>の<ruby>心配<rt>しんぱい</rt></ruby>をよそに、<ruby>本人<rt>ほんにん</rt></ruby>は<ruby>楽<rt>たの</rt></ruby>しそうです。"
+    ],
+    [
+      "マイ",
+      "このナイフ、<ruby>切<rt>き</rt></ruby>れ<ruby>味<rt>あじ</rt></ruby>が<ruby>鈍<rt>にぶ</rt></ruby>くなったね。",
+      "リー",
+      "<ruby>研<rt>と</rt></ruby>いだら、また<ruby>鋭<rt>するど</rt></ruby>くなるよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "厚",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "あつ.い",
+        "あか"
+      ],
+      "meaning_en": "thick",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "厚い",
+          "reading": "あつい",
+          "en": "thick"
+        },
+        {
+          "word": "厚着",
+          "reading": "あつぎ",
+          "en": "wearing many layers"
+        }
+      ],
+      "mnemonic": "A cliff (厂) of the sun (日) and child (子) piled thick."
+    },
+    {
+      "char": "硬",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "かた.い"
+      ],
+      "meaning_en": "hard",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "硬い",
+          "reading": "かたい",
+          "en": "hard"
+        },
+        {
+          "word": "硬貨",
+          "reading": "こうか",
+          "en": "coin"
+        }
+      ],
+      "mnemonic": "A stone (石) that won't change (更)."
+    },
+    {
+      "char": "柔",
+      "onyomi": [
+        "ジュウ",
+        "ニュウ"
+      ],
+      "kunyomi": [
+        "やわ.らか",
+        "やわ.らかい",
+        "やわ",
+        "やわ.ら"
+      ],
+      "meaning_en": "soft",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "柔らかい",
+          "reading": "やわらかい",
+          "en": "soft"
+        },
+        {
+          "word": "柔道",
+          "reading": "じゅうどう",
+          "en": "judo"
+        }
+      ],
+      "mnemonic": "A tree (木) bending like a spear (矛) handle."
+    },
+    {
+      "char": "軟",
+      "onyomi": [
+        "ナン"
+      ],
+      "kunyomi": [
+        "やわ.らか",
+        "やわ.らかい"
+      ],
+      "meaning_en": "soft, flexible",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "柔軟",
+          "reading": "じゅうなん",
+          "en": "flexible"
+        },
+        {
+          "word": "軟らかい",
+          "reading": "やわらかい",
+          "en": "soft"
+        }
+      ],
+      "mnemonic": "A cart (車) that lacks (欠) stiffness."
+    },
+    {
+      "char": "鈍",
+      "onyomi": [
+        "ドン"
+      ],
+      "kunyomi": [
+        "にぶ.い",
+        "にぶ.る",
+        "にぶ-",
+        "なま.る",
+        "なまく.ら"
+      ],
+      "meaning_en": "dull",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "鈍い",
+          "reading": "にぶい",
+          "en": "dull"
+        },
+        {
+          "word": "鈍感",
+          "reading": "どんかん",
+          "en": "insensitive"
+        }
+      ],
+      "mnemonic": "Metal (金) that has lost its edge."
+    },
+    {
+      "char": "鋭",
+      "onyomi": [
+        "エイ"
+      ],
+      "kunyomi": [
+        "するど.い"
+      ],
+      "meaning_en": "sharp",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "鋭い",
+          "reading": "するどい",
+          "en": "sharp"
+        },
+        {
+          "word": "鋭角",
+          "reading": "えいかく",
+          "en": "acute angle"
+        }
+      ],
+      "mnemonic": "Metal (金) cut to a fine point (兑)."
+    },
+    {
+      "char": "荒",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "あ.らす",
+        "あ.れる",
+        "あら.い",
+        "すさ.ぶ",
+        "すさ.む",
+        "あ.らし"
+      ],
+      "meaning_en": "rough, wild",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "荒れる",
+          "reading": "あれる",
+          "en": "to be stormy"
+        },
+        {
+          "word": "荒い",
+          "reading": "あらい",
+          "en": "rough"
+        }
+      ],
+      "mnemonic": "Grass (艹) left to grow wild over the river (川)."
+    },
+    {
+      "char": "超",
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "こ.える",
+        "こ.す"
+      ],
+      "meaning_en": "exceed",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "超える",
+          "reading": "こえる",
+          "en": "to exceed"
+        },
+        {
+          "word": "超過",
+          "reading": "ちょうか",
+          "en": "excess"
+        }
+      ],
+      "mnemonic": "Running (走) past the call (召)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>大<rt>おお</rt></ruby>けがを＿＿、<ruby>試合<rt>しあい</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。",
+      "options": [
+        "ものともせず",
+        "よそに",
+        "ふまえて",
+        "てらして"
+      ],
+      "correct": "ものともせず",
+      "explanation": "In spite of: をものともせず."
+    },
+    {
+      "prompt": "Complete: <ruby>親<rt>おや</rt></ruby>の<ruby>心配<rt>しんぱい</rt></ruby>を＿＿、<ruby>彼<rt>かれ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>旅<rt>たび</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。",
+      "options": [
+        "ものともせず",
+        "よそに",
+        "ふまえて",
+        "ぜんていに"
+      ],
+      "correct": "よそに",
+      "explanation": "Ignoring: をよそに."
+    },
+    {
+      "prompt": "Which one usually admires the person?",
+      "options": [
+        "をよそに",
+        "をいいことに",
+        "をものともせず",
+        "にかこつけて"
+      ],
+      "correct": "をものともせず",
+      "explanation": "をものともせず is admiring."
+    },
+    {
+      "prompt": "Which word means \"coin\"?",
+      "options": [
+        "<ruby>柔道<rt>じゅうどう</rt></ruby>",
+        "<ruby>超過<rt>ちょうか</rt></ruby>",
+        "<ruby>鈍感<rt>どんかん</rt></ruby>",
+        "<ruby>硬貨<rt>こうか</rt></ruby>"
+      ],
+      "correct": "<ruby>硬貨<rt>こうか</rt></ruby>",
+      "explanation": "<ruby>硬貨<rt>こうか</rt></ruby>: coin."
+    },
+    {
+      "prompt": "How is 柔軟⁠ read?",
+      "options": [
+        "じゅうなん",
+        "じゅうなし",
+        "にゅうなん",
+        "じゅなん"
+      ],
+      "correct": "じゅうなん",
+      "explanation": "柔軟⁠ is read じゅうなん."
+    },
+    {
+      "prompt": "Review (lesson 3): complete <ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を＿＿、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てた。",
+      "options": [
+        "よそに",
+        "ふまえて",
+        "ものともせず",
+        "いかんで"
+      ],
+      "correct": "ふまえて",
+      "explanation": "Based on: をふまえて."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>不況<rt>ふきょう</rt></ruby>をよそに、その<ruby>店<rt>みせ</rt></ruby>はいつも<ruby>客<rt>きゃく</rt></ruby>でいっぱいだ。",
+      "options": [
+        "The shop closed in the recession.",
+        "The shop has no customers.",
+        "Despite the recession, the shop is always full.",
+        "The recession made the shop famous."
+      ],
+      "correct": "Despite the recession, the shop is always full.",
+      "explanation": "をよそに: untouched by."
+    },
+    {
+      "prompt": "Which word means \"sharp\"?",
+      "options": [
+        "<ruby>鈍<rt>にぶ</rt></ruby>い",
+        "<ruby>厚<rt>あつ</rt></ruby>い",
+        "<ruby>硬<rt>かた</rt></ruby>い",
+        "<ruby>鋭<rt>するど</rt></ruby>い"
+      ],
+      "correct": "<ruby>鋭<rt>するど</rt></ruby>い",
+      "explanation": "<ruby>鋭<rt>するど</rt></ruby>い: sharp."
+    },
+    {
+      "prompt": "Read: <ruby>荒<rt>あ</rt></ruby>れた<ruby>海<rt>うみ</rt></ruby>をものともせず、<ruby>漁師<rt>りょうし</rt></ruby>たちは<ruby>船<rt>ふね</rt></ruby>を<ruby>出<rt>だ</rt></ruby>した。",
+      "options": [
+        "The fishermen set out despite the rough sea.",
+        "The fishermen stayed home.",
+        "The sea was calm.",
+        "The boats sank."
+      ],
+      "correct": "The fishermen set out despite the rough sea.",
+      "explanation": "をものともせず: defying."
+    },
+    {
+      "prompt": "Read: このパンは<ruby>柔<rt>やわ</rt></ruby>らかくておいしい。",
+      "options": [
+        "This bread is hard.",
+        "This bread is soft and tasty.",
+        "This bread is old.",
+        "This bread is too sweet."
+      ],
+      "correct": "This bread is soft and tasty.",
+      "explanation": "<ruby>柔<rt>やわ</rt></ruby>らかい: soft."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-8-building-on"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

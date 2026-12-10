@@ -1,0 +1,495 @@
+{
+  "id": "japanese-n2-unit-4-merely",
+  "slug": "n2-unit-4-merely",
+  "unit": "Japanese N2 Unit 4",
+  "unit_number": 4,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "It's Merely a Rumour",
+  "title_jp": "〜に すぎない",
+  "objectives": [
+    "I can say something is no more than, or nothing other than, something.",
+    "Play something down with 〜にすぎない",
+    "Insist on the real reason with 〜にほかならない",
+    "Talk about incidents, chance, suddenness and handling things"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>事件<rt>じけん</rt></ruby>",
+      "",
+      "incident, case (crime)"
+    ],
+    [
+      "<ruby>用件<rt>ようけん</rt></ruby>",
+      "",
+      "business, matter (to discuss)"
+    ],
+    [
+      "<ruby>処理<rt>しょり</rt></ruby>",
+      "",
+      "processing, dealing with (+ する)"
+    ],
+    [
+      "<ruby>対処<rt>たいしょ</rt></ruby>",
+      "",
+      "coping with (+ する: to deal with)"
+    ],
+    [
+      "<ruby>偶然<rt>ぐうぜん</rt></ruby>",
+      "",
+      "chance; by chance"
+    ],
+    [
+      "<ruby>突然<rt>とつぜん</rt></ruby>",
+      "",
+      "suddenly"
+    ],
+    [
+      "<ruby>雑<rt>ざつ</rt></ruby>",
+      "",
+      "rough, sloppy"
+    ],
+    [
+      "<ruby>積極的<rt>せっきょくてき</rt></ruby>",
+      "",
+      "active, positive"
+    ],
+    [
+      "〜にすぎない",
+      "",
+      "merely, no more than"
+    ],
+    [
+      "〜にほかならない",
+      "",
+      "nothing other than, precisely"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "事件",
+      "word_reading": "じけん"
+    },
+    {
+      "word_japanese": "用件",
+      "word_reading": "ようけん"
+    },
+    {
+      "word_japanese": "処理",
+      "word_reading": "しょり"
+    },
+    {
+      "word_japanese": "対処",
+      "word_reading": "たいしょ"
+    },
+    {
+      "word_japanese": "偶然",
+      "word_reading": "ぐうぜん"
+    },
+    {
+      "word_japanese": "突然",
+      "word_reading": "とつぜん"
+    },
+    {
+      "word_japanese": "雑",
+      "word_reading": "ざつ"
+    },
+    {
+      "word_japanese": "積極的",
+      "word_reading": "せっきょくてき"
+    }
+  ],
+  "concept": {
+    "title": "No more, no less",
+    "text": "N / plain form + にすぎない makes something small: \"merely, only\".\nそれはうわさにすぎない。 That's merely a rumour.\n\nN にほかならない points to the one real thing: \"nothing other than\", \"precisely\". It often follows からにほかならない (it is precisely because).\nせいこうしたのは、みんなの<ruby>努力<rt>どりょく</rt></ruby>にほかならない。 Our success is due to nothing other than everyone's effort.",
+    "examples": [
+      "<ruby>今回<rt>こんかい</rt></ruby>のせいこうは<ruby>偶然<rt>ぐうぜん</rt></ruby>にすぎない。",
+      "<ruby>親<rt>おや</rt></ruby>がしかるのは、<ruby>子<rt>こ</rt></ruby>どもを<ruby>愛<rt>あい</rt></ruby>しているからにほかならない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Merely: 〜にすぎない",
+      "pattern": "N / plain form + にすぎない",
+      "explanation": "The speaker plays something down: it is only that, nothing more.",
+      "examples": [
+        {
+          "japanese": "それはうわさにすぎない。",
+          "romaji": "",
+          "meaning": "That's merely a rumour."
+        },
+        {
+          "japanese": "<ruby>私<rt>わたし</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>一社員<rt>いちしゃいん</rt></ruby>にすぎません。",
+          "romaji": "",
+          "meaning": "I'm only an ordinary employee of the company."
+        },
+        {
+          "japanese": "<ruby>今回<rt>こんかい</rt></ruby>のせいこうは<ruby>偶然<rt>ぐうぜん</rt></ruby>にすぎない。",
+          "romaji": "",
+          "meaning": "This success was no more than luck."
+        },
+        {
+          "japanese": "<ruby>参加者<rt>さんかしゃ</rt></ruby>は<ruby>十人<rt>じゅうにん</rt></ruby>にすぎなかった。",
+          "romaji": "",
+          "meaning": "There were only ten participants."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Nothing other than: 〜にほかならない",
+      "pattern": "N / 〜から + にほかならない",
+      "explanation": "The speaker insists this is the true cause or nature of something. Formal.",
+      "examples": [
+        {
+          "japanese": "せいこうしたのは、みんなの<ruby>努力<rt>どりょく</rt></ruby>にほかならない。",
+          "romaji": "",
+          "meaning": "Our success is due to nothing other than everyone's effort."
+        },
+        {
+          "japanese": "<ruby>親<rt>おや</rt></ruby>がしかるのは、<ruby>子<rt>こ</rt></ruby>どもを<ruby>愛<rt>あい</rt></ruby>しているからにほかならない。",
+          "romaji": "",
+          "meaning": "Parents scold precisely because they love their children."
+        },
+        {
+          "japanese": "この<ruby>事件<rt>じけん</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>は、<ruby>管理<rt>かんり</rt></ruby>の<ruby>不足<rt>ふそく</rt></ruby>にほかならない。",
+          "romaji": "",
+          "meaning": "The cause of this incident is nothing other than poor management."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>が<ruby>毎日<rt>まいにち</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>するのは、<ruby>勝<rt>か</rt></ruby>ちたいからにほかならない。",
+          "romaji": "",
+          "meaning": "He practises every day precisely because he wants to win."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>駅前<rt>えきまえ</rt></ruby>で<ruby>事件<rt>じけん</rt></ruby>があったらしい。",
+      "Apparently there was an incident in front of the station."
+    ],
+    [
+      "<ruby>駅<rt>えき</rt></ruby>で<ruby>偶然<rt>ぐうぜん</rt></ruby>、むかしの<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>った。",
+      "I ran into an old friend at the station by chance."
+    ],
+    [
+      "<ruby>突然<rt>とつぜん</rt></ruby>、<ruby>電気<rt>でんき</rt></ruby>が<ruby>消<rt>き</rt></ruby>えた。",
+      "Suddenly the lights went out."
+    ],
+    [
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>にでも<ruby>積極的<rt>せっきょくてき</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>する。",
+      "He takes an active part in everything."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>社長<rt>しゃちょう</rt></ruby>が<ruby>辞<rt>や</rt></ruby>めるって、<ruby>本当<rt>ほんとう</rt></ruby>？",
+      "ゆき",
+      "それはうわさにすぎないよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>優勝<rt>ゆうしょう</rt></ruby>、おめでとうございます。",
+      "たなか",
+      "ありがとう。でも、チームのみんなのおかげにほかなりません。"
+    ],
+    [
+      "<ruby>客<rt>きゃく</rt></ruby>",
+      "ご<ruby>用件<rt>ようけん</rt></ruby>は<ruby>何<rt>なん</rt></ruby>でしょうか。",
+      "けん",
+      "<ruby>先週<rt>せんしゅう</rt></ruby><ruby>注文<rt>ちゅうもん</rt></ruby>した<ruby>商品<rt>しょうひん</rt></ruby>について、お<ruby>聞<rt>き</rt></ruby>きしたいんです。"
+    ],
+    [
+      "<ruby>課長<rt>かちょう</rt></ruby>",
+      "このトラブル、どう<ruby>対処<rt>たいしょ</rt></ruby>する？",
+      "リー",
+      "まず、<ruby>残<rt>のこ</rt></ruby>っている<ruby>注文<rt>ちゅうもん</rt></ruby>を<ruby>処理<rt>しょり</rt></ruby>します。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "件",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "くだん"
+      ],
+      "meaning_en": "matter, case",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "事件",
+          "reading": "じけん",
+          "en": "incident"
+        },
+        {
+          "word": "用件",
+          "reading": "ようけん",
+          "en": "business"
+        }
+      ],
+      "mnemonic": "A person (亻) leading a cow (牛): a matter to deal with."
+    },
+    {
+      "char": "処",
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "ところ",
+        "-こ",
+        "お.る"
+      ],
+      "meaning_en": "deal with; place",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "処理",
+          "reading": "しょり",
+          "en": "processing"
+        },
+        {
+          "word": "対処",
+          "reading": "たいしょ",
+          "en": "coping"
+        }
+      ],
+      "mnemonic": "Walking slowly to the right place to deal with it."
+    },
+    {
+      "char": "偶",
+      "onyomi": [
+        "グウ"
+      ],
+      "kunyomi": [
+        "たま"
+      ],
+      "meaning_en": "by chance; even number",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "偶然",
+          "reading": "ぐうぜん",
+          "en": "by chance"
+        },
+        {
+          "word": "偶数",
+          "reading": "ぐうすう",
+          "en": "even number"
+        }
+      ],
+      "mnemonic": "A person (亻) meeting a figure by chance."
+    },
+    {
+      "char": "突",
+      "onyomi": [
+        "トツ",
+        "カ"
+      ],
+      "kunyomi": [
+        "つ.く"
+      ],
+      "meaning_en": "sudden; thrust",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "突然",
+          "reading": "とつぜん",
+          "en": "suddenly"
+        },
+        {
+          "word": "突く",
+          "reading": "つく",
+          "en": "to poke"
+        }
+      ],
+      "mnemonic": "A dog (犬) bursting out of a hole (穴)."
+    },
+    {
+      "char": "雑",
+      "onyomi": [
+        "ザツ",
+        "ゾウ"
+      ],
+      "kunyomi": [
+        "まじ.える",
+        "まじ.る"
+      ],
+      "meaning_en": "mixed, rough",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "雑",
+          "reading": "ざつ",
+          "en": "sloppy"
+        },
+        {
+          "word": "雑誌",
+          "reading": "ざっし",
+          "en": "magazine"
+        }
+      ],
+      "mnemonic": "Birds (隹) of every kind mixed together."
+    },
+    {
+      "char": "極",
+      "onyomi": [
+        "キョク",
+        "ゴク"
+      ],
+      "kunyomi": [
+        "きわ.める",
+        "きわ.まる",
+        "きわ.まり",
+        "きわ.み",
+        "き.める",
+        "-ぎ.め",
+        "き.まる"
+      ],
+      "meaning_en": "extreme",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "積極的",
+          "reading": "せっきょくてき",
+          "en": "active"
+        },
+        {
+          "word": "北極",
+          "reading": "ほっきょく",
+          "en": "North Pole"
+        }
+      ],
+      "mnemonic": "A tree (木) reaching the very end."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: それはうわさに＿＿。",
+      "options": [
+        "ほかならない",
+        "すぎない",
+        "たまらない",
+        "かぎらない"
+      ],
+      "correct": "すぎない",
+      "explanation": "Merely: にすぎない."
+    },
+    {
+      "prompt": "Complete: せいこうしたのは、みんなの<ruby>努力<rt>どりょく</rt></ruby>に＿＿。",
+      "options": [
+        "すぎない",
+        "かぎる",
+        "ほかならない",
+        "かわる"
+      ],
+      "correct": "ほかならない",
+      "explanation": "Nothing other than: にほかならない."
+    },
+    {
+      "prompt": "Which sentence plays something down?",
+      "options": [
+        "<ruby>参加者<rt>さんかしゃ</rt></ruby>は<ruby>十人<rt>じゅうにん</rt></ruby>にほかならなかった。",
+        "<ruby>参加者<rt>さんかしゃ</rt></ruby>は<ruby>十人<rt>じゅうにん</rt></ruby>だけあった。",
+        "<ruby>参加者<rt>さんかしゃ</rt></ruby>は<ruby>十人<rt>じゅうにん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>だ。",
+        "<ruby>参加者<rt>さんかしゃ</rt></ruby>は<ruby>十人<rt>じゅうにん</rt></ruby>にすぎなかった。"
+      ],
+      "correct": "<ruby>参加者<rt>さんかしゃ</rt></ruby>は<ruby>十人<rt>じゅうにん</rt></ruby>にすぎなかった。",
+      "explanation": "にすぎない: only."
+    },
+    {
+      "prompt": "Which word means \"suddenly\"?",
+      "options": [
+        "<ruby>突然<rt>とつぜん</rt></ruby>",
+        "<ruby>偶然<rt>ぐうぜん</rt></ruby>",
+        "<ruby>当然<rt>とうぜん</rt></ruby>",
+        "<ruby>全然<rt>ぜんぜん</rt></ruby>"
+      ],
+      "correct": "<ruby>突然<rt>とつぜん</rt></ruby>",
+      "explanation": "<ruby>突然<rt>とつぜん</rt></ruby>: suddenly."
+    },
+    {
+      "prompt": "How is 処理⁠ read?",
+      "options": [
+        "ところり",
+        "しょり",
+        "しょうり",
+        "じょり"
+      ],
+      "correct": "しょり",
+      "explanation": "処理⁠ is read しょり."
+    },
+    {
+      "prompt": "Review (Unit 3): complete <ruby>心配<rt>しんぱい</rt></ruby>の＿＿、<ruby>眠<rt>ねむ</rt></ruby>れなかった。",
+      "options": [
+        "すぎない",
+        "ほか",
+        "あまり",
+        "ばかりか"
+      ],
+      "correct": "あまり",
+      "explanation": "Out of too much: あまり."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>親<rt>おや</rt></ruby>がしかるのは、<ruby>子<rt>こ</rt></ruby>どもを<ruby>愛<rt>あい</rt></ruby>しているからにほかならない。",
+      "options": [
+        "Parents scold because they don't love their children.",
+        "Parents never scold.",
+        "Children love parents who scold.",
+        "Parents scold precisely because they love their children."
+      ],
+      "correct": "Parents scold precisely because they love their children.",
+      "explanation": "からにほかならない: precisely because."
+    },
+    {
+      "prompt": "Which word means \"by chance\"?",
+      "options": [
+        "<ruby>偶然<rt>ぐうぜん</rt></ruby>",
+        "<ruby>突然<rt>とつぜん</rt></ruby>",
+        "<ruby>自然<rt>しぜん</rt></ruby>",
+        "<ruby>必然<rt>ひつぜん</rt></ruby>"
+      ],
+      "correct": "<ruby>偶然<rt>ぐうぜん</rt></ruby>",
+      "explanation": "<ruby>偶然<rt>ぐうぜん</rt></ruby>: by chance."
+    },
+    {
+      "prompt": "Read: ご<ruby>用件<rt>ようけん</rt></ruby>は<ruby>何<rt>なん</rt></ruby>でしょうか。",
+      "options": [
+        "What is your name?",
+        "What can I help you with?",
+        "Where are you going?",
+        "How much does it cost?"
+      ],
+      "correct": "What can I help you with?",
+      "explanation": "<ruby>用件<rt>ようけん</rt></ruby>: the matter you came about."
+    },
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>にでも<ruby>積極的<rt>せっきょくてき</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>する。",
+      "options": [
+        "He never joins in.",
+        "He only joins easy things.",
+        "He takes an active part in everything.",
+        "He joins in by chance."
+      ],
+      "correct": "He takes an active part in everything.",
+      "explanation": "<ruby>積極的<rt>せっきょくてき</rt></ruby>: active."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-3-too-much"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

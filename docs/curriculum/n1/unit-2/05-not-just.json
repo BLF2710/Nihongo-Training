@@ -1,0 +1,560 @@
+{
+  "id": "japanese-n1-unit-2-not-just",
+  "slug": "n1-unit-2-not-just",
+  "unit": "Japanese N1 Unit 2",
+  "unit_number": 2,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "Not Just in Japan",
+  "title_jp": "〜に とどまらず",
+  "objectives": [
+    "I can say something is not limited to one place or group.",
+    "Say \"not limited to\" with N にとどまらず",
+    "Say \"not only\" formally with N のみならず",
+    "Talk about trade, exports, Europe, regions, borders, space and giants"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>貿易<rt>ぼうえき</rt></ruby>",
+      "",
+      "trade"
+    ],
+    [
+      "<ruby>輸出<rt>ゆしゅつ</rt></ruby>",
+      "",
+      "export (+ する)"
+    ],
+    [
+      "<ruby>輸入<rt>ゆにゅう</rt></ruby>",
+      "",
+      "import (+ する)"
+    ],
+    [
+      "<ruby>欧米<rt>おうべい</rt></ruby>",
+      "",
+      "Europe and America, the West"
+    ],
+    [
+      "<ruby>地域<rt>ちいき</rt></ruby>",
+      "",
+      "region, area"
+    ],
+    [
+      "<ruby>国境<rt>こっきょう</rt></ruby>",
+      "",
+      "national border"
+    ],
+    [
+      "<ruby>宇宙<rt>うちゅう</rt></ruby>",
+      "",
+      "space, the universe"
+    ],
+    [
+      "<ruby>巨大<rt>きょだい</rt></ruby>",
+      "",
+      "huge, gigantic"
+    ],
+    [
+      "〜にとどまらず",
+      "",
+      "not limited to"
+    ],
+    [
+      "〜のみならず",
+      "",
+      "not only (formal)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "貿易",
+      "word_reading": "ぼうえき"
+    },
+    {
+      "word_japanese": "輸出",
+      "word_reading": "ゆしゅつ"
+    },
+    {
+      "word_japanese": "輸入",
+      "word_reading": "ゆにゅう"
+    },
+    {
+      "word_japanese": "欧米",
+      "word_reading": "おうべい"
+    },
+    {
+      "word_japanese": "地域",
+      "word_reading": "ちいき"
+    },
+    {
+      "word_japanese": "国境",
+      "word_reading": "こっきょう"
+    },
+    {
+      "word_japanese": "宇宙",
+      "word_reading": "うちゅう"
+    },
+    {
+      "word_japanese": "巨大",
+      "word_reading": "きょだい"
+    }
+  ],
+  "concept": {
+    "title": "Reaching beyond",
+    "text": "N にとどまらず says something goes beyond the limit of N and spreads further:\nこのアニメは<ruby>国内<rt>こくない</rt></ruby>にとどまらず、<ruby>海外<rt>かいがい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>がある。 This anime is popular not just in Japan but abroad.\nN is often a place, a group or a range.\n\nN / plain form + のみならず is the formal, written \"not only … but also\":\n<ruby>若者<rt>わかもの</rt></ruby>のみならず、こうれいしゃにも<ruby>利用<rt>りよう</rt></ruby>されている。",
+    "examples": [
+      "ひがいは<ruby>町<rt>まち</rt></ruby>にとどまらず、<ruby>周<rt>まわ</rt></ruby>りの<ruby>地域<rt>ちいき</rt></ruby>にも<ruby>広<rt>ひろ</rt></ruby>がった。",
+      "<ruby>彼<rt>かれ</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>のみならず、<ruby>欧米<rt>おうべい</rt></ruby>でも<ruby>知<rt>し</rt></ruby>られている。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Not limited to: 〜にとどまらず",
+      "pattern": "N + にとどまらず",
+      "explanation": "Something spreads past a limit.",
+      "examples": [
+        {
+          "japanese": "このアニメは<ruby>国内<rt>こくない</rt></ruby>にとどまらず、<ruby>海外<rt>かいがい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>がある。",
+          "romaji": "",
+          "meaning": "This anime is popular not only in Japan but abroad."
+        },
+        {
+          "japanese": "ひがいは<ruby>町<rt>まち</rt></ruby>にとどまらず、<ruby>周<rt>まわ</rt></ruby>りの<ruby>地域<rt>ちいき</rt></ruby>にも<ruby>広<rt>ひろ</rt></ruby>がった。",
+          "romaji": "",
+          "meaning": "The damage spread beyond the town to the surrounding region."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby>は<ruby>地球<rt>ちきゅう</rt></ruby>にとどまらず、<ruby>宇宙<rt>うちゅう</rt></ruby>にまでおよんでいる。",
+          "romaji": "",
+          "meaning": "His research extends beyond the earth to space itself."
+        },
+        {
+          "japanese": "その<ruby>問題<rt>もんだい</rt></ruby>は<ruby>一時的<rt>いちじてき</rt></ruby>なものにとどまらない。",
+          "romaji": "",
+          "meaning": "The problem is not just a temporary one."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Not only (formal): 〜のみならず",
+      "pattern": "N / plain form + のみならず、〜も",
+      "explanation": "Written style. The second part usually has も.",
+      "examples": [
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>のみならず、<ruby>欧米<rt>おうべい</rt></ruby>でも<ruby>知<rt>し</rt></ruby>られている。",
+          "romaji": "",
+          "meaning": "He is known not only in Japan but in the West."
+        },
+        {
+          "japanese": "このサービスは<ruby>若者<rt>わかもの</rt></ruby>のみならず、こうれいしゃにも<ruby>利用<rt>りよう</rt></ruby>されている。",
+          "romaji": "",
+          "meaning": "This service is used not only by young people but by the elderly."
+        },
+        {
+          "japanese": "その<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>輸出<rt>ゆしゅつ</rt></ruby>のみならず、<ruby>輸入<rt>ゆにゅう</rt></ruby>も<ruby>行<rt>おこな</rt></ruby>っている。",
+          "romaji": "",
+          "meaning": "The company handles imports as well as exports."
+        },
+        {
+          "japanese": "かんきょうを<ruby>守<rt>まも</rt></ruby>ることは、<ruby>国<rt>くに</rt></ruby>のみならず<ruby>個人<rt>こじん</rt></ruby>の<ruby>責任<rt>せきにん</rt></ruby>でもある。",
+          "romaji": "",
+          "meaning": "Protecting the environment is the responsibility not only of the state but of individuals."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>日本<rt>にほん</rt></ruby>は<ruby>多<rt>おお</rt></ruby>くの<ruby>国<rt>くに</rt></ruby>と<ruby>貿易<rt>ぼうえき</rt></ruby>をしている。",
+      "Japan trades with many countries."
+    ],
+    [
+      "この<ruby>地域<rt>ちいき</rt></ruby>では<ruby>米<rt>こめ</rt></ruby><ruby>作<rt>づく</rt></ruby>りが<ruby>盛<rt>さか</rt></ruby>んだ。",
+      "Rice growing is thriving in this region."
+    ],
+    [
+      "<ruby>国境<rt>こっきょう</rt></ruby>を<ruby>越<rt>こ</rt></ruby>えて、となりの<ruby>国<rt>くに</rt></ruby>へ<ruby>行<rt>い</rt></ruby>った。",
+      "I crossed the border into the neighbouring country."
+    ],
+    [
+      "<ruby>港<rt>みなと</rt></ruby>に<ruby>巨大<rt>きょだい</rt></ruby>な<ruby>船<rt>ふね</rt></ruby>が<ruby>入<rt>はい</rt></ruby>ってきた。",
+      "A huge ship came into the harbour."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "あの<ruby>歌手<rt>かしゅ</rt></ruby>、<ruby>最近<rt>さいきん</rt></ruby>すごい<ruby>人気<rt>にんき</rt></ruby>だね。",
+      "ゆき",
+      "うん、<ruby>国内<rt>こくない</rt></ruby>にとどまらず、アジア<ruby>中<rt>じゅう</rt></ruby>で<ruby>人気<rt>にんき</rt></ruby>なんだって。"
+    ],
+    [
+      "アナ",
+      "この<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>をしているんですか。",
+      "たなか",
+      "<ruby>車<rt>くるま</rt></ruby>の<ruby>部品<rt>ぶひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るのみならず、<ruby>欧米<rt>おうべい</rt></ruby>へ<ruby>輸出<rt>ゆしゅつ</rt></ruby>もしています。"
+    ],
+    [
+      "マイ",
+      "<ruby>宇宙<rt>うちゅう</rt></ruby>に<ruby>行<rt>い</rt></ruby>ってみたい？",
+      "リー",
+      "うん。<ruby>巨大<rt>きょだい</rt></ruby>な<ruby>地球<rt>ちきゅう</rt></ruby>を<ruby>外<rt>そと</rt></ruby>から<ruby>見<rt>み</rt></ruby>てみたいな。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "貿",
+      "onyomi": [
+        "ボウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "trade",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "貿易",
+          "reading": "ぼうえき",
+          "en": "trade"
+        },
+        {
+          "word": "貿易港",
+          "reading": "ぼうえきこう",
+          "en": "trade port"
+        }
+      ],
+      "mnemonic": "Money (貝) traded for goods (卯)."
+    },
+    {
+      "char": "輸",
+      "onyomi": [
+        "ユ",
+        "シュ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "transport",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "輸出",
+          "reading": "ゆしゅつ",
+          "en": "export"
+        },
+        {
+          "word": "輸入",
+          "reading": "ゆにゅう",
+          "en": "import"
+        }
+      ],
+      "mnemonic": "Carts (車) carrying goods across."
+    },
+    {
+      "char": "欧",
+      "onyomi": [
+        "オウ"
+      ],
+      "kunyomi": [
+        "うた.う",
+        "は.く"
+      ],
+      "meaning_en": "Europe",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "欧米",
+          "reading": "おうべい",
+          "en": "the West"
+        },
+        {
+          "word": "西欧",
+          "reading": "せいおう",
+          "en": "Western Europe"
+        }
+      ],
+      "mnemonic": "A box (区) opened with a yawn (欠): far-off lands."
+    },
+    {
+      "char": "域",
+      "onyomi": [
+        "イキ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "region",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "地域",
+          "reading": "ちいき",
+          "en": "region"
+        },
+        {
+          "word": "区域",
+          "reading": "くいき",
+          "en": "zone"
+        }
+      ],
+      "mnemonic": "Land (土) marked out (或) as an area."
+    },
+    {
+      "char": "境",
+      "onyomi": [
+        "キョウ",
+        "ケイ"
+      ],
+      "kunyomi": [
+        "さかい"
+      ],
+      "meaning_en": "border",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "国境",
+          "reading": "こっきょう",
+          "en": "border"
+        },
+        {
+          "word": "境",
+          "reading": "さかい",
+          "en": "boundary"
+        }
+      ],
+      "mnemonic": "Earth (土) where one land ends (竟)."
+    },
+    {
+      "char": "宇",
+      "onyomi": [
+        "ウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "eaves; universe",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "宇宙",
+          "reading": "うちゅう",
+          "en": "space"
+        },
+        {
+          "word": "宇宙人",
+          "reading": "うちゅうじん",
+          "en": "alien"
+        }
+      ],
+      "mnemonic": "A roof (宀) over everything (于)."
+    },
+    {
+      "char": "宙",
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "midair, space",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "宇宙",
+          "reading": "うちゅう",
+          "en": "universe"
+        },
+        {
+          "word": "宙返り",
+          "reading": "ちゅうがえり",
+          "en": "somersault"
+        }
+      ],
+      "mnemonic": "A roof (宀) over the sky (由)."
+    },
+    {
+      "char": "巨",
+      "onyomi": [
+        "キョ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "huge",
+      "stroke_count": 5,
+      "example_words": [
+        {
+          "word": "巨大",
+          "reading": "きょだい",
+          "en": "huge"
+        },
+        {
+          "word": "巨人",
+          "reading": "きょじん",
+          "en": "giant"
+        }
+      ],
+      "mnemonic": "A huge carpenter's square."
+    }
+  ],
+  "reading": {
+    "genre": "Business article",
+    "text_jp": "しずおか<ruby>県<rt>けん</rt></ruby>のある<ruby>小<rt>ちい</rt></ruby>さな<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>作<rt>つく</rt></ruby>る<ruby>緑茶<rt>りょくちゃ</rt></ruby>が、<ruby>国内<rt>こくない</rt></ruby>にとどまらず、<ruby>欧米<rt>おうべい</rt></ruby>でも<ruby>注目<rt>ちゅうもく</rt></ruby>されている。\n<ruby>社長<rt>しゃちょう</rt></ruby>の<ruby>山本<rt>やまもと</rt></ruby>さんは、<ruby>十年前<rt>じゅうねんまえ</rt></ruby>に<ruby>初<rt>はじ</rt></ruby>めて<ruby>輸出<rt>ゆしゅつ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた。「<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>一<rt>ひと</rt></ruby>つも<ruby>売<rt>う</rt></ruby>れず、くやしいといったらなかった」と<ruby>話<rt>はな</rt></ruby>す。\nしかしその<ruby>後<rt>ご</rt></ruby>、お<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>のみならず、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>や<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>も<ruby>一緒<rt>いっしょ</rt></ruby>にしょうかいしたところ、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>客<rt>きゃく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えていった。<ruby>今<rt>いま</rt></ruby>では<ruby>売上<rt>うりあげ</rt></ruby>の<ruby>半分<rt>はんぶん</rt></ruby>が<ruby>海外<rt>かいがい</rt></ruby>からだという。\n「<ruby>国境<rt>こっきょう</rt></ruby>を<ruby>越<rt>こ</rt></ruby>えて、この<ruby>町<rt>まち</rt></ruby>のお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>届<rt>とど</rt></ruby>けたい」と<ruby>山本<rt>やまもと</rt></ruby>さんは<ruby>話<rt>はな</rt></ruby>している。",
+    "en_translation": "Green tea made by a small company in Shizuoka is attracting attention not only in Japan but in Europe and America.\nThe president, Mr Yamamoto, first began exporting ten years ago. \"At first we didn't sell a single one, and I was indescribably frustrated,\" he says.\nBut after that, when he introduced not only the taste of the tea but also the region's history and how the tea is made, customers gradually increased. Now half of sales are said to come from overseas.\n\"I want to deliver this town's tea across borders,\" Mr Yamamoto says.",
+    "questions": [
+      {
+        "prompt": "Where is the company's tea attracting attention?",
+        "options": [
+          "Only in Shizuoka",
+          "In Japan and in the West",
+          "Only in Asia",
+          "Nowhere yet"
+        ],
+        "correct": "In Japan and in the West",
+        "explanation": "<ruby>国内<rt>こくない</rt></ruby>にとどまらず、<ruby>欧米<rt>おうべい</rt></ruby>でも<ruby>注目<rt>ちゅうもく</rt></ruby>されている。"
+      },
+      {
+        "prompt": "How did Mr Yamamoto feel at first?",
+        "options": [
+          "Very proud",
+          "Relieved",
+          "Extremely frustrated",
+          "Bored"
+        ],
+        "correct": "Extremely frustrated",
+        "explanation": "くやしいといったらなかった。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Half of the company's sales now come from abroad.",
+        "answer": "true",
+        "explanation": "<ruby>今<rt>いま</rt></ruby>では<ruby>売上<rt>うりあげ</rt></ruby>の<ruby>半分<rt>はんぶん</rt></ruby>が<ruby>海外<rt>かいがい</rt></ruby>からだという。"
+      },
+      {
+        "type": "gap",
+        "sentence": "お<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>の___、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>や<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>も<ruby>一緒<rt>いっしょ</rt></ruby>にしょうかいした。",
+        "answers": [
+          "みならず"
+        ],
+        "explanation": "のみならず: not only."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence gives Mr Yamamoto's hope?",
+        "explanation": "「<ruby>国境<rt>こっきょう</rt></ruby>を<ruby>越<rt>こ</rt></ruby>えて、この<ruby>町<rt>まち</rt></ruby>のお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>届<rt>とど</rt></ruby>けたい」",
+        "paragraph": 4,
+        "sentence": 1
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: このアニメは<ruby>国内<rt>こくない</rt></ruby>に＿＿、<ruby>海外<rt>かいがい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>がある。",
+      "options": [
+        "たえず",
+        "とどまらず",
+        "いたらず",
+        "<ruby>限<rt>かぎ</rt></ruby>りに"
+      ],
+      "correct": "とどまらず",
+      "explanation": "Not limited to: にとどまらず."
+    },
+    {
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>の＿＿、<ruby>欧米<rt>おうべい</rt></ruby>でも<ruby>知<rt>し</rt></ruby>られている。",
+      "options": [
+        "いたり",
+        "<ruby>極<rt>きわ</rt></ruby>み",
+        "みならず",
+        "そばから"
+      ],
+      "correct": "みならず",
+      "explanation": "Not only (formal): のみならず."
+    },
+    {
+      "prompt": "Which particle usually follows the second part of のみならず?",
+      "options": [
+        "を",
+        "が",
+        "で",
+        "も"
+      ],
+      "correct": "も",
+      "explanation": "のみならず、〜も."
+    },
+    {
+      "prompt": "Which word means \"import\"?",
+      "options": [
+        "<ruby>輸入<rt>ゆにゅう</rt></ruby>",
+        "<ruby>輸出<rt>ゆしゅつ</rt></ruby>",
+        "<ruby>貿易<rt>ぼうえき</rt></ruby>",
+        "<ruby>国境<rt>こっきょう</rt></ruby>"
+      ],
+      "correct": "<ruby>輸入<rt>ゆにゅう</rt></ruby>",
+      "explanation": "<ruby>輸入<rt>ゆにゅう</rt></ruby>: import."
+    },
+    {
+      "prompt": "How is 地域⁠ read?",
+      "options": [
+        "じいき",
+        "ちいき",
+        "ちいく",
+        "ちき"
+      ],
+      "correct": "ちいき",
+      "explanation": "地域⁠ is read ちいき."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>寒<rt>さむ</rt></ruby>さと＿＿。",
+      "options": [
+        "とどまらない",
+        "たえない",
+        "いったらない",
+        "<ruby>限<rt>かぎ</rt></ruby>らない"
+      ],
+      "correct": "いったらない",
+      "explanation": "Indescribably: といったらない."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: ひがいは<ruby>町<rt>まち</rt></ruby>にとどまらず、<ruby>周<rt>まわ</rt></ruby>りの<ruby>地域<rt>ちいき</rt></ruby>にも<ruby>広<rt>ひろ</rt></ruby>がった。",
+      "options": [
+        "Only the town was damaged.",
+        "There was no damage.",
+        "The town helped other regions.",
+        "The damage spread beyond the town."
+      ],
+      "correct": "The damage spread beyond the town.",
+      "explanation": "にとどまらず: not limited to."
+    },
+    {
+      "prompt": "Which word means \"space, the universe\"?",
+      "options": [
+        "<ruby>宇宙<rt>うちゅう</rt></ruby>",
+        "<ruby>地域<rt>ちいき</rt></ruby>",
+        "<ruby>国境<rt>こっきょう</rt></ruby>",
+        "<ruby>欧米<rt>おうべい</rt></ruby>"
+      ],
+      "correct": "<ruby>宇宙<rt>うちゅう</rt></ruby>",
+      "explanation": "<ruby>宇宙<rt>うちゅう</rt></ruby>: space."
+    },
+    {
+      "prompt": "Read: その<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>輸出<rt>ゆしゅつ</rt></ruby>のみならず、<ruby>輸入<rt>ゆにゅう</rt></ruby>も<ruby>行<rt>おこな</rt></ruby>っている。",
+      "options": [
+        "The company only exports.",
+        "The company does both exports and imports.",
+        "The company only imports.",
+        "The company stopped trading."
+      ],
+      "correct": "The company does both exports and imports.",
+      "explanation": "のみならず: not only."
+    },
+    {
+      "prompt": "Read: <ruby>港<rt>みなと</rt></ruby>に<ruby>巨大<rt>きょだい</rt></ruby>な<ruby>船<rt>ふね</rt></ruby>が<ruby>入<rt>はい</rt></ruby>ってきた。",
+      "options": [
+        "A tiny boat left the port.",
+        "The port was closed.",
+        "A huge ship came into port.",
+        "A huge plane landed."
+      ],
+      "correct": "A huge ship came into port.",
+      "explanation": "<ruby>巨大<rt>きょだい</rt></ruby>: huge."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-2-indescribably"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

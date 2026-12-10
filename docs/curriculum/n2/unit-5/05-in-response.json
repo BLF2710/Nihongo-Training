@@ -1,0 +1,528 @@
+{
+  "id": "japanese-n2-unit-5-in-response",
+  "slug": "n2-unit-5-in-response",
+  "unit": "Japanese N2 Unit 5",
+  "unit_number": 5,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "In Response to Your Request",
+  "title_jp": "〜に おうじて",
+  "objectives": [
+    "I can say something changes in response to something.",
+    "Say \"according to, to suit\" with 〜におうじて",
+    "Say \"in response to (a wish)\" with 〜にこたえて",
+    "Talk about rights, systems, judgement, officials and ministers"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>権利<rt>けんり</rt></ruby>",
+      "",
+      "right (legal)"
+    ],
+    [
+      "<ruby>制度<rt>せいど</rt></ruby>",
+      "",
+      "system, institution"
+    ],
+    [
+      "<ruby>制服<rt>せいふく</rt></ruby>",
+      "",
+      "uniform"
+    ],
+    [
+      "<ruby>判断<rt>はんだん</rt></ruby>",
+      "",
+      "judgement, decision (+ する)"
+    ],
+    [
+      "<ruby>警察官<rt>けいさつかん</rt></ruby>",
+      "",
+      "police officer"
+    ],
+    [
+      "<ruby>大臣<rt>だいじん</rt></ruby>",
+      "",
+      "(government) minister"
+    ],
+    [
+      "<ruby>反省<rt>はんせい</rt></ruby>",
+      "",
+      "reflection, regret (+ する: to reflect on)"
+    ],
+    [
+      "<ruby>省<rt>はぶ</rt></ruby>く",
+      "",
+      "to omit, cut out"
+    ],
+    [
+      "〜におうじて",
+      "",
+      "according to, to suit"
+    ],
+    [
+      "〜にこたえて",
+      "",
+      "in response to"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "権利",
+      "word_reading": "けんり"
+    },
+    {
+      "word_japanese": "制度",
+      "word_reading": "せいど"
+    },
+    {
+      "word_japanese": "制服",
+      "word_reading": "せいふく"
+    },
+    {
+      "word_japanese": "判断",
+      "word_reading": "はんだん"
+    },
+    {
+      "word_japanese": "警察官",
+      "word_reading": "けいさつかん"
+    },
+    {
+      "word_japanese": "大臣",
+      "word_reading": "だいじん"
+    },
+    {
+      "word_japanese": "反省",
+      "word_reading": "はんせい"
+    },
+    {
+      "word_japanese": "省く",
+      "word_reading": "はぶく"
+    }
+  ],
+  "concept": {
+    "title": "In response",
+    "text": "N におうじて says something is adjusted to fit N: level, season, income, budget:\nレベルにおうじて、クラスを<ruby>選<rt>えら</rt></ruby>んでください。 Please choose a class to suit your level.\n\nN にこたえて says someone acted because others wished or expected it:\nファンの<ruby>声<rt>こえ</rt></ruby>にこたえて、もう<ruby>一曲<rt>いっきょく</rt></ruby><ruby>歌<rt>うた</rt></ruby>った。 In response to the fans, she sang one more song.",
+    "examples": [
+      "<ruby>季節<rt>きせつ</rt></ruby>におうじて、メニューを<ruby>変<rt>か</rt></ruby>える。",
+      "<ruby>期待<rt>きたい</rt></ruby>にこたえて、<ruby>優勝<rt>ゆうしょう</rt></ruby>した。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "According to: 〜におうじて",
+      "pattern": "N + におうじて / におうじた N",
+      "explanation": "The amount or kind changes to match N.",
+      "examples": [
+        {
+          "japanese": "<ruby>季節<rt>きせつ</rt></ruby>におうじて、メニューを<ruby>変<rt>か</rt></ruby>える。",
+          "romaji": "",
+          "meaning": "We change the menu with the seasons."
+        },
+        {
+          "japanese": "<ruby>収入<rt>しゅうにゅう</rt></ruby>におうじて、ぜいきんが<ruby>決<rt>き</rt></ruby>まる。",
+          "romaji": "",
+          "meaning": "Tax is set according to income."
+        },
+        {
+          "japanese": "お<ruby>客様<rt>きゃくさま</rt></ruby>のよさんにおうじたプランを<ruby>用意<rt>ようい</rt></ruby>しています。",
+          "romaji": "",
+          "meaning": "We offer plans to suit each customer's budget."
+        },
+        {
+          "japanese": "レベルにおうじて、クラスを<ruby>選<rt>えら</rt></ruby>んでください。",
+          "romaji": "",
+          "meaning": "Please choose a class to suit your level."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "In response to: 〜にこたえて",
+      "pattern": "N (<ruby>声<rt>こえ</rt></ruby>, <ruby>期待<rt>きたい</rt></ruby>, <ruby>要望<rt>ようぼう</rt></ruby>…) + にこたえて",
+      "explanation": "Someone acts to meet a wish, request or expectation.",
+      "examples": [
+        {
+          "japanese": "ファンの<ruby>声<rt>こえ</rt></ruby>にこたえて、もう<ruby>一曲<rt>いっきょく</rt></ruby><ruby>歌<rt>うた</rt></ruby>った。",
+          "romaji": "",
+          "meaning": "In response to the fans, she sang one more song."
+        },
+        {
+          "japanese": "<ruby>市民<rt>しみん</rt></ruby>の<ruby>要望<rt>ようぼう</rt></ruby>にこたえて、<ruby>図書館<rt>としょかん</rt></ruby>の<ruby>開館<rt>かいかん</rt></ruby><ruby>時間<rt>じかん</rt></ruby>をのばした。",
+          "romaji": "",
+          "meaning": "In response to residents' requests, the library extended its opening hours."
+        },
+        {
+          "japanese": "みんなの<ruby>期待<rt>きたい</rt></ruby>にこたえて、<ruby>優勝<rt>ゆうしょう</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "He lived up to everyone's hopes and won."
+        },
+        {
+          "japanese": "<ruby>多<rt>おお</rt></ruby>くのリクエストにこたえて、<ruby>再<rt>さい</rt></ruby><ruby>放送<rt>ほうそう</rt></ruby>が<ruby>決<rt>き</rt></ruby>まった。",
+          "romaji": "",
+          "meaning": "In response to many requests, a rerun was decided."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "だれにでもきょういくを<ruby>受<rt>う</rt></ruby>ける<ruby>権利<rt>けんり</rt></ruby>がある。",
+      "Everyone has the right to an education."
+    ],
+    [
+      "この<ruby>学校<rt>がっこう</rt></ruby>の<ruby>制服<rt>せいふく</rt></ruby>はかわいいとひょうばんだ。",
+      "This school's uniform is said to be cute."
+    ],
+    [
+      "<ruby>自分<rt>じぶん</rt></ruby>で<ruby>判断<rt>はんだん</rt></ruby>するのは<ruby>難<rt>むずか</rt></ruby>しい。",
+      "It's hard to decide on your own."
+    ],
+    [
+      "<ruby>失敗<rt>しっぱい</rt></ruby>を<ruby>反省<rt>はんせい</rt></ruby>して、<ruby>次<rt>つぎ</rt></ruby>に<ruby>生<rt>い</rt></ruby>かしたい。",
+      "I want to learn from my mistake and use it next time."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "このジム、<ruby>料金<rt>りょうきん</rt></ruby>はいくら？",
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "<ruby>使<rt>つか</rt></ruby>う<ruby>回数<rt>かいすう</rt></ruby>におうじて、<ruby>三<rt>みっ</rt></ruby>つのプランがございます。"
+    ],
+    [
+      "アナ",
+      "あの<ruby>歌手<rt>かしゅ</rt></ruby>、<ruby>最後<rt>さいご</rt></ruby>にもう<ruby>一曲<rt>いっきょく</rt></ruby><ruby>歌<rt>うた</rt></ruby>いましたね。",
+      "たなか",
+      "ええ、ファンの<ruby>声<rt>こえ</rt></ruby>にこたえたんでしょう。"
+    ],
+    [
+      "マイ",
+      "<ruby>道<rt>みち</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からなくて、<ruby>警察官<rt>けいさつかん</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いたよ。",
+      "リー",
+      "それはいい<ruby>判断<rt>はんだん</rt></ruby>だったね。"
+    ],
+    [
+      "<ruby>記者<rt>きしゃ</rt></ruby>",
+      "<ruby>大臣<rt>だいじん</rt></ruby>、<ruby>新<rt>あたら</rt></ruby>しい<ruby>制度<rt>せいど</rt></ruby>について<ruby>一言<rt>ひとこと</rt></ruby>お<ruby>願<rt>ねが</rt></ruby>いします。",
+      "<ruby>大臣<rt>だいじん</rt></ruby>",
+      "<ruby>国民<rt>こくみん</rt></ruby>の<ruby>声<rt>こえ</rt></ruby>にこたえて、くわしい<ruby>説明<rt>せつめい</rt></ruby>を<ruby>省<rt>はぶ</rt></ruby>かずに<ruby>行<rt>おこな</rt></ruby>います。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "権",
+      "onyomi": [
+        "ケン",
+        "ゴン"
+      ],
+      "kunyomi": [
+        "おもり",
+        "かり",
+        "はか.る"
+      ],
+      "meaning_en": "right; power",
+      "stroke_count": 15,
+      "example_words": [
+        {
+          "word": "権利",
+          "reading": "けんり",
+          "en": "right"
+        },
+        {
+          "word": "人権",
+          "reading": "じんけん",
+          "en": "human rights"
+        }
+      ],
+      "mnemonic": "A wooden (木) scale that weighs who has the power."
+    },
+    {
+      "char": "制",
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "system; control",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "制度",
+          "reading": "せいど",
+          "en": "system"
+        },
+        {
+          "word": "制服",
+          "reading": "せいふく",
+          "en": "uniform"
+        }
+      ],
+      "mnemonic": "Cutting (刂) a tree into shape: control."
+    },
+    {
+      "char": "判",
+      "onyomi": [
+        "ハン",
+        "バン"
+      ],
+      "kunyomi": [
+        "わか.る"
+      ],
+      "meaning_en": "judge; seal",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "判断",
+          "reading": "はんだん",
+          "en": "judgement"
+        },
+        {
+          "word": "評判",
+          "reading": "ひょうばん",
+          "en": "reputation"
+        }
+      ],
+      "mnemonic": "A knife (刂) cutting into halves (半): deciding."
+    },
+    {
+      "char": "官",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "official",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "警察官",
+          "reading": "けいさつかん",
+          "en": "police officer"
+        },
+        {
+          "word": "官庁",
+          "reading": "かんちょう",
+          "en": "government office"
+        }
+      ],
+      "mnemonic": "People under a government roof (宀)."
+    },
+    {
+      "char": "臣",
+      "onyomi": [
+        "シン",
+        "ジン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "retainer, minister",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "大臣",
+          "reading": "だいじん",
+          "en": "minister"
+        },
+        {
+          "word": "総理大臣",
+          "reading": "そうりだいじん",
+          "en": "prime minister"
+        }
+      ],
+      "mnemonic": "An eye looking down: a servant before the ruler."
+    },
+    {
+      "char": "省",
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "かえり.みる",
+        "はぶ.く"
+      ],
+      "meaning_en": "ministry; reflect; omit",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "反省",
+          "reading": "はんせい",
+          "en": "reflection"
+        },
+        {
+          "word": "省く",
+          "reading": "はぶく",
+          "en": "to omit"
+        }
+      ],
+      "mnemonic": "Looking (目) at the few (少) things to cut."
+    }
+  ],
+  "reading": {
+    "genre": "School newsletter",
+    "text_jp": "<ruby>本校<rt>ほんこう</rt></ruby>では、<ruby>生徒<rt>せいと</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>にこたえて、<ruby>来年<rt>らいねん</rt></ruby>から<ruby>制服<rt>せいふく</rt></ruby>の<ruby>制度<rt>せいど</rt></ruby>を<ruby>改<rt>あらた</rt></ruby>めることになりました。\nこれまでは、<ruby>男子<rt>だんし</rt></ruby>はズボン、<ruby>女子<rt>じょし</rt></ruby>はスカートと<ruby>決<rt>き</rt></ruby>まっていました。しかし、「<ruby>寒<rt>さむ</rt></ruby>い<ruby>冬<rt>ふゆ</rt></ruby>はズボンをはきたい」という<ruby>声<rt>こえ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くよせられました。そこで<ruby>来年<rt>らいねん</rt></ruby>からは、<ruby>男女<rt>だんじょ</rt></ruby>を<ruby>問<rt>と</rt></ruby>わず、<ruby>好<rt>この</rt></ruby>きな<ruby>方<rt>ほう</rt></ruby>を<ruby>選<rt>えら</rt></ruby>べるようにします。\nまた、<ruby>季節<rt>きせつ</rt></ruby>や<ruby>天気<rt>てんき</rt></ruby>におうじて、<ruby>上着<rt>うわぎ</rt></ruby>を<ruby>着<rt>き</rt></ruby>るかどうかも<ruby>生徒<rt>せいと</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>で<ruby>判断<rt>はんだん</rt></ruby>してよいことにしました。<ruby>何<rt>なに</rt></ruby>を<ruby>着<rt>き</rt></ruby>るかを<ruby>選<rt>えら</rt></ruby>ぶのも、<ruby>生徒<rt>せいと</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>権利<rt>けんり</rt></ruby>だと<ruby>考<rt>かんが</rt></ruby>えています。",
+    "en_translation": "In response to students' opinions, our school has decided to change its uniform rules from next year.\nUntil now, boys had to wear trousers and girls skirts. However, many said they wanted to wear trousers in the cold winter. So from next year, students will be able to choose whichever they prefer, regardless of gender.\nIn addition, students may decide for themselves whether to wear a jacket, according to the season and the weather. We believe choosing what to wear is also an important right of students.",
+    "questions": [
+      {
+        "prompt": "Why is the school changing the rules?",
+        "options": [
+          "Parents complained.",
+          "Students asked for it.",
+          "The uniform became too expensive.",
+          "A minister ordered it."
+        ],
+        "correct": "Students asked for it.",
+        "explanation": "<ruby>生徒<rt>せいと</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>にこたえて。"
+      },
+      {
+        "prompt": "What can students choose from next year?",
+        "options": [
+          "Any colour of uniform",
+          "Whether to come to school",
+          "Trousers or a skirt, whatever their gender",
+          "Their own school bag"
+        ],
+        "correct": "Trousers or a skirt, whatever their gender",
+        "explanation": "<ruby>男女<rt>だんじょ</rt></ruby>を<ruby>問<rt>と</rt></ruby>わず、<ruby>好<rt>この</rt></ruby>きな<ruby>方<rt>ほう</rt></ruby>を<ruby>選<rt>えら</rt></ruby>べるようにします。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Students must always wear a jacket.",
+        "answer": "false",
+        "explanation": "<ruby>上着<rt>うわぎ</rt></ruby>を<ruby>着<rt>き</rt></ruby>るかどうかも<ruby>生徒<rt>せいと</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>で<ruby>判断<rt>はんだん</rt></ruby>してよい。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>季節<rt>きせつ</rt></ruby>や<ruby>天気<rt>てんき</rt></ruby>に___、<ruby>上着<rt>うわぎ</rt></ruby>を<ruby>着<rt>き</rt></ruby>るかどうか…<ruby>判断<rt>はんだん</rt></ruby>してよい。",
+        "answers": [
+          "おうじて"
+        ],
+        "explanation": "におうじて: according to."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence gives the school's belief?",
+        "explanation": "<ruby>何<rt>なに</rt></ruby>を<ruby>着<rt>き</rt></ruby>るかを<ruby>選<rt>えら</rt></ruby>ぶのも、<ruby>生徒<rt>せいと</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>権利<rt>けんり</rt></ruby>だと<ruby>考<rt>かんが</rt></ruby>えています。",
+        "paragraph": 3,
+        "sentence": 2
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: レベルに＿＿、クラスを<ruby>選<rt>えら</rt></ruby>んでください。",
+      "options": [
+        "こたえて",
+        "おうじて",
+        "<ruby>問<rt>と</rt></ruby>わず",
+        "そって"
+      ],
+      "correct": "おうじて",
+      "explanation": "To suit: におうじて."
+    },
+    {
+      "prompt": "Complete: ファンの<ruby>声<rt>こえ</rt></ruby>に＿＿、もう<ruby>一曲<rt>いっきょく</rt></ruby><ruby>歌<rt>うた</rt></ruby>った。",
+      "options": [
+        "おうじて",
+        "もとづいて",
+        "こたえて",
+        "かかわらず"
+      ],
+      "correct": "こたえて",
+      "explanation": "In response to a wish: にこたえて."
+    },
+    {
+      "prompt": "Which fits <ruby>期待<rt>きたい</rt></ruby>に＿＿?",
+      "options": [
+        "おうじて",
+        "<ruby>問<rt>と</rt></ruby>わず",
+        "そって",
+        "こたえて"
+      ],
+      "correct": "こたえて",
+      "explanation": "<ruby>期待<rt>きたい</rt></ruby>にこたえる: live up to hopes."
+    },
+    {
+      "prompt": "Which word means \"uniform\"?",
+      "options": [
+        "<ruby>制服<rt>せいふく</rt></ruby>",
+        "<ruby>制度<rt>せいど</rt></ruby>",
+        "<ruby>洋服<rt>ようふく</rt></ruby>",
+        "<ruby>権利<rt>けんり</rt></ruby>"
+      ],
+      "correct": "<ruby>制服<rt>せいふく</rt></ruby>",
+      "explanation": "<ruby>制服<rt>せいふく</rt></ruby>: uniform."
+    },
+    {
+      "prompt": "How is 大臣⁠ read?",
+      "options": [
+        "たいしん",
+        "だいじん",
+        "おおおみ",
+        "だいしん"
+      ],
+      "correct": "だいじん",
+      "explanation": "大臣⁠ is read だいじん."
+    },
+    {
+      "prompt": "Review (lesson 4): complete ねんれいを＿＿、<ruby>参加<rt>さんか</rt></ruby>できる。",
+      "options": [
+        "おうじて",
+        "こたえて",
+        "<ruby>問<rt>と</rt></ruby>わず",
+        "もとづいて"
+      ],
+      "correct": "<ruby>問<rt>と</rt></ruby>わず",
+      "explanation": "Regardless of: を<ruby>問<rt>と</rt></ruby>わず."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>収入<rt>しゅうにゅう</rt></ruby>におうじて、ぜいきんが<ruby>決<rt>き</rt></ruby>まる。",
+      "options": [
+        "Everyone pays the same tax.",
+        "Income depends on tax.",
+        "Tax is decided before income.",
+        "Tax depends on income."
+      ],
+      "correct": "Tax depends on income.",
+      "explanation": "におうじて: according to."
+    },
+    {
+      "prompt": "Which word means \"to omit\"?",
+      "options": [
+        "<ruby>省<rt>はぶ</rt></ruby>く",
+        "<ruby>反省<rt>はんせい</rt></ruby>する",
+        "<ruby>判断<rt>はんだん</rt></ruby>する",
+        "<ruby>改<rt>あらた</rt></ruby>める"
+      ],
+      "correct": "<ruby>省<rt>はぶ</rt></ruby>く",
+      "explanation": "<ruby>省<rt>はぶ</rt></ruby>く: to leave out."
+    },
+    {
+      "prompt": "Read: <ruby>失敗<rt>しっぱい</rt></ruby>を<ruby>反省<rt>はんせい</rt></ruby>して、<ruby>次<rt>つぎ</rt></ruby>に<ruby>生<rt>い</rt></ruby>かしたい。",
+      "options": [
+        "I don't care about my failure.",
+        "I want to reflect on my failure and use it next time.",
+        "I failed because I reflected too much.",
+        "Next time I'll fail again."
+      ],
+      "correct": "I want to reflect on my failure and use it next time.",
+      "explanation": "<ruby>反省<rt>はんせい</rt></ruby>: reflection."
+    },
+    {
+      "prompt": "Read: だれにでもきょういくを<ruby>受<rt>う</rt></ruby>ける<ruby>権利<rt>けんり</rt></ruby>がある。",
+      "options": [
+        "Only some people can be educated.",
+        "Education is a duty, not a right.",
+        "Everyone has the right to an education.",
+        "Nobody wants education."
+      ],
+      "correct": "Everyone has the right to an education.",
+      "explanation": "<ruby>権利<rt>けんり</rt></ruby>: right."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-5-regardless"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

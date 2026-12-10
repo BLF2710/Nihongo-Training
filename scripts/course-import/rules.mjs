@@ -12,9 +12,9 @@ const RUBY = /<ruby>(.*?)<rt>(.*?)<\/rt><\/ruby>/g;
 /** The text as it is read aloud: every ruby block replaced by its reading. */
 export const toReading = text => text.replace(RUBY, "$2");
 const withoutRuby = text => text.replace(RUBY, "");
-const LEVELS_WITH_FULL_FURIGANA = new Set(["N4", "N3"]);
-// N3 needs more kanji per lesson to reach a usual N3 total (blueprint-n3.json, kanji_index).
-const KANJI_PER_LESSON = { N5: 5, N4: 5, N3: 6 };
+const LEVELS_WITH_FULL_FURIGANA = new Set(["N4", "N3", "N2", "N1"]);
+// From N3 on, more kanji per lesson to approach the usual totals (each blueprint's kanji_index).
+const KANJI_PER_LESSON = { N5: 5, N4: 5, N3: 6, N2: 6, N1: 8 };
 const DEFAULT_KANJI_PER_LESSON = 5;
 
 // Japanese shown to learners: vocabulary, grammar and sentence examples, dialogue lines and the reading passage.
@@ -50,16 +50,19 @@ export function readBlueprint(blueprint) {
     if (!isText(unit.title) || !isText(unit.description)) errors.push(`${label}: title and description are required`);
     if (!Number.isInteger(unit.unit_number) || !Number.isInteger(unit.sequence)) errors.push(`${label}: unit_number and sequence must be whole numbers`);
     const lessons = Array.isArray(unit.lessons) ? unit.lessons : [];
-    if (lessons.length !== 6) errors.push(`${label}: expected 6 lessons (5 content + 1 review), found ${lessons.length}`);
+    // N5 Unit 1 is six content lessons with no review lesson; every other unit is 5 content + 1 review.
+    const hasReviewLesson = unit.has_review_lesson !== false;
+    if (lessons.length !== 6) errors.push(`${label}: expected 6 lessons (${hasReviewLesson ? "5 content + 1 review" : "6 content"}), found ${lessons.length}`);
     lessons.forEach((lesson, index) => {
       if (!LESSON_ID.test(lesson.lesson_id ?? "") || !lesson.lesson_id.startsWith(`${unit.unit_id}-`)) errors.push(`${label}: lesson ${index + 1} has an invalid lesson_id`);
       if (lesson.lesson_number !== index + 1) errors.push(`${label}: ${lesson.lesson_id} should have lesson_number ${index + 1}`);
-      if (Boolean(lesson.is_review) !== (index === 5)) errors.push(`${label}: only the sixth lesson is the review lesson`);
+      if (Boolean(lesson.is_review) !== (hasReviewLesson && index === 5)) errors.push(`${label}: ${hasReviewLesson ? "only the sixth lesson is the review lesson" : "this unit has no review lesson"}`);
     });
     units.push({
       id: unit.unit_id, level: unit.level, number: unit.unit_number, sequence: unit.sequence,
       title: unit.title, titleJp: unit.title_jp ?? "", description: unit.description,
       lessonIds: lessons.map(lesson => lesson.lesson_id), assessmentId: `${unit.unit_id}-assessment`,
+      ...(hasReviewLesson ? {} : { hasReviewLesson: false }),
     });
   }
   if (new Set(units.map(unit => unit.sequence)).size !== units.length) errors.push("Two units share the same sequence number");
@@ -130,7 +133,7 @@ export function validateLesson(lesson, context) {
   if (!unit) return { errors: [`${lesson.id}: its unit is not registered. Import the blueprint first.`], warnings };
   const position = unit.lessonIds.indexOf(lesson.id);
   if (position < 0) return { errors: [`${lesson.id}: not listed in the blueprint for ${unit.id}. Lesson ids are fixed once issued.`], warnings };
-  const isReview = position === 5;
+  const isReview = position === 5 && unit.hasReviewLesson !== false;
 
   if (lesson.slug !== lesson.id.replace(/^japanese-/, "")) errors.push(`slug must be "${lesson.id.replace(/^japanese-/, "")}"`);
   if (lesson.lesson_number !== position + 1) errors.push(`lesson_number must be ${position + 1}`);

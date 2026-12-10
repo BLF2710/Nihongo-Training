@@ -1,0 +1,319 @@
+{
+  "id": "japanese-n5-unit-1-origin",
+  "slug": "n5-unit-1-origin",
+  "unit": "Japanese N5 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "Where Are You From?",
+  "title_jp": "どこから きましたか",
+  "objectives": [
+    "I can say where I am from and ask someone's origin.",
+    "Use から きました for where you came from",
+    "Add じん to a country for nationality"
+  ],
+  "vocabulary": [
+    [
+      "どこ",
+      "doko",
+      "where"
+    ],
+    [
+      "くに",
+      "kuni",
+      "country"
+    ],
+    [
+      "にほん",
+      "Nihon",
+      "Japan"
+    ],
+    [
+      "ベトナム",
+      "Betonamu",
+      "Vietnam"
+    ],
+    [
+      "アメリカ",
+      "Amerika",
+      "United States"
+    ],
+    [
+      "かんこく",
+      "Kankoku",
+      "Korea"
+    ],
+    [
+      "〜じん",
+      "-jin",
+      "person of a nationality"
+    ],
+    [
+      "ちゅうごく",
+      "Chuugoku",
+      "China"
+    ],
+    [
+      "イギリス",
+      "Igirisu",
+      "the United Kingdom"
+    ],
+    [
+      "きました",
+      "kimashita",
+      "came"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Where you come from",
+    "text": "から means from. Put it after a country or place: ベトナムから きました — I came from Vietnam.\n\nTo say your nationality, add じん to the country: ベトナムじん, にほんじん. Use the same は … です pattern as your self-introduction.",
+    "examples": [
+      "どこから きましたか。— Where are you from?",
+      "ベトナムから きました。— I came from Vietnam.",
+      "わたしは ベトナムじんです。— I am Vietnamese."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Say where you come from",
+      "pattern": "Place + から きました。",
+      "explanation": "から means from. Put it after a country or place, then add きました to say where you came from. Ask with どこから きましたか.",
+      "examples": [
+        {
+          "japanese": "ベトナムから きました。",
+          "romaji": "Betonamu kara kimashita.",
+          "meaning": "I came from Vietnam."
+        },
+        {
+          "japanese": "どこから きましたか。",
+          "romaji": "Doko kara kimashita ka.",
+          "meaning": "Where are you from?"
+        },
+        {
+          "japanese": "アメリカから きました。",
+          "romaji": "Amerika kara kimashita.",
+          "meaning": "I came from the United States."
+        },
+        {
+          "japanese": "マリアさんは イギリスから きました。",
+          "romaji": "Maria-san wa Igirisu kara kimashita.",
+          "meaning": "Maria came from the UK."
+        }
+      ],
+      "notes": [
+        "どこ means where. In an introduction, this question asks about your origin."
+      ]
+    },
+    {
+      "title": "Say your nationality",
+      "pattern": "わたしは Country + じんです。",
+      "explanation": "Add じん to a country name to describe someone's nationality. Use the same は … です pattern as your self-introduction.",
+      "examples": [
+        {
+          "japanese": "わたしは ベトナムじんです。",
+          "romaji": "Watashi wa Betonamu-jin desu.",
+          "meaning": "I am Vietnamese."
+        },
+        {
+          "japanese": "わたしは にほんじんです。",
+          "romaji": "Watashi wa Nihon-jin desu.",
+          "meaning": "I am Japanese."
+        },
+        {
+          "japanese": "けんさんは かんこくじんですか。",
+          "romaji": "Ken-san wa Kankoku-jin desu ka.",
+          "meaning": "Is Ken Korean?"
+        },
+        {
+          "japanese": "リンさんは ちゅうごくじんです。",
+          "romaji": "Rin-san wa Chuugoku-jin desu.",
+          "meaning": "Lin is Chinese."
+        }
+      ],
+      "notes": [
+        "Coming from a place and having its nationality are different ideas; choose the pattern that matches what you mean.",
+        "For the UK, people usually say イギリスじん."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "わたしは にほんじんです。",
+      "I am Japanese."
+    ],
+    [
+      "アメリカから きました。",
+      "I came from the United States."
+    ],
+    [
+      "くには どこですか。",
+      "Which country are you from?"
+    ],
+    [
+      "リンさんは ちゅうごくから きました。",
+      "Lin came from China."
+    ]
+  ],
+  "dialogue": [
+    [
+      "たなか",
+      "どこから きましたか。",
+      "アン",
+      "ベトナムから きました。"
+    ],
+    [
+      "アン",
+      "たなかさんは にほんじんですか。",
+      "たなか",
+      "はい、にほんじんです。"
+    ],
+    [
+      "けん",
+      "くには どこですか。",
+      "マリア",
+      "イギリスです。"
+    ],
+    [
+      "マリア",
+      "けんさんは かんこくから きましたか。",
+      "けん",
+      "いいえ、にほんじんです。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "What does どこ mean?",
+      "options": [
+        "who",
+        "what",
+        "yes",
+        "where"
+      ],
+      "correct": "where",
+      "explanation": "どこ asks about a place."
+    },
+    {
+      "prompt": "Complete: ベトナム ___ きました。",
+      "options": [
+        "から",
+        "は",
+        "です",
+        "か"
+      ],
+      "correct": "から",
+      "explanation": "から shows the place you came from."
+    },
+    {
+      "prompt": "Translate: I am Vietnamese.",
+      "options": [
+        "わたしは ベトナムからです。",
+        "わたしは ベトナムじんです。",
+        "ベトナムは なんですか。",
+        "ベトナムですか。"
+      ],
+      "correct": "わたしは ベトナムじんです。",
+      "explanation": "Add じん to a country for nationality."
+    },
+    {
+      "prompt": "Someone asks どこから きましたか。 Choose a fitting answer.",
+      "options": [
+        "なまえは なんですか。",
+        "はい、ほんです。",
+        "にほんから きました。",
+        "わたしは 10さいです。"
+      ],
+      "correct": "にほんから きました。",
+      "explanation": "Answer with a place + から きました."
+    },
+    {
+      "prompt": "Which country is イギリス?",
+      "options": [
+        "the United States",
+        "China",
+        "Korea",
+        "the United Kingdom"
+      ],
+      "correct": "the United Kingdom",
+      "explanation": "イギリス is the UK."
+    },
+    {
+      "prompt": "What does きました mean?",
+      "options": [
+        "came",
+        "went",
+        "is",
+        "lives"
+      ],
+      "correct": "came",
+      "explanation": "きました is the past of come."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "What does くに mean?",
+      "options": [
+        "book",
+        "country",
+        "name",
+        "person"
+      ],
+      "correct": "country",
+      "explanation": "くに means country."
+    },
+    {
+      "prompt": "Choose: Where are you from?",
+      "options": [
+        "なまえは なんですか。",
+        "これは なんですか。",
+        "どこから きましたか。",
+        "なんさいですか。"
+      ],
+      "correct": "どこから きましたか。",
+      "explanation": "どこ is where; から is from."
+    },
+    {
+      "prompt": "Complete: わたしは かんこく ___ です。",
+      "options": [
+        "から",
+        "か",
+        "ほん",
+        "じん"
+      ],
+      "correct": "じん",
+      "explanation": "かんこくじん means Korean person."
+    },
+    {
+      "prompt": "Read: リンさんは ちゅうごくから きました。 What do you learn?",
+      "options": [
+        "Lin came from China.",
+        "Lin is going to China.",
+        "Lin is Japanese.",
+        "Lin lives in Korea."
+      ],
+      "correct": "Lin came from China.",
+      "explanation": "ちゅうごく is China; から きました is came from."
+    },
+    {
+      "prompt": "Translate: I came from Japan.",
+      "options": [
+        "にほんは きました。",
+        "にほんから きました。",
+        "にほんじん なんですか。",
+        "どこ にほんですか。"
+      ],
+      "correct": "にほんから きました。",
+      "explanation": "Place + から + きました is the pattern."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

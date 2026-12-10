@@ -1,0 +1,530 @@
+{
+  "id": "japanese-n1-unit-3-whatever",
+  "slug": "n1-unit-3-whatever",
+  "unit": "Japanese N1 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Whatever They Say",
+  "title_jp": "〜ようが・〜ようと",
+  "objectives": [
+    "I can say something holds whatever happens.",
+    "Say \"whatever, even if\" with V-volitional + が / と",
+    "Say \"whether or not\" with 〜ようが〜まいが",
+    "Talk about parties, criticism, reputation, the constitution, laws, conditions and duty"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>政党<rt>せいとう</rt></ruby>",
+      "",
+      "political party"
+    ],
+    [
+      "<ruby>批判<rt>ひはん</rt></ruby>",
+      "",
+      "criticism (+ する)"
+    ],
+    [
+      "<ruby>評判<rt>ひょうばん</rt></ruby>",
+      "",
+      "reputation"
+    ],
+    [
+      "<ruby>評論<rt>ひょうろん</rt></ruby>",
+      "",
+      "review, criticism"
+    ],
+    [
+      "<ruby>憲法<rt>けんぽう</rt></ruby>",
+      "",
+      "constitution"
+    ],
+    [
+      "<ruby>法律<rt>ほうりつ</rt></ruby>",
+      "",
+      "law"
+    ],
+    [
+      "<ruby>条件<rt>じょうけん</rt></ruby>",
+      "",
+      "condition"
+    ],
+    [
+      "<ruby>宣伝<rt>せんでん</rt></ruby>",
+      "",
+      "advertising (+ する)"
+    ],
+    [
+      "<ruby>義務<rt>ぎむ</rt></ruby>",
+      "",
+      "duty, obligation"
+    ],
+    [
+      "〜ようが / 〜ようと",
+      "",
+      "whatever, even if"
+    ],
+    [
+      "〜ようが〜まいが",
+      "",
+      "whether or not"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "政党",
+      "word_reading": "せいとう"
+    },
+    {
+      "word_japanese": "批判",
+      "word_reading": "ひはん"
+    },
+    {
+      "word_japanese": "評判",
+      "word_reading": "ひょうばん"
+    },
+    {
+      "word_japanese": "評論",
+      "word_reading": "ひょうろん"
+    },
+    {
+      "word_japanese": "憲法",
+      "word_reading": "けんぽう"
+    },
+    {
+      "word_japanese": "法律",
+      "word_reading": "ほうりつ"
+    },
+    {
+      "word_japanese": "条件",
+      "word_reading": "じょうけん"
+    },
+    {
+      "word_japanese": "宣伝",
+      "word_reading": "せんでん"
+    },
+    {
+      "word_japanese": "義務",
+      "word_reading": "ぎむ"
+    }
+  ],
+  "concept": {
+    "title": "Whatever happens",
+    "text": "V-volitional (〜よう / 〜おう) + が or と says that whatever happens, the result is the same:\nだれが<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>おうが、<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>道<rt>みち</rt></ruby>を<ruby>行<rt>い</rt></ruby>く。 Whatever anyone says, I'll go my own way.\nWith adjectives: <ruby>高<rt>たか</rt></ruby>かろうが, <ruby>便利<rt>べんり</rt></ruby>だろうが.\n\nV-volitional + が + V-る + まいが says \"whether or not\":\n<ruby>行<rt>い</rt></ruby>こうが<ruby>行<rt>い</rt></ruby>くまいが、あなたの<ruby>自由<rt>じゆう</rt></ruby>だ。 Whether you go or not is up to you.",
+    "examples": [
+      "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ろうと、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>われる。",
+      "<ruby>批判<rt>ひはん</rt></ruby>されようが、やめるつもりはない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Whatever, even if: 〜ようが / 〜ようと",
+      "pattern": "V-volitional / い-adj かろう / N・な-adj だろう + が / と",
+      "explanation": "The second part doesn't change, whatever happens.",
+      "examples": [
+        {
+          "japanese": "だれが<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>おうが、<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>道<rt>みち</rt></ruby>を<ruby>行<rt>い</rt></ruby>く。",
+          "romaji": "",
+          "meaning": "Whatever anyone says, I'll go my own way."
+        },
+        {
+          "japanese": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ろうと、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>われる。",
+          "romaji": "",
+          "meaning": "The match will go ahead even if it rains."
+        },
+        {
+          "japanese": "<ruby>批判<rt>ひはん</rt></ruby>されようが、やめるつもりはない。",
+          "romaji": "",
+          "meaning": "Even if I'm criticised, I have no intention of stopping."
+        },
+        {
+          "japanese": "どんなに<ruby>高<rt>たか</rt></ruby>かろうが、この<ruby>絵<rt>え</rt></ruby>は<ruby>買<rt>か</rt></ruby>うかちがある。",
+          "romaji": "",
+          "meaning": "However expensive it is, this painting is worth buying."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Whether or not: 〜ようが〜まいが",
+      "pattern": "V-volitional + が + V-る + まいが",
+      "explanation": "Either way, it makes no difference.",
+      "examples": [
+        {
+          "japanese": "<ruby>行<rt>い</rt></ruby>こうが<ruby>行<rt>い</rt></ruby>くまいが、あなたの<ruby>自由<rt>じゆう</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "Whether you go or not is up to you."
+        },
+        {
+          "japanese": "<ruby>信<rt>しん</rt></ruby>じようが<ruby>信<rt>しん</rt></ruby>じまいが、これは<ruby>本当<rt>ほんとう</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "Believe it or not, this is a true story."
+        },
+        {
+          "japanese": "<ruby>参加<rt>さんか</rt></ruby>しようがしまいが、<ruby>会費<rt>かいひ</rt></ruby>は<ruby>払<rt>はら</rt></ruby>わなければならない。",
+          "romaji": "",
+          "meaning": "Whether you take part or not, you must pay the fee."
+        },
+        {
+          "japanese": "<ruby>評判<rt>ひょうばん</rt></ruby>が<ruby>良<rt>よ</rt></ruby>かろうが<ruby>悪<rt>わる</rt></ruby>かろうが、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>試<rt>ため</rt></ruby>してみたい。",
+          "romaji": "",
+          "meaning": "Good reputation or bad, I want to try it myself."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "その<ruby>政策<rt>せいさく</rt></ruby>は<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>に<ruby>批判<rt>ひはん</rt></ruby>された。",
+      "That policy was criticised by many people."
+    ],
+    [
+      "このレストランは<ruby>評判<rt>ひょうばん</rt></ruby>がいい。",
+      "This restaurant has a good reputation."
+    ],
+    [
+      "<ruby>憲法<rt>けんぽう</rt></ruby>は<ruby>国<rt>くに</rt></ruby>の<ruby>一番<rt>いちばん</rt></ruby><ruby>大切<rt>たいせつ</rt></ruby>な<ruby>法律<rt>ほうりつ</rt></ruby>だ。",
+      "The constitution is the country's most important law."
+    ],
+    [
+      "<ruby>子<rt>こ</rt></ruby>どもに<ruby>教育<rt>きょういく</rt></ruby>を<ruby>受<rt>う</rt></ruby>けさせるのは、<ruby>親<rt>おや</rt></ruby>の<ruby>義務<rt>ぎむ</rt></ruby>だ。",
+      "It is parents' duty to have their children educated."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>辞<rt>や</rt></ruby>めるの？",
+      "ゆき",
+      "うん。だれに<ruby>反対<rt>はんたい</rt></ruby>されようが、もう<ruby>決<rt>き</rt></ruby>めたんだ。"
+    ],
+    [
+      "アナ",
+      "<ruby>明日<rt>あした</rt></ruby>のマラソン、<ruby>雨<rt>あめ</rt></ruby>でもありますか。",
+      "たなか",
+      "ええ、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ろうと、<ruby>行<rt>おこな</rt></ruby>われるそうです。"
+    ],
+    [
+      "マイ",
+      "あの<ruby>店<rt>みせ</rt></ruby>、テレビで<ruby>宣伝<rt>せんでん</rt></ruby>してるね。",
+      "リー",
+      "<ruby>宣伝<rt>せんでん</rt></ruby>しようがしまいが、おいしければ<ruby>客<rt>きゃく</rt></ruby>は<ruby>来<rt>く</rt></ruby>るよ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "党",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "なかま",
+        "むら"
+      ],
+      "meaning_en": "party (political)",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "政党",
+          "reading": "せいとう",
+          "en": "political party"
+        },
+        {
+          "word": "野党",
+          "reading": "やとう",
+          "en": "opposition"
+        }
+      ],
+      "mnemonic": "People gathered under one roof, still (尚) together."
+    },
+    {
+      "char": "批",
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "criticise",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "批判",
+          "reading": "ひはん",
+          "en": "criticism"
+        },
+        {
+          "word": "批評",
+          "reading": "ひひょう",
+          "en": "critique"
+        }
+      ],
+      "mnemonic": "A hand (扌) comparing (比) things."
+    },
+    {
+      "char": "評",
+      "onyomi": [
+        "ヒョウ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "evaluate",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "評判",
+          "reading": "ひょうばん",
+          "en": "reputation"
+        },
+        {
+          "word": "評論",
+          "reading": "ひょうろん",
+          "en": "review"
+        }
+      ],
+      "mnemonic": "Words (言) that weigh things evenly (平)."
+    },
+    {
+      "char": "憲",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [],
+      "meaning_en": "constitution",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "憲法",
+          "reading": "けんぽう",
+          "en": "constitution"
+        },
+        {
+          "word": "改憲",
+          "reading": "かいけん",
+          "en": "constitutional reform"
+        }
+      ],
+      "mnemonic": "Eyes (目) and heart (心) under a roof of law."
+    },
+    {
+      "char": "律",
+      "onyomi": [
+        "リツ",
+        "リチ",
+        "レツ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "law, rhythm",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "法律",
+          "reading": "ほうりつ",
+          "en": "law"
+        },
+        {
+          "word": "規律",
+          "reading": "きりつ",
+          "en": "discipline"
+        }
+      ],
+      "mnemonic": "Walking (彳) by the rule of the brush (聿)."
+    },
+    {
+      "char": "条",
+      "onyomi": [
+        "ジョウ",
+        "チョウ",
+        "デキ"
+      ],
+      "kunyomi": [
+        "えだ",
+        "すじ"
+      ],
+      "meaning_en": "article, clause",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "条件",
+          "reading": "じょうけん",
+          "en": "condition"
+        },
+        {
+          "word": "条約",
+          "reading": "じょうやく",
+          "en": "treaty"
+        }
+      ],
+      "mnemonic": "A branch (木) divided into lines."
+    },
+    {
+      "char": "宣",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "のたま.う"
+      ],
+      "meaning_en": "announce",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "宣伝",
+          "reading": "せんでん",
+          "en": "advertising"
+        },
+        {
+          "word": "宣言",
+          "reading": "せんげん",
+          "en": "declaration"
+        }
+      ],
+      "mnemonic": "Calling out under a roof (宀) across the land."
+    },
+    {
+      "char": "義",
+      "onyomi": [
+        "ギ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "righteousness, duty",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "義務",
+          "reading": "ぎむ",
+          "en": "duty"
+        },
+        {
+          "word": "正義",
+          "reading": "せいぎ",
+          "en": "justice"
+        }
+      ],
+      "mnemonic": "A sheep (羊) offered by me (我): doing right."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: だれが<ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>お＿＿、<ruby>私<rt>わたし</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>道<rt>みち</rt></ruby>を<ruby>行<rt>い</rt></ruby>く。",
+      "options": [
+        "うが",
+        "うにも",
+        "うとも<ruby>思<rt>おも</rt></ruby>わず",
+        "うなら"
+      ],
+      "correct": "うが",
+      "explanation": "Whatever: 〜ようが."
+    },
+    {
+      "prompt": "Complete: <ruby>行<rt>い</rt></ruby>こうが<ruby>行<rt>い</rt></ruby>く＿＿、あなたの<ruby>自由<rt>じゆう</rt></ruby>だ。",
+      "options": [
+        "ないが",
+        "まいが",
+        "ようが",
+        "まいに"
+      ],
+      "correct": "まいが",
+      "explanation": "Whether or not: 〜ようが〜まいが."
+    },
+    {
+      "prompt": "What is the ようが form of <ruby>高<rt>たか</rt></ruby>い?",
+      "options": [
+        "<ruby>高<rt>たか</rt></ruby>いようが",
+        "<ruby>高<rt>たか</rt></ruby>くようが",
+        "<ruby>高<rt>たか</rt></ruby>かろうが",
+        "<ruby>高<rt>たか</rt></ruby>いだろうが"
+      ],
+      "correct": "<ruby>高<rt>たか</rt></ruby>かろうが",
+      "explanation": "い-adj: 〜かろうが."
+    },
+    {
+      "prompt": "Which word means \"reputation\"?",
+      "options": [
+        "<ruby>批判<rt>ひはん</rt></ruby>",
+        "<ruby>評論<rt>ひょうろん</rt></ruby>",
+        "<ruby>宣伝<rt>せんでん</rt></ruby>",
+        "<ruby>評判<rt>ひょうばん</rt></ruby>"
+      ],
+      "correct": "<ruby>評判<rt>ひょうばん</rt></ruby>",
+      "explanation": "<ruby>評判<rt>ひょうばん</rt></ruby>: reputation."
+    },
+    {
+      "prompt": "How is 憲法⁠ read?",
+      "options": [
+        "けんぽう",
+        "けんほう",
+        "けほう",
+        "げんぽう"
+      ],
+      "correct": "けんぽう",
+      "explanation": "憲法⁠ is read けんぽう."
+    },
+    {
+      "prompt": "Review (lesson 3): complete <ruby>使<rt>つか</rt></ruby>ってみない＿＿、<ruby>分<rt>わ</rt></ruby>からない。",
+      "options": [
+        "ようが",
+        "ことには",
+        "まいが",
+        "なしに"
+      ],
+      "correct": "ことには",
+      "explanation": "Not until: ないことには."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>信<rt>しん</rt></ruby>じようが<ruby>信<rt>しん</rt></ruby>じまいが、これは<ruby>本当<rt>ほんとう</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>だ。",
+      "options": [
+        "Nobody believes this story.",
+        "You must believe this story.",
+        "Believe it or not, this is true.",
+        "This story is made up."
+      ],
+      "correct": "Believe it or not, this is true.",
+      "explanation": "ようが〜まいが: whether or not."
+    },
+    {
+      "prompt": "Which word means \"duty\"?",
+      "options": [
+        "<ruby>条件<rt>じょうけん</rt></ruby>",
+        "<ruby>法律<rt>ほうりつ</rt></ruby>",
+        "<ruby>政党<rt>せいとう</rt></ruby>",
+        "<ruby>義務<rt>ぎむ</rt></ruby>"
+      ],
+      "correct": "<ruby>義務<rt>ぎむ</rt></ruby>",
+      "explanation": "<ruby>義務<rt>ぎむ</rt></ruby>: duty."
+    },
+    {
+      "prompt": "Read: <ruby>批判<rt>ひはん</rt></ruby>されようが、やめるつもりはない。",
+      "options": [
+        "Even if criticised, I won't stop.",
+        "I'll stop if anyone criticises me.",
+        "I criticised someone.",
+        "Nobody criticised me."
+      ],
+      "correct": "Even if criticised, I won't stop.",
+      "explanation": "ようが: even if."
+    },
+    {
+      "prompt": "Read: このレストランは<ruby>評判<rt>ひょうばん</rt></ruby>がいい。",
+      "options": [
+        "This restaurant is cheap.",
+        "This restaurant has a good reputation.",
+        "This restaurant is new.",
+        "This restaurant has bad reviews."
+      ],
+      "correct": "This restaurant has a good reputation.",
+      "explanation": "<ruby>評判<rt>ひょうばん</rt></ruby>: reputation."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-3-unless"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

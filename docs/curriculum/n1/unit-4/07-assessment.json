@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n1-unit-4-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "to-atte",
+      "prompt": "Complete: <ruby>連休<rt>れんきゅう</rt></ruby>と＿＿、<ruby>駅<rt>えき</rt></ruby>は<ruby>人<rt>ひと</rt></ruby>で<ruby>混<rt>こ</rt></ruby>み<ruby>合<rt>あ</rt></ruby>っていた。",
+      "options": [
+        "あれば",
+        "あって",
+        "あっては",
+        "いえば"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because it is: とあって."
+    },
+    {
+      "id": "to-atte-second",
+      "prompt": "Which second part fits とあって?",
+      "options": [
+        "<ruby>列<rt>れつ</rt></ruby>にならんでください。",
+        "<ruby>列<rt>れつ</rt></ruby>にならびたい。",
+        "<ruby>列<rt>れつ</rt></ruby>にならぼう。",
+        "<ruby>長<rt>なが</rt></ruby>い<ruby>列<rt>れつ</rt></ruby>ができた。"
+      ],
+      "correctIndex": 3,
+      "explanation": "とあって is followed by an observed fact, not a request or wish."
+    },
+    {
+      "id": "yue-ni",
+      "prompt": "Complete: <ruby>資源<rt>しげん</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない＿＿、この<ruby>国<rt>くに</rt></ruby>は<ruby>輸入<rt>ゆにゅう</rt></ruby>に<ruby>頼<rt>たよ</rt></ruby>っている。",
+      "options": [
+        "ゆえに",
+        "とあれば",
+        "ないことには",
+        "ものとする"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because (formal): ゆえに."
+    },
+    {
+      "id": "ga-yue-ni",
+      "prompt": "Complete: <ruby>自由<rt>じゆう</rt></ruby>である＿＿ゆえに、<ruby>責任<rt>せきにん</rt></ruby>も<ruby>大<rt>おお</rt></ruby>きい。",
+      "options": [
+        "を",
+        "で",
+        "が",
+        "に"
+      ],
+      "correctIndex": 2,
+      "explanation": "である + がゆえに."
+    },
+    {
+      "id": "sore-yue",
+      "prompt": "Which word starts a sentence meaning \"therefore\"?",
+      "options": [
+        "それとも",
+        "それなのに",
+        "それでも",
+        "それゆえ"
+      ],
+      "correctIndex": 3,
+      "explanation": "それゆえ: therefore."
+    },
+    {
+      "id": "ba-koso",
+      "prompt": "Complete: あなたのことを<ruby>思<rt>おも</rt></ruby>え＿＿、<ruby>厳<rt>きび</rt></ruby>しく<ruby>言<rt>い</rt></ruby>うのです。",
+      "options": [
+        "ゆえに",
+        "ばこそ",
+        "とあって",
+        "ことには"
+      ],
+      "correctIndex": 1,
+      "explanation": "Precisely because: ばこそ."
+    },
+    {
+      "id": "de-areba-koso",
+      "prompt": "What is the ばこそ form of <ruby>健康<rt>けんこう</rt></ruby>だ?",
+      "options": [
+        "<ruby>健康<rt>けんこう</rt></ruby>であればこそ",
+        "<ruby>健康<rt>けんこう</rt></ruby>ならばこそ",
+        "<ruby>健康<rt>けんこう</rt></ruby>だればこそ",
+        "<ruby>健康<rt>けんこう</rt></ruby>でばこそ"
+      ],
+      "correctIndex": 0,
+      "explanation": "N / な-adj + であればこそ."
+    },
+    {
+      "id": "temae",
+      "prompt": "Complete: やると<ruby>言<rt>い</rt></ruby>った＿＿、<ruby>途中<rt>とちゅう</rt></ruby>でやめるわけにはいかない。",
+      "options": [
+        "ばこそ",
+        "ゆえ",
+        "てまえ",
+        "とあって"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since I said: <ruby>手前<rt>てまえ</rt></ruby>."
+    },
+    {
+      "id": "temae-read",
+      "prompt": "Read: <ruby>班長<rt>はんちょう</rt></ruby>である<ruby>手前<rt>てまえ</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>に<ruby>来<rt>こ</rt></ruby>なければならない。",
+      "options": [
+        "The team leader arrives last.",
+        "As team leader, I have to arrive first.",
+        "I don't want to be team leader.",
+        "Anyone can arrive first."
+      ],
+      "correctIndex": 1,
+      "explanation": "<ruby>手前<rt>てまえ</rt></ruby>: given one's position."
+    },
+    {
+      "id": "kakotsukete",
+      "prompt": "Complete: <ruby>出張<rt>しゅっちょう</rt></ruby>に＿＿、<ruby>京都<rt>きょうと</rt></ruby>を<ruby>観光<rt>かんこう</rt></ruby>した。",
+      "options": [
+        "いいことに",
+        "ゆえに",
+        "てまえ",
+        "かこつけて"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using as an excuse: にかこつけて."
+    },
+    {
+      "id": "ii-koto-ni",
+      "prompt": "Complete: <ruby>先生<rt>せんせい</rt></ruby>がいないのを＿＿、<ruby>生徒<rt>せいと</rt></ruby>たちはさわいだ。",
+      "options": [
+        "かこつけて",
+        "ばこそ",
+        "いいことに",
+        "とあって"
+      ],
+      "correctIndex": 2,
+      "explanation": "Taking advantage of: をいいことに."
+    },
+    {
+      "id": "vocab-mezurashii",
+      "prompt": "Which word means \"rare\"?",
+      "options": [
+        "<ruby>珍<rt>めずら</rt></ruby>しい",
+        "<ruby>神聖<rt>しんせい</rt></ruby>な",
+        "<ruby>大群<rt>たいぐん</rt></ruby>の",
+        "<ruby>宗教<rt>しゅうきょう</rt></ruby>の"
+      ],
+      "correctIndex": 0,
+      "explanation": "<ruby>珍<rt>めずら</rt></ruby>しい: rare."
+    },
+    {
+      "id": "vocab-kakaku",
+      "prompt": "Which word means \"price\"?",
+      "options": [
+        "<ruby>金額<rt>きんがく</rt></ruby>",
+        "<ruby>税金<rt>ぜいきん</rt></ruby>",
+        "<ruby>販売<rt>はんばい</rt></ruby>",
+        "<ruby>価格<rt>かかく</rt></ruby>"
+      ],
+      "correctIndex": 3,
+      "explanation": "<ruby>価格<rt>かかく</rt></ruby>: price."
+    },
+    {
+      "id": "kanji-kokki",
+      "prompt": "How is 国旗⁠ read?",
+      "options": [
+        "こくき",
+        "こっき",
+        "くにはた",
+        "こっきょう"
+      ],
+      "correctIndex": 1,
+      "explanation": "国旗⁠ is read こっき."
+    },
+    {
+      "id": "kanji-kaizen",
+      "prompt": "How is 改善⁠ read?",
+      "options": [
+        "かいせん",
+        "がいぜん",
+        "かいぜん",
+        "かいぜ"
+      ],
+      "correctIndex": 2,
+      "explanation": "改善⁠ is read かいぜん."
+    }
+  ]
+}

@@ -1,0 +1,546 @@
+{
+  "id": "japanese-n1-unit-4-therefore",
+  "slug": "n1-unit-4-therefore",
+  "unit": "Japanese N1 Unit 4",
+  "unit_number": 4,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "Therefore It Is",
+  "title_jp": "〜ゆえ(に)",
+  "objectives": [
+    "I can give a logical reason in formal written style.",
+    "Give a reason with N (の) / plain form + ゆえ(に)",
+    "Link sentences with それゆえ",
+    "Talk about elements, oxygen, systems, differences, secrets, density, sources and reasoning"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>素材<rt>そざい</rt></ruby>",
+      "",
+      "material"
+    ],
+    [
+      "<ruby>要素<rt>ようそ</rt></ruby>",
+      "",
+      "element, factor"
+    ],
+    [
+      "<ruby>酸素<rt>さんそ</rt></ruby>",
+      "",
+      "oxygen"
+    ],
+    [
+      "<ruby>酸<rt>す</rt></ruby>っぱい",
+      "",
+      "sour"
+    ],
+    [
+      "<ruby>体系<rt>たいけい</rt></ruby>",
+      "",
+      "system"
+    ],
+    [
+      "<ruby>異<rt>こと</rt></ruby>なる",
+      "",
+      "to differ"
+    ],
+    [
+      "<ruby>異常<rt>いじょう</rt></ruby>",
+      "",
+      "abnormal(ity)"
+    ],
+    [
+      "<ruby>秘密<rt>ひみつ</rt></ruby>",
+      "",
+      "secret"
+    ],
+    [
+      "<ruby>資源<rt>しげん</rt></ruby>",
+      "",
+      "resources"
+    ],
+    [
+      "<ruby>推測<rt>すいそく</rt></ruby>",
+      "",
+      "guess, inference (+ する)"
+    ],
+    [
+      "〜ゆえ(に)",
+      "",
+      "because, therefore"
+    ],
+    [
+      "それゆえ",
+      "",
+      "therefore"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "素材",
+      "word_reading": "そざい"
+    },
+    {
+      "word_japanese": "要素",
+      "word_reading": "ようそ"
+    },
+    {
+      "word_japanese": "酸素",
+      "word_reading": "さんそ"
+    },
+    {
+      "word_japanese": "酸っぱい",
+      "word_reading": "すっぱい"
+    },
+    {
+      "word_japanese": "体系",
+      "word_reading": "たいけい"
+    },
+    {
+      "word_japanese": "異なる",
+      "word_reading": "ことなる"
+    },
+    {
+      "word_japanese": "異常",
+      "word_reading": "いじょう"
+    },
+    {
+      "word_japanese": "秘密",
+      "word_reading": "ひみつ"
+    },
+    {
+      "word_japanese": "資源",
+      "word_reading": "しげん"
+    },
+    {
+      "word_japanese": "推測",
+      "word_reading": "すいそく"
+    }
+  ],
+  "concept": {
+    "title": "Because, in writing",
+    "text": "ゆえ is an old, formal word for \"reason\":\nN (の) / plain form + ゆえ(に) means \"because\":\n<ruby>資源<rt>しげん</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ないゆえに、この<ruby>国<rt>くに</rt></ruby>は<ruby>輸入<rt>ゆにゅう</rt></ruby>に<ruby>頼<rt>たよ</rt></ruby>っている。 Because it has few resources, this country depends on imports.\nWith な-adjectives and nouns, である or の comes first: <ruby>若<rt>わか</rt></ruby>さゆえ, <ruby>自由<rt>じゆう</rt></ruby>であるがゆえに.\n\nそれゆえ at the start of a sentence means \"therefore\".",
+    "examples": [
+      "<ruby>若<rt>わか</rt></ruby>さゆえの<ruby>失敗<rt>しっぱい</rt></ruby>だった。",
+      "<ruby>水<rt>みず</rt></ruby>がなければ<ruby>生物<rt>せいぶつ</rt></ruby>は<ruby>生<rt>い</rt></ruby>きられない。それゆえ、<ruby>水<rt>みず</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>だ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Because: 〜ゆえ(に)",
+      "pattern": "N (の) / plain form + (が) ゆえ(に)",
+      "explanation": "A formal written reason.",
+      "examples": [
+        {
+          "japanese": "<ruby>資源<rt>しげん</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ないゆえに、この<ruby>国<rt>くに</rt></ruby>は<ruby>輸入<rt>ゆにゅう</rt></ruby>に<ruby>頼<rt>たよ</rt></ruby>っている。",
+          "romaji": "",
+          "meaning": "Because it has few resources, this country depends on imports."
+        },
+        {
+          "japanese": "<ruby>若<rt>わか</rt></ruby>さゆえの<ruby>失敗<rt>しっぱい</rt></ruby>だった。",
+          "romaji": "",
+          "meaning": "It was a mistake born of youth."
+        },
+        {
+          "japanese": "<ruby>自由<rt>じゆう</rt></ruby>であるがゆえに、<ruby>責任<rt>せきにん</rt></ruby>も<ruby>大<rt>おお</rt></ruby>きい。",
+          "romaji": "",
+          "meaning": "Because we are free, our responsibility is also great."
+        },
+        {
+          "japanese": "<ruby>文化<rt>ぶんか</rt></ruby>が<ruby>異<rt>こと</rt></ruby>なるゆえに、<ruby>誤解<rt>ごかい</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれることもある。",
+          "romaji": "",
+          "meaning": "Because cultures differ, misunderstandings sometimes arise."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Therefore: それゆえ",
+      "pattern": "Sentence. それゆえ、sentence.",
+      "explanation": "Links a reason and its conclusion in essays and reports.",
+      "examples": [
+        {
+          "japanese": "<ruby>水<rt>みず</rt></ruby>がなければ<ruby>生物<rt>せいぶつ</rt></ruby>は<ruby>生<rt>い</rt></ruby>きられない。それゆえ、<ruby>水<rt>みず</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+          "romaji": "",
+          "meaning": "Living things cannot live without water. Therefore, water is precious."
+        },
+        {
+          "japanese": "<ruby>酸素<rt>さんそ</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない。それゆえ、<ruby>高<rt>たか</rt></ruby>い<ruby>山<rt>やま</rt></ruby>では<ruby>息<rt>いき</rt></ruby>が<ruby>苦<rt>くる</rt></ruby>しくなる。",
+          "romaji": "",
+          "meaning": "There is little oxygen. Therefore, breathing is hard on high mountains."
+        },
+        {
+          "japanese": "データに<ruby>異常<rt>いじょう</rt></ruby>が<ruby>見<rt>み</rt></ruby>られた。それゆえ、<ruby>調査<rt>ちょうさ</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける。",
+          "romaji": "",
+          "meaning": "An abnormality was found in the data. Therefore, the investigation continues."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>はだれより<ruby>努力<rt>どりょく</rt></ruby>した。それゆえ、<ruby>成功<rt>せいこう</rt></ruby>したのだ。",
+          "romaji": "",
+          "meaning": "He worked harder than anyone. That is why he succeeded."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "このかばんは、<ruby>自然<rt>しぜん</rt></ruby>の<ruby>素材<rt>そざい</rt></ruby>で<ruby>作<rt>つく</rt></ruby>られている。",
+      "This bag is made from natural materials."
+    ],
+    [
+      "<ruby>成功<rt>せいこう</rt></ruby>にはいくつかの<ruby>要素<rt>ようそ</rt></ruby>がある。",
+      "There are several factors in success."
+    ],
+    [
+      "この<ruby>話<rt>はなし</rt></ruby>は<ruby>二人<rt>ふたり</rt></ruby>だけの<ruby>秘密<rt>ひみつ</rt></ruby>だよ。",
+      "This is a secret between the two of us."
+    ],
+    [
+      "<ruby>犯人<rt>はんにん</rt></ruby>の<ruby>年齢<rt>ねんれい</rt></ruby>は、<ruby>三十代<rt>さんじゅうだい</rt></ruby>と<ruby>推測<rt>すいそく</rt></ruby>される。",
+      "The culprit is estimated to be in their thirties."
+    ]
+  ],
+  "dialogue": [
+    [
+      "<ruby>学生<rt>がくせい</rt></ruby>",
+      "<ruby>先生<rt>せんせい</rt></ruby>、この<ruby>文<rt>ぶん</rt></ruby>の「ゆえに」は<ruby>何<rt>なん</rt></ruby>ですか。",
+      "<ruby>先生<rt>せんせい</rt></ruby>",
+      "「だから」の<ruby>意味<rt>いみ</rt></ruby>ですが、<ruby>書<rt>か</rt></ruby>き<ruby>言葉<rt>ことば</rt></ruby>で<ruby>使<rt>つか</rt></ruby>います。"
+    ],
+    [
+      "けん",
+      "このレモン、すごく<ruby>酸<rt>す</rt></ruby>っぱい！",
+      "ゆき",
+      "しんせんであるがゆえだね。"
+    ],
+    [
+      "アナ",
+      "その<ruby>計画<rt>けいかく</rt></ruby>、どうしてみんなに<ruby>話<rt>はな</rt></ruby>さないんですか。",
+      "たなか",
+      "まだ<ruby>秘密<rt>ひみつ</rt></ruby>なんです。<ruby>決<rt>き</rt></ruby>まったら<ruby>発表<rt>はっぴょう</rt></ruby>します。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "素",
+      "onyomi": [
+        "ソ",
+        "ス"
+      ],
+      "kunyomi": [
+        "もと"
+      ],
+      "meaning_en": "element; plain",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "素材",
+          "reading": "そざい",
+          "en": "material"
+        },
+        {
+          "word": "要素",
+          "reading": "ようそ",
+          "en": "element"
+        }
+      ],
+      "mnemonic": "Plain white threads (糸) hanging down."
+    },
+    {
+      "char": "酸",
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "す.い"
+      ],
+      "meaning_en": "acid; sour",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "酸素",
+          "reading": "さんそ",
+          "en": "oxygen"
+        },
+        {
+          "word": "酸っぱい",
+          "reading": "すっぱい",
+          "en": "sour"
+        }
+      ],
+      "mnemonic": "A wine jar (酉) that has gone sour."
+    },
+    {
+      "char": "系",
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "system, lineage",
+      "stroke_count": 7,
+      "example_words": [
+        {
+          "word": "体系",
+          "reading": "たいけい",
+          "en": "system"
+        },
+        {
+          "word": "文系",
+          "reading": "ぶんけい",
+          "en": "humanities"
+        }
+      ],
+      "mnemonic": "Threads (糸) hanging in a line."
+    },
+    {
+      "char": "異",
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [
+        "こと",
+        "こと.なる",
+        "け"
+      ],
+      "meaning_en": "different",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "異なる",
+          "reading": "ことなる",
+          "en": "to differ"
+        },
+        {
+          "word": "異常",
+          "reading": "いじょう",
+          "en": "abnormality"
+        }
+      ],
+      "mnemonic": "A field (田) with a strange figure standing in it."
+    },
+    {
+      "char": "秘",
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "ひ.める",
+        "ひそ.か",
+        "かく.す"
+      ],
+      "meaning_en": "secret",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "秘密",
+          "reading": "ひみつ",
+          "en": "secret"
+        },
+        {
+          "word": "神秘",
+          "reading": "しんぴ",
+          "en": "mystery"
+        }
+      ],
+      "mnemonic": "Grain (禾) kept quietly behind a heart (必)."
+    },
+    {
+      "char": "密",
+      "onyomi": [
+        "ミツ"
+      ],
+      "kunyomi": [
+        "ひそ.か"
+      ],
+      "meaning_en": "dense; secret",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "秘密",
+          "reading": "ひみつ",
+          "en": "secret"
+        },
+        {
+          "word": "密度",
+          "reading": "みつど",
+          "en": "density"
+        }
+      ],
+      "mnemonic": "Mountains (山) close under a roof (宀)."
+    },
+    {
+      "char": "源",
+      "onyomi": [
+        "ゲン"
+      ],
+      "kunyomi": [
+        "みなもと"
+      ],
+      "meaning_en": "source",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "資源",
+          "reading": "しげん",
+          "en": "resources"
+        },
+        {
+          "word": "電源",
+          "reading": "でんげん",
+          "en": "power source"
+        }
+      ],
+      "mnemonic": "Water (氵) from a spring (原)."
+    },
+    {
+      "char": "推",
+      "onyomi": [
+        "スイ"
+      ],
+      "kunyomi": [
+        "お.す"
+      ],
+      "meaning_en": "infer; push",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "推測",
+          "reading": "すいそく",
+          "en": "inference"
+        },
+        {
+          "word": "推理",
+          "reading": "すいり",
+          "en": "reasoning"
+        }
+      ],
+      "mnemonic": "A hand (扌) pushing a bird (隹) forward."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>資源<rt>しげん</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない＿＿、この<ruby>国<rt>くに</rt></ruby>は<ruby>輸入<rt>ゆにゅう</rt></ruby>に<ruby>頼<rt>たよ</rt></ruby>っている。",
+      "options": [
+        "とあれば",
+        "ないことには",
+        "ゆえに",
+        "ものとする"
+      ],
+      "correct": "ゆえに",
+      "explanation": "Because (formal): ゆえに."
+    },
+    {
+      "prompt": "Complete: <ruby>自由<rt>じゆう</rt></ruby>である＿＿ゆえに、<ruby>責任<rt>せきにん</rt></ruby>も<ruby>大<rt>おお</rt></ruby>きい。",
+      "options": [
+        "を",
+        "で",
+        "に",
+        "が"
+      ],
+      "correct": "が",
+      "explanation": "である + がゆえに."
+    },
+    {
+      "prompt": "Which word starts a sentence meaning \"therefore\"?",
+      "options": [
+        "それゆえ",
+        "それとも",
+        "それなのに",
+        "それでも"
+      ],
+      "correct": "それゆえ",
+      "explanation": "それゆえ: therefore."
+    },
+    {
+      "prompt": "Which word means \"oxygen\"?",
+      "options": [
+        "<ruby>要素<rt>ようそ</rt></ruby>",
+        "<ruby>酸素<rt>さんそ</rt></ruby>",
+        "<ruby>素材<rt>そざい</rt></ruby>",
+        "<ruby>資源<rt>しげん</rt></ruby>"
+      ],
+      "correct": "<ruby>酸素<rt>さんそ</rt></ruby>",
+      "explanation": "<ruby>酸素<rt>さんそ</rt></ruby>: oxygen."
+    },
+    {
+      "prompt": "How is 秘密⁠ read?",
+      "options": [
+        "ひみ",
+        "ひつみ",
+        "ひみつ",
+        "びみつ"
+      ],
+      "correct": "ひみつ",
+      "explanation": "秘密⁠ is read ひみつ."
+    },
+    {
+      "prompt": "Review (lesson 1): complete <ruby>連休<rt>れんきゅう</rt></ruby>と＿＿、<ruby>駅<rt>えき</rt></ruby>は<ruby>混<rt>こ</rt></ruby>んでいた。",
+      "options": [
+        "ゆえ",
+        "あれば",
+        "あっては",
+        "あって"
+      ],
+      "correct": "あって",
+      "explanation": "Because it is: とあって."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>若<rt>わか</rt></ruby>さゆえの<ruby>失敗<rt>しっぱい</rt></ruby>だった。",
+      "options": [
+        "It was a mistake caused by youth.",
+        "Young people never make mistakes.",
+        "The mistake made him look young.",
+        "It was an old person's mistake."
+      ],
+      "correct": "It was a mistake caused by youth.",
+      "explanation": "ゆえ: because of."
+    },
+    {
+      "prompt": "Which word means \"to differ\"?",
+      "options": [
+        "<ruby>推測<rt>すいそく</rt></ruby>する",
+        "<ruby>異<rt>こと</rt></ruby>なる",
+        "<ruby>祈<rt>いの</rt></ruby>る",
+        "<ruby>生<rt>う</rt></ruby>まれる"
+      ],
+      "correct": "<ruby>異<rt>こと</rt></ruby>なる",
+      "explanation": "<ruby>異<rt>こと</rt></ruby>なる: to differ."
+    },
+    {
+      "prompt": "Read: データに<ruby>異常<rt>いじょう</rt></ruby>が<ruby>見<rt>み</rt></ruby>られた。それゆえ、<ruby>調査<rt>ちょうさ</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける。",
+      "options": [
+        "The data was normal, so the study ended.",
+        "No data was collected.",
+        "An abnormality was found, so the investigation continues.",
+        "The investigation stopped for other reasons."
+      ],
+      "correct": "An abnormality was found, so the investigation continues.",
+      "explanation": "それゆえ: therefore."
+    },
+    {
+      "prompt": "Read: このかばんは、<ruby>自然<rt>しぜん</rt></ruby>の<ruby>素材<rt>そざい</rt></ruby>で<ruby>作<rt>つく</rt></ruby>られている。",
+      "options": [
+        "This bag is made of plastic.",
+        "This bag was made in nature.",
+        "This bag is very expensive.",
+        "This bag is made from natural materials."
+      ],
+      "correct": "This bag is made from natural materials.",
+      "explanation": "<ruby>素材<rt>そざい</rt></ruby>: material."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-4-because-it-is"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

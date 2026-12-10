@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n2-unit-2-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "to-shitara",
+      "prompt": "Complete: いちおくえんある＿＿、<ruby>何<rt>なに</rt></ruby>に<ruby>使<rt>つか</rt></ruby>いますか。",
+      "options": [
+        "かぎり",
+        "としたら",
+        "ところで",
+        "しだい"
+      ],
+      "correctIndex": 1,
+      "explanation": "Supposing: としたら."
+    },
+    {
+      "id": "dato-shitara",
+      "prompt": "Complete: その<ruby>話<rt>はなし</rt></ruby>が<ruby>本当<rt>ほんとう</rt></ruby>＿＿としたら、<ruby>大変<rt>たいへん</rt></ruby>だ。",
+      "options": [
+        "な",
+        "の",
+        "に",
+        "だ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nouns take だ before としたら."
+    },
+    {
+      "id": "kari-ni",
+      "prompt": "What does かりに<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ったとしても、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>われます mean?",
+      "options": [
+        "The match will be held even if it rains.",
+        "The match is cancelled if it rains.",
+        "It rained, so the match was held.",
+        "If it doesn't rain, the match is cancelled."
+      ],
+      "correctIndex": 0,
+      "explanation": "かりに〜としても: even supposing."
+    },
+    {
+      "id": "nai-kagiri",
+      "prompt": "Complete: <ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らない＿＿、<ruby>試合<rt>しあい</rt></ruby>は<ruby>行<rt>おこな</rt></ruby>います。",
+      "options": [
+        "としたら",
+        "ところで",
+        "かぎり",
+        "しだい"
+      ],
+      "correctIndex": 2,
+      "explanation": "Unless: ないかぎり."
+    },
+    {
+      "id": "kagiri-dewa",
+      "prompt": "Complete: <ruby>私<rt>わたし</rt></ruby>が<ruby>知<rt>し</rt></ruby>っている＿＿、<ruby>彼<rt>かれ</rt></ruby>はどくしんだ。",
+      "options": [
+        "としたら",
+        "ところで",
+        "しだいで",
+        "かぎりでは"
+      ],
+      "correctIndex": 3,
+      "explanation": "As far as I know: かぎりでは."
+    },
+    {
+      "id": "tokoro-de",
+      "prompt": "Complete: <ruby>今<rt>いま</rt></ruby>から<ruby>急<rt>いそ</rt></ruby>いだ＿＿、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない。",
+      "options": [
+        "かぎり",
+        "ところで",
+        "しだい",
+        "はじめて"
+      ],
+      "correctIndex": 1,
+      "explanation": "No use even if: たところで."
+    },
+    {
+      "id": "tatte",
+      "prompt": "What is the casual form of <ruby>高<rt>たか</rt></ruby>くても?",
+      "options": [
+        "<ruby>高<rt>たか</rt></ruby>くたって",
+        "<ruby>高<rt>たか</rt></ruby>いたって",
+        "<ruby>高<rt>たか</rt></ruby>くだって",
+        "<ruby>高<rt>たか</rt></ruby>かって"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adjective: 〜くたって."
+    },
+    {
+      "id": "shidai-depends",
+      "prompt": "Which しだい means \"depends on\"?",
+      "options": [
+        "<ruby>分<rt>わ</rt></ruby>かりしだいれんらくする。",
+        "<ruby>着<rt>つ</rt></ruby>きしだい<ruby>電話<rt>でんわ</rt></ruby>する。",
+        "<ruby>結果<rt>けっか</rt></ruby>は<ruby>努力<rt>どりょく</rt></ruby>しだいだ。",
+        "<ruby>決<rt>き</rt></ruby>まりしだい<ruby>知<rt>し</rt></ruby>らせる。"
+      ],
+      "correctIndex": 2,
+      "explanation": "After a noun: depends on."
+    },
+    {
+      "id": "ni-yotte-wa",
+      "prompt": "Read: <ruby>店<rt>みせ</rt></ruby>によっては、<ruby>日曜日<rt>にちようび</rt></ruby>が<ruby>休<rt>やす</rt></ruby>みだ。",
+      "options": [
+        "All shops close on Sundays.",
+        "Some shops close on Sundays.",
+        "No shop closes on Sundays.",
+        "Shops close depending on the weather."
+      ],
+      "correctIndex": 1,
+      "explanation": "によっては: in some cases."
+    },
+    {
+      "id": "te-hajimete",
+      "prompt": "Complete: <ruby>病気<rt>びょうき</rt></ruby>になって＿＿、<ruby>健康<rt>けんこう</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>さが<ruby>分<rt>わ</rt></ruby>かった。",
+      "options": [
+        "ところで",
+        "かぎり",
+        "しだい",
+        "はじめて"
+      ],
+      "correctIndex": 3,
+      "explanation": "Only after: てはじめて."
+    },
+    {
+      "id": "nai-koto-niwa",
+      "prompt": "Complete: <ruby>食<rt>た</rt></ruby>べてみない＿＿、おいしいかどうか<ruby>分<rt>わ</rt></ruby>からない。",
+      "options": [
+        "かぎりでは",
+        "ところで",
+        "ことには",
+        "としたら"
+      ],
+      "correctIndex": 2,
+      "explanation": "Unless … first: ないことには."
+    },
+    {
+      "id": "vocab-shuunyuu",
+      "prompt": "Which word means \"income\"?",
+      "options": [
+        "<ruby>収入<rt>しゅうにゅう</rt></ruby>",
+        "<ruby>支店<rt>してん</rt></ruby>",
+        "<ruby>道具<rt>どうぐ</rt></ruby>",
+        "<ruby>余計<rt>よけい</rt></ruby>"
+      ],
+      "correctIndex": 0,
+      "explanation": "<ruby>収入<rt>しゅうにゅう</rt></ruby>: income."
+    },
+    {
+      "id": "vocab-sonaeru",
+      "prompt": "Read: じしんに<ruby>備<rt>そな</rt></ruby>えて、<ruby>水<rt>みず</rt></ruby>を<ruby>買<rt>か</rt></ruby>っておいた。 Why was water bought?",
+      "options": [
+        "Because there was an earthquake",
+        "To make tea",
+        "Because it was cheap",
+        "To be ready for an earthquake"
+      ],
+      "correctIndex": 3,
+      "explanation": "<ruby>備<rt>そな</rt></ruby>える: to prepare for."
+    },
+    {
+      "id": "kanji-shuukan",
+      "prompt": "How is 習慣⁠ read?",
+      "options": [
+        "しゅかん",
+        "しゅうかん",
+        "しゅうがん",
+        "ならいかん"
+      ],
+      "correctIndex": 1,
+      "explanation": "習慣⁠ is read しゅうかん."
+    },
+    {
+      "id": "kanji-gyouretsu",
+      "prompt": "How is 行列⁠ read?",
+      "options": [
+        "こうれつ",
+        "いきれつ",
+        "ぎょうれつ",
+        "ぎょうれい"
+      ],
+      "correctIndex": 2,
+      "explanation": "行列⁠ is read ぎょうれつ."
+    }
+  ]
+}

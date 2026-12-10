@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n2-unit-8-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "megutte",
+      "prompt": "Complete: <ruby>予算<rt>よさん</rt></ruby>を＿＿、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>長引<rt>ながび</rt></ruby>いた。",
+      "options": [
+        "かけては",
+        "めぐって",
+        "もとより",
+        "<ruby>反<rt>はん</rt></ruby>して"
+      ],
+      "correctIndex": 1,
+      "explanation": "Over (an issue): をめぐって."
+    },
+    {
+      "id": "ni-kakete-wa",
+      "prompt": "Read: <ruby>料理<rt>りょうり</rt></ruby>にかけては、<ruby>母<rt>はは</rt></ruby>に<ruby>勝<rt>か</rt></ruby>てる<ruby>人<rt>ひと</rt></ruby>はいない。",
+      "options": [
+        "My mother can't cook.",
+        "My mother lost a cooking contest.",
+        "Nobody likes my mother's cooking.",
+        "Nobody cooks better than my mother."
+      ],
+      "correctIndex": 3,
+      "explanation": "にかけては: when it comes to."
+    },
+    {
+      "id": "meguru",
+      "prompt": "Which fits いさんを＿＿<ruby>争<rt>あらそ</rt></ruby>い?",
+      "options": [
+        "めぐる",
+        "かけては",
+        "めぐって",
+        "かけての"
+      ],
+      "correctIndex": 0,
+      "explanation": "Before a noun: をめぐる N."
+    },
+    {
+      "id": "watatte",
+      "prompt": "Complete: <ruby>三日間<rt>みっかかん</rt></ruby>に＿＿、<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われた。",
+      "options": [
+        "かけては",
+        "めぐって",
+        "わたって",
+        "<ruby>反<rt>はん</rt></ruby>して"
+      ],
+      "correctIndex": 2,
+      "explanation": "Over a period: にわたって."
+    },
+    {
+      "id": "kara-nikakete",
+      "prompt": "Complete: <ruby>関東<rt>かんとう</rt></ruby>から<ruby>九州<rt>きゅうしゅう</rt></ruby>に＿＿、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る。",
+      "options": [
+        "わたって",
+        "めぐって",
+        "とって",
+        "かけて"
+      ],
+      "correctIndex": 3,
+      "explanation": "From … to: から〜にかけて."
+    },
+    {
+      "id": "kuwaete",
+      "prompt": "Complete: <ruby>雨<rt>あめ</rt></ruby>に＿＿、<ruby>風<rt>かぜ</rt></ruby>も<ruby>強<rt>つよ</rt></ruby>くなった。",
+      "options": [
+        "わたって",
+        "<ruby>加<rt>くわ</rt></ruby>えて",
+        "めぐって",
+        "かけては"
+      ],
+      "correctIndex": 1,
+      "explanation": "In addition to: に<ruby>加<rt>くわ</rt></ruby>えて."
+    },
+    {
+      "id": "ue-ni",
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>なうえに、<ruby>仕事<rt>しごと</rt></ruby>もできる。",
+        "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>なうえに、<ruby>仕事<rt>しごと</rt></ruby>ができない。",
+        "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>のうえに、<ruby>仕事<rt>しごと</rt></ruby>もできる。",
+        "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>うえに、<ruby>仕事<rt>しごと</rt></ruby>もできる。"
+      ],
+      "correctIndex": 0,
+      "explanation": "うえに: both points the same way; な-adj な."
+    },
+    {
+      "id": "kawatte",
+      "prompt": "Complete: <ruby>社長<rt>しゃちょう</rt></ruby>に＿＿、<ruby>私<rt>わたし</rt></ruby>がごあいさつします。",
+      "options": [
+        "<ruby>加<rt>くわ</rt></ruby>えて",
+        "わたって",
+        "<ruby>代<rt>か</rt></ruby>わって",
+        "めぐって"
+      ],
+      "correctIndex": 2,
+      "explanation": "On behalf of: に<ruby>代<rt>か</rt></ruby>わって."
+    },
+    {
+      "id": "kawatte-replace",
+      "prompt": "What does <ruby>手紙<rt>てがみ</rt></ruby>に<ruby>代<rt>か</rt></ruby>わって、メールが<ruby>使<rt>つか</rt></ruby>われる mean?",
+      "options": [
+        "Letters are used instead of email.",
+        "Email is used instead of letters.",
+        "Email is used to change letters.",
+        "Letters and email are both used."
+      ],
+      "correctIndex": 1,
+      "explanation": "に<ruby>代<rt>か</rt></ruby>わって: replacing."
+    },
+    {
+      "id": "daihyou",
+      "prompt": "Complete: <ruby>学生<rt>がくせい</rt></ruby>を＿＿、お<ruby>礼<rt>れい</rt></ruby>を<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます。",
+      "options": [
+        "<ruby>代<rt>か</rt></ruby>わって",
+        "めぐって",
+        "<ruby>加<rt>くわ</rt></ruby>えて",
+        "<ruby>代表<rt>だいひょう</rt></ruby>して"
+      ],
+      "correctIndex": 3,
+      "explanation": "Representing: を<ruby>代表<rt>だいひょう</rt></ruby>して."
+    },
+    {
+      "id": "wo-motte",
+      "prompt": "Complete: <ruby>本日<rt>ほんじつ</rt></ruby>を＿＿<ruby>閉店<rt>へいてん</rt></ruby>いたします。",
+      "options": [
+        "めぐって",
+        "わたって",
+        "もって",
+        "<ruby>代<rt>か</rt></ruby>わって"
+      ],
+      "correctIndex": 2,
+      "explanation": "As of: をもって."
+    },
+    {
+      "id": "ni-saishite",
+      "prompt": "Complete: ご<ruby>利用<rt>りよう</rt></ruby>に＿＿、<ruby>注意<rt>ちゅうい</rt></ruby>をよくお<ruby>読<rt>よ</rt></ruby>みください。",
+      "options": [
+        "<ruby>際<rt>さい</rt></ruby>して",
+        "つき",
+        "<ruby>加<rt>くわ</rt></ruby>えて",
+        "かけては"
+      ],
+      "correctIndex": 0,
+      "explanation": "On the occasion of: に<ruby>際<rt>さい</rt></ruby>して."
+    },
+    {
+      "id": "ni-tsuki",
+      "prompt": "What does お<ruby>一人様<rt>ひとりさま</rt></ruby>につき<ruby>一個<rt>いっこ</rt></ruby> mean?",
+      "options": [
+        "one person only",
+        "one each day",
+        "one person for each item",
+        "one per person"
+      ],
+      "correctIndex": 3,
+      "explanation": "につき: per."
+    },
+    {
+      "id": "vocab-tochuu",
+      "prompt": "Which word means \"on the way\"?",
+      "options": [
+        "<ruby>道路<rt>どうろ</rt></ruby>",
+        "<ruby>途中<rt>とちゅう</rt></ruby>",
+        "<ruby>線路<rt>せんろ</rt></ruby>",
+        "<ruby>航海<rt>こうかい</rt></ruby>"
+      ],
+      "correctIndex": 1,
+      "explanation": "<ruby>途中<rt>とちゅう</rt></ruby>: on the way."
+    },
+    {
+      "id": "kanji-byoudou",
+      "prompt": "How is 平等⁠ read?",
+      "options": [
+        "へいとう",
+        "ひらとう",
+        "びょうどう",
+        "びょうとう"
+      ],
+      "correctIndex": 2,
+      "explanation": "平等⁠ is read びょうどう."
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "id": "japanese-n2-unit-6-risk-of",
+  "slug": "n2-unit-6-risk-of",
+  "unit": "Japanese N2 Unit 6",
+  "unit_number": 6,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "There's a Risk of Fire",
+  "title_jp": "〜おそれが ある・〜かねない",
+  "objectives": [
+    "I can warn that something could cause harm.",
+    "Warn formally with 〜おそれがある",
+    "Say \"could well\" with V-stem + かねない",
+    "Talk about charcoal, oil, lights, burning, light and smoke"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>炭<rt>すみ</rt></ruby>",
+      "",
+      "charcoal"
+    ],
+    [
+      "<ruby>木炭<rt>もくたん</rt></ruby>",
+      "",
+      "charcoal (wood)"
+    ],
+    [
+      "<ruby>油<rt>あぶら</rt></ruby>",
+      "",
+      "oil"
+    ],
+    [
+      "<ruby>油断<rt>ゆだん</rt></ruby>",
+      "",
+      "carelessness (+ する: to let your guard down)"
+    ],
+    [
+      "<ruby>電灯<rt>でんとう</rt></ruby>",
+      "",
+      "electric light"
+    ],
+    [
+      "<ruby>灯油<rt>とうゆ</rt></ruby>",
+      "",
+      "kerosene, paraffin"
+    ],
+    [
+      "<ruby>焼<rt>や</rt></ruby>く",
+      "",
+      "to burn, grill, bake"
+    ],
+    [
+      "<ruby>夕焼<rt>ゆうや</rt></ruby>け",
+      "",
+      "sunset glow"
+    ],
+    [
+      "<ruby>照<rt>て</rt></ruby>らす",
+      "",
+      "to shine on, light up"
+    ],
+    [
+      "<ruby>照明<rt>しょうめい</rt></ruby>",
+      "",
+      "lighting"
+    ],
+    [
+      "<ruby>煙<rt>けむり</rt></ruby>",
+      "",
+      "smoke"
+    ],
+    [
+      "〜おそれがある",
+      "",
+      "there is a risk that"
+    ],
+    [
+      "〜かねない",
+      "",
+      "could well, might"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "炭",
+      "word_reading": "すみ"
+    },
+    {
+      "word_japanese": "木炭",
+      "word_reading": "もくたん"
+    },
+    {
+      "word_japanese": "油",
+      "word_reading": "あぶら"
+    },
+    {
+      "word_japanese": "油断",
+      "word_reading": "ゆだん"
+    },
+    {
+      "word_japanese": "電灯",
+      "word_reading": "でんとう"
+    },
+    {
+      "word_japanese": "灯油",
+      "word_reading": "とうゆ"
+    },
+    {
+      "word_japanese": "焼く",
+      "word_reading": "やく"
+    },
+    {
+      "word_japanese": "夕焼け",
+      "word_reading": "ゆうやけ"
+    },
+    {
+      "word_japanese": "照らす",
+      "word_reading": "てらす"
+    },
+    {
+      "word_japanese": "照明",
+      "word_reading": "しょうめい"
+    },
+    {
+      "word_japanese": "煙",
+      "word_reading": "けむり"
+    }
+  ],
+  "concept": {
+    "title": "Warning of a risk",
+    "text": "N の / V-る + おそれがある is the formal warning of the news and notices:\n<ruby>台風<rt>たいふう</rt></ruby>が<ruby>上陸<rt>じょうりく</rt></ruby>するおそれがある。 The typhoon may make landfall.\n\nV-stem + かねない says something bad could well happen if you're not careful. It's more personal:\nそんな<ruby>運転<rt>うんてん</rt></ruby>をしたら、<ruby>事故<rt>じこ</rt></ruby>を<ruby>起<rt>お</rt></ruby>こしかねない。 Driving like that, you could cause an accident.\n\nBoth are only for bad outcomes. かねない looks negative but means \"might\".",
+    "examples": [
+      "<ruby>火<rt>ひ</rt></ruby>の<ruby>消<rt>け</rt></ruby>し<ruby>忘<rt>わす</rt></ruby>れは、<ruby>火事<rt>かじ</rt></ruby>になるおそれがある。",
+      "<ruby>油断<rt>ゆだん</rt></ruby>すると、けがをしかねない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "There is a risk: 〜おそれがある",
+      "pattern": "N の / V-る + おそれがある",
+      "explanation": "Formal. Weather forecasts, warnings, official notices.",
+      "examples": [
+        {
+          "japanese": "<ruby>台風<rt>たいふう</rt></ruby>が<ruby>上陸<rt>じょうりく</rt></ruby>するおそれがある。",
+          "romaji": "",
+          "meaning": "There is a risk the typhoon will make landfall."
+        },
+        {
+          "japanese": "<ruby>大雨<rt>おおあめ</rt></ruby>のため、<ruby>川<rt>かわ</rt></ruby>があふれるおそれがあります。",
+          "romaji": "",
+          "meaning": "Due to heavy rain, the river may overflow."
+        },
+        {
+          "japanese": "この<ruby>薬<rt>くすり</rt></ruby>は<ruby>眠<rt>ねむ</rt></ruby>くなるおそれがあるので、<ruby>運転<rt>うんてん</rt></ruby>しないでください。",
+          "romaji": "",
+          "meaning": "This medicine may make you drowsy, so do not drive."
+        },
+        {
+          "japanese": "<ruby>明日<rt>あした</rt></ruby>は<ruby>雪<rt>ゆき</rt></ruby>のおそれがある。",
+          "romaji": "",
+          "meaning": "There is a risk of snow tomorrow."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Could well: 〜かねない",
+      "pattern": "V-stem + かねない",
+      "explanation": "A bad result is quite possible. Used to warn or criticise.",
+      "examples": [
+        {
+          "japanese": "そんな<ruby>運転<rt>うんてん</rt></ruby>をしたら、<ruby>事故<rt>じこ</rt></ruby>を<ruby>起<rt>お</rt></ruby>こしかねない。",
+          "romaji": "",
+          "meaning": "Driving like that, you could well cause an accident."
+        },
+        {
+          "japanese": "<ruby>油断<rt>ゆだん</rt></ruby>すると、けがをしかねない。",
+          "romaji": "",
+          "meaning": "If you let your guard down, you could get hurt."
+        },
+        {
+          "japanese": "<ruby>寝<rt>ね</rt></ruby>ないで<ruby>働<rt>はたら</rt></ruby>いていたら、<ruby>病気<rt>びょうき</rt></ruby>になりかねないよ。",
+          "romaji": "",
+          "meaning": "If you work without sleep, you could get ill."
+        },
+        {
+          "japanese": "あの<ruby>人<rt>ひと</rt></ruby>なら、<ruby>約束<rt>やくそく</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れかねない。",
+          "romaji": "",
+          "meaning": "He's just the type to forget a promise."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>週末<rt>しゅうまつ</rt></ruby>、<ruby>炭<rt>すみ</rt></ruby>で<ruby>肉<rt>にく</rt></ruby>を<ruby>焼<rt>や</rt></ruby>いた。",
+      "At the weekend we grilled meat over charcoal."
+    ],
+    [
+      "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>灯油<rt>とうゆ</rt></ruby>のストーブを<ruby>使<rt>つか</rt></ruby>う。",
+      "In winter we use a kerosene heater."
+    ],
+    [
+      "<ruby>夕焼<rt>ゆうや</rt></ruby>けが<ruby>空<rt>そら</rt></ruby>を<ruby>赤<rt>あか</rt></ruby>く<ruby>照<rt>て</rt></ruby>らしている。",
+      "The sunset glow is lighting the sky red."
+    ],
+    [
+      "<ruby>台所<rt>だいどころ</rt></ruby>から<ruby>煙<rt>けむり</rt></ruby>が<ruby>出<rt>で</rt></ruby>ている。",
+      "There's smoke coming from the kitchen."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>天気予報<rt>てんきよほう</rt></ruby>、<ruby>何<rt>なん</rt></ruby>て<ruby>言<rt>い</rt></ruby>ってた？",
+      "ゆき",
+      "<ruby>明日<rt>あした</rt></ruby>は<ruby>大雨<rt>おおあめ</rt></ruby>のおそれがあるって。"
+    ],
+    [
+      "アナ",
+      "このストーブ、<ruby>灯油<rt>とうゆ</rt></ruby>を<ruby>入<rt>い</rt></ruby>れたままでいいですか。",
+      "たなか",
+      "いいえ、<ruby>火事<rt>かじ</rt></ruby>になりかねないから、<ruby>気<rt>き</rt></ruby>をつけてください。"
+    ],
+    [
+      "マイ",
+      "<ruby>油<rt>あぶら</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う<ruby>料理<rt>りょうり</rt></ruby>、ちょっと<ruby>怖<rt>こわ</rt></ruby>いな。",
+      "リー",
+      "<ruby>油断<rt>ゆだん</rt></ruby>すると、やけどしかねないからね。"
+    ],
+    [
+      "<ruby>店員<rt>てんいん</rt></ruby>",
+      "この<ruby>部屋<rt>へや</rt></ruby>の<ruby>照明<rt>しょうめい</rt></ruby>、<ruby>暗<rt>くら</rt></ruby>くないですか。",
+      "けん",
+      "だいじょうぶです。<ruby>電灯<rt>でんとう</rt></ruby>がもう<ruby>一<rt>ひと</rt></ruby>つありますから。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "炭",
+      "onyomi": [
+        "タン"
+      ],
+      "kunyomi": [
+        "すみ"
+      ],
+      "meaning_en": "charcoal",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "炭",
+          "reading": "すみ",
+          "en": "charcoal"
+        },
+        {
+          "word": "木炭",
+          "reading": "もくたん",
+          "en": "charcoal"
+        }
+      ],
+      "mnemonic": "Fire (火) under a mountain cliff (山, 厂): charcoal from the hills."
+    },
+    {
+      "char": "油",
+      "onyomi": [
+        "ユ",
+        "ユウ"
+      ],
+      "kunyomi": [
+        "あぶら"
+      ],
+      "meaning_en": "oil",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "油",
+          "reading": "あぶら",
+          "en": "oil"
+        },
+        {
+          "word": "油断",
+          "reading": "ゆだん",
+          "en": "carelessness"
+        }
+      ],
+      "mnemonic": "A liquid (氵) that comes from (由) seeds."
+    },
+    {
+      "char": "灯",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "ひ",
+        "ほ-",
+        "ともしび",
+        "とも.す",
+        "あかり"
+      ],
+      "meaning_en": "lamp",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "電灯",
+          "reading": "でんとう",
+          "en": "electric light"
+        },
+        {
+          "word": "灯油",
+          "reading": "とうゆ",
+          "en": "kerosene"
+        }
+      ],
+      "mnemonic": "A fire (火) held up on a nail (丁)."
+    },
+    {
+      "char": "焼",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "や.く",
+        "や.き",
+        "や.き-",
+        "-や.き",
+        "や.ける"
+      ],
+      "meaning_en": "burn, grill",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "焼く",
+          "reading": "やく",
+          "en": "to grill"
+        },
+        {
+          "word": "夕焼け",
+          "reading": "ゆうやけ",
+          "en": "sunset glow"
+        }
+      ],
+      "mnemonic": "Fire (火) under a high pile."
+    },
+    {
+      "char": "照",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "て.る",
+        "て.らす",
+        "て.れる"
+      ],
+      "meaning_en": "shine",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "照らす",
+          "reading": "てらす",
+          "en": "to light up"
+        },
+        {
+          "word": "照明",
+          "reading": "しょうめい",
+          "en": "lighting"
+        }
+      ],
+      "mnemonic": "Sunlight (日) and fire (灬) making things bright."
+    },
+    {
+      "char": "煙",
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "けむ.る",
+        "けむり",
+        "けむ.い"
+      ],
+      "meaning_en": "smoke",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "煙",
+          "reading": "けむり",
+          "en": "smoke"
+        },
+        {
+          "word": "煙突",
+          "reading": "えんとつ",
+          "en": "chimney"
+        }
+      ],
+      "mnemonic": "Fire (火) rising through a chimney."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>台風<rt>たいふう</rt></ruby>が<ruby>上陸<rt>じょうりく</rt></ruby>する＿＿がある。",
+      "options": [
+        "がち",
+        "けいこう",
+        "おそれ",
+        "かねない"
+      ],
+      "correct": "おそれ",
+      "explanation": "Formal risk: おそれがある."
+    },
+    {
+      "prompt": "Complete: そんな<ruby>運転<rt>うんてん</rt></ruby>をしたら、<ruby>事故<rt>じこ</rt></ruby>を<ruby>起<rt>お</rt></ruby>こし＿＿。",
+      "options": [
+        "かねる",
+        "がちだ",
+        "おそれだ",
+        "かねない"
+      ],
+      "correct": "かねない",
+      "explanation": "Could well: V-stem + かねない."
+    },
+    {
+      "prompt": "What does <ruby>忘<rt>わす</rt></ruby>れかねない mean?",
+      "options": [
+        "might well forget",
+        "will never forget",
+        "can't forget",
+        "tends to remember"
+      ],
+      "correct": "might well forget",
+      "explanation": "かねない looks negative but means \"might\"."
+    },
+    {
+      "prompt": "Which word means \"smoke\"?",
+      "options": [
+        "<ruby>炭<rt>すみ</rt></ruby>",
+        "<ruby>煙<rt>けむり</rt></ruby>",
+        "<ruby>油<rt>あぶら</rt></ruby>",
+        "<ruby>照明<rt>しょうめい</rt></ruby>"
+      ],
+      "correct": "<ruby>煙<rt>けむり</rt></ruby>",
+      "explanation": "<ruby>煙<rt>けむり</rt></ruby>: smoke."
+    },
+    {
+      "prompt": "How is 灯油⁠ read?",
+      "options": [
+        "ひゆ",
+        "とうあぶら",
+        "とうゆ",
+        "でんゆ"
+      ],
+      "correct": "とうゆ",
+      "explanation": "灯油⁠ is read とうゆ."
+    },
+    {
+      "prompt": "Review (lesson 1): complete <ruby>冬<rt>ふゆ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>にこもり＿＿だ。",
+      "options": [
+        "かねない",
+        "おそれ",
+        "かねる",
+        "がち"
+      ],
+      "correct": "がち",
+      "explanation": "Tend to: がちだ."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: この<ruby>薬<rt>くすり</rt></ruby>は<ruby>眠<rt>ねむ</rt></ruby>くなるおそれがあるので、<ruby>運転<rt>うんてん</rt></ruby>しないでください。",
+      "options": [
+        "This medicine may make you sleepy, so don't drive.",
+        "This medicine helps you sleep while driving.",
+        "Take this medicine before driving.",
+        "This medicine stops you feeling sleepy."
+      ],
+      "correct": "This medicine may make you sleepy, so don't drive.",
+      "explanation": "おそれがある: there is a risk."
+    },
+    {
+      "prompt": "Which word means \"carelessness\"?",
+      "options": [
+        "<ruby>灯油<rt>とうゆ</rt></ruby>",
+        "<ruby>油断<rt>ゆだん</rt></ruby>",
+        "<ruby>照明<rt>しょうめい</rt></ruby>",
+        "<ruby>木炭<rt>もくたん</rt></ruby>"
+      ],
+      "correct": "<ruby>油断<rt>ゆだん</rt></ruby>",
+      "explanation": "<ruby>油断<rt>ゆだん</rt></ruby>: letting your guard down."
+    },
+    {
+      "prompt": "Read: <ruby>寝<rt>ね</rt></ruby>ないで<ruby>働<rt>はたら</rt></ruby>いていたら、<ruby>病気<rt>びょうき</rt></ruby>になりかねないよ。",
+      "options": [
+        "Working without sleep, you won't get ill.",
+        "You can't work if you're ill.",
+        "Working without sleep, you could get ill.",
+        "Sleep is not needed for work."
+      ],
+      "correct": "Working without sleep, you could get ill.",
+      "explanation": "かねない: could well."
+    },
+    {
+      "prompt": "Read: <ruby>夕焼<rt>ゆうや</rt></ruby>けが<ruby>空<rt>そら</rt></ruby>を<ruby>赤<rt>あか</rt></ruby>く<ruby>照<rt>て</rt></ruby>らしている。",
+      "options": [
+        "The sky is grey at sunset.",
+        "A red lamp is burning.",
+        "The sun is rising in the morning.",
+        "The sunset glow lights up the sky red."
+      ],
+      "correct": "The sunset glow lights up the sky red.",
+      "explanation": "<ruby>照<rt>て</rt></ruby>らす: to light up."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-6-tend-to"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

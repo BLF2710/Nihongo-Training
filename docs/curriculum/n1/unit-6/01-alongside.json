@@ -1,0 +1,536 @@
+{
+  "id": "japanese-n1-unit-6-alongside",
+  "slug": "n1-unit-6-alongside",
+  "unit": "Japanese N1 Unit 6",
+  "unit_number": 6,
+  "lesson_number": 1,
+  "is_review": false,
+  "title": "Farming Alongside Work",
+  "title_jp": "〜かたわら・〜がてら",
+  "objectives": [
+    "I can say I do something alongside my main activity.",
+    "Say \"alongside (a main job)\" with N の / V-る + かたわら",
+    "Say \"while, combining\" with N / V-stem + がてら",
+    "Talk about branches, trees, pines, plums, cherry blossoms, buds, withering and ploughing"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>枝<rt>えだ</rt></ruby>",
+      "",
+      "branch"
+    ],
+    [
+      "<ruby>樹木<rt>じゅもく</rt></ruby>",
+      "",
+      "trees"
+    ],
+    [
+      "<ruby>松<rt>まつ</rt></ruby>",
+      "",
+      "pine"
+    ],
+    [
+      "<ruby>梅<rt>うめ</rt></ruby>",
+      "",
+      "plum"
+    ],
+    [
+      "<ruby>梅雨<rt>つゆ</rt></ruby>",
+      "",
+      "rainy season"
+    ],
+    [
+      "<ruby>桜<rt>さくら</rt></ruby>",
+      "",
+      "cherry blossom"
+    ],
+    [
+      "<ruby>芽<rt>め</rt></ruby>",
+      "",
+      "bud, sprout"
+    ],
+    [
+      "<ruby>枯<rt>か</rt></ruby>れる",
+      "",
+      "to wither"
+    ],
+    [
+      "<ruby>耕<rt>たがや</rt></ruby>す",
+      "",
+      "to plough"
+    ],
+    [
+      "〜かたわら",
+      "",
+      "alongside, while also"
+    ],
+    [
+      "〜がてら",
+      "",
+      "while, combining"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "枝",
+      "word_reading": "えだ"
+    },
+    {
+      "word_japanese": "樹木",
+      "word_reading": "じゅもく"
+    },
+    {
+      "word_japanese": "松",
+      "word_reading": "まつ"
+    },
+    {
+      "word_japanese": "梅",
+      "word_reading": "うめ"
+    },
+    {
+      "word_japanese": "梅雨",
+      "word_reading": "つゆ"
+    },
+    {
+      "word_japanese": "桜",
+      "word_reading": "さくら"
+    },
+    {
+      "word_japanese": "芽",
+      "word_reading": "め"
+    },
+    {
+      "word_japanese": "枯れる",
+      "word_reading": "かれる"
+    },
+    {
+      "word_japanese": "耕す",
+      "word_reading": "たがやす"
+    }
+  ],
+  "concept": {
+    "title": "Two things at once",
+    "text": "N の / V-る + かたわら describes a second, long-term activity done alongside one's main work:\n<ruby>彼<rt>かれ</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>くかたわら、はたけを<ruby>耕<rt>たがや</rt></ruby>している。 Alongside his office job, he farms a field.\n\nN / V-stem + がてら describes doing something on the way, combining two things at once:\n<ruby>散歩<rt>さんぽ</rt></ruby>がてら、<ruby>桜<rt>さくら</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。 I went to see the cherry blossoms while out for a walk.\nがてら is for one-off, everyday actions; かたわら for jobs and hobbies over time.",
+    "examples": [
+      "<ruby>母<rt>はは</rt></ruby>は<ruby>子育<rt>こそだ</rt></ruby>てのかたわら、<ruby>絵<rt>え</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えている。",
+      "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>がてら、<ruby>駅<rt>えき</rt></ruby>まで<ruby>送<rt>おく</rt></ruby>るよ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Alongside: 〜かたわら",
+      "pattern": "N の / V-る + かたわら",
+      "explanation": "A second activity kept up over time.",
+      "examples": [
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>くかたわら、はたけを<ruby>耕<rt>たがや</rt></ruby>している。",
+          "romaji": "",
+          "meaning": "Alongside his office job, he farms a field."
+        },
+        {
+          "japanese": "<ruby>母<rt>はは</rt></ruby>は<ruby>子育<rt>こそだ</rt></ruby>てのかたわら、<ruby>絵<rt>え</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えている。",
+          "romaji": "",
+          "meaning": "While raising children, my mother teaches painting."
+        },
+        {
+          "japanese": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>で<ruby>研究<rt>けんきゅう</rt></ruby>するかたわら、<ruby>小説<rt>しょうせつ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いている。",
+          "romaji": "",
+          "meaning": "She writes novels alongside her research at university."
+        },
+        {
+          "japanese": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>仕事<rt>しごと</rt></ruby>のかたわら、<ruby>庭<rt>にわ</rt></ruby>の<ruby>松<rt>まつ</rt></ruby>の<ruby>手入<rt>てい</rt></ruby>れを<ruby>続<rt>つづ</rt></ruby>けてきた。",
+          "romaji": "",
+          "meaning": "Alongside his work, my grandfather has kept caring for the pines in the garden."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "While, combining: 〜がてら",
+      "pattern": "N / V-stem + がてら",
+      "explanation": "Doing one thing on the way to another.",
+      "examples": [
+        {
+          "japanese": "<ruby>散歩<rt>さんぽ</rt></ruby>がてら、<ruby>桜<rt>さくら</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+          "romaji": "",
+          "meaning": "I went to see the cherry blossoms while out for a walk."
+        },
+        {
+          "japanese": "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>がてら、<ruby>駅<rt>えき</rt></ruby>まで<ruby>送<rt>おく</rt></ruby>るよ。",
+          "romaji": "",
+          "meaning": "I'll take you to the station on my way shopping."
+        },
+        {
+          "japanese": "<ruby>遊<rt>あそ</rt></ruby>びに<ruby>来<rt>き</rt></ruby>がてら、<ruby>本<rt>ほん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>してくれた。",
+          "romaji": "",
+          "meaning": "She returned my book when she came over to visit."
+        },
+        {
+          "japanese": "<ruby>梅<rt>うめ</rt></ruby>の<ruby>花<rt>はな</rt></ruby>を<ruby>見<rt>み</rt></ruby>がてら、<ruby>古<rt>ふる</rt></ruby>いお<ruby>寺<rt>てら</rt></ruby>を<ruby>訪<rt>たず</rt></ruby>ねた。",
+          "romaji": "",
+          "meaning": "I visited an old temple while going to see the plum blossoms."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>風<rt>かぜ</rt></ruby>で<ruby>木<rt>き</rt></ruby>の<ruby>枝<rt>えだ</rt></ruby>が<ruby>折<rt>お</rt></ruby>れた。",
+      "A branch broke in the wind."
+    ],
+    [
+      "<ruby>梅雨<rt>つゆ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>って、<ruby>毎日<rt>まいにち</rt></ruby><ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っている。",
+      "The rainy season has started and it rains every day."
+    ],
+    [
+      "<ruby>春<rt>はる</rt></ruby>になると、<ruby>木<rt>き</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>芽<rt>め</rt></ruby>が<ruby>出<rt>で</rt></ruby>る。",
+      "In spring, new buds appear on the trees."
+    ],
+    [
+      "<ruby>水<rt>みず</rt></ruby>をやらなかったので、<ruby>花<rt>はな</rt></ruby>が<ruby>枯<rt>か</rt></ruby>れてしまった。",
+      "I didn't water the flowers, so they withered."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>田中<rt>たなか</rt></ruby>さんって、<ruby>平日<rt>へいじつ</rt></ruby>は<ruby>銀行員<rt>ぎんこういん</rt></ruby>なんでしょう？",
+      "ゆき",
+      "そう。<ruby>銀行<rt>ぎんこう</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>くかたわら、<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>農業<rt>のうぎょう</rt></ruby>をしてるんだって。"
+    ],
+    [
+      "アナ",
+      "どこへ<ruby>行<rt>い</rt></ruby>くんですか。",
+      "たなか",
+      "<ruby>散歩<rt>さんぽ</rt></ruby>がてら、ゆうびんきょくまで<ruby>行<rt>い</rt></ruby>ってきます。"
+    ],
+    [
+      "マイ",
+      "<ruby>公園<rt>こうえん</rt></ruby>の<ruby>桜<rt>さくら</rt></ruby>、もうさいた？",
+      "リー",
+      "まだ<ruby>芽<rt>め</rt></ruby>が<ruby>小<rt>ちい</rt></ruby>さいよ。<ruby>来週<rt>らいしゅう</rt></ruby>かな。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "枝",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "えだ"
+      ],
+      "meaning_en": "branch",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "枝",
+          "reading": "えだ",
+          "en": "branch"
+        },
+        {
+          "word": "小枝",
+          "reading": "こえだ",
+          "en": "twig"
+        }
+      ],
+      "mnemonic": "A tree (木) that branches (支)."
+    },
+    {
+      "char": "樹",
+      "onyomi": [
+        "ジュ"
+      ],
+      "kunyomi": [
+        "き"
+      ],
+      "meaning_en": "tree",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "樹木",
+          "reading": "じゅもく",
+          "en": "trees"
+        },
+        {
+          "word": "果樹",
+          "reading": "かじゅ",
+          "en": "fruit tree"
+        }
+      ],
+      "mnemonic": "A tree (木) standing upright (尌)."
+    },
+    {
+      "char": "松",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "まつ"
+      ],
+      "meaning_en": "pine",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "松",
+          "reading": "まつ",
+          "en": "pine"
+        },
+        {
+          "word": "松竹",
+          "reading": "しょうちく",
+          "en": "pine and bamboo"
+        }
+      ],
+      "mnemonic": "A tree (木) for the public (公) garden."
+    },
+    {
+      "char": "梅",
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "うめ"
+      ],
+      "meaning_en": "plum",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "梅",
+          "reading": "うめ",
+          "en": "plum"
+        },
+        {
+          "word": "梅雨",
+          "reading": "つゆ",
+          "en": "rainy season"
+        }
+      ],
+      "mnemonic": "A tree (木) that blooms for every mother (毎)."
+    },
+    {
+      "char": "桜",
+      "onyomi": [
+        "オウ",
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "さくら"
+      ],
+      "meaning_en": "cherry",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "桜",
+          "reading": "さくら",
+          "en": "cherry blossom"
+        },
+        {
+          "word": "夜桜",
+          "reading": "よざくら",
+          "en": "cherry blossoms at night"
+        }
+      ],
+      "mnemonic": "A tree (木) with a woman's (女) ornaments."
+    },
+    {
+      "char": "芽",
+      "onyomi": [
+        "ガ"
+      ],
+      "kunyomi": [
+        "め"
+      ],
+      "meaning_en": "bud",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "芽",
+          "reading": "め",
+          "en": "bud"
+        },
+        {
+          "word": "新芽",
+          "reading": "しんめ",
+          "en": "new shoot"
+        }
+      ],
+      "mnemonic": "Grass (艹) pushing out like a tooth (牙)."
+    },
+    {
+      "char": "枯",
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "か.れる",
+        "か.らす"
+      ],
+      "meaning_en": "wither",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "枯れる",
+          "reading": "かれる",
+          "en": "to wither"
+        },
+        {
+          "word": "枯葉",
+          "reading": "かれは",
+          "en": "dead leaf"
+        }
+      ],
+      "mnemonic": "An old (古) tree (木)."
+    },
+    {
+      "char": "耕",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "たがや.す"
+      ],
+      "meaning_en": "plough",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "耕す",
+          "reading": "たがやす",
+          "en": "to plough"
+        },
+        {
+          "word": "農耕",
+          "reading": "のうこう",
+          "en": "farming"
+        }
+      ],
+      "mnemonic": "A plough (耒) drawing a grid (井) on the field."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く＿＿、はたけを<ruby>耕<rt>たがや</rt></ruby>している。",
+      "options": [
+        "がてら",
+        "かたわら",
+        "までもなく",
+        "らしからぬ"
+      ],
+      "correct": "かたわら",
+      "explanation": "Alongside (a job): かたわら."
+    },
+    {
+      "prompt": "Complete: <ruby>散歩<rt>さんぽ</rt></ruby>＿＿、<ruby>桜<rt>さくら</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>った。",
+      "options": [
+        "かたわら",
+        "たる",
+        "がてら",
+        "ゆえ"
+      ],
+      "correct": "がてら",
+      "explanation": "While, combining: がてら."
+    },
+    {
+      "prompt": "Which suits かたわら better than がてら?",
+      "options": [
+        "Buying milk on the way home",
+        "Posting a letter while out",
+        "Stopping at a shop on a walk",
+        "A hobby kept up beside one's job"
+      ],
+      "correct": "A hobby kept up beside one's job",
+      "explanation": "かたわら is for long-term activities."
+    },
+    {
+      "prompt": "Which word means \"rainy season\"?",
+      "options": [
+        "<ruby>梅雨<rt>つゆ</rt></ruby>",
+        "<ruby>夜桜<rt>よざくら</rt></ruby>",
+        "<ruby>樹木<rt>じゅもく</rt></ruby>",
+        "<ruby>新芽<rt>しんめ</rt></ruby>"
+      ],
+      "correct": "<ruby>梅雨<rt>つゆ</rt></ruby>",
+      "explanation": "<ruby>梅雨<rt>つゆ</rt></ruby>: rainy season."
+    },
+    {
+      "prompt": "How is 桜⁠ read?",
+      "options": [
+        "まつ",
+        "さくら",
+        "うめ",
+        "えだ"
+      ],
+      "correct": "さくら",
+      "explanation": "桜⁠ is read さくら."
+    },
+    {
+      "prompt": "Review (Unit 5): complete <ruby>言<rt>い</rt></ruby>う＿＿、<ruby>健康<rt>けんこう</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>だ。",
+      "options": [
+        "かたわら",
+        "がてら",
+        "までもなく",
+        "らしからぬ"
+      ],
+      "correct": "までもなく",
+      "explanation": "Needless to say: までもなく."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>母<rt>はは</rt></ruby>は<ruby>子育<rt>こそだ</rt></ruby>てのかたわら、<ruby>絵<rt>え</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えている。",
+      "options": [
+        "My mother stopped painting to raise children.",
+        "My mother paints children.",
+        "My mother learns painting from children.",
+        "My mother teaches painting while raising children."
+      ],
+      "correct": "My mother teaches painting while raising children.",
+      "explanation": "かたわら: alongside."
+    },
+    {
+      "prompt": "Which word means \"to wither\"?",
+      "options": [
+        "<ruby>枯<rt>か</rt></ruby>れる",
+        "<ruby>耕<rt>たがや</rt></ruby>す",
+        "<ruby>折<rt>お</rt></ruby>れる",
+        "さく"
+      ],
+      "correct": "<ruby>枯<rt>か</rt></ruby>れる",
+      "explanation": "<ruby>枯<rt>か</rt></ruby>れる: to wither."
+    },
+    {
+      "prompt": "Read: <ruby>遊<rt>あそ</rt></ruby>びに<ruby>来<rt>き</rt></ruby>がてら、<ruby>本<rt>ほん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>してくれた。",
+      "options": [
+        "She borrowed a book.",
+        "She returned my book when she came to visit.",
+        "She came only to return the book.",
+        "She didn't visit."
+      ],
+      "correct": "She returned my book when she came to visit.",
+      "explanation": "がてら: while."
+    },
+    {
+      "prompt": "Read: <ruby>春<rt>はる</rt></ruby>になると、<ruby>木<rt>き</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>芽<rt>め</rt></ruby>が<ruby>出<rt>で</rt></ruby>る。",
+      "options": [
+        "In spring, leaves fall.",
+        "Trees die in spring.",
+        "In spring, new buds appear on trees.",
+        "Trees are cut in spring."
+      ],
+      "correct": "In spring, new buds appear on trees.",
+      "explanation": "<ruby>芽<rt>め</rt></ruby>: bud."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-5-cannot-hold-back"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

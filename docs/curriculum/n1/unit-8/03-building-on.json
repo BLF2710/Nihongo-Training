@@ -1,0 +1,552 @@
+{
+  "id": "japanese-n1-unit-8-building-on",
+  "slug": "n1-unit-8-building-on",
+  "unit": "Japanese N1 Unit 8",
+  "unit_number": 8,
+  "lesson_number": 3,
+  "is_review": false,
+  "title": "Building on the Survey",
+  "title_jp": "〜を ふまえて",
+  "objectives": [
+    "I can say what a plan is based on and takes into account.",
+    "Say \"based on, taking into account\" with N をふまえて",
+    "Say \"on the premise of\" with N を<ruby>前提<rt>ぜんてい</rt></ruby>に",
+    "Talk about review, repair, supplements, arranging, assumptions, foundations, trunks and expansion"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>復習<rt>ふくしゅう</rt></ruby>",
+      "",
+      "review (+ する)"
+    ],
+    [
+      "<ruby>回復<rt>かいふく</rt></ruby>",
+      "",
+      "recovery (+ する)"
+    ],
+    [
+      "<ruby>修理<rt>しゅうり</rt></ruby>",
+      "",
+      "repair (+ する)"
+    ],
+    [
+      "<ruby>補<rt>おぎな</rt></ruby>う",
+      "",
+      "to make up for"
+    ],
+    [
+      "<ruby>候補<rt>こうほ</rt></ruby>",
+      "",
+      "candidate"
+    ],
+    [
+      "<ruby>整理<rt>せいり</rt></ruby>",
+      "",
+      "putting in order (+ する)"
+    ],
+    [
+      "<ruby>仮定<rt>かてい</rt></ruby>",
+      "",
+      "assumption (+ する)"
+    ],
+    [
+      "<ruby>基本<rt>きほん</rt></ruby>",
+      "",
+      "basics"
+    ],
+    [
+      "<ruby>新幹線<rt>しんかんせん</rt></ruby>",
+      "",
+      "bullet train"
+    ],
+    [
+      "<ruby>拡大<rt>かくだい</rt></ruby>",
+      "",
+      "expansion (+ する)"
+    ],
+    [
+      "〜をふまえて",
+      "",
+      "based on, taking into account"
+    ],
+    [
+      "〜を<ruby>前提<rt>ぜんてい</rt></ruby>に",
+      "",
+      "on the premise of"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "復習",
+      "word_reading": "ふくしゅう"
+    },
+    {
+      "word_japanese": "回復",
+      "word_reading": "かいふく"
+    },
+    {
+      "word_japanese": "修理",
+      "word_reading": "しゅうり"
+    },
+    {
+      "word_japanese": "補う",
+      "word_reading": "おぎなう"
+    },
+    {
+      "word_japanese": "候補",
+      "word_reading": "こうほ"
+    },
+    {
+      "word_japanese": "整理",
+      "word_reading": "せいり"
+    },
+    {
+      "word_japanese": "仮定",
+      "word_reading": "かてい"
+    },
+    {
+      "word_japanese": "基本",
+      "word_reading": "きほん"
+    },
+    {
+      "word_japanese": "新幹線",
+      "word_reading": "しんかんせん"
+    },
+    {
+      "word_japanese": "拡大",
+      "word_reading": "かくだい"
+    }
+  ],
+  "concept": {
+    "title": "Building on",
+    "text": "N をふまえて says a plan or opinion is built on N, taking it fully into account:\n<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>をふまえて、<ruby>新<rt>あたら</rt></ruby>しい<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てた。 We drew up a new plan based on the survey results.\n\nN を<ruby>前提<rt>ぜんてい</rt></ruby>に (して / として) says N is assumed from the start:\n<ruby>結婚<rt>けっこん</rt></ruby>を<ruby>前提<rt>ぜんてい</rt></ruby>に<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>ってください。 Please go out with me with marriage in mind.\nBoth are common in business and reports.",
+    "examples": [
+      "<ruby>前回<rt>ぜんかい</rt></ruby>の<ruby>反省<rt>はんせい</rt></ruby>をふまえて、<ruby>準備<rt>じゅんび</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>した。",
+      "<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>することを<ruby>前提<rt>ぜんてい</rt></ruby>として、<ruby>予定<rt>よてい</rt></ruby>を<ruby>組<rt>く</rt></ruby>んだ。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Based on: 〜をふまえて",
+      "pattern": "N + をふまえて / をふまえた + N",
+      "explanation": "Taking N fully into account.",
+      "examples": [
+        {
+          "japanese": "<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>をふまえて、<ruby>新<rt>あたら</rt></ruby>しい<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てた。",
+          "romaji": "",
+          "meaning": "We drew up a new plan based on the survey results."
+        },
+        {
+          "japanese": "<ruby>前回<rt>ぜんかい</rt></ruby>の<ruby>反省<rt>はんせい</rt></ruby>をふまえて、<ruby>準備<rt>じゅんび</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>した。",
+          "romaji": "",
+          "meaning": "Taking last time's lessons into account, we reviewed our preparations."
+        },
+        {
+          "japanese": "<ruby>基本<rt>きほん</rt></ruby>をふまえた<ruby>上<rt>うえ</rt></ruby>で、<ruby>自分<rt>じぶん</rt></ruby>なりに<ruby>工夫<rt>くふう</rt></ruby>してください。",
+          "romaji": "",
+          "meaning": "Once you have the basics down, add your own ideas."
+        },
+        {
+          "japanese": "<ruby>皆<rt>みな</rt></ruby>さんの<ruby>意見<rt>いけん</rt></ruby>をふまえた<ruby>案<rt>あん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。",
+          "romaji": "",
+          "meaning": "I made a proposal that reflects everyone's opinions."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "On the premise of: 〜を<ruby>前提<rt>ぜんてい</rt></ruby>に",
+      "pattern": "N + を<ruby>前提<rt>ぜんてい</rt></ruby>に (して / として)",
+      "explanation": "N is assumed from the start.",
+      "examples": [
+        {
+          "japanese": "<ruby>結婚<rt>けっこん</rt></ruby>を<ruby>前提<rt>ぜんてい</rt></ruby>に<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>ってください。",
+          "romaji": "",
+          "meaning": "Please go out with me with marriage in mind."
+        },
+        {
+          "japanese": "<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>することを<ruby>前提<rt>ぜんてい</rt></ruby>として、<ruby>予定<rt>よてい</rt></ruby>を<ruby>組<rt>く</rt></ruby>んだ。",
+          "romaji": "",
+          "meaning": "We made the schedule on the assumption that everyone would take part."
+        },
+        {
+          "japanese": "<ruby>事業<rt>じぎょう</rt></ruby>の<ruby>拡大<rt>かくだい</rt></ruby>を<ruby>前提<rt>ぜんてい</rt></ruby>に、<ruby>社員<rt>しゃいん</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やした。",
+          "romaji": "",
+          "meaning": "They hired more staff on the premise that the business would expand."
+        },
+        {
+          "japanese": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ることを<ruby>前提<rt>ぜんてい</rt></ruby>に、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てておこう。",
+          "romaji": "",
+          "meaning": "Let's plan on the assumption that it will rain."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>授業<rt>じゅぎょう</rt></ruby>の<ruby>後<rt>あと</rt></ruby>は<ruby>必<rt>かなら</rt></ruby>ず<ruby>復習<rt>ふくしゅう</rt></ruby>している。",
+      "I always review after class."
+    ],
+    [
+      "こわれた<ruby>自転車<rt>じてんしゃ</rt></ruby>を<ruby>修理<rt>しゅうり</rt></ruby>に<ruby>出<rt>だ</rt></ruby>した。",
+      "I took my broken bike in for repair."
+    ],
+    [
+      "すいみん<ruby>不足<rt>ぶそく</rt></ruby>を<ruby>昼寝<rt>ひるね</rt></ruby>で<ruby>補<rt>おぎな</rt></ruby>った。",
+      "I made up for lack of sleep with a nap."
+    ],
+    [
+      "<ruby>新幹線<rt>しんかんせん</rt></ruby>でおおさかまで<ruby>二時間半<rt>にじかんはん</rt></ruby>だ。",
+      "It's two and a half hours to Osaka by bullet train."
+    ]
+  ],
+  "dialogue": [
+    [
+      "<ruby>部長<rt>ぶちょう</rt></ruby>",
+      "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>計画<rt>けいかく</rt></ruby>はどうなっている？",
+      "<ruby>社員<rt>しゃいん</rt></ruby>",
+      "<ruby>今年<rt>ことし</rt></ruby>の<ruby>売上<rt>うりあげ</rt></ruby>をふまえて、<ruby>目標<rt>もくひょう</rt></ruby>を<ruby>少<rt>すこ</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げました。"
+    ],
+    [
+      "けん",
+      "<ruby>部屋<rt>へや</rt></ruby>、ずいぶんきれいになったね。",
+      "ゆき",
+      "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しを<ruby>前提<rt>ぜんてい</rt></ruby>に、<ruby>物<rt>もの</rt></ruby>を<ruby>整理<rt>せいり</rt></ruby>したんだ。"
+    ],
+    [
+      "アナ",
+      "<ruby>選挙<rt>せんきょ</rt></ruby>の<ruby>候補<rt>こうほ</rt></ruby>は<ruby>何人<rt>なんにん</rt></ruby>ですか。",
+      "たなか",
+      "<ruby>三人<rt>さんにん</rt></ruby>です。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "復",
+      "onyomi": [
+        "フク"
+      ],
+      "kunyomi": [
+        "また"
+      ],
+      "meaning_en": "return, again",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "復習",
+          "reading": "ふくしゅう",
+          "en": "review"
+        },
+        {
+          "word": "回復",
+          "reading": "かいふく",
+          "en": "recovery"
+        }
+      ],
+      "mnemonic": "Walking (彳) back the same way again."
+    },
+    {
+      "char": "修",
+      "onyomi": [
+        "シュウ",
+        "シュ"
+      ],
+      "kunyomi": [
+        "おさ.める",
+        "おさ.まる"
+      ],
+      "meaning_en": "fix, study",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "修理",
+          "reading": "しゅうり",
+          "en": "repair"
+        },
+        {
+          "word": "研修",
+          "reading": "けんしゅう",
+          "en": "training"
+        }
+      ],
+      "mnemonic": "A person (亻) striking (攵) things into shape (彡)."
+    },
+    {
+      "char": "補",
+      "onyomi": [
+        "ホ"
+      ],
+      "kunyomi": [
+        "おぎな.う"
+      ],
+      "meaning_en": "supplement",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "補う",
+          "reading": "おぎなう",
+          "en": "to make up for"
+        },
+        {
+          "word": "候補",
+          "reading": "こうほ",
+          "en": "candidate"
+        }
+      ],
+      "mnemonic": "Clothes (衤) patched with a new piece (甫)."
+    },
+    {
+      "char": "整",
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [
+        "ととの.える",
+        "ととの.う"
+      ],
+      "meaning_en": "arrange",
+      "stroke_count": 16,
+      "example_words": [
+        {
+          "word": "整理",
+          "reading": "せいり",
+          "en": "putting in order"
+        },
+        {
+          "word": "調整",
+          "reading": "ちょうせい",
+          "en": "adjustment"
+        }
+      ],
+      "mnemonic": "Bundled (束), tapped (攵) and made straight (正)."
+    },
+    {
+      "char": "仮",
+      "onyomi": [
+        "カ",
+        "ケ"
+      ],
+      "kunyomi": [
+        "かり",
+        "かり-"
+      ],
+      "meaning_en": "temporary",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "仮定",
+          "reading": "かてい",
+          "en": "assumption"
+        },
+        {
+          "word": "仮",
+          "reading": "かり",
+          "en": "temporary"
+        }
+      ],
+      "mnemonic": "A person (亻) turning back (反): not the real one."
+    },
+    {
+      "char": "基",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "もと",
+        "もとい"
+      ],
+      "meaning_en": "foundation",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "基本",
+          "reading": "きほん",
+          "en": "basics"
+        },
+        {
+          "word": "基準",
+          "reading": "きじゅん",
+          "en": "standard"
+        }
+      ],
+      "mnemonic": "Earth (土) under a basket (其): the base."
+    },
+    {
+      "char": "幹",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "みき"
+      ],
+      "meaning_en": "trunk",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "幹",
+          "reading": "みき",
+          "en": "tree trunk"
+        },
+        {
+          "word": "新幹線",
+          "reading": "しんかんせん",
+          "en": "bullet train"
+        }
+      ],
+      "mnemonic": "The main pole that holds the sun (日) up high."
+    },
+    {
+      "char": "拡",
+      "onyomi": [
+        "カク",
+        "コウ"
+      ],
+      "kunyomi": [
+        "ひろ.がる",
+        "ひろ.げる",
+        "ひろ.める"
+      ],
+      "meaning_en": "expand",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "拡大",
+          "reading": "かくだい",
+          "en": "expansion"
+        },
+        {
+          "word": "拡張",
+          "reading": "かくちょう",
+          "en": "extension"
+        }
+      ],
+      "mnemonic": "A hand (扌) making something wide (広)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を＿＿、<ruby>新<rt>あたら</rt></ruby>しい<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てた。",
+      "options": [
+        "いかんで",
+        "てらして",
+        "もって",
+        "ふまえて"
+      ],
+      "correct": "ふまえて",
+      "explanation": "Based on: をふまえて."
+    },
+    {
+      "prompt": "Complete: <ruby>結婚<rt>けっこん</rt></ruby>を＿＿に<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>ってください。",
+      "options": [
+        "ぜんてい",
+        "ふまえ",
+        "いかん",
+        "てらし"
+      ],
+      "correct": "ぜんてい",
+      "explanation": "On the premise of: を<ruby>前提<rt>ぜんてい</rt></ruby>に."
+    },
+    {
+      "prompt": "Which form modifies a noun?",
+      "options": [
+        "をふまえて<ruby>案<rt>あん</rt></ruby>",
+        "をふまえた<ruby>案<rt>あん</rt></ruby>",
+        "をふまえる<ruby>案<rt>あん</rt></ruby>で",
+        "をふまえ<ruby>案<rt>あん</rt></ruby>が"
+      ],
+      "correct": "をふまえた<ruby>案<rt>あん</rt></ruby>",
+      "explanation": "をふまえた + N."
+    },
+    {
+      "prompt": "Which word means \"candidate\"?",
+      "options": [
+        "<ruby>仮定<rt>かてい</rt></ruby>",
+        "<ruby>整理<rt>せいり</rt></ruby>",
+        "<ruby>候補<rt>こうほ</rt></ruby>",
+        "<ruby>基本<rt>きほん</rt></ruby>"
+      ],
+      "correct": "<ruby>候補<rt>こうほ</rt></ruby>",
+      "explanation": "<ruby>候補<rt>こうほ</rt></ruby>: candidate."
+    },
+    {
+      "prompt": "How is 修理⁠ read?",
+      "options": [
+        "しゅり",
+        "しゅうりょう",
+        "じゅうり",
+        "しゅうり"
+      ],
+      "correct": "しゅうり",
+      "explanation": "修理⁠ is read しゅうり."
+    },
+    {
+      "prompt": "Review (lesson 2): complete <ruby>天候<rt>てんこう</rt></ruby>＿＿によっては、<ruby>中止<rt>ちゅうし</rt></ruby>します。",
+      "options": [
+        "いかん",
+        "ふまえ",
+        "ぜんてい",
+        "そく"
+      ],
+      "correct": "いかん",
+      "explanation": "Depending on: いかんによって."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>前回<rt>ぜんかい</rt></ruby>の<ruby>反省<rt>はんせい</rt></ruby>をふまえて、<ruby>準備<rt>じゅんび</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>した。",
+      "options": [
+        "We did exactly the same as last time.",
+        "We reviewed preparations, taking last time's lessons into account.",
+        "There was no last time.",
+        "We stopped preparing."
+      ],
+      "correct": "We reviewed preparations, taking last time's lessons into account.",
+      "explanation": "をふまえて: based on."
+    },
+    {
+      "prompt": "Which word means \"expansion\"?",
+      "options": [
+        "<ruby>回復<rt>かいふく</rt></ruby>",
+        "<ruby>復習<rt>ふくしゅう</rt></ruby>",
+        "<ruby>拡大<rt>かくだい</rt></ruby>",
+        "<ruby>修理<rt>しゅうり</rt></ruby>"
+      ],
+      "correct": "<ruby>拡大<rt>かくだい</rt></ruby>",
+      "explanation": "<ruby>拡大<rt>かくだい</rt></ruby>: expansion."
+    },
+    {
+      "prompt": "Read: <ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ることを<ruby>前提<rt>ぜんてい</rt></ruby>に、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>立<rt>た</rt></ruby>てておこう。",
+      "options": [
+        "Let's plan assuming it will be sunny.",
+        "It won't rain, so no plan is needed.",
+        "Let's cancel because of rain.",
+        "Let's plan assuming it will rain."
+      ],
+      "correct": "Let's plan assuming it will rain.",
+      "explanation": "を<ruby>前提<rt>ぜんてい</rt></ruby>に: on the premise."
+    },
+    {
+      "prompt": "Read: すいみん<ruby>不足<rt>ぶそく</rt></ruby>を<ruby>昼寝<rt>ひるね</rt></ruby>で<ruby>補<rt>おぎな</rt></ruby>った。",
+      "options": [
+        "I made up for lack of sleep with a nap.",
+        "I slept too much.",
+        "I couldn't nap.",
+        "I stayed awake all day."
+      ],
+      "correct": "I made up for lack of sleep with a nap.",
+      "explanation": "<ruby>補<rt>おぎな</rt></ruby>う: to make up for."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-8-depending-on"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

@@ -1,0 +1,306 @@
+{
+  "id": "japanese-n5-unit-3-locations",
+  "slug": "n5-unit-3-locations",
+  "unit": "Japanese N5 Unit 3",
+  "unit_number": 3,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "Where Is It?",
+  "title_jp": "どこですか",
+  "objectives": [
+    "I can ask where a thing is and understand simple location descriptions.",
+    "Point to places with ここ, そこ and あそこ",
+    "Say exactly where a thing is with の + position"
+  ],
+  "vocabulary": [
+    [
+      "ここ",
+      "koko",
+      "here"
+    ],
+    [
+      "そこ",
+      "soko",
+      "there (near the listener)"
+    ],
+    [
+      "あそこ",
+      "asoko",
+      "over there"
+    ],
+    [
+      "うえ",
+      "ue",
+      "above / on top"
+    ],
+    [
+      "した",
+      "shita",
+      "under / below"
+    ],
+    [
+      "なか",
+      "naka",
+      "inside"
+    ],
+    [
+      "まえ",
+      "mae",
+      "in front"
+    ],
+    [
+      "うしろ",
+      "ushiro",
+      "behind"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Places and positions",
+    "text": "ここ, そこ and あそこ are places, the way これ, それ and あれ are things. Ask N は どこですか.\n\nFor an exact position, link an object and a position word with の: つくえの した is under the desk. Then add に あります.",
+    "examples": [
+      "トイレは どこですか。— Where is the toilet?",
+      "あそこです。— Over there.",
+      "かばんは つくえの したに あります。— The bag is under the desk."
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Point to a place",
+      "pattern": "N は ここ / そこ / あそこ です。",
+      "explanation": "ここ, そこ and あそこ refer to places, unlike これ, それ and あれ, which stand for things. Ask N は どこですか to find something.",
+      "examples": [
+        {
+          "japanese": "トイレは どこですか。",
+          "romaji": "Toire wa doko desu ka.",
+          "meaning": "Where is the restroom?"
+        },
+        {
+          "japanese": "あそこです。",
+          "romaji": "Asoko desu.",
+          "meaning": "Over there."
+        },
+        {
+          "japanese": "レストランは ここです。",
+          "romaji": "Resutoran wa koko desu.",
+          "meaning": "The restaurant is here."
+        },
+        {
+          "japanese": "かさは そこです。",
+          "romaji": "Kasa wa soko desu.",
+          "meaning": "The umbrella is there (by you)."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Say exactly where a thing is",
+      "pattern": "N は Object の Position に あります。",
+      "explanation": "の connects an object to a position: つくえの した is under the desk. に marks that place. Use あります for things; people use います, next lesson.",
+      "examples": [
+        {
+          "japanese": "かばんは つくえの したに あります。",
+          "romaji": "Kaban wa tsukue no shita ni arimasu.",
+          "meaning": "The bag is under the desk."
+        },
+        {
+          "japanese": "ペンは かばんの なかに あります。",
+          "romaji": "Pen wa kaban no naka ni arimasu.",
+          "meaning": "The pen is inside the bag."
+        },
+        {
+          "japanese": "ベッドの うしろに いすが あります。",
+          "romaji": "Beddo no ushiro ni isu ga arimasu.",
+          "meaning": "There is a chair behind the bed."
+        },
+        {
+          "japanese": "ほんは テーブルの うえに あります。",
+          "romaji": "Hon wa teeburu no ue ni arimasu.",
+          "meaning": "The book is on the table."
+        }
+      ],
+      "notes": [
+        "まえ is in front; うしろ is behind."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "ほんは どこですか。",
+      "Where is the book?"
+    ],
+    [
+      "つくえの うえに あります。",
+      "It's on the desk."
+    ],
+    [
+      "トイレは あそこです。",
+      "The toilet is over there."
+    ],
+    [
+      "いすの まえに かばんが あります。",
+      "There is a bag in front of the chair."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "ほんは どこですか。",
+      "アン",
+      "つくえの うえに あります。"
+    ],
+    [
+      "けん",
+      "かばんは？",
+      "アン",
+      "いすの まえに あります。"
+    ],
+    [
+      "マリア",
+      "すみません、トイレは どこですか。",
+      "みせの ひと",
+      "あそこです。"
+    ],
+    [
+      "さくら",
+      "わたしの かさは どこですか。",
+      "けん",
+      "そこです。ドアの うしろに あります。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Which means over there (a place)?",
+      "options": [
+        "あそこ",
+        "あれ",
+        "あの",
+        "これ"
+      ],
+      "correct": "あそこ",
+      "explanation": "あそこ is a distant place."
+    },
+    {
+      "prompt": "Translate: つくえの した",
+      "options": [
+        "on the desk",
+        "under the desk",
+        "inside the desk",
+        "behind the desk"
+      ],
+      "correct": "under the desk",
+      "explanation": "した means under."
+    },
+    {
+      "prompt": "Complete: ペンは かばんの なか ___ あります。",
+      "options": [
+        "を",
+        "と",
+        "に",
+        "から"
+      ],
+      "correct": "に",
+      "explanation": "に marks where the pen is."
+    },
+    {
+      "prompt": "Ask where the restroom is.",
+      "options": [
+        "トイレは だれですか。",
+        "トイレは なんさいですか。",
+        "トイレに しますか。",
+        "トイレは どこですか。"
+      ],
+      "correct": "トイレは どこですか。",
+      "explanation": "どこ asks where."
+    },
+    {
+      "prompt": "Read: いすの まえに かばんが あります。 Where is the bag?",
+      "options": [
+        "In front of the chair",
+        "Behind the chair",
+        "On the chair",
+        "Inside the chair"
+      ],
+      "correct": "In front of the chair",
+      "explanation": "まえ means in front."
+    },
+    {
+      "prompt": "What does うしろ mean?",
+      "options": [
+        "in front",
+        "behind",
+        "on top",
+        "inside"
+      ],
+      "correct": "behind",
+      "explanation": "うしろ is behind."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which means inside?",
+      "options": [
+        "うえ",
+        "した",
+        "なか",
+        "うしろ"
+      ],
+      "correct": "なか",
+      "explanation": "なか is inside."
+    },
+    {
+      "prompt": "Read: トイレは そこです。",
+      "options": [
+        "This is a restroom.",
+        "Where is the restroom?",
+        "There is no restroom.",
+        "The restroom is there."
+      ],
+      "correct": "The restroom is there.",
+      "explanation": "そこ is a place near the listener."
+    },
+    {
+      "prompt": "Choose: on top of the table.",
+      "options": [
+        "テーブルの うえ",
+        "テーブルと うえ",
+        "テーブルの した",
+        "うえを テーブル"
+      ],
+      "correct": "テーブルの うえ",
+      "explanation": "の joins the table to its position."
+    },
+    {
+      "prompt": "Choose: The book is inside the bag.",
+      "options": [
+        "ほんは かばんの なかを あります。",
+        "ほんは かばんの なかに あります。",
+        "ほんは かばんの なかに います。",
+        "ほんは かばんの うえに あります。"
+      ],
+      "correct": "ほんは かばんの なかに あります。",
+      "explanation": "A thing takes あります; なかに is inside."
+    },
+    {
+      "prompt": "Read: ペンは つくえの うえに あります。かばんは つくえの したに あります。 What is under the desk?",
+      "options": [
+        "The pen",
+        "The chair",
+        "The bag",
+        "The bed"
+      ],
+      "correct": "The bag",
+      "explanation": "ペン is on top; かばん is under."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

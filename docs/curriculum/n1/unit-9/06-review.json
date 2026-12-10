@@ -1,0 +1,289 @@
+{
+  "id": "japanese-n1-unit-9-review",
+  "slug": "n1-unit-9-review",
+  "unit": "Japanese N1 Unit 9",
+  "unit_number": 9,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 9 Review",
+  "title_jp": "ユニット9の ふくしゅう",
+  "objectives": [
+    "I can draw conclusions and express regret in formal Japanese.",
+    "Choose between ずにはおかない, をよぎなくされる, までだ, まい and ものを",
+    "Read a graduation speech"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>製品<rt>せいひん</rt></ruby>",
+      "",
+      "product"
+    ],
+    [
+      "<ruby>出版<rt>しゅっぱん</rt></ruby>",
+      "",
+      "publishing (+ する)"
+    ],
+    [
+      "<ruby>被害<rt>ひがい</rt></ruby>",
+      "",
+      "damage, harm"
+    ],
+    [
+      "<ruby>直接<rt>ちょくせつ</rt></ruby>",
+      "",
+      "direct"
+    ],
+    [
+      "<ruby>述<rt>の</rt></ruby>べる",
+      "",
+      "to state"
+    ],
+    [
+      "<ruby>紅葉<rt>こうよう</rt></ruby>",
+      "",
+      "autumn leaves"
+    ],
+    [
+      "<ruby>咲<rt>さ</rt></ruby>く",
+      "",
+      "to bloom"
+    ],
+    [
+      "<ruby>姿勢<rt>しせい</rt></ruby>",
+      "",
+      "posture, attitude"
+    ],
+    [
+      "<ruby>郊外<rt>こうがい</rt></ruby>",
+      "",
+      "suburbs"
+    ],
+    [
+      "<ruby>往復<rt>おうふく</rt></ruby>",
+      "",
+      "round trip (+ する)"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 9 together",
+    "text": "Conclusions and regrets:\n・ずにはおかない / ないではおかない: will surely\n・をよぎなくされる: be forced to; をよぎなくさせる: force to\n・までだ: I'll just; ばそれまでだ: that's the end of it\n・まい: surely not, I won't; ではあるまいし: it's not as if\n・ものを: if only; てやまない: wish deeply",
+    "examples": [
+      "<ruby>中止<rt>ちゅうし</rt></ruby>をよぎなくされた。",
+      "<ruby>言<rt>い</rt></ruby>ってくれればよかったものを。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>台風<rt>たいふう</rt></ruby>の<ruby>被害<rt>ひがい</rt></ruby>で、<ruby>工場<rt>こうじょう</rt></ruby>の<ruby>製品<rt>せいひん</rt></ruby>が<ruby>届<rt>とど</rt></ruby>かなくなった。",
+      "Typhoon damage stopped the factory's products from arriving."
+    ],
+    [
+      "<ruby>山<rt>やま</rt></ruby>の<ruby>紅葉<rt>こうよう</rt></ruby>を<ruby>見<rt>み</rt></ruby>に、<ruby>郊外<rt>こうがい</rt></ruby>へ<ruby>往復<rt>おうふく</rt></ruby><ruby>三時間<rt>さんじかん</rt></ruby>かけて<ruby>行<rt>い</rt></ruby>った。",
+      "I made a three-hour round trip to the suburbs to see the autumn leaves."
+    ],
+    [
+      "<ruby>社長<rt>しゃちょう</rt></ruby>が<ruby>直接<rt>ちょくせつ</rt></ruby>、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>方針<rt>ほうしん</rt></ruby>を<ruby>述<rt>の</rt></ruby>べた。",
+      "The president stated the company's policy directly."
+    ],
+    [
+      "<ruby>彼<rt>かれ</rt></ruby>の<ruby>前向<rt>まえむ</rt></ruby>きな<ruby>姿勢<rt>しせい</rt></ruby>は、<ruby>周<rt>まわ</rt></ruby>りを<ruby>動<rt>うご</rt></ruby>かさずにはおかない。",
+      "His positive attitude is sure to move those around him."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>試合<rt>しあい</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>で<ruby>中止<rt>ちゅうし</rt></ruby>だって。",
+      "ゆき",
+      "<ruby>仕方<rt>しかた</rt></ruby>ないね。<ruby>来週<rt>らいしゅう</rt></ruby>またやるまでだよ。"
+    ],
+    [
+      "アナ",
+      "<ruby>部長<rt>ぶちょう</rt></ruby>、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>辞<rt>や</rt></ruby>めるんですか。",
+      "たなか",
+      "ええ、<ruby>親<rt>おや</rt></ruby>の<ruby>介護<rt>かいご</rt></ruby>で、<ruby>退職<rt>たいしょく</rt></ruby>をよぎなくされたんです。"
+    ],
+    [
+      "マイ",
+      "<ruby>宿題<rt>しゅくだい</rt></ruby>、やってくれない？",
+      "リー",
+      "<ruby>小学生<rt>しょうがくせい</rt></ruby>じゃあるまいし、<ruby>自分<rt>じぶん</rt></ruby>でやりなよ。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Graduation speech",
+    "text_jp": "<ruby>卒業生<rt>そつぎょうせい</rt></ruby>の<ruby>皆<rt>みな</rt></ruby>さん、ご<ruby>卒業<rt>そつぎょう</rt></ruby>おめでとうございます。\n<ruby>皆<rt>みな</rt></ruby>さんの<ruby>学生<rt>がくせい</rt></ruby><ruby>生活<rt>せいかつ</rt></ruby>は、<ruby>決<rt>けっ</rt></ruby>して<ruby>楽<rt>らく</rt></ruby>なものではありませんでした。<ruby>病気<rt>びょうき</rt></ruby>の<ruby>広<rt>ひろ</rt></ruby>がりで、<ruby>授業<rt>じゅぎょう</rt></ruby>は<ruby>何度<rt>なんど</rt></ruby>もオンラインへの<ruby>変更<rt>へんこう</rt></ruby>をよぎなくされ、<ruby>楽<rt>たの</rt></ruby>しみにしていた<ruby>行事<rt>ぎょうじ</rt></ruby>も<ruby>中止<rt>ちゅうし</rt></ruby>になりました。\nしかし<ruby>皆<rt>みな</rt></ruby>さんは、あきらめることなく<ruby>学<rt>まな</rt></ruby>び<ruby>続<rt>つづ</rt></ruby>けました。その<ruby>姿<rt>すがた</rt></ruby>は、<ruby>私<rt>わたし</rt></ruby>たち<ruby>教員<rt>きょういん</rt></ruby>を<ruby>感動<rt>かんどう</rt></ruby>させずにはおきませんでした。\nこれから<ruby>社会<rt>しゃかい</rt></ruby>に<ruby>出<rt>で</rt></ruby>れば、<ruby>失敗<rt>しっぱい</rt></ruby>することもあるでしょう。でも、うまくいかなければ、もう<ruby>一度<rt>いちど</rt></ruby>やり<ruby>直<rt>なお</rt></ruby>すまでです。ちょうせんしなければそれまでですが、ちょうせんすれば<ruby>必<rt>かなら</rt></ruby>ず<ruby>道<rt>みち</rt></ruby>は<ruby>開<rt>ひら</rt></ruby>けます。\n<ruby>皆<rt>みな</rt></ruby>さんの<ruby>今後<rt>こんご</rt></ruby>のかつやくを、<ruby>心<rt>こころ</rt></ruby>から<ruby>願<rt>ねが</rt></ruby>ってやみません。",
+    "en_translation": "Graduates, congratulations on your graduation.\nYour student life was by no means easy. With the spread of illness, classes were forced to move online again and again, and events you had looked forward to were cancelled.\nBut you kept on learning without giving up. The sight of you doing so could not help but move us teachers.\nWhen you go out into society, you will sometimes fail. But if things don't go well, you simply start again. If you don't try, that's the end of it, but if you do, a path will surely open.\nI wish you every success in the future, from the bottom of my heart.",
+    "questions": [
+      {
+        "prompt": "What happened to the classes?",
+        "options": [
+          "They were all cancelled.",
+          "They were forced to move online many times.",
+          "They became longer.",
+          "They moved to another school."
+        ],
+        "correct": "They were forced to move online many times.",
+        "explanation": "<ruby>授業<rt>じゅぎょう</rt></ruby>は<ruby>何度<rt>なんど</rt></ruby>もオンラインへの<ruby>変更<rt>へんこう</rt></ruby>をよぎなくされ。"
+      },
+      {
+        "prompt": "What does the speaker say to do after a failure?",
+        "options": [
+          "Give up",
+          "Change jobs",
+          "Simply start again",
+          "Ask a teacher"
+        ],
+        "correct": "Simply start again",
+        "explanation": "もう<ruby>一度<rt>いちど</rt></ruby>やり<ruby>直<rt>なお</rt></ruby>すまでです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The students gave up studying during the hard times.",
+        "answer": "false",
+        "explanation": "あきらめることなく<ruby>学<rt>まな</rt></ruby>び<ruby>続<rt>つづ</rt></ruby>けました。"
+      },
+      {
+        "type": "gap",
+        "sentence": "その<ruby>姿<rt>すがた</rt></ruby>は、<ruby>私<rt>わたし</rt></ruby>たち<ruby>教員<rt>きょういん</rt></ruby>を<ruby>感動<rt>かんどう</rt></ruby>させずには___。",
+        "answers": [
+          "おきませんでした"
+        ],
+        "explanation": "ずにはおかない: could not help but."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which phrase is the speaker's final wish?",
+        "explanation": "<ruby>皆<rt>みな</rt></ruby>さんの<ruby>今後<rt>こんご</rt></ruby>のかつやくを、<ruby>心<rt>こころ</rt></ruby>から<ruby>願<rt>ねが</rt></ruby>ってやみません。",
+        "paragraph": 5,
+        "sentence": 1
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>を<ruby>感動<rt>かんどう</rt></ruby>させずには＿＿。",
+      "options": [
+        "すまない",
+        "いられない",
+        "おかない",
+        "ならない"
+      ],
+      "correct": "おかない",
+      "explanation": "Will surely: ずにはおかない."
+    },
+    {
+      "prompt": "Complete: <ruby>中止<rt>ちゅうし</rt></ruby>をよぎなく＿＿。",
+      "options": [
+        "させた",
+        "した",
+        "なった",
+        "された"
+      ],
+      "correct": "された",
+      "explanation": "Be forced to: をよぎなくされる."
+    },
+    {
+      "prompt": "Complete: だめなら、やり<ruby>直<rt>なお</rt></ruby>す＿＿。",
+      "options": [
+        "までだ",
+        "まい",
+        "ものを",
+        "やまない"
+      ],
+      "correct": "までだ",
+      "explanation": "I'll just: までだ."
+    },
+    {
+      "prompt": "Complete: もう<ruby>二度<rt>にど</rt></ruby>と<ruby>行<rt>い</rt></ruby>く＿＿。",
+      "options": [
+        "までだ",
+        "まい",
+        "ものを",
+        "あるまいし"
+      ],
+      "correct": "まい",
+      "explanation": "I won't: まい."
+    },
+    {
+      "prompt": "Complete: <ruby>言<rt>い</rt></ruby>ってくれれば<ruby>手伝<rt>てつだ</rt></ruby>った＿＿。",
+      "options": [
+        "まい",
+        "までだ",
+        "ものを",
+        "やまない"
+      ],
+      "correct": "ものを",
+      "explanation": "If only: ものを."
+    },
+    {
+      "prompt": "Which word means \"damage\"?",
+      "options": [
+        "<ruby>製品<rt>せいひん</rt></ruby>",
+        "<ruby>出版<rt>しゅっぱん</rt></ruby>",
+        "<ruby>往復<rt>おうふく</rt></ruby>",
+        "<ruby>被害<rt>ひがい</rt></ruby>"
+      ],
+      "correct": "<ruby>被害<rt>ひがい</rt></ruby>",
+      "explanation": "<ruby>被害<rt>ひがい</rt></ruby>: damage."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>死<rt>し</rt></ruby>んでしまえばそれまでだ。",
+      "options": [
+        "Once you die, that's the end of it.",
+        "Death is the beginning.",
+        "Nobody dies.",
+        "Life goes on after death."
+      ],
+      "correct": "Once you die, that's the end of it.",
+      "explanation": "ばそれまでだ."
+    },
+    {
+      "prompt": "Read: <ruby>初<rt>はじ</rt></ruby>めてではあるまいし、そんなにきんちょうしなくていいよ。",
+      "options": [
+        "It's your first time, so be nervous.",
+        "It's not your first time, so relax.",
+        "You've never done this.",
+        "I'm very nervous."
+      ],
+      "correct": "It's not your first time, so relax.",
+      "explanation": "ではあるまいし: it's not as if."
+    },
+    {
+      "prompt": "Which word means \"posture, attitude\"?",
+      "options": [
+        "<ruby>紅葉<rt>こうよう</rt></ruby>",
+        "<ruby>郊外<rt>こうがい</rt></ruby>",
+        "<ruby>姿勢<rt>しせい</rt></ruby>",
+        "<ruby>直接<rt>ちょくせつ</rt></ruby>"
+      ],
+      "correct": "<ruby>姿勢<rt>しせい</rt></ruby>",
+      "explanation": "<ruby>姿勢<rt>しせい</rt></ruby>: posture."
+    },
+    {
+      "prompt": "Read: <ruby>子<rt>こ</rt></ruby>どもたちの<ruby>幸<rt>しあわ</rt></ruby>せを<ruby>祈<rt>いの</rt></ruby>ってやまない。",
+      "options": [
+        "I stopped praying.",
+        "The children pray for me.",
+        "I don't care about the children.",
+        "I pray constantly for the children's happiness."
+      ],
+      "correct": "I pray constantly for the children's happiness.",
+      "explanation": "てやまない: never stop."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-9-will-surely",
+    "japanese-n1-unit-9-forced-to",
+    "japanese-n1-unit-9-thats-all",
+    "japanese-n1-unit-9-surely-not",
+    "japanese-n1-unit-9-if-only-you-had"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

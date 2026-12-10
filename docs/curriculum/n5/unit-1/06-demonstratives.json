@@ -1,0 +1,362 @@
+{
+  "id": "japanese-n5-unit-1-demonstratives",
+  "slug": "n5-unit-1-demonstratives",
+  "unit": "Japanese N5 Unit 1",
+  "unit_number": 1,
+  "lesson_number": 6,
+  "is_review": false,
+  "title": "This, That & Those",
+  "title_jp": "これ・それ・あれ",
+  "objectives": [
+    "I can point to things and people near and far.",
+    "Use これ, それ and あれ",
+    "Use この, その and あの before a noun",
+    "Describe simple objects politely"
+  ],
+  "vocabulary": [
+    [
+      "これ",
+      "kore",
+      "this"
+    ],
+    [
+      "それ",
+      "sore",
+      "that"
+    ],
+    [
+      "あれ",
+      "are",
+      "that over there"
+    ],
+    [
+      "この",
+      "kono",
+      "this + noun"
+    ],
+    [
+      "その",
+      "sono",
+      "that + noun"
+    ],
+    [
+      "あの",
+      "ano",
+      "that over there + noun"
+    ],
+    [
+      "ほん",
+      "hon",
+      "book"
+    ],
+    [
+      "かばん",
+      "kaban",
+      "bag"
+    ],
+    [
+      "ひと",
+      "hito",
+      "person"
+    ],
+    [
+      "せんせい",
+      "sensei",
+      "teacher"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "A word by itself, or before a noun",
+    "text": "これ・それ・あれ can stand by themselves: これは ほんです. この・その・あの must come before a noun: この ほん. Think this one versus this book.\n\nこ- is near the speaker, そ- is near the listener, and あ- is far from both.",
+    "examples": [
+      "それは かばんです。— That is a bag.",
+      "あの ひとは せんせいです。— That person over there is a teacher.",
+      "こ (near me) / そ (near you) / あ (over there)"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Point with これ, それ and あれ",
+      "pattern": "これ / それ / あれ は N です。",
+      "explanation": "これ is near you, それ is near the listener, and あれ is far from both. They stand on their own, followed by は.",
+      "examples": [
+        {
+          "japanese": "これは ほんです。",
+          "romaji": "Kore wa hon desu.",
+          "meaning": "This is a book."
+        },
+        {
+          "japanese": "それは かばんです。",
+          "romaji": "Sore wa kaban desu.",
+          "meaning": "That is a bag."
+        },
+        {
+          "japanese": "あれは なんですか。",
+          "romaji": "Are wa nan desu ka.",
+          "meaning": "What is that over there?"
+        },
+        {
+          "japanese": "あれは せんせいの かばんです。",
+          "romaji": "Are wa sensei no kaban desu.",
+          "meaning": "That over there is the teacher's bag."
+        }
+      ],
+      "notes": [
+        "Pointing at a person with あれ is rude: say あの ひと instead.",
+        "の in せんせいの means the teacher's; you will practise it in Unit 2."
+      ]
+    },
+    {
+      "title": "Put この, その or あの before a noun",
+      "pattern": "この / その / あの + N",
+      "explanation": "この, その and あの cannot stand alone; a noun must follow them. この ほん is this book, あの ひと is that person over there.",
+      "examples": [
+        {
+          "japanese": "この ほんは なんですか。",
+          "romaji": "Kono hon wa nan desu ka.",
+          "meaning": "What is this book?"
+        },
+        {
+          "japanese": "その かばんは なんですか。",
+          "romaji": "Sono kaban wa nan desu ka.",
+          "meaning": "What is that bag?"
+        },
+        {
+          "japanese": "あの ひとは せんせいです。",
+          "romaji": "Ano hito wa sensei desu.",
+          "meaning": "That person over there is a teacher."
+        },
+        {
+          "japanese": "あの ひとは だれですか。",
+          "romaji": "Ano hito wa dare desu ka.",
+          "meaning": "Who is that person over there?"
+        }
+      ],
+      "notes": [
+        "この は … is wrong: この always needs its noun."
+      ]
+    }
+  ],
+  "examples": [
+    [
+      "これは ほんです。",
+      "This is a book."
+    ],
+    [
+      "その かばんは なんですか。",
+      "What is that bag?"
+    ],
+    [
+      "あの ひとは せんせいです。",
+      "That person over there is a teacher."
+    ],
+    [
+      "あれは なんですか。",
+      "What is that over there?"
+    ]
+  ],
+  "dialogue": [
+    [
+      "アン",
+      "これは なんですか。",
+      "けん",
+      "これは かばんです。"
+    ],
+    [
+      "けん",
+      "あの ひとは だれですか。",
+      "アン",
+      "たなかせんせいです。"
+    ],
+    [
+      "マリア",
+      "その ほんは なんですか。",
+      "さくら",
+      "にほんごの ほんです。"
+    ],
+    [
+      "さくら",
+      "あれは なんですか。",
+      "マリア",
+      "あれも かばんです。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Photo captions",
+    "text_jp": "この ひとは マリアさんです。マリアさんは アメリカじんです。20さいです。\nその ひとは ミンさんです。ミンさんは ベトナムから きました。\nあの ひとは せんせいです。なまえは たなかです。たなかせんせいは にほんじんです。",
+    "en_translation": "This person is Maria. Maria is American. She is 20.\nThat person is Minh. Minh came from Vietnam.\nThat person over there is the teacher. Her name is Tanaka. Ms Tanaka is Japanese.",
+    "questions": [
+      {
+        "prompt": "What is the teacher's name?",
+        "options": [
+          "Maria",
+          "Tanaka",
+          "Minh",
+          "Ken"
+        ],
+        "correct": "Tanaka",
+        "explanation": "なまえは たなかです。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Minh came from Vietnam.",
+        "answer": "true",
+        "explanation": "ミンさんは ベトナムから きました。"
+      },
+      {
+        "type": "true-false",
+        "statement": "Maria is the teacher.",
+        "answer": "false",
+        "explanation": "あの ひとは せんせいです。なまえは たなかです。"
+      },
+      {
+        "type": "gap",
+        "sentence": "あの ひとは ___です。",
+        "answers": [
+          "せんせい"
+        ],
+        "explanation": "あの ひとは せんせいです。"
+      },
+      {
+        "type": "order",
+        "prompt": "Put the people in the order the captions describe them.",
+        "steps": [
+          "Maria",
+          "Minh",
+          "Ms Tanaka"
+        ],
+        "explanation": "この → その → あの."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "What does あれ mean?",
+      "options": [
+        "this",
+        "that near you",
+        "that over there",
+        "who"
+      ],
+      "correct": "that over there",
+      "explanation": "あれ points to something away from both speakers."
+    },
+    {
+      "prompt": "Complete: この ___ は ほんです。",
+      "options": [
+        "これ",
+        "です",
+        "か",
+        "ほん"
+      ],
+      "correct": "ほん",
+      "explanation": "この must be followed by a noun."
+    },
+    {
+      "prompt": "Which is correct?",
+      "options": [
+        "これは ほんです。",
+        "この は ほんです。",
+        "これ ほんです。",
+        "このです ほん。"
+      ],
+      "correct": "これは ほんです。",
+      "explanation": "これ can stand by itself; use は before the description."
+    },
+    {
+      "prompt": "Translate: That is a bag.",
+      "options": [
+        "そのは かばんです。",
+        "それは かばんです。",
+        "あれ かばんですか。",
+        "これは かばんです。"
+      ],
+      "correct": "それは かばんです。",
+      "explanation": "それ is that; かばん is bag."
+    },
+    {
+      "prompt": "Choose the phrase for that person over there.",
+      "options": [
+        "あれ ひと",
+        "そのです",
+        "あの ひと",
+        "これ ひと"
+      ],
+      "correct": "あの ひと",
+      "explanation": "あの must come before the noun ひと."
+    },
+    {
+      "prompt": "The object is near the listener, not you. Which word do you use?",
+      "options": [
+        "これ",
+        "あれ",
+        "この",
+        "それ"
+      ],
+      "correct": "それ",
+      "explanation": "そ- words point near the listener."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which word must come before a noun?",
+      "options": [
+        "この",
+        "これ",
+        "それ",
+        "あれ"
+      ],
+      "correct": "この",
+      "explanation": "この is used as この + noun."
+    },
+    {
+      "prompt": "Complete: ___ は せんせいです。 (That person over there is a teacher.)",
+      "options": [
+        "あれ",
+        "あの ひと",
+        "この",
+        "その"
+      ],
+      "correct": "あの ひと",
+      "explanation": "Use あの ひと for a person, not あれ."
+    },
+    {
+      "prompt": "Translate: What is this book?",
+      "options": [
+        "これは ほん です。",
+        "このは ほんですか。",
+        "この ほんは なんですか。",
+        "ほん このです。"
+      ],
+      "correct": "この ほんは なんですか。",
+      "explanation": "この comes directly before ほん."
+    },
+    {
+      "prompt": "You are holding a book. Which question is natural?",
+      "options": [
+        "このは なんですか。",
+        "あの なんですか。",
+        "それ ですか。",
+        "これは なんですか。"
+      ],
+      "correct": "これは なんですか。",
+      "explanation": "Use これ by itself for something in your hand."
+    },
+    {
+      "prompt": "Choose the meaning of あの ひとは せんせいです。",
+      "options": [
+        "That person over there is a teacher.",
+        "This teacher is a person.",
+        "Is that a teacher?",
+        "Who is this book?"
+      ],
+      "correct": "That person over there is a teacher.",
+      "explanation": "あの ひと is that person over there; せんせい is teacher."
+    }
+  ],
+  "recycled_from": [],
+  "skill_notes": "",
+  "review_flags": []
+}

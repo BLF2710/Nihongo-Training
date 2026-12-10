@@ -1,0 +1,497 @@
+{
+  "id": "japanese-n2-unit-4-unbearably",
+  "slug": "n2-unit-4-unbearably",
+  "unit": "Japanese N2 Unit 4",
+  "unit_number": 4,
+  "lesson_number": 2,
+  "is_review": false,
+  "title": "I Miss Him So Much",
+  "title_jp": "〜て たまらない",
+  "objectives": [
+    "I can say a feeling is unbearable.",
+    "Say a feeling is unbearable with V-て / adj-くて たまらない",
+    "Use 〜てならない and 〜てしょうがない",
+    "Talk about animals: cows, horses, cats, feathers and fur"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>牛<rt>うし</rt></ruby>",
+      "",
+      "cow"
+    ],
+    [
+      "<ruby>牛肉<rt>ぎゅうにく</rt></ruby>",
+      "",
+      "beef"
+    ],
+    [
+      "<ruby>馬<rt>うま</rt></ruby>",
+      "",
+      "horse"
+    ],
+    [
+      "<ruby>猫<rt>ねこ</rt></ruby>",
+      "",
+      "cat"
+    ],
+    [
+      "<ruby>子猫<rt>こねこ</rt></ruby>",
+      "",
+      "kitten"
+    ],
+    [
+      "<ruby>羽<rt>はね</rt></ruby>",
+      "",
+      "feather; wing"
+    ],
+    [
+      "<ruby>毛<rt>け</rt></ruby>",
+      "",
+      "hair, fur"
+    ],
+    [
+      "<ruby>鳴<rt>な</rt></ruby>く",
+      "",
+      "(animal, bird) to cry, sing"
+    ],
+    [
+      "〜てたまらない",
+      "",
+      "unbearably, so (that I can't stand it)"
+    ],
+    [
+      "〜てならない",
+      "",
+      "can't help feeling"
+    ],
+    [
+      "〜てしょうがない",
+      "",
+      "terribly, so much (casual)"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "牛",
+      "word_reading": "うし"
+    },
+    {
+      "word_japanese": "牛肉",
+      "word_reading": "ぎゅうにく"
+    },
+    {
+      "word_japanese": "馬",
+      "word_reading": "うま"
+    },
+    {
+      "word_japanese": "猫",
+      "word_reading": "ねこ"
+    },
+    {
+      "word_japanese": "子猫",
+      "word_reading": "こねこ"
+    },
+    {
+      "word_japanese": "羽",
+      "word_reading": "はね"
+    },
+    {
+      "word_japanese": "毛",
+      "word_reading": "け"
+    },
+    {
+      "word_japanese": "鳴く",
+      "word_reading": "なく"
+    }
+  ],
+  "concept": {
+    "title": "Unbearably",
+    "text": "V-て / adj-くて / な-adj で + たまらない says a feeling or sensation is so strong you can hardly stand it:\n<ruby>猫<rt>ねこ</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いたくてたまらない。 I miss my cat terribly.\n\nてならない is more formal and often goes with feelings that come by themselves: <ruby>気<rt>き</rt></ruby>になってならない (I can't stop worrying).\n\nてしょうがない (or てしかたがない) is the casual version.\n\nAll three describe the speaker's own feelings.",
+    "examples": [
+      "<ruby>今日<rt>きょう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>くてたまらない。",
+      "ひまでしょうがない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Unbearably: 〜てたまらない",
+      "pattern": "V-たくて / adj-くて / な-adj で + たまらない",
+      "explanation": "For strong feelings, wishes and physical sensations of the speaker.",
+      "examples": [
+        {
+          "japanese": "<ruby>国<rt>くに</rt></ruby>に<ruby>残<rt>のこ</rt></ruby>した<ruby>猫<rt>ねこ</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いたくてたまらない。",
+          "romaji": "",
+          "meaning": "I'm dying to see the cat I left back home."
+        },
+        {
+          "japanese": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>くてたまらない。",
+          "romaji": "",
+          "meaning": "It's unbearably hot today."
+        },
+        {
+          "japanese": "<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>して、うれしくてたまらない。",
+          "romaji": "",
+          "meaning": "I'm so happy I passed the exam."
+        },
+        {
+          "japanese": "<ruby>子猫<rt>こねこ</rt></ruby>がかわいくてたまらない。",
+          "romaji": "",
+          "meaning": "The kitten is just too cute."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Can't help feeling: 〜てならない / 〜てしょうがない",
+      "pattern": "V-て / adj-くて / な-adj で + ならない / しょうがない",
+      "explanation": "てならない is written and formal, often with feelings that rise by themselves (<ruby>思<rt>おも</rt></ruby>われる, <ruby>気<rt>き</rt></ruby>になる). てしょうがない is casual.",
+      "examples": [
+        {
+          "japanese": "こきょうのことが<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>されてならない。",
+          "romaji": "",
+          "meaning": "I can't stop thinking of my hometown."
+        },
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>が<ruby>気<rt>き</rt></ruby>になってならない。",
+          "romaji": "",
+          "meaning": "I can't stop worrying about what he said."
+        },
+        {
+          "japanese": "ひまでしょうがない。",
+          "romaji": "",
+          "meaning": "I'm bored stiff."
+        },
+        {
+          "japanese": "<ruby>犬<rt>いぬ</rt></ruby>が<ruby>夜中<rt>よなか</rt></ruby>に<ruby>鳴<rt>な</rt></ruby>いて、うるさくてしょうがない。",
+          "romaji": "",
+          "meaning": "The dog barks at night and it's terribly noisy."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>北海道<rt>ほっかいどう</rt></ruby>で<ruby>牛<rt>うし</rt></ruby>や<ruby>馬<rt>うま</rt></ruby>を<ruby>見<rt>み</rt></ruby>た。",
+      "I saw cows and horses in Hokkaido."
+    ],
+    [
+      "<ruby>今夜<rt>こんや</rt></ruby>は<ruby>牛肉<rt>ぎゅうにく</rt></ruby>のカレーにしよう。",
+      "Let's have beef curry tonight."
+    ],
+    [
+      "<ruby>服<rt>ふく</rt></ruby>に<ruby>猫<rt>ねこ</rt></ruby>の<ruby>毛<rt>け</rt></ruby>がついている。",
+      "There's cat hair on your clothes."
+    ],
+    [
+      "<ruby>朝<rt>あさ</rt></ruby>、<ruby>鳥<rt>とり</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>く<ruby>声<rt>こえ</rt></ruby>で<ruby>目<rt>め</rt></ruby>がさめた。",
+      "I woke up to the sound of birds singing."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>国<rt>くに</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いたい？",
+      "リー",
+      "うん、<ruby>会<rt>あ</rt></ruby>いたくてたまらないよ。<ruby>特<rt>とく</rt></ruby>にうちの<ruby>猫<rt>ねこ</rt></ruby>に。"
+    ],
+    [
+      "アナ",
+      "<ruby>顔色<rt>かおいろ</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いですね。",
+      "たなか",
+      "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>のことが<ruby>気<rt>き</rt></ruby>になってならないんです。"
+    ],
+    [
+      "マイ",
+      "<ruby>夏休<rt>なつやす</rt></ruby>み、<ruby>何<rt>なに</rt></ruby>してる？",
+      "ゆき",
+      "<ruby>何<rt>なに</rt></ruby>もしてない。ひまでしょうがないよ。"
+    ],
+    [
+      "<ruby>子<rt>こ</rt></ruby>ども",
+      "この<ruby>白<rt>しろ</rt></ruby>い<ruby>羽<rt>はね</rt></ruby>、<ruby>何<rt>なん</rt></ruby>の<ruby>羽<rt>はね</rt></ruby>？",
+      "<ruby>母<rt>はは</rt></ruby>",
+      "<ruby>鳥<rt>とり</rt></ruby>の<ruby>羽<rt>はね</rt></ruby>よ。きれいね。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "牛",
+      "onyomi": [
+        "ギュウ"
+      ],
+      "kunyomi": [
+        "うし"
+      ],
+      "meaning_en": "cow",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "牛",
+          "reading": "うし",
+          "en": "cow"
+        },
+        {
+          "word": "牛肉",
+          "reading": "ぎゅうにく",
+          "en": "beef"
+        }
+      ],
+      "mnemonic": "A cow's head with its horns seen from the front."
+    },
+    {
+      "char": "馬",
+      "onyomi": [
+        "バ",
+        "メ",
+        "マ",
+        "ボ",
+        "モ"
+      ],
+      "kunyomi": [
+        "うま",
+        "ま"
+      ],
+      "meaning_en": "horse",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "馬",
+          "reading": "うま",
+          "en": "horse"
+        },
+        {
+          "word": "乗馬",
+          "reading": "じょうば",
+          "en": "horse riding"
+        }
+      ],
+      "mnemonic": "A horse with its mane flying and four legs (灬)."
+    },
+    {
+      "char": "猫",
+      "onyomi": [
+        "ビョウ"
+      ],
+      "kunyomi": [
+        "ねこ"
+      ],
+      "meaning_en": "cat",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "猫",
+          "reading": "ねこ",
+          "en": "cat"
+        },
+        {
+          "word": "子猫",
+          "reading": "こねこ",
+          "en": "kitten"
+        }
+      ],
+      "mnemonic": "An animal (犭) that hunts in the fields and sprouts (苗)."
+    },
+    {
+      "char": "羽",
+      "onyomi": [
+        "ウ"
+      ],
+      "kunyomi": [
+        "は",
+        "わ",
+        "はね"
+      ],
+      "meaning_en": "feather, wing",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "羽",
+          "reading": "はね",
+          "en": "feather"
+        },
+        {
+          "word": "羽田",
+          "reading": "はねだ",
+          "en": "Haneda"
+        }
+      ],
+      "mnemonic": "A pair of wings."
+    },
+    {
+      "char": "毛",
+      "onyomi": [
+        "モウ"
+      ],
+      "kunyomi": [
+        "け"
+      ],
+      "meaning_en": "hair, fur",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "毛",
+          "reading": "け",
+          "en": "hair"
+        },
+        {
+          "word": "毛布",
+          "reading": "もうふ",
+          "en": "blanket"
+        }
+      ],
+      "mnemonic": "A single hair with fine strands branching off."
+    },
+    {
+      "char": "鳴",
+      "onyomi": [
+        "メイ"
+      ],
+      "kunyomi": [
+        "な.く",
+        "な.る",
+        "な.らす"
+      ],
+      "meaning_en": "cry, sing",
+      "stroke_count": 14,
+      "example_words": [
+        {
+          "word": "鳴く",
+          "reading": "なく",
+          "en": "to sing, cry"
+        },
+        {
+          "word": "悲鳴",
+          "reading": "ひめい",
+          "en": "scream"
+        }
+      ],
+      "mnemonic": "A mouth (口) and a bird (鳥): singing."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>今日<rt>きょう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>くて＿＿。",
+      "options": [
+        "すぎない",
+        "ほかならない",
+        "たまらない",
+        "かぎらない"
+      ],
+      "correct": "たまらない",
+      "explanation": "Unbearably: てたまらない."
+    },
+    {
+      "prompt": "Complete: <ruby>子猫<rt>こねこ</rt></ruby>がかわい＿＿たまらない。",
+      "options": [
+        "い",
+        "くで",
+        "かった",
+        "くて"
+      ],
+      "correct": "くて",
+      "explanation": "Adjective: 〜くてたまらない."
+    },
+    {
+      "prompt": "Which is the most casual?",
+      "options": [
+        "ひまでしょうがない。",
+        "ひまでならない。",
+        "ひまでたまらない。",
+        "ひまにほかならない。"
+      ],
+      "correct": "ひまでしょうがない。",
+      "explanation": "てしょうがない is casual."
+    },
+    {
+      "prompt": "Which word means \"kitten\"?",
+      "options": [
+        "<ruby>子牛<rt>こうし</rt></ruby>",
+        "<ruby>子猫<rt>こねこ</rt></ruby>",
+        "<ruby>子馬<rt>こうま</rt></ruby>",
+        "<ruby>子犬<rt>こいぬ</rt></ruby>"
+      ],
+      "correct": "<ruby>子猫<rt>こねこ</rt></ruby>",
+      "explanation": "<ruby>子猫<rt>こねこ</rt></ruby>: kitten."
+    },
+    {
+      "prompt": "How is 牛肉⁠ read?",
+      "options": [
+        "うしにく",
+        "ぎゅにく",
+        "ぎゅうにく",
+        "ごうにく"
+      ],
+      "correct": "ぎゅうにく",
+      "explanation": "牛肉⁠ is read ぎゅうにく."
+    },
+    {
+      "prompt": "Review (lesson 1): complete それはうわさに＿＿。",
+      "options": [
+        "たまらない",
+        "ならない",
+        "しょうがない",
+        "すぎない"
+      ],
+      "correct": "すぎない",
+      "explanation": "Merely: にすぎない."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>彼<rt>かれ</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>が<ruby>気<rt>き</rt></ruby>になってならない。",
+      "options": [
+        "I can't stop worrying about what he said.",
+        "I didn't hear what he said.",
+        "His words don't matter to me.",
+        "He worries about my words."
+      ],
+      "correct": "I can't stop worrying about what he said.",
+      "explanation": "てならない: can't help feeling."
+    },
+    {
+      "prompt": "Which word means \"to cry (of animals)\"?",
+      "options": [
+        "なく",
+        "<ruby>鳴<rt>な</rt></ruby>く",
+        "<ruby>無<rt>な</rt></ruby>く",
+        "<ruby>成<rt>な</rt></ruby>る"
+      ],
+      "correct": "<ruby>鳴<rt>な</rt></ruby>く",
+      "explanation": "<ruby>鳴<rt>な</rt></ruby>く: animals and birds."
+    },
+    {
+      "prompt": "Read: <ruby>服<rt>ふく</rt></ruby>に<ruby>猫<rt>ねこ</rt></ruby>の<ruby>毛<rt>け</rt></ruby>がついている。",
+      "options": [
+        "The cat is wearing clothes.",
+        "The cat is under the clothes.",
+        "There is cat hair on the clothes.",
+        "The clothes are made of cat fur."
+      ],
+      "correct": "There is cat hair on the clothes.",
+      "explanation": "<ruby>毛<rt>け</rt></ruby>: hair, fur."
+    },
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>国<rt>くに</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いたいたまらない。",
+        "<ruby>国<rt>くに</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いたくてにすぎない。",
+        "<ruby>国<rt>くに</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>に<ruby>会<rt>あ</rt></ruby>ってたまる。",
+        "<ruby>国<rt>くに</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いたくてたまらない。"
+      ],
+      "correct": "<ruby>国<rt>くに</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いたくてたまらない。",
+      "explanation": "〜たくてたまらない."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-4-merely"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

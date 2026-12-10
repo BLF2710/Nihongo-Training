@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n1-unit-1-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "nari",
+      "prompt": "Complete: <ruby>彼<rt>かれ</rt></ruby>は<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る＿＿、<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けた。",
+      "options": [
+        "ものの",
+        "なり",
+        "ことに",
+        "とか"
+      ],
+      "correctIndex": 1,
+      "explanation": "The instant: V-る + なり."
+    },
+    {
+      "id": "nari-use",
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>私<rt>わたし</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るなり、<ruby>寝<rt>ね</rt></ruby>るつもりだ。",
+        "<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るなり、<ruby>寝<rt>ね</rt></ruby>なさい。",
+        "<ruby>彼<rt>かれ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ったなり、<ruby>寝<rt>ね</rt></ruby>てしまった。",
+        "<ruby>彼<rt>かれ</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るなり、<ruby>寝<rt>ね</rt></ruby>てしまった。"
+      ],
+      "correctIndex": 3,
+      "explanation": "なり: someone else, a past event, V-る."
+    },
+    {
+      "id": "ya-ina-ya",
+      "prompt": "Complete: ドアが<ruby>開<rt>ひら</rt></ruby>くや＿＿、<ruby>子<rt>こ</rt></ruby>どもたちが<ruby>飛<rt>と</rt></ruby>び<ruby>出<rt>だ</rt></ruby>した。",
+      "options": [
+        "<ruby>否<rt>いな</rt></ruby>や",
+        "<ruby>否<rt>いな</rt></ruby>か",
+        "<ruby>否<rt>いな</rt></ruby>に",
+        "<ruby>否<rt>いな</rt></ruby>で"
+      ],
+      "correctIndex": 0,
+      "explanation": "No sooner than: や<ruby>否<rt>いな</rt></ruby>や."
+    },
+    {
+      "id": "ya-ina-ya-read",
+      "prompt": "Read: <ruby>新<rt>あたら</rt></ruby>しい<ruby>政策<rt>せいさく</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>されるや<ruby>否<rt>いな</rt></ruby>や、<ruby>激<rt>はげ</rt></ruby>しい<ruby>反応<rt>はんのう</rt></ruby>があった。",
+      "options": [
+        "The policy was announced after a long debate.",
+        "Nobody reacted to the new policy.",
+        "The new policy drew a fierce reaction as soon as it was announced.",
+        "The reaction came a year later."
+      ],
+      "correctIndex": 2,
+      "explanation": "や<ruby>否<rt>いな</rt></ruby>や: no sooner than."
+    },
+    {
+      "id": "sobakara",
+      "prompt": "Complete: <ruby>単語<rt>たんご</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>える＿＿<ruby>忘<rt>わす</rt></ruby>れてしまう。",
+      "options": [
+        "なり",
+        "や<ruby>否<rt>いな</rt></ruby>や",
+        "ものの",
+        "そばから"
+      ],
+      "correctIndex": 3,
+      "explanation": "Again and again: そばから."
+    },
+    {
+      "id": "sobakara-use",
+      "prompt": "Which use of そばから is natural?",
+      "options": [
+        "<ruby>昨日<rt>きのう</rt></ruby><ruby>一度<rt>いちど</rt></ruby>だけ、<ruby>片付<rt>かたづ</rt></ruby>けたそばから<ruby>散<rt>ち</rt></ruby>らかした。",
+        "<ruby>片付<rt>かたづ</rt></ruby>けたそばから、<ruby>子<rt>こ</rt></ruby>どもが<ruby>散<rt>ち</rt></ruby>らかす。",
+        "<ruby>片付<rt>かたづ</rt></ruby>けるそばから、<ruby>手伝<rt>てつだ</rt></ruby>ってください。",
+        "<ruby>片付<rt>かたづ</rt></ruby>けたそばから、きれいになった。"
+      ],
+      "correctIndex": 1,
+      "explanation": "そばから: a repeated, frustrating pattern."
+    },
+    {
+      "id": "kawakiri",
+      "prompt": "Complete: <ruby>東京<rt>とうきょう</rt></ruby>を＿＿、<ruby>全国<rt>ぜんこく</rt></ruby>でコンサートを<ruby>行<rt>おこな</rt></ruby>う。",
+      "options": [
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "そばから",
+        "なり",
+        "や<ruby>否<rt>いな</rt></ruby>や"
+      ],
+      "correctIndex": 0,
+      "explanation": "Starting with: を<ruby>皮切<rt>かわき</rt></ruby>りに."
+    },
+    {
+      "id": "itaru-made",
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どもからお<ruby>年寄<rt>としよ</rt></ruby>りに＿＿、みんなが<ruby>楽<rt>たの</rt></ruby>しめる。",
+      "options": [
+        "いたって",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "いたるまで",
+        "そばから"
+      ],
+      "correctIndex": 2,
+      "explanation": "Even down to: にいたるまで."
+    },
+    {
+      "id": "itatte",
+      "prompt": "Complete: <ruby>事故<rt>じこ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きるに＿＿、ようやく<ruby>対策<rt>たいさく</rt></ruby>が<ruby>取<rt>と</rt></ruby>られた。",
+      "options": [
+        "いたるまで",
+        "いたって",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "なり"
+      ],
+      "correctIndex": 1,
+      "explanation": "Only when it came to: にいたって."
+    },
+    {
+      "id": "kagiri-ni",
+      "prompt": "Complete: <ruby>今日<rt>きょう</rt></ruby>を＿＿、たばこをやめる。",
+      "options": [
+        "いたって",
+        "<ruby>皮切<rt>かわき</rt></ruby>りに",
+        "そばから",
+        "<ruby>限<rt>かぎ</rt></ruby>りに"
+      ],
+      "correctIndex": 3,
+      "explanation": "As of: を<ruby>限<rt>かぎ</rt></ruby>りに."
+    },
+    {
+      "id": "saigo-ni",
+      "prompt": "Read: その<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>最後<rt>さいご</rt></ruby>に、<ruby>彼<rt>かれ</rt></ruby>かられんらくはない。",
+      "options": [
+        "His last letter arrived today.",
+        "He writes to me every week.",
+        "I haven't heard from him since that letter.",
+        "I sent him a final letter."
+      ],
+      "correctIndex": 2,
+      "explanation": "を<ruby>最後<rt>さいご</rt></ruby>に: since that last time."
+    },
+    {
+      "id": "vocab-taido",
+      "prompt": "Which word means \"attitude\"?",
+      "options": [
+        "<ruby>態度<rt>たいど</rt></ruby>",
+        "<ruby>状態<rt>じょうたい</rt></ruby>",
+        "<ruby>反応<rt>はんのう</rt></ruby>",
+        "<ruby>対策<rt>たいさく</rt></ruby>"
+      ],
+      "correctIndex": 0,
+      "explanation": "<ruby>態度<rt>たいど</rt></ruby>: attitude."
+    },
+    {
+      "id": "vocab-haiyuu",
+      "prompt": "Which word means \"actor\"?",
+      "options": [
+        "<ruby>演奏<rt>えんそう</rt></ruby>",
+        "<ruby>合唱<rt>がっしょう</rt></ruby>",
+        "<ruby>劇場<rt>げきじょう</rt></ruby>",
+        "<ruby>俳優<rt>はいゆう</rt></ruby>"
+      ],
+      "correctIndex": 3,
+      "explanation": "<ruby>俳優<rt>はいゆう</rt></ruby>: actor."
+    },
+    {
+      "id": "kanji-kyuuden",
+      "prompt": "How is 宮殿⁠ read?",
+      "options": [
+        "みやでん",
+        "きゅうでん",
+        "きゅうてん",
+        "ぐうでん"
+      ],
+      "correctIndex": 1,
+      "explanation": "宮殿⁠ is read きゅうでん."
+    },
+    {
+      "id": "kanji-ryougae",
+      "prompt": "How is 両替⁠ read?",
+      "options": [
+        "りょうたい",
+        "りょうかえ",
+        "りょうがえ",
+        "りょがえ"
+      ],
+      "correctIndex": 2,
+      "explanation": "両替⁠ is read りょうがえ."
+    }
+  ]
+}

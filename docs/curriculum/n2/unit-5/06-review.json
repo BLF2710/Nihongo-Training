@@ -1,0 +1,289 @@
+{
+  "id": "japanese-n2-unit-5-review",
+  "slug": "n2-unit-5-review",
+  "unit": "Japanese N2 Unit 5",
+  "unit_number": 5,
+  "lesson_number": 6,
+  "is_review": true,
+  "title": "Unit 5 Review",
+  "title_jp": "ユニット5の ふくしゅう",
+  "objectives": [
+    "I can judge, compare and set standards.",
+    "Choose between から<ruby>言<rt>い</rt></ruby>うと, にしては, にもとづいて, を<ruby>問<rt>と</rt></ruby>わず and におうじて",
+    "Read a job advertisement"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>機械<rt>きかい</rt></ruby>",
+      "",
+      "machine"
+    ],
+    [
+      "<ruby>美術<rt>びじゅつ</rt></ruby>",
+      "",
+      "art, fine arts"
+    ],
+    [
+      "<ruby>生徒<rt>せいと</rt></ruby>",
+      "",
+      "pupil, school student"
+    ],
+    [
+      "<ruby>人形<rt>にんぎょう</rt></ruby>",
+      "",
+      "doll"
+    ],
+    [
+      "<ruby>知識<rt>ちしき</rt></ruby>",
+      "",
+      "knowledge"
+    ],
+    [
+      "<ruby>相談<rt>そうだん</rt></ruby>",
+      "",
+      "consultation, advice (+ する: to consult)"
+    ],
+    [
+      "<ruby>順番<rt>じゅんばん</rt></ruby>",
+      "",
+      "order, turn"
+    ],
+    [
+      "<ruby>大勢<rt>おおぜい</rt></ruby>",
+      "",
+      "a large number of people"
+    ],
+    [
+      "<ruby>制度<rt>せいど</rt></ruby>",
+      "",
+      "system, institution"
+    ],
+    [
+      "<ruby>判断<rt>はんだん</rt></ruby>",
+      "",
+      "judgement, decision (+ する)"
+    ]
+  ],
+  "kanji_form": [],
+  "concept": {
+    "title": "Unit 5 together",
+    "text": "Points of view and standards:\n・から<ruby>言<rt>い</rt></ruby>うと / から<ruby>見<rt>み</rt></ruby>ると: from the point of view of; からして: judging from, even\n・にしては / わりに: for a, considering\n・にもとづいて / をもとに / にそって: based on, from, following\n・を<ruby>問<rt>と</rt></ruby>わず / にかかわらず: regardless of; もかまわず: not caring\n・におうじて: according to; にこたえて: in response to",
+    "examples": [
+      "<ruby>初心者<rt>しょしんしゃ</rt></ruby>にしては、<ruby>上手<rt>じょうず</rt></ruby>だ。",
+      "<ruby>経験<rt>けいけん</rt></ruby>を<ruby>問<rt>と</rt></ruby>わず、ぼしゅうしています。"
+    ]
+  },
+  "grammar": [],
+  "examples": [
+    [
+      "<ruby>美術<rt>びじゅつ</rt></ruby>の<ruby>知識<rt>ちしき</rt></ruby>から<ruby>言<rt>い</rt></ruby>うと、この<ruby>人形<rt>にんぎょう</rt></ruby>はとても<ruby>古<rt>ふる</rt></ruby>い。",
+      "From what I know of art, this doll is very old."
+    ],
+    [
+      "この<ruby>機械<rt>きかい</rt></ruby>は、<ruby>生徒<rt>せいと</rt></ruby>のレベルにおうじて<ruby>問題<rt>もんだい</rt></ruby>を<ruby>出<rt>だ</rt></ruby>す。",
+      "This machine sets questions to suit each pupil's level."
+    ],
+    [
+      "<ruby>大勢<rt>おおぜい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>順番<rt>じゅんばん</rt></ruby>を<ruby>待<rt>ま</rt></ruby>っている。",
+      "A lot of people are waiting for their turn."
+    ],
+    [
+      "<ruby>新<rt>あたら</rt></ruby>しい<ruby>制度<rt>せいど</rt></ruby>について、<ruby>先生<rt>せんせい</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>して<ruby>判断<rt>はんだん</rt></ruby>した。",
+      "I decided after consulting my teacher about the new system."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "このかばん、<ruby>安<rt>やす</rt></ruby>いわりにじょうぶだね。",
+      "ゆき",
+      "うん、<ruby>値段<rt>ねだん</rt></ruby>から<ruby>言<rt>い</rt></ruby>うと、すごくお<ruby>得<rt>とく</rt></ruby>だよ。"
+    ],
+    [
+      "アナ",
+      "この<ruby>小説<rt>しょうせつ</rt></ruby>、<ruby>本当<rt>ほんとう</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>ですか。",
+      "たなか",
+      "<ruby>作者<rt>さくしゃ</rt></ruby>の<ruby>経験<rt>けいけん</rt></ruby>をもとに<ruby>書<rt>か</rt></ruby>かれたそうです。"
+    ],
+    [
+      "マイ",
+      "このボランティア、だれでもできる？",
+      "リー",
+      "うん、<ruby>経験<rt>けいけん</rt></ruby>を<ruby>問<rt>と</rt></ruby>わず、だいかんげいだって。"
+    ]
+  ],
+  "introduced_kanji": [],
+  "reading": {
+    "genre": "Job advertisement",
+    "text_jp": "【スタッフぼしゅう】ひかり<ruby>美術館<rt>びじゅつかん</rt></ruby>\n<ruby>当館<rt>とうかん</rt></ruby>では、<ruby>受付<rt>うけつけ</rt></ruby>と<ruby>案内<rt>あんない</rt></ruby>のスタッフをぼしゅうしています。ねんれい・<ruby>経験<rt>けいけん</rt></ruby>を<ruby>問<rt>と</rt></ruby>わず、<ruby>美術<rt>びじゅつ</rt></ruby>にきょうみのある<ruby>方<rt>かた</rt></ruby>ならだいかんげいです。\n<ruby>美術<rt>びじゅつ</rt></ruby>の<ruby>知識<rt>ちしき</rt></ruby>がなくても<ruby>心配<rt>しんぱい</rt></ruby>いりません。<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>は、マニュアルにそって<ruby>訓練<rt>くんれん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>います。\n<ruby>給料<rt>きゅうりょう</rt></ruby>は、<ruby>働<rt>はたら</rt></ruby>く<ruby>時間<rt>じかん</rt></ruby>と<ruby>経験<rt>けいけん</rt></ruby>におうじて<ruby>決<rt>き</rt></ruby>めます。<ruby>週<rt>しゅう</rt></ruby><ruby>二日<rt>ふつか</rt></ruby>から<ruby>働<rt>はたら</rt></ruby>けます。ご<ruby>相談<rt>そうだん</rt></ruby>ください。",
+    "en_translation": "[Staff wanted] Hikari Art Museum\nWe are looking for reception and guide staff. Anyone interested in art is very welcome, regardless of age or experience.\nDon't worry if you know nothing about art. For the first month, we will train you following our manual.\nPay is set according to the hours you work and your experience. You can work from two days a week. Please get in touch.",
+    "questions": [
+      {
+        "prompt": "What jobs are offered?",
+        "options": [
+          "Painters",
+          "Reception and guide staff",
+          "Cleaners and guards",
+          "Art teachers"
+        ],
+        "correct": "Reception and guide staff",
+        "explanation": "<ruby>受付<rt>うけつけ</rt></ruby>と<ruby>案内<rt>あんない</rt></ruby>のスタッフ。"
+      },
+      {
+        "prompt": "Who can apply?",
+        "options": [
+          "Only experienced staff",
+          "Only art students",
+          "Anyone interested in art, whatever their age or experience",
+          "Only young people"
+        ],
+        "correct": "Anyone interested in art, whatever their age or experience",
+        "explanation": "ねんれい・<ruby>経験<rt>けいけん</rt></ruby>を<ruby>問<rt>と</rt></ruby>わず。"
+      },
+      {
+        "type": "true-false",
+        "statement": "You need to know a lot about art to apply.",
+        "answer": "false",
+        "explanation": "<ruby>美術<rt>びじゅつ</rt></ruby>の<ruby>知識<rt>ちしき</rt></ruby>がなくても<ruby>心配<rt>しんぱい</rt></ruby>いりません。"
+      },
+      {
+        "type": "gap",
+        "sentence": "<ruby>給料<rt>きゅうりょう</rt></ruby>は、<ruby>働<rt>はたら</rt></ruby>く<ruby>時間<rt>じかん</rt></ruby>と<ruby>経験<rt>けいけん</rt></ruby>に___<ruby>決<rt>き</rt></ruby>めます。",
+        "answers": [
+          "おうじて"
+        ],
+        "explanation": "におうじて: according to."
+      },
+      {
+        "type": "evidence",
+        "prompt": "Which sentence explains the training?",
+        "explanation": "<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>は、マニュアルにそって<ruby>訓練<rt>くんれん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>います。",
+        "paragraph": 3,
+        "sentence": 2
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>値段<rt>ねだん</rt></ruby>から＿＿、こちらがお<ruby>得<rt>とく</rt></ruby>だ。",
+      "options": [
+        "しては",
+        "<ruby>問<rt>と</rt></ruby>わず",
+        "<ruby>言<rt>い</rt></ruby>うと",
+        "おうじて"
+      ],
+      "correct": "<ruby>言<rt>い</rt></ruby>うと",
+      "explanation": "From the point of view: から<ruby>言<rt>い</rt></ruby>うと."
+    },
+    {
+      "prompt": "Complete: <ruby>初心者<rt>しょしんしゃ</rt></ruby>に＿＿、<ruby>上手<rt>じょうず</rt></ruby>だ。",
+      "options": [
+        "おうじて",
+        "<ruby>問<rt>と</rt></ruby>わず",
+        "もとづいて",
+        "しては"
+      ],
+      "correct": "しては",
+      "explanation": "For a: にしては."
+    },
+    {
+      "prompt": "Complete: <ruby>本当<rt>ほんとう</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>に＿＿<ruby>作<rt>つく</rt></ruby>られた<ruby>映画<rt>えいが</rt></ruby>。",
+      "options": [
+        "もとづいて",
+        "おうじて",
+        "<ruby>問<rt>と</rt></ruby>わず",
+        "しては"
+      ],
+      "correct": "もとづいて",
+      "explanation": "Based on: にもとづいて."
+    },
+    {
+      "prompt": "Complete: <ruby>男女<rt>だんじょ</rt></ruby>を＿＿、<ruby>人気<rt>にんき</rt></ruby>がある。",
+      "options": [
+        "おうじて",
+        "<ruby>問<rt>と</rt></ruby>わず",
+        "もとづいて",
+        "しては"
+      ],
+      "correct": "<ruby>問<rt>と</rt></ruby>わず",
+      "explanation": "Regardless of: を<ruby>問<rt>と</rt></ruby>わず."
+    },
+    {
+      "prompt": "Complete: <ruby>季節<rt>きせつ</rt></ruby>に＿＿、メニューを<ruby>変<rt>か</rt></ruby>える。",
+      "options": [
+        "<ruby>問<rt>と</rt></ruby>わず",
+        "しては",
+        "おうじて",
+        "こたえて"
+      ],
+      "correct": "おうじて",
+      "explanation": "According to: におうじて."
+    },
+    {
+      "prompt": "Which word means \"knowledge\"?",
+      "options": [
+        "<ruby>相談<rt>そうだん</rt></ruby>",
+        "<ruby>判断<rt>はんだん</rt></ruby>",
+        "<ruby>制度<rt>せいど</rt></ruby>",
+        "<ruby>知識<rt>ちしき</rt></ruby>"
+      ],
+      "correct": "<ruby>知識<rt>ちしき</rt></ruby>",
+      "explanation": "<ruby>知識<rt>ちしき</rt></ruby>: knowledge."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Which sentence is natural?",
+      "options": [
+        "<ruby>安<rt>やす</rt></ruby>いわりに、じょうぶだ。",
+        "<ruby>安<rt>やす</rt></ruby>いにしては、じょうぶだ。",
+        "<ruby>安<rt>やす</rt></ruby>いのわりに、じょうぶだ。",
+        "<ruby>安<rt>やす</rt></ruby>いを<ruby>問<rt>と</rt></ruby>わず、じょうぶだ。"
+      ],
+      "correct": "<ruby>安<rt>やす</rt></ruby>いわりに、じょうぶだ。",
+      "explanation": "Adjectives join わりに directly."
+    },
+    {
+      "prompt": "Read: <ruby>先生<rt>せんせい</rt></ruby>からして<ruby>遅刻<rt>ちこく</rt></ruby>するのだから、<ruby>学生<rt>がくせい</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れるのも<ruby>無理<rt>むり</rt></ruby>はない。",
+      "options": [
+        "The teacher is never late.",
+        "Even the teacher is late, so no wonder the students are.",
+        "The students make the teacher late.",
+        "The teacher scolds late students."
+      ],
+      "correct": "Even the teacher is late, so no wonder the students are.",
+      "explanation": "からして: even."
+    },
+    {
+      "prompt": "Which word means \"a large number of people\"?",
+      "options": [
+        "<ruby>順番<rt>じゅんばん</rt></ruby>",
+        "<ruby>生徒<rt>せいと</rt></ruby>",
+        "<ruby>大勢<rt>おおぜい</rt></ruby>",
+        "<ruby>人形<rt>にんぎょう</rt></ruby>"
+      ],
+      "correct": "<ruby>大勢<rt>おおぜい</rt></ruby>",
+      "explanation": "<ruby>大勢<rt>おおぜい</rt></ruby>: many people."
+    },
+    {
+      "prompt": "Read: ファンの<ruby>声<rt>こえ</rt></ruby>にこたえて、もう<ruby>一曲<rt>いっきょく</rt></ruby><ruby>歌<rt>うた</rt></ruby>った。",
+      "options": [
+        "The fans sang one more song.",
+        "She refused to sing again.",
+        "She sang according to her own plan.",
+        "She sang one more song because the fans wanted it."
+      ],
+      "correct": "She sang one more song because the fans wanted it.",
+      "explanation": "にこたえて: in response to."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n2-unit-5-judging-from",
+    "japanese-n2-unit-5-for-a",
+    "japanese-n2-unit-5-based-on",
+    "japanese-n2-unit-5-regardless",
+    "japanese-n2-unit-5-in-response"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

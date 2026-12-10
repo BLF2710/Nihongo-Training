@@ -1,0 +1,186 @@
+{
+  "id": "japanese-n5-unit-1-assessment",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "greeting-evening",
+      "prompt": "You arrive in the evening. Which greeting fits?",
+      "options": [
+        "おはようございます。",
+        "こんばんは。",
+        "ありがとうございます。",
+        "またね。"
+      ],
+      "correctIndex": 1,
+      "explanation": "こんばんは is the evening greeting."
+    },
+    {
+      "id": "polite-thanks",
+      "prompt": "Someone you do not know well helps you. Choose a polite thank-you.",
+      "options": [
+        "おはよう。",
+        "こんばんは。",
+        "よろしくおねがいします。",
+        "ありがとうございます。"
+      ],
+      "correctIndex": 3,
+      "explanation": "ございます makes the thank-you polite."
+    },
+    {
+      "id": "get-attention",
+      "prompt": "You want to get someone's attention politely before asking a question. Choose the expression.",
+      "options": [
+        "すみません。",
+        "またね。",
+        "はい。",
+        "いいえ。"
+      ],
+      "correctIndex": 0,
+      "explanation": "すみません politely gets attention."
+    },
+    {
+      "id": "introduction-reading",
+      "prompt": "Read: わたしは マリアです。なまえは なんですか。 What is Maria doing?",
+      "options": [
+        "Asking someone's age",
+        "Saying where she comes from",
+        "Introducing herself and asking a name",
+        "Asking what an object is"
+      ],
+      "correctIndex": 2,
+      "explanation": "She gives her name, then asks なまえは なんですか."
+    },
+    {
+      "id": "topic-sound",
+      "prompt": "In わたしは さくらです, how is は pronounced?",
+      "options": [
+        "ha",
+        "ka",
+        "na",
+        "wa"
+      ],
+      "correctIndex": 3,
+      "explanation": "The topic particle は is read wa."
+    },
+    {
+      "id": "origin-reading",
+      "prompt": "Read: アメリカから きました。 What does the speaker tell you?",
+      "options": [
+        "They are twenty years old",
+        "They came from the United States",
+        "Their name is Amerika",
+        "They are holding a book"
+      ],
+      "correctIndex": 1,
+      "explanation": "から きました tells where someone came from."
+    },
+    {
+      "id": "nationality-reading",
+      "prompt": "Read: わたしは かんこくじんです。 What does this mean?",
+      "options": [
+        "I am Korean",
+        "I came from Vietnam",
+        "I am Japanese",
+        "Where is Korea?"
+      ],
+      "correctIndex": 0,
+      "explanation": "かんこく + じん: a Korean person."
+    },
+    {
+      "id": "question-ending",
+      "prompt": "Complete the polite question: それは ほんです___。",
+      "options": [
+        "から",
+        "じん",
+        "か",
+        "は"
+      ],
+      "correctIndex": 2,
+      "explanation": "か after です makes a question."
+    },
+    {
+      "id": "question-person",
+      "prompt": "Which question word asks about a person's identity?",
+      "options": [
+        "どこ",
+        "だれ",
+        "なん",
+        "なんさい"
+      ],
+      "correctIndex": 1,
+      "explanation": "だれ means who."
+    },
+    {
+      "id": "negative-reply",
+      "prompt": "Someone asks これは ほんですか。 The object is a bag. Which short reply fits?",
+      "options": [
+        "はい。",
+        "こんにちは。",
+        "またね。",
+        "いいえ。"
+      ],
+      "correctIndex": 3,
+      "explanation": "いいえ means no."
+    },
+    {
+      "id": "numbers-reading",
+      "prompt": "Which pair means four and nine?",
+      "options": [
+        "ろく・なな",
+        "さん・はち",
+        "よん・きゅう",
+        "ご・じゅう"
+      ],
+      "correctIndex": 2,
+      "explanation": "よん is four and きゅう is nine."
+    },
+    {
+      "id": "age-reading",
+      "prompt": "Read: なんさいですか。— わたしは 20さいです。 What did you learn?",
+      "options": [
+        "The person is twenty years old",
+        "The person's name",
+        "The person's nationality",
+        "Where the person came from"
+      ],
+      "correctIndex": 0,
+      "explanation": "20さい: twenty years old."
+    },
+    {
+      "id": "distant-object",
+      "prompt": "You point to an object far from both you and your listener. Which word means that one over there?",
+      "options": [
+        "それ",
+        "これ",
+        "この",
+        "あれ"
+      ],
+      "correctIndex": 3,
+      "explanation": "あ- words point far from both speakers."
+    },
+    {
+      "id": "this-bag",
+      "prompt": "Choose the correct phrase for this bag.",
+      "options": [
+        "これ かばん",
+        "この かばん",
+        "その かばん",
+        "あの かばん"
+      ],
+      "correctIndex": 1,
+      "explanation": "この + noun means this …."
+    },
+    {
+      "id": "combined-reading",
+      "prompt": "Read: あの ひとは せんせいです。 Choose the meaning.",
+      "options": [
+        "That person over there is a student",
+        "Is this a book?",
+        "That person over there is a teacher",
+        "Where is that bag?"
+      ],
+      "correctIndex": 2,
+      "explanation": "あの ひと is that person over there; せんせい is teacher."
+    }
+  ]
+}

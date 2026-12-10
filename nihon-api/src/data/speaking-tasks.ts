@@ -113,6 +113,61 @@ const TASKS: TaskSource[] = [
     instructions: "A colleague asks for meeting documents today. You can't finish them today: apologise, explain why, and say when you can send them.",
     speaker: "Colleague", prompt: "明日{あした}の会議{かいぎ}の資料{しりょう}、今日中{きょうじゅう}に送{おく}ってもらえますか。",
   },
+  // Each further N2 task practises one unit's theme (docs/curriculum/blueprint-n2.json).
+  {
+    id: "n2-read-closing", level: "N2", kind: "read_aloud", title: "Read aloud: a shop's closing notice", minSeconds: 8,
+    canDo: "Can read aloud a formal notice with appropriate pauses and polite intonation.",
+    instructions: "Read the notice aloud as if announcing it to customers.",
+    passage: "当店{とうてん}は、建物{たてもの}の工事{こうじ}に際{さい}して、三月{さんがつ}末{まつ}をもちまして閉店{へいてん}いたします。五十年{ごじゅうねん}にわたってご利用{りよう}いただいた皆様{みなさま}に、心{こころ}よりお礼{れい}を申{もう}し上{あ}げます。",
+  },
+  {
+    id: "n2-read-fishing", level: "N2", kind: "read_aloud", title: "Read aloud: a fishing town", minSeconds: 8,
+    canDo: "Can read aloud a short feature article clearly, with natural rhythm across longer sentences.",
+    instructions: "Read the passage aloud at a natural pace.",
+    passage: "最近{さいきん}は気候{きこう}が変{か}わったせいで、魚{さかな}がとれない日{ひ}が増{ふ}えた。経験{けいけん}のある漁師{りょうし}でさえ、魚{さかな}がどこにいるか分{わ}からないそうだ。それでも、町{まち}の人{ひと}たちは希望{きぼう}を捨{す}てていない。",
+  },
+  {
+    id: "n2-turning-point", level: "N2", kind: "production", title: "A turning point in your life", minSeconds: 20,
+    canDo: "Can describe a change in their life in detail, saying how things developed and what it led to.",
+    instructions: "Talk about a turning point in your life: what happened, how you changed, and what it led to.",
+    prompt: "あなたの人生{じんせい}の転機{てんき}について話{はな}してください。何{なに}があって、それをきっかけに自分{じぶん}がどう変{か}わったかを説明{せつめい}してください。",
+  },
+  {
+    id: "n2-cant-stop", level: "N2", kind: "production", title: "A habit you can't stop", minSeconds: 20,
+    canDo: "Can explain a personal habit, the reasons behind it and its effects, with some self-reflection.",
+    instructions: "Talk about a habit you know you should stop but can't: why you do it, and what you could do about it.",
+    prompt: "やめたいと思{おも}っているのに、やめられない習慣{しゅうかん}はありますか。どうしてやめられないのか、どうすればいいと思{おも}うかを話{はな}してください。",
+  },
+  {
+    id: "n2-two-sides", level: "N2", kind: "production", title: "Smartphones: two sides", minSeconds: 20,
+    canDo: "Can weigh the advantages and disadvantages of a familiar issue and reach a conclusion.",
+    instructions: "Discuss the good and bad sides of smartphones, then give your own conclusion.",
+    prompt: "スマートフォンは便利{べんり}な反面{はんめん}、問題{もんだい}もあると言{い}われています。良{よ}い点{てん}と悪{わる}い点{てん}を挙{あ}げて、あなたの意見{いけん}をまとめてください。",
+  },
+  {
+    id: "n2-childhood-place", level: "N2", kind: "production", title: "A place from your childhood", minSeconds: 20,
+    canDo: "Can describe memories vividly, comparing how a place used to be with how it is now.",
+    instructions: "Describe a place you often went to as a child: what you used to do there, and how it has changed.",
+    prompt: "子{こ}どものころ、よく行{い}った場所{ばしょ}について話{はな}してください。そこで何{なに}をしたものか、今{いま}はどう変{か}わったかを説明{せつめい}してください。",
+  },
+  {
+    id: "n2-cant-accept", level: "N2", kind: "interaction", title: "Turn down a customer's request", minSeconds: 10,
+    canDo: "Can refuse a request politely in a service situation, explain the reason and offer an alternative.",
+    instructions: "You work at a hotel. A guest asks you to keep their luggage, but you can't today: refuse politely, explain why, and suggest another option.",
+    speaker: "Guest", prompt: "すみません、チェックアウトの後{あと}、夜{よる}まで荷物{にもつ}を預{あず}かってもらえませんか。",
+  },
+  {
+    id: "n2-pass-message", level: "N2", kind: "interaction", title: "Pass on a phone message", minSeconds: 10,
+    canDo: "Can pass on a message accurately and politely to someone senior.",
+    instructions: "Your manager asks if anyone called. Ms Tanaka rang to say she will be 30 minutes late and will call back: pass on the message politely.",
+    speaker: "Manager", prompt: "私{わたし}がいない間{あいだ}に、誰{だれ}かから電話{でんわ}はあった？",
+  },
+  {
+    id: "n2-on-behalf", level: "N2", kind: "interaction", title: "Speak on your manager's behalf", minSeconds: 10,
+    canDo: "Can greet visitors formally on behalf of someone else and explain the situation.",
+    instructions: "Visitors arrive for a meeting, but your manager is away on business. Greet them on the manager's behalf, explain, and say how you will proceed.",
+    speaker: "Visitor", prompt: "本日{ほんじつ}はよろしくお願{ねが}いします。部長{ぶちょう}さんはいらっしゃいますか。",
+  },
   // ---- N1 (C1)
   {
     id: "n1-ageing-society", level: "N1", kind: "production", title: "An ageing society", minSeconds: 20,
@@ -125,6 +180,66 @@ const TASKS: TaskSource[] = [
     canDo: "Can respond to a colleague's concern in a discussion, state their own position and propose an alternative.",
     instructions: "A colleague thinks the project's budget is too small. Respond with your own view and propose a way forward.",
     speaker: "Colleague", prompt: "この企画{きかく}、予算{よさん}が足{た}りないと思{おも}うんだけど、どう思{おも}う？",
+  },
+  {
+    id: "n1-read-notice", level: "N1", kind: "read_aloud", title: "Read aloud: a closing notice", minSeconds: 10,
+    canDo: "Can read aloud a formal public notice clearly and naturally.",
+    instructions: "Read this theatre notice aloud, as if announcing it to an audience.",
+    passage: "当劇場{とうげきじょう}は、本日{ほんじつ}の公演{こうえん}を最後{さいご}に閉館{へいかん}いたします。長{なが}い間{あいだ}のご愛顧{あいこ}に、心{こころ}より感謝{かんしゃ}申{もう}し上{あ}げます。",
+  },
+  {
+    id: "n1-read-speech", level: "N1", kind: "read_aloud", title: "Read aloud: a graduation message", minSeconds: 12,
+    canDo: "Can read aloud a formal speech with appropriate pauses and emphasis.",
+    instructions: "Read the end of this graduation speech aloud, slowly and with feeling.",
+    passage: "失敗{しっぱい}したら、やり直{なお}すまでです。挑戦{ちょうせん}しなければそれまでです。皆{みな}さんの今後{こんご}の活躍{かつやく}を願{ねが}ってやみません。",
+  },
+  {
+    id: "n1-worth-seeing", level: "N1", kind: "production", title: "Recommend a work", minSeconds: 20,
+    canDo: "Can give a detailed, well-supported evaluation of a film, book or work of art.",
+    instructions: "Recommend a film, book or artwork you think is worth experiencing. Say what makes it special and who it suits.",
+    prompt: "あなたが一見{いっけん}に値{あたい}すると思{おも}う作品{さくひん}を紹介{しょうかい}してください。",
+  },
+  {
+    id: "n1-without-help", level: "N1", kind: "production", title: "Thanks to others", minSeconds: 20,
+    canDo: "Can explain how an achievement depended on other people, in a structured way.",
+    instructions: "Talk about something you achieved that would have been impossible without someone else's help.",
+    prompt: "誰{だれ}かの助{たす}けなくしては、できなかったことについて話{はな}してください。",
+  },
+  {
+    id: "n1-unique-place", level: "N1", kind: "production", title: "Only in my hometown", minSeconds: 20,
+    canDo: "Can describe in detail what makes a place unique and why it matters.",
+    instructions: "Describe something that can only be experienced in your hometown or a place you know well.",
+    prompt: "あなたの町{まち}ならではの魅力{みりょく}について話{はな}してください。",
+  },
+  {
+    id: "n1-regret", level: "N1", kind: "production", title: "A regret", minSeconds: 20,
+    canDo: "Can talk about a past regret, what led to it and what was learned.",
+    instructions: "Talk about something you never got round to doing, or wish you had done differently, and what you learned.",
+    prompt: "やろうと思{おも}いながら、結局{けっきょく}やらずじまいになったことはありますか。",
+  },
+  {
+    id: "n1-in-spite-of", level: "N1", kind: "production", title: "Against the odds", minSeconds: 20,
+    canDo: "Can narrate how someone overcame difficulties, highlighting what was admirable.",
+    instructions: "Tell the story of someone who achieved something in spite of great difficulties.",
+    prompt: "困難{こんなん}をものともせず、何{なに}かを成{な}し遂{と}げた人{ひと}について話{はな}してください。",
+  },
+  {
+    id: "n1-rules", level: "N1", kind: "interaction", title: "Explain a rule", minSeconds: 12,
+    canDo: "Can explain a formal rule politely and firmly to someone who disagrees with it.",
+    instructions: "A customer wants a refund after cancelling a hall booking. Explain the rule politely and say what you can offer.",
+    speaker: "Customer", prompt: "雨{あめ}だったので予約{よやく}を取{と}り消{け}しました。料金{りょうきん}を返{かえ}してもらえませんか。",
+  },
+  {
+    id: "n1-forced-change", level: "N1", kind: "interaction", title: "Announce a forced change", minSeconds: 12,
+    canDo: "Can explain an unavoidable change to plans and handle a disappointed reaction tactfully.",
+    instructions: "You organised a trip that must now be cancelled because of a typhoon. Respond to a disappointed participant and suggest an alternative.",
+    speaker: "Participant", prompt: "えっ、旅行{りょこう}は中止{ちゅうし}なんですか。楽{たの}しみにしていたのに。",
+  },
+  {
+    id: "n1-criticism", level: "N1", kind: "interaction", title: "Respond to criticism", minSeconds: 12,
+    canDo: "Can respond to criticism in a meeting, acknowledging valid points and defending a position.",
+    instructions: "A colleague criticises your plan as unrealistic. Acknowledge what is fair and defend the parts you believe in.",
+    speaker: "Colleague", prompt: "この計画{けいかく}は、現実{げんじつ}に即{そく}していないと思{おも}います。",
   },
 ];
 

@@ -1,0 +1,568 @@
+{
+  "id": "japanese-n1-unit-6-as-if-to-say",
+  "slug": "n1-unit-6-as-if-to-say",
+  "unit": "Japanese N1 Unit 6",
+  "unit_number": 6,
+  "lesson_number": 5,
+  "is_review": false,
+  "title": "As If to Say Hello",
+  "title_jp": "〜と ばかりに",
+  "objectives": [
+    "I can describe an action as if it were saying something.",
+    "Say \"as if to say\" with quote / N + とばかりに",
+    "Say \"without meaning to\" with V-る + ともなく",
+    "Talk about sheep, livestock, pastures, raising animals, nests, ships and counters"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>羊<rt>ひつじ</rt></ruby>",
+      "",
+      "sheep"
+    ],
+    [
+      "<ruby>家畜<rt>かちく</rt></ruby>",
+      "",
+      "livestock"
+    ],
+    [
+      "<ruby>牧場<rt>ぼくじょう</rt></ruby>",
+      "",
+      "farm, ranch"
+    ],
+    [
+      "<ruby>飼<rt>か</rt></ruby>う",
+      "",
+      "to keep (an animal)"
+    ],
+    [
+      "<ruby>飼育<rt>しいく</rt></ruby>",
+      "",
+      "breeding, raising (+ する)"
+    ],
+    [
+      "<ruby>巣<rt>す</rt></ruby>",
+      "",
+      "nest"
+    ],
+    [
+      "〜<ruby>隻<rt>せき</rt></ruby>",
+      "",
+      "counter for ships"
+    ],
+    [
+      "〜<ruby>匹<rt>ひき</rt></ruby>",
+      "",
+      "counter for small animals"
+    ],
+    [
+      "<ruby>舟<rt>ふね</rt></ruby>",
+      "",
+      "small boat"
+    ],
+    [
+      "〜とばかりに",
+      "",
+      "as if to say"
+    ],
+    [
+      "〜ともなく",
+      "",
+      "without meaning to"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "羊",
+      "word_reading": "ひつじ"
+    },
+    {
+      "word_japanese": "家畜",
+      "word_reading": "かちく"
+    },
+    {
+      "word_japanese": "牧場",
+      "word_reading": "ぼくじょう"
+    },
+    {
+      "word_japanese": "飼う",
+      "word_reading": "かう"
+    },
+    {
+      "word_japanese": "飼育",
+      "word_reading": "しいく"
+    },
+    {
+      "word_japanese": "巣",
+      "word_reading": "す"
+    },
+    {
+      "word_japanese": "舟",
+      "word_reading": "ふね"
+    }
+  ],
+  "concept": {
+    "title": "As if to say",
+    "text": "Quote / N + とばかりに describes an action that clearly shows a feeling, as if saying it aloud:\n<ruby>犬<rt>いぬ</rt></ruby>は「<ruby>早<rt>はや</rt></ruby>く<ruby>散歩<rt>さんぽ</rt></ruby>に<ruby>行<rt>い</rt></ruby>こう」とばかりに、しっぽをふった。 The dog wagged its tail as if to say \"Let's go for a walk!\"\nIt describes other people or animals, not oneself.\n\nV-る + ともなく says something was done without any special intention:\n<ruby>見<rt>み</rt></ruby>るともなく<ruby>窓<rt>まど</rt></ruby>の<ruby>外<rt>そと</rt></ruby>を<ruby>見<rt>み</rt></ruby>ていた。 I was looking out of the window without really looking.\nThe same verb often appears twice.",
+    "examples": [
+      "チャンスとばかりに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>手<rt>て</rt></ruby>を<ruby>挙<rt>あ</rt></ruby>げた。",
+      "<ruby>聞<rt>き</rt></ruby>くともなく、となりの<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いていた。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "As if to say: 〜とばかりに",
+      "pattern": "quote / N + とばかりに",
+      "explanation": "An action that shows a feeling plainly.",
+      "examples": [
+        {
+          "japanese": "<ruby>犬<rt>いぬ</rt></ruby>は「<ruby>早<rt>はや</rt></ruby>く<ruby>散歩<rt>さんぽ</rt></ruby>に<ruby>行<rt>い</rt></ruby>こう」とばかりに、しっぽをふった。",
+          "romaji": "",
+          "meaning": "The dog wagged its tail as if to say \"Let's go for a walk!\""
+        },
+        {
+          "japanese": "チャンスとばかりに、<ruby>彼<rt>かれ</rt></ruby>は<ruby>手<rt>て</rt></ruby>を<ruby>挙<rt>あ</rt></ruby>げた。",
+          "romaji": "",
+          "meaning": "Seeing his chance, he raised his hand."
+        },
+        {
+          "japanese": "<ruby>店員<rt>てんいん</rt></ruby>は「<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>れ」とばかりに、<ruby>電気<rt>でんき</rt></ruby>を<ruby>消<rt>け</rt></ruby>し<ruby>始<rt>はじ</rt></ruby>めた。",
+          "romaji": "",
+          "meaning": "The staff started turning off the lights as if to say \"Go home.\""
+        },
+        {
+          "japanese": "<ruby>羊<rt>ひつじ</rt></ruby>たちは<ruby>待<rt>ま</rt></ruby>ってましたとばかりに、えさに<ruby>集<rt>あつ</rt></ruby>まってきた。",
+          "romaji": "",
+          "meaning": "The sheep gathered at the feed as if they'd been waiting for it."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "Without meaning to: 〜ともなく",
+      "pattern": "V-る + ともなく (+ V)",
+      "explanation": "An action with no particular aim.",
+      "examples": [
+        {
+          "japanese": "<ruby>見<rt>み</rt></ruby>るともなく<ruby>窓<rt>まど</rt></ruby>の<ruby>外<rt>そと</rt></ruby>を<ruby>見<rt>み</rt></ruby>ていた。",
+          "romaji": "",
+          "meaning": "I was looking out of the window without really looking."
+        },
+        {
+          "japanese": "<ruby>聞<rt>き</rt></ruby>くともなく、となりの<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いていた。",
+          "romaji": "",
+          "meaning": "I couldn't help overhearing the conversation next to me."
+        },
+        {
+          "japanese": "どこからともなく、いいにおいがしてきた。",
+          "romaji": "",
+          "meaning": "A nice smell drifted in from somewhere."
+        },
+        {
+          "japanese": "だれに<ruby>言<rt>い</rt></ruby>うともなく「<ruby>疲<rt>つか</rt></ruby>れた」とつぶやいた。",
+          "romaji": "",
+          "meaning": "He muttered \"I'm tired\" to no one in particular."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>牧場<rt>ぼくじょう</rt></ruby>で<ruby>羊<rt>ひつじ</rt></ruby>や<ruby>牛<rt>うし</rt></ruby>などの<ruby>家畜<rt>かちく</rt></ruby>を<ruby>飼<rt>か</rt></ruby>っている。",
+      "They keep livestock such as sheep and cows on the farm."
+    ],
+    [
+      "<ruby>木<rt>き</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>鳥<rt>とり</rt></ruby>の<ruby>巣<rt>す</rt></ruby>がある。",
+      "There is a bird's nest in the tree."
+    ],
+    [
+      "<ruby>港<rt>みなと</rt></ruby>には<ruby>船<rt>ふね</rt></ruby>が<ruby>三隻<rt>さんせき</rt></ruby><ruby>止<rt>と</rt></ruby>まっている。",
+      "Three ships are moored in the harbour."
+    ],
+    [
+      "うちでは<ruby>猫<rt>ねこ</rt></ruby>を<ruby>二匹<rt>にひき</rt></ruby><ruby>飼<rt>か</rt></ruby>っている。",
+      "We have two cats at home."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "<ruby>猫<rt>ねこ</rt></ruby>がずっと<ruby>私<rt>わたし</rt></ruby>を<ruby>見<rt>み</rt></ruby>てるんだけど。",
+      "ゆき",
+      "「ご<ruby>飯<rt>はん</rt></ruby>をちょうだい」とばかりに<ruby>鳴<rt>な</rt></ruby>いてるね。"
+    ],
+    [
+      "アナ",
+      "どうして<ruby>私<rt>わたし</rt></ruby>たちの<ruby>話<rt>はなし</rt></ruby>を<ruby>知<rt>し</rt></ruby>ってるんですか。",
+      "たなか",
+      "すみません、<ruby>聞<rt>き</rt></ruby>くともなく<ruby>聞<rt>き</rt></ruby>こえてしまって。"
+    ],
+    [
+      "マイ",
+      "この<ruby>牧場<rt>ぼくじょう</rt></ruby>、<ruby>羊<rt>ひつじ</rt></ruby>が<ruby>何匹<rt>なんびき</rt></ruby>いるの？",
+      "リー",
+      "<ruby>二百匹<rt>にひゃっぴき</rt></ruby>ぐらいだって。<ruby>飼育<rt>しいく</rt></ruby>は<ruby>大変<rt>たいへん</rt></ruby>だろうね。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "羊",
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "ひつじ"
+      ],
+      "meaning_en": "sheep",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "羊",
+          "reading": "ひつじ",
+          "en": "sheep"
+        },
+        {
+          "word": "羊毛",
+          "reading": "ようもう",
+          "en": "wool"
+        }
+      ],
+      "mnemonic": "A sheep's face with two horns."
+    },
+    {
+      "char": "畜",
+      "onyomi": [
+        "チク"
+      ],
+      "kunyomi": [],
+      "meaning_en": "livestock",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "家畜",
+          "reading": "かちく",
+          "en": "livestock"
+        },
+        {
+          "word": "畜産",
+          "reading": "ちくさん",
+          "en": "animal farming"
+        }
+      ],
+      "mnemonic": "Dark (玄) fields (田) where animals graze."
+    },
+    {
+      "char": "牧",
+      "onyomi": [
+        "ボク"
+      ],
+      "kunyomi": [
+        "まき"
+      ],
+      "meaning_en": "pasture",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "牧場",
+          "reading": "ぼくじょう",
+          "en": "ranch"
+        },
+        {
+          "word": "放牧",
+          "reading": "ほうぼく",
+          "en": "grazing"
+        }
+      ],
+      "mnemonic": "A cow (牛) driven with a stick (攵)."
+    },
+    {
+      "char": "飼",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "か.う"
+      ],
+      "meaning_en": "raise (animals)",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "飼う",
+          "reading": "かう",
+          "en": "to keep"
+        },
+        {
+          "word": "飼育",
+          "reading": "しいく",
+          "en": "breeding"
+        }
+      ],
+      "mnemonic": "Food (食) given by the keeper (司)."
+    },
+    {
+      "char": "巣",
+      "onyomi": [
+        "ソウ"
+      ],
+      "kunyomi": [
+        "す",
+        "す.くう"
+      ],
+      "meaning_en": "nest",
+      "stroke_count": 11,
+      "example_words": [
+        {
+          "word": "巣",
+          "reading": "す",
+          "en": "nest"
+        },
+        {
+          "word": "古巣",
+          "reading": "ふるす",
+          "en": "old haunt"
+        }
+      ],
+      "mnemonic": "Three birds (⺍) in a nest on a tree (果)."
+    },
+    {
+      "char": "隻",
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [],
+      "meaning_en": "ship counter",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "一隻",
+          "reading": "いっせき",
+          "en": "one ship"
+        },
+        {
+          "word": "数隻",
+          "reading": "すうせき",
+          "en": "several ships"
+        }
+      ],
+      "mnemonic": "A hand (又) holding one bird (隹)."
+    },
+    {
+      "char": "匹",
+      "onyomi": [
+        "ヒツ"
+      ],
+      "kunyomi": [
+        "ひき"
+      ],
+      "meaning_en": "small animal counter",
+      "stroke_count": 4,
+      "example_words": [
+        {
+          "word": "一匹",
+          "reading": "いっぴき",
+          "en": "one (animal)"
+        },
+        {
+          "word": "匹敵",
+          "reading": "ひってき",
+          "en": "match, rival"
+        }
+      ],
+      "mnemonic": "An animal curled up in a box (匸)."
+    },
+    {
+      "char": "舟",
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "ふね",
+        "ふな-",
+        "-ぶね"
+      ],
+      "meaning_en": "boat",
+      "stroke_count": 6,
+      "example_words": [
+        {
+          "word": "舟",
+          "reading": "ふね",
+          "en": "boat"
+        },
+        {
+          "word": "小舟",
+          "reading": "こぶね",
+          "en": "small boat"
+        }
+      ],
+      "mnemonic": "The shape of a small boat."
+    }
+  ],
+  "reading": {
+    "genre": "Personal essay",
+    "text_jp": "【ずいひつ】<ruby>祖父<rt>そふ</rt></ruby>の<ruby>牧場<rt>ぼくじょう</rt></ruby>\n<ruby>祖父<rt>そふ</rt></ruby>は<ruby>役場<rt>やくば</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>くかたわら、<ruby>小<rt>ちい</rt></ruby>さな<ruby>牧場<rt>ぼくじょう</rt></ruby>で<ruby>羊<rt>ひつじ</rt></ruby>を<ruby>飼<rt>か</rt></ruby>っていた。<ruby>子<rt>こ</rt></ruby>どもの<ruby>頃<rt>ころ</rt></ruby>、<ruby>夏休<rt>なつやす</rt></ruby>みに<ruby>遊<rt>あそ</rt></ruby>びに<ruby>行<rt>い</rt></ruby>くと、<ruby>羊<rt>ひつじ</rt></ruby>たちは<ruby>待<rt>ま</rt></ruby>ってましたとばかりに<ruby>集<rt>あつ</rt></ruby>まってきた。\n<ruby>私<rt>わたし</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby><ruby>泥<rt>どろ</rt></ruby>まみれになって、<ruby>羊<rt>ひつじ</rt></ruby>を<ruby>追<rt>お</rt></ruby>いかけた。<ruby>祖父<rt>そふ</rt></ruby>は<ruby>口数<rt>くちかず</rt></ruby>の<ruby>少<rt>すく</rt></ruby>ない<ruby>人<rt>ひと</rt></ruby>だったが、<ruby>祖父<rt>そふ</rt></ruby>なりに<ruby>私<rt>わたし</rt></ruby>を<ruby>可愛<rt>かわい</rt></ruby>がってくれたのだと<ruby>思<rt>おも</rt></ruby>う。\n<ruby>大人<rt>おとな</rt></ruby>になってからは<ruby>仕事<rt>しごと</rt></ruby>が<ruby>忙<rt>いそが</rt></ruby>しく、<ruby>牧場<rt>ぼくじょう</rt></ruby>に<ruby>行<rt>い</rt></ruby>かずじまいだった。<ruby>祖父<rt>そふ</rt></ruby>が<ruby>亡<rt>な</rt></ruby>くなった<ruby>今<rt>いま</rt></ruby>も、どこからともなく<ruby>羊<rt>ひつじ</rt></ruby>の<ruby>鳴<rt>な</rt></ruby>き<ruby>声<rt>ごえ</rt></ruby>が<ruby>聞<rt>き</rt></ruby>こえてくるような<ruby>気<rt>き</rt></ruby>がする。",
+    "en_translation": "[Essay] My grandfather's farm\nAlongside his job at the town office, my grandfather kept sheep on a small farm. When I visited in the summer holidays as a child, the sheep would gather as if they had been waiting for me.\nEvery day I chased the sheep until I was covered in mud. My grandfather was a man of few words, but I think he loved me in his own way.\nAfter I grew up I was busy with work, and I never did go back to the farm. Even now that he has passed away, I sometimes feel as if I can hear sheep bleating from somewhere.",
+    "questions": [
+      {
+        "prompt": "What did the grandfather do besides his job?",
+        "options": [
+          "He grew rice.",
+          "He kept sheep on a small farm.",
+          "He caught fish.",
+          "He ran a shop."
+        ],
+        "correct": "He kept sheep on a small farm.",
+        "explanation": "<ruby>役場<rt>やくば</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>くかたわら、<ruby>小<rt>ちい</rt></ruby>さな<ruby>牧場<rt>ぼくじょう</rt></ruby>で<ruby>羊<rt>ひつじ</rt></ruby>を<ruby>飼<rt>か</rt></ruby>っていた。"
+      },
+      {
+        "prompt": "How did the writer look after playing every day?",
+        "options": [
+          "Clean and tidy",
+          "Dressed in black",
+          "Covered in mud",
+          "Wet from the rain"
+        ],
+        "correct": "Covered in mud",
+        "explanation": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>泥<rt>どろ</rt></ruby>まみれになって。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The writer visited the farm often as an adult.",
+        "answer": "false",
+        "explanation": "<ruby>牧場<rt>ぼくじょう</rt></ruby>に<ruby>行<rt>い</rt></ruby>かずじまいだった。"
+      },
+      {
+        "type": "true-false",
+        "statement": "The grandfather was a talkative man.",
+        "answer": "false",
+        "explanation": "<ruby>祖父<rt>そふ</rt></ruby>は<ruby>口数<rt>くちかず</rt></ruby>の<ruby>少<rt>すく</rt></ruby>ない<ruby>人<rt>ひと</rt></ruby>だった。"
+      },
+      {
+        "type": "gap",
+        "sentence": "どこから___、<ruby>羊<rt>ひつじ</rt></ruby>の<ruby>鳴<rt>な</rt></ruby>き<ruby>声<rt>ごえ</rt></ruby>が<ruby>聞<rt>き</rt></ruby>こえてくる。",
+        "answers": [
+          "ともなく"
+        ],
+        "explanation": "どこからともなく: from somewhere."
+      }
+    ]
+  },
+  "practice": [
+    {
+      "prompt": "Complete: <ruby>犬<rt>いぬ</rt></ruby>は「<ruby>散歩<rt>さんぽ</rt></ruby>に<ruby>行<rt>い</rt></ruby>こう」と＿＿、しっぽをふった。",
+      "options": [
+        "ともなく",
+        "ばかりに",
+        "なりに",
+        "まみれ"
+      ],
+      "correct": "ばかりに",
+      "explanation": "As if to say: とばかりに."
+    },
+    {
+      "prompt": "Complete: <ruby>見<rt>み</rt></ruby>る＿＿<ruby>窓<rt>まど</rt></ruby>の<ruby>外<rt>そと</rt></ruby>を<ruby>見<rt>み</rt></ruby>ていた。",
+      "options": [
+        "とばかりに",
+        "ずくめ",
+        "ともなく",
+        "がてら"
+      ],
+      "correct": "ともなく",
+      "explanation": "Without meaning to: ともなく."
+    },
+    {
+      "prompt": "Who does とばかりに usually describe?",
+      "options": [
+        "Only the speaker",
+        "Only things",
+        "Only the weather",
+        "Someone else or an animal"
+      ],
+      "correct": "Someone else or an animal",
+      "explanation": "It describes how others look."
+    },
+    {
+      "prompt": "Which word means \"livestock\"?",
+      "options": [
+        "<ruby>家畜<rt>かちく</rt></ruby>",
+        "<ruby>牧場<rt>ぼくじょう</rt></ruby>",
+        "<ruby>飼育<rt>しいく</rt></ruby>",
+        "<ruby>羊毛<rt>ようもう</rt></ruby>"
+      ],
+      "correct": "<ruby>家畜<rt>かちく</rt></ruby>",
+      "explanation": "<ruby>家畜<rt>かちく</rt></ruby>: livestock."
+    },
+    {
+      "prompt": "How is 牧場⁠ read?",
+      "options": [
+        "まきば",
+        "ぼくじょう",
+        "ぼくば",
+        "もくじょう"
+      ],
+      "correct": "ぼくじょう",
+      "explanation": "牧場⁠ is read ぼくじょう here (まきば is also possible in poetry)."
+    },
+    {
+      "prompt": "Review (lesson 4): complete <ruby>子<rt>こ</rt></ruby>どもたちは<ruby>泥<rt>どろ</rt></ruby>＿＿になった。",
+      "options": [
+        "ずくめ",
+        "ばかり",
+        "まみれ",
+        "ともなく"
+      ],
+      "correct": "まみれ",
+      "explanation": "Covered in: まみれ."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>店員<rt>てんいん</rt></ruby>は「<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>れ」とばかりに、<ruby>電気<rt>でんき</rt></ruby>を<ruby>消<rt>け</rt></ruby>し<ruby>始<rt>はじ</rt></ruby>めた。",
+      "options": [
+        "Staff asked us politely to stay.",
+        "The lights went off by accident.",
+        "We turned off the lights ourselves.",
+        "Staff turned off the lights as if telling us to leave."
+      ],
+      "correct": "Staff turned off the lights as if telling us to leave.",
+      "explanation": "とばかりに: as if to say."
+    },
+    {
+      "prompt": "Which word means \"nest\"?",
+      "options": [
+        "<ruby>巣<rt>す</rt></ruby>",
+        "<ruby>舟<rt>ふね</rt></ruby>",
+        "<ruby>羊<rt>ひつじ</rt></ruby>",
+        "<ruby>隻<rt>せき</rt></ruby>"
+      ],
+      "correct": "<ruby>巣<rt>す</rt></ruby>",
+      "explanation": "<ruby>巣<rt>す</rt></ruby>: nest."
+    },
+    {
+      "prompt": "Read: どこからともなく、いいにおいがしてきた。",
+      "options": [
+        "A bad smell came from the kitchen.",
+        "A nice smell came from somewhere.",
+        "There was no smell at all.",
+        "I cooked something nice."
+      ],
+      "correct": "A nice smell came from somewhere.",
+      "explanation": "どこからともなく: from somewhere."
+    },
+    {
+      "prompt": "Read: うちでは<ruby>猫<rt>ねこ</rt></ruby>を<ruby>二匹<rt>にひき</rt></ruby><ruby>飼<rt>か</rt></ruby>っている。",
+      "options": [
+        "We have two dogs at home.",
+        "We want two cats.",
+        "We have two cats at home.",
+        "We have no pets."
+      ],
+      "correct": "We have two cats at home.",
+      "explanation": "<ruby>匹<rt>ひき</rt></ruby>: animal counter."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-6-covered-in"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}

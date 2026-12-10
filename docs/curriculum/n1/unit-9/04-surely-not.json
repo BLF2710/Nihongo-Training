@@ -1,0 +1,565 @@
+{
+  "id": "japanese-n1-unit-9-surely-not",
+  "slug": "n1-unit-9-surely-not",
+  "unit": "Japanese N1 Unit 9",
+  "unit_number": 9,
+  "lesson_number": 4,
+  "is_review": false,
+  "title": "You're Not a Child",
+  "title_jp": "〜まい・〜では あるまいし",
+  "objectives": [
+    "I can say something is surely not the case.",
+    "Say \"surely not; I won't\" with V-る + まい",
+    "Say \"it's not as if\" with N ではあるまいし",
+    "Talk about leaning, blooming, enjoying, depths, figures, hanging, cheerfulness and running along"
+  ],
+  "vocabulary": [
+    [
+      "<ruby>傾<rt>かたむ</rt></ruby>く",
+      "",
+      "to lean, tilt"
+    ],
+    [
+      "<ruby>傾向<rt>けいこう</rt></ruby>",
+      "",
+      "tendency"
+    ],
+    [
+      "<ruby>咲<rt>さ</rt></ruby>く",
+      "",
+      "to bloom"
+    ],
+    [
+      "<ruby>喫茶店<rt>きっさてん</rt></ruby>",
+      "",
+      "coffee shop"
+    ],
+    [
+      "<ruby>満喫<rt>まんきつ</rt></ruby>",
+      "",
+      "enjoying fully (+ する)"
+    ],
+    [
+      "<ruby>奥<rt>おく</rt></ruby>",
+      "",
+      "the back, inner part"
+    ],
+    [
+      "<ruby>姿<rt>すがた</rt></ruby>",
+      "",
+      "figure, appearance"
+    ],
+    [
+      "<ruby>姿勢<rt>しせい</rt></ruby>",
+      "",
+      "posture, attitude"
+    ],
+    [
+      "<ruby>垂直<rt>すいちょく</rt></ruby>",
+      "",
+      "vertical"
+    ],
+    [
+      "<ruby>朗<rt>ほが</rt></ruby>らか",
+      "",
+      "cheerful"
+    ],
+    [
+      "<ruby>沿<rt>そ</rt></ruby>う",
+      "",
+      "to run along"
+    ],
+    [
+      "〜まい",
+      "",
+      "surely not; I won't"
+    ],
+    [
+      "〜ではあるまいし",
+      "",
+      "it's not as if"
+    ]
+  ],
+  "kanji_form": [
+    {
+      "word_japanese": "傾く",
+      "word_reading": "かたむく"
+    },
+    {
+      "word_japanese": "傾向",
+      "word_reading": "けいこう"
+    },
+    {
+      "word_japanese": "咲く",
+      "word_reading": "さく"
+    },
+    {
+      "word_japanese": "喫茶店",
+      "word_reading": "きっさてん"
+    },
+    {
+      "word_japanese": "満喫",
+      "word_reading": "まんきつ"
+    },
+    {
+      "word_japanese": "奥",
+      "word_reading": "おく"
+    },
+    {
+      "word_japanese": "姿",
+      "word_reading": "すがた"
+    },
+    {
+      "word_japanese": "姿勢",
+      "word_reading": "しせい"
+    },
+    {
+      "word_japanese": "垂直",
+      "word_reading": "すいちょく"
+    },
+    {
+      "word_japanese": "朗らか",
+      "word_reading": "ほがらか"
+    },
+    {
+      "word_japanese": "沿う",
+      "word_reading": "そう"
+    }
+  ],
+  "concept": {
+    "title": "Surely not",
+    "text": "V-る + まい is a written negative with two meanings:\n1. Guess: surely not (= ないだろう): <ruby>彼<rt>かれ</rt></ruby>はもう<ruby>来<rt>く</rt></ruby>るまい。 He surely won't come now.\n2. Will: I won't (= ないつもりだ): もう<ruby>二度<rt>にど</rt></ruby>とあの<ruby>店<rt>みせ</rt></ruby>には<ruby>行<rt>い</rt></ruby>くまい。 I'll never go to that shop again.\nWith する and くる: するまい / しまい, くるまい / こまい.\n\nN ではあるまいし says \"it's not as if\", followed by advice or criticism:\n<ruby>子<rt>こ</rt></ruby>どもではあるまいし、<ruby>自分<rt>じぶん</rt></ruby>でやりなさい。 You're not a child; do it yourself.",
+    "examples": [
+      "この<ruby>雨<rt>あめ</rt></ruby>では、<ruby>桜<rt>さくら</rt></ruby>はもう<ruby>咲<rt>さ</rt></ruby>くまい。",
+      "<ruby>神様<rt>かみさま</rt></ruby>ではあるまいし、<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>分<rt>わ</rt></ruby>かるはずがない。"
+    ]
+  },
+  "grammar": [
+    {
+      "title": "Surely not; I won't: 〜まい",
+      "pattern": "V-る + まい (する → するまい / しまい)",
+      "explanation": "A written negative guess or resolution.",
+      "examples": [
+        {
+          "japanese": "<ruby>彼<rt>かれ</rt></ruby>はもう<ruby>来<rt>く</rt></ruby>るまい。",
+          "romaji": "",
+          "meaning": "He surely won't come now."
+        },
+        {
+          "japanese": "もう<ruby>二度<rt>にど</rt></ruby>とあの<ruby>店<rt>みせ</rt></ruby>には<ruby>行<rt>い</rt></ruby>くまい。",
+          "romaji": "",
+          "meaning": "I'll never go to that shop again."
+        },
+        {
+          "japanese": "この<ruby>雨<rt>あめ</rt></ruby>では、<ruby>桜<rt>さくら</rt></ruby>はもう<ruby>咲<rt>さ</rt></ruby>くまい。",
+          "romaji": "",
+          "meaning": "With this rain, the cherry blossoms surely won't bloom now."
+        },
+        {
+          "japanese": "あんな<ruby>失敗<rt>しっぱい</rt></ruby>は<ruby>二度<rt>にど</rt></ruby>とくり<ruby>返<rt>かえ</rt></ruby>すまいと<ruby>心<rt>こころ</rt></ruby>に<ruby>決<rt>き</rt></ruby>めた。",
+          "romaji": "",
+          "meaning": "I made up my mind never to repeat that mistake."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "title": "It's not as if: 〜ではあるまいし",
+      "pattern": "N + ではあるまいし / じゃあるまいし",
+      "explanation": "Followed by advice or criticism.",
+      "examples": [
+        {
+          "japanese": "<ruby>子<rt>こ</rt></ruby>どもではあるまいし、<ruby>自分<rt>じぶん</rt></ruby>でやりなさい。",
+          "romaji": "",
+          "meaning": "You're not a child; do it yourself."
+        },
+        {
+          "japanese": "<ruby>神様<rt>かみさま</rt></ruby>ではあるまいし、<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>分<rt>わ</rt></ruby>かるはずがない。",
+          "romaji": "",
+          "meaning": "I'm not God; I can't know everything."
+        },
+        {
+          "japanese": "<ruby>一生<rt>いっしょう</rt></ruby><ruby>会<rt>あ</rt></ruby>えないわけではあるまいし、そんなに<ruby>泣<rt>な</rt></ruby>かないで。",
+          "romaji": "",
+          "meaning": "It's not as if we'll never meet again, so don't cry like that."
+        },
+        {
+          "japanese": "<ruby>初<rt>はじ</rt></ruby>めてではあるまいし、そんなにきんちょうしなくていいよ。",
+          "romaji": "",
+          "meaning": "It's not your first time, so no need to be so nervous."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "examples": [
+    [
+      "<ruby>地震<rt>じしん</rt></ruby>で<ruby>家<rt>いえ</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>傾<rt>かたむ</rt></ruby>いた。",
+      "The house tilted a little in the earthquake."
+    ],
+    [
+      "<ruby>駅前<rt>えきまえ</rt></ruby>の<ruby>喫茶店<rt>きっさてん</rt></ruby>でコーヒーを<ruby>飲<rt>の</rt></ruby>んだ。",
+      "I had coffee at the coffee shop in front of the station."
+    ],
+    [
+      "<ruby>夏休<rt>なつやす</rt></ruby>みを<ruby>満喫<rt>まんきつ</rt></ruby>した。",
+      "I fully enjoyed the summer holidays."
+    ],
+    [
+      "<ruby>川<rt>かわ</rt></ruby>に<ruby>沿<rt>そ</rt></ruby>って<ruby>歩<rt>ある</rt></ruby>くと、<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>く。",
+      "If you walk along the river, you'll reach the station."
+    ]
+  ],
+  "dialogue": [
+    [
+      "けん",
+      "お<ruby>母<rt>かあ</rt></ruby>さん、<ruby>明日<rt>あした</rt></ruby>の<ruby>準備<rt>じゅんび</rt></ruby>、<ruby>手伝<rt>てつだ</rt></ruby>って。",
+      "<ruby>母<rt>はは</rt></ruby>",
+      "<ruby>小学生<rt>しょうがくせい</rt></ruby>じゃあるまいし、<ruby>自分<rt>じぶん</rt></ruby>でしなさい。"
+    ],
+    [
+      "アナ",
+      "<ruby>部長<rt>ぶちょう</rt></ruby>、まだ<ruby>来<rt>き</rt></ruby>ませんね。",
+      "たなか",
+      "この<ruby>時間<rt>じかん</rt></ruby>なら、もう<ruby>来<rt>く</rt></ruby>るまい。<ruby>先<rt>さき</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>めましょう。"
+    ],
+    [
+      "マイ",
+      "<ruby>姿勢<rt>しせい</rt></ruby>がいいね。",
+      "リー",
+      "ありがとう。<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>体操<rt>たいそう</rt></ruby>してるんだ。"
+    ]
+  ],
+  "introduced_kanji": [
+    {
+      "char": "傾",
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [
+        "かたむ.く",
+        "かたむ.ける",
+        "かたぶ.く",
+        "かた.げる",
+        "かし.げる"
+      ],
+      "meaning_en": "lean",
+      "stroke_count": 13,
+      "example_words": [
+        {
+          "word": "傾く",
+          "reading": "かたむく",
+          "en": "to lean"
+        },
+        {
+          "word": "傾向",
+          "reading": "けいこう",
+          "en": "tendency"
+        }
+      ],
+      "mnemonic": "A person (亻) whose head (頁) is tilted (匕)."
+    },
+    {
+      "char": "咲",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "さ.く",
+        "-ざき"
+      ],
+      "meaning_en": "bloom",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "咲く",
+          "reading": "さく",
+          "en": "to bloom"
+        },
+        {
+          "word": "遅咲き",
+          "reading": "おそざき",
+          "en": "late bloomer"
+        }
+      ],
+      "mnemonic": "A mouth (口) opening into a smile."
+    },
+    {
+      "char": "喫",
+      "onyomi": [
+        "キツ"
+      ],
+      "kunyomi": [
+        "の.む"
+      ],
+      "meaning_en": "consume",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "喫茶店",
+          "reading": "きっさてん",
+          "en": "coffee shop"
+        },
+        {
+          "word": "満喫",
+          "reading": "まんきつ",
+          "en": "full enjoyment"
+        }
+      ],
+      "mnemonic": "A mouth (口) taking in what it was promised (契)."
+    },
+    {
+      "char": "奥",
+      "onyomi": [
+        "オウ"
+      ],
+      "kunyomi": [
+        "おく",
+        "おく.まる",
+        "くま"
+      ],
+      "meaning_en": "interior",
+      "stroke_count": 12,
+      "example_words": [
+        {
+          "word": "奥",
+          "reading": "おく",
+          "en": "the back"
+        },
+        {
+          "word": "奥さん",
+          "reading": "おくさん",
+          "en": "wife (someone else's)"
+        }
+      ],
+      "mnemonic": "Deep inside a house where rice (米) is kept."
+    },
+    {
+      "char": "姿",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "すがた"
+      ],
+      "meaning_en": "figure",
+      "stroke_count": 9,
+      "example_words": [
+        {
+          "word": "姿",
+          "reading": "すがた",
+          "en": "figure"
+        },
+        {
+          "word": "姿勢",
+          "reading": "しせい",
+          "en": "posture"
+        }
+      ],
+      "mnemonic": "A woman (女) in the next (次) moment's pose."
+    },
+    {
+      "char": "垂",
+      "onyomi": [
+        "スイ"
+      ],
+      "kunyomi": [
+        "た.れる",
+        "た.らす",
+        "た.れ",
+        "-た.れ",
+        "なんなんと.す"
+      ],
+      "meaning_en": "hang down",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "垂れる",
+          "reading": "たれる",
+          "en": "to hang down"
+        },
+        {
+          "word": "垂直",
+          "reading": "すいちょく",
+          "en": "vertical"
+        }
+      ],
+      "mnemonic": "Leaves hanging down from a branch."
+    },
+    {
+      "char": "朗",
+      "onyomi": [
+        "ロウ"
+      ],
+      "kunyomi": [
+        "ほが.らか",
+        "あき.らか"
+      ],
+      "meaning_en": "bright, clear",
+      "stroke_count": 10,
+      "example_words": [
+        {
+          "word": "朗らか",
+          "reading": "ほがらか",
+          "en": "cheerful"
+        },
+        {
+          "word": "朗読",
+          "reading": "ろうどく",
+          "en": "reading aloud"
+        }
+      ],
+      "mnemonic": "A good (良) moon (月)."
+    },
+    {
+      "char": "沿",
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "そ.う",
+        "-ぞ.い"
+      ],
+      "meaning_en": "run along",
+      "stroke_count": 8,
+      "example_words": [
+        {
+          "word": "沿う",
+          "reading": "そう",
+          "en": "to run along"
+        },
+        {
+          "word": "沿岸",
+          "reading": "えんがん",
+          "en": "coast"
+        }
+      ],
+      "mnemonic": "Water (氵) flowing along a hollow (㕣)."
+    }
+  ],
+  "reading": {
+    "genre": "",
+    "text_jp": "",
+    "en_translation": "",
+    "questions": []
+  },
+  "practice": [
+    {
+      "prompt": "Complete: もう<ruby>二度<rt>にど</rt></ruby>とあの<ruby>店<rt>みせ</rt></ruby>には<ruby>行<rt>い</rt></ruby>く＿＿。",
+      "options": [
+        "まい",
+        "まいし",
+        "ものを",
+        "までだ"
+      ],
+      "correct": "まい",
+      "explanation": "I won't: まい."
+    },
+    {
+      "prompt": "Complete: <ruby>子<rt>こ</rt></ruby>どもでは＿＿、<ruby>自分<rt>じぶん</rt></ruby>でやりなさい。",
+      "options": [
+        "あるまい",
+        "あるまいし",
+        "あるものを",
+        "あるまで"
+      ],
+      "correct": "あるまいし",
+      "explanation": "It's not as if: ではあるまいし."
+    },
+    {
+      "prompt": "What does <ruby>彼<rt>かれ</rt></ruby>はもう<ruby>来<rt>く</rt></ruby>るまい mean?",
+      "options": [
+        "He'll surely come soon.",
+        "He came already.",
+        "He surely won't come now.",
+        "He wants to come."
+      ],
+      "correct": "He surely won't come now.",
+      "explanation": "まい: surely not."
+    },
+    {
+      "prompt": "Which word means \"coffee shop\"?",
+      "options": [
+        "<ruby>満喫<rt>まんきつ</rt></ruby>",
+        "<ruby>姿勢<rt>しせい</rt></ruby>",
+        "<ruby>傾向<rt>けいこう</rt></ruby>",
+        "<ruby>喫茶店<rt>きっさてん</rt></ruby>"
+      ],
+      "correct": "<ruby>喫茶店<rt>きっさてん</rt></ruby>",
+      "explanation": "<ruby>喫茶店<rt>きっさてん</rt></ruby>: coffee shop."
+    },
+    {
+      "prompt": "How is 姿勢⁠ read?",
+      "options": [
+        "しせい",
+        "すがたせい",
+        "しぜい",
+        "じせい"
+      ],
+      "correct": "しせい",
+      "explanation": "姿勢⁠ is read しせい."
+    },
+    {
+      "prompt": "Review (lesson 3): complete バスがなければ、<ruby>歩<rt>ある</rt></ruby>く＿＿。",
+      "options": [
+        "まい",
+        "までだ",
+        "あるまいし",
+        "ものを"
+      ],
+      "correct": "までだ",
+      "explanation": "I'll just: までだ."
+    }
+  ],
+  "challenge": [
+    {
+      "prompt": "Read: <ruby>神様<rt>かみさま</rt></ruby>ではあるまいし、<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>分<rt>わ</rt></ruby>かるはずがない。",
+      "options": [
+        "God knows everything.",
+        "I know everything.",
+        "I'm not God, so I can't know everything.",
+        "I believe in God."
+      ],
+      "correct": "I'm not God, so I can't know everything.",
+      "explanation": "ではあるまいし: it's not as if."
+    },
+    {
+      "prompt": "Which word means \"to bloom\"?",
+      "options": [
+        "<ruby>傾<rt>かたむ</rt></ruby>く",
+        "<ruby>沿<rt>そ</rt></ruby>う",
+        "<ruby>垂<rt>た</rt></ruby>れる",
+        "<ruby>咲<rt>さ</rt></ruby>く"
+      ],
+      "correct": "<ruby>咲<rt>さ</rt></ruby>く",
+      "explanation": "<ruby>咲<rt>さ</rt></ruby>く: to bloom."
+    },
+    {
+      "prompt": "Read: あんな<ruby>失敗<rt>しっぱい</rt></ruby>は<ruby>二度<rt>にど</rt></ruby>とくり<ruby>返<rt>かえ</rt></ruby>すまいと<ruby>心<rt>こころ</rt></ruby>に<ruby>決<rt>き</rt></ruby>めた。",
+      "options": [
+        "I resolved never to repeat that mistake.",
+        "I made the same mistake twice.",
+        "I don't remember the mistake.",
+        "I want to try that again."
+      ],
+      "correct": "I resolved never to repeat that mistake.",
+      "explanation": "まい: I won't."
+    },
+    {
+      "prompt": "Read: <ruby>川<rt>かわ</rt></ruby>に<ruby>沿<rt>そ</rt></ruby>って<ruby>歩<rt>ある</rt></ruby>くと、<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>く。",
+      "options": [
+        "Cross the river to the station.",
+        "Walk along the river to reach the station.",
+        "There's no station by the river.",
+        "Swim across the river."
+      ],
+      "correct": "Walk along the river to reach the station.",
+      "explanation": "<ruby>沿<rt>そ</rt></ruby>う: to run along."
+    }
+  ],
+  "recycled_from": [
+    "japanese-n1-unit-9-thats-all"
+  ],
+  "skill_notes": "",
+  "review_flags": []
+}
