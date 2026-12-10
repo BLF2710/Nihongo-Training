@@ -10,6 +10,8 @@ let unit1;
 const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base64url')}.fixture`;
 (async () => {
   unit1 = (await n5SkillUnits).get('japanese-n5-unit-1');
+  // A round asks up to 10 questions (lib/skillRounds.ts ROUND_SIZE); unit 1 has more dialogues than that.
+  const dialogueRound = Math.min(10, unit1.dialogues.length);
   const browser = await chromium.launch({ headless: true, executablePath: process.env.BROWSER_EXECUTABLE });
   try {
     const context = await browser.newContext({ viewport: { width: 1366, height: 900 } });
@@ -79,7 +81,7 @@ const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base6
     await page.getByRole('button', { name: 'Change unit or practice' }).click(); await page.getByRole('button', { name: 'Sentences', exact: true }).click(); await page.getByRole('button', { name: 'Start practice →' }).click();
     await page.getByRole('button', { name: '▶ Play audio' }).click(); await page.waitForTimeout(80);
     const [heardSentence] = await spoken(); const sentence = unit1.sentences.find(s => s.japanese === heardSentence); await choice(sentence.meaning).click(); await page.getByText('Correct!', { exact: true }).waitFor();
-    await page.getByRole('button', { name: 'Change unit or practice' }).click(); await page.getByRole('button', { name: 'Dialogue', exact: true }).click(); await page.getByRole('button', { name: 'Start practice →' }).click(); await page.getByText('Question 1 / 5').waitFor();
+    await page.getByRole('button', { name: 'Change unit or practice' }).click(); await page.getByRole('button', { name: 'Dialogue', exact: true }).click(); await page.getByRole('button', { name: 'Start practice →' }).click(); await page.getByText(`Question 1 / ${dialogueRound}`).waitFor();
     await page.getByRole('button', { name: '▶ Play audio' }).click(); await page.waitForTimeout(150);
     const lines = await spoken(); assert.equal(lines.length, 2, 'both dialogue lines are spoken');
     assert.ok(unit1.dialogues.some(d => d.lines[0].japanese === lines[0] && d.lines[1].japanese === lines[1]));
@@ -104,12 +106,19 @@ const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base6
     // Speaking · sentences accept the recogniser's standard writing; dialogue is a role-play.
     await page.getByRole('button', { name: 'Change unit or practice' }).click(); await page.getByRole('button', { name: 'Sentences', exact: true }).click(); await page.getByRole('button', { name: 'Start practice →' }).click(); await page.getByText('Question 1 / 10').waitFor();
     const written = { 'わたしは さくらです。': '私は桜です', 'なまえは なんですか。': '名前は何ですか', 'わたしは にほんじんです。': '私は日本人です', 'アメリカから きました。': 'アメリカから来ました', 'これは なんですか。': 'これは何ですか', 'それは ほんです。': 'それは本です', 'わたしは 8さいです。': '私は8歳です', '10さいです。': '十歳です', 'これは ほんです。': 'これは本です', 'その かばんは なんですか。': 'そのカバンは何ですか', 'あれは せんせいです。': 'あれは先生です' };
-    for (let i = 0; i < 10; i++) { const text = await target(); assert.ok(written[text], text); await say(written[text]); await page.getByText('Correct!', { exact: true }).waitFor(); await page.getByRole('button', { name: i === 9 ? 'See results →' : 'Next →' }).click(); }
+    // Sentences with a known standard writing are answered in it (kanji); the others as written in the lesson.
+    let answeredInKanji = 0;
+    for (let i = 0; i < 10; i++) {
+      const text = await target(); assert.ok(unit1.sentences.some(sentence => sentence.japanese === text), text);
+      if (written[text]) answeredInKanji++;
+      await say(written[text] ?? text); await page.getByText('Correct!', { exact: true }).waitFor(); await page.getByRole('button', { name: i === 9 ? 'See results →' : 'Next →' }).click();
+    }
+    assert.ok(answeredInKanji > 0, 'at least one sentence was answered in its standard writing');
     await page.getByText('10 / 10').waitFor();
-    await page.getByRole('button', { name: 'Change unit or practice' }).click(); await page.getByRole('button', { name: 'Dialogue', exact: true }).click(); await page.getByRole('button', { name: 'Start practice →' }).click(); await page.getByText('Question 1 / 5').waitFor();
+    await page.getByRole('button', { name: 'Change unit or practice' }).click(); await page.getByRole('button', { name: 'Dialogue', exact: true }).click(); await page.getByRole('button', { name: 'Start practice →' }).click(); await page.getByText(`Question 1 / ${dialogueRound}`).waitFor();
     const reply = await target(); const dialogue = unit1.dialogues.find(d => d.lines[1].japanese === reply);
-    await page.getByText(dialogue.lines[0].japanese, { exact: true }).waitFor(); await page.getByText('Answer as B').waitFor();
-    await page.getByRole('button', { name: '🔊 Hear A' }).click(); assert.deepEqual(await spoken(), [dialogue.lines[0].japanese]);
+    await page.getByText(dialogue.lines[0].japanese, { exact: true }).waitFor(); await page.getByText(`Answer as ${dialogue.lines[1].speaker}`).waitFor();
+    await page.getByRole('button', { name: `🔊 Hear ${dialogue.lines[0].speaker}` }).click(); assert.deepEqual(await spoken(), [dialogue.lines[0].japanese]);
     await say(reply); await page.getByText('Correct!', { exact: true }).waitFor();
 
     // Browsers without speech recognition: stated plainly, nothing pretends to check.

@@ -26,9 +26,20 @@ const NOTHING_NEW = (xp: number): Reward => ({ xpEarned: 0, xp, level: getLevelF
  * The awards are in the order they were paid; null stands for an award that wasn't due.
  */
 export async function celebrate(userId: number, awards: (XpAward | null)[]): Promise<Reward> {
-  const paid = awards.filter((award): award is XpAward => award !== null);
-  const startXp = paid[0]?.oldXp ?? await getXp(userId);
+  const startXp = paidAwards(awards)[0]?.oldXp ?? await getXp(userId);
   const achievements = await evaluateAchievements(userId);
+  return summarizeReward(userId, { awards, achievements, startXp });
+}
+
+const paidAwards = (awards: (XpAward | null)[]) => awards.filter((award): award is XpAward => award !== null);
+
+/**
+ * Builds the Reward once XP was paid and achievements were granted, and announces a new level.
+ * `startXp` is the learner's XP before the activity.
+ */
+export async function summarizeReward(userId: number, earned: { awards: (XpAward | null)[]; achievements: string[]; startXp: number }): Promise<Reward> {
+  const { awards, achievements, startXp } = earned;
+  const paid = paidAwards(awards);
   // Achievement XP can add a level too, so the level is read after the achievements.
   const xp = await getXp(userId);
   const level = getLevelFromXP(xp), rank = getRankFromXP(xp);

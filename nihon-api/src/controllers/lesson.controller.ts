@@ -1,4 +1,3 @@
-import { celebrate } from "../services/gamification.service";
 import * as lessonCompletionService from "../services/lesson-completion.service";
 import { findLesson } from "../services/lesson.service";
 import { canAccessCourseLesson, getUserUnits } from "../services/unit.service";
@@ -26,7 +25,6 @@ export const getLessonAccess = action(async (req, res) => {
 export const completeLesson = action(async (req, res) => {
   const userId = getUserId(req);
   const lesson = requireLesson(req.params.lessonId);
-  const { completion, challenge } = await lessonCompletionService.completeLesson(userId, lesson, req.body);
-  const reward = await celebrate(userId, [completion, challenge]);
+  const { completion, challenge, reward } = await lessonCompletionService.completeLesson(userId, lesson, req.body);
   return res.json({ completion, challenge, achievements: reward.achievements, reward });
 }, { label: "completeLesson", message: "Server error" });

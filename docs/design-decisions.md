@@ -1,0 +1,36 @@
+# Design decisions
+
+Where the project applies SOLID and the design patterns required by CLAUDE.md, one line each:
+`- <Pattern/Principle> — <file path> — <why it is used here>`. Only what exists in the code is listed; add, change or
+remove a line in the same change that adds, changes or removes the code.
+
+## SOLID
+
+- Single Responsibility — nihon-api/src/routes/srs.routes.ts, controllers/srs.controller.ts, services/srs.service.ts, repositories/srs.repository.ts — every API entity is split the same way, so HTTP handling, the review rules and the SQL each change for their own reason.
+- Single Responsibility — nihon-web/src/lib/lessonBody.ts — the `useLessonBody` hook loads a lesson's content and reports its state; the lesson page only draws it.
+- Single Responsibility — nihon-web/src/pages/StudyReferencePage.tsx — the page loads the level's units and `StudyReference` only renders them, so the rendering is tested with real data and no loading.
+- Open/Closed — nihon-api/src/gamification/achievementRules.ts — an achievement is added as one more rule in `ACHIEVEMENT_RULES`; `measureAchievements` does not change.
+- Open/Closed — nihon-api/src/services/question-types.ts — a question kind (multiple choice, word match, word scramble) is added as one more entry in `QUESTION_TYPES` with its own parse, present and grade; nothing switches on the kind.
+- Open/Closed — nihon-api/src/services/assistant-providers.ts — another model or service for the study assistant is one more `AssistantProvider`; the assistant service is untouched.
+- Liskov Substitution — nihon-api/src/services/mail/mailer.ts — `SmtpMailer`, `ConsoleMailer` and `MemoryMailer` honour the same `Mailer` contract, so production, development and tests send mail through the same code.
+- Liskov Substitution — nihon-api/src/shared-state/rate-limit-store.ts, nonce-store.ts, realtime-bus.ts — each store has a memory and a Postgres implementation that behave the same, so one server or several share the same callers.
+- Interface Segregation — nihon-api/src/services/speaking/pronunciation-assessor.ts, content-grader.ts — the speaking test depends on two small interfaces (assess pronunciation; grade what was said) rather than one speech service, so either can be missing or replaced alone.
+- Dependency Inversion — nihon-api/src/services/speaking/speaking-test.service.ts — `createSpeakingTestService` receives its assessor, grader and reward function; the route wires Azure and Claude, tests wire fakes.
+
+## Design patterns
+
+- Strategy — nihon-api/src/services/question-types.ts — each question kind grades answers its own way behind the same `QuestionType` contract, looked up by the kind stored with the question.
+- Strategy — nihon-api/src/services/assistant-providers.ts — the assistant answers through Claude or the offline course helper, chosen at run time behind `AssistantProvider`.
+- Factory — nihon-api/src/services/speaking/pronunciation-assessor.ts, content-grader.ts — `pronunciationAssessorFromEnv` and `contentGraderFromEnv` pick the implementation (or none) from the server's settings, so callers never name Azure or Claude.
+- Adapter — nihon-api/src/services/mail/mailer.ts — nodemailer's SMTP transport behind our `Mailer` interface.
+- Adapter — nihon-api/src/services/speaking/pronunciation-assessor.ts — Azure Speech's REST API behind `PronunciationAssessor`, its statuses mapped to our outcome union.
+- Adapter — nihon-api/src/services/speaking/content-grader.ts — the Anthropic SDK behind `SpeakingContentGrader`, its reply validated into our `ContentGrade`.
+- Adapter — nihon-api/src/services/google/google-token-verifier.ts — google-auth-library behind `GoogleTokenVerifier`, so tests swap in a fake.
+- Adapter — nihon-api/src/services/images/avatar-processor.ts — the sharp image library behind `AvatarProcessor`.
+- Adapter — nihon-web/src/services/browserSpeech.ts — the browser's speech synthesis behind `speakAs` and `stopSpeech`, wrapped per language by japaneseSpeech.ts and englishSpeech.ts.
+- Repository — nihon-api/src/repositories/ — persistence per entity (srs, lesson-progress, profile, streak, …) with parameterised SQL, so services never write queries.
+- Facade — nihon-api/src/services/speaking/speaking-test.service.ts — one submit call over pronunciation assessment, measurements, content grading, scoring and the reward.
+- Decorator — nihon-web/src/data/cachedByKey.ts — wraps any loader with a per-key cache (one download, the same promise for React's `use`, a failed load retried) without changing the loader.
+- Dependency Injection — nihon-api/src/services/speaking/content-grader.ts — `ClaudeContentGrader` takes its Anthropic client in the constructor, so tests inject a fake client (scripts/test-speaking-grading.cjs).
+- Observer — nihon-api/src/events/lessonCompleted.ts — `completeLesson` publishes `LessonCompleted` on an `EventChannel` (src/events/eventChannel.ts); XP and Streak payout and achievement checks are separate subscribers, tested with fakes in scripts/test-domain-events.cjs.
+- State — nihon-web/src/lib/lessonSession.ts — the lesson page's flow (not started → in progress → reviewing → completed) is a discriminated union with one behaviour object per status deciding Continue, Back and completion, tested in scripts/verify-lesson-session.mjs.
