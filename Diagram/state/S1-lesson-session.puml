@@ -1,12 +1,16 @@
 ' S1. Lesson session (state machine)
-' Use case: Take a lesson (Learn Japanese) · Actor: Learner · Sequence: 04-take-a-lesson.puml
-' Source: nihon-web/src/lib/lessonSession.ts (states and transitions), src/pages/JapaneseN5LessonPage.tsx (the page)
+' Use case: Take a lesson (Learn Japanese, Learn English) · Actor: Learner · Sequence: 04-take-a-lesson.puml
+' Source: nihon-web/src/lib/lessonSession.ts (states and transitions), src/pages/JapaneseN5LessonPage.tsx and
+' src/pages/EnglishLessonPage.tsx (the pages)
 '
 ' Design patterns:
 '   - State: the session is a discriminated union (notStarted | inProgress | reviewing | completed); each status has
 '     its own behaviour object deciding whether Continue is allowed, where Continue and Back lead, and whether scoring
 '     completes the lesson. The page asks the current state instead of comparing step numbers.
 ' The step and the score are saved with the activity, so a reload restores the same state (restoreLessonSession).
+' Both courses share the machine. The study steps differ (Japanese: vocabulary, concept, examples, conversation;
+' an English level lesson: vocabulary, grammar, examples, conversation; an English topic track adds a reading first),
+' so the session is given the lesson's step count; practice is always the second-to-last step and the challenge last.
 @startuml S1 Lesson session
 title S1. Lesson session (State pattern)
 hide empty description
@@ -16,8 +20,8 @@ skinparam shadowing false
 [*] --> Restored : reload with saved progress
 Restored : restoreLessonSession(step, score)
 Restored --> NotStarted : step 0
-Restored --> InProgress : steps 1–4
-Restored --> Reviewing : steps 5–6, no score
+Restored --> InProgress : a study step
+Restored --> Reviewing : practice or challenge, no score
 Restored --> Completed : score saved
 
 state "Not started" as NotStarted
@@ -26,7 +30,7 @@ NotStarted : Back disabled
 
 state "In progress (studying)" as InProgress {
   state "Vocabulary" as Vocabulary
-  state "Concept" as Concept
+  state "Concept / Grammar" as Concept
   state "Examples" as Examples
   state "Conversation" as Conversation
   [*] --> Vocabulary
@@ -37,12 +41,17 @@ state "In progress (studying)" as InProgress {
   Examples --> Concept : Back
   Concept --> Vocabulary : Back
 }
+note bottom of InProgress
+  Concept in Japanese, Grammar in an English
+  level lesson (an English topic track starts with
+  a reading). Continue and Back move one step either way.
+end note
 
 state "Reviewing" as Reviewing {
   state "Practice" as Practice
-  Practice : step 5 · feedback after each answer
+  Practice : second-to-last step · feedback after each answer
   state "Final challenge" as Challenge
-  Challenge : step 6 · no feedback until scored
+  Challenge : last step · no feedback until scored
   Challenge : Continue disabled
   [*] --> Practice
   Practice --> Challenge : Continue [every practice question answered]

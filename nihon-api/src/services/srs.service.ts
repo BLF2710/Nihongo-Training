@@ -1,5 +1,6 @@
 import { withTransaction } from "../db/transaction";
-import { isSrsGrade, MATURE_INTERVAL_DAYS, previewIntervals, SM2_ALGORITHM } from "../learning/srsScheduler";
+import { srsAlgorithmFromEnv } from "../learning/srsAlgorithms";
+import { isSrsGrade, MATURE_INTERVAL_DAYS, previewIntervals } from "../learning/srsScheduler";
 import type { SpacedRepetitionAlgorithm } from "../learning/srsScheduler";
 import { listCompletedLessonIds } from "../repositories/lesson-progress.repository";
 import * as srsRepository from "../repositories/srs.repository";
@@ -28,7 +29,7 @@ const KANJI_IDS = new Set(catalog.kanji.map(kanji => kanji.id));
 
 /** What scheduling depends on: the algorithm and the current time. Tests pass their own. */
 export type SchedulingDeps = { algorithm: SpacedRepetitionAlgorithm; clock: Clock };
-const DEFAULT_SCHEDULING: SchedulingDeps = { algorithm: SM2_ALGORITHM, clock: systemClock };
+const DEFAULT_SCHEDULING: SchedulingDeps = { algorithm: srsAlgorithmFromEnv(), clock: systemClock };
 
 type ItemReference = { itemType: SrsItemType; itemId: string };
 
@@ -119,7 +120,7 @@ export async function reviewCard(userId: number, input: { itemType?: unknown; it
     const reviewId = await srsRepository.saveReview(client, { userId, card, grade, next });
     const streak = await recordActivity(client, userId);
     // The waits for the card's next review, for a card the learner sees again in the same session.
-    const intervals = previewIntervals(next, now, deps.algorithm);
+    const intervals = previewIntervals({ ...next, lastReviewedAt: now }, now, deps.algorithm);
     return { reviewId, itemType: card.itemType, itemId: card.itemId, dueAt: next.dueAt, intervalDays: next.intervalDays, intervals, currentStreak: streak?.currentStreak ?? 0 };
   });
   return { ...reviewed, reward: await rewardActivity(userId, "review", `review:${reviewId}`) };

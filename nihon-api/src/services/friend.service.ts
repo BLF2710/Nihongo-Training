@@ -1,4 +1,7 @@
 import { UNITS } from "../data/units";
+import { isInDeclineCoolDown, leaderboardPeriod } from "../social/friendRequests";
+import { systemClock } from "../time/clock";
+import type { Clock } from "../time/clock";
 import { withTransaction } from "../db/transaction";
 import { listEarnedAchievements } from "../repositories/achievement.repository";
 import { blockState } from "../repositories/conversation.repository";
@@ -24,7 +27,6 @@ const REQUESTS_PER_HOUR = 20;
 const MAX_PENDING_SENT = 50;
 const MAX_FRIENDS = 500;
 // After a request is declined, the same learner can ask again after this long.
-const DECLINE_COOL_DOWN_MS = 24 * 60 * 60 * 1000;
 // Long enough to cover any friend streak shown; activity_days goes back this far.
 const STREAK_LOOKBACK_DAYS = 400;
 // Study time is reported about once a minute while a learner is on a learning page.
@@ -79,7 +81,7 @@ async function celebrateFriendship(...learnerIds: number[]) {
   for (const id of learnerIds) await celebrateSavedWork(id, []);
 }
 
-export async function sendFriendRequest(userId: number, username: unknown) {
+export async function sendFriendRequest(userId: number, username: unknown, clock: Clock = systemClock) {
   const me = await requireLearner(userId);
   const other = await findOther(userId, username);
   if (other.id === userId) throw new HttpError(400, "You can't add yourself as a friend.");
@@ -96,7 +98,7 @@ export async function sendFriendRequest(userId: number, username: unknown) {
       return { state: "friends" as const, person: person(other) };
     }
     if (other.friend_requests === "nobody") throw new HttpError(403, `@${other.username} isn't accepting friend requests.`);
-    if (row?.status === "declined" && row.requester_id === userId && row.responded_at && Date.now() - row.responded_at.getTime() < DECLINE_COOL_DOWN_MS) {
+    if (row?.status === "declined" && row.requester_id === userId && isInDeclineCoolDown(row.responded_at, clock.now())) {
       throw new HttpError(429, `You can send @${other.username} another request tomorrow.`);
     }
     if (await countRecentRequests(userId, 3600) >= REQUESTS_PER_HOUR) throw new HttpError(429, "You've sent a lot of friend requests. Try again in an hour.");
@@ -200,12 +202,11 @@ export const countFriendRequests = (userId: number) => countIncomingPending(user
  * The learner and friends who share their progress, with XP and lessons from the last 7 days and the current
  * streak. The page chooses the ranking; friends with a private profile are only counted, never shown.
  */
-export async function getLeaderboard(userId: number) {
+export async function getLeaderboard(userId: number, clock: Clock = systemClock) {
   await requireLearner(userId);
   const rows = await leaderboardRows(userId);
-  const to = new Date();
   return {
-    period: { from: new Date(to.getTime() - 7 * 24 * 60 * 60 * 1000), to },
+    period: leaderboardPeriod(clock.now()),
     entries: rows.filter(row => !row.hidden).map(row => ({
       username: row.username, displayName: row.display_name, avatar: row.avatar, self: row.id === userId,
       weeklyXp: Number(row.weekly_xp), weeklyLessons: Number(row.weekly_lessons), currentStreak: Number(row.current_streak), activeToday: Boolean(row.active_today),

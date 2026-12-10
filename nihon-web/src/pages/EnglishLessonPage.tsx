@@ -17,6 +17,7 @@ import { recordLessonChallenge } from "../api/mistakes";
 import { useActivity, useActivityState, useActivityTitle } from "../context/ActivityContext";
 import { englishLevelOfLesson, loadEnglishLessons } from "../data/englishCourse";
 import { englishStageName } from "../lib/courseLevel";
+import { advanceLessonSession, awaitsPractice, canAdvanceLessonSession, canGoBackInLessonSession, completeLessonSession, isOnLastStep, lessonSessionBack, restoreLessonSession } from "../lib/lessonSession";
 
 // An English lesson (/lessons/english/:lessonSlug): the same steps as a Japanese one, but explaining English in
 // Vietnamese as well (docs/ENGLISH.md). Progress, XP and the mistake notebook are shared with the Japanese course.
@@ -78,14 +79,17 @@ function LessonSteps({ lesson }: { lesson: EnglishLesson }) {
   const [notice, setNotice] = useState(""), [error, setError] = useState("");
   const challengeScore = useMemo(() => scoreOf(lesson.challenge, challenge), [lesson, challenge]);
   const isPracticeDone = Object.keys(practice).length === lesson.practice.length;
-  const steps = stepsOf(lesson), shown = steps[step] ?? "welcome", lastStep = steps.length - 1;
+  const steps = stepsOf(lesson), shown = steps[step] ?? "welcome";
   const isPracticeStep = shown === "practice";
+  const lessonSession = restoreLessonSession({ step, score }, steps.length);
+  const sessionFacts = { practiceComplete: isPracticeDone };
 
   const finish = async () => {
     try {
       const result = await completeLesson(lesson.id, challengeScore);
       recordLessonChallenge(lesson.id, lesson.challenge, challenge);
-      setScore(challengeScore);
+      const completed = completeLessonSession(lessonSession, challengeScore);
+      if (completed.status === "completed") { setScore(completed.score); setStep(completed.step); }
       session.complete();
       const celebration = celebrationOf(result);
       if (celebration) setNotice(words.celebration(celebration));
@@ -119,9 +123,9 @@ function LessonSteps({ lesson }: { lesson: EnglishLesson }) {
         score={score} onFinish={() => void finish()} />}
     </section>
     <nav aria-label={text.stepsNav} className="mt-3 flex justify-between">
-      <button type="button" disabled={step === 0} onClick={() => setStep(step - 1)} className="rounded-xl border bg-white px-5 py-2.5 font-bold disabled:opacity-40">{text.back}</button>
-      {step < lastStep && <button type="button" disabled={isPracticeStep && !isPracticeDone} onClick={() => setStep(step + 1)}
-        className="rounded-xl bg-indigo-600 px-5 py-2.5 font-bold text-white disabled:bg-gray-300">{isPracticeStep && !isPracticeDone ? text.finishPractice : text.next}</button>}
+      <button type="button" disabled={!canGoBackInLessonSession(lessonSession)} onClick={() => setStep(lessonSessionBack(lessonSession).step)} className="rounded-xl border bg-white px-5 py-2.5 font-bold disabled:opacity-40">{text.back}</button>
+      {!isOnLastStep(lessonSession) && <button type="button" disabled={!canAdvanceLessonSession(lessonSession, sessionFacts)} onClick={() => setStep(advanceLessonSession(lessonSession, sessionFacts).step)}
+        className="rounded-xl bg-indigo-600 px-5 py-2.5 font-bold text-white disabled:bg-gray-300">{awaitsPractice(lessonSession, sessionFacts) ? text.finishPractice : text.next}</button>}
     </nav>
   </main></div>;
 }

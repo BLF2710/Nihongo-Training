@@ -161,3 +161,76 @@ test("a fixed clock always tells the same moment, and its dates can't be changed
   clock.now().setFullYear(1999);
   assert.equal(clock.now().getTime(), NOW.getTime());
 });
+
+// ---- FSRS-4.5 (learning/fsrs.ts), the second spaced-repetition algorithm
+const { FSRS_ALGORITHM, intervalDays, retrievability, REQUESTED_RETENTION } = require("../src/learning/fsrs");
+const { srsAlgorithmFromEnv, UnknownSrsAlgorithmError } = require("../src/learning/srsAlgorithms");
+const GRADES = ["again", "hard", "good", "easy"];
+const fsrsAfter = (card, steps) => steps.reduce((state, [grade, daysLater]) => {
+  const at = new Date((state.lastReviewedAt ?? NOW).getTime() + daysLater * DAY);
+  return { ...FSRS_ALGORITHM.schedule(state, grade, at), lastReviewedAt: at };
+}, card);
+
+test("FSRS: recall is 90% when the elapsed time equals the stability, and that is the interval", () => {
+  assert.ok(Math.abs(retrievability(10, 10) - REQUESTED_RETENTION) < 1e-9);
+  assert.equal(intervalDays(10), 10);
+  assert.equal(intervalDays(0.2), 1, "at least a day");
+  assert.equal(intervalDays(10_000), 365, "at most a year");
+});
+
+test("FSRS: a new card starts from the default stability for its grade", () => {
+  const good = FSRS_ALGORITHM.schedule(NEW_CARD, "good", NOW);
+  assert.equal(good.memory.stability, 3.7145);
+  assert.equal(good.intervalDays, 4);
+  assert.equal(good.repetitions, 1);
+  const easy = FSRS_ALGORITHM.schedule(NEW_CARD, "easy", NOW);
+  assert.ok(easy.intervalDays > good.intervalDays);
+});
+
+test("FSRS: a better grade never gives a shorter wait", () => {
+  const reviewed = fsrsAfter(NEW_CARD, [["good", 0], ["good", 4]]);
+  const later = new Date(reviewed.lastReviewedAt.getTime() + 10 * DAY);
+  const waits = GRADES.map(grade => FSRS_ALGORITHM.schedule(reviewed, grade, later).dueAt.getTime());
+  for (let i = 1; i < waits.length; i++) assert.ok(waits[i] >= waits[i - 1], GRADES[i]);
+});
+
+test("FSRS: remembering a card on time makes its next interval longer", () => {
+  const first = fsrsAfter(NEW_CARD, [["good", 0]]);
+  const second = fsrsAfter(first, [["good", first.intervalDays]]);
+  assert.ok(second.intervalDays > first.intervalDays);
+});
+
+test("FSRS: forgetting comes back in the session, counts a lapse and lowers stability", () => {
+  const known = fsrsAfter(NEW_CARD, [["good", 0], ["good", 4]]);
+  const forgot = FSRS_ALGORITHM.schedule(known, "again", new Date(known.lastReviewedAt.getTime() + 10 * DAY));
+  assert.equal(forgot.dueAt.getTime() - known.lastReviewedAt.getTime() - 10 * DAY, 10 * 60 * 1000);
+  assert.equal(forgot.lapses, 1);
+  assert.equal(forgot.repetitions, 0);
+  assert.ok(forgot.memory.stability < known.memory.stability);
+  assert.ok(forgot.memory.difficulty > known.memory.difficulty);
+});
+
+test("FSRS: difficulty stays between 1 and 10", () => {
+  const hardest = fsrsAfter(NEW_CARD, Array.from({ length: 30 }, () => ["again", 1]));
+  const easiest = fsrsAfter(NEW_CARD, Array.from({ length: 10 }, () => ["easy", 1]));
+  assert.ok(hardest.memory.difficulty <= 10 && easiest.memory.difficulty >= 1);
+});
+
+test("FSRS takes over a card SM-2 scheduled, using its interval as the stability", () => {
+  const sm2Card = { ...after(NEW_CARD, "good", "good"), lastReviewedAt: NOW };
+  assert.equal(sm2Card.memory, null);
+  const next = FSRS_ALGORITHM.schedule(sm2Card, "good", new Date(NOW.getTime() + sm2Card.intervalDays * DAY));
+  assert.ok(next.intervalDays > sm2Card.intervalDays);
+  assert.equal(next.ease, sm2Card.ease, "SM-2's ease is left as it was");
+});
+
+test("SM-2 clears FSRS memory, which no longer describes the card", () => {
+  const fsrsCard = fsrsAfter(NEW_CARD, [["good", 0]]);
+  assert.equal(scheduleReview(fsrsCard, "good", NOW).memory, null);
+});
+
+test("SRS_ALGORITHM picks the algorithm; SM-2 when unset; anything else stops the server", () => {
+  assert.equal(srsAlgorithmFromEnv({}), SM2_ALGORITHM);
+  assert.equal(srsAlgorithmFromEnv({ SRS_ALGORITHM: " FSRS " }), FSRS_ALGORITHM);
+  assert.throws(() => srsAlgorithmFromEnv({ SRS_ALGORITHM: "leitner" }), UnknownSrsAlgorithmError);
+});

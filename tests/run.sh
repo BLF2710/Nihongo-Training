@@ -33,8 +33,9 @@ if wants api; then
   for m in "$HERE/api/make-security-api.cjs" "$HERE"/api/make-*.cjs; do node "$m" > /dev/null || { echo "FAIL building $(basename "$m")"; FAILED=$((FAILED + 1)); }; done
   for t in "$HERE"/api/review-api.cjs "$HERE"/api/unlock-api.cjs "$HERE"/api/shared-state-api.cjs "$HERE"/api/generated/*-api.cjs; do
     printf "== %s: " "$(basename "$t")"
-    # The Google test checks the "not configured" state, so it runs without a client id.
-    (cd "$ROOT/nihon-api" && GOOGLE_CLIENT_ID= timeout 300 node "$t" > "$OUT" 2>&1); report "$OUT"
+    # The Google test checks the "not configured" state, so it runs without a client id; the review-deck tests expect
+    # SM-2's intervals, whatever SRS_ALGORITHM the local .env chooses.
+    (cd "$ROOT/nihon-api" && GOOGLE_CLIENT_ID= SRS_ALGORITHM=sm2 timeout 300 node "$t" > "$OUT" 2>&1); report "$OUT"
   done
   # Two real API processes sharing state through PostgreSQL. It creates (and then deletes) accounts, so it only
   # runs on a throwaway database.

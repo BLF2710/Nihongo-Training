@@ -6,35 +6,51 @@
 .england-place:hover .england-landmark, .england-place[aria-expanded="true"] .england-landmark { transform: translateY(-3%) scale(1.04); filter: brightness(1.06); }
 .england-place-soon .england-landmark { opacity: 0.6; filter: saturate(0.6); }
 
-/* Sea traffic beside the land: ships cross their side, fading in and out at its edges; boats bob, gulls glide. */
-.england-voyage { animation: england-voyage 80s linear infinite; }
-.england-voyage-west { animation-direction: reverse; }
-.england-bob { animation: england-rock 4.5s ease-in-out infinite; transform-origin: 50% 85%; }
-.england-glide { animation: england-glide 7s ease-in-out infinite; }
-.england-lamp-glow { opacity: 0; transition: opacity 600ms ease; }
-[data-time="night"] .england-lamp-glow, [data-time="dusk"] .england-lamp-glow { opacity: 0.55; }
-/* The beacon's fire flickers. */
-.england-beacon-flame { transform-box: fill-box; transform-origin: 50% 100%; animation: england-flicker 0.9s ease-in-out infinite alternate; }
-@keyframes england-flicker { 0% { transform: scale(1, 1); } 50% { transform: scale(0.92, 1.08); } 100% { transform: scale(1.05, 0.94); } }
-
-/* Ripples spread a little way out from the coast and fade; the foam at the waterline breathes. Kept small, as the land is big. */
-.england-ripple { transform-box: fill-box; transform-origin: center; opacity: 0; animation: england-ripple 6s ease-out infinite; }
-.england-foam { transform-box: fill-box; transform-origin: center; animation: england-foam 4s ease-in-out infinite; }
-@keyframes england-ripple { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(1.06); opacity: 0; } }
-@keyframes england-foam { 0%, 100% { transform: scale(1.004); opacity: 0.9; } 50% { transform: scale(1.012); opacity: 0.55; } }
-
-@keyframes england-voyage {
-  0% { transform: translateX(-30%); opacity: 0; }
-  8%, 88% { opacity: 1; }
-  100% { transform: translateX(100%); opacity: 0; }
+/* The merchant ship calling at the harbour (PortCall in SeaTraffic.tsx): in from off the west edge to its mooring
+   (--dock), a while there, then on and off past the east edge (--sea, the sea's width). Boats bob, gulls glide. */
+.england-port-call { animation: england-port-call 100s infinite; }
+@keyframes england-port-call {
+  0% { transform: translateX(-100%); animation-timing-function: ease-out; }
+  40%, 62% { transform: translateX(var(--dock)); animation-timing-function: ease-in; }
+  100% { transform: translateX(var(--sea)); }
 }
 @keyframes england-glide { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(10px, -6px); } }
 @keyframes england-turn { to { transform: rotate(360deg); } }
 @keyframes england-rock { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
 
+/* The legends and landmarks (LegendArt.tsx): each lifts a little when pointed at or open, and a gold twinkle above it
+   says it can be opened. Avalon's mist drifts, the dragon snores, the Lady's sword glints. */
+.england-legend .england-legend-art { transition: transform 200ms ease, filter 200ms ease; transform-origin: 50% 100%; }
+.england-legend:hover .england-legend-art, .england-legend[aria-expanded="true"] .england-legend-art { transform: translateY(-4%) scale(1.08); filter: brightness(1.08); }
+.england-twinkle { animation: england-twinkle 3s ease-in-out infinite; }
+li:nth-child(odd) > .england-legend .england-twinkle { animation-delay: -1.5s; }
+@keyframes england-twinkle { 0%, 100% { opacity: 0.35; transform: translateX(-50%) scale(0.8); } 50% { opacity: 1; transform: translateX(-50%) scale(1.15); } }
+.england-mist { animation: england-mist 9s ease-in-out infinite alternate; }
+@keyframes england-mist { from { transform: translateX(-4px); } to { transform: translateX(4px); } }
+.england-snore { transform-box: fill-box; transform-origin: 0% 100%; animation: england-snore 4s ease-in-out infinite; }
+@keyframes england-snore { 0%, 100% { opacity: 0; transform: translateY(2px) scale(0.7); } 50% { opacity: 1; transform: translateY(-2px) scale(1); } }
+.england-glint { animation: england-glint 2.6s ease-in-out infinite; }
+@keyframes england-glint { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
+
+/* The dolphin leaps now and then; the sea serpent, when it shows, rises out of the water, sways its head and sinks. */
+.england-dolphin { transform-box: fill-box; transform-origin: 50% 100%; animation: england-leap 11s ease-in-out infinite; }
+@keyframes england-leap {
+  0%, 70%, 100% { transform: translateY(70%) rotate(0deg); opacity: 0; }
+  76% { transform: translateY(0) rotate(-14deg); opacity: 1; }
+  84% { transform: translateY(-20%) rotate(8deg); opacity: 1; }
+  92% { transform: translateY(70%) rotate(24deg); opacity: 0; }
+}
+.england-serpent-head { transform-box: fill-box; transform-origin: 30% 100%; animation: england-rock 5s ease-in-out infinite; }
+/* Lasts as long as SERPENT_UP_MS (SeaLife.tsx). */
+.england-surface { animation: england-surface 11s ease-in-out both; }
+@keyframes england-surface { 0%, 100% { transform: translateY(100%); } 15%, 85% { transform: translateY(0); } }
+
 @media (prefers-reduced-motion: reduce) {
-  .england-sails, .england-ship, .england-bob, .england-glide, .england-foam, .england-beacon-flame { animation: none; }
+  .england-sails, .england-ship, .england-bob, .england-glide, .england-foam, .england-beacon-flame, .england-serpent-head { animation: none; }
+  .england-dolphin { animation: none; }
   .england-ripple { animation: none; opacity: 0; }
-  .england-voyage { animation: none; transform: translateX(30%); }
+  .england-port-call { animation: none; transform: translateX(var(--dock)); }
+  .england-surface, .england-twinkle, .england-mist, .england-snore, .england-glint { animation: none; }
+  .england-legend .england-legend-art { transition: none; }
   .england-place .england-landmark { transition: none; }
 }

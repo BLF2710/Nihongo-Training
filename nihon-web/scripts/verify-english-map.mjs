@@ -3,9 +3,13 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { ENGLAND_COAST, ENGLAND_VIEW, ENGLISH_PLACES } from "../src/data/world/englishMap.ts";
+import {
+  ENGLAND_COAST, ENGLAND_FIELDS, ENGLAND_HAMLETS, ENGLAND_HILLS, ENGLAND_ISLETS, ENGLAND_LOCH, ENGLAND_MOUNTAINS, ENGLAND_ROADS, ENGLAND_SHEEP,
+  ENGLAND_VIEW, ENGLAND_WOODS, ENGLISH_PLACES, HARBOUR_PIER_LENGTH, SERPENT_SPOTS, roadEndOf,
+} from "../src/data/world/englishMap.ts";
 import { SameStopError, arrivalAt, arrivalRoute, boatRoute, crossing, forgetArrival, isWorldStop, rememberCrossing, sailRoute, slidesIn } from "../src/lib/world/languageCrossing.ts";
 import { ENGLISH_ISLAND } from "../src/data/world/englishIsland.ts";
+import { ENGLISH_LEGENDS } from "../src/data/world/englishLegends.ts";
 import { ENGLISH_COURTYARD } from "../src/data/world/englishCourtyard.ts";
 import { ENGLISH_MARKET_SQUARE } from "../src/data/world/englishMarketSquare.ts";
 import { ENGLISH_ABBEY } from "../src/data/world/englishAbbey.ts";
@@ -14,10 +18,16 @@ import { ENGLISH_HARBOUR } from "../src/data/world/englishHarbour.ts";
 
 const APP = readFileSync(new URL("../src/App.tsx", import.meta.url), "utf8");
 const ROUTES = [...APP.matchAll(/<Route path="([^"]+)"/g)].map(match => match[1]);
-/** Landmarks are drawn 140 map units wide; feet closer than this would draw them on top of each other. */
-const MIN_PLACE_GAP = 100;
-/** How far up the harbour's pier reaches from its foot on the water to the quay, in map units. */
-const PIER_LENGTH = 40;
+/** Landmarks are drawn 140 map units wide; feet closer than this would crowd them together. */
+const MIN_PLACE_GAP = 170;
+/** The sea serpent surfaces at least this far out from the coast and the islets, in map units. */
+const SERPENT_OFFSHORE = 100;
+/** A landmark on the coast stands this close to it (its foot is at the foot of its cliff), in map units; one on an islet,
+ *  this close to the islet. */
+const COAST_REACH = 50;
+const ISLET_REACH = 40;
+/** Scenery closer than this to a place's foot would stand inside its landmark. */
+const SCENERY_CLEARANCE = 40;
 /** English pages that are the map, or places on it to walk into. */
 const MAP_AND_PLACES = ["/english/map", ...ENGLISH_PLACES.flatMap(place => place.walkIn ? [place.walkIn] : [])];
 
@@ -45,7 +55,63 @@ test("every place but the harbour stands on the land", () => {
 test("the harbour's foot is on the water and its pier reaches the land", () => {
   const harbour = ENGLISH_PLACES.find(place => place.id === "harbour");
   assert.equal(isOnLand(harbour.at), false);
-  assert.equal(isOnLand({ x: harbour.at.x, y: harbour.at.y - PIER_LENGTH }), true);
+  assert.equal(isOnLand({ x: harbour.at.x, y: harbour.at.y - HARBOUR_PIER_LENGTH }), true);
+});
+
+const SCENERY = [
+  ...ENGLAND_MOUNTAINS, ...ENGLAND_HILLS, ...ENGLAND_WOODS, ...ENGLAND_FIELDS, ...ENGLAND_HAMLETS, ...ENGLAND_SHEEP, ENGLAND_LOCH,
+];
+
+test("the map's scenery stands on the land, clear of the places' feet", () => {
+  assert.deepEqual(SCENERY.filter(item => !isOnLand(item)).map(item => `${item.x},${item.y}`), []);
+  const crowding = SCENERY.flatMap(item => ENGLISH_PLACES.filter(place => Math.hypot(item.x - place.at.x, item.y - place.at.y) < SCENERY_CLEARANCE)
+    .map(place => `${item.x},${item.y} at ${place.id}`));
+  assert.deepEqual(crowding, []);
+});
+
+test("each legend stands on its ground: the land, an islet offshore or the coast", () => {
+  const nearest = points => item => Math.min(...points.map(point => Math.hypot(point.x - item.at.x, point.y - item.at.y)));
+  const misplaced = ENGLISH_LEGENDS.filter(legend => {
+    if (legend.ground === "land") return !isOnLand(legend.at);
+    if (legend.ground === "islet") return isOnLand(legend.at) || nearest(ENGLAND_ISLETS)(legend) > ISLET_REACH;
+    return nearest(ENGLAND_COAST)(legend) > COAST_REACH;
+  }).map(legend => legend.id);
+  assert.deepEqual(misplaced, []);
+});
+
+test("legends stand clear of the places' feet", () => {
+  const crowding = ENGLISH_LEGENDS.flatMap(legend => ENGLISH_PLACES.filter(place => Math.hypot(legend.at.x - place.at.x, legend.at.y - place.at.y) < SCENERY_CLEARANCE + legend.width / 2)
+    .map(place => `${legend.id} at ${place.id}`));
+  assert.deepEqual(crowding, []);
+});
+
+test("every legend tells its story in English and Vietnamese, paragraph for paragraph, with words to learn", () => {
+  for (const legend of ENGLISH_LEGENDS) {
+    assert.ok(legend.story.en.length > 0, legend.id);
+    assert.equal(legend.story.vi.length, legend.story.en.length, legend.id);
+    assert.ok(legend.words.length >= 2 && legend.words.every(word => word.en && word.vi), legend.id);
+  }
+  assert.equal(new Set(ENGLISH_LEGENDS.map(legend => legend.id)).size, ENGLISH_LEGENDS.length);
+});
+
+test("the islets are out at sea, inside the map", () => {
+  for (const islet of ENGLAND_ISLETS) {
+    assert.equal(isOnLand(islet), false, `${islet.x},${islet.y}`);
+    assert.ok(islet.x > 0 && islet.x < ENGLAND_VIEW.width && islet.y > 0 && islet.y < ENGLAND_VIEW.height);
+  }
+});
+
+test("the sea serpent only surfaces in open water, well away from the shore", () => {
+  const nearShore = SERPENT_SPOTS.filter(spot => isOnLand(spot)
+    || [...ENGLAND_COAST, ...ENGLAND_ISLETS].some(point => Math.hypot(point.x - spot.x, point.y - spot.y) < SERPENT_OFFSHORE));
+  assert.deepEqual(nearShore, []);
+});
+
+test("roads join places on the map, and reach the harbour at its quay, on land", () => {
+  const ids = new Set(ENGLISH_PLACES.map(place => place.id));
+  assert.ok(ENGLAND_ROADS.every(([from, to]) => ids.has(from) && ids.has(to) && from !== to));
+  assert.ok(ENGLISH_PLACES.every(place => ENGLAND_ROADS.some(road => road.includes(place.id))), "every place has a road");
+  assert.ok(ENGLISH_PLACES.every(place => isOnLand(roadEndOf(place))));
 });
 
 /** A stand-in for session storage. */

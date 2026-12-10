@@ -135,7 +135,7 @@ password (strategy mailer + unit of work).
 
 ## 6. [x] Daily review (spaced repetition)
 **Use case:** Daily review (Practice) · **Actor:** Learner
-**Participants:** Learner *(actor)*, Web app *(boundary)*, SRS controller *(control)*, SRS service *(control)*, «interface» SpacedRepetitionAlgorithm (SM-2) *(control)*, Gamification service *(control)*, Repository *(entity)*, Database *(database)*, Notification (realtime) *(control)*
+**Participants:** Learner *(actor)*, Web app *(boundary)*, SRS controller *(control)*, SRS service *(control)*, «interface» SpacedRepetitionAlgorithm (SM-2 or FSRS) *(control)*, Gamification service *(control)*, Repository *(entity)*, Database *(database)*, Notification (realtime) *(control)*
 **File:** [`06-daily-review.puml`](sequence/06-daily-review.puml)
 
 1. Learner opens Daily review → Web app `GET /api/units` → finished lessons
@@ -144,7 +144,7 @@ password (strategy mailer + unit of work).
 4. Loop for each card:
    1. Learner reveals the answer and grades it: Again / Hard / Good / Easy
    2. `POST /api/srs/reviews` (card, grade)
-   3. **Unit of work** (one transaction): lock the card → now from the injected `Clock` → the **Strategy** `SpacedRepetitionAlgorithm` (SM-2, pure function) calculates the next interval, ease and due date → save card + review → record the streak day → commit
+   3. **Unit of work** (one transaction): lock the card → now from the injected `Clock` → the **Strategy** `SpacedRepetitionAlgorithm` (SM-2 by default, or FSRS-4.5 with `SRS_ALGORITHM=fsrs`; pure functions) calculates the next interval, ease and due date → save card + review → record the streak day → commit
    4. Gamification service: pay **2 XP** (daily limit 60) → check achievements (e.g. Review Rookie) → `opt` level up: notification saved and **published** to the learner's open tabs (bell updates)
    5. Response → Web app shows the "+XP" pop-up; `alt` graded Again: the card is added again at the end of the session
 5. `opt` Learner hides the card instead of grading it: `PATCH /api/srs/cards/:type/:id` → card left out of reviews, kept in the deck

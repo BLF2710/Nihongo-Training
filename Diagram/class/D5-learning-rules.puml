@@ -1,6 +1,6 @@
 ' D5. Design classes: question types, spaced repetition and rewards
 ' Source: nihon-api/src services/question-types.ts, services/question-bank.service.ts, services/unit-review.service.ts,
-' learning/srsScheduler.ts, services/srs.service.ts, gamification/xpRules.ts, gamification/achievementRules.ts,
+' learning/srsScheduler.ts, learning/fsrs.ts, learning/srsAlgorithms.ts, services/srs.service.ts, gamification/xpRules.ts, gamification/achievementRules.ts,
 ' services/xp.service.ts, services/gamification.service.ts, services/notification.service.ts, time/clock.ts,
 ' events/eventChannel.ts, events/lessonCompleted.ts, services/lesson-completion.service.ts
 '
@@ -10,8 +10,10 @@
 '   - Factory: createExercise() builds the exercise for a stored question, its content bound to its type's rules
 '   - Interface segregation: the review shows questions through Presentable and checks answers through Gradable;
 '     the admin form only parses (parseQuestionContent)
-'   - Strategy: «interface» SpacedRepetitionAlgorithm, implemented by SM2_ALGORITHM; the SRS service receives the
-'     algorithm and a Clock (dependency injection), so tests pass a fixed clock
+'   - Strategy: «interface» SpacedRepetitionAlgorithm, implemented by SM2_ALGORITHM (default) and FSRS_ALGORITHM
+'     (FSRS-4.5); both honour the same contract (Liskov). The SRS service receives the algorithm and a Clock
+'     (dependency injection), so tests pass a fixed clock
+'   - Factory: srsAlgorithmFromEnv() picks the algorithm from SRS_ALGORITHM (sm2 | fsrs)
 '   - Observer: LessonCompletionService publishes LessonCompleted on an EventChannel; paying lesson XP and granting
 '     achievements are separate subscribers
 '   - Pure domain functions: scheduleReview() (SM-2 style) and measureAchievements() take values and return values,
@@ -113,6 +115,21 @@ package "Spaced repetition" {
     + intervalDays : Number {≤ 365}
     + repetitions : Integer
     + lapses : Integer
+    + memory : MemoryState [0..1]
+    + lastReviewedAt : DateTime [0..1]
+  }
+  class MemoryState <<value>> {
+    + stability : Number (days)
+    + difficulty : Number {1..10}
+  }
+  class "FSRS_ALGORITHM" as Fsrs <<strategy>> {
+    + schedule(card, grade, now) : ScheduledCard
+    - retrievability(elapsedDays, stability) : Number
+    - intervalDays(stability) : Integer {1..365}
+  }
+  class SrsAlgorithms <<factory>> {
+    + SRS_ALGORITHMS : { sm2, fsrs }
+    + srsAlgorithmFromEnv(env) : SpacedRepetitionAlgorithm
   }
   class SrsService <<service>> {
     + enrollItems(userId, items) : Promise<void>
@@ -123,12 +140,17 @@ package "Spaced repetition" {
   }
   SrsScheduler ..> CardState
   Sm2 ..|> SpacedRepetitionAlgorithm
+  Fsrs ..|> SpacedRepetitionAlgorithm
+  CardState *-- "0..1" MemoryState
+  SrsAlgorithms ..> Sm2 : sm2 (default)
+  SrsAlgorithms ..> Fsrs : fsrs
   SystemClock ..|> Clock
   SrsScheduler ..> Sm2 : provides
   SrsScheduler ..> SpacedRepetitionAlgorithm : previewIntervals
   SchedulingDeps o--> "1" SpacedRepetitionAlgorithm
   SchedulingDeps o--> "1" Clock
-  SrsService ..> SchedulingDeps : default: SM-2 + system clock
+  SrsService ..> SchedulingDeps : default: SRS_ALGORITHM + system clock
+  SrsService ..> SrsAlgorithms
   SpacedRepetitionAlgorithm ..> CardState
 }
 

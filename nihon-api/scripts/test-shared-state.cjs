@@ -9,7 +9,7 @@ const { MemoryRateLimitStore } = require("../src/shared-state/rate-limit-store")
 const { MemoryNonceStore } = require("../src/shared-state/nonce-store");
 const { MemoryRealtimeBus, parseBusMessage } = require("../src/shared-state/realtime-bus");
 
-const clock = () => { const time = { now: 1_000_000 }; return { time, now: () => time.now }; };
+const clock = () => { const time = { now: 1_000_000 }; return { time, now: { now: () => new Date(time.now) } }; };
 
 test("a rate-limit window counts uses and starts again once it has ended", async () => {
   const { time, now } = clock();
@@ -53,4 +53,16 @@ test("bus messages from the wire are checked before use", () => {
   for (const bad of ["", "not json", "null", "[]", '{"kind":"event","userId":"7","event":{}}', '{"kind":"event","userId":7}', '{"kind":"drop","userId":7}', '{"kind":"close","userId":1.5}']) {
     assert.equal(parseBusMessage(bad), null, bad);
   }
+});
+
+// ---- Retry-After from a counted window (the current time is passed in)
+const { waitSeconds } = require("../src/middleware/rate-limit.middleware");
+
+test("within the limit there is nothing to wait for", () => {
+  assert.equal(waitSeconds({ count: 5, resetAt: 61_000 }, 5, new Date(1_000)), null);
+});
+
+test("over the limit the wait is the rest of the window, rounded up, at least a second", () => {
+  assert.equal(waitSeconds({ count: 6, resetAt: 61_000 }, 5, new Date(1_500)), 60);
+  assert.equal(waitSeconds({ count: 6, resetAt: 1_000 }, 5, new Date(1_000)), 1);
 });

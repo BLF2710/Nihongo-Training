@@ -1,20 +1,24 @@
 /**
  * State pattern for a lesson session: not started → in progress (studying) → reviewing (practice and the final
  * challenge) → completed. Each status has its own behaviour object deciding where Continue and Back lead, so the
- * page asks the current state instead of comparing step numbers.
+ * pages ask the current state instead of comparing step numbers. Both courses use it: a lesson opens with a welcome
+ * step and ends with practice and the final challenge; the study steps between them vary (Japanese has 4, an English
+ * lesson 4 or 5).
  */
 export const LESSON_STEPS = ["Welcome", "Vocabulary", "Concept", "Examples", "Conversation", "Practice", "Challenge"] as const;
 
 const WELCOME_STEP = 0;
-const PRACTICE_STEP = 5;
-const CHALLENGE_STEP = LESSON_STEPS.length - 1;
+/** Welcome, at least one study step, practice and the challenge. */
+export const MIN_LESSON_STEPS = 4;
+
+type SessionShape = { stepCount: number };
 
 export type LessonSession =
-  | { status: "notStarted"; step: typeof WELCOME_STEP }
-  | { status: "inProgress"; step: number }
-  | { status: "reviewing"; step: number }
+  | ({ status: "notStarted"; step: typeof WELCOME_STEP } & SessionShape)
+  | ({ status: "inProgress"; step: number } & SessionShape)
+  | ({ status: "reviewing"; step: number } & SessionShape)
   /** Finished: the learner may page back through the lesson; the score stays. */
-  | { status: "completed"; step: number; score: number };
+  | ({ status: "completed"; step: number; score: number } & SessionShape);
 
 /** What the page knows that a transition depends on. */
 export type LessonSessionFacts = { practiceComplete: boolean };
@@ -27,25 +31,28 @@ type StateBehaviour = {
   back(session: LessonSession): LessonSession;
 };
 
-const isChallenge = (session: LessonSession) => session.step === CHALLENGE_STEP;
-const blocksOnPractice = (session: LessonSession, facts: LessonSessionFacts) => session.step === PRACTICE_STEP && !facts.practiceComplete;
+const challengeStep = ({ stepCount }: SessionShape) => stepCount - 1;
+const practiceStep = ({ stepCount }: SessionShape) => stepCount - 2;
+const isChallenge = (session: LessonSession) => session.step === challengeStep(session);
+const blocksOnPractice = (session: LessonSession, facts: LessonSessionFacts) => session.step === practiceStep(session) && !facts.practiceComplete;
+const clampStep = (step: number, shape: SessionShape) => Math.max(WELCOME_STEP, Math.min(step, challengeStep(shape)));
 
 const BEHAVIOUR: Record<LessonSessionStatus, StateBehaviour> = {
   notStarted: {
     canAdvance: () => true,
-    advance: () => sessionAtStep(WELCOME_STEP + 1),
+    advance: (session) => sessionAtStep(WELCOME_STEP + 1, session),
     back: (session) => session,
   },
   inProgress: {
     canAdvance: () => true,
-    advance: (session) => sessionAtStep(session.step + 1),
-    back: (session) => sessionAtStep(session.step - 1),
+    advance: (session) => sessionAtStep(session.step + 1, session),
+    back: (session) => sessionAtStep(session.step - 1, session),
   },
   reviewing: {
     // The challenge is left by scoring it (completeLessonSession), not by Continue.
     canAdvance: (session, facts) => !isChallenge(session) && !blocksOnPractice(session, facts),
-    advance: (session) => sessionAtStep(session.step + 1),
-    back: (session) => sessionAtStep(session.step - 1),
+    advance: (session) => sessionAtStep(session.step + 1, session),
+    back: (session) => sessionAtStep(session.step - 1, session),
   },
   completed: {
     canAdvance: (session, facts) => !isChallenge(session) && !blocksOnPractice(session, facts),
@@ -54,25 +61,41 @@ const BEHAVIOUR: Record<LessonSessionStatus, StateBehaviour> = {
   },
 };
 
-function sessionAtStep(step: number): LessonSession {
-  if (step <= WELCOME_STEP) return { status: "notStarted", step: WELCOME_STEP };
-  if (step < PRACTICE_STEP) return { status: "inProgress", step };
-  return { status: "reviewing", step: Math.min(step, CHALLENGE_STEP) };
+function sessionAtStep(step: number, shape: SessionShape): LessonSession {
+  const { stepCount } = shape;
+  if (step <= WELCOME_STEP) return { status: "notStarted", step: WELCOME_STEP, stepCount };
+  if (step < practiceStep(shape)) return { status: "inProgress", step, stepCount };
+  return { status: "reviewing", step: clampStep(step, shape), stepCount };
 }
 
 function withScore(session: LessonSession, step: number): LessonSession {
   if (session.status !== "completed") return session;
-  return { status: "completed", score: session.score, step: Math.max(WELCOME_STEP, Math.min(step, CHALLENGE_STEP)) };
+  return { status: "completed", score: session.score, step: clampStep(step, session), stepCount: session.stepCount };
 }
 
-/** Rebuilds the session from saved progress: the step shown and the score, once the challenge was scored. */
-export function restoreLessonSession(saved: { step: number; score: number | null }): LessonSession {
-  if (saved.score !== null) return { status: "completed", score: saved.score, step: Math.max(WELCOME_STEP, Math.min(saved.step, CHALLENGE_STEP)) };
-  return sessionAtStep(saved.step);
+/** Thrown when a lesson has too few steps to have a welcome, study, practice and challenge. */
+export class LessonShapeError extends RangeError {
+  constructor(stepCount: number) {
+    super(`A lesson needs at least ${MIN_LESSON_STEPS} steps, not ${stepCount}`);
+    this.name = "LessonShapeError";
+  }
+}
+
+/**
+ * Rebuilds the session from saved progress: the step shown and the score, once the challenge was scored.
+ * `stepCount` is how many steps this lesson has (LESSON_STEPS.length for a Japanese lesson).
+ */
+export function restoreLessonSession(saved: { step: number; score: number | null }, stepCount: number = LESSON_STEPS.length): LessonSession {
+  if (!Number.isInteger(stepCount) || stepCount < MIN_LESSON_STEPS) throw new LessonShapeError(stepCount);
+  const shape = { stepCount };
+  if (saved.score !== null) return { status: "completed", score: saved.score, step: clampStep(saved.step, shape), stepCount };
+  return sessionAtStep(saved.step, shape);
 }
 
 export const canAdvanceLessonSession = (session: LessonSession, facts: LessonSessionFacts) => BEHAVIOUR[session.status].canAdvance(session, facts);
 export const canGoBackInLessonSession = (session: LessonSession) => session.step > WELCOME_STEP;
+/** Whether the session is on its last step, where Continue is not offered. */
+export const isOnLastStep = (session: LessonSession) => isChallenge(session);
 
 /** Continue: the next step, or the same session when the current state doesn't allow moving on yet. */
 export function advanceLessonSession(session: LessonSession, facts: LessonSessionFacts): LessonSession {
@@ -83,7 +106,8 @@ export const lessonSessionBack = (session: LessonSession) => BEHAVIOUR[session.s
 
 /** Scoring the final challenge completes the session; from any other step nothing changes. */
 export function completeLessonSession(session: LessonSession, score: number): LessonSession {
-  return session.status === "reviewing" && isChallenge(session) ? { status: "completed", score, step: CHALLENGE_STEP } : session;
+  if (session.status !== "reviewing" || !isChallenge(session)) return session;
+  return { status: "completed", score, step: challengeStep(session), stepCount: session.stepCount };
 }
 
 /** Whether Continue is waiting for the practice questions to be answered. */

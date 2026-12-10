@@ -25,6 +25,7 @@ read, so the links below are each standard's official home.
 | [CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages), Council of Europe | English course levels (A2–C1); the level scale the JF Standard follows | |
 | [JLPT](https://www.jlpt.jp/e/), the Japan Foundation and JEES | Japanese course levels N5–N1 | The N-level to JF-level mapping is our own design choice |
 | [SM-2](https://super-memory.com/english/ol/sm2.htm), Piotr Woźniak (SuperMemo) | Flashcard scheduling (a variant of it, `nihon-api/src/learning/srsScheduler.ts`) | |
+| [FSRS: The Algorithm](https://github.com/open-spaced-repetition/awesome-fsrs/wiki/The-Algorithm), the open-spaced-repetition project (read 2026-12-10) | The optional FSRS-4.5 scheduler (`nihon-api/src/learning/fsrs.ts`): formulas and default parameters | FSRS builds on MaiMemo's DHP model; the page states no licence. Capping stability after a lapse and seeding FSRS from an SM-2 interval are our own choices |
 
 Services the grading calls (credited as providers, not content):
 
@@ -103,3 +104,13 @@ Nothing below is copied; these pages were read to check rules and to use the usu
 | [Lời giải hay: động từ chỉ sở thích + V-ing / to V](https://loigiaihay.com/dong-tu-chi-so-thich-duoc-theo-sau-boi-v-ing-va-to-v-trong-tieng-anh-a153393.html) | Verbs of liking with V-ing / to V |
 | [PREP: To V và V-ing](https://prepedu.com/vi/blog/to-v-va-ving) | Term "V-ing", *prefer V-ing to V-ing* |
 | [Luật Minh Khuê: động từ theo sau là V-ing](https://luatminhkhue.vn/cac-dong-tu-theo-sau-la-v-ing-va-to-v.aspx) | Verbs followed only by V-ing (enjoy, can't stand) |
+
+### Asset packs looked at for the English map's legends, 2026-12-10
+
+Only looked at; nothing downloaded or used.
+
+| Page | Licence | Checked |
+|---|---|---|
+| [Kenney: Cartography Pack](https://kenney.nl/assets/cartography-pack) | CC0 | Map icons in plain line art; no dragon or horse |
+| [OpenGameArt: Sword in the stone (nicubunu)](https://opengameart.org/content/sword-in-the-stone) | CC0 | Glossy clipart SVG sword in a stone |
+| [OpenGameArt: fantasy RPG vector art (collection)](https://opengameart.org/content/fantasy-rpg-vector-art) | CC0 (items) | nicubunu's map clipart; buildings only, no dragon or horse |

@@ -10,12 +10,17 @@ export type SrsCard = CardState & { itemType: SrsItemType; itemId: string; dueAt
 const zone = "COALESCE((SELECT time_zone FROM user_profiles WHERE user_id = $1), 'UTC')";
 const startOfToday = `((NOW() AT TIME ZONE ${zone})::date::timestamp AT TIME ZONE ${zone})`;
 
-type CardRow = { item_type: SrsItemType; item_id: string; ease: string; interval_days: string; repetitions: number; lapses: number; due_at: Date; last_reviewed_at: Date | null; suspended_at: Date | null };
+type CardRow = {
+  item_type: SrsItemType; item_id: string; ease: string; interval_days: string; repetitions: number; lapses: number; due_at: Date;
+  last_reviewed_at: Date | null; suspended_at: Date | null; stability: string | null; difficulty: string | null;
+};
+const memoryOf = (row: CardRow) => row.stability !== null && row.difficulty !== null ? { stability: Number(row.stability), difficulty: Number(row.difficulty) } : null;
 const toCard = (row: CardRow): SrsCard => ({
   itemType: row.item_type, itemId: row.item_id, ease: Number(row.ease), intervalDays: Number(row.interval_days),
-  repetitions: row.repetitions, lapses: row.lapses, dueAt: row.due_at, isNew: row.last_reviewed_at === null, isSuspended: row.suspended_at !== null,
+  repetitions: row.repetitions, lapses: row.lapses, memory: memoryOf(row), lastReviewedAt: row.last_reviewed_at,
+  dueAt: row.due_at, isNew: row.last_reviewed_at === null, isSuspended: row.suspended_at !== null,
 });
-const CARD_COLUMNS = "item_type, item_id, ease, interval_days, repetitions, lapses, due_at, last_reviewed_at, suspended_at";
+const CARD_COLUMNS = "item_type, item_id, ease, interval_days, repetitions, lapses, due_at, last_reviewed_at, suspended_at, stability, difficulty";
 
 /** Each course keeps its own deck in the same table: English words have ids starting `english-`, everything else
  *  (Japanese words and Kanji) is the Japanese deck. Without a course, a query covers both. */
@@ -88,9 +93,11 @@ export async function findCardForUpdate(db: Queryable, userId: number, itemType:
 export async function saveReview(db: Queryable, review: { userId: number; card: SrsCard; grade: SrsGrade; next: ScheduledCard }): Promise<number> {
   const { userId, card, grade, next } = review;
   await db.query(
-    `UPDATE srs_cards SET ease = $4, interval_days = $5, repetitions = $6, lapses = $7, due_at = $8, last_reviewed_at = NOW()
+    `UPDATE srs_cards SET ease = $4, interval_days = $5, repetitions = $6, lapses = $7, due_at = $8, last_reviewed_at = NOW(),
+            stability = $9, difficulty = $10
       WHERE user_id = $1 AND item_type = $2 AND item_id = $3`,
-    [userId, card.itemType, card.itemId, next.ease, next.intervalDays, next.repetitions, next.lapses, next.dueAt]);
+    [userId, card.itemType, card.itemId, next.ease, next.intervalDays, next.repetitions, next.lapses, next.dueAt,
+      next.memory?.stability ?? null, next.memory?.difficulty ?? null]);
   const result = await db.query("INSERT INTO srs_reviews (user_id, item_type, item_id, grade, was_new) VALUES ($1, $2, $3, $4, $5) RETURNING id",
     [userId, card.itemType, card.itemId, grade, card.isNew]);
   return Number(result.rows[0].id);

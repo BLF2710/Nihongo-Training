@@ -8,8 +8,9 @@
 '   - Observer: the level-up notification is published to every open tab (realtime.service.ts publish)
 '   - Chain of responsibility: authenticate middleware before every request (note)
 '   - Decorator: action() wraps every controller (note)
-'   - Strategy: the service schedules through «interface» SpacedRepetitionAlgorithm; SM2_ALGORITHM
-'     (learning/srsScheduler.ts) is the one in use, a pure function with no database or clock inside it
+'   - Strategy: the service schedules through «interface» SpacedRepetitionAlgorithm: SM2_ALGORITHM
+'     (learning/srsScheduler.ts, default) or FSRS_ALGORITHM (learning/fsrs.ts, FSRS-4.5), chosen by SRS_ALGORITHM;
+'     both are pure functions with no database or clock inside them
 '   - Dependency injection: getQueue() and reviewCard() receive the algorithm and a Clock (src/time/clock.ts);
 '     "now" comes from the clock, so tests run at a fixed moment
 ' Lifelines use BCE stereotypes: «boundary» screens and outside services, «control» use-case logic (controllers,
@@ -25,7 +26,7 @@ actor Learner
 boundary "Web app" as Web
 control "SRS controller" as Ctrl
 control "SRS service" as Svc
-control "«interface»\nSpacedRepetitionAlgorithm\n(SM-2)" as Sched
+control "«interface»\nSpacedRepetitionAlgorithm\n(SM-2 or FSRS)" as Sched
 control "Gamification\nservice" as Gam
 entity "Repository" as Repo
 database "Database" as DB
@@ -65,7 +66,7 @@ loop each card in the session
       Repo -> DB : SELECT … FOR UPDATE
       Svc -> Svc : now = clock.now()
       Svc -> Sched : «Strategy» schedule(card, grade, now)
-      Sched --> Svc : next interval, ease, due date
+      Sched --> Svc : next interval, ease or memory (stability, difficulty), due date
       Svc -> Repo : saveReview()
       Repo -> DB : UPDATE card, INSERT review
       Svc -> Repo : recordActivity() (streak day)

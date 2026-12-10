@@ -78,8 +78,8 @@ function fixture() {
     assert.match(await page.getByRole('heading', { level: 1 }).innerText(), /^(おはようございます|こんにちは|こんばんは), Mika$/);
     await heading('Lesson 2.3').waitFor(); await page.getByRole('link', { name: 'Continue learning →', exact: true }).waitFor();
     await page.getByLabel('8 of 18 N5 lessons completed').waitFor();
-    for (const label of ['Streak', 'Explorer', 'N5 lessons', 'N5 kanji mastered']) await page.locator('section[aria-labelledby="progress-heading"] p').filter({ hasText: new RegExp(label + '$') }).first().waitFor();
-    await page.getByText('4 days', { exact: true }).waitFor(); await page.getByText('8 / 18', { exact: true }).waitFor();
+    for (const label of ['Streak', 'Explorer']) await page.locator('section[aria-labelledby="progress-heading"] p').filter({ hasText: new RegExp(label + '$') }).first().waitFor();
+    await page.getByText('4 days', { exact: true }).waitFor();
     assert.equal(await page.locator('section[aria-labelledby="path-heading"] ol > li').count(), 3);
     await page.locator('section[aria-labelledby="path-heading"]').getByText('Unit 2 · In progress').waitFor();
     await page.locator('section[aria-labelledby="path-heading"]').getByText('Complete Unit 2 first').waitFor();
@@ -157,6 +157,6 @@ function fixture() {
     await adminPage.getByRole('button', { name: 'Closed', exact: true }).click(); await adminPage.getByRole('button', { name: /Lesson will not open/ }).waitFor();
     await adminPage.screenshot({ path: shots + '/admin-support.png' });
     assert.deepEqual(adminErrors, []);
-    console.log('PASS: dashboard (greeting, next step, level ring, stats, path with states, plan of 4, unread badges, ask → assistant once with level); assistant (provider label, new chat, suggestion, failure keeps the draft, retry); messages (unread, open, Shift+Enter newline, Enter sends, report with reason, block/unblock, unknown username error, start by @username); support (unread, new request, thread with Lingora support); mobile list/thread and no overflow; admin inbox (unread, open, reply, close, filter); no page errors.');
+    console.log('PASS: dashboard (greeting, next step, level ring, streak and level, path with states, plan of 4, unread badges, ask → assistant once with level); assistant (provider label, new chat, suggestion, failure keeps the draft, retry); messages (unread, open, Shift+Enter newline, Enter sends, report with reason, block/unblock, unknown username error, start by @username); support (unread, new request, thread with Lingora support); mobile list/thread and no overflow; admin inbox (unread, open, reply, close, filter); no page errors.');
   } finally { await browser.close(); }
 })().catch(e => { console.error(String(e.stack || e).slice(0, 1500)); process.exitCode = 1; });

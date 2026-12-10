@@ -73,7 +73,7 @@ test("the verifier refuses to exist without a client id", () => {
 test("a nonce works once, only if this server issued it, and only for ten minutes", async () => {
   // A clock the test controls, behind the same in-memory store the API uses for a single process.
   let now = Date.now();
-  useSharedState({ ...sharedState(), nonces: new MemoryNonceStore(() => now) });
+  useSharedState({ ...sharedState(), nonces: new MemoryNonceStore({ now: () => new Date(now) }) });
   const nonce = await issueNonce();
   assert.equal(await consumeNonce(nonce), true);
   assert.equal(await consumeNonce(nonce), false, "not twice");
