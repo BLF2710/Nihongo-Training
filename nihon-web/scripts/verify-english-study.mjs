@@ -9,6 +9,7 @@ import { creditLineOf, originOf, readingPassagesOf } from "../src/lib/englishRea
 import { britishVoicesOf, castSpeakers, voiceKindOf } from "../src/lib/englishVoices.ts";
 import { fractionBefore, lineAtFraction, lineWeightsOf } from "../src/lib/listeningTimeline.ts";
 import { normalizeTypedAnswer, passageSentences } from "../../shared/course/english/readingText.ts";
+import { normalisedMatcher } from "../src/lib/answerMatching.ts";
 import { checkEvidence, checkGap, checkOrder, checkTrueFalse, correctAnswerOf } from "../src/lib/readingQuestions.ts";
 import { matchEnglishSpeech, speechScore, speechWords } from "../src/lib/englishSpeechMatch.ts";
 import { buildEnglishListeningRound, buildEnglishSpeakingRound, ENGLISH_ROUND_SIZE, hasSkillMaterial, skillMaterialOf } from "../src/lib/englishSkillRounds.ts";
@@ -317,7 +318,7 @@ const readingText = passageSentences(["The fire started in a bakery. It burned f
 
 test("a gap answer is right whatever its case, spacing or closing full stop", () => {
   const gap = { type: "gap", sentence: "He wrote a ___.", answers: ["diary"], explanation: "" };
-  assert.deepEqual([checkGap(gap, "  Diary. ", normalizeTypedAnswer).isCorrect, checkGap(gap, "book", normalizeTypedAnswer).isCorrect], [true, false]);
+  assert.deepEqual([checkGap(gap, "  Diary. ", normalisedMatcher(normalizeTypedAnswer)).isCorrect, checkGap(gap, "book", normalisedMatcher(normalizeTypedAnswer)).isCorrect], [true, false]);
 });
 
 test("an order is right only with every step in the text's order", () => {

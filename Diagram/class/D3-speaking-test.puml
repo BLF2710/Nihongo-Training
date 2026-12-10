@@ -1,12 +1,14 @@
 ' D3. Design classes: the speaking test
 ' Source: nihon-api/src services/speaking/speaking-test.service.ts, pronunciation-assessor.ts, content-grader.ts,
-' wav.ts, grading/jfGrading.ts, repositories/speaking-attempt.repository.ts, services/gamification.service.ts
+' retrying-assessor.ts, wav.ts, grading/jfGrading.ts, repositories/speaking-attempt.repository.ts, services/gamification.service.ts
 '
 ' Design patterns:
 '   - Dependency injection: createSpeakingTestService(dependencies) receives the assessor, the grader and the
 '     reward function; tests pass fakes, so no audio service or AI is called
 '   - Adapter: Azure Speech (REST) and Claude are wrapped behind PronunciationAssessor and SpeakingContentGrader
 '   - Factory: pronunciationAssessorFromEnv() / contentGraderFromEnv() build them, or return null when not configured
+'   - Decorator: RetryingPronunciationAssessor implements PronunciationAssessor and wraps the Azure adapter, trying
+'     once more when Azure is briefly unavailable (503); the factory returns the wrapped assessor
 '   - Facade: submitAnswer() is one entry point over WAV checks, pronunciation, content grading, the JF score,
 '     saving and the XP reward
 '   - Discriminated unions for results: AssessmentOutcome (assessed | no_speech), SubmitOutcome (graded | no_answer)
@@ -59,6 +61,17 @@ class AzurePronunciationAssessor {
   - fetcher : Fetch
   + assessFreeAnswer(wav : Buffer) : Promise<AssessmentOutcome>
   + assessReading(wav : Buffer, passage : String) : Promise<AssessmentOutcome>
+}
+
+class RetryingPronunciationAssessor <<decorator>> {
+  - inner : PronunciationAssessor
+  - policy : RetryPolicy
+  + assessFreeAnswer(wav : Buffer) : Promise<AssessmentOutcome>
+  + assessReading(wav : Buffer, passage : String) : Promise<AssessmentOutcome>
+}
+class RetryPolicy <<value>> {
+  + attempts : Integer = 2
+  + wait() : Promise<void>
 }
 
 interface SpeakingContentGrader {
@@ -122,6 +135,10 @@ SpeakingTestDependencies o--> "0..1" SpeakingContentGrader
 SpeakingTestDependencies ..> GamificationService : rewardAttempt
 AzurePronunciationAssessor ..|> PronunciationAssessor
 ClaudeContentGrader ..|> SpeakingContentGrader
+RetryingPronunciationAssessor ..|> PronunciationAssessor
+RetryingPronunciationAssessor o--> "1" PronunciationAssessor : inner
+RetryingPronunciationAssessor *-- "1" RetryPolicy
+AdapterFactories ..> RetryingPronunciationAssessor : creates (wrapping Azure)
 AdapterFactories ..> AzurePronunciationAssessor : creates
 AdapterFactories ..> ClaudeContentGrader : creates
 PronunciationAssessor ..> AssessmentOutcome : returns

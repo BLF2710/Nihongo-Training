@@ -5,7 +5,7 @@ import {
 import type { BankQuestionInput } from "../repositories/question-bank.repository";
 import { HttpError } from "../utils/http-error";
 import { recordAdminActionNow } from "./audit-log.service";
-import { isQuestionType, questionType } from "./question-types";
+import { isQuestionType, parseQuestionContent } from "./question-types";
 
 const reviewUnits = () => UNITS.filter(unit => !unit.isPlaceholder);
 
@@ -13,7 +13,7 @@ function parseQuestion(input: Record<string, unknown>): BankQuestionInput {
   const { unitId, type, content, enabled } = input;
   if (!reviewUnits().some(unit => unit.id === unitId)) throw new HttpError(400, "Choose an existing unit.");
   if (!isQuestionType(type)) throw new HttpError(400, "Choose a supported question type.");
-  const parsed = content && typeof content === "object" ? questionType(type).parse(content as Record<string, unknown>) : null;
+  const parsed = content && typeof content === "object" ? parseQuestionContent(type, content as Record<string, unknown>) : null;
   if (!parsed) throw new HttpError(400, "The question is incomplete or invalid. Check every field and try again.");
   return { unitId: unitId as string, type, content: parsed, enabled: enabled !== false };
 }

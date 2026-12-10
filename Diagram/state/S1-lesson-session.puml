@@ -1,0 +1,69 @@
+' S1. Lesson session (state machine)
+' Use case: Take a lesson (Learn Japanese) · Actor: Learner · Sequence: 04-take-a-lesson.puml
+' Source: nihon-web/src/lib/lessonSession.ts (states and transitions), src/pages/JapaneseN5LessonPage.tsx (the page)
+'
+' Design patterns:
+'   - State: the session is a discriminated union (notStarted | inProgress | reviewing | completed); each status has
+'     its own behaviour object deciding whether Continue is allowed, where Continue and Back lead, and whether scoring
+'     completes the lesson. The page asks the current state instead of comparing step numbers.
+' The step and the score are saved with the activity, so a reload restores the same state (restoreLessonSession).
+@startuml S1 Lesson session
+title S1. Lesson session (State pattern)
+hide empty description
+skinparam shadowing false
+
+[*] --> NotStarted : open a lesson
+[*] --> Restored : reload with saved progress
+Restored : restoreLessonSession(step, score)
+Restored --> NotStarted : step 0
+Restored --> InProgress : steps 1–4
+Restored --> Reviewing : steps 5–6, no score
+Restored --> Completed : score saved
+
+state "Not started" as NotStarted
+NotStarted : step 0 · Welcome
+NotStarted : Back disabled
+
+state "In progress (studying)" as InProgress {
+  state "Vocabulary" as Vocabulary
+  state "Concept" as Concept
+  state "Examples" as Examples
+  state "Conversation" as Conversation
+  [*] --> Vocabulary
+  Vocabulary --> Concept : Continue
+  Concept --> Examples : Continue
+  Examples --> Conversation : Continue
+  Conversation --> Examples : Back
+  Examples --> Concept : Back
+  Concept --> Vocabulary : Back
+}
+
+state "Reviewing" as Reviewing {
+  state "Practice" as Practice
+  Practice : step 5 · feedback after each answer
+  state "Final challenge" as Challenge
+  Challenge : step 6 · no feedback until scored
+  Challenge : Continue disabled
+  [*] --> Practice
+  Practice --> Challenge : Continue [every practice question answered]
+  Challenge --> Practice : Back
+}
+
+state "Completed" as Completed
+Completed : score kept
+Completed : Back / Continue page through the lesson again
+Completed : Continue disabled on the challenge step
+
+NotStarted --> InProgress : Continue
+InProgress --> NotStarted : Back (from Vocabulary)
+InProgress --> Reviewing : Continue (from Conversation)
+Reviewing --> InProgress : Back (from Practice)
+Challenge --> Completed : Check my score [every challenge question answered]\n/ POST …/complete, completeLessonSession(score)
+Challenge --> Challenge : Check my score [save failed]\n/ show "Could not save lesson progress"
+
+note right of Practice
+  Continue shows "Complete practice"
+  and stays disabled until every
+  practice question is answered.
+end note
+@enduml

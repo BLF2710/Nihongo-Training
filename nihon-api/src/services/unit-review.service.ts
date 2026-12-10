@@ -3,7 +3,7 @@ import { recordAnswerOutcomes } from "../repositories/mistake.repository";
 import { findEnabledQuestion, listEnabledQuestions } from "../repositories/question-bank.repository";
 import { HttpError } from "../utils/http-error";
 import { shuffled } from "../utils/random";
-import { questionType } from "./question-types";
+import { createExercise } from "./question-types";
 import type { Graded, PresentedQuestion } from "./question-types";
 import { mistakeKeys } from "./mistake.service";
 import { recordLearningActivity } from "./streak.service";
@@ -26,7 +26,7 @@ async function requireReachedUnit(userId: number, unitId: unknown) {
 export async function getReviewQuestions(userId: number, unitId: unknown): Promise<(PresentedQuestion & { id: string })[]> {
   const unit = await requireReachedUnit(userId, unitId);
   return shuffled(await listEnabledQuestions(unit.id)).slice(0, BANK_QUESTIONS_PER_REVIEW)
-    .map(question => ({ id: `bank:${question.id}`, ...questionType(question.type).present(question.content) }));
+    .map(question => ({ id: `bank:${question.id}`, ...createExercise(question).present() }));
 }
 
 /**
@@ -40,7 +40,7 @@ export async function getLevelReviewQuestions(userId: number, level: unknown): P
   if (!units.length) throw new HttpError(403, `No ${level} unit is open for review yet.`);
   const bank = (await Promise.all(units.map(unit => listEnabledQuestions(unit.id)))).flat();
   return shuffled(bank).slice(0, BANK_QUESTIONS_PER_LEVEL_REVIEW)
-    .map(question => ({ id: `bank:${question.id}`, unitId: question.unitId, ...questionType(question.type).present(question.content) }));
+    .map(question => ({ id: `bank:${question.id}`, unitId: question.unitId, ...createExercise(question).present() }));
 }
 
 /** Grades one answer on the server, so answer keys never have to be sent ahead of time. */
@@ -49,13 +49,13 @@ export async function checkReviewAnswer(userId: number, unitId: unknown, questio
   const [source, key] = typeof questionId === "string" ? [questionId.slice(0, questionId.indexOf(":")), questionId.slice(questionId.indexOf(":") + 1)] : [];
   const question = source === "bank" && /^\d{1,9}$/.test(key ?? "") ? await findEnabledQuestion(Number(key), unit.id) : undefined;
   if (!question) throw new HttpError(404, "Question not found.");
-  const type = questionType(question.type);
-  const graded = type.grade(question.content, answer);
+  const exercise = createExercise(question);
+  const graded = exercise.grade(answer);
   if (graded === null) throw new HttpError(400, "Invalid answer.");
   const { explanation } = graded;
   await recordAnswerOutcomes(pool, userId, [{
     source: "review", itemKey: mistakeKeys.bank(question.id), correct: graded.correct,
-    payload: { label: `Unit ${unit.number} review`, ...type.describe(question.content, answer), answer: graded.solution, ...(explanation ? { explanation } : {}) },
+    payload: { label: `Unit ${unit.number} review`, ...exercise.describe(answer), answer: graded.solution, ...(explanation ? { explanation } : {}) },
   }]);
   await recordLearningActivity(userId);
   return graded;

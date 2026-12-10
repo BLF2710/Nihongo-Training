@@ -99,5 +99,33 @@ const wordScramble: QuestionType<WordScrambleContent> = {
 
 export const QUESTION_TYPES = { multiple_choice: multipleChoice, word_match: wordMatch, word_scramble: wordScramble } as const;
 export const isQuestionType = (value: unknown): value is BankQuestionType => typeof value === "string" && value in QUESTION_TYPES;
-// Stored content was validated by `parse` when it was saved.
-export const questionType = (type: BankQuestionType) => QUESTION_TYPES[type] as QuestionType<unknown>;
+// Stored content was validated by `parse` when it was saved, so it is the content its kind expects.
+const questionType = (type: BankQuestionType) => QUESTION_TYPES[type] as QuestionType<unknown>;
+
+/** Cleaned content for a question of this kind, or null when the admin's input is not valid for it. */
+export const parseQuestionContent = (type: BankQuestionType, input: Record<string, unknown>) => questionType(type).parse(input);
+
+/** Interface Segregation: showing a question needs only this… */
+export interface Presentable {
+  present(): PresentedQuestion;
+}
+
+/** …and checking an answer only this. */
+export interface Gradable {
+  /** Null when the answer has the wrong shape for this question. */
+  grade(answer: unknown): Graded | null;
+  /** The question and the answer in words; only for an answer `grade` accepted. */
+  describe(answer: unknown): AnsweredQuestion;
+}
+
+export type Exercise = Presentable & Gradable;
+
+/** Factory: the exercise for a stored question, its content bound to the rules of its kind. */
+export function createExercise(question: { type: BankQuestionType; content: unknown }): Exercise {
+  const kind = questionType(question.type);
+  return {
+    present: () => kind.present(question.content),
+    grade: answer => kind.grade(question.content, answer),
+    describe: answer => kind.describe(question.content, answer),
+  };
+}

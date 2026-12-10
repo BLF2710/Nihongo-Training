@@ -1,4 +1,6 @@
 import type { ReadingQuestion, ReadingQuestionType, TrueFalseAnswer } from "../../../shared/course/readingQuestions.ts";
+import { matchesAny } from "./answerMatching.ts";
+import type { AnswerMatcher } from "./answerMatching.ts";
 
 // Checking a learner's answer to each kind of reading question, in either course. Pure: the question views call these
 // and keep the result, which says whether the answer was right and what was given, for the feedback and the score.
@@ -18,10 +20,9 @@ export const checkChoice = (question: QuestionOf<"choice">, option: string): Rea
 export const checkTrueFalse = (question: QuestionOf<"true-false">, answer: TrueFalseAnswer): ReadingResult =>
   ({ isCorrect: answer === question.answer, given: TRUE_FALSE_LABELS[answer] });
 
-/** Right when it matches one of the answers once both are normalised the language's way (case, spacing, width…). */
-export function checkGap(question: QuestionOf<"gap">, typed: string, normalize: (text: string) => string): ReadingResult {
-  const given = normalize(typed);
-  return { isCorrect: question.answers.some(answer => normalize(answer) === given), given: typed.trim() };
+/** Right when the passage language's matcher accepts it as one of the answers (case, spacing, width…). */
+export function checkGap(question: QuestionOf<"gap">, typed: string, matcher: AnswerMatcher): ReadingResult {
+  return { isCorrect: matchesAny(matcher, question.answers, typed), given: typed.trim() };
 }
 
 export const checkOrder = (question: QuestionOf<"order">, order: readonly string[]): ReadingResult =>

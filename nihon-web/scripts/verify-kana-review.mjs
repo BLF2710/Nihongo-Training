@@ -14,7 +14,8 @@ function load(path, dependencies = {}) {
   }, console });
   return exports;
 }
-const romaji = load('../src/lib/romaji.ts');
+const answerMatching = load('../src/lib/answerMatching.ts');
+const romaji = load('../src/lib/romaji.ts', { './answerMatching.ts': answerMatching });
 const { selectReviewCharacters, reviewChoices } = load('../src/lib/kanaReview.ts', { './romaji': romaji });
 const quotas = { 5: [3, 2, 0], 10: [6, 3, 1], 15: [9, 4, 2], 20: [12, 6, 2] };
 const statuses = ['learning', 'untested', 'mastered'];
@@ -45,7 +46,7 @@ for (const script of ['hiragana', 'katakana']) for (const size of [5, 10, 15, 20
     const choices = reviewChoices(character, data);
     assert.equal(choices.length, 4);
     assert.equal(new Set(choices).size, 4);
-    assert.equal(choices.filter(choice => romaji.isRomajiMatch(character.romaji, choice)).length, 1);
+    assert.equal(choices.filter(choice => romaji.romajiMatcher.matches(character.romaji, choice)).length, 1);
   }
 }
 console.log('PASS: both scripts; all sizes; quotas; lowest accuracy; shortages; deduplication; non-mutation; four unambiguous choices.');

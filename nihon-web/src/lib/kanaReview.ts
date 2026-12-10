@@ -35,8 +35,8 @@ export function selectReviewCharacters(characters: CharacterStat[], size: Review
 
 export function reviewChoices(character: CharacterStat, catalog: CharacterStat[], random = Math.random) {
   const readings = [...new Set(catalog.map(c => c.romaji.trim().toLowerCase()))];
-  const distractors = shuffle(readings.filter(r => !isRomajiMatch(character.romaji, r)), random).slice(0, 3);
+  const distractors = shuffle(readings.filter(r => !romajiMatcher.matches(character.romaji, r)), random).slice(0, 3);
   if (distractors.length < 3) throw new Error("Not enough distinct readings for four choices");
   return shuffle([character.romaji, ...distractors], random);
 }
-import { isRomajiMatch } from "./romaji";
+import { romajiMatcher } from "./romaji";

@@ -13,8 +13,8 @@
     "test:grading": "node --test scripts/test-speaking-grading.cjs",
     "test:auth": "node --test scripts/test-google-sign-in.cjs",
     "test:learning": "node --test scripts/test-learning.cjs",
-    "test:gamification": "node --test scripts/test-gamification.cjs scripts/test-domain-events.cjs",
-    "test": "node --test scripts/test-speaking-grading.cjs scripts/test-english-pronunciation.cjs scripts/test-google-sign-in.cjs scripts/test-learning.cjs scripts/test-shared-state.cjs scripts/test-social.cjs scripts/test-lesson-content.cjs scripts/test-course-rules.cjs scripts/test-english-course.cjs scripts/test-english-review.cjs scripts/test-arcade-words.cjs scripts/test-mail-config.cjs scripts/test-backup-files.cjs scripts/test-gamification.cjs scripts/test-domain-events.cjs",
+    "test:gamification": "node --test scripts/test-gamification.cjs scripts/test-domain-events.cjs scripts/test-retrying-assessor.cjs scripts/test-question-types.cjs",
+    "test": "node --test scripts/test-speaking-grading.cjs scripts/test-english-pronunciation.cjs scripts/test-google-sign-in.cjs scripts/test-learning.cjs scripts/test-shared-state.cjs scripts/test-social.cjs scripts/test-lesson-content.cjs scripts/test-course-rules.cjs scripts/test-english-course.cjs scripts/test-english-review.cjs scripts/test-arcade-words.cjs scripts/test-mail-config.cjs scripts/test-backup-files.cjs scripts/test-gamification.cjs scripts/test-domain-events.cjs scripts/test-retrying-assessor.cjs scripts/test-question-types.cjs",
     "admin:grant": "ts-node src/scripts/grant-admin.ts"
   },
   "keywords": [],

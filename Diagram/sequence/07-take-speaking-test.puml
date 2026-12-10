@@ -4,6 +4,8 @@
 ' Design patterns:
 '   - Adapter: «interface» PronunciationAssessor → AzurePronunciationAssessor, «interface» SpeakingContentGrader →
 '     ClaudeContentGrader wrap the outside services (services/speaking/)
+'   - Decorator: RetryingPronunciationAssessor wraps the Azure adapter and tries once more when Azure is briefly
+'     unavailable (503); an unreadable recording is not retried (services/speaking/retrying-assessor.ts)
 '   - Dependency injection: createSpeakingTestService({ assessor, grader }) receives them (null when not configured;
 '     tests inject fakes)
 '   - Unit of work: the attempt and the streak day are saved in one transaction
@@ -39,7 +41,7 @@ alt not reached / limit used
 end
 opt Azure Speech configured
   Svc -> Assessor : assess(recording, reference)
-  note right of Assessor : «Adapter»\nAzurePronunciationAssessor
+  note right of Assessor : «Decorator» RetryingPronunciationAssessor\naround «Adapter» AzurePronunciationAssessor\n(one retry when Azure is unavailable)
   Assessor -> Azure : pronunciation assessment
   Azure --> Assessor : transcript, word scores, fluency
   Assessor --> Svc : our own result type

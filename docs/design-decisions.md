@@ -16,6 +16,8 @@ remove a line in the same change that adds, changes or removes the code.
 - Liskov Substitution — nihon-api/src/shared-state/rate-limit-store.ts, nonce-store.ts, realtime-bus.ts — each store has a memory and a Postgres implementation that behave the same, so one server or several share the same callers.
 - Interface Segregation — nihon-api/src/services/speaking/pronunciation-assessor.ts, content-grader.ts — the speaking test depends on two small interfaces (assess pronunciation; grade what was said) rather than one speech service, so either can be missing or replaced alone.
 - Dependency Inversion — nihon-api/src/services/speaking/speaking-test.service.ts — `createSpeakingTestService` receives its assessor, grader and reward function; the route wires Azure and Claude, tests wire fakes.
+- Interface Segregation — nihon-api/src/services/question-types.ts — a review needs only `Presentable` to show a question and only `Gradable` to check an answer; the admin form uses only `parseQuestionContent`.
+- Dependency Inversion — nihon-api/src/services/srs.service.ts — `getQueue` and `reviewCard` take a `SpacedRepetitionAlgorithm` and a `Clock` (src/time/clock.ts) instead of calling the scheduler and `new Date()` directly; tests pass a fixed clock.
 
 ## Design patterns
 
@@ -34,3 +36,8 @@ remove a line in the same change that adds, changes or removes the code.
 - Dependency Injection — nihon-api/src/services/speaking/content-grader.ts — `ClaudeContentGrader` takes its Anthropic client in the constructor, so tests inject a fake client (scripts/test-speaking-grading.cjs).
 - Observer — nihon-api/src/events/lessonCompleted.ts — `completeLesson` publishes `LessonCompleted` on an `EventChannel` (src/events/eventChannel.ts); XP and Streak payout and achievement checks are separate subscribers, tested with fakes in scripts/test-domain-events.cjs.
 - State — nihon-web/src/lib/lessonSession.ts — the lesson page's flow (not started → in progress → reviewing → completed) is a discriminated union with one behaviour object per status deciding Continue, Back and completion, tested in scripts/verify-lesson-session.mjs.
+- Strategy — nihon-api/src/learning/srsScheduler.ts — `SpacedRepetitionAlgorithm` with the SM-2 variant `SM2_ALGORITHM`; the review service and the interval preview work with any algorithm.
+- Strategy — nihon-web/src/lib/answerMatching.ts — `AnswerMatcher`: exact (NFC, case, spacing), a language's own normalisation for reading gaps, and romaji spelling systems (lib/romaji.ts) for kana practice.
+- Factory — nihon-api/src/services/question-types.ts — `createExercise` builds the right exercise (multiple choice, word match, word scramble) from a stored question, its content bound to its kind's rules.
+- Builder — nihon-web/src/lib/reviewSession.ts — `ReviewSessionBuilder` assembles a unit review from optional parts (bank questions, listening, speaking, size) instead of a five-parameter function.
+- Decorator — nihon-api/src/services/speaking/retrying-assessor.ts — `RetryingPronunciationAssessor` retries Azure once when the service is briefly unavailable, without changing the Azure adapter.

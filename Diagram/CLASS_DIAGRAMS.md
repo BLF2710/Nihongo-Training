@@ -31,9 +31,9 @@ Not drawn (technical): `rate_limit_windows`, `sign_in_nonces` (shown as stores i
 ## Design class diagrams
 7. [ ] **D1 Layered architecture (friends):** [`D1-layered-architecture.puml`](class/D1-layered-architecture.puml): routes → middleware chain → controller (action() decorator) → service → repository → database, with the unit of work
 8. [ ] **D2 Outside services:** [`D2-outside-services.puml`](class/D2-outside-services.puml): Mailer, GoogleTokenVerifier, AvatarProcessor and AssistantProvider, each an Adapter/Strategy with its implementations and the factory that picks one
-9. [ ] **D3 Speaking test:** [`D3-speaking-test.puml`](class/D3-speaking-test.puml): dependency injection of the Azure pronunciation assessor and the Claude content grader; the service as a Facade
+9. [ ] **D3 Speaking test:** [`D3-speaking-test.puml`](class/D3-speaking-test.puml): dependency injection of the Azure pronunciation assessor and the Claude content grader; the service as a Facade; retries around Azure as a Decorator (`RetryingPronunciationAssessor`)
 10. [ ] **D4 Shared state and live updates:** [`D4-shared-state-and-live-updates.puml`](class/D4-shared-state-and-live-updates.puml): memory or PostgreSQL stores (rate limits, nonces, RealtimeBus) built together; publish–subscribe to open tabs
-11. [ ] **D5 Learning rules:** [`D5-learning-rules.puml`](class/D5-learning-rules.puml): question types as a Strategy registry, the spaced-repetition scheduler, XP and achievement rules, rewardActivity() as a Facade
+11. [ ] **D5 Learning rules:** [`D5-learning-rules.puml`](class/D5-learning-rules.puml): question types as a Strategy registry, `createExercise()` as a Factory with `Presentable` / `Gradable` (interface segregation), `SpacedRepetitionAlgorithm` as a Strategy with an injected `Clock`, `LessonCompleted` domain events (Observer), XP and achievement rules, rewardActivity() as a Facade
 
 If you only have room for some of the design diagrams: D1 and D2 matter most (they show the architecture and the
 patterns), then D5.

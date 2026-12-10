@@ -5,6 +5,8 @@ import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { test } from "node:test";
 import { japaneseParagraphs, japanesePassageSentences, japaneseSentences, normalizeJapaneseAnswer } from "../src/lib/japaneseReadingText.ts";
+import { normalisedMatcher } from "../src/lib/answerMatching.ts";
+const JAPANESE_ANSWERS = normalisedMatcher(normalizeJapaneseAnswer);
 import { shuffledSteps, toReadingQuestion, toReadingQuestions } from "../src/lib/japaneseReadingQuestions.ts";
 import { checkEvidence, checkGap, checkOrder } from "../src/lib/readingQuestions.ts";
 
@@ -40,9 +42,9 @@ test("typed answers ignore full-width letters, spaces, the bare-kanji joiner and
 
 test("a gap accepts any listed spelling", () => {
   const question = { type: "gap", sentence: "___が止まって", answers: ["地下鉄⁠", "ちかてつ"], explanation: "" };
-  assert.equal(checkGap(question, "地下鉄", normalizeJapaneseAnswer).isCorrect, true);
-  assert.equal(checkGap(question, "ちかてつ。", normalizeJapaneseAnswer).isCorrect, true);
-  assert.equal(checkGap(question, "でんしゃ", normalizeJapaneseAnswer).isCorrect, false);
+  assert.equal(checkGap(question, "地下鉄", JAPANESE_ANSWERS).isCorrect, true);
+  assert.equal(checkGap(question, "ちかてつ。", JAPANESE_ANSWERS).isCorrect, true);
+  assert.equal(checkGap(question, "でんしゃ", JAPANESE_ANSWERS).isCorrect, false);
 });
 
 test("an order question is never offered in the right order, and always the same way", () => {

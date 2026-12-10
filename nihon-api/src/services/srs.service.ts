@@ -1,10 +1,13 @@
 import { withTransaction } from "../db/transaction";
-import { isSrsGrade, MATURE_INTERVAL_DAYS, previewIntervals, scheduleReview } from "../learning/srsScheduler";
+import { isSrsGrade, MATURE_INTERVAL_DAYS, previewIntervals, SM2_ALGORITHM } from "../learning/srsScheduler";
+import type { SpacedRepetitionAlgorithm } from "../learning/srsScheduler";
 import { listCompletedLessonIds } from "../repositories/lesson-progress.repository";
 import * as srsRepository from "../repositories/srs.repository";
 import { isSrsCourse } from "../repositories/srs.repository";
 import type { SrsCard, SrsCourse, SrsItemType } from "../repositories/srs.repository";
 import { recordActivity } from "../repositories/streak.repository";
+import { systemClock } from "../time/clock";
+import type { Clock } from "../time/clock";
 import { HttpError } from "../utils/http-error";
 import { rewardActivity } from "./gamification.service";
 import { catalog } from "./kanji.service";
@@ -22,6 +25,10 @@ const MAX_DECK_LISTED = 5000;
 const MAX_ITEMS_PER_ENROLMENT = 500;
 const MAX_WORD_LENGTH = 60;
 const KANJI_IDS = new Set(catalog.kanji.map(kanji => kanji.id));
+
+/** What scheduling depends on: the algorithm and the current time. Tests pass their own. */
+export type SchedulingDeps = { algorithm: SpacedRepetitionAlgorithm; clock: Clock };
+const DEFAULT_SCHEDULING: SchedulingDeps = { algorithm: SM2_ALGORITHM, clock: systemClock };
 
 type ItemReference = { itemType: SrsItemType; itemId: string };
 
@@ -70,21 +77,23 @@ export async function getSummary(userId: number, course?: SrsCourse) {
   return { ...counts, newToday, dueTotal: counts.dueNow + newToday };
 }
 
-const presentCard = (card: SrsCard, now: Date) => ({
+const presentCard = (card: SrsCard, now: Date, algorithm: SpacedRepetitionAlgorithm) => ({
   itemType: card.itemType, itemId: card.itemId, isNew: card.isNew, repetitions: card.repetitions, lapses: card.lapses,
-  intervals: previewIntervals(card, now),
+  intervals: previewIntervals(card, now, algorithm),
 });
 
 /** Today's session: due reviews first, then new cards up to the daily limit. Reviewing ahead: cards due soon. */
-export async function getQueue(userId: number, options: { ahead?: boolean; course?: SrsCourse } = {}, now = new Date()) {
+export async function getQueue(userId: number, options: { ahead?: boolean; course?: SrsCourse } = {}, deps: SchedulingDeps = DEFAULT_SCHEDULING) {
   const { course } = options;
+  const now = deps.clock.now();
+  const present = (card: SrsCard) => presentCard(card, now, deps.algorithm);
   if (options.ahead) {
     const soon = await srsRepository.listCardsDueSoon(userId, REVIEW_AHEAD_HOURS, MAX_AHEAD_IN_QUEUE, course);
-    return { cards: soon.map(card => presentCard(card, now)), newLimit: MAX_NEW_PER_DAY };
+    return { cards: soon.map(present), newLimit: MAX_NEW_PER_DAY };
   }
   const allowance = await newCardAllowance(userId, course);
   const [due, fresh] = await Promise.all([srsRepository.listDueCards(userId, MAX_DUE_IN_QUEUE, course), srsRepository.listNewCards(userId, allowance, course)]);
-  return { cards: [...due, ...fresh].map(card => presentCard(card, now)), newLimit: MAX_NEW_PER_DAY };
+  return { cards: [...due, ...fresh].map(present), newLimit: MAX_NEW_PER_DAY };
 }
 
 const HOUR_MS = 60 * 60 * 1000;
@@ -96,21 +105,21 @@ function isReviewable(card: SrsCard, now: Date, ahead: boolean) {
 }
 
 /** Grades one card, schedules its next review, counts today toward the streak and pays review XP. */
-export async function reviewCard(userId: number, input: { itemType?: unknown; itemId?: unknown; grade?: unknown; ahead?: unknown }) {
+export async function reviewCard(userId: number, input: { itemType?: unknown; itemId?: unknown; grade?: unknown; ahead?: unknown }, deps: SchedulingDeps = DEFAULT_SCHEDULING) {
   const reference = toItemReference(input);
   const { grade } = input;
   if (!isSrsGrade(grade)) throw new HttpError(400, "Grade the card as again, hard, good or easy.");
   const { reviewId, ...reviewed } = await withTransaction(async client => {
     const card = await srsRepository.findCardForUpdate(client, userId, reference.itemType, reference.itemId);
     if (!card) throw new HttpError(404, "This card isn't in your review deck.");
-    const now = new Date();
+    const now = deps.clock.now();
     if (card.isSuspended) throw new HttpError(409, "This card is hidden. Show it again from your deck to review it.");
     if (!isReviewable(card, now, input.ahead === true)) throw new HttpError(409, "This card isn't due yet.");
-    const next = scheduleReview(card, grade, now);
+    const next = deps.algorithm.schedule(card, grade, now);
     const reviewId = await srsRepository.saveReview(client, { userId, card, grade, next });
     const streak = await recordActivity(client, userId);
     // The waits for the card's next review, for a card the learner sees again in the same session.
-    const intervals = previewIntervals(next, now);
+    const intervals = previewIntervals(next, now, deps.algorithm);
     return { reviewId, itemType: card.itemType, itemId: card.itemId, dueAt: next.dueAt, intervalDays: next.intervalDays, intervals, currentStreak: streak?.currentStreak ?? 0 };
   });
   return { ...reviewed, reward: await rewardActivity(userId, "review", `review:${reviewId}`) };

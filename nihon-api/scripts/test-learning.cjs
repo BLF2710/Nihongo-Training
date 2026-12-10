@@ -142,3 +142,22 @@ test("a character at the threshold is no longer weak", () => {
   assert.equal(WEAK_ACCURACY, 85);
   assert.equal(isWeakCharacter(17, 3), false);
 });
+
+// ---- Spaced-repetition algorithm (Strategy) and the injected clock
+const { SM2_ALGORITHM } = require("../src/learning/srsScheduler");
+const { fixedClock } = require("../src/time/clock");
+
+test("the SM-2 algorithm schedules exactly like scheduleReview", () => {
+  for (const grade of ["again", "hard", "good", "easy"]) assert.deepEqual(SM2_ALGORITHM.schedule(NEW_CARD, grade, NOW), scheduleReview(NEW_CARD, grade, NOW));
+});
+
+test("the interval preview follows whichever algorithm it is given", () => {
+  const inAnHour = { schedule: (card, grade, now) => ({ ...card, dueAt: new Date(now.getTime() + 60 * 60 * 1000) }) };
+  assert.deepEqual(Object.values(previewIntervals(NEW_CARD, NOW, inAnHour)), [3600000, 3600000, 3600000, 3600000]);
+});
+
+test("a fixed clock always tells the same moment, and its dates can't be changed from outside", () => {
+  const clock = fixedClock(NOW);
+  clock.now().setFullYear(1999);
+  assert.equal(clock.now().getTime(), NOW.getTime());
+});

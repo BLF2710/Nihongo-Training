@@ -1,4 +1,5 @@
 import { HttpError } from "../../utils/http-error";
+import { RetryingPronunciationAssessor } from "./retrying-assessor";
 
 // Pronunciation assessment behind our own interface, so the speaking test (Japanese) and English speaking practice can
 // run with Azure, with a fake in tests, or without any pronunciation service (the Japanese test then grades content only,
@@ -103,5 +104,5 @@ export function pronunciationAssessorFromEnv(env: NodeJS.ProcessEnv = process.en
   const key = env.AZURE_SPEECH_KEY?.trim(), endpoint = env.AZURE_SPEECH_ENDPOINT?.trim();
   if (!key || !endpoint) return null;
   if (!/^https:\/\//.test(endpoint)) throw new Error("AZURE_SPEECH_ENDPOINT must be an https URL.");
-  return new AzurePronunciationAssessor(endpoint.replace(/\/+$/, ""), key, fetch, language);
+  return new RetryingPronunciationAssessor(new AzurePronunciationAssessor(endpoint.replace(/\/+$/, ""), key, fetch, language));
 }

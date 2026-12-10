@@ -56,11 +56,11 @@ function TrueFalseView({ question, result, onAnswer }: ViewProps<"true-false">) 
 }
 
 function GapView({ question, result, onAnswer }: ViewProps<"gap">) {
-  const { lang, Text, normalizeAnswer } = useReadingLanguage();
+  const { lang, Text, answerMatcher } = useReadingLanguage();
   const { text: { readingQuestions: text } } = useStudyMessages();
   const [typed, setTyped] = useState("");
   const [before = "", after = ""] = question.sentence.split(GAP);
-  const submit = (event: FormEvent) => { event.preventDefault(); if (typed.trim()) onAnswer(checkGap(question, typed, normalizeAnswer)); };
+  const submit = (event: FormEvent) => { event.preventDefault(); if (typed.trim()) onAnswer(checkGap(question, typed, answerMatcher)); };
   return <form onSubmit={submit}>
     <p lang={lang} className="font-bold leading-loose"><Text text={before} />
       <input aria-label={text.missingWords} lang={lang} value={result ? result.given : typed} onChange={event => setTyped(event.target.value)} disabled={result !== undefined}

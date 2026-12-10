@@ -1,11 +1,19 @@
 ' D5. Design classes: question types, spaced repetition and rewards
 ' Source: nihon-api/src services/question-types.ts, services/question-bank.service.ts, services/unit-review.service.ts,
 ' learning/srsScheduler.ts, services/srs.service.ts, gamification/xpRules.ts, gamification/achievementRules.ts,
-' services/xp.service.ts, services/gamification.service.ts, services/notification.service.ts
+' services/xp.service.ts, services/gamification.service.ts, services/notification.service.ts, time/clock.ts,
+' events/eventChannel.ts, events/lessonCompleted.ts, services/lesson-completion.service.ts
 '
 ' Design patterns:
 '   - Strategy + registry (open/closed): each question type is one object with parse / present / grade / describe,
 '     registered in QUESTION_TYPES; a new type is a new entry, with no switch statements to change
+'   - Factory: createExercise() builds the exercise for a stored question, its content bound to its type's rules
+'   - Interface segregation: the review shows questions through Presentable and checks answers through Gradable;
+'     the admin form only parses (parseQuestionContent)
+'   - Strategy: «interface» SpacedRepetitionAlgorithm, implemented by SM2_ALGORITHM; the SRS service receives the
+'     algorithm and a Clock (dependency injection), so tests pass a fixed clock
+'   - Observer: LessonCompletionService publishes LessonCompleted on an EventChannel; paying lesson XP and granting
+'     achievements are separate subscribers
 '   - Pure domain functions: scheduleReview() (SM-2 style) and measureAchievements() take values and return values,
 '     with no database, so they are unit-tested directly
 '   - Rules as data: XP amounts and daily caps, and achievement goals, are tables in code
@@ -35,8 +43,22 @@ package "Question bank" {
   }
   class QuestionTypeRegistry <<module>> {
     + QUESTION_TYPES : Map<BankQuestionType, QuestionType>
-    + questionType(type : BankQuestionType) : QuestionType
     + isQuestionType(value : unknown) : Boolean
+    + parseQuestionContent(type : BankQuestionType, input : JSON) : Content [0..1]
+  }
+  interface Presentable {
+    + present() : PresentedQuestion
+  }
+  interface Gradable {
+    + grade(answer : unknown) : Graded [0..1]
+    + describe(answer : unknown) : AnsweredQuestion
+  }
+  class Exercise <<product>> {
+    - type : QuestionType
+    - content : Content
+  }
+  class ExerciseFactory <<factory>> {
+    + createExercise(question : { type, content }) : Exercise
   }
   class QuestionBankService <<service>> {
     + addQuestion(adminId, input) : Promise<BankQuestion>
@@ -51,16 +73,40 @@ package "Question bank" {
   WordMatch ..|> QuestionType
   WordScramble ..|> QuestionType
   QuestionTypeRegistry o--> "3" QuestionType
-  QuestionBankService ..> QuestionTypeRegistry : parse (admin input)
-  UnitReviewService ..> QuestionTypeRegistry : present, grade
+  Exercise ..|> Presentable
+  Exercise ..|> Gradable
+  Exercise --> "1" QuestionType
+  ExerciseFactory ..> QuestionTypeRegistry : looks up the type
+  ExerciseFactory ..> Exercise : creates
+  QuestionBankService ..> QuestionTypeRegistry : parseQuestionContent (admin input)
+  UnitReviewService ..> ExerciseFactory : createExercise
+  UnitReviewService ..> Presentable : getReviewQuestions
+  UnitReviewService ..> Gradable : checkReviewAnswer
   note bottom of QuestionType : present() never includes the answer
 }
 
 package "Spaced repetition" {
+  interface SpacedRepetitionAlgorithm {
+    + schedule(card : CardState, grade : SrsGrade, now : DateTime) : ScheduledCard
+  }
   class SrsScheduler <<module>> {
     + NEW_CARD : CardState
+    + SM2_ALGORITHM : SpacedRepetitionAlgorithm
     + scheduleReview(card : CardState, grade : SrsGrade, now : DateTime) : ScheduledCard
-    + previewIntervals(card : CardState, now : DateTime) : Map<SrsGrade, Number>
+    + previewIntervals(card : CardState, now : DateTime, algorithm) : Map<SrsGrade, Number>
+  }
+  class "SM2_ALGORITHM" as Sm2 <<strategy>> {
+    + schedule(card, grade, now) : ScheduledCard
+  }
+  interface Clock {
+    + now() : DateTime
+  }
+  class SystemClock <<value>> {
+    + now() : DateTime
+  }
+  class SchedulingDeps <<value>> {
+    + algorithm : SpacedRepetitionAlgorithm
+    + clock : Clock
   }
   class CardState <<value>> {
     + ease : Number {1.3..3.5}
@@ -70,13 +116,20 @@ package "Spaced repetition" {
   }
   class SrsService <<service>> {
     + enrollItems(userId, items) : Promise<void>
-    + getQueue(userId, options) : Promise<SrsCard [0..*]>
-    + reviewCard(userId, input) : Promise<ReviewResult>
+    + getQueue(userId, options, deps : SchedulingDeps) : Promise<SrsCard [0..*]>
+    + reviewCard(userId, input, deps : SchedulingDeps) : Promise<ReviewResult>
     + getDeck(userId) : Promise<DeckCard [0..*]>
     + setCardSuspended(userId, itemType, itemId, suspended) : Promise<void>
   }
   SrsScheduler ..> CardState
-  SrsService ..> SrsScheduler
+  Sm2 ..|> SpacedRepetitionAlgorithm
+  SystemClock ..|> Clock
+  SrsScheduler ..> Sm2 : provides
+  SrsScheduler ..> SpacedRepetitionAlgorithm : previewIntervals
+  SchedulingDeps o--> "1" SpacedRepetitionAlgorithm
+  SchedulingDeps o--> "1" Clock
+  SrsService ..> SchedulingDeps : default: SM-2 + system clock
+  SpacedRepetitionAlgorithm ..> CardState
 }
 
 package "Rewards" {
@@ -96,6 +149,7 @@ package "Rewards" {
     + rewardActivities(userId, rewards : ActivityReward [1..*]) : Promise<Reward [0..1]>
     + getGamificationSummary(userId) : Promise<Summary>
     - celebrate(userId, awards) : Promise<Reward>
+    + summarizeReward(userId, earned : { awards, achievements, startXp }) : Promise<Reward>
   }
   class Reward <<value>> {
     + xpEarned : Integer
@@ -117,7 +171,41 @@ package "Rewards" {
   GamificationService ..> Reward : returns
 }
 
-class "LessonCompletionService, AssessmentService,\nSpeakingTestService, MockExamService …" as Activities <<service>>
+package "Domain events" {
+  class "EventChannel<Event, Result>" as EventChannel {
+    - handlers : EventHandler [0..*]
+    + subscribe(handler : EventHandler) : Unsubscribe
+    + publish(event : Event) : Promise<Result [0..*]>
+  }
+  class LessonCompleted <<event>> {
+    + userId : Integer
+    + lessonId : String
+    + score : Integer {0..100}
+  }
+  class LessonCompletedOutcome <<union>> {
+    { kind = "lessonXp", completion : XpAward, challenge : XpAward [0..1] }
+    { kind = "achievements", ids : String [0..*] }
+  }
+  class LessonCompletedSubscribers <<module>> {
+    + payLessonXp(awardXp) : EventHandler
+    + grantAchievements(evaluateAchievements) : EventHandler
+    + lessonCompletedChannel(deps) : EventChannel
+    + collectOutcomes(outcomes) : { completion, challenge, achievements }
+  }
+  LessonCompletedSubscribers ..> EventChannel : subscribes, in order
+  EventChannel ..> LessonCompleted : publishes
+  EventChannel ..> LessonCompletedOutcome : collects
+}
+
+class LessonCompletionService <<service>> {
+  + completeLesson(userId, lesson, submission) : Promise<{ completion, challenge, reward }>
+}
+LessonCompletionService ..> EventChannel : publish(LessonCompleted)
+LessonCompletionService ..> GamificationService : summarizeReward()
+LessonCompletedSubscribers ..> XpService : payLessonXp
+LessonCompletedSubscribers ..> AchievementRules : grantAchievements
+
+class "AssessmentService, SpeakingTestService,\nMockExamService …" as Activities <<service>>
 Activities ..> GamificationService : rewardActivity()
 SrsService ..> GamificationService
 @enduml

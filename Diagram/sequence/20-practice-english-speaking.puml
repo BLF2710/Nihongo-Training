@@ -4,6 +4,7 @@
 ' Design patterns:
 '   - Adapter: «interface» PronunciationAssessor → AzurePronunciationAssessor, the same adapter as diagram 7, built
 '     here for British English (pronunciationAssessorFromEnv(env, "en-GB")); null when Azure isn't configured
+'   - Decorator: RetryingPronunciationAssessor wraps the Azure adapter, as in diagram 7 (one retry on 503)
 '   - Dependency injection: createEnglishPronunciationService({ assessor }) receives it (tests inject a fake)
 '   - Strategy (web): useEnglishSpeechChecker() picks how speech is checked: Azure, the browser's own recognition, or
 '     none
@@ -57,7 +58,7 @@ loop each sentence of the round
       Svc --> Web : 429 "Your browser checks your speaking until tomorrow."
     end
     Svc -> Assessor : assessReading(wav, text)
-    note right of Assessor : «Adapter»\nAzurePronunciationAssessor\n(en-GB)
+    note right of Assessor : «Decorator» RetryingPronunciationAssessor\naround «Adapter» AzurePronunciationAssessor\n(en-GB)
     Assessor -> Azure : pronunciation assessment (reference text)
     Azure --> Assessor : transcript, accuracy, fluency, completeness, word scores
     Assessor --> Svc : our own result type

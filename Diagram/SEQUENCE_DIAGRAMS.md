@@ -105,15 +105,17 @@ password (strategy mailer + unit of work).
 
 ## 4. [x] Take a lesson
 **Use case:** Take a lesson (Learn Japanese) · **Actor:** Learner
-**Participants:** Learner *(actor)*, Web app *(boundary)*, Lesson controller *(control)*, Lesson-completion service *(control)*, XP service *(control)*, Gamification service *(control)*, Repository *(entity)*, Database *(database)*, Notification (realtime) *(control)*
+**Participants:** Learner *(actor)*, Web app *(boundary)*, Lesson controller *(control)*, Lesson-completion service *(control)*, LessonCompleted channel *(control)*, XP service *(control)*, Gamification service *(control)*, Repository *(entity)*, Database *(database)*, Notification (realtime) *(control)*
 **File:** [`04-take-a-lesson.puml`](sequence/04-take-a-lesson.puml)
 
 1. Learner opens a lesson → Web app loads the lesson's content (its unit's file, plus any published admin edit)
 2. `GET /api/lessons/:lessonId/access` → previous lesson done and unit unlocked? → `alt` locked → "Lesson locked"
-3. Learner goes through the steps (vocabulary, concept, conversation, practice, challenge) in the browser
+3. Learner goes through the steps (vocabulary, concept, conversation, practice, challenge) in the browser; the page's flow is the **State** machine in [`state/S1-lesson-session.puml`](state/S1-lesson-session.puml)
 4. Finish → `POST /api/lessons/:lessonId/complete` with the challenge score
-5. Save the score → **Unit of work** `awardXP()`: lesson XP (50, once per lesson) + streak day → `opt` perfect score → 25 more XP
-6. Gamification service checks achievements → each new one pays its XP and sends a notification → `opt` new level → level-up notification
+5. Save the score → **Observer**: publish `LessonCompleted`; its subscribers run in order:
+   1. `payLessonXp`: **Unit of work** `awardXP()`: lesson XP (50, once per lesson) + streak day → `opt` perfect score → 25 more XP
+   2. `grantAchievements`: each new achievement pays its XP and sends a notification
+6. `summarizeReward()` → `opt` new level → level-up notification
 7. Notifications are **published** to the learner's open tabs (Observer: the bell updates)
 8. Web app shows the "+XP" pop-up, level up / achievement; wrong challenge answers go to the mistake notebook
 
@@ -133,7 +135,7 @@ password (strategy mailer + unit of work).
 
 ## 6. [x] Daily review (spaced repetition)
 **Use case:** Daily review (Practice) · **Actor:** Learner
-**Participants:** Learner *(actor)*, Web app *(boundary)*, SRS controller *(control)*, SRS service *(control)*, SRS scheduler (SM-2) *(control)*, Gamification service *(control)*, Repository *(entity)*, Database *(database)*, Notification (realtime) *(control)*
+**Participants:** Learner *(actor)*, Web app *(boundary)*, SRS controller *(control)*, SRS service *(control)*, «interface» SpacedRepetitionAlgorithm (SM-2) *(control)*, Gamification service *(control)*, Repository *(entity)*, Database *(database)*, Notification (realtime) *(control)*
 **File:** [`06-daily-review.puml`](sequence/06-daily-review.puml)
 
 1. Learner opens Daily review → Web app `GET /api/units` → finished lessons
@@ -142,13 +144,13 @@ password (strategy mailer + unit of work).
 4. Loop for each card:
    1. Learner reveals the answer and grades it: Again / Hard / Good / Easy
    2. `POST /api/srs/reviews` (card, grade)
-   3. **Unit of work** (one transaction): lock the card → SRS scheduler (SM-2, pure function) calculates the next interval, ease and due date → save card + review → record the streak day → commit
+   3. **Unit of work** (one transaction): lock the card → now from the injected `Clock` → the **Strategy** `SpacedRepetitionAlgorithm` (SM-2, pure function) calculates the next interval, ease and due date → save card + review → record the streak day → commit
    4. Gamification service: pay **2 XP** (daily limit 60) → check achievements (e.g. Review Rookie) → `opt` level up: notification saved and **published** to the learner's open tabs (bell updates)
    5. Response → Web app shows the "+XP" pop-up; `alt` graded Again: the card is added again at the end of the session
 5. `opt` Learner hides the card instead of grading it: `PATCH /api/srs/cards/:type/:id` → card left out of reviews, kept in the deck
 6. Queue empty → "All done for today"; `opt` cards due within 24 h: Learner chooses **Review ahead** → `GET /api/srs/queue?ahead=1` → same loop, reviews sent with `ahead: true`
 
-Patterns to show: **Repository**, **Unit of work** (step 4.3), **Observer** (step 4.4, level-up notification), the scheduler as a pure domain function (no database or clock inside it). Too wide? Split it: (a) session and grading, (b) the reward chain (XP → achievements → notification).
+Patterns to show: **Repository**, **Unit of work** (step 4.3), **Observer** (step 4.4, level-up notification), **Strategy** (the scheduling algorithm, injected with a `Clock`; SM-2 is a pure domain function with no database or clock inside it). Too wide? Split it: (a) session and grading, (b) the reward chain (XP → achievements → notification).
 
 ## 7. [x] Take speaking test
 **Use case:** Take speaking test (Practice) · **Actor:** Learner · **Secondary:** Azure Speech, AI service
@@ -158,7 +160,7 @@ Patterns to show: **Repository**, **Unit of work** (step 4.3), **Observer** (ste
 1. Learner (N3+) picks a task → records their answer in the browser
 2. `POST /api/speaking-tests/tasks/:taskId/attempts` with the recording
 3. Level reached? Daily limit not used up? → `alt` no → 403 / 429
-4. **Azure Speech**: transcript + pronunciation / fluency scores (`opt` only when configured)
+4. **Azure Speech**: transcript + pronunciation / fluency scores (`opt` only when configured; the **Decorator** `RetryingPronunciationAssessor` tries once more if Azure is briefly unavailable)
 5. **AI service**: content grade of the transcript against the task (`opt` only when configured)
 6. Combine into a score and band → **Unit of work**: save the attempt (transcript and scores only, **never the recording**) + streak day
 7. Reward: speaking test XP → Web app shows the result, feedback and "+XP"

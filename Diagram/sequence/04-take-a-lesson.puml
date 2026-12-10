@@ -4,8 +4,13 @@
 ' Design patterns:
 '   - Repository: lesson progress, XP events, achievements
 '   - Unit of work: each XP award (XP event + total + streak day) is one transaction (services/xp.service.ts)
-'   - Observer: achievement and level-up notifications are published to the learner's open tabs
+'   - Observer (domain event): completeLesson() publishes LessonCompleted on an EventChannel
+'     (src/events/lessonCompleted.ts); paying the lesson XP and granting achievements are separate subscribers,
+'     run in subscription order (XP first, since some achievements count XP)
+'   - Observer (live updates): achievement and level-up notifications are published to the learner's open tabs
 '     (services/realtime.service.ts publish → RealtimeBus → web lib/realtime.ts)
+'   - State (web): the lesson page's flow is a state machine, not started → in progress → reviewing → completed
+'     (web lib/lessonSession.ts; drawn in state/S1-lesson-session.puml)
 '   - Decorator: action() around the controller
 '   (XP amounts and achievement rules are rule tables in src/gamification/, not a design pattern)
 ' Lifelines use BCE stereotypes: «boundary» screens and outside services, «control» use-case logic (controllers,
@@ -21,6 +26,7 @@ actor Learner
 boundary "Web app" as Web
 control "Lesson controller" as Ctrl
 control "Lesson-completion\nservice" as Svc
+control "LessonCompleted\nchannel" as Events
 control "XP service" as XP
 control "Gamification\nservice" as Gam
 entity "Repository" as Repo
@@ -37,29 +43,39 @@ alt locked
 end
 Ctrl --> Web : allowed
 Learner -> Web : vocabulary → concept → conversation → practice → challenge (in the browser)
+note right of Web : «State» not started → in progress\n→ reviewing → completed
 Web -> Ctrl : POST /api/lessons/:lessonId/complete (challenge score)
 Ctrl -> Svc : completeLesson()
 Svc -> Repo : save lesson score
 Repo -> DB : UPSERT lesson_progress
-group «Unit of work» awardXP(): once per lesson
-  Svc -> XP : lesson XP (50)
-  XP -> Repo : lock XP, insert XP event, add XP, record streak day
-  Repo -> DB : INSERT / UPDATE
+Svc -> Events : «Observer» publish(LessonCompleted: learner, lesson, score)
+group subscriber 1: payLessonXp
+  group «Unit of work» awardXP(): once per lesson
+    Events -> XP : lesson XP (50)
+    XP -> Repo : lock XP, insert XP event, add XP, record streak day
+    Repo -> DB : INSERT / UPDATE
+  end
+  opt challenge score 100%
+    Events -> XP : perfect challenge XP (25), once per lesson
+  end
 end
-opt challenge score 100%
-  Svc -> XP : perfect challenge XP (25), once per lesson
+group subscriber 2: grantAchievements
+  Events -> Gam : evaluateAchievements()
+  Gam -> Repo : learner facts → achievements now earned
+  loop each new achievement
+    Gam -> XP : achievement XP
+    Gam -> Notif : notifyAchievement()
+  end
 end
-Ctrl -> Gam : celebrate(awards)
-Gam -> Repo : learner facts → achievements now earned
-loop each new achievement
-  Gam -> XP : achievement XP
-  Gam -> Notif : notifyAchievement()
-end
+Events --> Svc : outcomes (lesson XP awards, new achievement ids)
+Svc -> Gam : summarizeReward(awards, achievements)
 opt new level
   Gam -> Notif : notifyLevelUp()
 end
+Gam --> Svc : reward (XP earned, level, rank, achievements)
 Notif -> DB : save notifications
 Notif -> Web : «Observer» publish → bell updates in every open tab
+Svc --> Ctrl : completion, challenge, reward
 Ctrl --> Web : completion, achievements, reward
 Web -> Web : show "+XP" pop-up, level up / achievement
 Web -> Ctrl : POST /api/mistakes/lessons/:lessonId (challenge answers)

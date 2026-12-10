@@ -15,7 +15,7 @@ import type { CourseUnit } from "../api/units";
 import { loadJapaneseSkillUnits, mergeSkillUnits } from "../data/japaneseSkillPractice";
 import { COURSE_LEVELS, inLevel, isCourseLevel, levelOfId, useShownLevel } from "../lib/courseLevel";
 import LevelSwitch from "../components/LevelSwitch";
-import { buildReviewSession } from "../lib/reviewSession";
+import { ReviewSessionBuilder } from "../lib/reviewSession";
 import type { ReviewItem } from "../lib/reviewSession";
 import type { ListeningExercise } from "../lib/skillRounds";
 import { supportsJapaneseSpeech } from "../services/japaneseSpeech";
@@ -58,18 +58,20 @@ export default function UnitReviewPage() {
   const cumulative = levels.find(level => `level:${level}` === params.get("unit"));
 
   const start = async () => {
-    const can = { hear: supportsJapaneseSpeech(), speak: supportsSpeechRecognition() };
     const levelUnits = reached.filter(unit => levelOfId(unit.id) === cumulative).flatMap(unit => getSkillUnit(unit.id) ?? []);
     const material = cumulative ? mergeSkillUnits(levelUnits, `${cumulative} cumulative review`) : selected && getSkillUnit(selected.id);
     if (!material || starting) return;
     setStarting(true); setError("");
     try {
+      const review = new ReviewSessionBuilder(material);
+      if (supportsJapaneseSpeech()) review.withListening();
+      if (supportsSpeechRecognition()) review.withSpeaking();
       if (cumulative) {
-        const questions = await fetchLevelReviewQuestions(cumulative);
-        setSession({ unitId: selected.id, label: `${cumulative} cumulative`, ...buildReviewSession(questions, material, can, Math.random, CUMULATIVE_REVIEW_SIZE), results: [] });
+        review.withBankQuestions(await fetchLevelReviewQuestions(cumulative)).ofSize(CUMULATIVE_REVIEW_SIZE);
+        setSession({ unitId: selected.id, label: `${cumulative} cumulative`, ...review.build(), results: [] });
       } else {
-        const questions = await fetchReviewQuestions(selected.id);
-        setSession({ unitId: selected.id, label: `Unit ${selected.number}`, ...buildReviewSession(questions, material, can), results: [] });
+        review.withBankQuestions(await fetchReviewQuestions(selected.id));
+        setSession({ unitId: selected.id, label: `Unit ${selected.number}`, ...review.build(), results: [] });
       }
     } catch (failure) { setError(apiErrorMessage(failure, "Could not load the review. Please try again.")); }
     finally { setStarting(false); }

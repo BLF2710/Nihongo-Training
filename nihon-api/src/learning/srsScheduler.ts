@@ -45,7 +45,19 @@ export function scheduleReview(card: CardState, grade: SrsGrade, now: Date): Sch
   return { ease, intervalDays: days, repetitions, lapses: card.lapses, dueAt: new Date(now.getTime() + days * DAY_MS) };
 }
 
+/**
+ * Strategy: how a card's next review is scheduled. Every algorithm takes the same card state and grade and
+ * returns the card's next state with its due date, so the review service works with any of them.
+ */
+export interface SpacedRepetitionAlgorithm {
+  schedule(card: CardState, grade: SrsGrade, now: Date): ScheduledCard;
+}
+
+/** The SM-2 variant above; the algorithm the review deck uses. */
+export const SM2_ALGORITHM: SpacedRepetitionAlgorithm = { schedule: scheduleReview };
+
 /** How long until the card is due again for each grade, for the buttons ("10 min", "1 d", "3 d"…). */
-export function previewIntervals(card: CardState, now: Date): Record<SrsGrade, number> {
-  return Object.fromEntries(SRS_GRADES.map(grade => [grade, scheduleReview(card, grade, now).dueAt.getTime() - now.getTime()])) as Record<SrsGrade, number>;
+export function previewIntervals(card: CardState, now: Date, algorithm: SpacedRepetitionAlgorithm = SM2_ALGORITHM): Record<SrsGrade, number> {
+  // Built from a typed list of entries, so every grade has its wait.
+  return Object.fromEntries(SRS_GRADES.map(grade => [grade, algorithm.schedule(card, grade, now).dueAt.getTime() - now.getTime()])) as Record<SrsGrade, number>;
 }

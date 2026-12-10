@@ -1,4 +1,7 @@
-// Common romaji variations/aliases for Hepburn, Kunrei-shiki, and Nihon-shiki
+import { exactMatcher, normaliseText } from "./answerMatching.ts";
+import type { AnswerMatcher } from "./answerMatching.ts";
+
+// Romaji spellings of the same kana in Hepburn, Kunrei-shiki and Nihon-shiki.
 const ROMAJI_ALIASES: Record<string, string[]> = {
   shi: ["si", "shi"],
   si: ["si", "shi"],
@@ -21,16 +24,8 @@ const ROMAJI_ALIASES: Record<string, string[]> = {
   jo: ["zyo", "jo", "jyo"]
 };
 
-export function isRomajiMatch(expected: string, given: string): boolean {
-  const normExpected = expected.trim().toLowerCase();
-  const normGiven = given.trim().toLowerCase();
-
-  if (normExpected === normGiven) return true;
-
-  const valid = ROMAJI_ALIASES[normExpected];
-  if (valid && valid.includes(normGiven)) {
-    return true;
-  }
-
-  return false;
-}
+/** A kana's reading typed in any of the romanisation systems counts as right. */
+export const romajiMatcher: AnswerMatcher = {
+  matches: (expected, given) =>
+    exactMatcher.matches(expected, given) || (ROMAJI_ALIASES[normaliseText(expected)]?.includes(normaliseText(given)) ?? false),
+};

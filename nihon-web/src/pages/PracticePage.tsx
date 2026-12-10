@@ -10,7 +10,7 @@ import KanaQuizSetup from "../components/KanaQuizSetup";
 import { draw, shuffledDeck } from "../lib/kanaDeck";
 import type { QuizMode } from "../lib/kanaDeck";
 // Shared without changing Speed Quiz matching behavior.
-import { isRomajiMatch } from "../lib/romaji";
+import { romajiMatcher } from "../lib/romaji";
 import { GuideNote } from "../components/cast/GuideNote";
 
 type Kana = {
@@ -189,7 +189,7 @@ function PracticeGame({ characters, onChoose, mode, restore }: { characters: Kan
     if (autoSubmit && current && !answered) {
       // Check if typed answer matches
       const expected = current.romaji || "";
-      if (expected && isRomajiMatch(expected, val)) {
+      if (expected && romajiMatcher.matches(expected, val)) {
         handleSubmit(val);
       }
     }
