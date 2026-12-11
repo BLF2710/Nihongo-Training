@@ -26,7 +26,8 @@ const friends = { friends: [friend("Yui", { level: 4, currentStreak: 3, activeTo
   const browser = await chromium.launch({ headless: true, executablePath: process.env.BROWSER_EXECUTABLE });
   try {
     const run = async (viewport, { units, theme = "light", hour = 12 }) => {
-      const context = await browser.newContext({ viewport });
+      // The browser keeps the same timezone as Node, so the faked clock reads the same hour in both.
+      const context = await browser.newContext({ viewport, timezoneId: Intl.DateTimeFormat().resolvedOptions().timeZone });
       await context.addInitScript(([token, theme]) => { localStorage.setItem("token", token); localStorage.setItem("app_language", "japanese"); localStorage.setItem("course_level", "N5"); localStorage.setItem("theme", theme); },
         [`test.${Buffer.from(JSON.stringify({ userId: 1 })).toString("base64url")}.x`, theme]);
       await context.route("http://localhost:5000/api/**", route => {

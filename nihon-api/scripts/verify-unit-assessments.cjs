@@ -1,6 +1,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const { createWebModuleLoader } = require('../../nihon-web/scripts/webModules.cjs');
 const vm = require('node:vm');
 const ts = require('typescript');
 const express = require('express');
@@ -127,25 +128,26 @@ async function main() {
     assert.equal((await client.query("SELECT count(*) FROM xp_events WHERE user_id=1 AND source='assessment'")).rows[0].count, '1');
     const logged = Number((await client.query('SELECT COALESCE(SUM(amount), 0) AS xp FROM xp_events WHERE user_id=1')).rows[0].xp);
     assert.equal((await client.query('SELECT xp FROM user_gamification WHERE user_id=1')).rows[0].xp, 100 + logged);
-    // Rewards above may already have reached Level 3, so go back below it (250 XP) for this check.
-    await client.query('UPDATE user_gamification SET xp=100 WHERE user_id=1');
-    assert.equal((await request('/units')).data.units[1].allowed, false, 'Completion alone cannot bypass Level 3');
+    // Imported units need no XP level (requiredLevel 1; the level rule itself is checked with a fixture above):
+    // completing Unit 1 is what opens Unit 2.
+    assert.equal((await request('/units')).data.units[1].allowed, true, 'Completing Unit 1 opens Unit 2');
     await client.query('UPDATE user_gamification SET xp=700 WHERE user_id=1');
     assert.equal((await request('/units')).data.units[2].allowed, false, 'Enough XP cannot bypass Unit 2');
     await post(0);
     assert.equal((await request('/units')).data.units[1].allowed, true, 'Failed retake preserves Unit 2 access');
 
-    const frontendLessons = load(path.resolve(__dirname, '../../nihon-web/src/data/japaneseN5Lessons.ts')).N5_LESSONS.filter(lesson => !lesson.unitId);
-    const references = load(path.resolve(__dirname, '../../nihon-web/src/data/japaneseStudyUnits.ts')).JAPANESE_STUDY_UNITS.slice(0, 3);
-    assert.equal(frontendLessons.length, 17); // Unit 1 hello keeps its existing dedicated page.
+    // The web app reads its lessons from the shared course file (built into lazy per-level modules).
+    const frontendLessons = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../shared/course/lessons.json'), 'utf8'));
+    const references = createWebModuleLoader()(path.resolve(__dirname, '../../nihon-web/src/data/japaneseStudyUnits.ts'))
+      .studyUnitsOf('N5', frontendLessons.filter(lesson => lesson.level === 'N5')).slice(0, 3);
     assert.equal(references.length, 3);
     for (const current of UNITS.slice(1)) {
       assert.equal(current.lessonIds.length, 6);
       assert.ok(!current.isPlaceholder);
-      for (const [level, previous, allowed] of [[1, false, false], [11, false, false], [1, true, false], [11, true, true]]) {
+      for (const [level, previous, allowed] of [[1, false, false], [11, false, false], [1, true, true], [11, true, true]]) {
         assert.equal(getUnitAccess(current, level, new Set(previous ? [current.previousUnitId] : [])).allowed, allowed);
       }
-      const content = frontendLessons.filter(lesson => lesson.unitNumber === current.number);
+      const content = frontendLessons.filter(lesson => lesson.unitId === current.id);
       assert.equal(content.length, 6);
       assert.deepEqual(JSON.parse(JSON.stringify(content.map(l => l.id))), Array.from(current.lessonIds));
       assert.deepEqual(JSON.parse(JSON.stringify(content.map(l => l.lessonNumber))), [1,2,3,4,5,6]);
@@ -155,8 +157,9 @@ async function main() {
         const definition = LESSONS.find(item => item.id === lesson.id);
         assert.equal(definition.title, lesson.title);
         assert.equal(definition.slug, lesson.slug);
-        assert.equal(lesson.practice.length, 5);
-        assert.equal(lesson.challenge.length, 5);
+        // Same limits as the course importer (scripts/course-import/rules.mjs).
+        assert.ok(lesson.practice.length >= 6 && lesson.practice.length <= 8, lesson.id);
+        assert.ok(lesson.challenge.length >= 4 && lesson.challenge.length <= 5, lesson.id);
         for (const q of [...lesson.practice, ...lesson.challenge]) {
           assert.equal(q.options.length, 4);
           assert.equal(new Set(q.options).size, 4);
@@ -229,7 +232,7 @@ async function main() {
     const events = Object.fromEntries((await client.query('SELECT source, count(*)::int AS count FROM xp_events GROUP BY source')).rows.map(row => [row.source, row.count]));
     assert.deepEqual([events.lesson_completion + events.lesson_challenge, events.assessment], [24, 3]);
     assert.deepEqual(Object.keys(events).sort(), ['achievement', 'assessment', 'lesson_challenge', 'lesson_completion']);
-    console.log('PASS: Unit 1 regression; three implemented units; 12 new lessons/120 questions; reference parity; real lesson XP exactly once; sequential gates; all three 15-question assessments; 80% boundary; retained passes; user isolation.');
+    console.log('PASS: Unit 1 regression; three implemented units; 12 new lessons and their questions; reference parity; real lesson XP exactly once; sequential gates; all three 15-question assessments; 80% boundary; retained passes; user isolation.');
 
     if (process.argv.includes('--browser')) {
       const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');

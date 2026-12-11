@@ -1,6 +1,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const { createWebModuleLoader } = require('../../nihon-web/scripts/webModules.cjs');
 const vm = require('node:vm');
 const ts = require('typescript');
 const express = require('express');
@@ -44,7 +45,7 @@ async function main() {
     await client.query(fs.readFileSync(path.resolve(__dirname, '../migrations/004_kanji_progress.sql'), 'utf8').replaceAll('CREATE TABLE IF NOT EXISTS', 'CREATE TEMP TABLE'));
     const { catalog, makeKanjiQuestion } = src('services/kanji.service.ts');
     const { characterProgress } = src('services/character-progress.ts');
-    const references = load(path.resolve(__dirname, '../../nihon-web/src/data/japaneseStudyUnits.ts')).JAPANESE_STUDY_UNITS;
+    const references = createWebModuleLoader()(path.resolve(__dirname, '../../nihon-web/src/data/japaneseStudyUnits.ts')).JAPANESE_WORD_UNITS;
     const lessonIds = new Set(references.flatMap(unit => unit.lessons.map(l => l.id)));
     const words = references.flatMap(unit => unit.lessons.flatMap(l => l.vocabulary));
     assert.ok(catalog.kanji.length >= 10);

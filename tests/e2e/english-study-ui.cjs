@@ -98,7 +98,7 @@ const dueCard = { itemType: 'vocabulary', itemId: `${c1.id}:${c1Word}`, isNew: t
     await page.screenshot({ path: path.join(shots, 'english-flashcards.png') });
 
     assert.deepEqual(errors, []);
-    console.log('english-study-ui: ok');
+    console.log('PASS: English study pages read one level at a time (each shows its own level); a lesson and a flashcard from another level still load; no page errors.');
   } finally {
     await browser.close();
   }

@@ -42,7 +42,7 @@ const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base6
     // No site bar: signing in is in the welcome.
     assert.equal(await page.getByRole('banner').count(), 0, 'no header on the guest landing');
     assert.equal(await page.getByRole('heading', { name: 'Read your first Japanese in a minute' }).locator('..').getByRole('link', { name: 'Sign in' }).getAttribute('href'), '/login');
-    assert.equal(await heading('Your path').count(), 0);
+    assert.equal(await page.locator('section[aria-labelledby="today-goals-heading"]').count(), 0, 'no dashboard for guests');
     assert.deepEqual((await page.locator('main a').evaluateAll(links => links.map(a => a.getAttribute('href')))).sort(), ['/login']);
     // Only the island: the page fits the screen with nothing below it.
     assert.ok(await page.evaluate(() => document.documentElement.scrollHeight <= innerHeight), 'the landing fits one screen');
@@ -163,7 +163,8 @@ const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base6
 
     // Signed-in learners are unaffected: dashboard, sidebar, and the saved quiz.
     await page.evaluate(t => { localStorage.setItem('token', t); localStorage.setItem('app_language', 'japanese'); }, token);
-    await page.goto(base + '/dashboard'); await heading('Your path').waitFor();
+    // The dashboard's Today card is always there (its unit path only shows once the learner has units).
+    await page.goto(base + '/dashboard'); await page.locator('section[aria-labelledby="today-goals-heading"]').waitFor();
     assert.equal(await page.getByRole('button', { name: 'Toggle navigation sidebar' }).count(), 1); assert.equal(await page.locator('aside').count(), 1);
     await page.goto(base + '/guest/practice?type=katakana'); await heading('Katakana Speed Quiz').waitFor();
     assert.equal(new URL(page.url()).pathname + new URL(page.url()).search, '/practice?type=katakana'); assert.equal(await page.getByRole('note').count(), 0);
