@@ -47,7 +47,7 @@ export const JAPANESE_LEGEND_LABELS = {
 export const JAPANESE_LEGENDS: readonly JapaneseLegend[] = [
   {
     id: "momotaro", name: "Momotarō, the Peach Boy", jaName: "桃太郎", kana: "ももたろう", kind: "tale",
-    island: "kana", ground: "water", at: { x: -128, y: 30 }, width: 30, height: 26,
+    island: "kana", ground: "water", at: { x: 126, y: -36 }, width: 30, height: 26,
     story: [
       "Long ago, an old man and an old woman lived by a river. They had always wanted a child, but they had none. One day, while the old woman was washing clothes in the river, an enormous peach came floating down towards her. She carried it home, and when the old man cut it open, a baby boy jumped out. They named him Momotarō, \"Peach Boy\".",
       "Momotarō grew up strong and kind. At that time, a band of oni, fierce ogres with horns, came from their island to steal from the villages. When he was fifteen, Momotarō said that he would go to Onigashima, the ogres' island, and stop them. The old woman made him kibi-dango, small millet dumplings, for the journey.",
@@ -63,7 +63,7 @@ export const JAPANESE_LEGENDS: readonly JapaneseLegend[] = [
   },
   {
     id: "urashima", name: "Urashima Tarō", jaName: "浦島太郎", kana: "うらしまたろう", kind: "tale",
-    island: "harbour", ground: "water", at: { x: -132, y: -30 }, width: 32, height: 22,
+    island: "harbour", ground: "water", at: { x: 162, y: 44 }, width: 32, height: 22,
     story: [
       "Urashima Tarō was a young fisherman. One day, on the beach, he saw some children hitting a small turtle with sticks. He felt sorry for it, so he paid the children to stop and carried the turtle gently back into the sea.",
       "A few days later, while he was fishing, a large turtle swam up to his boat. \"You saved my little one,\" it said. \"Our princess would like to thank you.\" It took him on its back down to Ryūgū-jō, the Dragon Palace at the bottom of the sea, where the beautiful Princess Otohime welcomed him with music, dancing and wonderful food.",
