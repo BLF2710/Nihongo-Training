@@ -8,6 +8,10 @@ import { JapaneseLegendDrawing } from "../components/islandMap/JapaneseLegendArt
 import { JapaneseLegendCard, JAPANESE_LEGEND_CARD_ID } from "../components/islandMap/JapaneseLegendCard";
 import { JAPANESE_LEGEND_LABELS, JAPANESE_LEGENDS, LEGEND_DRAWING_SCALE } from "../data/world/japaneseLegends";
 import type { JapaneseLegend, JapaneseLegendId } from "../data/world/japaneseLegends";
+import { hiddenUntil, japaneseLegendRule, LEGEND_UNLOCK_LABELS } from "../data/world/legendUnlocks";
+import { UndiscoveredLegend } from "../components/islandMap/UndiscoveredLegend";
+import { STARTING_STANDING, standingOf, UNLOCK_LABELS } from "../lib/rewardUnlocks";
+import type { UnlockRule } from "../lib/rewardUnlocks";
 import { HomeSummary, IslandPanel, ISLAND_PANEL_ID } from "../components/islandMap/IslandPanel";
 import type { HomeStats } from "../components/islandMap/IslandPanel";
 import { BridgeReflections, Bridges } from "../components/islandMap/Bridges";
@@ -79,6 +83,8 @@ export default function IslandMapPage() {
   const progress = useMemo(() => units.status === "ready" ? courseProgress(units.value) : null, [units]);
   const nextStep = useMemo(() => units.status === "ready" ? nextCourseStep(units.value.filter(inLevel(level))) : null, [units, level]);
   const reviewsDue = srs.status === "ready" ? srs.value.dueTotal : null;
+  // Legends appear as the learner levels up; a guest, or a learner whose profile didn't load, sees the first ones.
+  const standing = profile.status === "ready" ? standingOf(profile.value.level, profile.value.rank, profile.value.started_courses ?? []) : STARTING_STANDING;
   const homeStats: HomeStats | null = profile.status === "ready"
     ? { streak: profile.value.current_streak, level: profile.value.level, levelPercent: Math.round(profile.value.xpProgress.progressPercent), reviewsDue }
     : null;
@@ -217,7 +223,7 @@ export default function IslandMapPage() {
           <ul aria-label={JAPANESE_LEGEND_LABELS.list}>
             {JAPANESE_LEGENDS.filter(item => isOpen(item.island)).map(item => <Placed key={item.id} as="li" layout={layout} place={layout.placements[item.island]} layer={MAP_LAYER.legends}>
               <div className="relative" style={{ aspectRatio: `${VIEW_WIDTH} / ${VIEW_HEIGHT}` }}>
-                <LegendButton legend={item} isSelected={legendId === item.id} onChoose={() => chooseLegend(item.id)}
+                <LegendButton legend={item} hiddenUntil={hiddenUntil(japaneseLegendRule(item.id), standing)} isSelected={legendId === item.id} onChoose={() => chooseLegend(item.id)}
                   buttonRef={element => { if (element) legendRefs.current.set(item.id, element); else legendRefs.current.delete(item.id); }} />
               </div>
             </Placed>)}
@@ -238,20 +244,31 @@ export default function IslandMapPage() {
   </div>;
 }
 
-type LegendButtonProps = { legend: JapaneseLegend; isSelected: boolean; buttonRef: (element: HTMLButtonElement | null) => void; onChoose: () => void };
+type LegendButtonProps = {
+  legend: JapaneseLegend; hiddenUntil: UnlockRule | null; isSelected: boolean;
+  buttonRef: (element: HTMLButtonElement | null) => void; onChoose: () => void;
+};
 
-/** A legend drawn on its island, placed in the island drawing's units, with a twinkle above it to say it can be
- *  opened; its name shows on hover. */
-function LegendButton({ legend, isSelected, buttonRef, onChoose }: LegendButtonProps) {
+/** A legend drawn on its island (placed in the island drawing's units), with a twinkle to say it can be opened; one not found yet is a puff of mist that
+ *  says, on hover or tap, what level brings it. */
+function LegendButton({ legend, hiddenUntil, isSelected, buttonRef, onChoose }: LegendButtonProps) {
   const box = {
     left: `${((legend.at.x - VIEW_X) / VIEW_WIDTH) * 100}%`, top: `${((legend.at.y - VIEW_Y) / VIEW_HEIGHT) * 100}%`,
     width: `${((legend.width * LEGEND_DRAWING_SCALE) / VIEW_WIDTH) * 100}%`, height: `${((legend.height * LEGEND_DRAWING_SCALE) / VIEW_HEIGHT) * 100}%`,
   };
-  return <button type="button" ref={buttonRef} onClick={onChoose} aria-expanded={isSelected} aria-controls={JAPANESE_LEGEND_CARD_ID} aria-label={legend.name}
-    className={`island-legend group pointer-events-auto absolute block -translate-x-1/2 -translate-y-full rounded-md ${focus}`} style={box}>
+  const className = `island-legend group pointer-events-auto absolute block -translate-x-1/2 -translate-y-full rounded-md ${focus}`;
+  const label = "pointer-events-none absolute left-1/2 top-full z-10 mt-1 hidden -translate-x-1/2 whitespace-nowrap rounded-md border-2 border-[var(--ink)] bg-[var(--paper)] px-2 py-0.5 text-xs font-bold text-[var(--ink)] shadow-sm";
+  if (hiddenUntil) {
+    const requirement = UNLOCK_LABELS.requirement(hiddenUntil);
+    return <button type="button" ref={buttonRef} aria-label={`${LEGEND_UNLOCK_LABELS.hidden}. ${requirement}`} className={className} style={box}>
+      <UndiscoveredLegend />
+      <span aria-hidden="true" className={`${label} group-hover:block group-focus:block`}>{requirement}</span>
+    </button>;
+  }
+  return <button type="button" ref={buttonRef} onClick={onChoose} aria-expanded={isSelected} aria-controls={JAPANESE_LEGEND_CARD_ID} aria-label={legend.name} className={className} style={box}>
     <JapaneseLegendDrawing legend={legend} />
     <svg aria-hidden="true" viewBox="-6 -6 12 12" className="island-legend-twinkle absolute -top-2.5 left-1/2 w-2.5"><path d="M0,-6 L1.5,-1.5 L6,0 L1.5,1.5 L0,6 L-1.5,1.5 L-6,0 L-1.5,-1.5 Z" fill="var(--gold)" stroke="var(--ink)" strokeWidth="0.8" /></svg>
-    <span aria-hidden="true" className="pointer-events-none absolute left-1/2 top-full z-10 mt-1 hidden -translate-x-1/2 whitespace-nowrap rounded-md border-2 border-[var(--ink)] bg-[var(--paper)] px-2 py-0.5 text-xs font-bold text-[var(--ink)] shadow-sm group-hover:block group-focus-visible:block">{legend.name}</span>
+    <span aria-hidden="true" className={`${label} group-hover:block group-focus-visible:block`}>{legend.name}</span>
   </button>;
 }
 

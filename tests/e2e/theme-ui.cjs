@@ -5,7 +5,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright')
 const [base, shots] = process.argv.slice(2);
 const token = id => `test.${Buffer.from(JSON.stringify({ userId: id })).toString('base64url')}.x`;
 const at = new Date().toISOString();
-const unit = (n, done, allowed = true) => ({ id: `japanese-n5-unit-${n}`, number: n, title: `Unit title ${n}`, description: 'About this unit.', requiredLevel: 1, allowed, reasons: allowed ? [] : ['Complete Unit 1 first'], completedLessons: done, totalLessons: 6, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 15, passPercent: 80,
+const unit = (n, done, allowed = true) => ({ id: `japanese-n5-unit-${n}`, number: n, title: `Unit title ${n}`, description: 'About this unit.', allowed, reasons: allowed ? [] : ['Complete Unit 1 first'], completedLessons: done, totalLessons: 6, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 15, passPercent: 80,
   lessons: Array.from({ length: 6 }, (_, i) => ({ id: `japanese-n5-unit-${n}-l${i}`, slug: i === 0 && n === 4 ? 'n5-unit-4-telling-time' : `n5-unit-${n}-l${i}`, title: `Lesson ${n}.${i + 1}`, description: '', isPlaceholder: false, allowed, reasons: [], completed: i < done })) });
 const messages = [{ id: 1, body: 'はじめまして！', senderRole: 'learner', sender: 'Ken', mine: false, sentAt: at }, { id: 2, body: 'よろしくおねがいします。', senderRole: 'learner', sender: 'You', mine: true, sentAt: at }];
 

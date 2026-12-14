@@ -5,7 +5,6 @@ export type UnitDefinition = {
   number: number;
   title: string;
   description: string;
-  requiredLevel: number;
   lessonIds: string[];
   assessmentId?: string;
   isPlaceholder?: boolean;

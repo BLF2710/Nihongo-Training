@@ -4,8 +4,9 @@ export type XpReward = {
   unlocked: { id: string; title: string; icon: string }[];
 };
 
-/** What the pop-up shows: one or more rewards that arrived close together, added up. */
-export type RewardToast = { xp: number; level: number | null; rank: string | null; unlocked: XpReward["unlocked"] };
+/** What the pop-up shows: one or more rewards that arrived close together, added up. `fromXp` and `toXp` are the
+ *  learner's total XP before the first and after the last, so the pop-up can tell what levelling up unlocked. */
+export type RewardToast = { xp: number; level: number | null; rank: string | null; unlocked: XpReward["unlocked"]; fromXp: number; toXp: number };
 
 const REWARD_EVENT = "lingora:xp-reward";
 
@@ -33,6 +34,8 @@ export function addReward(current: RewardToast | null, reward: XpReward): Reward
     level: reward.leveledUp ? reward.level : current?.level ?? null,
     rank: reward.rankedUp ? reward.rank : current?.rank ?? null,
     unlocked: [...(current?.unlocked ?? []), ...reward.unlocked.filter(item => !current?.unlocked.some(shown => shown.id === item.id))],
+    fromXp: current?.fromXp ?? reward.xp - reward.xpEarned,
+    toXp: reward.xp,
   };
 }
 

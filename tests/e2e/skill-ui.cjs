@@ -27,7 +27,7 @@ const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base6
     }, token);
     const page = await context.newPage(); const errors = []; const writes = [];
     page.on('pageerror', e => errors.push(e.message));
-    const unit = (number, allowed) => ({ id: `japanese-n5-unit-${number}`, number, title: `Unit title ${number}`, description: '', requiredLevel: 1, allowed, reasons: allowed ? [] : [`Complete Unit ${number - 1} first`], completedLessons: 6, totalLessons: 6, completedLessons: 0, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 15, passPercent: 80, lessons: [] });
+    const unit = (number, allowed) => ({ id: `japanese-n5-unit-${number}`, number, title: `Unit title ${number}`, description: '', allowed, reasons: allowed ? [] : [`Complete Unit ${number - 1} first`], completedLessons: 6, totalLessons: 6, completedLessons: 0, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 15, passPercent: 80, lessons: [] });
     let units = [unit(1, false), unit(2, false), unit(3, false)];
     await context.route('http://localhost:5000/api/**', route => {
       const request = route.request(), p = new URL(request.url()).pathname.replace('/api', '');

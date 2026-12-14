@@ -52,7 +52,7 @@ function unitsOf({ units }: Course): UnitDefinition[] {
   return units.map((unit, index) => {
     const previousUnitId = previousUnitIdOf(units, index);
     return {
-      id: unit.id, number: unit.number, title: unit.title, description: unit.description, requiredLevel: 1,
+      id: unit.id, number: unit.number, title: unit.title, description: unit.description,
       ...(previousUnitId ? { previousUnitId } : {}),
       lessonIds: unit.lessonIds, assessmentId: unit.assessmentId,
     };

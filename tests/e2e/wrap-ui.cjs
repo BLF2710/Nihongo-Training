@@ -16,7 +16,7 @@ const kanjiIn = unit => new Set(catalog.lessonIntroductions.filter(i => i.lesson
     const context = await browser.newContext({ viewport: { width: 1366, height: 900 } });
     await context.addInitScript(t => { localStorage.setItem('token', t); localStorage.setItem('user_email', 'mika@example.com'); localStorage.setItem('app_language', 'japanese'); delete window.SpeechRecognition; delete window.webkitSpeechRecognition; }, `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base64url')}.x`);
     let reachedUpTo = 1; const checks = [];
-    const unit = n => ({ id: `japanese-n5-unit-${n}`, number: n, title: `Unit title ${n}`, description: 'About this unit.', requiredLevel: 1, allowed: n <= reachedUpTo, reasons: n <= reachedUpTo ? [] : [`Complete Unit ${n - 1} first`], completedLessons: 0, totalLessons: 6, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 15, passPercent: 80, lessons: [] });
+    const unit = n => ({ id: `japanese-n5-unit-${n}`, number: n, title: `Unit title ${n}`, description: 'About this unit.', allowed: n <= reachedUpTo, reasons: n <= reachedUpTo ? [] : [`Complete Unit ${n - 1} first`], completedLessons: 0, totalLessons: 6, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 15, passPercent: 80, lessons: [] });
     const examReports = [], mockPosts = [], mockResults = [];
     // Grades like the server: the overall target and the minimum in every section.
     const gradeMock = answers => {

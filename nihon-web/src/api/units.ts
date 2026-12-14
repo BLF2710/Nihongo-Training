@@ -7,7 +7,7 @@ const lessonSchema = z.object({
   reasons: z.array(z.string()), completed: z.boolean(),
 });
 const courseUnitSchema = z.object({
-  id: z.string(), number: numeric, title: z.string(), description: z.string(), requiredLevel: numeric,
+  id: z.string(), number: numeric, title: z.string(), description: z.string(),
   previousUnitId: maybe(z.string()), allowed: z.boolean(), reasons: z.array(z.string()),
   completedLessons: numeric, totalLessons: numeric, allLessonsCompleted: z.boolean(),
   assessmentId: maybe(z.string()), assessmentUnlocked: z.boolean(), assessmentPassed: z.boolean(), isPlaceholder: maybe(z.boolean()),

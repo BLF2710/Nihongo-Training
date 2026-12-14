@@ -4,7 +4,7 @@
 import { useMemo } from "react";
 import type { ReactNode } from "react";
 import { IslandScene3D } from "../world3d/IslandScene3D";
-import { JapaneseModelMaker } from "../world3d/japanese/japaneseModelMaker";
+import { japaneseSceneMaker } from "../world3d/japanese/japaneseSceneMaker";
 import { doorPrompt, villagerMarker, villagerPrompt } from "../world3d/scenePrompts";
 import { VILLAGE_DOORS, VILLAGE_PROPS } from "../../data/village/villageSquare";
 import { CAST } from "../../lib/cast";
@@ -27,7 +27,7 @@ type VillageSquare3DProps = {
 
 export function VillageSquare3D({ square, litLanterns, position, facing, isWalking, isRunning, nearbyId, nearbyDoor, markedIds, onAct, children }: VillageSquare3DProps) {
   const look = useTravellerLook();
-  const maker = useMemo(() => new JapaneseModelMaker(look), [look]);
+  const maker = useMemo(() => japaneseSceneMaker(look), [look]);
   const island = useMemo(() => villageSquare3D({ layout: square, doors: VILLAGE_DOORS, props: VILLAGE_PROPS, theme: "sakura", surroundings: "water" }),
     [square]);
   // The learner's own name is on their house's sign, so it's part of what names the scene.

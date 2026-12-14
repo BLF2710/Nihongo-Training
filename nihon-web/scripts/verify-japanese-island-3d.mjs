@@ -84,8 +84,14 @@ test("the traveller is the learner's own, and the doors are the island's", () =>
 
 test("every model and person on the islands walked in 3D (and their far shores) can be built", () => {
   const scenes = ISLAND_SCENES.filter(scene => ISLANDS_IN_3D.has(scene.island)).map(japaneseIsland3D);
-  const models = scenes.flatMap(scene => [...scene.models.map(({ model }) => model), ...scene.backdrop.map(({ model }) => model), ...scene.people.map(({ model }) => model), scene.traveller]);
+  const models = scenes.flatMap(scene => [...scene.models.map(({ model }) => model), ...scene.backdrop.map(({ model }) => model), ...scene.people.map(({ model }) => model)]);
   assert.deepEqual([...new Set(models)].filter(model => !canBuild(model)), []);
+});
+
+test("the traveller on the Japanese islands is the KayKit rogue, a prepared glTF model, as on every island", () => {
+  const scenes = ISLAND_SCENES.filter(scene => ISLANDS_IN_3D.has(scene.island)).map(japaneseIsland3D);
+  assert.deepEqual([...new Set(scenes.map(scene => scene.traveller))], ["rogue"]);
+  assert.equal(canBuild("rogue"), false);
 });
 
 test("every building fits on its ground, roof and all", () => {

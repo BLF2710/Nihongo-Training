@@ -5,6 +5,12 @@ export async function listCompletedLessonIds(userId: number): Promise<string[]> 
   return result.rows.map(row => row.lesson_id);
 }
 
+/** The courses (the start of a lesson id: "japanese", "english") the learner has finished a lesson in. */
+export async function listStartedCourses(userId: number): Promise<string[]> {
+  const result = await pool.query("SELECT DISTINCT split_part(lesson_id, '-', 1) AS course FROM lesson_progress WHERE user_id=$1", [userId]);
+  return result.rows.map((row: { course: string }) => row.course);
+}
+
 export async function isLessonCompleted(userId: number, lessonId: string): Promise<boolean> {
   const result = await pool.query("SELECT 1 FROM lesson_progress WHERE user_id=$1 AND lesson_id=$2", [userId, lessonId]);
   return Boolean(result.rowCount);

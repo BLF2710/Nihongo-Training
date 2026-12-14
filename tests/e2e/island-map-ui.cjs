@@ -9,7 +9,7 @@ const [base, shots] = process.argv.slice(2);
 
 const lesson = (slug, completed) => ({ id: slug, slug, title: `Lesson ${slug}`, description: "", isPlaceholder: false, allowed: true, reasons: [], completed });
 const unit = (number, done, total = 4) => ({
-  id: `japanese-n5-unit-${number}`, number, title: `Unit ${number}`, description: "", requiredLevel: 1, allowed: true, reasons: [],
+  id: `japanese-n5-unit-${number}`, number, title: `Unit ${number}`, description: "", allowed: true, reasons: [],
   completedLessons: done, totalLessons: total, allLessonsCompleted: done === total, assessmentUnlocked: done === total, assessmentPassed: done === total,
   completed: done === total, bestScore: null, bestCorrect: null, questionCount: 0, passPercent: null,
   lessons: Array.from({ length: total }, (_, index) => lesson(`n5-${number}-${index + 1}`, index < done)),

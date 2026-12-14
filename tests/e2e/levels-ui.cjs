@@ -9,7 +9,7 @@ const [base, shots] = process.argv.slice(2);
   try {
     const context = await browser.newContext({ viewport: { width: 1366, height: 900 } });
     await context.addInitScript(t => { localStorage.setItem('token', t); localStorage.setItem('app_language', 'japanese'); }, `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base64url')}.x`);
-    const unit = (level, n, allowed = true) => ({ id: `japanese-${level}-unit-${n}`, number: n, title: `${level.toUpperCase()} title ${n}`, description: '', requiredLevel: 1, allowed, reasons: allowed ? [] : ['Complete Unit 1 first'], completedLessons: 0, totalLessons: 6, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 15, passPercent: 80, lessons: [] });
+    const unit = (level, n, allowed = true) => ({ id: `japanese-${level}-unit-${n}`, number: n, title: `${level.toUpperCase()} title ${n}`, description: '', allowed, reasons: allowed ? [] : ['Complete Unit 1 first'], completedLessons: 0, totalLessons: 6, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 15, passPercent: 80, lessons: [] });
     const units = [...[1, 2, 3, 4, 5, 6, 7, 8, 9].map(n => unit('n5', n)), unit('n4', 1), unit('n4', 2, false)];
     await context.route('http://localhost:5000/api/**', route => { const p = new URL(route.request().url()).pathname.replace('/api', '');
       const json = data => route.fulfill({ json: data });

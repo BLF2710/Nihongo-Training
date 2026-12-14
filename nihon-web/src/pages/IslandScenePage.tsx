@@ -6,7 +6,7 @@ import { TouchControls } from "../components/errands/TouchControls";
 import { VillageScene } from "../components/errands/VillageScene";
 import { IslandScene3D } from "../components/world3d/IslandScene3D";
 import { ResidentSaying } from "../components/world3d/ResidentSaying";
-import { JapaneseModelMaker } from "../components/world3d/japanese/japaneseModelMaker";
+import { japaneseSceneMaker } from "../components/world3d/japanese/japaneseSceneMaker";
 import { doorPrompt, villagerMarker, villagerPrompt } from "../components/world3d/scenePrompts";
 import { japaneseIsland3D } from "../lib/world/japaneseIsland3D";
 import { ISLAND_LIFE } from "../data/world/japaneseIslandLife";
@@ -129,7 +129,7 @@ type Island3DProps = {
 function Island3D({ scene, position, facing, isWalking, isRunning, door, challenger, talker, markedIds, onAct, children }: Island3DProps) {
   const look = useTravellerLook();
   const island = useMemo(() => ({ ...japaneseIsland3D(scene), ...ISLAND_LIFE[scene.island] }), [scene]);
-  const maker = useMemo(() => new JapaneseModelMaker(look), [look]);
+  const maker = useMemo(() => japaneseSceneMaker(look), [look]);
   const sceneKey = `island:${scene.island}:${JSON.stringify(look)}`;
   const prompt = useMemo(() => door ? doorPrompt(door)
     : challenger ? villagerPrompt(challenger.tile, FIGHT, `Challenge ${challenger.name}`)

@@ -3,7 +3,7 @@
 import { useMemo } from "react";
 import type { ReactNode } from "react";
 import { IslandScene3D } from "../world3d/IslandScene3D";
-import { JapaneseModelMaker } from "../world3d/japanese/japaneseModelMaker";
+import { japaneseSceneMaker } from "../world3d/japanese/japaneseSceneMaker";
 import { doorPrompt } from "../world3d/scenePrompts";
 import type { Direction, Vector } from "../../lib/errands/movement";
 import { useTravellerLook } from "../../lib/useTravellerLook";
@@ -20,7 +20,7 @@ type WildPath3DProps = {
 
 export function WildPath3D({ route, position, facing, isWalking, isRunning, exit, onAct, children }: WildPath3DProps) {
   const look = useTravellerLook();
-  const maker = useMemo(() => new JapaneseModelMaker(look), [look]);
+  const maker = useMemo(() => japaneseSceneMaker(look), [look]);
   const island = useMemo(() => wildRoute3D(route), [route]);
   const sceneKey = `wilds:${route.id}:${JSON.stringify(look)}`;
   const prompt = useMemo(() => exit ? doorPrompt({ id: exit.island, tile: exit.tile, href: "", label: exit.label, action: GO }) : null, [exit]);

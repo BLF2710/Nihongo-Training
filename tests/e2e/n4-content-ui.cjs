@@ -15,7 +15,7 @@ const catalog = read("shared/kanji.json");
 const LEFTOVER = /\{[ぁ-ゖァ-ヺー-]*\}|<\/?ruby|<\/?rt|undefined|NaN/;
 
 const courseUnit = unit => ({
-  id: unit.id, number: unit.number, title: unit.title, description: unit.description, requiredLevel: 1, allowed: true, reasons: [],
+  id: unit.id, number: unit.number, title: unit.title, description: unit.description, allowed: true, reasons: [],
   completedLessons: 6, totalLessons: 6, allLessonsCompleted: true, assessmentUnlocked: true, assessmentPassed: true, completed: true,
   bestScore: 100, bestCorrect: 15, questionCount: 15, passPercent: 80,
   lessons: lessons.filter(lesson => lesson.unitId === unit.id).map(lesson => ({ id: lesson.id, slug: lesson.slug, title: lesson.title, description: "", isPlaceholder: false, allowed: true, reasons: [], completed: true })),

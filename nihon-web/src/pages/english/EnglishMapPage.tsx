@@ -13,6 +13,11 @@ import { useMapTimeOfDay } from "../../components/islandMap/useMapTimeOfDay";
 import { ENGLAND_VIEW, ENGLISH_PLACES } from "../../data/world/englishMap";
 import { ENGLISH_LEGENDS, LEGEND_LABELS } from "../../data/world/englishLegends";
 import type { EnglishLegend, EnglishLegendId } from "../../data/world/englishLegends";
+import { englishLegendRule, hiddenUntil, LEGEND_UNLOCK_LABELS } from "../../data/world/legendUnlocks";
+import { UndiscoveredLegend } from "../../components/islandMap/UndiscoveredLegend";
+import { UNLOCK_LABELS } from "../../lib/rewardUnlocks";
+import type { UnlockRule } from "../../lib/rewardUnlocks";
+import { useStanding } from "../../lib/useStanding";
 import { CrossingSlider } from "../../components/worldMap/LanguageCrossing";
 import { useArrivalClass, useSetSail } from "../../components/worldMap/useLanguageCrossing";
 import type { EnglishPlace, EnglishPlaceId } from "../../lib/englishMap";
@@ -48,6 +53,7 @@ const onStage = ({ x, y }: Point) => ({ left: `${(x / ENGLAND_VIEW.width) * 100}
 
 export default function EnglishMapPage() {
   const mapTime = useMapTimeOfDay();
+  const standing = useStanding();
   const seaRef = useRef<HTMLElement>(null);
   const buttonRefs = useRef(new Map<string, HTMLButtonElement>());
   const space = useElementSize(seaRef);
@@ -100,7 +106,7 @@ export default function EnglishMapPage() {
         <ul aria-label={LEGEND_LABELS.list}>
           {ENGLISH_LEGENDS.map(legend => {
             const chosen: Selection = { kind: "legend", id: legend.id };
-            return <li key={legend.id}><LegendButton legend={legend} isSelected={isSame(selection, chosen)} buttonRef={remember(chosen)} onChoose={() => toggle(chosen)} /></li>;
+            return <li key={legend.id}><LegendButton legend={legend} hiddenUntil={hiddenUntil(englishLegendRule(legend.id), standing)} isSelected={isSame(selection, chosen)} buttonRef={remember(chosen)} onChoose={() => toggle(chosen)} /></li>;
           })}
         </ul>
         <ul aria-label="Places">
@@ -119,12 +125,21 @@ export default function EnglishMapPage() {
   </div>;
 }
 
-type LegendButtonProps = { legend: EnglishLegend; isSelected: boolean; buttonRef: (element: HTMLButtonElement | null) => void; onChoose: () => void };
+type LegendButtonProps = { legend: EnglishLegend; hiddenUntil: UnlockRule | null; isSelected: boolean; buttonRef: (element: HTMLButtonElement | null) => void; onChoose: () => void };
 
-/** A legend or landmark drawn on the map, with a twinkle above it to say it can be opened; its name shows on hover. */
-function LegendButton({ legend, isSelected, buttonRef, onChoose }: LegendButtonProps) {
-  return <button type="button" ref={buttonRef} onClick={onChoose} aria-expanded={isSelected} aria-controls={LEGEND_CARD_ID} aria-label={legend.name}
-    className={`england-legend group absolute block rounded-lg ${focus}`}
+/** A legend or landmark drawn on the map, with a twinkle above it to say it can be opened; its name shows on hover.
+ *  One not found yet is a puff of mist that says, on hover or tap, what level brings it. */
+function LegendButton({ legend, hiddenUntil, isSelected, buttonRef, onChoose }: LegendButtonProps) {
+  const className = `england-legend group absolute block rounded-lg ${focus}`;
+  if (hiddenUntil) {
+    const requirement = UNLOCK_LABELS.requirement(hiddenUntil);
+    return <button type="button" ref={buttonRef} aria-label={`${LEGEND_UNLOCK_LABELS.hidden}. ${requirement}`} className={className}
+      style={{ ...onStage(legend.at), width: `${(legend.width / ENGLAND_VIEW.width) * 100}%`, height: `${(legend.height / ENGLAND_VIEW.height) * 100}%`, transform: "translate(-50%, -100%)" }}>
+      <UndiscoveredLegend />
+      <span aria-hidden="true" className={`pointer-events-none absolute left-1/2 top-full z-10 mt-1 hidden -translate-x-1/2 group-hover:block group-focus:block ${label}`}>{requirement}</span>
+    </button>;
+  }
+  return <button type="button" ref={buttonRef} onClick={onChoose} aria-expanded={isSelected} aria-controls={LEGEND_CARD_ID} aria-label={legend.name} className={className}
     style={{ ...onStage(legend.at), width: `${(legend.width / ENGLAND_VIEW.width) * 100}%`, height: `${(legend.height / ENGLAND_VIEW.height) * 100}%`, transform: "translate(-50%, -100%)" }}>
     <LegendDrawing legend={legend} />
     <svg aria-hidden="true" viewBox="-6 -6 12 12" className="england-twinkle absolute -top-3 left-1/2 w-3 -translate-x-1/2"><path d="M0,-6 L1.5,-1.5 L6,0 L1.5,1.5 L0,6 L-1.5,1.5 L-6,0 L-1.5,-1.5 Z" fill="var(--gold)" stroke="var(--ink)" strokeWidth="0.8" /></svg>

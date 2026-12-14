@@ -1,12 +1,11 @@
 // Makes the Japanese islands' models and people from the builders in this folder: buildings by their look, trees by
 // their kind, rocks and the summit, pieces (shrine, festival, garden) by theirs, the cast by who they are, and the
-// traveller as the learner dressed them, and the villagers as their jobs dress them.
+// villagers as their jobs dress them. The learner's traveller is the KayKit rogue (see world3d/dressedTraveller.ts).
 import type * as THREE from "three";
 import type { CharacterId } from "../../../lib/cast.ts";
-import type { TravellerLook } from "../../../lib/travellerLook.ts";
 import type { ModelPlacement } from "../../../lib/world/islandModels.ts";
 import { propModel } from "../../../lib/world/islandProps.ts";
-import { MOUNTAIN_MODEL, ROCK_MODEL, TRAVELLER_MODEL, buildingModel, castModel, snowy, treeModel } from "../../../lib/world/japaneseIsland3D.ts";
+import { MOUNTAIN_MODEL, ROCK_MODEL, buildingModel, castModel, snowy, treeModel } from "../../../lib/world/japaneseIsland3D.ts";
 import { mergedByMaterial } from "../mergeStatic.ts";
 import { standOnGround, castsShadows } from "../models.ts";
 import type { ModelMaker } from "../models.ts";
@@ -56,17 +55,11 @@ const PERSON_RIGS: ReadonlyMap<string, CastRig> = new Map([...CAST_RIGS].map(([c
 
 /** Whether a model (building, tree or person) can be built for the Japanese islands yet. */
 export function canBuild(model: string): boolean {
-  return STAND_BUILDERS.has(model) || PERSON_RIGS.has(model) || model === TRAVELLER_MODEL || villagerOf(model) !== null;
+  return STAND_BUILDERS.has(model) || PERSON_RIGS.has(model) || villagerOf(model) !== null;
 }
 
 export class JapaneseModelMaker implements ModelMaker {
   private readonly palette = new Palette();
-  private readonly look: TravellerLook;
-
-  /** `look` dresses the traveller. */
-  constructor(look: TravellerLook) {
-    this.look = look;
-  }
 
   standModel(placement: ModelPlacement): Promise<THREE.Object3D> {
     const build = STAND_BUILDERS.get(placement.model);
@@ -85,7 +78,6 @@ export class JapaneseModelMaker implements ModelMaker {
   }
 
   private rigOf(model: string): Rig | null {
-    if (model === TRAVELLER_MODEL) return travellerRig(this.palette, this.look);
     const villager = villagerOf(model);
     if (villager) {
       const rig = travellerRig(this.palette, villager.look);

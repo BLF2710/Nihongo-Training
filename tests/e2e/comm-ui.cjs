@@ -53,7 +53,7 @@ function fixture() {
   const browser = await chromium.launch({ headless: true, executablePath: process.env.BROWSER_EXECUTABLE });
   try {
     const { db, handle } = fixture();
-    const unit = (n, completedLessons, allowed = true) => ({ id: `japanese-n5-unit-${n}`, number: n, title: `Unit title ${n}`, description: '', requiredLevel: 1, allowed, reasons: allowed ? [] : [`Complete Unit ${n - 1} first`], completedLessons, totalLessons: 6, allLessonsCompleted: completedLessons === 6, assessmentUnlocked: completedLessons === 6, assessmentPassed: completedLessons === 6 && n < 2, completed: completedLessons === 6 && n < 2, bestScore: null, bestCorrect: null, questionCount: 15, passPercent: 80,
+    const unit = (n, completedLessons, allowed = true) => ({ id: `japanese-n5-unit-${n}`, number: n, title: `Unit title ${n}`, description: '', allowed, reasons: allowed ? [] : [`Complete Unit ${n - 1} first`], completedLessons, totalLessons: 6, allLessonsCompleted: completedLessons === 6, assessmentUnlocked: completedLessons === 6, assessmentPassed: completedLessons === 6 && n < 2, completed: completedLessons === 6 && n < 2, bestScore: null, bestCorrect: null, questionCount: 15, passPercent: 80,
       lessons: Array.from({ length: 6 }, (_, i) => ({ id: `japanese-n5-unit-${n}-l${i}`, slug: `n5-unit-${n}-l${i}`, title: `Lesson ${n}.${i + 1}`, description: '', isPlaceholder: false, allowed, reasons: [], completed: i < completedLessons })) });
     const units = [unit(1, 6), unit(2, 2), unit(3, 0, false)];
     const route = async (context, role) => {

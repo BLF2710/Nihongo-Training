@@ -11,7 +11,7 @@ const token = `test.${Buffer.from(JSON.stringify({ userId: 1 })).toString('base6
 // Finished lessons: every imported N5 lesson (their grammar examples hold the sentences), read from the course file.
 const course = JSON.parse(fs.readFileSync(path.join(__dirname, '../../shared/course/lessons.json'), 'utf8'));
 const N5_LESSON_IDS = (Array.isArray(course) ? course : course.lessons).filter(lesson => lesson.level === 'N5').map(lesson => lesson.id);
-const unitsWith = completedIds => ({ units: [{ id: 'japanese-n5-unit-4', number: 4, title: 'Unit', description: '', requiredLevel: 1, allowed: true, reasons: [], completedLessons: 0, totalLessons: completedIds.length, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 0, passPercent: null,
+const unitsWith = completedIds => ({ units: [{ id: 'japanese-n5-unit-4', number: 4, title: 'Unit', description: '', allowed: true, reasons: [], completedLessons: 0, totalLessons: completedIds.length, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 0, passPercent: null,
   lessons: completedIds.map(id => ({ id, slug: id, title: id, description: '', isPlaceholder: false, allowed: true, reasons: [], completed: true })) }] });
 
 (async () => {

@@ -14,6 +14,8 @@ const profileSchema = z.object({
   /** Days in a row with learning work, counting today or yesterday; 0 once a day is missed. */
   current_streak: numeric, longest_streak: maybe(numeric), active_today: maybe(z.boolean()), time_zone: maybe(z.string()),
   achievements_count: numeric,
+  /** The courses ("japanese", "english") the learner has finished a lesson in. */
+  started_courses: maybe(z.array(z.string())),
   achievements: z.array(z.object({ id: z.string(), title: z.string(), description: z.string(), icon: maybe(z.string()), earned_at: maybe(z.string()) })),
   xpProgress: z.object({ currentLevelXp: numeric, nextLevelXp: numeric, progressXp: numeric, progressPercent: numeric }),
   /** How this account can sign in. */

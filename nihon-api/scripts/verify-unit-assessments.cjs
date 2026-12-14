@@ -66,9 +66,10 @@ async function main() {
     assert.equal(assessment.questions.length, 15);
     assert.equal(new Set(assessment.questions.map(q => q.id)).size, 15);
     assessment.questions.forEach(q => { assert.equal(new Set(q.options).size, 4); assert.ok(Number.isInteger(q.correctIndex) && q.correctIndex >= 0 && q.correctIndex < 4); });
-    const fixture = { ...unit, id: 'test-dependent-unit', previousUnitId: unit.id, requiredLevel: 3 };
-    for (const [level, previous, expectedReasons] of [[1, false, 2], [3, false, 1], [1, true, 1], [3, true, 0]]) {
-      const access = getUnitAccess(fixture, level, new Set(previous ? [unit.id] : []));
+    // A unit waits only on the unit before it; XP and level never lock it.
+    const fixture = { ...unit, id: 'test-dependent-unit', previousUnitId: unit.id };
+    for (const [previous, expectedReasons] of [[false, 1], [true, 0]]) {
+      const access = getUnitAccess(fixture, new Set(previous ? [unit.id] : []));
       assert.equal(access.allowed, expectedReasons === 0); assert.equal(access.reasons.length, expectedReasons);
     }
     assert.equal(getUnitProgress(unit, new Set(unit.lessonIds.slice(0, 5)), new Set([assessment.id])).completed, false);
@@ -128,8 +129,7 @@ async function main() {
     assert.equal((await client.query("SELECT count(*) FROM xp_events WHERE user_id=1 AND source='assessment'")).rows[0].count, '1');
     const logged = Number((await client.query('SELECT COALESCE(SUM(amount), 0) AS xp FROM xp_events WHERE user_id=1')).rows[0].xp);
     assert.equal((await client.query('SELECT xp FROM user_gamification WHERE user_id=1')).rows[0].xp, 100 + logged);
-    // Imported units need no XP level (requiredLevel 1; the level rule itself is checked with a fixture above):
-    // completing Unit 1 is what opens Unit 2.
+    // Completing Unit 1 is what opens Unit 2, whatever the learner's XP.
     assert.equal((await request('/units')).data.units[1].allowed, true, 'Completing Unit 1 opens Unit 2');
     await client.query('UPDATE user_gamification SET xp=700 WHERE user_id=1');
     assert.equal((await request('/units')).data.units[2].allowed, false, 'Enough XP cannot bypass Unit 2');
@@ -144,9 +144,7 @@ async function main() {
     for (const current of UNITS.slice(1)) {
       assert.equal(current.lessonIds.length, 6);
       assert.ok(!current.isPlaceholder);
-      for (const [level, previous, allowed] of [[1, false, false], [11, false, false], [1, true, true], [11, true, true]]) {
-        assert.equal(getUnitAccess(current, level, new Set(previous ? [current.previousUnitId] : [])).allowed, allowed);
-      }
+      for (const previous of [false, true]) assert.equal(getUnitAccess(current, new Set(previous ? [current.previousUnitId] : [])).allowed, previous);
       const content = frontendLessons.filter(lesson => lesson.unitId === current.id);
       assert.equal(content.length, 6);
       assert.deepEqual(JSON.parse(JSON.stringify(content.map(l => l.id))), Array.from(current.lessonIds));

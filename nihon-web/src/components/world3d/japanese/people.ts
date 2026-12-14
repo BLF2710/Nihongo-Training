@@ -1,9 +1,9 @@
-// The islands' people, built in code in the chibi style of the English island's models: the learner's traveller,
-// dressed as they chose in the wardrobe, and the island cast. Each is a rig of a body and four limbs that swing as
-// they walk and run, and breathe as they stand.
+// The islands' people, built in code in the chibi style of the English island's models: the villagers in their
+// kimonos, and the island cast. Their hats and carried things also dress the learner's traveller (dressedTraveller.ts).
+// Each is a rig of a body and four limbs that swing as they walk and run, and breathe as they stand.
 import * as THREE from "three";
 import type { Direction, Vector } from "../../../lib/errands/movement.ts";
-import { ACCESSORIES, HAIR_COLOURS, OUTFITS, SASHES, SKIN_TONES } from "../../../lib/travellerLook.ts";
+import { ACCESSORIES, HAIR_COLOURS, HATS, OUTFITS, SASHES, SKIN_TONES } from "../../../lib/travellerLook.ts";
 import type { TravellerLook } from "../../../lib/travellerLook.ts";
 import type { Activity } from "../../../lib/world/townLife.ts";
 import { Turning, isMotion } from "../walkers.ts";
@@ -117,6 +117,17 @@ const STRAW = "#d9b56f";
 const HEADBAND = "#f4efe4";
 const LANTERN_PAPER = "#ffe2a0";
 const FAN = "#f3e2c0";
+const MASK = "#fbf8f2";
+const MASK_MARK = "#d64532";
+const SKEWER = "#c9a46a";
+/** Dango's three dumplings, top to bottom: pink, white, green — as on the 2D traveller. */
+const DANGO_COLOURS = ["#f2a7b8", "#fbf6ec", "#9cc56b"] as const;
+const BAMBOO = "#6f9a3c";
+const BAMBOO_LEAF = "#8dbb4f";
+/** The wish slips (tanzaku) tied to the bamboo. */
+const WISH_SLIPS = ["#f2c94c", "#d64532"] as const;
+/** Where the fox mask sits, pushed to the side of the head (a direction from the head's middle). */
+const MASK_DIRECTION = { x: 0.78, y: 0.32, z: 0.42 } as const;
 
 const EYE_SHINE = "#ffffff";
 /** Where on a head (as a direction from its middle) each eye sits, and the rosy cheeks below them. */
@@ -149,31 +160,113 @@ export function rosyCheeks(palette: Palette, y: number, radius: number): THREE.O
   });
 }
 
-/** What the traveller carries, by their look. */
-function carried(palette: Palette, accessory: keyof typeof ACCESSORIES, sash: string): { back: THREE.Object3D[]; hand: THREE.Object3D[] } {
-  if (accessory === "bundle") return { back: [sphere(palette.of(sash), 0.2, { y: 0.78, z: -0.27 })], hand: [] };
-  if (accessory === "fan") {
-    const fan = new THREE.Mesh(new THREE.CircleGeometry(0.17, 6, 0, Math.PI), palette.of(FAN));
-    fan.position.set(0, -0.42, 0.08);
-    fan.rotation.x = -Math.PI / 2.5;
-    return { back: [], hand: [fan] };
-  }
-  if (accessory === "lantern") {
-    const light = new THREE.MeshStandardMaterial({ color: LANTERN_PAPER, emissive: LANTERN_PAPER, emissiveIntensity: 0.7, flatShading: true });
-    return { back: [], hand: [post(light, 0.09, 0.2, { x: 0, z: 0.05, y: -0.62 })] };
-  }
-  return { back: [], hand: [] };
+/** What a traveller carries: things on their back (placed from between the shoulders) and in their hand (placed
+ *  from the hand), in tiles. Shared by every traveller model, so the wardrobe dresses each the same. */
+export type Carried = { back: THREE.Object3D[]; hand: THREE.Object3D[] };
+type CarriedBuilder = (palette: Palette, sash: string) => Carried;
+
+/** On this traveller, how far the hand hangs below the shoulder joint, and the back's middle above the ground. */
+const HAND_BELOW_SHOULDER = 0.42;
+const BACK_HEIGHT = 0.78;
+
+/** A thing held upright in the hand, leaning forward away from the arm. */
+function held(...parts: THREE.Object3D[]): THREE.Group {
+  const group = new THREE.Group().add(...parts);
+  group.position.set(0, -0.02, 0.07);
+  group.rotation.x = 0.2;
+  group.rotation.z = -0.15;
+  return group;
 }
 
-/** The learner's traveller, as dressed in the wardrobe: a kimono with its obi sash, hair, a hat or headband, and
- *  what they carry. About one and a half tiles tall, like the English island's people. */
+/** A skewer of three dumplings, as Momotarō shared. */
+function dango(palette: Palette): THREE.Object3D {
+  const balls = DANGO_COLOURS.map((colour, index) => sphere(palette.of(colour), 0.085, { y: 0.5 - index * 0.15 }));
+  return held(post(palette.of(SKEWER), 0.014, 0.66, { x: 0, z: 0, y: -0.06 }), ...balls);
+}
+
+/** A bamboo branch with wish slips tied to it, as at Tanabata. */
+function wishBamboo(palette: Palette): THREE.Object3D {
+  const leaves = [-1, 1].map(side => {
+    const leaf = sphere(palette.of(BAMBOO_LEAF), 0.14, { x: side * 0.1, y: 1.0 }, 0);
+    leaf.scale.set(1, 0.3, 0.45);
+    leaf.rotation.z = side * 0.5;
+    return leaf;
+  });
+  const slips = WISH_SLIPS.map((colour, index) => box(palette.of(colour), { width: 0.07, height: 0.18, depth: 0.015 }, { x: (index ? 1 : -1) * 0.07, y: 0.5 + index * 0.2 }));
+  return held(post(palette.of(BAMBOO), 0.022, 1.12, { x: 0, z: 0, y: -0.06 }), ...leaves, ...slips);
+}
+
+/** What the traveller carries, by their look: one builder for each choice, so a new choice can't go undrawn. */
+const CARRIED: Record<keyof typeof ACCESSORIES, CarriedBuilder> = {
+  bundle: (palette, sash) => ({ back: [sphere(palette.of(sash), 0.2, { z: -0.27 })], hand: [] }),
+  fan: palette => {
+    const fan = new THREE.Mesh(new THREE.CircleGeometry(0.17, 6, 0, Math.PI), palette.of(FAN));
+    fan.position.set(0, 0, 0.08);
+    fan.rotation.x = -Math.PI / 2.5;
+    return { back: [], hand: [fan] };
+  },
+  lantern: () => {
+    const light = new THREE.MeshStandardMaterial({ color: LANTERN_PAPER, emissive: LANTERN_PAPER, emissiveIntensity: 0.7, flatShading: true });
+    return { back: [], hand: [post(light, 0.09, 0.2, { x: 0, z: 0.05, y: -0.2 })] };
+  },
+  dango: palette => ({ back: [], hand: [dango(palette)] }),
+  tanzaku: palette => ({ back: [], hand: [wishBamboo(palette)] }),
+  none: () => ({ back: [], hand: [] }),
+};
+
+/** What a traveller carries, by their look. */
+export const carriedBy = (palette: Palette, look: TravellerLook): Carried => CARRIED[look.accessory](palette, SASHES[look.sash].colour);
+
+/** A white fox mask (kitsune) worn pushed to the side of the head: a face with two pointed ears and red marks. */
+function foxMask(palette: Palette, headRadius: number): THREE.Object3D {
+  const face = sphere(palette.of(MASK), 0.15, {}, 1);
+  face.scale.set(1, 0.95, 0.45);
+  const ears = [-1, 1].map(side => {
+    const ear = new THREE.Mesh(new THREE.ConeGeometry(0.05, 0.12, 4), palette.of(MASK));
+    ear.position.set(side * 0.08, 0.15, 0);
+    ear.rotation.z = -side * 0.25;
+    return ear;
+  });
+  const marks = [-1, 1].map(side => sphere(palette.of(MASK_MARK), 0.025, { x: side * 0.06, y: 0.04, z: 0.065 }, 0));
+  const mask = new THREE.Group().add(face, ...ears, ...marks);
+  const at = onHead(0, headRadius * 1.08, MASK_DIRECTION, 1);
+  mask.position.set(at.x, at.y, at.z);
+  mask.lookAt(at.x * 2, at.y * 2, at.z * 2);
+  return mask;
+}
+
+/** How headwear fits a head, in tiles from the head's middle: its size (with the hair, where a headband goes round),
+ *  and a straw hat's brim: how far it reaches out, how low it comes, and how tall its cone is, the head inside it. */
+export type HeadFit = { radius: number; brimRadius: number; brim: number; crown: number };
+
+/** The Japanese villagers' small round heads. */
+const ROUND_HEAD: HeadFit = { radius: 0.33, brimRadius: 0.44, brim: 0.27, crown: 0.24 };
+
+/** What a traveller wears on their head, by their look: one builder for each choice, placed from the head's middle. */
+const HEADWEAR: Record<keyof typeof HATS, (palette: Palette, head: HeadFit) => THREE.Object3D[]> = {
+  kasa: (palette, head) => [new THREE.Mesh(new THREE.ConeGeometry(head.brimRadius, head.crown, 12), palette.of(STRAW)).translateY(head.brim + head.crown / 2)],
+  hachimaki: (palette, head) => [new THREE.Mesh(new THREE.TorusGeometry(head.radius * 1.02, head.radius * 0.1, 4, 14).rotateX(Math.PI / 2), palette.of(HEADBAND)).translateY(head.radius * 0.3)],
+  kitsune: (palette, head) => [foxMask(palette, head.radius)],
+  none: () => [],
+};
+
+export const headwearOf = (palette: Palette, look: TravellerLook, head: HeadFit): THREE.Object3D[] => HEADWEAR[look.hat](palette, head);
+
+/** `parts` moved together by `offset`. */
+const placed = (parts: THREE.Object3D[], offset: { x?: number; y?: number; z?: number }): THREE.Object3D[] =>
+  parts.length ? [new THREE.Group().add(...parts).translateX(offset.x ?? 0).translateY(offset.y ?? 0).translateZ(offset.z ?? 0)] : [];
+
+/** A Japanese villager in a kimono with its obi sash, hair, a hat or headband, and what they carry, dressed from a
+ *  traveller look. About one and a half tiles tall, like the English island's people. */
 export function travellerRig(palette: Palette, look: TravellerLook): Rig {
   const kimono = palette.of(OUTFITS[look.outfit].colour);
   const skin = palette.of(SKIN_TONES[look.skin].colour);
   const hair = palette.of(HAIR_COLOURS[look.hair].colour);
   const sash = SASHES[look.sash].colour;
-  const { back, hand } = carried(palette, look.accessory, sash);
   const headY = 1.12, headRadius = 0.33;
+  const carried = carriedBy(palette, look);
+  const back = placed(carried.back, { y: BACK_HEIGHT });
+  const hand = placed(carried.hand, { y: -HAND_BELOW_SHOULDER });
 
   const robe = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.29, 0.56, 8), kimono);
   robe.position.y = 0.6;
@@ -183,11 +276,7 @@ export function travellerRig(palette: Palette, look: TravellerLook): Rig {
   scalp.rotation.x = -0.35;
   const backHair = new THREE.Mesh(new THREE.SphereGeometry(headRadius * 1.04, 18, 10, Math.PI, Math.PI, 0, Math.PI * 0.72), hair);
   backHair.position.set(0, headY, -0.01);
-  const hat = look.hat === "kasa"
-    ? [new THREE.Mesh(new THREE.ConeGeometry(0.44, 0.24, 10), palette.of(STRAW)).translateY(headY + headRadius + 0.06)]
-    : look.hat === "hachimaki"
-      ? [new THREE.Mesh(new THREE.TorusGeometry(headRadius * 1.02, 0.035, 4, 12).rotateX(Math.PI / 2), palette.of(HEADBAND)).translateY(headY + 0.1)]
-      : [];
+  const hat = placed(headwearOf(palette, look, ROUND_HEAD), { y: headY });
   const body = new THREE.Group().add(
     robe,
     post(palette.of(sash), 0.25, 0.1, { x: 0, z: 0, y: 0.6 }),

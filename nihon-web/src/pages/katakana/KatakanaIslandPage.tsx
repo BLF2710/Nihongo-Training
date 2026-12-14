@@ -7,7 +7,6 @@ import { GltfModelMaker } from "../../components/world3d/models";
 import { useArrivalClass, useSetSail } from "../../components/worldMap/useLanguageCrossing";
 import { CrossingSlider } from "../../components/worldMap/LanguageCrossing";
 import { KATAKANA_ISLAND } from "../../data/world/katakanaIsland";
-import { DEFAULT_TRAVELLER_LOOK } from "../../lib/travellerLook";
 import "../../components/islandMap/IslandMap.css";
 
 // The Katakana island, in the strait between the English Isle and the Japanese islands, where learners of either
@@ -19,7 +18,7 @@ const ISLAND_LANGUAGES = { localName: "ja", words: "ja", meaning: "en" };
 
 export default function KatakanaIslandPage() {
   // The island's villagers are dressed by their jobs; the traveller is a glTF person, so the look is never used.
-  const maker = useMemo(() => new MixedModelMaker(new JapaneseModelMaker(DEFAULT_TRAVELLER_LOOK), new GltfModelMaker(), canBuild), []);
+  const maker = useMemo(() => new MixedModelMaker(new JapaneseModelMaker(), new GltfModelMaker(), canBuild), []);
   const { bound, sail } = useSetSail("katakana");
   const arrivalClass = useArrivalClass("katakana");
   return <div className="flex h-dvh flex-col bg-gray-50 text-gray-900"><Navbar />

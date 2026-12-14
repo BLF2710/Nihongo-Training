@@ -21,8 +21,8 @@ import { exitHref } from "./routes.ts";
 import type { Heading, Mountainside, Travel, WildRoute } from "./routes.ts";
 import { liesUnderSnow } from "./wintrySide.ts";
 
-/** The learner's own traveller, made from the look they chose in the wardrobe. */
-export const TRAVELLER_MODEL = "traveller";
+/** The learner's traveller: the KayKit rogue, as on every island, dressed by world3d/dressedTraveller.ts. */
+export const TRAVELLER_MODEL = "rogue";
 /** A boulder, on each rock tile. */
 export const ROCK_MODEL = "scenery:rock";
 /** The snowy summit rising behind Fuji. */

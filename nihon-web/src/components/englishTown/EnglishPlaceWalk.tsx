@@ -8,6 +8,7 @@ import { useNavigate } from "react-router-dom";
 import { TouchControls } from "../errands/TouchControls";
 import { IslandScene3D } from "../world3d/IslandScene3D";
 import { ResidentSaying } from "../world3d/ResidentSaying";
+import { DressedTravellerMaker } from "../world3d/dressedTraveller";
 import { GltfModelMaker } from "../world3d/models";
 import type { ModelMaker } from "../world3d/models";
 import { doorPrompt, villagerMarker, villagerPrompt } from "../world3d/scenePrompts";
@@ -20,6 +21,7 @@ import { talkersOf } from "../../lib/world/townLife";
 import { ARRIVED_BY_BOAT } from "../../lib/world/languageCrossing";
 import { useArrival } from "../../lib/world/useArrival";
 import { useResidentTalk } from "../../lib/world/useResidentTalk";
+import { useTravellerLook } from "../../lib/useTravellerLook";
 
 const TALK = "Talk";
 const NO_ONE: readonly TownsfolkId[] = [];
@@ -69,7 +71,10 @@ export function EnglishPlaceWalk({ place, sceneKey, rememberKey, talkingTo = nul
   const act = useMemo(() => door ? () => navigate(door.href) : townspersonId && onTalk ? () => onTalk(townspersonId) : talker ? toggle : null,
     [door, townspersonId, onTalk, navigate, talker, toggle]);
   useActionKey(act);
-  const maker = useMemo(() => givenMaker ?? new GltfModelMaker(), [givenMaker]);
+  // The traveller is dressed as the learner chose in the wardrobe; a changed look builds the scene again.
+  const look = useTravellerLook();
+  const maker = useMemo(() => new DressedTravellerMaker(givenMaker ?? new GltfModelMaker(), place.scene.traveller, look), [givenMaker, place, look]);
+  const dressedSceneKey = `${sceneKey}:${JSON.stringify(look)}`;
   const prompt = useMemo(() => {
     if (door) return doorPrompt(door);
     const townsperson = place.townsfolk.find(({ id }) => id === townspersonId);
@@ -81,7 +86,7 @@ export function EnglishPlaceWalk({ place, sceneKey, rememberKey, talkingTo = nul
     [place, markedIds, townspersonId]);
   const canTalk = people.length > 0;
 
-  return <IslandScene3D sceneKey={sceneKey} island={place.scene} maker={maker} litLanterns={litLanterns} position={walker.position} facing={walker.facing}
+  return <IslandScene3D sceneKey={dressedSceneKey} island={place.scene} maker={maker} litLanterns={litLanterns} position={walker.position} facing={walker.facing}
     isWalking={isHolding && isWalking} isRunning={isRunning} prompt={prompt} onPrompt={() => act?.()} markers={markers}>
     <div className="pointer-events-none absolute inset-x-2 top-2 z-[900] flex items-start justify-between gap-2 sm:inset-x-4 sm:top-4">
       <div>{corner}</div>

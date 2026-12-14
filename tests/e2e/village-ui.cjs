@@ -13,7 +13,7 @@ const PLACE_KEY = 'village-square:place';
 const NEXT_TO = { zen: { x: 5.5, y: 4.6 }, hato: { x: 34.5, y: 12.4 }, hakase: { x: 31.5, y: 5.6 }, home: { x: 22.5, y: 15.4 } };
 
 const lesson = (slug, title, completed) => ({ id: slug, slug, title, description: '', isPlaceholder: false, allowed: true, reasons: [], completed });
-const units = { units: [{ id: 'japanese-n5-unit-3', number: 3, title: 'Shopping', description: '', requiredLevel: 1, allowed: true, reasons: [], completedLessons: 1, totalLessons: 2, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 0, passPercent: null,
+const units = { units: [{ id: 'japanese-n5-unit-3', number: 3, title: 'Shopping', description: '', allowed: true, reasons: [], completedLessons: 1, totalLessons: 2, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 0, passPercent: null,
   lessons: [lesson('japanese-n5-unit-3-lesson-1', 'Numbers', true), lesson('japanese-n5-unit-3-lesson-2', 'At the shop', false)] }] };
 const gamification = (earned) => ({ xp: 300, level: { level: 3, currentLevelXp: 250, nextLevelXp: 400, progressXp: 50, progressPercent: 33 }, rank: 'Bronze', nextRank: null, ranks: [],
   streak: { current: 6, longest: 9 }, today: { date: '2026-11-04', xp: 0, activities: [

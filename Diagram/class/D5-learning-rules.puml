@@ -2,7 +2,8 @@
 ' Source: nihon-api/src services/question-types.ts, services/question-bank.service.ts, services/unit-review.service.ts,
 ' learning/srsScheduler.ts, learning/fsrs.ts, learning/srsAlgorithms.ts, services/srs.service.ts, gamification/xpRules.ts, gamification/achievementRules.ts,
 ' services/xp.service.ts, services/gamification.service.ts, services/notification.service.ts, time/clock.ts,
-' events/eventChannel.ts, events/lessonCompleted.ts, services/lesson-completion.service.ts
+' events/eventChannel.ts, events/lessonCompleted.ts, services/lesson-completion.service.ts;
+' nihon-web/src lib/reviewSession.ts, pages/UnitReviewPage.tsx
 '
 ' Design patterns:
 '   - Strategy + registry (open/closed): each question type is one object with parse / present / grade / describe,
@@ -20,6 +21,9 @@
 '     with no database, so they are unit-tested directly
 '   - Rules as data: XP amounts and daily caps, and achievement goals, are tables in code
 '   - Facade: rewardActivity() is one call for "this activity happened": XP, level, rank, achievements, notifications
+'   - Builder (web): ReviewSessionBuilder assembles a unit review from optional parts (bank questions from
+'     UnitReviewService, listening and speaking only where the device supports them, a size), then build() returns
+'     the round and its reserve questions
 @startuml D5 Learning rules
 title D5. Design classes: question types, spaced repetition and rewards
 skinparam classAttributeIconSize 0
@@ -218,6 +222,38 @@ package "Domain events" {
   EventChannel ..> LessonCompleted : publishes
   EventChannel ..> LessonCompletedOutcome : collects
 }
+
+package "Unit review round (web app)" {
+  class ReviewSessionBuilder <<builder>> {
+    - unit : SkillUnit
+    - bankQuestions : PresentedQuestion [0..*]
+    - listening : Boolean = false
+    - speaking : Boolean = false
+    - size : Integer = 12
+    + withBankQuestions(questions : PresentedQuestion [0..*]) : ReviewSessionBuilder
+    + withListening() : ReviewSessionBuilder
+    + withSpeaking() : ReviewSessionBuilder
+    + ofSize(size : Integer) : ReviewSessionBuilder
+    + build(random [0..1]) : ReviewRound
+  }
+  class ReviewRound <<product>> {
+    + items : ReviewItem [0..*]
+    + reserve : ReviewItem [0..*]
+  }
+  class ReviewItem <<union>> {
+    { kind = "bank", question : PresentedQuestion }
+    { kind = "vocabulary" | "listening", exercise : ListeningExercise }
+    { kind = "speaking", exercise : SpeakingExercise }
+  }
+  class UnitReviewPage <<page>> {
+    - start() : Promise<void>
+  }
+  UnitReviewPage ..> ReviewSessionBuilder : new, with…(), build()
+  ReviewSessionBuilder ..> ReviewRound : builds
+  ReviewRound *-- "0..*" ReviewItem
+  note bottom of UnitReviewPage : withListening() only if the browser can speak Japanese,\nwithSpeaking() only if it can recognise speech,\nofSize(20) for a cumulative level review
+}
+UnitReviewPage ..> UnitReviewService : GET review questions (HTTP)
 
 class LessonCompletionService <<service>> {
   + completeLesson(userId, lesson, submission) : Promise<{ completion, challenge, reward }>

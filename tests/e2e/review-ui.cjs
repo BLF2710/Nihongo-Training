@@ -30,7 +30,7 @@ const present = ({ key, explanation, ...question }) => question;
     }, [token, process.argv[4] === 'admin-only' ? 'admin' : 'learner']);
     const page = await context.newPage(); const errors = [], checks = [], adminWrites = [];
     page.on('pageerror', e => errors.push(e.message)); page.on('dialog', d => d.accept());
-    const unit = (number, allowed) => ({ id: `japanese-n5-unit-${number}`, number, title: `Unit title ${number}`, description: '', requiredLevel: 1, allowed, reasons: allowed ? [] : ['Complete Unit 1 first'], completedLessons: 0, totalLessons: 6, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 15, passPercent: 80, lessons: [] });
+    const unit = (number, allowed) => ({ id: `japanese-n5-unit-${number}`, number, title: `Unit title ${number}`, description: '', allowed, reasons: allowed ? [] : ['Complete Unit 1 first'], completedLessons: 0, totalLessons: 6, allLessonsCompleted: false, assessmentUnlocked: false, assessmentPassed: false, completed: false, bestScore: null, bestCorrect: null, questionCount: 15, passPercent: 80, lessons: [] });
     let bank = [
       { id: 1, unitId: U1, type: 'multiple_choice', content: { prompt: 'Stored prompt one', options: ['a', 'b'], correctIndex: 1 }, enabled: true, createdAt: '2026-10-01T00:00:00Z', updatedAt: '2026-10-01T00:00:00Z' },
       { id: 2, unitId: U1, type: 'word_scramble', content: { answer: 'ともだち', hint: 'friend' }, enabled: false, createdAt: '2026-10-01T00:00:00Z', updatedAt: '2026-10-01T00:00:00Z' },

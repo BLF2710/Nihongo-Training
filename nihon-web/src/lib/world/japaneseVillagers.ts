@@ -7,7 +7,7 @@ export type VillagerTool = typeof VILLAGER_TOOLS[number];
 
 export type Villager = { look: TravellerLook; tool: VillagerTool };
 
-const plain = { accessory: "none", cheeks: "plain" } as const;
+const plain = { clothes: "kimono", accessory: "none", cheeks: "plain" } as const;
 
 export const VILLAGERS = {
   "shrine-keeper": { look: { ...plain, outfit: "vermilion", sash: "white", skin: "light", hair: "silver", hat: "none" }, tool: "broom" },

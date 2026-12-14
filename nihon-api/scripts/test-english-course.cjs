@@ -11,7 +11,6 @@ const { courseLevelOf } = require("../src/learning/courseLevel");
 
 const englishUnits = UNITS.filter(unit => unit.id.startsWith("english-"));
 const NO_UNITS_DONE = new Set();
-const FIRST_LEVEL = 1;
 
 test("the live English units are served, A2 Unit 1 first", () => {
   assert.ok(englishUnits.length > 0);
@@ -21,7 +20,7 @@ test("the live English units are served, A2 Unit 1 first", () => {
 test("English A2 Unit 1 is open from the start: it waits on no Japanese unit", () => {
   const [first] = englishUnits;
   assert.equal(first.previousUnitId, undefined);
-  assert.deepEqual(getUnitAccess(first, FIRST_LEVEL, NO_UNITS_DONE), { allowed: true, reasons: [] });
+  assert.deepEqual(getUnitAccess(first, NO_UNITS_DONE), { allowed: true, reasons: [] });
 });
 
 // A level unit, or a track unit ("english-it-unit-2"), belongs to the chain of its level or track.

@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { DEFAULT_TRAVELLER_LOOK, LOOK_PARTS, lookColours, parseTravellerLook, withPart } from "../src/lib/travellerLook.ts";
 
-const CHOSEN = { outfit: "plum", sash: "teal", skin: "deep", hair: "silver", hat: "hachimaki", accessory: "lantern", cheeks: "rosy" };
+const CHOSEN = { clothes: "kimono", outfit: "plum", sash: "teal", skin: "deep", hair: "silver", hat: "hachimaki", accessory: "lantern", cheeks: "rosy" };
 
 test("a saved look with every part one of its choices is read as it is", () => {
   assert.deepEqual(parseTravellerLook(CHOSEN), CHOSEN);
@@ -22,7 +22,7 @@ test("a choice named like an object's built-in property is not a choice", () => 
 
 test("changing one part keeps the rest, and leaves the look it came from as it was", () => {
   const before = { ...DEFAULT_TRAVELLER_LOOK };
-  assert.deepEqual(withPart(DEFAULT_TRAVELLER_LOOK, "hat", "none"), { ...before, hat: "none" });
+  assert.deepEqual(withPart(DEFAULT_TRAVELLER_LOOK, "hat", "kasa"), { ...before, hat: "kasa" });
   assert.deepEqual(DEFAULT_TRAVELLER_LOOK, before);
 });
 

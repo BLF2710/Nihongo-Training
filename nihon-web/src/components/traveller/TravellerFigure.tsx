@@ -11,6 +11,8 @@ const STRAW_DARK = "#b9995c";
 const WOOD = "#8a6a4a";
 const BLUSH = "#f08a8a";
 const LANTERN_RED = "#d2492f";
+const BAMBOO = "#5e8f3c";
+const BAMBOO_LEAF = "#7fb25a";
 
 type Colours = ReturnType<typeof lookColours>;
 
@@ -44,7 +46,27 @@ const LANTERN: Carried = {
   </g>,
 };
 
-const CARRIED: Record<TravellerLook["accessory"], Carried> = { bundle: BUNDLE, fan: FAN, lantern: LANTERN, none: {} };
+/** Three-colour dango (pink, white, green) on a skewer: the kibi-dango of Momotarō's journey. */
+const DANGO: Carried = {
+  front: <g>
+    <path d="M18.2,22.4 L22.6,13.6" stroke={WOOD} strokeWidth="0.6" strokeLinecap="round" />
+    {([["#f2a7b8", 21.7, 15.4], [PAPER, 20.9, 17.1], ["#9cc46a", 20.1, 18.8]] as const).map(([fill, cx, cy]) => <circle key={cx} cx={cx} cy={cy} r="1.15" fill={fill} {...ink} strokeWidth="0.5" />)}
+  </g>,
+};
+
+/** A bamboo branch hung with paper wishes (tanzaku), as at Tanabata. */
+const TANZAKU: Carried = {
+  front: <g>
+    <path d="M18.4,22.6 L21.8,8.8" stroke={BAMBOO} strokeWidth="0.9" strokeLinecap="round" />
+    <path d="M19.6,17.8 l0.5,0.1 M20.5,14.2 l0.5,0.1 M21.3,11 l0.5,0.1" stroke="var(--ink, #2e2a26)" strokeWidth="0.35" />
+    <path d="M21.4,10.4 Q23.6,9.4 24.4,10.6 Q22.8,11.2 21.4,10.4 Z M20.8,13 Q18.6,12 17.8,13.2 Q19.4,13.8 20.8,13 Z M21.8,8.8 Q22.6,7 24,7.2 Q23.2,8.6 21.8,8.8 Z" fill={BAMBOO_LEAF} {...ink} strokeWidth="0.4" />
+    <path d="M22.6,11.2 v3.2 M18.9,13.6 v2.8" stroke="var(--ink, #2e2a26)" strokeWidth="0.25" />
+    <rect x="22" y="14.2" width="1.2" height="2.8" fill={LANTERN_RED} {...ink} strokeWidth="0.35" />
+    <rect x="18.3" y="16.2" width="1.2" height="2.6" fill="#f1c84b" {...ink} strokeWidth="0.35" />
+  </g>,
+};
+
+const CARRIED: Record<TravellerLook["accessory"], Carried> = { bundle: BUNDLE, fan: FAN, lantern: LANTERN, dango: DANGO, tanzaku: TANZAKU, none: {} };
 
 function Hat({ hat, hair }: { hat: TravellerLook["hat"]; hair: string }) {
   if (hat === "kasa") return <g>
@@ -56,6 +78,15 @@ function Hat({ hat, hair }: { hat: TravellerLook["hat"]; hair: string }) {
     <path d="M7.6,8.6 Q12.4,7.2 17.6,8.8 L17.4,10.4 Q12.4,9 7.8,10.2 Z" fill={PAPER} {...ink} strokeWidth="0.6" />
     <circle cx="13.6" cy="8.9" r="0.42" fill={LANTERN_RED} />
     <path d="M7.8,9.4 Q5,9.2 3.4,11.4 M7.8,9.6 Q5.4,10.6 4.6,13" fill="none" stroke={PAPER} strokeWidth="1.1" strokeLinecap="round" />
+  </g>;
+  // A festival fox mask (kitsune men) pushed to the side of the head, tied on with a red cord.
+  if (hat === "kitsune") return <g>
+    <path d="M10.8,8.4 Q14.2,6.4 17.4,9.4" fill="none" stroke={LANTERN_RED} strokeWidth="0.6" strokeLinecap="round" />
+    <path d="M5.4,8.8 L5,4 L7.5,5.9 Q8.6,5.5 9.7,5.9 L11.9,4.2 L11.5,8.9 Q11.1,11.6 8.5,11.8 Q5.8,11.4 5.4,8.8 Z" fill={PAPER} {...ink} strokeWidth="0.6" />
+    <path d="M5.8,5.2 L6.1,7 L7.1,6.2 Z M11.3,5.4 L10.4,6.4 L11.1,7.2 Z" fill={LANTERN_RED} />
+    <path d="M6.6,8.4 q0.8,-0.7 1.6,0 M9.2,8.4 q0.8,-0.7 1.6,0" fill="none" stroke="var(--ink, #2e2a26)" strokeWidth="0.45" strokeLinecap="round" />
+    <path d="M6.4,9.6 q-0.6,0.5 -0.4,1.1 M11,9.6 q0.6,0.5 0.4,1.1" fill="none" stroke={LANTERN_RED} strokeWidth="0.4" strokeLinecap="round" />
+    <circle cx="8.5" cy="10.9" r="0.4" fill="var(--ink, #2e2a26)" />
   </g>;
   // No hat: a topknot.
   return <g><circle cx="10.6" cy="5.4" r="1.7" fill={hair} {...ink} strokeWidth="0.6" /><path d="M10.4,7 v0.8" stroke={LANTERN_RED} strokeWidth="0.8" /></g>;
