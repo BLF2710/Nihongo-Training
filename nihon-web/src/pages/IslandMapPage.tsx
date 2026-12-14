@@ -104,7 +104,7 @@ export default function IslandMapPage() {
     gamesPlayed: learning ? sessionsOf(learning.practice, GAME_KINDS) : null,
     cardsLearned: learning?.srs.learned ?? null,
     matureCards: learning?.srs.mature ?? null,
-    kanjiMastered: learning?.kanji.mastered ?? null,
+    kanjiMastered: learning?.kanji?.mastered ?? null,
     kanaMastered: kanaCharacters ? kanaCharacters.filter(character => character.status === "mastered").length : null,
   };
   const growthOf = (id: IslandId) => islandGrowth(id, growthFacts);

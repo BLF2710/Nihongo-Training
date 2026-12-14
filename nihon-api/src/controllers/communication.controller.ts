@@ -48,12 +48,12 @@ export const adminReplySupport = action(async (req, res) => res.status(201).json
 export const adminSetSupportStatus = action(async (req, res) => res.json(await support.setSupportStatus(getUserId(req), req.params.id, req.body?.status)),
   failed("adminSetSupportStatus", "Could not change the request status."));
 
-// ---- Study assistant
+// ---- Study assistant (`course`: japanese, the default, or english; each course has its own chats)
 
-export const getAssistant = action(async (req, res) => res.json(await assistant.getAssistant(getUserId(req), typeof req.query.conversation === "string" ? req.query.conversation : undefined)),
+export const getAssistant = action(async (req, res) => res.json(await assistant.getAssistant(getUserId(req), { conversationId: typeof req.query.conversation === "string" ? req.query.conversation : undefined, course: req.query.course })),
   failed("getAssistant", "Could not load the study assistant."));
-export const startAssistantChat = action(async (req, res) => res.status(201).json(await assistant.startAssistantConversation(getUserId(req))),
+export const startAssistantChat = action(async (req, res) => res.status(201).json(await assistant.startAssistantConversation(getUserId(req), req.body?.course)),
   failed("startAssistantChat", "Could not start a new chat."));
 export const askAssistant = action(async (req, res) => res.status(201).json(await assistant.askAssistant(getUserId(req), {
-  body: req.body?.body, conversationId: req.body?.conversationId, level: req.body?.level,
+  body: req.body?.body, conversationId: req.body?.conversationId, level: req.body?.level, course: req.body?.course,
 })), failed("askAssistant", "The study assistant could not answer. Please try again."));

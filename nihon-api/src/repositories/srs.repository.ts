@@ -129,12 +129,13 @@ export async function getCardCounts(userId: number, soonHours: number, course?: 
   };
 }
 
-/** Reviews per day for the last `days` days (learner's days), oldest first, with how many were remembered. */
-export async function listDailyReviews(userId: number, days: number): Promise<{ day: string; reviews: number; remembered: number }[]> {
+/** Reviews per day for the last `days` days (learner's days), oldest first, with how many were remembered; with a
+ *  course, only that course's cards. */
+export async function listDailyReviews(userId: number, days: number, course?: SrsCourse): Promise<{ day: string; reviews: number; remembered: number }[]> {
   const result = await pool.query(
     `SELECT to_char((reviewed_at AT TIME ZONE ${zone})::date, 'YYYY-MM-DD') AS day, COUNT(*)::int AS reviews,
             COUNT(*) FILTER (WHERE grade <> 'again')::int AS remembered
-       FROM srs_reviews WHERE user_id = $1 AND reviewed_at >= ${startOfToday} - make_interval(days => $2 - 1)
+       FROM srs_reviews WHERE user_id = $1 AND reviewed_at >= ${startOfToday} - make_interval(days => $2 - 1) ${courseFilter(course)}
       GROUP BY 1 ORDER BY 1`, [userId, days]);
   return result.rows;
 }

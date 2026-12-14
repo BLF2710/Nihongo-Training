@@ -1,4 +1,5 @@
 import api from "./axios";
+import type { CourseLanguage } from "../lib/courseLevel";
 import type { ReportSummary } from "./moderation";
 
 // Learner-to-learner messages, Help & support, and the study assistant all share this message shape.
@@ -43,11 +44,13 @@ export const fetchSupportRequest = async (id: number, signal?: AbortSignal) =>
 export const replyToSupport = async (id: number, body: string) =>
   (await api.post<ChatMessage>(`/support/${id}/messages`, { body })).data;
 
-export const fetchAssistant = async (conversationId?: number, signal?: AbortSignal) =>
-  (await api.get<AssistantState>("/assistant", { signal, params: conversationId ? { conversation: conversationId } : {} })).data;
-export const startAssistantChat = async () => (await api.post<{ conversationId: number }>("/assistant/conversations")).data;
-export const askAssistant = async (body: string, conversationId: number | null, level: string) =>
-  (await api.post<{ conversationId: number; messages: ChatMessage[] }>("/assistant/messages", { body, conversationId, level })).data;
+// Each course has its own study assistant chats.
+export const fetchAssistant = async (course: CourseLanguage, conversationId?: number, signal?: AbortSignal) =>
+  (await api.get<AssistantState>("/assistant", { signal, params: conversationId ? { course, conversation: conversationId } : { course } })).data;
+export const startAssistantChat = async (course: CourseLanguage) => (await api.post<{ conversationId: number }>("/assistant/conversations", { course })).data;
+export type AssistantQuestion = { body: string; conversationId: number | null; level: string; course: CourseLanguage };
+export const askAssistant = async (question: AssistantQuestion) =>
+  (await api.post<{ conversationId: number; messages: ChatMessage[] }>("/assistant/messages", question)).data;
 
 // Support inbox for administrators.
 export type StaffSupportSummary = Omit<SupportSummary, "unread"> & { unread: boolean; learner: { id: number; username: string; name: string } | null };

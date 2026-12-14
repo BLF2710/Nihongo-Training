@@ -38,7 +38,6 @@ export type FriendChallenge = {
   id: number; metric: ChallengeMetric; days: ChallengeDays; status: "pending" | "active" | "finished"; sentByMe: boolean; friend: Person;
   myScore: number; theirScore: number; createdAt: string; startsAt: string | null; endsAt: string | null; outcome: "won" | "lost" | "tied" | null;
 };
-export const CHALLENGE_METRIC_TEXT: Record<ChallengeMetric, string> = { xp: "Most XP", lessons: "Most lessons" };
 export const fetchChallenges = async (signal?: AbortSignal) => (await api.get<{ challenges: FriendChallenge[] }>("/friends/challenges", { signal })).data.challenges;
 export const createChallenge = async (username: string, metric: ChallengeMetric, days: ChallengeDays) =>
   (await api.post<{ id: number }>("/friends/challenges", { username, metric, days })).data;

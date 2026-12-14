@@ -6,6 +6,8 @@ export type ConversationKind = "direct" | "support" | "assistant";
 export type SenderRole = "learner" | "admin" | "assistant";
 export type ConversationRow = {
   id: number; kind: ConversationKind; subject: string; status: "open" | "closed"; created_by: number | null;
+  /** The course an assistant chat is about; null for direct and support conversations. */
+  course: string | null;
   created_at: Date; last_message_at: Date; staff_read_message_id: number | null;
 };
 export type MessageRow = { id: number; conversation_id: number; sender_id: number | null; sender_role: SenderRole; body: string; created_at: Date; sender_name: string | null };
@@ -33,10 +35,11 @@ export async function findPersonById(id: number): Promise<PersonRow | undefined>
 
 // ---- Conversations
 
-export async function createConversation(db: Queryable, conversation: { kind: ConversationKind; subject?: string; directKey?: string; createdBy: number; memberIds: number[] }): Promise<number> {
+/** `course`: the course an assistant chat is about. */
+export async function createConversation(db: Queryable, conversation: { kind: ConversationKind; subject?: string; directKey?: string; createdBy: number; memberIds: number[]; course?: string }): Promise<number> {
   const result = await db.query(
-    "INSERT INTO conversations (kind, subject, direct_key, created_by) VALUES ($1, $2, $3, $4) RETURNING id",
-    [conversation.kind, conversation.subject ?? "", conversation.directKey ?? null, conversation.createdBy]);
+    "INSERT INTO conversations (kind, subject, direct_key, created_by, course) VALUES ($1, $2, $3, $4, $5) RETURNING id",
+    [conversation.kind, conversation.subject ?? "", conversation.directKey ?? null, conversation.createdBy, conversation.course ?? null]);
   const id: number = result.rows[0].id;
   for (const userId of conversation.memberIds) {
     await db.query("INSERT INTO conversation_members (conversation_id, user_id) VALUES ($1, $2)", [id, userId]);
@@ -63,7 +66,8 @@ export async function findConversation(conversationId: number, kind: Conversatio
 }
 
 /** A member's conversations of one kind, newest first, with the last message and the member's unread count. */
-export async function listMemberConversations(userId: number, kind: ConversationKind) {
+/** `course`: only the assistant chats about that course. */
+export async function listMemberConversations(userId: number, kind: ConversationKind, course?: string) {
   const result = await pool.query(
     `SELECT c.id, c.kind, c.subject, c.status, c.created_at, c.last_message_at,
             last.body AS last_body, last.sender_role AS last_sender_role, last.sender_id AS last_sender_id,
@@ -76,9 +80,9 @@ export async function listMemberConversations(userId: number, kind: Conversation
        LEFT JOIN conversation_members om ON om.conversation_id = c.id AND om.user_id <> $1 AND c.kind = 'direct'
        LEFT JOIN users other ON other.id = om.user_id
        LEFT JOIN user_profiles op ON op.user_id = other.id
-      WHERE c.kind = $2
+      WHERE c.kind = $2 AND ($3::varchar IS NULL OR c.course = $3)
       ORDER BY c.last_message_at DESC, c.id DESC
-      LIMIT 100`, [userId, kind]);
+      LIMIT 100`, [userId, kind, course ?? null]);
   return result.rows;
 }
 
@@ -100,10 +104,11 @@ export async function setSubject(db: Queryable, conversationId: number, subject:
   await db.query("UPDATE conversations SET subject = $2 WHERE id = $1", [conversationId, subject]);
 }
 
-export async function latestConversationId(userId: number, kind: ConversationKind): Promise<number | undefined> {
+export async function latestConversationId(userId: number, kind: ConversationKind, course?: string): Promise<number | undefined> {
   const result = await pool.query(
     `SELECT c.id FROM conversations c JOIN conversation_members cm ON cm.conversation_id = c.id
-      WHERE cm.user_id = $1 AND c.kind = $2 ORDER BY c.last_message_at DESC, c.id DESC LIMIT 1`, [userId, kind]);
+      WHERE cm.user_id = $1 AND c.kind = $2 AND ($3::varchar IS NULL OR c.course = $3)
+      ORDER BY c.last_message_at DESC, c.id DESC LIMIT 1`, [userId, kind, course ?? null]);
   return result.rows[0]?.id;
 }
 

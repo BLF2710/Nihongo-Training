@@ -106,6 +106,15 @@ const tail = String.raw`    const L = 'learner'; // username learner_x1 is "Ana"
     assert.equal((await get('/assistant?conversation=' + chat, 'ben')).status, 404);
     assert.equal((await post('/assistant/messages', { body: 'x'.repeat(1001) }, 'cat')).status, 400);
     const fresh = await post('/assistant/conversations', {}, 'cat'); assert.equal(fresh.status, 201); assert.notEqual(fresh.data.conversationId, chat);
+    // Each course has its own chats: the English side starts empty, searches the English lessons and never shows Japanese chats.
+    assert.equal((await get('/assistant?course=english', 'cat')).data.conversationId, null);
+    const englishAsk = await post('/assistant/messages', { body: 'colleague', course: 'english', level: 'B1' }, 'cat'); assert.equal(englishAsk.status, 201);
+    assert.match(englishAsk.data.messages[1].body, /colleague \(noun\)[\s\S]*đồng nghiệp/);
+    const englishChats = (await get('/assistant?course=english', 'cat')).data;
+    assert.equal(englishChats.conversationId, englishAsk.data.conversationId); assert.deepEqual(englishChats.conversations.map(c => c.title), ['colleague']);
+    assert.ok(!(await get('/assistant', 'cat')).data.conversations.some(c => c.id === englishAsk.data.conversationId), 'the Japanese side lists only Japanese chats');
+    assert.equal((await post('/assistant/messages', { body: 'hi', conversationId: chat, course: 'english' }, 'cat')).status, 404, 'a Japanese chat is not continued as English');
+    assert.equal((await get('/assistant?course=french', 'cat')).status, 400);
     // ---- study assistant: Claude provider against the mock Messages API
     process.env.ASSISTANT_PROVIDER = 'claude';
     mock.reply = () => ({ json: { id: 'msg_1', type: 'message', role: 'assistant', model: 'claude-opus-5-5', stop_reason: 'end_turn', content: [{ type: 'text', text: '天気 (てんき, weather) is a noun.' }], usage: { input_tokens: 10, output_tokens: 10 } } });
@@ -117,6 +126,8 @@ const tail = String.raw`    const L = 'learner'; // username learner_x1 is "Ana"
     assert.match(req1.body.system, /studying level N4/); assert.match(req1.body.system, /Learner display name: cat_x1/);
     assert.deepEqual(req1.body.messages, [{ role: 'user', content: 'What does てんき mean?' }]);
     assert.equal(req1.body.thinking, undefined, 'thinking is left to the model default');
+    await post('/assistant/messages', { body: 'Present perfect or past simple?', course: 'english', level: 'B2' }, 'cat');
+    assert.match(mock.requests.at(-1).body.system, /British English[\s\S]*studying level B2/); assert.doesNotMatch(mock.requests.at(-1).body.system, /hiragana/);
     await post('/assistant/messages', { body: 'And あめ?', conversationId: ai1.data.conversationId }, 'cat');
     assert.deepEqual(mock.requests.at(-1).body.messages.map(m => m.role), ['user', 'assistant', 'user'], 'history goes with the question');
     // A refusal is answered kindly; an overloaded or rate-limited API stores nothing and says so.
@@ -130,7 +141,7 @@ const tail = String.raw`    const L = 'learner'; // username learner_x1 is "Ana"
     mock.reply = () => ({ status: 401, json: { type: 'error', error: { type: 'authentication_error', message: 'bad key' } } });
     assert.equal((await post('/assistant/messages', { body: 'hello' }, 'cat')).status, 503);
     assert.equal(Number((await client.query("SELECT COUNT(*) FROM messages")).rows[0].count), before, 'failed answers store nothing');
-    console.log('PASS: auth on every route; direct conversations by exact username only (one per pair, no admins, not yourself); send/unread/read; strangers refused; block both ways and unblock; suspended recipients; rate limit after ' + limited + ' messages; reports copied to support; support requests with staff inbox, unread, replies as "Lingora support", close and reopen-on-reply, learners refused from the inbox; admin switches for messages and assistant (support stays open); course helper answers from lessons and keeps chats private; Claude provider sends claude-opus-5-5 with default fallbacks, low effort, level-aware system prompt and history, handles refusal kindly, and turns 429/529/500/401 into 503 with nothing stored. Rolled back; ' + mock.requests.length + ' requests went to the local mock, none to the real API.');
+    console.log('PASS: study assistant chats and tutor per course; auth on every route; direct conversations by exact username only (one per pair, no admins, not yourself); send/unread/read; strangers refused; block both ways and unblock; suspended recipients; rate limit after ' + limited + ' messages; reports copied to support; support requests with staff inbox, unread, replies as "Lingora support", close and reopen-on-reply, learners refused from the inbox; admin switches for messages and assistant (support stays open); course helper answers from lessons and keeps chats private; Claude provider sends claude-opus-5-5 with default fallbacks, low effort, level-aware system prompt and history, handles refusal kindly, and turns 429/529/500/401 into 503 with nothing stored. Rolled back; ' + mock.requests.length + ' requests went to the local mock, none to the real API.');
   } finally { await queue.catch(() => {}); await client.query('ROLLBACK').catch(() => {}); client.release(); await new Promise(r => server ? server.close(r) : r()); await pool.end(); mockServer.close(); }
 })().catch(error => { console.error(String(error.stack || error).slice(0, 1500)); process.exitCode = 1; });
 `;

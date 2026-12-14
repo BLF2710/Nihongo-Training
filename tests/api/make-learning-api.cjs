@@ -185,10 +185,17 @@ const tail = String.raw`    const L = 'learner';
     assert.deepEqual(overview.mockExams.map(r => r.percent), [100, 42]);
     assert.deepEqual(overview.practice.map(p => [p.kind, p.sessions]), [['mock-exam', 2]]);
     assert.deepEqual(overview.speaking, []);
+    // Each course counts only its own lessons, reviews, unit tests and mock exams (English lessons were once counted as Japanese).
+    await complete(learnerId, ['english-a2-unit-1-lesson-1']);
+    assert.equal((await call('GET', '/statistics/overview', { as: L })).data.lessons.completed, 6);
+    const english = (await call('GET', '/statistics/overview?course=english', { as: L })).data;
+    assert.deepEqual([english.lessons.completed, english.lessons.weeks.at(-1).lessons, english.srs.total, english.srs.days.length, english.assessments.length, english.mockExams.length, english.kanji], [1, 1, 0, 0, 0, 0, null]);
+    assert.equal(english.studyTime.totalSeconds, overview.studyTime.totalSeconds);
+    assert.equal((await call('GET', '/statistics/overview?course=french', { as: L })).status, 400);
     const empty = (await call('GET', '/statistics/overview', { as: 'ben' })).data;
     assert.deepEqual([empty.lessons.completed, empty.srs.total, empty.mistakes.open, empty.mockExams.length, empty.studyTime.totalSeconds], [0, 0, 0, 0, 0]);
     assert.equal((await call('GET', '/statistics/overview')).status, 401);
-    console.log('PASS: spaced repetition (only completed-lesson words and catalog Kanji enrolled, invalid lists refused, 1/3-day intervals, not-due 409, relearning allowed, 5 new cards a day, due before new, streak counted); mistake notebook from reviews (cleared after 2 right in a row, reopened when wrong), practice and delete per learner, lesson challenges validated and de-duplicated, assessment answers hidden and unpractisable until passed; mock exams graded on the server with section minimums, saved with history, counted as practice, wrong answers noted; study time capped by elapsed time with the daily goal; statistics overview for active and new learners. Rolled back.');
+    console.log('PASS: statistics split by course; spaced repetition (only completed-lesson words and catalog Kanji enrolled, invalid lists refused, 1/3-day intervals, not-due 409, relearning allowed, 5 new cards a day, due before new, streak counted); mistake notebook from reviews (cleared after 2 right in a row, reopened when wrong), practice and delete per learner, lesson challenges validated and de-duplicated, assessment answers hidden and unpractisable until passed; mock exams graded on the server with section minimums, saved with history, counted as practice, wrong answers noted; study time capped by elapsed time with the daily goal; statistics overview for active and new learners. Rolled back.');
   } finally { await queue.catch(() => {}); await client.query('ROLLBACK').catch(() => {}); client.release(); await new Promise(r => server ? server.close(r) : r()); await pool.end(); }
 })().catch(error => { console.error(String(error.stack || error).slice(0, 1500)); process.exitCode = 1; });
 `;

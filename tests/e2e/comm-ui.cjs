@@ -32,6 +32,7 @@ function fixture() {
     if (p === '/support' && method === 'POST') { const c = { id: 9, subject: body.subject, status: 'open', unread: 0, messages: [msg(body.body, true)] }; db.support.push(c); return [201, { id: 9 }]; }
     if (support && p.startsWith('/support/') && method === 'GET') { support.unread = 0; return { id: support.id, subject: support.subject, status: support.status, messages: support.messages }; }
     if (support && p.startsWith('/support/') && p.endsWith('/messages')) { const m = msg(body.body, true); support.messages.push(m); support.status = 'open'; return [201, m]; }
+    if (p === '/assistant' && method === 'GET' && query.course === 'english') return { provider: { id: 'course-helper', label: 'Course helper (searches your lessons)', ai: false }, conversationId: null, messages: [], conversations: [] };
     if (p === '/assistant' && method === 'GET') return { provider: { id: 'course-helper', label: 'Course helper (searches your lessons)', ai: false }, conversationId: db.assistant.conversationId, messages: db.assistant.messages, conversations: db.assistant.conversationId ? [{ id: 50, title: 'weather', lastMessageAt: at() }] : [] };
     if (p === '/assistant/conversations') { db.assistant = { conversationId: 51, messages: [] }; return [201, { conversationId: 51 }]; }
     if (p === '/assistant/messages') {
@@ -91,7 +92,7 @@ function fixture() {
     // Asking from the dashboard opens the assistant and sends the question once, with the level.
     await page.getByPlaceholder('e.g. What does 思う mean?').fill('weather'); await page.getByRole('button', { name: 'Ask', exact: true }).click();
     await page.waitForURL(base + '/assistant'); await page.getByText('天気 (てんき), tenki: weather', { exact: false }).waitFor();
-    assert.deepEqual(db.asks, [{ body: 'weather', conversationId: null, level: 'N5' }]);
+    assert.deepEqual(db.asks, [{ body: 'weather', conversationId: null, level: 'N5', course: 'japanese' }]);
     await page.getByText('Course helper (searches your lessons)').first().waitFor();
 
     // ---- Study assistant
@@ -106,6 +107,23 @@ function fixture() {
     await page.waitForFunction(() => document.querySelector('main textarea')?.value === '');
     assert.equal(await box.inputValue(), '');
     await page.screenshot({ path: shots + '/assistant.png' });
+    // On the English course: Morwen, English questions, the English level, and its own (empty) chats.
+    // (Switched with the course menu: the start-up script sets Japanese on every page load.)
+    await page.evaluate(() => localStorage.setItem('course_level_english', 'B1'));
+    await page.getByRole('button', { name: 'Learning language: Japanese. Change' }).click();
+    await page.getByRole('list', { name: 'Learning language' }).getByRole('button', { name: /English/ }).click(); await page.waitForURL(base + '/');
+    await page.getByRole('button', { name: 'Study assistant' }).first().click();
+    await page.getByText('Welcome to my tower. What would you like to know about English?').waitFor();
+    await page.getByText('Ask about words, grammar and pronunciation at your level (B1).').waitFor();
+    await page.getByText('None yet. Your chats with Morwen are kept here.').waitFor();
+    assert.equal(await page.getByRole('button', { name: 'When do I use は and when が?' }).count(), 0);
+    await page.getByRole('button', { name: 'When do I use the present perfect?' }).click(); await page.getByText('Here is what I found', { exact: false }).first().waitFor();
+    assert.deepEqual(db.asks.at(-1), { body: 'When do I use the present perfect?', conversationId: null, level: 'B1', course: 'english' });
+    await page.screenshot({ path: shots + '/assistant-english.png' });
+    // Messages on the English side: the English isle's cards, not the Japanese harbour's board.
+    await page.getByRole('button', { name: /^Messages/ }).first().click(); await page.locator('.medieval-sheets').waitFor();
+    assert.equal(await page.locator('.notice-board').count(), 0);
+    await page.screenshot({ path: shots + '/messages-english.png' });
 
     // ---- Messages
     await page.goto(base + '/messages'); await heading('Messages').waitFor();
@@ -157,6 +175,6 @@ function fixture() {
     await adminPage.getByRole('button', { name: 'Closed', exact: true }).click(); await adminPage.getByRole('button', { name: /Lesson will not open/ }).waitFor();
     await adminPage.screenshot({ path: shots + '/admin-support.png' });
     assert.deepEqual(adminErrors, []);
-    console.log('PASS: dashboard (greeting, next step, level ring, streak and level, path with states, plan of 4, unread badges, ask → assistant once with level); assistant (provider label, new chat, suggestion, failure keeps the draft, retry); messages (unread, open, Shift+Enter newline, Enter sends, report with reason, block/unblock, unknown username error, start by @username); support (unread, new request, thread with Lingora support); mobile list/thread and no overflow; admin inbox (unread, open, reply, close, filter); no page errors.');
+    console.log('PASS: dashboard (greeting, next step, level ring, streak and level, path with states, plan of 4, unread badges, ask → assistant once with level); assistant (its own tutor, questions and chats per course; English-side look for Messages; provider label, new chat, suggestion, failure keeps the draft, retry); messages (unread, open, Shift+Enter newline, Enter sends, report with reason, block/unblock, unknown username error, start by @username); support (unread, new request, thread with Lingora support); mobile list/thread and no overflow; admin inbox (unread, open, reply, close, filter); no page errors.');
   } finally { await browser.close(); }
 })().catch(e => { console.error(String(e.stack || e).slice(0, 1500)); process.exitCode = 1; });

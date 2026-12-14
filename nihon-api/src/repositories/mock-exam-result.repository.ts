@@ -27,6 +27,14 @@ export async function listMockResults(userId: number, limit: number, level?: str
   return result.rows.map(toResult);
 }
 
+/** Newest first, of the given course levels only. */
+export async function listMockResultsAt(userId: number, levels: readonly string[], limit: number): Promise<SavedMockResult[]> {
+  const result = await pool.query(
+    `SELECT ${COLUMNS} FROM mock_exam_results WHERE user_id = $1 AND course_level = ANY($2::varchar[])
+      ORDER BY created_at DESC, id DESC LIMIT $3`, [userId, levels, limit]);
+  return result.rows.map(toResult);
+}
+
 export async function countRecentMockResults(userId: number, seconds: number): Promise<number> {
   const result = await pool.query("SELECT COUNT(*)::int AS count FROM mock_exam_results WHERE user_id = $1 AND created_at > NOW() - make_interval(secs => $2)", [userId, seconds]);
   return result.rows[0].count;

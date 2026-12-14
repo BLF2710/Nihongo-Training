@@ -1,32 +1,37 @@
 import { pool } from "../config/db";
 import { ENGLISH_STAGE_PATTERN } from "../learning/englishStages";
+import type { SrsCourse as Course } from "./srs.repository";
 
 // A learner's weeks start on Monday in their own time zone.
 const zone = "COALESCE((SELECT time_zone FROM user_profiles WHERE user_id = $1), 'UTC')";
 const thisWeek = `date_trunc('week', NOW() AT TIME ZONE ${zone})::date`;
+/** English lessons and practice have ids and scopes starting `english-`; everything else is the Japanese course. The
+ *  queries compare `<column> LIKE 'english-%'` with this, passed as a parameter. */
+const isEnglish = (course: Course) => course === "english";
 
-/** Lessons completed per week for the last `weeks` weeks, oldest first, including empty weeks. */
-export async function listWeeklyLessons(userId: number, weeks: number): Promise<{ week: string; lessons: number; averageScore: number | null }[]> {
+/** The course's lessons completed per week for the last `weeks` weeks, oldest first, including empty weeks. */
+export async function listWeeklyLessons(userId: number, weeks: number, course: Course): Promise<{ week: string; lessons: number; averageScore: number | null }[]> {
   const result = await pool.query(
     `SELECT to_char(w.week, 'YYYY-MM-DD') AS week, COUNT(lp.lesson_id)::int AS lessons, ROUND(AVG(lp.challenge_score))::int AS average_score
        FROM generate_series(0, $2::int - 1) AS offsets(n)
        CROSS JOIN LATERAL (SELECT ${thisWeek} - offsets.n * 7 AS week) w
        LEFT JOIN lesson_progress lp ON lp.user_id = $1 AND date_trunc('week', lp.completed_at AT TIME ZONE ${zone})::date = w.week
-      GROUP BY w.week ORDER BY w.week`, [userId, weeks]);
+                                   AND (lp.lesson_id LIKE 'english-%') = $3
+      GROUP BY w.week ORDER BY w.week`, [userId, weeks, isEnglish(course)]);
   return result.rows.map(row => ({ week: row.week, lessons: row.lessons, averageScore: row.average_score }));
 }
 
-export async function countCompletedLessons(userId: number): Promise<number> {
-  const result = await pool.query("SELECT COUNT(*)::int AS count FROM lesson_progress WHERE user_id = $1", [userId]);
+export async function countCompletedLessons(userId: number, course: Course): Promise<number> {
+  const result = await pool.query("SELECT COUNT(*)::int AS count FROM lesson_progress WHERE user_id = $1 AND (lesson_id LIKE 'english-%') = $2", [userId, isEnglish(course)]);
   return result.rows[0].count;
 }
 
-/** The Japanese course's listening, speaking, reading, mock-exam and game sessions, per kind (English ones are
- *  summarized by `summarizeEnglishPractice`). */
-export async function summarizePracticeSessions(userId: number): Promise<{ kind: string; sessions: number; answered: number; correct: number }[]> {
+/** The course's listening, speaking, reading, review, mock-exam and game sessions, per kind (the English ones per level
+ *  too: `summarizeEnglishPractice`). */
+export async function summarizePracticeSessions(userId: number, course: Course): Promise<{ kind: string; sessions: number; answered: number; correct: number }[]> {
   const result = await pool.query(
     `SELECT kind, COUNT(*)::int AS sessions, SUM(answered)::int AS answered, SUM(correct)::int AS correct
-       FROM practice_sessions WHERE user_id = $1 AND scope NOT LIKE 'english-%' GROUP BY kind ORDER BY kind`, [userId]);
+       FROM practice_sessions WHERE user_id = $1 AND (scope LIKE 'english-%') = $2 GROUP BY kind ORDER BY kind`, [userId, isEnglish(course)]);
   return result.rows;
 }
 

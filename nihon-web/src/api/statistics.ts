@@ -1,6 +1,7 @@
 import { z } from "zod";
 import api from "./axios";
 import type { EnglishPracticeRow } from "../lib/englishStudy";
+import type { CourseLanguage } from "../lib/courseLevel";
 import type { CharacterStat } from "../lib/kanaReview";
 import { mistakeCountsSchema } from "./mistakes";
 import { savedMockResultSchema } from "./mockExams";
@@ -36,18 +37,20 @@ const learningOverviewSchema = z.object({
   studyTime: z.object({ days: z.array(z.object({ day: z.string(), seconds: numeric })), goalMinutes: numeric, totalSeconds: numeric, daysGoalMet: numeric }),
   lessons: z.object({ completed: numeric, weeks: z.array(z.object({ week: z.string(), lessons: numeric, averageScore: numeric.nullable() })) }),
   assessments: z.array(z.object({ unitId: z.string(), level: z.string(), number: numeric, title: z.string(), bestScore: numeric, isPassed: z.boolean() })),
-  kanji: z.object({ total: numeric, mastered: numeric, learning: numeric, untested: numeric }),
+  /** The Japanese course's Kanji; null for the English course. */
+  kanji: z.object({ total: numeric, mastered: numeric, learning: numeric, untested: numeric }).nullable(),
   srs: srsSummarySchema.extend({ days: z.array(z.object({ day: z.string(), reviews: numeric, remembered: numeric })) }),
   mistakes: mistakeCountsSchema,
   mockExams: z.array(savedMockResultSchema),
   practice: z.array(z.object({ kind: z.string(), sessions: numeric, answered: numeric, correct: numeric })),
   speaking: z.array(z.object({ level: z.string(), attempts: numeric, bestScore: numeric, tasksMet: numeric })),
 });
-/** Everything beyond Kana, from the server: study time, lessons, tests, Kanji, reviews, mistakes and practice. */
+/** Everything beyond Kana and the arcade for one course, from the server: study time (shared by both courses), lessons,
+ *  tests, Kanji, reviews, mistakes and practice. */
 export type LearningOverview = z.infer<typeof learningOverviewSchema>;
 
-export async function fetchLearningOverview(signal?: AbortSignal) {
-  const endpoint = "/statistics/overview";
+export async function fetchLearningOverview(signal?: AbortSignal, course: CourseLanguage = "japanese") {
+  const endpoint = `/statistics/overview?course=${course}`;
   return parseResponse(learningOverviewSchema, (await api.get<unknown>(endpoint, { signal })).data, endpoint);
 }
 

@@ -1,5 +1,5 @@
 // Daily review (spaced repetition), the mistake notebook, the dashboard's Today panel, the study timer and the
-// statistics overview, against a fixture API. Nothing is written for any real account.
+// statistics overview (Japanese and English), against a fixture API. Nothing is written for any real account.
 //   node learning-ui.cjs <baseUrl> <shotsDir>
 const assert = require('node:assert/strict');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
@@ -58,6 +58,14 @@ const NEW_INTERVALS = { again: 10 * MIN, hard: DAY, good: DAY, easy: 3 * DAY };
           return json({ id: m.id, correctStreak: m.correctStreak, wrongCount: m.wrongCount, isResolved: Boolean(m.resolvedAt) }); }
         const remove = p.match(/^\/mistakes\/(\d+)$/);
         if (remove && method === 'DELETE') { state.deleted.push(Number(remove[1])); state.mistakes = state.mistakes.filter(m => m.id !== Number(remove[1])); return json({ deleted: true }); }
+        if (p === '/statistics/overview' && url.searchParams.get('course') === 'english') return json({
+          studyTime: { days: Array.from({ length: 14 }, (_, i) => ({ day: `2026-10-${String(13 + i).padStart(2, '0')}`, seconds: i * 90 })), goalMinutes: 10, totalSeconds: 8190, daysGoalMet: 4 },
+          lessons: { completed: 2, weeks: Array.from({ length: 8 }, (_, i) => ({ week: `2026-09-${String(7 + i * 3).padStart(2, '0')}`, lessons: i === 7 ? 2 : 0, averageScore: null })) },
+          assessments: [{ unitId: 'english-a2-unit-1', level: 'A2', number: 1, title: 'Everyday Life', bestScore: 70, isPassed: false }],
+          kanji: null,
+          srs: { ...srsSummaryFixture({ total: 12, learned: 4 }), days: [{ day: '2026-10-26', reviews: 5, remembered: 5 }] },
+          mistakes: { open: 1, resolved: 0, bySource: { lesson: 1, review: 0, assessment: 0, mock_exam: 0, kana: 0, kanji: 0 } },
+          mockExams: [], practice: [{ kind: 'review', sessions: 2, answered: 20, correct: 15 }], speaking: [] });
         if (p === '/statistics/overview') return json({
           studyTime: { days: Array.from({ length: 14 }, (_, i) => ({ day: `2026-10-${String(13 + i).padStart(2, '0')}`, seconds: i * 90 })), goalMinutes: 10, totalSeconds: 8190, daysGoalMet: 4 },
           lessons: { completed: 7, weeks: Array.from({ length: 8 }, (_, i) => ({ week: `2026-09-${String(7 + i * 3).padStart(2, '0')}`, lessons: i % 3, averageScore: null })) },
@@ -222,6 +230,28 @@ const NEW_INTERVALS = { again: 10 * MIN, hard: DAY, good: DAY, easy: 3 * DAY };
     await page.goBack(); await page.getByText('Listening · 3 sessions').waitFor();
     await page.goto(base + '/statistics/japanese?type=katakana'); await page.waitForURL('**/statistics/japanese/kana?type=katakana');
     await page.getByRole('heading', { name: 'Kana quizzes' }).waitFor();
+    // The English course's statistics: the same overview, tests and practice, from its own numbers, then its games.
+    await page.goto(base + '/statistics/english'); await page.waitForURL('**/statistics/english/overview');
+    await page.getByRole('heading', { name: 'Your English statistics' }).waitFor(); await page.getByText('Your learning').waitFor();
+    await page.getByText('2 lessons so far this week.').waitFor();
+    await page.screenshot({ path: shots + '/statistics-english.png', fullPage: true });
+    await tabs.getByRole('link', { name: 'Tests' }).click(); await page.waitForURL('**/statistics/english/tests');
+    await page.getByText('A2 Unit 1 · Everyday Life').waitFor();
+    assert.equal(await page.getByRole('heading', { name: 'Speaking tests' }).count(), 0, 'the speaking tests are the Japanese course\'s');
+    assert.equal(await page.getByRole('link', { name: 'Take a mock exam' }).getAttribute('href'), '/english/mock-exam');
+    await tabs.getByRole('link', { name: 'Practice' }).click(); await page.getByText('Review rounds · 2 sessions').waitFor();
+    await page.getByText('5 reviews in 14 days, 100% remembered.').waitFor();
+    assert.equal(await page.getByRole('heading', { name: 'Kanji' }).count(), 0, 'no Kanji on the English course');
+    assert.equal(await page.getByText('Kana', { exact: true }).count(), 0, 'no Kana mistakes on the English course');
+    await tabs.getByRole('link', { name: 'Games' }).click(); await page.getByRole('heading', { name: 'No English Games Played Yet' }).waitFor();
+    // In Vietnamese (chosen on the English course; switched with the course menu, as the start-up script sets Japanese).
+    await page.evaluate(() => localStorage.setItem('interfaceLocale', 'vi'));
+    await page.getByRole('button', { name: 'Learning language: Japanese. Change' }).click();
+    await page.getByRole('list', { name: 'Learning language' }).getByRole('button', { name: /English/ }).click(); await page.waitForURL(base + '/');
+    await page.getByRole('button', { name: /Statistics|Thống kê/ }).first().click(); await page.waitForURL('**/statistics/english/overview');
+    await page.getByRole('heading', { name: 'Thống kê tiếng Anh của bạn' }).waitFor(); await page.getByRole('heading', { name: 'Việc học của bạn' }).waitFor();
+    await page.getByText('2 bài học trong tuần này.').waitFor();
+    await page.screenshot({ path: shots + '/statistics-english-vi.png', fullPage: true });
     assert.deepEqual(errors, []); await context.close();
 
     // ---- Phone width: no sideways scrolling
@@ -234,6 +264,6 @@ const NEW_INTERVALS = { again: 10 * MIN, hard: DAY, good: DAY, easy: 3 * DAY };
     await page.goto(base + '/srs'); await page.getByRole('button', { name: 'Begin review →' }).click(); await page.getByRole('button', { name: /Show answer/ }).click(); await noOverflow(page, '/srs revealed');
     await page.screenshot({ path: shots + '/srs-phone.png' });
     assert.deepEqual(errors, []); await context.close();
-    console.log('PASS: dashboard Today panel (reviews due, goal minutes, mistakes) and one-time deck enrolment of the completed lesson; daily review reveals with Space/button, interval previews on grade buttons, keys and clicks grade, Again re-queues, unknown items skipped, finish screen; mistake notebook hides locked assessment answers, filters by source, practises and clears, removes with confirmation; study timer reports a minute on learning pages, ignores idle time and the dashboard; statistics overview with charts, table view and test results; no overflow at phone width; no page errors.');
+    console.log('PASS: English statistics tabs from the English overview; dashboard Today panel (reviews due, goal minutes, mistakes) and one-time deck enrolment of the completed lesson; daily review reveals with Space/button, interval previews on grade buttons, keys and clicks grade, Again re-queues, unknown items skipped, finish screen; mistake notebook hides locked assessment answers, filters by source, practises and clears, removes with confirmation; study timer reports a minute on learning pages, ignores idle time and the dashboard; statistics overview with charts, table view and test results; no overflow at phone width; no page errors.');
   } finally { await browser.close(); }
 })().catch(e => { console.error(String(e.stack || e).slice(0, 2000)); process.exitCode = 1; });

@@ -191,6 +191,7 @@ function App() {
           <Route path="/statistics/japanese" element={signedIn(<StatisticsPage />)} />
           <Route path="/statistics/japanese/:section" element={signedIn(<StatisticsPage />)} />
           <Route path="/statistics/english" element={signedIn(<StatisticsPage />)} />
+          <Route path="/statistics/english/:section" element={signedIn(<StatisticsPage />)} />
           <Route path="/lessons" element={signedInLazy("Loading lessons…", <LessonsPage />)} />
           <Route path="/lessons/japanese/n5-unit-1-hello" element={signedIn(<JapaneseHelloLessonPage />)} />
           <Route path="/lessons/japanese/:lessonSlug" element={signedInLazy("Loading lesson…", <JapaneseN5LessonPage />)} />

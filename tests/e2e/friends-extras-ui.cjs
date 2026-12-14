@@ -161,6 +161,19 @@ const person = (username, displayName) => ({ username, displayName });
     await page.screenshot({ path: path.join(shots, 'settings-phone.png') });
 
     assert.deepEqual(errors, []);
+
+    // ---- In Vietnamese on the English course (switched with the course menu, as the start-up script sets Japanese)
+    await page.setViewportSize({ width: 1366, height: 768 });
+    await page.evaluate(() => localStorage.setItem('interfaceLocale', 'vi'));
+    await page.getByRole('button', { name: 'Learning language: Japanese. Change' }).click();
+    await page.getByRole('list', { name: 'Learning language' }).getByRole('button', { name: /English/ }).click(); await page.waitForURL(base + '/');
+    await page.getByRole('button', { name: /Bạn bè/ }).first().click(); await page.waitForURL('**/friends');
+    await page.getByRole('heading', { name: 'Bạn bè', level: 1 }).waitFor();
+    assert.match(await page.getByRole('region', { name: 'Thách đấu' }).innerText(), /Bạn thắng/);
+    assert.match(await page.getByRole('region', { name: 'Hoạt động của bạn bè' }).innerText(), /Ren đã học xong 2 bài/);
+    await page.getByRole('region', { name: 'Bảng xếp hạng' }).getByRole('button', { name: 'Chuỗi ngày' }).waitFor();
+    assert.match(await page.getByRole('listitem').filter({ hasText: 'cùng học' }).first().innerText(), /5 ngày cùng học/);
+    await page.screenshot({ path: path.join(shots, 'friends-vi.png'), fullPage: true });
     console.log('PASS: friend streak and studying now on the list; nudge (not for friends who studied today); challenges: accept, send (goal and length), result; activity feed with cheers; suggestions with reasons and Add friend; report (support link) and block from a profile; opt-in settings saved on change; blocked list with Unblock; nudge, cheer and challenge notifications; phone width');
   } finally { await browser.close(); }
 })().catch(error => { console.error(String(error.stack || error).slice(0, 1500)); process.exitCode = 1; });

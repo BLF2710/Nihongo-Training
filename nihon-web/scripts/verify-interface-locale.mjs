@@ -14,6 +14,12 @@ import { en as studyEn } from "../src/i18n/study/en.ts";
 import { vi as studyVi } from "../src/i18n/study/vi.ts";
 import { en as arcadeEn } from "../src/i18n/arcade/en.ts";
 import { vi as arcadeVi } from "../src/i18n/arcade/vi.ts";
+import { en as statisticsEn } from "../src/i18n/statistics/en.ts";
+import { vi as statisticsVi } from "../src/i18n/statistics/vi.ts";
+import { en as assistantEn } from "../src/i18n/assistant/en.ts";
+import { vi as assistantVi } from "../src/i18n/assistant/vi.ts";
+import { en as socialEn } from "../src/i18n/social/en.ts";
+import { vi as socialVi } from "../src/i18n/social/vi.ts";
 import { formatInterval, intervalOf } from "../src/lib/srsIntervals.ts";
 import { recognitionErrorMessage } from "../src/services/japaneseSpeechRecognition.ts";
 
@@ -162,4 +168,26 @@ test("the Vietnamese Arcade catalog has every entry the English one has", () => 
   assert.deepEqual(entriesOf(arcadeVi).sort(), entriesOf(arcadeEn).sort());
   assert.equal(arcadeVi.games.match.rules.length, arcadeEn.games.match.rules.length);
   assert.equal(arcadeVi.games.scramble.rules.length, arcadeEn.games.scramble.rules.length);
+});
+
+test("the Vietnamese statistics catalog has every entry the English one has, with Vietnamese counts and dates", () => {
+  assert.deepEqual(entriesOf(statisticsVi).sort(), entriesOf(statisticsEn).sort());
+  assert.equal(statisticsEn.panels.lessonsSoFar(1), "1 lesson so far this week."); assert.equal(statisticsEn.panels.lessonsSoFar(2), "2 lessons so far this week.");
+  assert.equal(statisticsVi.panels.sessions(2), "2 buổi");
+  assert.deepEqual(Object.keys(statisticsVi.panels.practiceKinds).sort(), Object.keys(statisticsEn.panels.practiceKinds).sort());
+});
+
+test("the Vietnamese study assistant catalog has every entry the English one has, and each course its own questions", () => {
+  assert.deepEqual(entriesOf(assistantVi).sort(), entriesOf(assistantEn).sort());
+  for (const course of ["japanese", "english"]) assert.equal(assistantVi.courses[course].suggestions.length, assistantEn.courses[course].suggestions.length);
+  assert.ok(assistantEn.courses.english.suggestions.every(question => !/[ぁ-ヿ]/.test(question)), "no Japanese in the English course's questions");
+});
+
+test("the Vietnamese Friends and Messages catalog has every entry the English one has, with counts in its words", () => {
+  assert.deepEqual(entriesOf(socialVi).sort(), entriesOf(socialEn).sort());
+  assert.equal(socialEn.leaderboard.units.currentStreak(1), "1 day");
+  assert.equal(socialEn.leaderboard.someHidden(2), "2 friends keep their progress private and aren't shown.");
+  assert.equal(socialEn.activity.lessons(1), "completed 1 lesson");
+  assert.equal(socialVi.friends.together(3), "3 ngày cùng học");
+  assert.equal(socialVi.challenges.goal(socialVi.challenges.metrics.xp, 7), "Nhiều XP nhất trong 7 ngày");
 });
