@@ -75,6 +75,19 @@ const n4Unit3 = new Set(catalog.lessonIntroductions.filter(item => item.lessonId
     await page.waitForURL(url => /\/learn\/kanji\/kanji-[0-9a-f]+\?level=N5$/.test(url.pathname + url.search) && !url.pathname.endsWith("65e5"));
     assert.equal(await page.getByRole("tab", { name: "📚 Words" }).getAttribute("aria-selected"), "true", "the chosen mode carries over");
     await page.getByRole("button", { name: "← Back" }).click(); await page.waitForURL(url => url.pathname === "/learn/kanji" && url.search === "?level=N5");
+
+    // ---- Back returns to the page a kanji was opened from (a word list here), not to the kanji list
+    await page.locator('a[href="/learn/kanji/kanji-65e5?level=N5"]').click(); await page.getByRole("heading", { name: "日", exact: true }).waitFor();
+    await page.getByRole("tab", { name: "📚 Words" }).click(); await page.getByRole("link", { name: /^日本 にほん/ }).click(); await page.waitForURL("**/vocabulary?**");
+    const words = page.url();
+    await page.getByRole("link", { name: "Learn Kanji 日" }).first().click(); await page.waitForURL(url => url.pathname === "/learn/kanji/kanji-65e5");
+    await page.getByRole("button", { name: "← Back" }).click(); await page.waitForURL(words);
+    // Opened directly, Back goes up to the kanji list in the kanji's place, so a second Back can't lead back to it.
+    await page.goto(`${base}/learn/kanji/kanji-65e5`); await page.getByRole("heading", { name: "日", exact: true }).waitFor();
+    await page.getByRole("button", { name: "← Back" }).click(); await page.waitForURL(url => url.pathname === "/learn/kanji");
+    await page.locator('a[href^="/learn/kanji/kanji-65e5"]').first().click(); await page.getByRole("heading", { name: "日", exact: true }).waitFor();
+    await page.getByRole("button", { name: "← Back" }).click(); await page.waitForURL(url => url.pathname === "/learn/kanji");
+    assert.equal(await page.evaluate(() => history.state?.idx), 0, "no kanji page left behind the list to loop back to");
     await page.setViewportSize({ width: 1280, height: 900 });
 
     // ---- The kanji list: "Study flashcards" goes to its own screen, keeping the chosen level and unit

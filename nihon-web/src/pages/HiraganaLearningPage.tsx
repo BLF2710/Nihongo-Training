@@ -17,7 +17,7 @@ export default function HiraganaLearningPage({ script = "hiragana" }: { script?:
   const [characters, setCharacters] = useState<KanaLearningCharacter[]>([]); const [loading, setLoading] = useState(true); const [error, setError] = useState("");
   useEffect(() => { fetchKanaCharacters(script).then(loaded => setCharacters(script === "katakana" ? buildKatakanaCatalog(loaded) : loaded.map(enrichHiragana))).catch(() => setError(`Could not load ${title} characters. Please check that the API is running.`)).finally(() => setLoading(false)); }, [script, title]);
   const selected = useMemo(() => characters.find((item) => item.id === Number(characterId)), [characters, characterId]);
-  // Back leaves the character pages for the grid; stepping between characters replaces history so it never walks back through them.
+  // Stepping between characters replaces history, so Back never walks back through them; opened directly, Back leads to the grid.
   return <div className="min-h-screen bg-gray-50 flex flex-col"><Navbar back={characterId ? { to: `/learn/${script}` } : undefined} />{characterId ? <CharacterDetail characters={characters} character={selected} loading={loading} onStep={(id) => navigate(`/learn/${script}/${id}`, { replace: true })} /> : <CharacterGrid title={title} characters={characters} loading={loading} error={error} onOpen={(id) => navigate(`/learn/${script}/${id}`)} />}</div>;
 }
 

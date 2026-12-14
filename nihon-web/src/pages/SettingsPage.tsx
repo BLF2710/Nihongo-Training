@@ -64,7 +64,7 @@ export default function SettingsPage() {
       <div className="mt-6 grid gap-6 lg:grid-cols-[14rem_1fr]">
         <nav ref={navRef} aria-label="Settings sections" className="-mx-4 overflow-x-auto px-4 lg:mx-0 lg:overflow-visible lg:px-0">
           <ul className="flex gap-2 lg:flex-col lg:gap-1">{SECTIONS.map(item => <li key={item.key} className="shrink-0">
-            <NavLink to={`/settings/${item.key}`} onClick={confirmLeave} className={({ isActive }) => `flex items-center gap-2 whitespace-nowrap rounded-xl px-3 py-2 text-sm font-bold ${isActive ? "bg-emerald-50 text-emerald-800" : "text-gray-600 hover:bg-white"}`}>
+            <NavLink to={`/settings/${item.key}`} replace onClick={confirmLeave} className={({ isActive }) => `flex items-center gap-2 whitespace-nowrap rounded-xl px-3 py-2 text-sm font-bold ${isActive ? "bg-emerald-50 text-emerald-800" : "text-gray-600 hover:bg-white"}`}>
               <span aria-hidden="true">{item.icon}</span>{item.label}
             </NavLink>
           </li>)}</ul>

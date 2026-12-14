@@ -227,7 +227,8 @@ const NEW_INTERVALS = { again: 10 * MIN, hard: DAY, good: DAY, easy: 3 * DAY };
     await page.getByText('Listening · 3 sessions').waitFor(); await page.getByText('80% right').waitFor();
     await page.screenshot({ path: shots + '/statistics-practice.png', fullPage: true });
     await tabs.getByRole('link', { name: 'Kana' }).click(); await page.getByRole('heading', { name: 'Kana quizzes' }).waitFor();
-    await page.goBack(); await page.getByText('Listening · 3 sessions').waitFor();
+    // Tabs replace each other in history (opened directly, the statistics are still its first page), so Back leaves them.
+    assert.equal(await page.evaluate(() => history.state?.idx), 0, 'switching tabs adds no history');
     await page.goto(base + '/statistics/japanese?type=katakana'); await page.waitForURL('**/statistics/japanese/kana?type=katakana');
     await page.getByRole('heading', { name: 'Kana quizzes' }).waitFor();
     // The English course's statistics: the same overview, tests and practice, from its own numbers, then its games.
@@ -252,6 +253,11 @@ const NEW_INTERVALS = { again: 10 * MIN, hard: DAY, good: DAY, easy: 3 * DAY };
     await page.getByRole('heading', { name: 'Thống kê tiếng Anh của bạn' }).waitFor(); await page.getByRole('heading', { name: 'Việc học của bạn' }).waitFor();
     await page.getByText('2 bài học trong tuần này.').waitFor();
     await page.screenshot({ path: shots + '/statistics-english-vi.png', fullPage: true });
+    // Switching tabs doesn't add steps: Back leaves the statistics for the page they were opened from.
+    const viTabs = page.getByRole('navigation', { name: 'Các mục thống kê' });
+    await viTabs.getByRole('link', { name: 'Bài kiểm tra' }).click(); await page.waitForURL('**/statistics/english/tests');
+    await viTabs.getByRole('link', { name: 'Luyện tập' }).click(); await page.waitForURL('**/statistics/english/practice');
+    await page.getByRole('button', { name: /Quay lại/ }).click(); await page.waitForURL(base + '/');
     assert.deepEqual(errors, []); await context.close();
 
     // ---- Phone width: no sideways scrolling

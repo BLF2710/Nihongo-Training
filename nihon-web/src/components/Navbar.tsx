@@ -29,7 +29,7 @@ const PATHS_WITHOUT_BACK_BUTTON = ["/", "/katakana", "/dashboard", "/village", "
 const WALKING_PATH_PREFIXES = ["/wilds/", "/islands/", "/sail/"];
 const hasBackButton = (pathname: string) => !PATHS_WITHOUT_BACK_BUTTON.includes(pathname) && !WALKING_PATH_PREFIXES.some(prefix => pathname.startsWith(prefix));
 
-/** `back` gives the Back button a fixed destination instead of the previous page in history. `island` shows that
+/** `back` names the page's parent, where Back leads when there is no previous page to return to. `island` shows that
  *  island's strip on a page that has none of its own, such as the start screen before a practice session. `banner` is
  *  shown there instead, in either language, by a place that is on neither side's map (the Katakana island). */
 export default function Navbar({ back, island, banner }: { back?: BackTarget; island?: IslandId; banner?: ReactNode } = {}) {
