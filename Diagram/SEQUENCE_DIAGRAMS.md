@@ -250,13 +250,15 @@ These cover the Manage users, Manage system and View statistics use cases, which
 3. An open tab or direct call → `enforceContentAvailability` → 403 "This activity is temporarily unavailable."
 
 ## 15. [x] Learner views statistics
-**Use case:** View statistics / Track learning progress · **Actor:** Learner
+**Use case:** View Japanese / English statistics / Track learning progress · **Actor:** Learner
 **Participants:** Learner *(actor)*, Web app (Statistics page) *(boundary)*, Statistics controller *(control)*, Learning statistics service *(control)*, Kana statistics service *(control)*, Repository *(entity)*, Database *(database)*
-**File:** [`15-view-statistics.puml`](sequence/15-view-statistics.puml)
+**File:** [`15-view-statistics.puml`](sequence/15-view-statistics.puml) · updated 2026-12-15 for the English course
 
-1. Open Statistics → `par` `GET /api/statistics/overview` («Facade»: a dozen repository queries in parallel) and `GET /api/statistics` (kana)
+1. Open Statistics in the course being studied → `par` `GET /api/statistics/overview?course=japanese|english` («Facade»: a dozen repository queries in parallel, for that course) and `GET /api/statistics` (kana and word game scores)
 2. `alt` failure → "Your learning statistics could not be loaded." + Try again
-3. Tabs (Overview / Tests / Practice / Kana) redraw from the loaded data, no new requests
+3. Tabs (Japanese: Overview / Tests / Practice / Kana; English: Overview / Tests / Practice / Course / Games) redraw from the loaded data, no new requests; the address is replaced, not added to the history
+4. English Course tab → units, best mock exam per level, English review deck and practice sessions (`alt` failure → "Your English course progress could not be loaded.")
+5. Back leaves Statistics for the page opened before it (the home page if none), not the previous tab
 
 ---
 

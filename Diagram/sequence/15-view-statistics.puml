@@ -1,20 +1,22 @@
-' 15. Learner views statistics (overview loaded once, tabs)
-' Use cases: View Japanese statistics, View study time per day, View lessons per week, View test results,
-'   View Hiragana / Katakana accuracy (View statistics, Track learning progress) · Actor: Learner
+' 15. Learner views statistics (each course's overview loaded once, tabs)
+' Use cases: View Japanese / English statistics, View study time per day, View lessons per week, View test results,
+'   View Hiragana / Katakana accuracy, View English course progress (View statistics, Track learning progress)
+'   · Actor: Learner
 '
 ' Design patterns:
-'   - Facade: getLearningOverview() is one entry point over a dozen repositories (study time, goals, lessons,
-'     assessments, kanji, reviews, mistakes, mock exams, practice, speaking), queried in parallel
-'     (services/learning-statistics.service.ts)
+'   - Facade: getLearningOverview(userId, course) is one entry point over a dozen repositories (study time, goals,
+'     lessons, assessments, kanji, reviews, mistakes, mock exams, practice, speaking), queried in parallel
+'     (services/learning-statistics.service.ts); ?course=english picks the English course, none the Japanese one
 '   - Decorator: action() wraps the controller with shared error handling (utils/action.ts)
 '   - Repository
-'   - Loaded once, shared by the tabs: useLearningOverview() fetches the overview when the page opens; switching
-'     between Overview, Tests and Practice only changes the address and redraws from that data (web lib/learningOverview.ts)
+'   - Loaded once, shared by the tabs: useLearningOverview(course) fetches the overview when the page opens; switching
+'     between its tabs only replaces the address and redraws from that data (web lib/learningOverview.ts), so Back
+'     leaves the statistics page rather than stepping back through the tabs (web lib/navigation/back.ts)
 ' Lifelines use BCE stereotypes: «boundary» screens and outside services, «control» use-case logic (controllers,
 ' services, and the adapter interfaces in front of outside services), «entity» stored data (repository, stores);
 ' the database keeps its own symbol.
 @startuml 15 View statistics
-title 15. Learner views statistics (overview loaded once, tabs)
+title 15. Learner views statistics (each course's overview loaded once, tabs)
 autonumber
 skinparam sequenceMessageAlign left
 skinparam responseMessageBelowArrow true
@@ -29,26 +31,26 @@ database "Database" as DB
 
 note over Web, Ctrl : every request goes through authenticate first (not drawn)
 
-Learner -> Web : open Statistics (/statistics/japanese/overview)
-par overview
-  Web -> Ctrl : GET /api/statistics/overview
-  Ctrl -> Svc : getLearningOverview(userId)
-  group «Facade», queried in parallel (Promise.all)
+Learner -> Web : open Statistics in the course being studied\n(/statistics/japanese/overview or /statistics/english/overview)
+par overview of that course
+  Web -> Ctrl : GET /api/statistics/overview?course=japanese|english
+  Ctrl -> Svc : getLearningOverview(userId, course)
+  group «Facade», queried in parallel (Promise.all), each for that course
     Svc -> Repo : study seconds per day (30 days), daily goal
     Svc -> Repo : lessons completed, lessons per week
     Svc -> Repo : assessment results, mock exam results
-    Svc -> Repo : kanji mastery, review deck summary, reviews per day
+    Svc -> Repo : kanji mastery (Japanese), review deck summary, reviews per day
     Svc -> Repo : mistakes, practice sessions, speaking by level
     Repo -> DB : SELECT … (one query each)
   end
   Svc -> Svc : totals: time studied, days the goal was met
   Ctrl --> Web : overview
-else kana
+else kana and word games
   Web -> Ctrl : GET /api/statistics
   Ctrl -> Kana : getStatistics(userId)
-  Kana -> Repo : hiragana and katakana answers per character
+  Kana -> Repo : hiragana and katakana answers per character, word game scores
   Repo -> DB : SELECT …
-  Ctrl --> Web : accuracy and mastery per character
+  Ctrl --> Web : accuracy and mastery per character, game scores
 end
 alt a request fails
   Web -> Web : show "Your learning statistics could not be loaded." + Try again
@@ -56,10 +58,30 @@ else
   Web -> Web : show Overview: study time chart, lessons per week, goal days
 end
 
-Learner -> Web : Tests tab (/statistics/japanese/tests)
-note right of Web : no request: drawn from the overview\nalready loaded
+Learner -> Web : Tests tab (/statistics/<course>/tests)
+note right of Web : no request: drawn from the overview\nalready loaded; the address is replaced,\nnot added to the history
 Web -> Web : show assessment and mock exam results (chart, or as a table)
 
-Learner -> Web : Kana tab → filter "learning", open a character
-Web -> Web : show the character's accuracy, attempts and status
+alt Japanese
+  Learner -> Web : Kana tab → filter "learning", open a character
+  Web -> Web : show the character's accuracy, attempts and status
+else English
+  Learner -> Web : Course tab (/statistics/english/course)
+  par
+    Web -> Ctrl : GET /api/units, GET /api/mock-exams/<level>/results (each level)
+  else
+    Web -> Ctrl : GET /api/srs/summary?course=english, GET /api/statistics/english-practice
+  end
+  Ctrl --> Web : units passed, best mock exams, review deck, practice sessions
+  alt a request fails
+    Web -> Web : show "Your English course progress could not be loaded."
+  else
+    Web -> Web : show progress through each level (A2 to C1)
+  end
+  Learner -> Web : Games tab
+  Web -> Web : show the word game scores already loaded
+end
+
+Learner -> Web : Back
+Web -> Web : leave Statistics for the page opened before it (the home page if none)
 @enduml
