@@ -27,7 +27,10 @@ const PATHS_WITHOUT_BACK_BUTTON = ["/", "/katakana", "/dashboard", "/village", "
 /** Walking scenes (a wild path, an island) have their own ways out on foot, and need the room; a voyage across the sea
  *  goes on by itself. */
 const WALKING_PATH_PREFIXES = ["/wilds/", "/islands/", "/sail/"];
-const hasBackButton = (pathname: string) => !PATHS_WITHOUT_BACK_BUTTON.includes(pathname) && !WALKING_PATH_PREFIXES.some(prefix => pathname.startsWith(prefix));
+/** The English map's places, walked like the Japanese village: each has a lane or gate back to the map. */
+const ENGLISH_WALKING_PATHS = ["/english/island", "/english/castle", "/english/market-square", "/english/abbey", "/english/farmstead", "/english/harbour"];
+const hasBackButton = (pathname: string) => !PATHS_WITHOUT_BACK_BUTTON.includes(pathname) && !ENGLISH_WALKING_PATHS.includes(pathname)
+  && !WALKING_PATH_PREFIXES.some(prefix => pathname.startsWith(prefix));
 
 /** `back` names the page's parent, where Back leads when there is no previous page to return to. `island` shows that
  *  island's strip on a page that has none of its own, such as the start screen before a practice session. `banner` is

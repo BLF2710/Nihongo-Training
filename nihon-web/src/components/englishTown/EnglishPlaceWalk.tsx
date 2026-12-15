@@ -6,10 +6,12 @@ import { useMemo } from "react";
 import type { ReactNode } from "react";
 import { useNavigate } from "react-router-dom";
 import { TouchControls } from "../errands/TouchControls";
+// The walking hint's look (.village-hint), shared with the Japanese village.
+import "../errands/errands.css";
 import { IslandScene3D } from "../world3d/IslandScene3D";
 import { ResidentSaying } from "../world3d/ResidentSaying";
 import { DressedTravellerMaker } from "../world3d/dressedTraveller";
-import { GltfModelMaker } from "../world3d/models";
+import { englishPlaceMaker } from "../world3d/english/englishModelMaker";
 import type { ModelMaker } from "../world3d/models";
 import { doorPrompt, villagerMarker, villagerPrompt } from "../world3d/scenePrompts";
 import type { ModelIsland } from "../../data/world/modelIsland";
@@ -22,6 +24,7 @@ import { ARRIVED_BY_BOAT } from "../../lib/world/languageCrossing";
 import { useArrival } from "../../lib/world/useArrival";
 import { useResidentTalk } from "../../lib/world/useResidentTalk";
 import { useTravellerLook } from "../../lib/useTravellerLook";
+import { useVillageShortcuts } from "../../lib/village/useVillageShortcuts";
 
 const TALK = "Talk";
 const NO_ONE: readonly TownsfolkId[] = [];
@@ -30,6 +33,8 @@ const NO_ONE: readonly TownsfolkId[] = [];
  *  (`words`) and what that means (`meaning`). */
 type PlaceLanguages = { localName: string; words: string; meaning: string };
 /** An English place: residents speak British English, and the learner's own language is Vietnamese. */
+/** The English places' own pieces (lamp posts, signs, fences, stalls) built in code, the KayKit models from their files. */
+const ENGLISH_PLACE_MAKER = englishPlaceMaker();
 const ENGLISH_PLACE_LANGUAGES: PlaceLanguages = { localName: "vi", words: "en-GB", meaning: "vi" };
 
 type EnglishPlaceWalkProps = {
@@ -48,12 +53,15 @@ type EnglishPlaceWalkProps = {
   corner?: ReactNode;
   /** Over the scene while talking (the townsperson's news). */
   children?: ReactNode;
-  /** Makes the place's models and people: the prepared glTF models unless said. */
+  /** Makes the place's models and people: the English places' own pieces and the prepared glTF models unless said. */
   maker?: ModelMaker;
   languages?: PlaceLanguages;
+  /** A place on the learner's own map, where Tab opens the dashboard and M the map, as in the Japanese village (the
+   *  same key comes back). Not the Katakana island, which is on neither side's map. */
+  hasMenuKeys?: boolean;
 };
 
-export function EnglishPlaceWalk({ place, sceneKey, rememberKey, talkingTo = null, onTalk, markedIds = NO_ONE, litLanterns = 0, corner, children, maker: givenMaker, languages = ENGLISH_PLACE_LANGUAGES }: EnglishPlaceWalkProps) {
+export function EnglishPlaceWalk({ place, sceneKey, rememberKey, talkingTo = null, onTalk, markedIds = NO_ONE, litLanterns = 0, corner, children, maker: givenMaker, languages = ENGLISH_PLACE_LANGUAGES, hasMenuKeys = false }: EnglishPlaceWalkProps) {
   const navigate = useNavigate();
   const isWalking = talkingTo === null;
   // Coming in by boat, the traveller steps off at the dock; otherwise they're where they were.
@@ -71,9 +79,10 @@ export function EnglishPlaceWalk({ place, sceneKey, rememberKey, talkingTo = nul
   const act = useMemo(() => door ? () => navigate(door.href) : townspersonId && onTalk ? () => onTalk(townspersonId) : talker ? toggle : null,
     [door, townspersonId, onTalk, navigate, talker, toggle]);
   useActionKey(act);
+  useVillageShortcuts("village", hasMenuKeys && isWalking);
   // The traveller is dressed as the learner chose in the wardrobe; a changed look builds the scene again.
   const look = useTravellerLook();
-  const maker = useMemo(() => new DressedTravellerMaker(givenMaker ?? new GltfModelMaker(), place.scene.traveller, look), [givenMaker, place, look]);
+  const maker = useMemo(() => new DressedTravellerMaker(givenMaker ?? ENGLISH_PLACE_MAKER, place.scene.traveller, look), [givenMaker, place, look]);
   const dressedSceneKey = `${sceneKey}:${JSON.stringify(look)}`;
   const prompt = useMemo(() => {
     if (door) return doorPrompt(door);
@@ -98,8 +107,8 @@ export function EnglishPlaceWalk({ place, sceneKey, rememberKey, talkingTo = nul
       : talker ? `${talker.talk.name} is nearby. Press E to talk.` : ""}</p>
     {saying && <ResidentSaying talker={saying} wordsLang={languages.words} meaningLang={languages.meaning} />}
     {isWalking && <>
-      <p className="pointer-events-none absolute bottom-3 left-1/2 z-[800] -translate-x-1/2 village-hint rounded-full px-3 py-1 text-xs font-semibold pointer-coarse:hidden">
-        Walk: WASD or arrow keys · Go in{canTalk ? " or talk" : ""}: E{markedIds.length ? " · A ! means news" : ""}
+      <p className="pointer-events-none absolute bottom-3 left-1/2 z-[800] w-max max-w-[calc(100%-1rem)] -translate-x-1/2 village-hint rounded-full px-3 py-1 text-center text-xs font-semibold pointer-coarse:hidden">
+        Walk: WASD or arrow keys · Run: hold Shift · Go in{canTalk ? " or talk" : ""}: E{hasMenuKeys && " · Dashboard: Tab · Map: M"}{markedIds.length ? " · A ! means news" : ""}{hasMenuKeys && " · Lanes and gates lead back to the map"}
       </p>
       <TouchControls onPress={press} onRelease={release} onTalk={() => act?.()} canTalk={act !== null}
         talkLabel={townspersonId || talker ? TALK : door?.action ?? "Enter"} isRunning={isRunning} onRunningChange={setIsRunning} />

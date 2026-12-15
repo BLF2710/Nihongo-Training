@@ -38,7 +38,7 @@ export default function EnglishTownPage({ placeId }: { placeId: EnglishTownPlace
   return <div className="flex h-dvh flex-col bg-gray-50 text-gray-900"><Navbar />
     <main className="relative min-h-0 flex-1">
       <h1 className="sr-only">{place.name} ({place.localName})</h1>
-      <EnglishPlaceWalk place={place} sceneKey={`english:${placeId}`} rememberKey={`english:${placeId}:place`} talkingTo={talkingTo} onTalk={setTalkingTo}
+      <EnglishPlaceWalk place={place} sceneKey={`english:${placeId}`} rememberKey={`english:${placeId}:place`} hasMenuKeys talkingTo={talkingTo} onTalk={setTalkingTo}
         markedIds={markedIds} litLanterns={litLanterns} corner={board}>
         {talkingTo && <TownsfolkPanel townsperson={talkingTo} news={townsfolkNews(talkingTo, data, errands)} onClose={close} />}
       </EnglishPlaceWalk>

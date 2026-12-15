@@ -18,13 +18,27 @@ export type ModelIsland = {
   townsfolk: readonly TownsfolkPlace[]; dock?: Vector;
 };
 
-/** The tile in front of the middle of a model's front, where its door is: south of it unless it's turned to face east
- *  or west (models aren't turned to face away from the viewer, whose door would be hidden). */
-export function doorTile({ at, facing }: ModelPlacement): Vector {
+/** Where the door is across a model's front, as a share of its width from its west side, for the KayKit buildings
+ *  whose door isn't in the middle (measured from the models as drawn: the tavern's beside its water wheel, the
+ *  blacksmith's on the cottage beside the forge, the B houses' right of the middle). The rest have it in the middle. */
+const DOOR_ACROSS: Readonly<Record<string, number>> = { tavern: 0.42, blacksmith: 0.25, home_B: 0.62 };
+/** A model's name without the colour the pack paints it in (home_B_red is a home_B). */
+const unpainted = (model: string) => model.replace(/_(red|green|yellow|blue)$/, "");
+
+/** How far east, in tiles, the middle of a front-facing model's door is: mirrored models have it on the other side. */
+export function doorCentreX({ model, at, isMirrored }: ModelPlacement): number {
+  const across = DOOR_ACROSS[unpainted(model)] ?? 0.5;
+  return at.x + at.width * (isMirrored ? 1 - across : across);
+}
+
+/** The tile in front of a model's door: south of its front unless it's turned to face east or west, then in front of
+ *  the middle of that side (models aren't turned to face away from the viewer, whose door would be hidden). */
+export function doorTile(placement: ModelPlacement): Vector {
+  const { at, facing } = placement;
   const middleRow = at.y + Math.floor(at.height / 2);
   if (facing === "right") return { x: at.x + at.width, y: middleRow };
   if (facing === "left") return { x: at.x - 1, y: middleRow };
-  return { x: at.x + Math.floor(at.width / 2), y: at.y + at.height };
+  return { x: Math.floor(doorCentreX(placement)), y: at.y + at.height };
 }
 
 /** A townsperson as the scene draws them: their own character model, facing one way. */

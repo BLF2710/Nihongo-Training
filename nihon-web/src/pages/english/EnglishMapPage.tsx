@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "../../components/Navbar";
+import { useVillageShortcuts } from "../../lib/village/useVillageShortcuts";
 import { EnglandLand, Landmark } from "../../components/englishMap/EnglandArt";
 import { ENGLISH_PLACE_PANEL_ID, EnglishPlacePanel } from "../../components/englishMap/EnglishPlacePanel";
 import { LegendDrawing } from "../../components/englishMap/LegendArt";
@@ -52,6 +53,7 @@ const isSame = (a: Selection | null, b: Selection) => a !== null && keyOf(a) ===
 const onStage = ({ x, y }: Point) => ({ left: `${(x / ENGLAND_VIEW.width) * 100}%`, top: `${(y / ENGLAND_VIEW.height) * 100}%` });
 
 export default function EnglishMapPage() {
+  useVillageShortcuts("map");
   const mapTime = useMapTimeOfDay();
   const standing = useStanding();
   const seaRef = useRef<HTMLElement>(null);

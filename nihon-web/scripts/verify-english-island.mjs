@@ -4,8 +4,9 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { cameraDistance, centreOf, drawnTowards, facingAngle, groundTakenBy, personPosition, tileSize, tilesOfPeople, turnTowards } from "../src/lib/world/islandModels.ts";
 import { hasModel, place } from "../src/data/world/islandModelArt.ts";
+import { UnnamedSignError, englishProp, englishPropModel, englishPropOf } from "../src/lib/world/englishProps.ts";
 import { ENGLISH_ISLAND } from "../src/data/world/englishIsland.ts";
-import { ENGLISH_COURTYARD } from "../src/data/world/englishCourtyard.ts";
+import { COURTYARD_WALL_ROW, ENGLISH_COURTYARD } from "../src/data/world/englishCourtyard.ts";
 import { ENGLISH_MARKET_SQUARE } from "../src/data/world/englishMarketSquare.ts";
 import { ENGLISH_ABBEY } from "../src/data/world/englishAbbey.ts";
 import { ENGLISH_FARMSTEAD } from "../src/data/world/englishFarmstead.ts";
@@ -13,6 +14,7 @@ import { ENGLISH_HARBOUR } from "../src/data/world/englishHarbour.ts";
 import { KATAKANA_ISLAND } from "../src/data/world/katakanaIsland.ts";
 import { canBuild } from "../src/components/world3d/japanese/japaneseModelMaker.ts";
 import { doorTile } from "../src/data/world/modelIsland.ts";
+import { doorPathColumns } from "../src/data/world/englishPlaceArt.ts";
 import { blockedTilesWithOpenGates } from "../src/lib/errands/village.ts";
 import { isBlocked, terrainAt, tilesOf } from "../src/lib/errands/townMap.ts";
 import { fitsAt } from "../src/lib/errands/movement.ts";
@@ -69,9 +71,10 @@ test("the camera stands back far enough to show the screen's height in tiles", (
 });
 
 const PLACES = [["English island", ENGLISH_ISLAND], ["castle courtyard", ENGLISH_COURTYARD], ["market square", ENGLISH_MARKET_SQUARE], ["abbey", ENGLISH_ABBEY], ["farmstead", ENGLISH_FARMSTEAD], ["harbour", ENGLISH_HARBOUR], ["Katakana island", KATAKANA_ISLAND]];
-/** What can be drawn in a place: the prepared glTF models, and on the Katakana island (drawn by both makers) the
+/** What can be drawn in a place: the prepared glTF models, in the English places their own pieces, and on the Katakana island (drawn by both makers) the
  *  Japanese islands' own models too. */
-const isDrawable = (placeName, model) => hasModel(model) || (placeName === "Katakana island" && canBuild(model));
+const isDrawable = (placeName, model) => hasModel(model) || (placeName === "Katakana island" && canBuild(model))
+  || (placeName !== "Katakana island" && englishPropOf(model) !== null);
 
 /** Every tile the traveller can walk to from `start` in a place. */
 function reachableFrom({ layout }, { x: startX, y: startY }) {
@@ -174,8 +177,7 @@ test("the traveller as drawn stays where they stand once caught up", () => {
 
 test("the courtyard can only be left through its gate: nothing south of the wall can be walked to", () => {
   const { layout } = ENGLISH_COURTYARD;
-  const wallRow = 14;
-  const outside = [...reachableFrom(ENGLISH_COURTYARD, layout.start)].filter(key => Number(key.split(",")[1]) >= wallRow);
+  const outside = [...reachableFrom(ENGLISH_COURTYARD, layout.start)].filter(key => Number(key.split(",")[1]) >= COURTYARD_WALL_ROW);
   assert.deepEqual(outside, []);
 });
 
@@ -237,4 +239,40 @@ test("a traveller coming in by boat can move from where they step off (their fee
     return !fitsAt(dock, (x, y) => isBlocked(layout.map, blocked, x, y));
   }).map(([name]) => name);
   assert.deepEqual(docked, []);
+});
+
+test("the village's own pieces take their ground, a row as long as it's told and turned with it", () => {
+  assert.deepEqual(englishProp("stall-apples", { x: 2, y: 3 }).at, { x: 2, y: 3, width: 3, height: 2 });
+  assert.deepEqual(englishProp("picket-fence", { x: 0, y: 0 }, { length: 5 }).at, { x: 0, y: 0, width: 5, height: 1 });
+  assert.deepEqual(englishProp("hedge", { x: 0, y: 0 }, { length: 4, facing: "right" }).at, { x: 0, y: 0, width: 1, height: 4 });
+  assert.equal(englishProp("lamp-post", { x: 1, y: 1 }).scale, 1, "built in tiles, drawn as built");
+});
+
+test("a hanging sign carries its words and can't be hung blank", () => {
+  assert.equal(englishProp("hanging-sign", { x: 0, y: 0 }, { sign: "The Red Lion" }).sign, "The Red Lion");
+  assert.throws(() => englishProp("hanging-sign", { x: 0, y: 0 }, { sign: "  " }), UnnamedSignError);
+});
+
+test("the village's pieces are told apart from the KayKit models by name", () => {
+  assert.equal(englishPropOf(englishPropModel("maypole")), "maypole");
+  assert.equal(englishPropOf("tavern"), null);
+  assert.equal(englishPropOf("english:dragon"), null);
+});
+
+test("every shop on the village's High Street has its sign", () => {
+  const signs = ENGLISH_ISLAND.scene.models.filter(({ model }) => model === englishPropModel("hanging-sign")).map(({ sign }) => sign);
+  assert.ok(signs.includes("The Red Lion") && signs.includes("Bakery") && signs.length === 8, `signs: ${signs.join(", ")}`);
+});
+
+test("a door is where the model draws it: the tavern's left of the middle, a mirrored house's on its other side", () => {
+  const at = { x: 0, y: 0, width: 6, height: 6 };
+  assert.deepEqual(doorTile({ model: "tavern", at, scale: 1.6 }), { x: 2, y: 6 });
+  const house = { x: 10, y: 0, width: 4, height: 5 };
+  assert.deepEqual([doorTile({ model: "home_B_red", at: house, scale: 1.6 }).x, doorTile({ model: "home_B_red", at: house, scale: 1.6, isMirrored: true }).x], [12, 11]);
+});
+
+test("a path to a door lies under it: two tiles wide under a door between two, one under a door in a tile's middle", () => {
+  const house = { x: 10, y: 0, width: 4, height: 4 };
+  assert.deepEqual(doorPathColumns({ model: "home_A", at: house, scale: 1.6 }), { x: 11, width: 2 });
+  assert.deepEqual(doorPathColumns({ model: "home_B", at: { ...house, height: 5 }, scale: 1.6 }), { x: 12, width: 1 });
 });

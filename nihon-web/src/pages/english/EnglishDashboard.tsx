@@ -6,6 +6,7 @@ import { fetchSrsSummary } from "../../api/srs";
 import { fetchUnits } from "../../api/units";
 import type { CourseUnit } from "../../api/units";
 import Navbar from "../../components/Navbar";
+import { useVillageShortcuts } from "../../lib/village/useVillageShortcuts";
 import { NextStepCard } from "../../components/englishDashboard/NextStepCard";
 import { StudyTools } from "../../components/englishDashboard/StudyTools";
 import { TodayPanel } from "../../components/englishDashboard/TodayPanel";
@@ -42,6 +43,7 @@ function stageOf(level: string): { badge: string; name: string } {
 }
 
 export default function EnglishDashboard() {
+  useVillageShortcuts("dashboard");
   const locale = useInterfaceLocale();
   const text = DASHBOARD_MESSAGES[locale];
   // The greeting is also given in the other language, so either way the learner meets both.

@@ -1,5 +1,6 @@
-// Keys between the village square and the pages it opens, like a game's menu and map keys: Tab opens the dashboard and
-// M the island map (the home page), and the same key again goes back to the square. Pure, so it runs under node.
+// Keys between a place walked on the learner's map (the Japanese village square, or one of the English map's places) and
+// the pages it opens, like a game's menu and map keys: Tab opens the dashboard and M the map (the home page), and the
+// same key again goes back to where the learner was walking. Pure, so it runs under node.
 
 export type ShortcutPlace = "village" | "dashboard" | "map";
 export const VILLAGE_PATH = "/village";

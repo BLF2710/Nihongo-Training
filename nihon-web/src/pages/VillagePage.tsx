@@ -76,7 +76,7 @@ export default function VillagePage() {
           </p>
         </div>
         <p className="sr-only" aria-live="polite">{nearbyId ? `${CAST[nearbyId].name} is nearby. Press E to talk.` : nearbyDoor ? `${nearbyDoor.label}. Press E to go${nearbyDoor.action ? "" : " in"}.` : ""}</p>
-        {!talkingTo && <p className="pointer-events-none absolute bottom-3 left-1/2 z-[800] -translate-x-1/2 village-hint rounded-full px-3 py-1 text-xs font-semibold pointer-coarse:hidden">
+        {!talkingTo && <p className="pointer-events-none absolute bottom-3 left-1/2 z-[800] w-max max-w-[calc(100%-1rem)] -translate-x-1/2 village-hint rounded-full px-3 py-1 text-center text-xs font-semibold pointer-coarse:hidden">
           Walk: WASD or arrow keys · Run: hold Shift · Talk: E · Dashboard: Tab · Map: M · A ! means news · Roads out lead to the islands
         </p>}
         {!talkingTo && <TouchControls onPress={press} onRelease={release} onTalk={actOnNearby} canTalk={nearby !== null} talkLabel={nearbyDoor ? nearbyDoor.action ?? "Enter" : "Talk"} isRunning={isRunning} onRunningChange={setIsRunning} />}

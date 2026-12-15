@@ -177,8 +177,11 @@ const { ENGLISH_ISLAND } = await import("../src/data/world/englishIsland.ts");
 const { ENGLISH_ABBEY } = await import("../src/data/world/englishAbbey.ts");
 const { ENGLISH_FARMSTEAD } = await import("../src/data/world/englishFarmstead.ts");
 const { ENGLISH_HARBOUR } = await import("../src/data/world/englishHarbour.ts");
-/** The English map's places walked with only their own residents, by name. */
-const QUIET_PLACES = [["the abbey", ENGLISH_ABBEY], ["the farmstead", ENGLISH_FARMSTEAD], ["the harbour", ENGLISH_HARBOUR]];
+const { ENGLISH_COURTYARD } = await import("../src/data/world/englishCourtyard.ts");
+const { ENGLISH_MARKET_SQUARE } = await import("../src/data/world/englishMarketSquare.ts");
+/** The English map's other places with residents of their own, by name. */
+const QUIET_PLACES = [["the abbey", ENGLISH_ABBEY], ["the farmstead", ENGLISH_FARMSTEAD], ["the harbour", ENGLISH_HARBOUR],
+  ["the castle courtyard", ENGLISH_COURTYARD], ["the market square", ENGLISH_MARKET_SQUARE]];
 const { hasModel } = await import("../src/data/world/islandModelArt.ts");
 
 const { groundTakenBy } = await import("../src/lib/world/islandModels.ts");

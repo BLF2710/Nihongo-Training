@@ -26,9 +26,9 @@ const profile = { username: 'kai', display_name: 'Kai', email: 'kai@example.test
   xpProgress: { currentLevelXp: 250, nextLevelXp: 400, progressXp: 50, progressPercent: 33 } };
 const srs = (done) => ({ total: 80, newCards: 10, dueNow: done ? 0 : 9, dueToday: done ? 0 : 9, learned: 40, mature: 20, reviewedToday: done ? 12 : 0, dueSoon: 0, suspended: 0, newToday: done ? 0 : 3, dueTotal: done ? 0 : 12 });
 
-async function open(browser, { done = false, failing = false, viewport = { width: 1366, height: 768 }, mobile = false } = {}) {
+async function open(browser, { done = false, failing = false, viewport = { width: 1366, height: 768 }, mobile = false, language = 'japanese', start = '/village' } = {}) {
   const context = await browser.newContext({ viewport, hasTouch: mobile, isMobile: mobile });
-  await context.addInitScript(t => { localStorage.setItem('token', t); localStorage.setItem('app_language', 'japanese'); localStorage.setItem('user_role', 'learner'); localStorage.setItem('user_handle', 'kai'); localStorage.setItem('user_name', 'Kai'); localStorage.setItem('course_level', 'N5'); }, token);
+  await context.addInitScript(([t, language]) => { localStorage.setItem('token', t); localStorage.setItem('app_language', language); localStorage.setItem('user_role', 'learner'); localStorage.setItem('user_handle', 'kai'); localStorage.setItem('user_name', 'Kai'); localStorage.setItem('course_level', 'N5'); }, [token, language]);
   await context.route('http://localhost:5000/api/**', async route => {
     const p = new URL(route.request().url()).pathname.replace('/api', ''), json = data => route.fulfill({ status: 200, json: data });
     if (p === '/site') return json({ registration_enabled: true, announcement: '', disabled: [] });
@@ -48,7 +48,7 @@ async function open(browser, { done = false, failing = false, viewport = { width
   });
   const page = await context.newPage();
   const errors = []; page.on('pageerror', error => errors.push(error.message));
-  await page.goto(base + '/village');
+  await page.goto(base + start);
   return { context, page, errors };
 }
 
@@ -178,6 +178,23 @@ async function moveNextTo(page, id, prompt = 'Talk E') {
     assert.deepEqual(errors, []);
     await context.close();
 
-    console.log('PASS: today\'s errands from real data (review, next lesson, practice, daily goal; links to each; none done, then all done with all 16 lanterns lit); villagers with news marked; Zen counts due cards, Hato reports mail, Hakase points to the next lesson, thanks once an errand is done; Escape and E close; following a link and coming back returns to the same spot; walking remembered; holding Shift runs; M opens the map and Tab the dashboard, and the same key comes back; the house is signed with the learner\'s name and E at its door opens the profile; no Back row; data failing shows a notice and the villagers still link; phone fits (the errands start folded); dark mode; no page errors.');
+    // ---- The English map's places walk like the village: no Back row, the same hint, and Tab and M there and back
+    {
+      const { context, page, errors } = await open(browser, { language: 'english', start: '/english/castle' });
+      const hint = page.getByText(/Walk: WASD or arrow keys · Run: hold Shift · Go in or talk: E · Dashboard: Tab · Map: M/);
+      await hint.waitFor();
+      assert.match(await hint.innerText(), /Lanes and gates lead back to the map/);
+      assert.equal(await page.getByRole('button', { name: '← Back' }).count(), 0, 'no Back row over a walked place');
+      await page.keyboard.press('KeyM'); await page.waitForURL(url => new URL(url).pathname === '/'); await page.waitForTimeout(1000);
+      await page.keyboard.press('KeyM'); await page.waitForURL('**/english/castle'); await hint.waitFor();
+      await page.keyboard.press('Tab'); await page.waitForURL('**/dashboard'); await page.getByText('Open the map').waitFor();
+      await page.keyboard.press('Tab'); await page.waitForURL('**/english/castle'); await hint.waitFor();
+      await page.goto(base + '/english/island'); await hint.waitFor();
+      assert.equal(await page.getByRole('button', { name: '← Back' }).count(), 0, 'none in the English village either');
+      assert.deepEqual(errors, []);
+      await context.close();
+    }
+
+    console.log('PASS: the English map\'s places walk like the village (keys hint, Tab and M there and back, no Back row); today\'s errands from real data (review, next lesson, practice, daily goal; links to each; none done, then all done with all 16 lanterns lit); villagers with news marked; Zen counts due cards, Hato reports mail, Hakase points to the next lesson, thanks once an errand is done; Escape and E close; following a link and coming back returns to the same spot; walking remembered; holding Shift runs; M opens the map and Tab the dashboard, and the same key comes back; the house is signed with the learner\'s name and E at its door opens the profile; no Back row; data failing shows a notice and the villagers still link; phone fits (the errands start folded); dark mode; no page errors.');
   } finally { await browser.close(); }
 })().catch(error => { console.error(String(error.stack || error).slice(0, 2000)); process.exitCode = 1; });
